@@ -1,0 +1,512 @@
+course: Range Forest Officer (Mains)
+exam_pattern: >-
+  Paper I General Knowledge (history, Kerala renaissance, polity, economy,
+  geography, science, arts and sports) and Paper II General English, plus two
+  optional subjects (100 marks each). Papers have 25-32 questions of 2 to 10
+  marks. Pick your two optional subjects in the selector below; Paper I and II
+  are common to all.
+subjects:
+  - {name: "Paper I: General Knowledge", exams: ["Paper I\\b", "QP 43/21"]}
+  - {name: "Paper II: General English", exams: ["Paper II", "QP 44/21"]}
+  - {name: "Forestry", exams: ["Forestry", "QP 54/21"]}
+  - {name: "Environmental Science", exams: ["Environmental Science", "QP 61/21"]}
+  - {name: "Botany", exams: ["Botany", "QP 46/21"]}
+  - {name: "Zoology", exams: ["Zoology", "QP 57/21"]}
+  - {name: "Agriculture", exams: ["Agriculture", "QP 55/21"]}
+  - {name: "Horticulture", exams: ["Horticulture", "QP 60/21"]}
+  - {name: "Chemistry", exams: ["- Chemistry", "QP 51/21"]}
+  - {name: "Physics", exams: ["Physics", "QP 56/21"]}
+  - {name: "Mathematics", exams: ["Mathematics", "QP 58/21"]}
+  - {name: "Statistics", exams: ["Statistics", "QP 59/21"]}
+  - {name: "Geology", exams: ["Geology", "QP 52/21"]}
+  - {name: "Civil Engineering", exams: ["Civil", "QP 47/21"]}
+  - {name: "Mechanical Engineering", exams: ["Mechanical"]}
+  - {name: "Chemical Engineering", exams: ["Chemical Engineering"]}
+  - {name: "Electrical & Electronics Engineering", exams: ["Electrical", "QP 48/21"]}
+  - {name: "Electronics Engineering", exams: ["- Electronics Engineering", "QP 50/21"]}
+  - {name: "Computer Science / Applications / Engineering", exams: ["Computer", "QP 45/21", "QP 49/21", "QP 53/21"]}
+topics:
+  # ---------------- Paper I ----------------
+  - name: "GK: Kerala renaissance and history"
+    subject: "Paper I: General Knowledge"
+    keywords: [kerala, vaikunda, vaikunta, shannar, mukkutti, malabar, punnapra, vayalar, vagbhad, vayanasala, gundert, saraswathi vijayam, renaissance, travancore, ayyankali, narayana, temple entry]
+    points:
+      - "Ayya Vaikunda Swamikal (1809–51): Samathwa Samajam; fought caste and dress restrictions of Nadars (Shannars); called British rule 'white devil' and Travancore rule 'black devil'; Muthirikinaru common well."
+      - "Mukkutti (nose-stud) and Achipudava agitations led by Arattupuzha Velayudha Panicker (1860s): right of avarna women to wear ornaments and dress."
+      - "Malabar Rebellion 1921: began with Khilafat–non-cooperation, turned agrarian (tenants vs janmis) and communal in places; leaders Variyamkunnath Kunjahammed Haji, Ali Musliyar; Wagon tragedy (Nov 1921). Debate: freedom struggle vs peasant revolt vs communal riot."
+      - "Punnapra–Vayalar (Oct 1946): coir and agricultural workers led by Communists against Sir C.P. Ramaswami Iyer's 'American model' independent Travancore and police repression."
+      - "Vagbhadananda: Atmavidya Sangham (1917); Uralungal Labour Contract Co-operative Society (1925) – economic empowerment of labourers in North Malabar."
+      - "Hermann Gundert: first Malayalam–English dictionary (1872), grammar, Rajyasamacharam (first Malayalam newspaper, 1847)."
+      - "Potheri Kunjambu's *Saraswathi Vijayam* (1892): novel against caste oppression and for education of Dalits."
+    mnemonic: "Women's dress struggles 'CMA' = Channar lahala, Mukkutti, Achipudava."
+    mindmap:
+      Reformers: [Vaikunda Swamikal, Sree Narayana Guru, Ayyankali, Vagbhadananda]
+      Struggles: [Channar lahala, Mukkutti, Vaikom, Guruvayur]
+      Political revolts: [Malabar 1921, Punnapra-Vayalar 1946]
+      Culture: [Gundert, Raja Ravi Varma, Saraswathi Vijayam]
+  - name: "GK: Indian and world history"
+    subject: "Paper I: General Knowledge"
+    keywords: [1857, revolt, extremism, industrial revolution, versailles, world war, decolonization, decolonisation, socialism, freedom movement, national movement]
+    points:
+      - "1857 Revolt impact: end of Company rule (Government of India Act 1858), Queen's Proclamation, army reorganised (ratio of Europeans raised, divide-and-rule recruitment), policy of non-interference in religion, princely states preserved."
+      - "Rise of extremism (1905–1907): failure of moderate methods, Curzon's partition of Bengal, economic drain, famines, international events (Japan's 1905 victory), leaders Lal-Bal-Pal; Surat split 1907."
+      - "Treaty of Versailles (1919): war guilt clause, reparations, demilitarisation, League of Nations; failed – harsh terms bred German resentment, US absent from League → WW II."
+      - "Industrial Revolution began in England: coal and iron, capital from colonies, agricultural revolution and enclosures freed labour, inventions (spinning jenny, steam engine), navy and markets, stable government."
+      - "Decolonisation after 1945: weakened Europe, nationalist movements, UN Charter, US–USSR pressure; India 1947, Indonesia 1949, Ghana 1957, 'Year of Africa' 1960."
+    mindmap:
+      India: [1857, moderates and extremists, Gandhian era]
+      World: [Industrial Revolution, WW I and Versailles, decolonisation]
+  - name: "GK: Indian polity"
+    subject: "Paper I: General Knowledge"
+    keywords: [rajya sabha, constitution, article, attorney general, preamble, president, veto, legislative list, parliament, amendment, federal, discrimination, classification, 'art\.']
+    points:
+      - "Exclusive powers of Rajya Sabha: Art. 249 (authorise Parliament to legislate on a State List subject in national interest), Art. 312 (create new All-India Services), approve emergency when Lok Sabha is dissolved."
+      - "Art. 20: no ex post facto criminal law, no double jeopardy, no self-incrimination; cannot be suspended in emergency."
+      - "Attorney General (Art. 76): highest law officer; qualified as SC judge; advises GoI, appears for it, right to speak in Parliament (no vote)."
+      - "President's veto: absolute, suspensive, pocket (Giani Zail Singh – Indian Post Office Bill 1986); none for constitutional amendment bills."
+      - "Parliament can legislate on State List: Art. 249 (RS resolution), 250 (emergency), 252 (two or more states request), 253 (international agreements), 356 (President's rule)."
+      - "Art. 14 permits reasonable classification: intelligible differentia + rational nexus with object (State of West Bengal v Anwar Ali Sarkar)."
+      - "73rd Amendment made Art. 40 (DPSP to organise village panchayats) effective by constitutional status: three tiers, elections every 5 years, SEC, SFC, reservation."
+    mnemonic: "Parliament on State List: '249-250-252-253-356' = Rajya Sabha, Emergency, States ask, Treaty, President's rule (RESTP)."
+    mindmap:
+      Union: [President, Parliament, Attorney General]
+      Rights: [Art 14 classification, Art 20, Art 21]
+      Federalism: [three lists, Rajya Sabha powers, Art 131]
+  - name: "GK: Indian economy"
+    subject: "Paper I: General Knowledge"
+    keywords: [gst, economic, 1991, budget, unemployment, poverty, five-year, plan, niti, green revolution, hyv, food security, nfsa, income tax, transport, reform]
+    points:
+      - "1991 crisis: twin deficits, forex fell to ~2 weeks of imports, Gulf war oil shock, political instability → IMF loan, gold pledged. New Economic Policy: LPG – delicensing, devaluation, trade liberalisation, FDI, disinvestment, financial sector reform."
+      - "GST (101st Amendment 2016; from 1 July 2017): CGST, SGST/UTGST, IGST; GST Council (Art. 279A) chaired by Union FM; decisions by 3/4 weighted vote (Centre 1/3, states 2/3). Rationale: one nation one tax, end cascading, wider base."
+      - "Green Revolution (1960s): HYV seeds (wheat, rice), irrigation, fertilisers; M.S. Swaminathan; Punjab–Haryana–western UP; problems – regional inequality, soil and water degradation."
+      - "NFSA 2013: right-based – 75% rural and 50% urban population; 5 kg grain per person/month at ₹1-3 (free since 2023 under PMGKAY); maternity benefit; women as head of household for ration card."
+      - "Planning Commission vs NITI Aayog (2015): top-down vs bottom-up, allocated funds vs advisory think-tank, cooperative federalism."
+    mnemonic: "NEP 1991 = LPG: Liberalisation, Privatisation, Globalisation."
+    mindmap:
+      Reforms: [1991 crisis, LPG, GST]
+      Agriculture: [Green Revolution, HYV, food security]
+      Planning: [Five-Year Plans, NITI Aayog, poverty schemes]
+  - name: "GK: Geography, science and environment"
+    subject: "Paper I: General Knowledge"
+    keywords: [monsoon, river, drainage, landform, el nino, topographic, global warming, isro, drdo, raman, ict, netiquette, air quality, aqi, sustainab, nutrition, public health, space]
+    points:
+      - "Indian monsoon: seasonal reversal of winds; onset over Kerala ~1 June; factors – differential heating, ITCZ shift, Tibetan plateau, jet streams, El Niño/IOD; rainfall seasonal, uneven, uncertain."
+      - "Kerala rivers: 44 (41 west-flowing, 3 east-flowing – Kabani, Bhavani, Pambar); Periyar longest (244 km); short, swift, monsoon-fed."
+      - "El Niño: weak trade winds, warm water shifts east, Walker circulation weakens; India – weaker monsoon, drought."
+      - "Running water landforms: erosional (V-valley, gorge, waterfall, potholes) and depositional (alluvial fan, flood plain, meander, ox-bow lake, delta)."
+      - "C.V. Raman: Raman effect (28 Feb 1928, Nobel 1930) – National Science Day."
+      - "AQI: 8 pollutants (PM10, PM2.5, NO2, SO2, CO, O3, NH3, Pb); six categories good to severe."
+    mindmap:
+      Physical: [monsoon, rivers of Kerala, landforms, El Nino]
+      Science: [C.V. Raman, ISRO, DRDO, ICT]
+      Environment: [global warming, AQI, sustainability]
+  - name: "GK: Arts, literature and sports"
+    subject: "Paper I: General Knowledge"
+    keywords: [kathakali, chavittu, 'o\.n\.v', poet, 'ravi ?varma', award, arjuna, dronacharya, sport, players, painting]
+    points:
+      - "Kathakali costume (vesham): pacha (noble), kathi (villainous noble), thadi (red/white/black beard), kari (demoness), minukku (women, sages). Kireedam headgear, uduthukettu skirt."
+      - "Chavittu Nadakam: Latin Christian musical drama of coastal Kerala (Kochi, Kodungallur), 16th c.; European opera themes (Charlemagne) with Kalaripayattu-like stamping steps – East–West fusion."
+      - "O.N.V. Kurup: phases – revolutionary (Porattathinte Kavitha), romantic-lyrical, humanist-ecological (Bhoomikkoru Charamageetham); Jnanpith 2007."
+      - "Raja Ravi Varma at the 1893 Chicago World's Columbian Exposition: won medals for ten paintings; realism with Indian themes."
+      - "Dronacharya Award (coaches), Arjuna Award (sportspersons, consistent performance over 4 years)."
+    mindmap:
+      Performing arts: [Kathakali vesham, Chavittu Nadakam]
+      Literature: [O.N.V. Kurup, Saraswathi Vijayam]
+      Sports: [awards, team sizes]
+  - name: "English: grammar, vocabulary and writing"
+    subject: "Paper II: General English"
+    keywords: [.]
+    points:
+      - "Common areas: tenses, articles, prepositions, subject–verb agreement, voice, reported speech, question tags, degrees of comparison."
+      - "Vocabulary: synonyms, antonyms, one-word substitutes, idioms and phrasal verbs, commonly confused words."
+      - "Writing: precis (one-third length, own words, title), letter (format: address, date, salutation, subject, body, close), essay (intro–3 to 4 body paragraphs–conclusion), report."
+      - "Comprehension: read questions first, answer in your own words, keep to the passage."
+    mnemonic: "Precis 'TOTAL' = Title, One-third, Third person, All key ideas, Lose examples."
+    mindmap:
+      Grammar: [tenses, voice, speech, agreement]
+      Vocabulary: [synonyms, idioms, one-word]
+      Writing: [precis, letter, essay]
+  # ---------------- Forestry ----------------
+  - name: "Forestry: silviculture and systems"
+    subject: "Forestry"
+    keywords: [silvicult, coppice, rotation, regeneration, thinning, even aged, uneven aged, locality factor, succession, tectona, teak, shorea, santalum, dalbergia, species, plantation, fast growing, liocourt, site quality]
+    points:
+      - "Silvicultural systems: clear felling, shelterwood (uniform, group, irregular), selection system, coppice (simple, with standards, coppice with reserves, pollarding)."
+      - "Rotation types: physical, silvicultural, technical, maximum volume production (CAI = MAI), highest income, financial."
+      - "De Liocourt's law: in a balanced uneven-aged forest the number of trees in successive diameter classes falls in a geometric progression."
+      - "Teak (Tectona grandis, Lamiaceae): strong light demander, deciduous, fire hardy, coppices well, sensitive to frost and waterlogging; propagated by stumps; Nilambur Conolly's plot (1846)."
+      - "Thinning: low (ordinary), crown, selection, mechanical, free; grades A–E."
+      - "Locality factors: climatic, edaphic, topographic, biotic."
+      - "Succession: primary (bare rock) and secondary (after disturbance); stages – pioneer, seral, climax (hydrosere, xerosere)."
+    mnemonic: "Locality factors 'CETB' = Climatic, Edaphic, Topographic, Biotic."
+    mindmap:
+      Systems: [clear felling, shelterwood, selection, coppice]
+      Stand care: [thinning, rotation, regeneration]
+      Species: [teak, sal, sandal, rosewood]
+      Ecology: [locality factors, succession]
+    model_answers:
+      - q: "Explain the different types of rotation."
+        a: |
+          **Rotation** is the planned number of years between the formation (regeneration) of a crop and its final felling.
+
+          1. **Physical rotation** – coincides with the natural life span of the species or the age to which it can produce seed/remain sound.
+          2. **Silvicultural rotation** – period during which the species keeps good vigour and can regenerate naturally.
+          3. **Technical rotation** – produces the maximum material of a specified size/quality (e.g. teak poles, pulpwood).
+          4. **Rotation of maximum volume production** – the age when Mean Annual Increment (MAI) peaks, i.e. where CAI = MAI.
+          5. **Rotation of highest income (forest rent)** – gives the highest average annual net revenue, ignoring interest.
+          6. **Financial rotation** – gives the highest net present value / soil expectation value, with interest (Faustmann).
+
+          **Conclusion:** choice depends on management objective; Indian plantation teak rotations are 50–70 years (technical), pulpwood species 6–8 years.
+  - name: "Forestry: nursery, seed and tree improvement"
+    subject: "Forestry"
+    keywords: [nursery, seed, orchard, micropropagation, vegetative, stump, planting material, mating design, tree breeding, genetic, exotic, clonal]
+    points:
+      - "Nursery site: water source, gentle slope, well-drained loamy soil, near planting site, protection, labour, access."
+      - "Seed treatment for dormancy: soaking (cold/hot water), scarification (mechanical, acid), stratification, alternate wetting and drying (teak)."
+      - "Seed orchard: SSO (seedling – from open-pollinated seed of plus trees, cheaper, rogued) vs CSO (clonal – grafts of plus trees, early flowering, higher gain)."
+      - "Micropropagation stages: 0 stock plant prep, I initiation, II multiplication, III rooting, IV hardening."
+      - "Exotics (eucalyptus, acacia, pines): fast growth, industrial wood; cons – water use, invasiveness, biodiversity loss, pests."
+    mindmap:
+      Seed: [collection, treatment, testing, orchards]
+      Nursery: [site, beds, stumps, protection]
+      Improvement: [plus trees, CSO and SSO, cloning, mating designs]
+  - name: "Forestry: mensuration and management"
+    subject: "Forestry"
+    keywords: [volume table, form factor, breast height, quarter girth, mensuration, inventory, sampling, yield, increment, cai, mai, working plan, remote sensing, gis, sustained yield]
+    points:
+      - "Breast height = 1.37 m (India); rules: measure on uphill side, above buttress, at two heights for fork below BH, average for leaning trees."
+      - "Form factor = tree volume / (basal area × height); artificial (BH), absolute, normal."
+      - "Volume tables: general/local, standard/form-class, commercial; prepared by graphical, regression methods."
+      - "Quarter girth formula V = (g/4)² × L underestimates by about 21.5% but is used in trade because it allows for slab/sawing waste."
+      - "Yield regulation: by area, by volume (Von Mantel, Austrian), by area and volume; sustained yield (equal annual output) vs progressive yield (increasing)."
+      - "Inventory sampling: simple random, systematic, stratified, multistage (successive units) vs multiphase (different variables on subsamples)."
+    mindmap:
+      Tree measurement: [diameter at BH, height, form factor]
+      Stand: [volume tables, increment, site quality]
+      Management: [yield regulation, working plan, GIS]
+  - name: "Forestry: protection, fire and pests"
+    subject: "Forestry"
+    keywords: [fire, pest, disease, invasive, ipm, protection, erosion, weed]
+    points:
+      - "Forest fires by fuel position: ground (humus, slow), surface (litter, most common), crown (fast, most destructive)."
+      - "Fire management: fire lines, controlled burning, early detection (watch towers, FSI fire alerts via MODIS/VIIRS), community fire watchers, counter-firing."
+      - "Invasive species in India: Lantana camara, Chromolaena odorata, Mikania micrantha, Senna spectabilis (Wayanad), Prosopis juliflora, Parthenium."
+      - "Teak pests: teak defoliator (Hyblaea puera), skeletoniser (Eutectona machaeralis); sal heartwood borer (Hoplocerambyx spinicornis)."
+      - "Nursery diseases: damping-off (Pythium, Fusarium), leaf spot, root rot – control by soil sterilisation, seed treatment, drainage."
+    mnemonic: "Fire types by level 'G-S-C' = Ground, Surface, Crown."
+    mindmap:
+      Fire: [types, causes, control]
+      Biotic: [pests, diseases, IPM]
+      Invasives: [Lantana, Senna, Mikania]
+  - name: "Forestry: wood science, products and NTFP"
+    subject: "Forestry"
+    keywords: [wood, seasoning, kiln, preservation, preservative, defect, pulp, paper, resin, gum, ntfp, non-timber, forest industr, mechanical propert]
+    points:
+      - "Seasoning objectives: reduce weight, prevent decay/stain, dimensional stability, better strength, glue/paint holding. Air vs kiln (progressive, compartment, solar)."
+      - "Preservatives: oil type (creosote), water soluble (CCA, ACC, borax-boric), organic solvent (PCP)."
+      - "Natural wood defects: knots, shakes (cup, ring, star), reaction wood, spiral grain, rot."
+      - "Resin tapping: rill method in chir pine (Pinus roxburghii) – shallow V channels, sulphuric acid paste."
+      - "Gums: karaya (Sterculia urens), ghatti (Anogeissus latifolia), babul (Acacia nilotica)."
+    mindmap:
+      Wood: [structure, properties, defects]
+      Processing: [seasoning, preservation, pulp and paper]
+      NTFP: [resins, gums, medicinal plants, bamboo]
+  - name: "Forestry: wildlife, policy and law"
+    subject: "Forestry"
+    keywords: [wildlife, zoo, captive, cheetah, census, pugmark, pellet, policy, forest act, conservation act, forest rights, jfm, joint forest, constitution, ecotourism, human wildlife]
+    points:
+      - "National Forest Policy 1988: 33% area under forest (2/3 in hills), meet needs of tribals, conservation over revenue, people's participation (JFM 1990)."
+      - "Indian Forest Act 1927: reserved, protected, village forests; seizure of property (s. 52), offences and penalties."
+      - "Forest (Conservation) Act 1980; amended 2023 as Van (Sanrakshan Evam Samvardhan) Adhiniyam – clarified scope, exemptions near borders."
+      - "Forest Rights Act 2006: individual (up to 4 ha) and community forest rights; gram sabha role."
+      - "Constitution: Art. 48A (DPSP), Art. 51A(g) (duty), Forests and wildlife moved to Concurrent List by 42nd Amendment."
+      - "Wildlife census: pugmark, camera traps, pellet count (deer), line transects; Project Cheetah (Kuno 2022)."
+      - "Human–wildlife conflict: causes – habitat loss, fragmentation, crop raiding; remedies – solar fences, trenches, RRTs, compensation, early warning."
+    mnemonic: "Forest laws by year '27-72-80-88-06' = IFA, WPA, FCA, Policy, FRA."
+    mindmap:
+      Policy: [NFP 1988, JFM]
+      Law: [IFA 1927, WPA 1972, FCA 1980, FRA 2006]
+      Wildlife: [census, captive breeding, conflict]
+  - name: "Forestry: agroforestry and soils"
+    subject: "Forestry"
+    keywords: [agroforestry, agrisilvicult, carbon, soil, land capability, ecosystem service]
+    points:
+      - "Agroforestry systems: agrisilvicultural (taungya, alley cropping), silvopastoral, agrisilvopastoral, homegardens (Kerala), windbreaks."
+      - "Benefits: carbon sequestration (biomass + soil), soil fertility, diversified income, wood for industry (poplar, eucalyptus, melia)."
+      - "Land capability classes I–VIII: I–IV arable, V–VIII for pasture, forest, wildlife."
+    mindmap:
+      Systems: [agrisilviculture, silvopasture, homegardens]
+      Services: [carbon, soil, income]
+  # ---------------- Environmental Science ----------------
+  - name: "EnvSci: ecology and biodiversity"
+    subject: "Environmental Science"
+    keywords: [ecolog, energy flow, biogeochemical, biodiversity, exotic, mangrove, ramsar, footprint, refugee, extreme environment, man animal]
+    points:
+      - "Energy flow models: single-channel (Lindeman) and Y-shaped (grazing + detritus chains, E.P. Odum)."
+      - "Biogeochemical cycles: gaseous (carbon, nitrogen) and sedimentary (phosphorus, sulphur)."
+      - "Threats to biodiversity 'HIPPO': Habitat loss, Invasive species, Pollution, Population, Overexploitation (+ climate change)."
+      - "Mangroves: Sundarbans, Bhitarkanika; species Rhizophora, Avicennia; services – coastal protection, nursery for fish, carbon."
+    mnemonic: "HIPPO = Habitat loss, Invasives, Pollution, Population, Overharvesting."
+    mindmap:
+      Ecosystem: [energy flow, cycles, succession]
+      Biodiversity: [threats, hotspots, Ramsar sites]
+  - name: "EnvSci: pollution and toxicology"
+    subject: "Environmental Science"
+    keywords: [pollut, smog, bod, water quality, noise, pesticide, toxic, hazardous, radioactive, persistent organic, bioaccumul, biomagnif, air]
+    points:
+      - "Photochemical smog: NOx + VOC + sunlight → O3, PAN; NO2 → NO + O (hv), O + O2 → O3."
+      - "BOD: oxygen consumed by microbes in 5 days at 20 °C; affected by temperature, organic load, toxicity, nutrients, microbes."
+      - "Biomagnification: concentration rises up the food chain (DDT in birds); bioaccumulation: build-up in an organism over time."
+      - "POPs: Stockholm Convention 2001; long-range transport by 'grasshopper effect'."
+    mindmap:
+      Air: [criteria pollutants, smog, control devices]
+      Water: [BOD, standards, treatment]
+      Toxics: [POPs, pesticides, radioactive waste]
+  - name: "EnvSci: law, EIA and disaster management"
+    subject: "Environmental Science"
+    keywords: [eia, cpcb, spcb, law, act, movement, disaster, landslide, hazard, ohsas, emp, baseline, bhopal, nuclear, 'eco ?mark', convention]
+    points:
+      - "EIA process (2006 notification): screening → scoping → public consultation → appraisal → decision; post-clearance monitoring; Category A (central) and B (state)."
+      - "Environment laws: Water Act 1974, Air Act 1981, EP Act 1986, Wildlife Act 1972, NGT Act 2010, Biological Diversity Act 2002."
+      - "Environmental movements: Chipko (1973), Silent Valley (1970s–84), Narmada Bachao, Appiko, Plachimada."
+      - "Disaster management cycle: mitigation, preparedness, response, recovery; DM Act 2005; NDMA, SDMA, NDRF."
+    mnemonic: "EIA stages 'S-S-P-A' = Screening, Scoping, Public hearing, Appraisal."
+    mindmap:
+      Law: [Water 1974, Air 1981, EPA 1986, NGT 2010]
+      EIA: [screening, scoping, public hearing, EMP]
+      Disasters: [types, cycle, DM Act]
+  - name: "EnvSci: earth, climate and energy"
+    subject: "Environmental Science"
+    keywords: [cloud, el nino, radiation, atmospher, hydrograph, river, fuel, solar, energy, climate, weather, 'rain ?water', geolog]
+    points:
+      - "El Niño vs La Niña: warm vs cold eastern Pacific; El Niño weakens Indian monsoon, La Niña strengthens it."
+      - "Clouds: high (cirrus), middle (alto-), low (stratus, nimbostratus), vertical (cumulus, cumulonimbus)."
+      - "Good fuel: high calorific value, moderate ignition temperature, low moisture/ash, low pollution, cheap."
+      - "Solar collectors: flat plate, evacuated tube, concentrating (parabolic trough, dish)."
+    mindmap:
+      Atmosphere: [layers, radiation, clouds, ENSO]
+      Hydrology: [hydrograph, drainage, harvesting]
+      Energy: [fuels, solar, management]
+  # ---------------- Botany ----------------
+  - name: "Botany: plant diversity and taxonomy"
+    subject: "Botany"
+    keywords: [algae, fungi, bryophyt, pteridophyt, gymnosperm, angiosperm, taxonom, family, classification, lichen, apical cell]
+    points:
+      - "Apical cell theory (Nageli, 1878): a single apical cell gives rise to the whole plant body – true for many cryptogams; replaced by histogen (Hanstein) and tunica–corpus (Schmidt) for angiosperms."
+      - "Classification systems: Bentham & Hooker (natural), Engler & Prantl, APG IV (phylogenetic)."
+      - "Life cycles: haplontic (algae), diplontic, haplo-diplontic (bryophytes, pteridophytes)."
+    mindmap:
+      Lower plants: [algae, fungi, bryophytes, pteridophytes]
+      Seed plants: [gymnosperms, angiosperms]
+      Taxonomy: [systems, families, nomenclature]
+  - name: "Botany: physiology, genetics and biotechnology"
+    subject: "Botany"
+    keywords: [photosynth, respiration, hormone, transpiration, genetic, mendel, dna, tissue culture, biotechnolog, enzyme, nitrogen, cell]
+    points:
+      - "C3, C4 (Kranz anatomy) and CAM pathways; photorespiration in C3."
+      - "Plant hormones: auxin, gibberellin, cytokinin, ethylene, ABA – roles and uses."
+      - "Tissue culture: totipotency; callus, organogenesis, somatic embryogenesis; applications in forestry clones."
+    mindmap:
+      Physiology: [photosynthesis, water relations, hormones]
+      Genetics: [Mendel, DNA, mutation]
+      Biotech: [tissue culture, transgenics]
+  - name: "Botany: ecology and economic botany"
+    subject: "Botany"
+    keywords: [ecolog, econom, medicinal, timber, vegetation, succession, conservation, phytogeograph]
+    points:
+      - "Vegetation types of Kerala: tropical wet evergreen, semi-evergreen, moist deciduous, shola–grassland."
+      - "Economic plants: timber, fibre, oil, spices, medicinal (Rauvolfia, Withania, Saraca)."
+    mindmap:
+      Ecology: [vegetation types, succession]
+      Economic: [timber, spices, medicinal]
+  # ---------------- Zoology ----------------
+  - name: "Zoology: cell, genetics and molecular biology"
+    subject: "Zoology"
+    keywords: [cell, chromosome, dna, genetic code, replication, ribosome, pcr, elisa, hybridoma, khorana, enzyme, polytene, 'ras ?mol']
+    points:
+      - "Genetic code: triplet, degenerate, non-overlapping, commaless, universal, start AUG, stops UAA, UAG, UGA."
+      - "PCR: denaturation (94 °C), annealing (50–65 °C), extension (72 °C, Taq polymerase); uses – diagnosis, forensics, cloning."
+      - "Hybridoma: B-cell + myeloma fusion → monoclonal antibodies (Köhler & Milstein 1975)."
+      - "Polytene chromosomes: salivary glands of Drosophila larvae; endoreduplication, puffs (Balbiani rings)."
+    mnemonic: "PCR 'DAE' = Denature, Anneal, Extend."
+    mindmap:
+      Cell: [cell cycle, ribosomes, chromosomes]
+      Molecular: [genetic code, PCR, ELISA]
+      Immunology: [antigens, hybridoma]
+  - name: "Zoology: animal diversity, physiology and evolution"
+    subject: "Zoology"
+    keywords: [chordate, archaeopteryx, living fossil, coacervate, plasmodium, muscle, respirat, neurotrans, spermatogen, reproduction, invertebrat, erythroblastosis, prion, virus, bacteriophage]
+    points:
+      - "Primary chordate characters: notochord, dorsal hollow nerve cord, pharyngeal gill slits, post-anal tail."
+      - "Archaeopteryx: connecting link reptiles–birds (teeth, tail vertebrae, claws + feathers, wings)."
+      - "Plasmodium life cycle: sporozoite (mosquito bite) → liver schizogony → RBC cycle (merozoites) → gametocytes → sexual cycle in Anopheles."
+      - "Erythroblastosis fetalis: Rh-negative mother with Rh-positive foetus; anti-D prevents it."
+    mindmap:
+      Diversity: [invertebrates, chordates, connecting links]
+      Physiology: [muscle, respiration, nerves]
+      Evolution: [coacervates, living fossils]
+  - name: "Zoology: ecology and conservation"
+    subject: "Zoology"
+    keywords: [coral, biosphere, national park, distribution, barrier, global warming, renewable, plastic, conservation]
+    points:
+      - "Biosphere reserve zones: core, buffer, transition; vs national park (no human use) and sanctuary (limited)."
+      - "Barriers to animal distribution: physical (sea, mountains), climatic, ecological, biological."
+    mindmap:
+      Habitats: [coral reefs, forests, wetlands]
+      Protected areas: [biosphere reserves, national parks, sanctuaries]
+  # ---------------- Agriculture / Horticulture ----------------
+  - name: "Agriculture: agronomy, soils and water"
+    subject: "Agriculture"
+    keywords: [soil, crop, irrigation, fertili, agronom, weed, meteorolog, wind, tillage, cropping, rice, water, manure, nutrient]
+    points:
+      - "Agro-met instruments: anemometer (wind speed), wind vane (direction), rain gauge, Stevenson screen thermometers, pan evaporimeter."
+      - "Soil fertility: 16/17 essential elements; NPK; soil pH; organic matter; INM."
+      - "Irrigation methods: surface, sprinkler, drip; scheduling by IW/CPE ratio."
+    mindmap:
+      Soil: [fertility, nutrients, conservation]
+      Crop: [cropping systems, weeds, varieties]
+      Water: [irrigation methods, scheduling]
+  - name: "Agriculture: plant protection, breeding and extension"
+    subject: "Agriculture"
+    keywords: [pest, disease, breeding, variety, extension, ipm, seed, biotech, economics, marketing]
+    points:
+      - "IPM components: cultural, mechanical, biological (Trichogramma, NPV), chemical as last resort, ETL-based decisions."
+      - "Plant breeding methods: selection, hybridisation, mutation, polyploidy, biotechnology."
+    mindmap:
+      Protection: [pests, diseases, IPM]
+      Breeding: [selection, hybrids, biotech]
+  - name: "Horticulture: fruits, vegetables and propagation"
+    subject: "Horticulture"
+    keywords: [horticultur, fruit, vegetable, propagat, graft, budding, layer, flower, orchard, spice, plantation crop, 'post.?harvest', nursery]
+    points:
+      - "Propagation: seed, cutting, layering (air layering), grafting (approach, veneer, softwood), budding (T, patch)."
+      - "Post-harvest: pre-cooling, grading, packaging, cold chain, ripening (ethylene), value addition."
+    mindmap:
+      Crops: [fruits, vegetables, spices, flowers]
+      Propagation: [grafting, budding, layering]
+      Post-harvest: [handling, storage, processing]
+  # ---------------- Sciences / Maths ----------------
+  - name: "Chemistry: physical, inorganic and organic"
+    subject: "Chemistry"
+    keywords: [.]
+    points:
+      - "Coordination chemistry: crystal field theory explains colour and magnetism ([Ni(H2O)6]2+ green, paramagnetic; [Ni(CN)4]2- square planar, diamagnetic)."
+      - "Thermodynamics and kinetics: laws, Gibbs energy, rate laws, Arrhenius equation."
+      - "Organic: reaction mechanisms (SN1/SN2, E1/E2), named reactions, stereochemistry, polymers."
+      - "Analytical: spectroscopy (UV, IR, NMR), chromatography."
+    mindmap:
+      Physical: [thermodynamics, kinetics, electrochemistry]
+      Inorganic: [periodicity, coordination, CFT]
+      Organic: [mechanisms, named reactions, polymers]
+  - name: "Physics: mechanics to modern physics"
+    subject: "Physics"
+    keywords: [.]
+    points:
+      - "Mechanics: projectile (at max range angle 45°, KE at top = E/2), rotational motion, gravitation, SHM."
+      - "Thermodynamics, optics (interference, diffraction, polarisation), electromagnetism (Maxwell's equations)."
+      - "Modern: semiconductors (band gap Si 1.1 eV, Ge 0.7 eV), photoelectric effect, nuclear physics, lasers."
+    mindmap:
+      Classical: [mechanics, heat, optics]
+      Fields: [electrostatics, magnetism, Maxwell]
+      Modern: [quantum, semiconductors, nuclear]
+  - name: "Mathematics: calculus, algebra and analysis"
+    subject: "Mathematics"
+    keywords: [.]
+    points:
+      - "Calculus: limits, differentiation under integral sign, multiple integrals, vector calculus (Green, Stokes, Gauss)."
+      - "Algebra: groups, subgroups, cyclic groups (Zn), permutations; linear algebra – rank, kernel, eigenvalues."
+      - "Complex analysis: analytic functions, Cauchy–Riemann, Cauchy's integral formula, residues."
+      - "Differential equations: linear ODE, series solutions (Hermite), PDE formation."
+    mindmap:
+      Analysis: [calculus, complex analysis]
+      Algebra: [groups, linear algebra]
+      Equations: [ODE, PDE, numerical]
+  - name: "Statistics: descriptive to inference"
+    subject: "Statistics"
+    keywords: [.]
+    points:
+      - "Descriptive: mean, median, mode, harmonic mean, SD, CV, skewness, kurtosis."
+      - "Probability: axioms, Bayes theorem; distributions – binomial, Poisson, normal, exponential."
+      - "Inference: unbiased estimators (s² with n−1), confidence intervals, tests (z, t, chi-square, F), ANOVA, regression."
+      - "Sampling: SRS, stratified (more precise when strata homogeneous), systematic, cluster."
+    mindmap:
+      Descriptive: [averages, dispersion, shape]
+      Probability: [axioms, Bayes, distributions]
+      Inference: [estimation, testing, sampling]
+  - name: "Geology: earth materials and processes"
+    subject: "Geology"
+    keywords: [.]
+    points:
+      - "Rock cycle: igneous → weathering → sediment → sedimentary → metamorphic → melting."
+      - "Minerals: physical properties, silicate structures; Kerala minerals – ilmenite, monazite (Chavara), china clay."
+      - "Structural geology: folds, faults, joints; plate tectonics; stratigraphy of India."
+    mindmap:
+      Materials: [minerals, rocks, rock cycle]
+      Processes: [plate tectonics, structures, geomorphology]
+      Applied: [hydrogeology, economic geology]
+  # ---------------- Engineering ----------------
+  - name: "Civil Engineering: core areas"
+    subject: "Civil Engineering"
+    keywords: [.]
+    points:
+      - "Strength of materials: Euler's column theory assumptions – initially straight, axial load, homogeneous, elastic, long column fails by buckling."
+      - "Structural, geotechnical (soil classification, bearing capacity), fluid mechanics, surveying, transportation, environmental engineering."
+    mindmap:
+      Structures: [SOM, RCC, steel]
+      Geotech: [soil properties, foundations]
+      Water: [fluid mechanics, hydrology]
+  - name: "Mechanical Engineering: core areas"
+    subject: "Mechanical Engineering"
+    keywords: [.]
+    points:
+      - "Thermodynamics (laws, cycles – Otto, Diesel, Rankine), heat transfer, fluid machines, theory of machines, manufacturing, design."
+    mindmap:
+      Thermal: [thermodynamics, heat transfer, IC engines]
+      Design: [SOM, machine design, TOM]
+      Production: [manufacturing, metrology]
+  - name: "Chemical Engineering: core areas"
+    subject: "Chemical Engineering"
+    keywords: [.]
+    points:
+      - "Unit operations (distillation, absorption, filtration), heat and mass transfer, reaction engineering, process control, thermodynamics."
+    mindmap:
+      Transfer: [momentum, heat, mass]
+      Reactions: [kinetics, reactors]
+      Plant: [process control, safety]
+  - name: "EEE: machines, power systems and electronics"
+    subject: "Electrical & Electronics Engineering"
+    keywords: [.]
+    points:
+      - "DC machines: series motor torque ∝ Ia² (before saturation)."
+      - "Transformers: max efficiency when copper loss = iron loss; separation of hysteresis and eddy losses."
+      - "Power systems: corona, string efficiency, load factor, plant capacity factor."
+      - "Power electronics: freewheeling diode, snubber circuits; control systems – stability (Routh), compensators."
+    mindmap:
+      Machines: [DC, transformers, induction]
+      Power: [transmission, protection, economics]
+      Control and electronics: [control systems, power electronics]
+  - name: "Electronics: devices, circuits and communication"
+    subject: "Electronics Engineering"
+    keywords: [.]
+    points:
+      - "Devices: diode, BJT (β = IC/IB), JFET, op-amp (CMRR, ideal characteristics)."
+      - "Digital: gates (NAND universal), flip-flops (race-around in JK), adders."
+      - "Communication: AM (modulation index), sampling theorem (fs ≥ 2fm), BPSK, superheterodyne receiver, cellular frequency reuse, optical fibre."
+    mindmap:
+      Devices: [diodes, transistors, op-amps]
+      Digital: [gates, flip-flops, microcontrollers]
+      Communication: [modulation, sampling, fibre]
+  - name: "Computer Science: core areas"
+    subject: "Computer Science / Applications / Engineering"
+    keywords: [.]
+    points:
+      - "Data structures and algorithms: stacks (infix→postfix), linked lists, trees (traversals), sorting complexities (bubble/selection O(n²), merge/heap O(n log n), quick worst O(n²) on sorted input)."
+      - "Operating systems: scheduling (FCFS, SJF, RR), paging and segmentation, page faults, Banker's algorithm, context switching."
+      - "DBMS: keys, normalisation (1NF–BCNF), SQL, Codd's rules."
+      - "Networks: OSI/TCP-IP, TCP vs UDP, routing (link state), DNS, ALOHA."
+      - "Security: ciphers (shift, stream vs block), Diffie–Hellman, digital signatures."
+      - "Theory: regular languages, CFGs, Turing machines, NP-completeness."
+    mindmap:
+      Programming: [C, OOP, Java]
+      Systems: [OS, networks, DBMS]
+      Theory: [algorithms, automata, complexity]

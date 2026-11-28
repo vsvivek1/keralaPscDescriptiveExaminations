@@ -56,16 +56,26 @@ async function method() {
 const TABS = { topics: "Topics & notes", practice: "Answer practice", cards: "Flashcards", plan: "30-day plan", questions: "All past questions" };
 
 async function course(slug, tab) {
-  const c = await getJSON(`/data/${slug}.json`);
+  const full = await getJSON(`/data/${slug}.json`);
+  let c = full, subSel = "";
+  if (full.subjects && full.subjects.length) {
+    const cur = store.get("sub:" + slug, full.subjects[0]);
+    const sel = full.subjects.includes(cur) ? cur : full.subjects[0];
+    c = { ...full, topics: full.topics.filter(t => t.subject === sel), schedule: full.schedules[sel] || full.schedule };
+    subSel = `<p><label>Paper / optional subject: <select id="subsel" style="font-size:16px;padding:6px;border-radius:8px">${full.subjects.map(s => `<option ${s === sel ? "selected" : ""}>${esc(s)}</option>`).join("")}</select></label></p>`;
+  }
   const maxM = Math.max(1, ...c.topics.map(t => t.marks));
   const head = `<a href="#/">← All courses</a>
     <h1>${esc(c.name)}</h1>
-    <div class="stats"><span class="stat">${c.papers} past papers (${c.years.join(", ")})</span><span class="stat">${c.topics.reduce((a, t) => a + t.questions, 0)} questions</span><span class="stat">${c.topics.length} topics</span>
+    <div class="stats"><span class="stat">${c.papers} past papers (${c.years.join(", ")})</span><span class="stat">${full.topics.reduce((a, t) => a + t.questions, 0)} questions</span><span class="stat">${full.topics.length} topics</span>
     ${c.syllabus.map((u, i) => `<a class="stat" href="${esc(u)}" target="_blank" rel="noopener">Syllabus${c.syllabus.length > 1 ? " " + (i + 1) : ""} PDF</a>`).join("")}</div>
     ${c.exam_pattern ? `<p class="muted">${esc(c.exam_pattern)}</p>` : ""}
+    ${subSel}
     <div class="tabs">${Object.entries(TABS).map(([k, v]) => `<button class="${k === tab ? "on" : ""}" onclick="location.hash='#/c/${slug}/${k}'">${v}</button>`).join("")}</div>
     <div id="tab"></div>`;
   $app.innerHTML = head;
+  const ss = document.getElementById("subsel");
+  if (ss) ss.onchange = () => { store.set("sub:" + slug, ss.value); course(slug, tab); };
   const el = document.getElementById("tab");
   ({ topics: tTopics, practice: tPractice, cards: tCards, plan: tPlan, questions: tQuestions })[tab](el, c, maxM);
 }

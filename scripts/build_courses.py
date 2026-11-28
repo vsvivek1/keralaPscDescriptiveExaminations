@@ -56,12 +56,29 @@ def group_of(name):
 def compile_kw(topic):
     pats = []
     for k in topic.get("keywords", []) or []:
-        k = k.strip()
+        k = str(k).strip()
         if not k:
+            continue
+        if k == ".":  # catch-all topic for its subject (scores lowest)
+            pats.append(re.compile(r"^"))
             continue
         # plain words match as whole-word prefixes, case-insensitive
         pats.append(re.compile(k if any(c in k for c in "\\[]()|?*+") else r"(?<!\w)" + re.escape(k), re.I))
     return pats
+
+
+def assign_subjects(qs, subjects):
+    """subjects: [{name, exams: [regex on exam title]}] for courses made of several papers/optionals."""
+    for q in qs:
+        q["subject"] = None
+        for sb in subjects or []:
+            if any(re.search(r, q.get("exam") or "", re.I) for r in sb.get("exams", [])):
+                q["subject"] = sb["name"]
+                break
+
+
+def other_name(subject):
+    return f"{subject}: other questions" if subject else "Other / unmapped"
 
 
 def map_questions(qs, topics):
@@ -70,10 +87,13 @@ def map_questions(qs, topics):
     for q in qs:
         best, score = None, 0
         for i, ps in enumerate(pats):
+            ts = topics[i].get("subject")
+            if ts and ts != q.get("subject"):
+                continue
             s = sum(1 for p in ps if p.search(q["text"]))
             if s > score:
                 best, score = i, s
-        q["topic"] = topics[best]["name"] if best is not None else "Other / unmapped"
+        q["topic"] = topics[best]["name"] if best is not None else other_name(q.get("subject"))
         by_topic[q["topic"]].append(q)
     return by_topic
 
@@ -129,6 +149,8 @@ def build_course(name, meta):
     cf = CDIR / f"{s}.yaml"
     content = yaml.safe_load(cf.read_text(encoding="utf-8")) if cf.exists() else {}
     topics = content.get("topics", []) or []
+    subjects = content.get("subjects", []) or []
+    assign_subjects(qs, subjects)
     by_topic = map_questions(qs, topics) if topics else {"All questions (topics not yet mapped)": qs}
     for q in qs:
         q.setdefault("topic", "All questions (topics not yet mapped)")
@@ -138,7 +160,11 @@ def build_course(name, meta):
         return (sum(q["marks"] or 4 for q in l), len(l))
 
     tnames = [t["name"] for t in topics] + [k for k in by_topic if k not in {t["name"] for t in topics}]
-    ranked = sorted(tnames, key=lambda t: (t != "Other / unmapped", weight(t)), reverse=True)
+    tsub = {t["name"]: t.get("subject") for t in topics}
+    for q in qs:
+        tsub.setdefault(q["topic"], q.get("subject"))
+    sorder = {sb["name"]: i for i, sb in enumerate(subjects)}
+    ranked = sorted(tnames, key=lambda t: (-sorder.get(tsub.get(t), -1), not t.endswith(("Other / unmapped", "other questions")), weight(t)), reverse=True)
     papers = sorted({q["paper"] for q in qs})
     years = sorted({q["year"] for q in qs if q.get("year")})
     tmap = {t["name"]: t for t in topics}
@@ -163,8 +189,12 @@ def build_course(name, meta):
         w = weight(t)
         md.append(f"| {i} | {t} | {w[1]} | {w[0]} |")
     md.append("")
+    cur_sub = None
     for i, t in enumerate(ranked, 1):
         td = tmap.get(t, {})
+        if subjects and tsub.get(t) != cur_sub:
+            cur_sub = tsub.get(t)
+            md += [f"# Subject: {cur_sub or 'General'}", ""]
         md += [f"## {i}. {t}", ""]
         if td.get("points"):
             md += ["### Key points", ""] + [f"- {p}" for p in td["points"]] + [""]
@@ -182,10 +212,16 @@ def build_course(name, meta):
                 md.append(f"- [{q.get('year')}] {q['text']}{mk}")
             md.append("")
     sched = schedule(ranked)
-    md += ["## 30-day spaced-repetition schedule", ""]
-    for d in sched:
-        md.append(f"- **Day {d['day']}:** " + "; ".join(d["tasks"]))
-    md.append("")
+    scheds = {}
+    if subjects:
+        for sb in subjects:
+            scheds[sb["name"]] = schedule([t for t in ranked if tsub.get(t) == sb["name"]])
+        for sn, sc in scheds.items():
+            md += [f"## 30-day spaced-repetition schedule: {sn}", ""]
+            md += [f"- **Day {d['day']}:** " + "; ".join(d["tasks"]) for d in sc] + [""]
+    else:
+        md += ["## 30-day spaced-repetition schedule", ""]
+        md += [f"- **Day {d['day']}:** " + "; ".join(d["tasks"]) for d in sched] + [""]
     (COURSES / s).mkdir(parents=True, exist_ok=True)
     (COURSES / s / "STUDY_GUIDE.md").write_text("\n".join(md) + "\n", encoding="utf-8")
 
@@ -195,8 +231,10 @@ def build_course(name, meta):
         "exam_pattern": content.get("exam_pattern", ""),
         "syllabus": meta["syllabus"], "papers": len(papers), "years": years,
         "has_notes": bool(topics),
+        "subjects": [sb["name"] for sb in subjects],
+        "schedules": scheds,
         "topics": [{
-            "name": t, "questions": weight(t)[1], "marks": weight(t)[0],
+            "name": t, "subject": tsub.get(t), "questions": weight(t)[1], "marks": weight(t)[0],
             "points": tmap.get(t, {}).get("points", []),
             "mnemonic": tmap.get(t, {}).get("mnemonic", ""),
             "mindmap": tmap.get(t, {}).get("mindmap", {}),
