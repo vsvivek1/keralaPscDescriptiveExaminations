@@ -1,0 +1,51 @@
+course: Heritage Document Translator
+exam_pattern: >-
+  Collegiate Education (Manuscript library): Sanskrit language and literature,
+  Indian knowledge traditions, Kerala history sources, and translation of
+  Sanskrit/old Malayalam documents into Malayalam and English.
+topics:
+  - name: Vedic literature and Vedangas
+    keywords: [aranyaka, upanisad, upanishad, vedanga, prithvisukta, veda, sthapathya]
+    points:
+      - "Vedic corpus layers: Samhita, Brahmana, Aranyaka (forest texts, ritual symbolism), Upanishad (philosophy – Brahman, Atman)."
+      - "Six Vedangas: Siksha (phonetics), Kalpa (ritual), Vyakarana (grammar), Nirukta (etymology), Chandas (metre), Jyotisha (astronomy)."
+      - "Prithvi Sukta (Atharvaveda 12.1): 63 hymns to Mother Earth – 'mata bhumih putro aham prithivyah' – early ecological thought."
+      - "Sthapatyaveda: upaveda of architecture (Vastu)."
+    mnemonic: "Vedangas 'SKVNCJ' = Siksha, Kalpa, Vyakarana, Nirukta, Chandas, Jyotisha."
+    mindmap:
+      Layers: [Samhita, Brahmana, Aranyaka, Upanishad]
+      Vedangas: [Siksha, Kalpa, Vyakarana, Nirukta, Chandas, Jyotisha]
+      Upavedas: [Ayurveda, Dhanurveda, Gandharva, Sthapatya]
+  - name: Classical Sanskrit literature and drama
+    keywords: [mahakavya, kalidasa, trivandrum plays, bhasa, ramayana, valmiki, natyasastra, koodiyattom, drama, sloka]
+    points:
+      - "Five Mahakavyas: Raghuvamsa and Kumarasambhava (Kalidasa), Kiratarjuniya (Bharavi), Sisupalavadha (Magha), Naishadhiyacharita (Sriharsha)."
+      - "Trivandrum plays: 13 plays attributed to Bhasa found by T. Ganapati Sastri (1909–12) in Kerala palm-leaf manuscripts (Svapnavasavadatta etc.); preserved through Koodiyattam."
+      - "First sloka: 'Ma nishada pratishtham…' – Valmiki's grief at the hunter killing a krauncha bird → origin of Ramayana."
+      - "Koodiyattam: Sanskrit theatre of Chakyars and Nangiars in koothambalams; elaborate abhinaya, days-long performances, Vidushaka in Malayalam; UNESCO 2001."
+      - "Natyasastra (Bharata): rasa theory, abhinaya (angika, vachika, aharya, sattvika), stage design."
+      - "Kalidasa's ashramas (Kanva's in Shakuntalam): peace, non-violence, harmony of humans and nature."
+    mnemonic: "Mahakavyas 'R-K-K-S-N' = Raghu, Kumara, Kirata, Sisupala, Naishadha."
+    mindmap:
+      Epics: [Ramayana, Mahabharata]
+      Mahakavyas: [Kalidasa, Bharavi, Magha, Sriharsha]
+      Drama: [Bhasa, Natyasastra, Koodiyattam]
+  - name: Sastras and Indian knowledge systems
+    keywords: [charaka, susruta, ayurveda, purushartha, varahamihira, agnipurana, sastra, artha]
+    points:
+      - "Purusharthas: dharma, artha, kama, moksha; Arthasastra (Kautilya) guides material prosperity."
+      - "Charaka Samhita (internal medicine) and Sushruta Samhita (surgery, father of plastic surgery)."
+      - "Varahamihira (6th c., Ujjain): Pancha-siddhantika, Brihat Samhita, Brihat Jataka – astronomy, astrology, natural sciences."
+      - "Agni Purana: tree planting merit, protection of forests and water bodies – environmental awareness."
+    mindmap:
+      Goals: [purusharthas, Arthasastra]
+      Science: [Ayurveda, Varahamihira, astronomy]
+      Puranas: [Agni Purana, ecology]
+  - name: Translation and linguistics (Sanskrit, Malayalam, English)
+    keywords: [morphology, syntax, translat, malayalam, english, sanskrit, history]
+    points:
+      - "Malayalam is agglutinative, SOV, postpositions, no grammatical gender for verbs; English is analytic, SVO, prepositions, articles."
+      - "Translating heritage documents: preserve original names/dates, note uncertain readings, add glossary, keep scribal features."
+    mindmap:
+      Grammar: [morphology, syntax, word order]
+      Method: [diplomatic transcription, glossary, notes]

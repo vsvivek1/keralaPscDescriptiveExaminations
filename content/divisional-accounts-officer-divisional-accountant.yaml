@@ -1,0 +1,182 @@
+course: Divisional Accounts Officer / Divisional Accountant
+exam_pattern: >-
+  Main examination for Divisional Accountant / DAO in KSEB, Kerala Water
+  Authority and the Kerala General Service. Paper I: general knowledge,
+  current affairs, Kerala culture and English grammar. Paper II: accountancy
+  (financial, company, cost, double account system, electricity and shipping
+  accounts). Paper III: arithmetic and mathematics (10th-standard level).
+subjects:
+  - {name: "Paper I: General knowledge and English", exams: ["Paper I\\b", "Paper - I\\b"]}
+  - {name: "Paper II: Accountancy", exams: ["Paper II\\b", "Paper - II\\b"]}
+  - {name: "Paper III: Arithmetic and mathematics", exams: ["Paper III", "Paper - III"]}
+topics:
+  - name: "GK: History, culture and Kerala"
+    subject: "Paper I: General knowledge and English"
+    keywords: [akbar, kanishka, dhamma, celts, history, kerala, land reform, keshavdev, aadujeevitham, benyamin, pooram, yakshagana, kathakali, speaker, silent valley, river, viceroy, famine, buddhism, andrabhoja, culture, novel]
+    points:
+      - "Akbar's land revenue: Zabti/Dahsala system by Raja Todar Mal – land measured, classified (polaj, parauti, chachar, banjar), average produce of 10 years, cash revenue ~1/3."
+      - "Kerala Land Reforms (Kerala Land Reforms Act 1963, amended 1969; implemented 1 Jan 1970): abolished tenancy, ceiling on holdings, kudikidappukar got homesteads; ended landlordism but fragmented holdings."
+      - "Kanishka (Kushana): 4th Buddhist Council (Kashmir), patron of Mahayana, Gandhara and Mathura art, Ashvaghosha and Nagarjuna."
+      - "Silent Valley movement (1970s–1984): KSSP and scientists against Kunthipuzha hydro project; declared National Park 1984; landmark for Indian environmentalism."
+      - "Kerala literature: Benyamin's *Aadujeevitham* – Najeeb's survival as a slave shepherd in Saudi desert; P. Kesavadev's *Odayil Ninnu* – rickshaw puller Pappu's humanism."
+      - "First Speaker of the Kerala Legislative Assembly: R. Sankaranarayanan Thampi (1957)."
+      - "Thrissur Pooram: started by Sakthan Thampuran (1798); Vadakkunnathan temple; elephants, kudamattam, ilanjithara melam."
+    mindmap:
+      Indian history: [Kanishka, Akbar, colonial famines]
+      Kerala: [land reforms, Silent Valley, assembly]
+      Culture: [Aadujeevitham, Odayil Ninnu, Thrissur Pooram, Yakshagana]
+  - name: "GK: Polity, economy and governance"
+    subject: "Paper I: General knowledge and English"
+    keywords: [preamble, constitution, parliament, public accounts, gender budget, budget, domestic violence, act, nbfc, euro, kerala model, economy, democracy, president, bharat ratna, rights, covenant]
+    points:
+      - "Public Accounts Committee: 22 members (15 LS + 7 RS), chaired by an Opposition member by convention; examines CAG audit reports – post-mortem financial accountability."
+      - "Gender budgeting (India since 2005–06): Gender Budget Statement with Part A (100% women schemes) and Part B (30–99%); Kerala has its own gender budget; limited by weak outcome tracking."
+      - "Preamble components: source of authority (We the people), nature of state (sovereign, socialist, secular, democratic, republic), objectives (justice, liberty, equality, fraternity), date of adoption (26 Nov 1949)."
+      - "Protection of Women from Domestic Violence Act 2005: physical, sexual, verbal/emotional and economic abuse; protection officers, protection/residence/monetary orders."
+      - "Kerala model: high human development (literacy, life expectancy, low IMR) at low per-capita income through public action, land reform, health and education spending, remittances."
+    mnemonic: "Preamble 'SSSDR' = Sovereign, Socialist, Secular, Democratic, Republic; 'JLEF' = Justice, Liberty, Equality, Fraternity."
+    mindmap:
+      Polity: [Preamble, PAC, Parliament]
+      Social laws: [Domestic Violence Act 2005, rights covenants]
+      Economy: [gender budgeting, Kerala model, union budget]
+  - name: "GK: Science, world and current affairs"
+    subject: "Paper I: General knowledge and English"
+    keywords: [corbevax, nisar, fleming, antibiotic, nuclear, energy, carlson, science, red cross, zelensky, south africa, tokyo, blue helmet, 'peace ?building', booker, award, olympic, tops, japan, united nations, international]
+    points:
+      - "NISAR: NASA–ISRO Synthetic Aperture Radar satellite (L and S band) for earth observation – ecosystems, ice, natural hazards; launched 2025 on GSLV."
+      - "Alexander Fleming (1928): accidental discovery of penicillin from Penicillium mould → antibiotic era. Antibiotic abuse → antimicrobial resistance (AMR); Kerala's KARSAP plan."
+      - "UN Blue Helmets: peacekeepers; India among the largest contributors; Peacebuilding Commission (2005) – India re-elected."
+      - "Red Cross neutrality: impartial humanitarian aid, does not take sides, to keep access to all victims (Geneva Conventions)."
+      - "South Africa's three capitals: Pretoria (executive), Cape Town (legislative), Bloemfontein (judicial)."
+      - "TOPS (Target Olympic Podium Scheme, 2014): financial and training support to medal prospects."
+    mindmap:
+      Science: [penicillin, antibiotics, NISAR, nuclear energy]
+      World: [UN peacekeeping, Red Cross, South Africa]
+      Current affairs: [awards, sports schemes, budgets]
+  - name: "English grammar and usage"
+    subject: "Paper I: General knowledge and English"
+    keywords: [verb, sentence, tense, idiom, adverb, noun, voice, correct, plural, word, fill, article, preposition, rewrite]
+    points:
+      - "Tenses: present perfect for past action with present result ('I have finished'), no definite past time with present perfect."
+      - "Countable vs uncountable: how many onions / how much cheese; few/many vs little/much."
+      - "Adverb placement: frequency adverbs before main verb, after 'be' ('She has still not finished' / 'She still hasn't finished')."
+      - "Subject–verb agreement after inversion: 'Rarely does the officer have time'."
+      - "Active–passive: object becomes subject; modal + be + past participle."
+    mnemonic: "Agreement check 'SVI' = find Subject, match Verb, watch Inversion."
+    mindmap:
+      Verbs: [tenses, voice, agreement]
+      Words: [nouns, adverbs, idioms]
+      Sentences: [correction, transformation]
+  - name: "Accounts: fundamentals and final accounts"
+    subject: "Paper II: Accountancy"
+    keywords: [journal, ledger, trial balance, trading, profit and loss, balance sheet, 'book.?keeping', gaap, error, depreciation, sinking fund, reserve, bill of exchange, promis, 'bills?', crossing, cheque, deferred revenue, capital and revenue, income and expenditure, self balancing, purchase day book, adjust]
+    points:
+      - "Book-keeping = recording; accounting = recording + classifying + summarising + interpreting."
+      - "Errors: omission, commission (wrong account of same class), principle, compensating; rectification via suspense account."
+      - "Depreciation methods: straight line, written down value, annuity, sinking fund, insurance policy, revaluation, depletion, machine-hour."
+      - "Sinking fund (invested outside to repay a liability) vs reserve (retained profit, not necessarily invested)."
+      - "Bill of exchange (3 parties, drawer orders) vs promissory note (2 parties, maker promises); dishonour entries with noting charges."
+      - "Crossing: general (two parallel lines) vs special/restricted (bank named, 'Not negotiable', 'A/c payee only')."
+      - "Income & Expenditure account (non-profit, accrual basis, revenue items only) vs Receipts & Payments (cash basis)."
+      - "Self-balancing ledgers: sectional/adjustment accounts; easy location of errors, internal check."
+    mindmap:
+      Recording: [journal, ledger, subsidiary books]
+      Checking: [trial balance, errors, rectification]
+      Final accounts: [trading, P&L, balance sheet, adjustments]
+      Instruments: [bills, cheques, crossing]
+  - name: "Accounts: company accounts and liquidation"
+    subject: "Paper II: Accountancy"
+    keywords: [company, share, debenture, bonus, liquidat, 'buy-?back', dissenting, holding, subsidiary, fund flow, cash flow, schedule iii, amalgamat]
+    points:
+      - "Issue of debentures at par, redeemable at premium: Bank Dr; Loss on issue Dr; To Debentures; To Premium on redemption."
+      - "Buy-back (Companies Act 2013, s. 68): sources – free reserves, securities premium, proceeds of a different issue; limit 25% of paid-up capital + free reserves (10% with board approval); debt–equity ≤ 2:1."
+      - "Liquidator's remuneration: % on assets realised + % on amount paid to unsecured creditors."
+      - "Dissenting shareholders (s. 235): transferee holding 90% may acquire remaining shares on same terms."
+      - "Fund flow sources: issue of shares/debentures, long-term loans, sale of fixed assets, funds from operations."
+    mindmap:
+      Capital: [shares, debentures, bonus, buy-back]
+      Group: [holding and subsidiary]
+      End of company: [liquidation, liquidator's statement]
+      Analysis: [fund flow, cash flow]
+  - name: "Accounts: double account system and electricity accounts"
+    subject: "Paper II: Accountancy"
+    keywords: [double account, electricity, clear profit, odrc, replacement, annexure, public utility, reasonable return]
+    points:
+      - "Double account system: used by public utilities (electricity, railways, water); balance sheet split into Receipts and Expenditure on Capital Account and General Balance Sheet; fixed assets at cost, depreciation via reserve; replacement charged to revenue."
+      - "Electricity Act 2003: delicensed generation, open access, unbundling of SEBs, regulatory commissions (CERC/SERCs), National Electricity Policy and Tariff Policy, Appellate Tribunal (APTEL), rural electrification."
+      - "Clear profit (Electricity Supply Act 1948 / tariff rules): surplus after deducting expenditure, taxes, depreciation, interest and specific appropriations (special appropriation, contingency reserve, development reserve)."
+      - "ODRC (Optimised Depreciated Replacement Cost): values network assets at the cost of replacing them with modern equivalent assets, optimised for over-capacity, less depreciation."
+    mnemonic: "Double account = 'Two sheets: Capital and General'."
+    mindmap:
+      System: [capital account, general balance sheet]
+      Electricity: [Electricity Act 2003, clear profit, reasonable return]
+      Valuation: [ODRC, replacement]
+  - name: "Accounts: cost and management accounting"
+    subject: "Paper II: Accountancy"
+    keywords: [cost, prime cost, target cost, abc analysis, waste, scrap, spoil, fifo, lifo, overhead, apportion, marginal, budget, standard cost, sunk, conversion, material, labour]
+    points:
+      - "Cost sheet: Direct material + direct labour + direct expenses = Prime cost; + factory overheads = Works cost; + office overheads = Cost of production; + selling & distribution = Cost of sales; + profit = Sales."
+      - "ABC analysis: A (≈10% items, 70% value) – strict control; B; C (≈70% items, 10% value) – simple control."
+      - "Waste (no value), scrap (small value), spoilage (normal charged to production, abnormal to costing P&L), defectives."
+      - "Target costing: target price − required profit = target cost; design to cost."
+      - "Bases of apportionment: floor area (rent), number of employees (canteen), HP/machine hours (power), value of assets (insurance)."
+      - "Sunk cost (already incurred, irrelevant for decisions); conversion cost = direct labour + factory overheads."
+    mnemonic: "Cost sheet ladder 'P-W-P-S' = Prime, Works, Production, Sales."
+    mindmap:
+      Elements: [material, labour, expenses, overheads]
+      Methods: [cost sheet, FIFO-LIFO, apportionment]
+      Management: [target costing, ABC, budgets]
+  - name: "Accounts: voyage, royalty and special accounts"
+    subject: "Paper II: Accountancy"
+    keywords: [voyage, address commission, passage money, bunker, stevedor, royalty, dead rent, 'short.?working', honorarium, joint venture, consignment, branch, hire purchase, insurance claim]
+    points:
+      - "Voyage account: records revenue (freight, passage money) and expenses (bunker/fuel, port dues, stevedoring – loading/unloading, crew wages, address commission – commission to charterer's agent deducted from freight) of one voyage; voyage in progress carried forward proportionately."
+      - "Royalty: minimum rent (dead rent); shortworkings = minimum rent − actual royalty, recoverable from future excess if allowed."
+    mindmap:
+      Shipping: [voyage account, freight, bunker, stevedoring]
+      Royalty: [minimum rent, shortworkings, recoupment]
+  - name: "Maths: number system and algebra"
+    subject: "Paper III: Arithmetic and mathematics"
+    keywords: [polynomial, equation, roots, quadratic, linear, rational, irrational, lcm, gcd, hcf, digit, cube, square root, divisib, quotient, remainder, set, sequence, arithmetic progression, 'ap\b', sum of, terms, number]
+    points:
+      - "Recurring decimal to p/q: x = 0.2373737…; 1000x − 10x = 237.37… − 2.37… → 990x = 235 → x = 47/198."
+      - "Remainder theorem: f(x) ÷ (x − a) leaves f(a); factor if f(a) = 0."
+      - "Linear pair a1x + b1y = c1, a2x + b2y = c2: unique if a1/a2 ≠ b1/b2; infinite if a1/a2 = b1/b2 = c1/c2; none if a1/a2 = b1/b2 ≠ c1/c2."
+      - "Quadratic with sum S and product P: x² − Sx + P = 0; reciprocals of roots: swap coefficients."
+      - "AP: an = a + (n−1)d; Sn = n/2 [2a + (n−1)d]."
+      - "LCM × HCF = product of two numbers."
+    mnemonic: "Linear pair: 'Unequal Unique, All equal Infinite, Last differs None'."
+    mindmap:
+      Numbers: [HCF-LCM, divisibility, irrationals, recurring decimals]
+      Algebra: [polynomials, linear pairs, quadratics]
+      Sequences: [AP, sum of terms]
+  - name: "Maths: commercial arithmetic"
+    subject: "Paper III: Arithmetic and mathematics"
+    keywords: [interest, profit, loss, discount, share, stock, percent, '%', average, speed, salary, price, vat, gst, tax, election, vote, ratio, invest, return]
+    points:
+      - "SI = PRT/100; CI = P(1 + R/100)ⁿ − P; for 2 years CI − SI = P(R/100)²."
+      - "Money doubles in n years at CI → becomes 4 times in 2n years."
+      - "Profit % on CP; discount % on marked price; SP = MP × (1 − d%)."
+      - "Shares/stock: income = (investment / market price) × dividend per share; yield % = dividend / market price × 100."
+      - "Average speed for equal times = arithmetic mean; for equal distances = harmonic mean 2xy/(x+y); in general = total distance / total time."
+      - "Corrected mean = (n × wrong mean − wrong value + right value)/n."
+    mnemonic: "CI−SI for 2 years 'P·r²' (r = R/100)."
+    mindmap:
+      Interest: [simple, compound, doubling]
+      Trade: [profit-loss, discount, VAT-GST]
+      Investment: [shares, stock, yield]
+      Averages: [mean, speed, mixtures]
+  - name: "Maths: geometry, mensuration and trigonometry"
+    subject: "Paper III: Arithmetic and mathematics"
+    keywords: [triangle, circle, tangent, area, perimeter, cube, cuboid, surface, volume, trapezium, angle, sin, cos, tan, cot, height, shadow, coordinate, line segment, ratio, centre, center, length, point]
+    points:
+      - "Tangent ⟂ radius: tangent length = √(d² − r²) (24, 25 → r = 7)."
+      - "Heron's formula: Area = √[s(s−a)(s−b)(s−c)], s = (a+b+c)/2."
+      - "Section formula (m:n internal): ((mx2 + nx1)/(m+n), (my2 + ny1)/(m+n))."
+      - "Trig identities: sin²A + cos²A = 1; 1 + tan²A = sec²A; (1 − tan²A)/(1 + tan²A) = cos²A − sin²A."
+      - "Heights and distances: similar triangles of shadows; broken tree – Pythagoras."
+    mindmap:
+      Plane geometry: [triangles, circles, tangents]
+      Mensuration: [area, surface area, volume]
+      Coordinate: [distance, section formula, circle through 3 points]
+      Trigonometry: [ratios, identities, heights]

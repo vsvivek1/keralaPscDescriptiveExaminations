@@ -18,6 +18,9 @@ MARKS = re.compile(r"[\(\[\{]\s*(\d{1,2})\s*(?:marks?|mark|മാർക്ക്
 NOISE = re.compile(r"^\s*(\d{2,3}/\d{2,4}|---|\d{1,2}|Time\s*:.*|Total\s+Number.*|Max\.?\s*Marks.*)\s*$", re.I)
 
 
+INSTR = re.compile(r"answer booklet|omr|bar ?code|register number|ball ?point pen|outside the margin|rough work|question cum|booklet|instructions? to (the )?candidates|p\.?t\.?o", re.I)
+
+
 def meta(md):
     m = FRONT.match(md)
     d = {}
@@ -151,7 +154,7 @@ def main():
                 continue
             md = f.read_text(encoding="utf-8")
             m = meta(md)
-            for q in split(body(md)):
+            for q in [x for x in split(body(md)) if not INSTR.search(x["text"][:200])]:
                 q.update(id=f"{f.stem[:8]}-q{q['n']}", paper=f.stem, year=m.get("year"), exam=m.get("exam"), exam_date=m.get("exam_date"))
                 allq.append(q)
         # language versions of one paper (e.g. KAS Kannada / Malayalam): keep the

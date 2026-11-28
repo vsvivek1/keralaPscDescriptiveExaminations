@@ -1,0 +1,98 @@
+course: Assistant Information Officer
+exam_pattern: >-
+  Descriptive main exam for Assistant Information Officer in the Information
+  and Public Relations Department: communication theory, journalism (reporting,
+  editing, press laws), public relations and advertising, broadcast and new
+  media, plus current affairs. 20-30 questions of 3-10 marks.
+topics:
+  - name: Communication theory and development communication
+    keywords: [communicat, citizen journalism, gandhi, narrowcast, network society, global village, digital divide, development communication, public opinion, persuasion, uses and gratification, medium is the message]
+    points:
+      - "Barriers to communication: physical (noise), semantic (language, jargon), psychological (attitudes, emotions), cultural, organisational, technical."
+      - "Gandhian communication: truth, simplicity, non-violence, listening, symbolic action (Dandi march, charkha), own newspapers (Young India, Harijan, Navajivan)."
+      - "Development communication: origin in 1950s–60s (Daniel Lerner, Wilbur Schramm 'Mass Media and National Development' 1964; Nora Quebral coined term 1971 at Los Baños); India – SITE (1975–76), Kheda project, krishi darshan."
+      - "Narrowcasting: messages for a specific, segmented audience (community radio, niche YouTube channel, WhatsApp group) vs broadcasting."
+      - "Network society (Manuel Castells): social structure built around digital information networks; flows of capital, information, power."
+      - "Digital divide: gap in access, skills and use of ICT; bridge via BharatNet, K-FON (Kerala), Akshaya centres, digital literacy, local-language content."
+    mnemonic: "Barriers 'PSPCOT' = Physical, Semantic, Psychological, Cultural, Organisational, Technical."
+    mindmap:
+      Models: [Shannon-Weaver, Lasswell, Schramm]
+      Theories: [uses and gratification, agenda setting, medium is the message]
+      Development: [SITE, Kheda, community radio]
+      Digital: [network society, global village, digital divide]
+  - name: Journalism - reporting, editing and news values
+    keywords: [news, report, editor, 'sub-?editor', lead, beat, interview, style guide, reader, edit, feature, hard news, objectivity, investigative, inverted pyramid, explainer]
+    points:
+      - "News values: timeliness, proximity, prominence, impact/consequence, conflict, human interest, novelty, relevance."
+      - "Qualities of a reporter: nose for news, accuracy, objectivity, speed, curiosity, contacts, ethics, language skills."
+      - "Inverted pyramid: most important facts (5W+1H) first, details in descending importance – easy cutting and quick reading."
+      - "Sub-editor: checks facts, corrects language, cuts to size, writes headlines, follows style guide, lays out page."
+      - "Leads: summary, anecdotal (opens with a short story), question, quote, descriptive, delayed."
+      - "Beat reporting: reporter assigned to an area (courts, health, legislature) – builds contacts and expertise."
+      - "Reader's editor/ombudsman: independent in-house handler of readers' complaints and corrections (The Hindu, 2006)."
+      - "Interviewing: research, prepare questions, build rapport, open then probing questions, listen, verify quotes."
+    mnemonic: "News values 'TIPPCHN' = Timeliness, Impact, Proximity, Prominence, Conflict, Human interest, Novelty."
+    mindmap:
+      Gathering: [beats, interviews, sources]
+      Writing: [leads, inverted pyramid, features]
+      Editing: [sub-editor, style guide, headlines]
+      Ethics: [objectivity, reader's editor]
+  - name: Press laws, ethics and media institutions
+    keywords: [press council, freedom, information, accreditation, high court, law, act, ethic, public service broadcasting, private, slapp, news agenc, asci]
+    points:
+      - "Press Council Act 1978: statutory quasi-judicial body; chair a retired SC judge + 28 members; preserves press freedom, frames code of conduct (Norms of Journalistic Conduct), hears complaints, can warn/admonish/censure (no penal power); covers print only."
+      - "Freedom of press: implied in Art. 19(1)(a) (Romesh Thapar 1950, Sakal Papers 1962); reasonable restrictions under 19(2). Freedom of information → RTI Act 2005."
+      - "Public service broadcasting (Prasar Bharati – AIR, Doordarshan) vs private media: public interest vs profit, universal access vs target audience, accountability to Parliament vs to shareholders."
+      - "ASCI (Advertising Standards Council of India, 1985): self-regulatory body; code for honest, decent, fair advertising; Consumer Complaints Council."
+      - "News agencies: PTI, UNI, Reuters, AP, AFP – supply news to subscribers."
+    mindmap:
+      Freedom: [Art 19(1)(a), RTI, press freedom cases]
+      Regulators: [Press Council, ASCI, Prasar Bharati]
+      Ethics: [norms of conduct, privacy, defamation]
+  - name: Public relations and crisis communication
+    keywords: [public relations, 'pr\b', press release, house journal, propaganda, publicity, crisis, campaign, psa, launch, government department, efficacy]
+    points:
+      - "PR tools: press release, press conference, house journal, exhibitions, events, social media, publications, sponsorships, PSA."
+      - "Press release: headline, dateline, lead with 5Ws, body (inverted pyramid), quote, boilerplate, contact details, ### end mark."
+      - "Propaganda (one-sided, emotional, may distort) vs publicity (gaining attention through media, factual)."
+      - "Grunig's four PR models: press agentry, public information, two-way asymmetric, two-way symmetric (ideal)."
+      - "Crisis communication: respond quickly, one spokesperson, facts first, empathy, regular updates, correct misinformation, post-crisis review."
+      - "Measuring online PR: reach, impressions, engagement rate, sentiment, share of voice, website traffic, conversions."
+    mnemonic: "Crisis 'QOFERC' = Quick, One voice, Facts, Empathy, Regular updates, Correct rumours."
+    mindmap:
+      Tools: [press release, house journal, events]
+      Models: [Grunig's four models]
+      Crisis: [plan, spokesperson, updates]
+      Evaluation: [metrics, sentiment, reach]
+  - name: Advertising and marketing
+    keywords: [advertis, advertorial, marketing mix, market, segment, spot ad, online ad]
+    points:
+      - "Marketing mix 4 Ps: Product, Price, Place, Promotion (services add People, Process, Physical evidence)."
+      - "Advertorial: paid advertisement written in editorial style; must be labelled 'advertisement' (ASCI)."
+      - "Parts of an ad: headline, sub-headline, body copy, illustration, slogan, logo, call to action."
+      - "STP: Segmentation, Targeting, Positioning."
+    mnemonic: "4 Ps = Product, Price, Place, Promotion."
+    mindmap:
+      Mix: [product, price, place, promotion]
+      Ad copy: [headline, body, visual, call to action]
+      Trends: [programmatic, influencer, native ads]
+  - name: Broadcast, cinema and new media
+    keywords: [radio, tv, television, cinema, film, documentary, depth of field, oss, otp, content analysis, podcast, magazine, web design, virtual reality, applet, digital convergence, social media, online]
+    points:
+      - "Radio as a 'blind medium': listener uses imagination ('theatre of the mind'); write for the ear – short sentences, repetition, sound effects."
+      - "Depth of field: range of acceptable sharpness; increase by smaller aperture (higher f-number), wider lens, greater distance."
+      - "OSS/OTP: Over-the-Shoulder Shot / Over-the-Top shot used in TV interviews and dialogue scenes."
+      - "Digital convergence: one device/network carries text, audio, video (McLuhan's global village)."
+      - "Virtual reality: computer-generated immersive environment; uses – training, education, journalism (immersive stories), tourism."
+    mindmap:
+      Audio: [radio, podcast]
+      Visual: [TV, documentary, cinema, camera]
+      Digital: [web design, convergence, VR, social media]
+  - name: General awareness for information officers
+    keywords: [liberali, green revolution, skill development, economy, kerala, president, wildlife, power]
+    points:
+      - "LPG reforms 1991; Green Revolution (HYV, irrigation, fertiliser); Skill India, Kerala's ASAP and KASE for youth skills."
+      - "Write explainers/press notes on government schemes: what, who benefits, how to apply, contact."
+    mindmap:
+      Economy: [LPG, Green Revolution]
+      Government: [schemes, skill programmes]

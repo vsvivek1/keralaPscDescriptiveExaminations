@@ -1,0 +1,23 @@
+course: Translator (Tamil)
+exam_pattern: >-
+  Assistant Tamil Translator (Law Department): translation between Tamil,
+  English and Malayalam, often legal/administrative passages.
+topics:
+  - name: Tamil to English and English to Tamil
+    keywords: [english, tamil]
+    points:
+      - "Legal register: keep terms like 'petitioner', 'respondent', 'Government Order' consistent; use standard Tamil legal glossary (சட்டச் சொல்லகராதி)."
+      - "Break long sentences; Tamil is SOV – verb at end; English needs explicit subjects and articles."
+      - "Do not omit qualifying words (shall, may, provided that) – they change legal meaning."
+    mnemonic: "Legal translation 'NOAM' = No Omission, Accurate terms, Meaning first."
+    mindmap:
+      Legal terms: [glossary, consistency]
+      Grammar: [word order, tense, modals]
+  - name: Tamil to Malayalam and Malayalam to Tamil
+    keywords: [malayalam]
+    points:
+      - "Watch false friends between Tamil and Malayalam (same word, different meaning)."
+      - "Malayalam uses many Sanskrit loans; Tamil prefers pure Tamil words in formal prose."
+    mindmap:
+      Similarities: [Dravidian grammar, shared roots]
+      Differences: [vocabulary, Sanskrit loans, script]

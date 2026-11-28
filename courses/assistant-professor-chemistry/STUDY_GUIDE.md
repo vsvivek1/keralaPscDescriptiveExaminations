@@ -1,7 +1,7 @@
 # Assistant Professor - Chemistry: study guide
 
 - **Past papers analysed:** 1 (2021)
-- **Past questions extracted:** 23
+- **Past questions extracted:** 21
 - **Syllabus:** not published separately; topics are taken from past papers
 
 ## How to use this guide
@@ -17,7 +17,7 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 
 | Rank | Topic | Questions | Marks |
 |---|---|---|---|
-| 1 | All questions (topics not yet mapped) | 23 | 93 |
+| 1 | All questions (topics not yet mapped) | 21 | 85 |
 
 ## 1. All questions (topics not yet mapped)
 
@@ -34,7 +34,6 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - [2021] Express the BET adsor adsorption isotherms based on the BET equation. ution on from Boltzmann distrib  e down the general equation for molecular partition functi (4 marks)
 - [2021] Deriv hysical significance. and comment on the p an olefin on the electivity in the thermal reaction of a ketene with (4 marks)
 - [2021] Explain the regios basis of FMO treatment. on the hydroboration of 1-octyne followed by d KOH. Write the of the product formed vene with Pd(O) catalyst an  dict the stereochemistry h Z-vinyl bromide in tol (4 marks)
-- [2021] Pre g wit hydrolysis and couplin mechanism for the reaction. e of f condensatio se, NaOH. justify your answer.  P.T.O. n between acetaldehyde and benzophenone in presenc (4 marks)
 - [2021] Predict the product 0 a small amount of aba (4 marks)
 - [2021] The electronic spectrum of (Cu(H,O),]** is given below. 10000 15000 vem Explain the reason for this unsymmetric band formation. 5000
 - [2021] A"[B,"]O4 spinels are compounds in which tetrahedral sites are occupied by divalent cations and octahedral sites are occupied by trivalent cation. Account for the formation of inverse spinels when one of the cation is a transition metal (5 marks)
@@ -44,7 +43,6 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - [2021] Derive Gibbs-Duhem equation. (5 marks)
 - [2021] Describe primary and secondary kinetic isotopic effect. How can it be used for mechanistic studies ?
 - [2021] Set up Hickel Secular Equation and HMO diagram for 1, 3-butadiene. Calculate the delocalization energy (5 marks)
-- [2021] Explain the use of calixarenes as molecular receptors
 - [2021] Construct the character table for PH, molecule symmetry (5 marks)
 
 ## 30-day spaced-repetition schedule

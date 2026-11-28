@@ -1,7 +1,7 @@
 # DIET Lecturer - Physics: study guide
 
 - **Past papers analysed:** 1 (2023)
-- **Past questions extracted:** 19
+- **Past questions extracted:** 18
 - **Syllabus:** not published separately; topics are taken from past papers
 
 ## How to use this guide
@@ -17,7 +17,7 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 
 | Rank | Topic | Questions | Marks |
 |---|---|---|---|
-| 1 | All questions (topics not yet mapped) | 19 | 92 |
+| 1 | All questions (topics not yet mapped) | 18 | 88 |
 
 ## 1. All questions (topics not yet mapped)
 
@@ -36,7 +36,6 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - [2023] Fora quantum system of two identical particles, each of which can be in one of (3 marks)
 - [2023] Among the following interactions, which ones are allowed ? Which ones are forbidden ? Explain why ? a) a +p3K +5" (3 marks)
 - [2023] and >, are normalised eigen functions corresponding to the same eigen value, If Jo." dt=d, where d is real, find normalised linear combinations (4 marks)
-- [2023] Adeuteron gas is heated at temperature T. For which temperature nuclear process occur ? Which is the interaction involved 7  PTO. =, ments of inertia. |=, |, about its body fixed principal axes ring which allows frictionless (4 marks)
 - [2023] Arigid wheel has principal mo at its centre of mass to a bea stant w#0 and exert no x, y and 5 The wheel is attached axis. The wheel can rotate at con on about one space-fixed rotati torque on its bearing. what conditions must the components of ch satisfy ? Find o,, @, @, and hence || (6 marks)
 - [2023] State Residue theorem. Hence evaluate the integral are where 5 the circle (6 marks)
 - [2023] The saturation magnetic induction of Nickel is 0.65 whom. If the density of nickel is g906 kg/m? and its atomic weight is 53.7, calculate the magnetic moment of nickel atom in Bohr magneton (6 marks)

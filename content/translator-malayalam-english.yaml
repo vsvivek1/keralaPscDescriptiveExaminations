@@ -1,0 +1,28 @@
+course: Translator (Malayalam / English)
+exam_pattern: >-
+  Long passages to translate from English to Malayalam and Malayalam to
+  English (official, literary and technical prose). Marks go for accuracy,
+  completeness, natural idiom and correct terminology.
+topics:
+  - name: English to Malayalam translation
+    keywords: [knowledge economy, english, technolog, the]
+    points:
+      - "Read the full passage; identify the theme and register (official, academic, literary)."
+      - "Break long English sentences (with relative clauses) into natural Malayalam SOV sentences; move verbs to the end."
+      - "Use standard administrative Malayalam (Bharanabhasha glossary of the Official Language Department) for terms like 'knowledge economy' (വിജ്ഞാന സമ്പദ്‌വ്യവസ്ഥ)."
+      - "Keep numbers, names, dates exact; avoid omissions; keep paragraphs."
+    mnemonic: "Translation 'READ-MAP-WRITE-CHECK'."
+    mindmap:
+      Understand: [theme, register, difficult terms]
+      Transfer: [sentence splitting, word order, idiom]
+      Polish: [terminology, completeness, flow]
+  - name: Malayalam to English translation
+    keywords: [ത, ാ, ി]
+    points:
+      - "Identify subject–verb in long Malayalam sentences; English needs SVO and clear subjects."
+      - "Render idioms by equivalent meaning, not literally; keep cultural words with a brief gloss (e.g. 'thiruvathira')."
+      - "Choose tense carefully – Malayalam narrative past ('-ആണ്‌' constructions) often becomes simple past."
+    mindmap:
+      Grammar: [subject, tense, articles]
+      Meaning: [idioms, cultural terms]
+      Style: [plain English, official tone]

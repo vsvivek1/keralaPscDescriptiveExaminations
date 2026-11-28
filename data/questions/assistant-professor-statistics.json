@@ -198,17 +198,6 @@
   "exam_date": ""
  },
  {
-  "n": 19,
-  "marks": 4,
-  "text": "P.T.O. Jf Define X’, t and F distributions. 7 20. Describe spectral decomposition of a symmetric matrix. . / 21. State Cayley — Hamilton theorem. Also using Cayley - Hamilton theorem, compute A“ in terms of P powers of A.",
-  "ml": "ര",
-  "id": "2021-168-q19",
-  "paper": "2021-168-assistant-professor-statistics",
-  "year": "2021",
-  "exam": "Assistant Professor Statistics",
-  "exam_date": ""
- },
- {
   "n": 20,
   "marks": 5,
   "text": "Let x be the mean of a random sample of size n from a population with mean | and variance",

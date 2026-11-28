@@ -1,7 +1,7 @@
 # KAS Main Examination: study guide
 
 - **Past papers analysed:** 11 (2020, 2025)
-- **Past questions extracted:** 199
+- **Past questions extracted:** 198
 - **Syllabus:** https://www.keralapsc.gov.in/sites/default/files/2020-08/syllabus-KAS-MAIN.pdf
 
 ## Exam pattern
@@ -32,7 +32,7 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 | 9 | Governance, rights bodies and administrative law | 10 | 40 |
 | 10 | World history | 8 | 40 |
 | 11 | Kerala art, culture and literature | 7 | 31 |
-| 12 | Kerala economy and development | 8 | 30 |
+| 12 | Kerala economy and development | 7 | 27 |
 | 13 | International relations | 2 | 9 |
 | 14 | Other / unmapped | 2 | 8 |
 
@@ -735,7 +735,6 @@ mindmap
 - [2020] Of the total 941 Panchayats, 861 have achieved ISO 9001 : 2015 certification. What does this certification mean ? Which are the important initiatives that helped to achieve this ? (3 marks)
 - [2020] a) demographic deposit b) demographic dividend c) demographic debt J 23. Mention the characteristics of extratropical hurricane (5 marks)
 - [2020] To, what extend life housing scheme different from one lakh housing scheme of 19705 ? (3 marks)
-- [2020] Write a critical note on the lessons learned from Exxon-Valdez disaster,  P.T.O. $ 053/20 (3 marks)
 
 ## 13. International relations
 

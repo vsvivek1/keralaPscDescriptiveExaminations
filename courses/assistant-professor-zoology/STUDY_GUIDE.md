@@ -1,7 +1,7 @@
 # Assistant Professor - Zoology: study guide
 
 - **Past papers analysed:** 1 (2020)
-- **Past questions extracted:** 19
+- **Past questions extracted:** 18
 - **Syllabus:** not published separately; topics are taken from past papers
 
 ## How to use this guide
@@ -17,7 +17,7 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 
 | Rank | Topic | Questions | Marks |
 |---|---|---|---|
-| 1 | All questions (topics not yet mapped) | 19 | 92 |
+| 1 | All questions (topics not yet mapped) | 18 | 87 |
 
 ## 1. All questions (topics not yet mapped)
 
@@ -36,7 +36,6 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - [2020] Explain Hardy-Weinberg equilibrium (5 marks)
 - [2020] Write notes on Liebig’s law of minimum and Shelford’s law of tolerance.  | 13. Briefly explain Wobble hypothesis (5 marks)
 - [2020] Write short notes on capacitation and acrosomal reaction (5 marks)
-- [2020] Classify Phylum — Echinodermata upto classes. Write the name of the larva of each class (5 marks)
 - [2020] Briefly explain Radio Immuno Assay (5 marks)
 - [2020] Explain the structure and chemical composition of ribosomes (8 marks)
 - [2020] Describe in detail southern blotting technique (8 marks)

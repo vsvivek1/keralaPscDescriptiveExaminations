@@ -1,7 +1,7 @@
 # Assistant Professor - Psychology: study guide
 
 - **Past papers analysed:** 1 (2020)
-- **Past questions extracted:** 20
+- **Past questions extracted:** 19
 - **Syllabus:** not published separately; topics are taken from past papers
 
 ## How to use this guide
@@ -17,7 +17,7 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 
 | Rank | Topic | Questions | Marks |
 |---|---|---|---|
-| 1 | All questions (topics not yet mapped) | 20 | 100 |
+| 1 | All questions (topics not yet mapped) | 19 | 95 |
 
 ## 1. All questions (topics not yet mapped)
 
@@ -38,7 +38,6 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - [2020] Evaluate the personal construct theory (5 marks)
 - [2020] Explain validity, its types and its relationship with reliability (5 marks)
 - [2020] Portray the Hierarchy of Needs as a personality theory (5 marks)
-- [2020] What are the symptoms of Obsessive Compulsive Disorder and list out the related disorders ? (5 marks)
 - [2020] Discuss the major psychotherapeutic techniques and its assumed efficacy in improving mental health (8 marks)
 - [2020] Compare and contrast neurotic spectrum disorders with psychotic spectrum disorders (8 marks)
 - [2020] Explain Non-Experimental Designs, its importance and applications in psychological research (8 marks)

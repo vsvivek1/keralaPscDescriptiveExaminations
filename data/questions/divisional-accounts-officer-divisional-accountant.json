@@ -3048,17 +3048,6 @@
   "exam_date": ""
  },
  {
-  "n": 29,
-  "marks": 5,
-  "text": "The price of a laptop is 40,000. The seller earns a 25% of profit after giving a 15% discount. What is the cost of this laptop ?",
-  "ml": "",
-  "id": "2023-132-q29",
-  "paper": "2023-132-divisional-accountant-paper-iii",
-  "year": "2023",
-  "exam": "Divisional Accountant Paper III",
-  "exam_date": ""
- },
- {
   "n": 30,
   "marks": 5,
   "text": "Mr. X and ¥ started walking through a forest with the help of a map, in which the legend indicates that 1.4 centimeters represent 2.6 kilometers and their route measures 11.3 centimeters on the map. How long is their route ? But after reaching the destination, they came to know that they have travelled 33 kilometers, in that case what will be the measure of their new route in the map ? Round the answer to one decimal place,",
@@ -3932,17 +3921,6 @@
   "exam_date": "05.01.2024"
  },
  {
-  "n": 3,
-  "marks": 2,
-  "text": "What is meant by Cryptocurrency? Give two example",
-  "ml": "",
-  "id": "2024-072-q3",
-  "paper": "2024-072-divisional-accounts-officer-paper-i",
-  "year": "2024",
-  "exam": "Divisional Accounts Officer - Paper I",
-  "exam_date": "05.01.2024"
- },
- {
   "n": 4,
   "marks": 2,
   "text": "Who were the Celts?",
@@ -4376,111 +4354,6 @@
   "exam_date": "05.01.2024"
  },
  {
-  "n": 1,
-  "marks": null,
-  "text": "Question cum Answer Booklets are processed by electronic means. The following instructions are to be strictly followed to avoid invalidation of answer scripts. (S\\Lh|vOU D¾qvOU Aa°OÐ CT mO¨V RsãOW¥ CsWVSNaLe]WV yLSËf]W v]h|pORa yzLpS¾LaOWPRa oPs|j]¡¹pU ja¾OÐf]jL¤ Cv AyLiOvLWLf]q]¨OvL¢ fLRuÕrpOÐ j]¡SÇw°¥ kP¡¹oLpOU kLs]¨OW.)",
-  "ml": "",
-  "id": "2025-034-q1",
-  "paper": "2025-034-divisional-accounts-officer-kerala-water-authority",
-  "year": "2025",
-  "exam": "Divisional Accounts Officer - Kerala Water Authority (Paper III)",
-  "exam_date": "02.09.2025",
-  "also": [
-   "2025-035-divisional-accounts-officer-kerala-water-authority",
-   "2025-036-divisional-accounts-officer-kerala-water-authority"
-  ]
- },
- {
-  "n": 2,
-  "marks": null,
-  "text": "The first page of this question cum Answer Booklet is an OMR data Sheet (Part I). All entries in the OMR sheet are to be made with blue or black ball point pen only. (CT kOñW¾]R£ KÐLoR¾ Sk^V KqO K.IU.B¡. cLãL x}ãLeV (kL¡ŸV I). CfV j}sSpL, WrOSÕL j]r¾]Rs SmL¥ SkLp]£V Skj DkSpLY]\\ÿV oLNfSo kPq]Õ]¨LvP.)",
-  "ml": "",
-  "id": "2025-034-q2",
-  "paper": "2025-034-divisional-accounts-officer-kerala-water-authority",
-  "year": "2025",
-  "exam": "Divisional Accounts Officer - Kerala Water Authority (Paper III)",
-  "exam_date": "02.09.2025",
-  "also": [
-   "2025-035-divisional-accounts-officer-kerala-water-authority",
-   "2025-036-divisional-accounts-officer-kerala-water-authority"
-  ]
- },
- {
-  "n": 3,
-  "marks": null,
-  "text": "Make sure that register number is bubbled correctly and completely; no correction is permitted. (q^]ð¡ jÒ¡ SqXRÕaO¾OÐf]jOç WOo]tW¥ WQf|oLpOU kP¡¹oLpOU WrOÕ]\\ÿ]ŸO RºÐV DrÕO vqO¾OW. f]qO¾sOW¥ AjOvhj}posæ.)",
-  "ml": "",
-  "id": "2025-034-q3",
-  "paper": "2025-034-divisional-accounts-officer-kerala-water-authority",
-  "year": "2025",
-  "exam": "Divisional Accounts Officer - Kerala Water Authority (Paper III)",
-  "exam_date": "02.09.2025",
-  "also": [
-   "2025-035-divisional-accounts-officer-kerala-water-authority",
-   "2025-036-divisional-accounts-officer-kerala-water-authority"
-  ]
- },
- {
-  "n": 4,
-  "marks": null,
-  "text": "Do not tamper the bar code printed on the OMR sheet and subsequent pages. Tampering of bar code will result in the invalidation of this booklet. (CT kOñW¾]¤ Iv]RapOU Nk]£V R\\pÅ]q]¨OÐ mL¡ SWLc]¤ KqO WLqevwLsOU f]qO¾sOWStL, oL¡¨OWStL kLa]sæ. Cf]jO v]qOÈoLp] R\\áOÐ kƒU CT kOñWU AyLiOvLWOÐfLeV.)",
-  "ml": "",
-  "id": "2025-034-q4",
-  "paper": "2025-034-divisional-accounts-officer-kerala-water-authority",
-  "year": "2025",
-  "exam": "Divisional Accounts Officer - Kerala Water Authority (Paper III)",
-  "exam_date": "02.09.2025",
-  "also": [
-   "2025-035-divisional-accounts-officer-kerala-water-authority",
-   "2025-036-divisional-accounts-officer-kerala-water-authority"
-  ]
- },
- {
-  "n": 5,
-  "marks": null,
-  "text": "Answers should be written with blue or black ball point pen only. (D¾q°¥ j}sSpL, WrOSÕL j]r¾]Rs SmL¥ SkLp]£V Skj DkSpLY]\\ÿV oLNfSo IuOfLvP.)",
-  "ml": "",
-  "id": "2025-034-q5",
-  "paper": "2025-034-divisional-accounts-officer-kerala-water-authority",
-  "year": "2025",
-  "exam": "Divisional Accounts Officer - Kerala Water Authority (Paper III)",
-  "exam_date": "02.09.2025",
-  "also": [
-   "2025-035-divisional-accounts-officer-kerala-water-authority",
-   "2025-036-divisional-accounts-officer-kerala-water-authority"
-  ]
- },
- {
-  "n": 6,
-  "marks": null,
-  "text": "Do not write anything outside the margin of space provided for writing the answer and write only one line of answer between two lines. (kOñW¾]¤ D¾qU IuOfOvL¢ j¤W]p]q]¨OÐ òs¾]jO Rvt]p]¤ pLRfLÐOU fRÐ IuOfOvL¢ kLa]sæ. qºO vqW¥¨]ap]¤ KqO vq] D¾qU oLNfSo IuOfOvL¢ kLaOçP.)",
-  "ml": "",
-  "id": "2025-034-q6",
-  "paper": "2025-034-divisional-accounts-officer-kerala-water-authority",
-  "year": "2025",
-  "exam": "Divisional Accounts Officer - Kerala Water Authority (Paper III)",
-  "exam_date": "02.09.2025",
-  "also": [
-   "2025-035-divisional-accounts-officer-kerala-water-authority",
-   "2025-036-divisional-accounts-officer-kerala-water-authority"
-  ]
- },
- {
-  "n": 7,
-  "marks": 2,
-  "text": "Rough work should be done only in the specific page provided with. (rlV v¡¨OW¥ Cf]jLp] j¤W]p]q]¨OÐ Sk^]¤ oLNfSo R\\áOvL¢ kLaOçP.) 1. What are the main features of the city of Gaborone?  2. Specify the peculiarities of Tagalog.  3. Write a short note on Renminbi.  4. What were the contributions of Lee Kuan Yew?  5. Write a short note on White Neil.  6. What is the significance of Nahapana in Indian History?  7. Write a note on Malik Shahu",
-  "ml": "",
-  "id": "2025-036-q7",
-  "paper": "2025-036-divisional-accounts-officer-kerala-water-authority",
-  "year": "2025",
-  "exam": "Divisional Accounts Officer - Kerala Water Authority (Paper I)",
-  "exam_date": "01.09.2025",
-  "also": [
-   "2025-034-divisional-accounts-officer-kerala-water-authority",
-   "2025-035-divisional-accounts-officer-kerala-water-authority"
-  ]
- },
- {
   "n": 8,
   "marks": 3,
   "text": "If = = = , then find the values of x , y and z.  18 6 y 30",
@@ -4849,17 +4722,6 @@
   "text": "In triangle ABC, PQ is parallel to BC and the area of the quadrilateral PBCQ is 42 m2. If AP : PB = 2:3, then find the area of triangle APQ",
   "ml": "",
   "id": "2025-034-q41",
-  "paper": "2025-034-divisional-accounts-officer-kerala-water-authority",
-  "year": "2025",
-  "exam": "Divisional Accounts Officer - Kerala Water Authority (Paper III)",
-  "exam_date": "02.09.2025"
- },
- {
-  "n": 42,
-  "marks": 5,
-  "text": "A vessel is in the form of an inverted cone. Its height is 8 cm and the radius of its top, which is open, is 5 cm. It is filled with water upto the brim. When lead shots, each of which is a sphere of radius 0.5 cm are dropped into the vessel, one fourth of the water flows out. Find the number of lead shots dropped in the vessel",
-  "ml": "",
-  "id": "2025-034-q42",
   "paper": "2025-034-divisional-accounts-officer-kerala-water-authority",
   "year": "2025",
   "exam": "Divisional Accounts Officer - Kerala Water Authority (Paper III)",
@@ -5625,17 +5487,6 @@
   "exam_date": "01.09.2025"
  },
  {
-  "n": 48,
-  "marks": 5,
-  "text": "Change into Passive Voice :  Manu will buy a new laptop today. He will sell his old computer tomorrow. His friend Raju will buy it",
-  "ml": "",
-  "id": "2025-036-q48",
-  "paper": "2025-036-divisional-accounts-officer-kerala-water-authority",
-  "year": "2025",
-  "exam": "Divisional Accounts Officer - Kerala Water Authority (Paper I)",
-  "exam_date": "01.09.2025"
- },
- {
   "n": 49,
   "marks": 5,
   "text": "Arrange the jumbled sentences in order :  is / Mysore / city / beautiful / a one of / it is / cities in India / the famous",
@@ -6345,17 +6196,6 @@
   "text": "Complete the sentence with the plural form of the noun given in brackets. This airline has a large number of __________. (woman pilot)",
   "ml": "",
   "id": "2026-004-q26",
-  "paper": "2026-004-divisional-accountants-officer-main-examination-pa",
-  "year": "2026",
-  "exam": "DIVISIONAL ACCOUNTANTS OFFICER (Main Examination) - Paper - I (KSEB Ltd.)",
-  "exam_date": "23.03.2026"
- },
- {
-  "n": 27,
-  "marks": 1,
-  "text": "Correct the sentence if necessary. This booklet contains all the relevant informations",
-  "ml": "",
-  "id": "2026-004-q27",
   "paper": "2026-004-divisional-accountants-officer-main-examination-pa",
   "year": "2026",
   "exam": "DIVISIONAL ACCOUNTANTS OFFICER (Main Examination) - Paper - I (KSEB Ltd.)",

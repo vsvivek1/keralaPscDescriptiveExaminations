@@ -1,0 +1,59 @@
+course: Agronomist
+exam_pattern: >-
+  Single descriptive paper (about 19 questions, 5-10 marks) on agronomy:
+  nutrient and weed management, cropping and farming systems, water and soil
+  management, climate-smart agriculture and environmental laws.
+topics:
+  - name: Nutrient management and nano fertilisers
+    keywords: [nano, fertili, nutrient, inm, recommendation]
+    points:
+      - "INM: combined use of chemical fertilisers, organic manures, green manure, biofertilisers and crop residues to sustain yields and soil health."
+      - "Nano urea (IFFCO, 2021; 4% N, 500 ml ≈ 45 kg bag) and nano DAP (2023): foliar spray, higher use efficiency (>80%), lower cost and transport; drawbacks – limited field evidence, cannot replace basal dose, cost-benefit debated."
+      - "Fertiliser recommendation methods: blanket, soil-test based (STCR targeted yield equations), Soil Health Card, leaf colour chart, site-specific nutrient management (Nutrient Expert)."
+    mnemonic: "INM sources 'CO-GBR' = Chemical, Organic, Green manure, Biofertiliser, Residues."
+    mindmap:
+      Sources: [chemical, organic, bio, nano]
+      Methods: [STCR, soil health card, SSNM]
+  - name: Cropping systems and integrated farming
+    keywords: [multi-tier, multitier, intercrop, farming system, integrated farming, pokkali, crop]
+    points:
+      - "Multi-tier cropping (homesteads, coconut gardens): crops of different heights, rooting depths and light needs (coconut + pepper + banana + ginger)."
+      - "Intercropping interactions: competition (light, water, nutrients), complementarity, facilitation (legume N), allelopathy; measured by LER."
+      - "Integrated farming system: crops + livestock + fish + poultry + biogas; recycling of wastes, risk spreading, year-round income."
+      - "Pokkali: saline-tolerant organic rice of Ernakulam/Alappuzha coast, alternated with prawn farming; GI tag 2008; climate-resilient."
+    mindmap:
+      Systems: [intercropping, multi-tier, IFS]
+      Kerala: [Pokkali, homesteads, Kole lands]
+  - name: Weed and pest management
+    keywords: [weed, biological, ipm, pest]
+    points:
+      - "Biological weed control: Zygogramma bicolorata (Parthenium), Neochetina weevils (water hyacinth), Cyrtobagous salviniae (Salvinia), Cactoblastis (Opuntia)."
+    mindmap:
+      Methods: [cultural, mechanical, chemical, biological]
+  - name: Water, soil and irrigation management
+    keywords: [irrigation, water, soil, alkalin, acidity, salt, conservation]
+    points:
+      - "Irrigation scheduling approaches: soil moisture depletion (tensiometer), climatological (IW/CPE ratio), plant indices (critical stages, leaf water potential), sensor-based."
+      - "Problem soils: acidic (lime), saline (leaching, drainage), sodic/alkaline (gypsum), Kerala's acid sulphate Kuttanad soils."
+      - "Water constraints: micro-irrigation (PMKSY 'more crop per drop'), rainwater harvesting, watershed management."
+    mindmap:
+      Water: [scheduling, micro-irrigation, harvesting]
+      Soil: [acidity, salinity, sodicity, conservation]
+  - name: Climate, carbon farming and agro-meteorology
+    keywords: [climate, global warming, carbon, weather]
+    points:
+      - "Carbon farming: practices that capture carbon in soil and biomass – agroforestry, cover crops, minimum tillage, biochar, organic manures; Kerala's carbon-neutral farm initiative (Aluva State Seed Farm, 2022)."
+      - "Weather–agriculture link: weather-based agro-advisories (GKMS), crop insurance (PMFBY), climate-resilient varieties."
+    mindmap:
+      Climate risk: [heat, drought, floods]
+      Responses: [carbon farming, advisories, insurance]
+  - name: Biodiversity, forest and environmental laws
+    keywords: [biodiversity, conservation, forest conservation, national biodiversity, solid waste, in-situ, ex-situ]
+    points:
+      - "In-situ (national parks, biosphere reserves, sacred groves) vs ex-situ (gene banks, botanical gardens, seed banks)."
+      - "National Biodiversity Authority (Chennai, 2003): chair + 5 ex-officio + 5 non-official members; regulates access and benefit sharing; SBBs and BMCs at state and local levels."
+      - "Forest (Conservation) Act 1980: prior central approval for de-reservation and non-forest use of forest land; compensatory afforestation."
+      - "Solid waste: segregation at source, composting, biogas, recycling, Solid Waste Management Rules 2016."
+    mindmap:
+      Conservation: [in-situ, ex-situ]
+      Laws: [BD Act 2002, FCA 1980, SWM Rules 2016]

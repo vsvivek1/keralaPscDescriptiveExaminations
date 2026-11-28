@@ -1,7 +1,7 @@
 # Range Forest Officer (Mains): study guide
 
 - **Past papers analysed:** 53 (2021, 2025, 2026)
-- **Past questions extracted:** 1691
+- **Past questions extracted:** 1667
 - **Syllabus:** https://www.keralapsc.gov.in/sites/default/files/2025-02/rfo_i_ii.pdf
 
 ## Exam pattern
@@ -25,12 +25,12 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 | 2 | GK: Geography, science and environment | 13 | 56 |
 | 3 | GK: Indian polity | 11 | 47 |
 | 4 | GK: Kerala renaissance and history | 9 | 33 |
-| 5 | GK: Indian and world history | 7 | 30 |
+| 5 | GK: Indian and world history | 6 | 26 |
 | 6 | GK: Arts, literature and sports | 6 | 23 |
 | 7 | Paper I: General Knowledge: other questions | 3 | 14 |
 | 8 | English: grammar, vocabulary and writing | 37 | 142 |
 | 9 | Forestry: silviculture and systems | 28 | 149 |
-| 10 | Forestry: nursery, seed and tree improvement | 15 | 84 |
+| 10 | Forestry: nursery, seed and tree improvement | 14 | 79 |
 | 11 | Forestry: mensuration and management | 13 | 79 |
 | 12 | Forestry: wood science, products and NTFP | 14 | 74 |
 | 13 | Forestry: wildlife, policy and law | 13 | 72 |
@@ -39,33 +39,33 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 | 16 | Forestry: other questions | 3 | 15 |
 | 17 | EnvSci: law, EIA and disaster management | 23 | 130 |
 | 18 | EnvSci: pollution and toxicology | 21 | 117 |
-| 19 | EnvSci: earth, climate and energy | 18 | 100 |
+| 19 | EnvSci: earth, climate and energy | 17 | 95 |
 | 20 | EnvSci: ecology and biodiversity | 19 | 87 |
 | 21 | Environmental Science: other questions | 24 | 124 |
 | 22 | Botany: physiology, genetics and biotechnology | 15 | 92 |
 | 23 | Botany: plant diversity and taxonomy | 9 | 41 |
 | 24 | Botany: ecology and economic botany | 7 | 35 |
-| 25 | Botany: other questions | 68 | 371 |
+| 25 | Botany: other questions | 66 | 361 |
 | 26 | Zoology: cell, genetics and molecular biology | 21 | 123 |
 | 27 | Zoology: animal diversity, physiology and evolution | 16 | 83 |
 | 28 | Zoology: ecology and conservation | 10 | 72 |
-| 29 | Zoology: other questions | 57 | 284 |
-| 30 | Agriculture: agronomy, soils and water | 30 | 156 |
+| 29 | Zoology: other questions | 56 | 279 |
+| 30 | Agriculture: agronomy, soils and water | 29 | 146 |
 | 31 | Agriculture: plant protection, breeding and extension | 13 | 76 |
 | 32 | Agriculture: other questions | 62 | 333 |
-| 33 | Horticulture: fruits, vegetables and propagation | 49 | 290 |
-| 34 | Horticulture: other questions | 47 | 229 |
-| 35 | Chemistry: physical, inorganic and organic | 101 | 523 |
+| 33 | Horticulture: fruits, vegetables and propagation | 48 | 285 |
+| 34 | Horticulture: other questions | 46 | 224 |
+| 35 | Chemistry: physical, inorganic and organic | 100 | 518 |
 | 36 | Physics: mechanics to modern physics | 100 | 542 |
-| 37 | Mathematics: calculus, algebra and analysis | 101 | 555 |
-| 38 | Statistics: descriptive to inference | 69 | 355 |
+| 37 | Mathematics: calculus, algebra and analysis | 100 | 550 |
+| 38 | Statistics: descriptive to inference | 68 | 348 |
 | 39 | Geology: earth materials and processes | 96 | 525 |
 | 40 | Civil Engineering: core areas | 105 | 565 |
 | 41 | Mechanical Engineering: core areas | 70 | 349 |
 | 42 | Chemical Engineering: core areas | 40 | 182 |
 | 43 | EEE: machines, power systems and electronics | 70 | 371 |
-| 44 | Electronics: devices, circuits and communication | 60 | 325 |
-| 45 | Computer Science: core areas | 168 | 923 |
+| 44 | Electronics: devices, circuits and communication | 59 | 318 |
+| 45 | Computer Science: core areas | 157 | 862 |
 
 # Subject: Paper I: General Knowledge
 
@@ -300,7 +300,6 @@ mindmap
 - [2026] Analyze the impact of the 1857 Revolt on British Colonial Rule in India? (4 marks)
 - [2026] What was the interplay between different factors contributed to the rise of extremism in India? (4 marks)
 - [2026] Evaluate the Effectiveness of the treaty of Versailles in achieving its Goals (4 marks)
-- [2025] Rough work should be done only in the specific page provided with. (rlV v¡¨OW¥ Cf]jLp] j¤W]p]q]¨OÐ Sk^]¤ oLNfSo R\áOvL¢ kLaOçP.) 1. How far did the international incidents help the development of extremism in the Indian National Congress (1905-1919)?  2. Why did the Derozian Movement fail in Bengal?  3. Write a note on the ‘Peel Commission’ for Palestine.  4. Why did the ‘Hunger March’ of 1936 become known as the Long March for Indian Freedom Movement?  5. The Palakkad Gap in Kerala plays a crucial role in geography, climate, and human activities. Analyze its significance by considering aspects such as geological formation, climate influence, biodiversity, transportation and historical trade routes. Support your answer with scientific reasoning.  6. The monsoon climate of India is a defining factor in its agriculture, economy, and biodiversity. Analyze the geographical and meteorological aspects of the Indian monsoon by considering factors such as origin, seasonal variation, wind patterns and regional impact. Support your answer with scientific reasoning.  7. Climate and geomorphology are interconnected in shaping Earth’s surface features. Analyze how climate influences geomorphic processes by considering factors such as weathering, erosion, landform development and regional variations. Support your answer with scientific reasoning (4 marks)
 - [2021] What was Industrial Revolution and explain why it began in England ? (5 marks)
 - [2021] Explain the concept of decolonization in Asia and Africa from 1945 onwards. (S Marks)
 - [2021] Discuss scientific socialism (5 marks)
@@ -551,7 +550,6 @@ mindmap
 - [2026] What is a mating design in tree breeding? Describe one example of incomplete and complete pedigree design (5 marks)
 - [2025] What do you understand by seed orchard? Write briefly the significance and types of seed orchards with critical difference (5 marks)
 - [2025] What is micropropagation? Write the various stages and applications of micropropagation in forestry (5 marks)
-- [2025] Briefly mention five prominent forest nursery diseases with particular reference to symptoms and management of ‘damping off’ in humid tropics (5 marks)
 - [2025] Define Seed Orchard and Explain the types of Seed Orchard with Seed Orchard Designs, Location, Establishment and Management of Seed Orchards (5 marks)
 - [2025] What do you mean by vegetative reproduction? Discuss different vegetative propagation methods with suitable examples in clonal forestry (5 marks)
 - [2021] Discuss the method of stump preparation. What are the advantages of stump planting ?  : 16. Describe the crown classification of a regular forest.  F 17. Discuss various components of Social forestry (5 marks)
@@ -936,7 +934,6 @@ mindmap
 - [2026] Discuss the layers of the atmosphere in terms of temperature and elevation above sea level (5 marks)
 - [2026] Compare geologic time to the time frame of human history.  ~o on weather systems around the Pacific (5 marks)
 - [2026] Discuss atleast four methods used to determine the climate on Earth prior to written temperature records (5 marks)
-- [2026] Describe both a direct and an indirect method of generating electricity from solar energy. What is the difference between donor and acceptor layers in photovoltaic cells? (5 marks)
 - [2026] What are some of the greater implications of the use of biomass for energy? How might such widespread use affect greenhouse warming? How might it affect agricultural production of food? (5 marks)
 - [2026] Soil weathering is a culmination of physical, chemical and biological processes. Explain (5 marks)
 - [2026] Explain the role of the Intergovernmental Panel on Climate Change (IPCC) in global climate governance. Discuss its assessment reports and their impact on international climate policies (5 marks)
@@ -1161,7 +1158,6 @@ mindmap
 - [2026] Explain the types of floral aestivation with illustrations (5 marks)
 - [2026] Describe the stages of disaster management (5 marks)
 - [2026] Explain the morphological and anatomical adaptations of xerophytes (6 marks)
-- [2026] What are micronutrients for plants? What deficiency symptoms could be observed if they are not available in the soil? (5 marks)
 - [2026] Differentiate between Cyclic and non-cyclic photophosphorylation (5 marks)
 - [2026] What is biological clock? Cite examples of biological clocks in plants (5 marks)
 - [2026] What are secondary metabotites? Why plants synthesis secondary metabolites? (5 marks)
@@ -1206,7 +1202,6 @@ mindmap
 - [2021] What are vital stains ? Describe the properties of any 4 vital stains (5 marks)
 - [2021] What is rhizosphere ? Describe its significances (5 marks)
 - [2021] What is endemism ? Describe its types. Cite three plant species endemic to Western Ghats (5 marks)
-- [2021] What is speciation ? What are the mechanisms of speciation.  P.T.O. . Describe different types of stomata (5 marks)
 - [2021] Define the concepts of (a) Valid publication (b) Effective publication. Mentioning the relevant articles of ICN (7 marks)
 - [2021] Describe the stages in the life cycle of Oedogonium.  : (7 marks)
 - [2021] Give a comparative account of the ovule in Cycas and Gnetum.  t: 22. Describe types of fruits (7 marks)
@@ -1401,7 +1396,6 @@ mindmap
 - [2025] Analyse the oxygen-hemoglobin dissociation curve and explain its physiological significance (5 marks)
 - [2025] Explain the structure and function of a nephron (5 marks)
 - [2025] A person is bleeding heavily. Apply your knowledge of physiology to explain the body’s compensatory mechanisms (5 marks)
-- [2025] A patient shows symptoms of hyperthyroidism. Apply physiological knowledge to explain them (5 marks)
 - [2025] How does the classical pathway of complement system differ from the alternate and lectin pathways? (5 marks)
 - [2025] What is the cause of DiGeorge syndrome and explain how it affects immunity? (5 marks)
 - [2025] Explain the procedure of ICSI and give any two situations in which it is used in fertility treatments (5 marks)
@@ -1477,7 +1471,6 @@ mindmap
 - [2021] Explain the factors causing soil acidity (5 marks)
 - [2021] List out the important genera of fungi causing powdery mildew disease of crop plants. Differentiate between powdery mildew and downy mildew (5 marks)
 - [2021] Write short note on fundamental soil forming process and their characteristics (7 marks)
-- [2021] Describe the causal organism, symptoms, mode of spread and integrated management of bacterial leaf blight in rice (10 marks)
 - [2021] Describe the criteria for scheduling irrigation (10 marks)
 
 ## 31. Agriculture: plant protection, breeding and extension
@@ -1650,7 +1643,6 @@ mindmap
 - [2021] Name five major divisions of horticulture. Briefly mention the subject area and crops dealt in | each division (5 marks)
 - [2021] Give the vernacular name, botanical name and family of the following horticultural crops. a) Avocado | 0] Mangosteen | c) Rambutan : | d) Pomegranate j e) Sapota (5 marks)
 - [2021] Briefly discuss the importance of vegetables as a balanced diet and protective food (5 marks)
-- [2021] Despite the earnest efforts of the government, area, production and productivity of vegetables in the state are declining. Discuss reasons and give suggestions for improving the situation.  P.T.O (5 marks)
 - [2021] Differentiate between a true seed an d a horticultural seed. Enumerate the advantages and disadvantages of seed propagation (5 marks)
 - [2021] Give the PoP of pineapple cultivation in Kerala as recommended by KAU, mentioning planting season, suitable varieties, preparation of land, selection and treatment of suckers, planting, manuring and early induction of flowering (7 marks)
 - [2021] Define bearing habit in fruit trees and elucidate its importance in perennial horticultural crops. Enumerate the grouping of fruit trees based on bearing habit (7 marks)
@@ -1672,7 +1664,6 @@ mindmap
 
 - [2026] What are Plant Growth Regulators (PGRs)? Explain their types and methods of application (5 marks)
 - [2026] Explain the different types of seed dormancy and methods to overcome them (5 marks)
-- [2026] Discuss on nutrient and micro nutrient deficiencies in guava, grapes and apple and their symptoms with control measures (5 marks)
 - [2026] What are the methods of seed extraction in tomato? (5 marks)
 - [2026] Describe the different sex forms in cucurbits with examples (5 marks)
 - [2026] What are the major physiological disorders in cauliflower? (5 marks)
@@ -1799,7 +1790,6 @@ mindmap
 - [2025] is a low-spin and diamagnetic complex, whereas [Fe (H O) ] is a high-spin and 2 6 2+ paramagnetic complex (5 marks)
 - [2025] Compare the packing efficiency of Face-Centered Cubic (FCC) and Body- Centered Cubic (BCC) unit cells and explain why FCC structures are more densely packed (5 marks)
 - [2025] An element X crystallizes in a face-centered cubic (FCC) structure. The atomic radius of X is 141.4 pm. The mass of 1020 atoms of X is given as 0.01 g. Calculate the density of X. (Avogadro’s number, NA = 6 × 1023) (5 marks)
-- [2025] Uranium-235 undergoes nuclear fission to produce krypton-92, Barium-141 and three neutrons.  (a) Write the balanced nuclear reaction. (1) (b) Calculate the total energy released if the energy per fission reaction is 235 200 MeV and 2 grams of 92 U undergo complete fission. (2) (c) The mass of Uranium-235 nucleus is 235.04 u and the sum of the masses of the fission products and neutrons is 234.92 u. Calculate the packing fraction of Uranium-235. (2) (5 marks)
 - [2025] Radioisotopes have significant applications in medicine, industry and archaeology.  (a) How is Technetium-99m used in medical imaging? Why is it preferred over other radioisotopes? (2) (b) Explain how Carbon-14 dating helps in determining the age of ancient fossils. What is the limitation of this method? (2) (c) In industrial applications, how is Cobalt-60 used for material testing? Explain the principle behind its working. (1) (5 marks)
 - [2025] Qualitative analysis of cations and anions is based on principles like solubility product and the common ion effect.  (a) Explain how the common ion effect influences the precipitation of a sparingly soluble salt. (2) (b) In the qualitative analysis of cations, Group II cations (Pb2+, Hg2+, Cu2+, etc.) are precipitated as sulfides. How does the solubility product (Ksp) principle help in their selecting precipitation? (2) (c) A solution contains Ni2+ and Pb2+ ions. How can you distinguish between them using a spot test with dimethylglyoxime and sodium rhodizonate? (1) (5 marks)
 - [2025] Understanding molecular bonding and shape is essential for predicting chemical properties and reactivity.  (a) The bonding in ionic compounds is not 100% ionic and bonding in covalent compounds is not 100% covalent. Explain this statement using Fajan’s rule and provide examples where covalent character is observed in ionic compounds. (2) (b) Using VSEPR theory, predict and explain the shape of SF4 and ClF3. (2) (c) Both BF3 and NH3 and AX3-type molecules. However, their geometries are different. Explain the reason. (1) (5 marks)
@@ -2021,7 +2011,6 @@ mindmap
 - [2026] Solve the reciprocal equation x 4 − 5x 3 + 6x 2 − 5x + 1 = 0 by using the reciprocal transformation (5 marks)
 - [2026] Let f ( x ) = x 4 − 5x 2 + 6 . Let the roots be α , β , γ ,δ . Compute  α 2 , and also find  α 2 β 2 ? (5 marks)
 - [2026] Let ℝ be the group of real numbers under addition. Determine to which of the following groups it is isomorphic. Justify your answer with proof. (a) The group ℝ+ of positive real numbers under multiplication. (b) The group ℂ* of non-zero complex numbers under multiplication (5 marks)
-- [2026] Find all ideals N of the ring ℤ6. For each ideal N, compute the quotient ring ℤ6/N and identify a known ring (upto isomorphism) to which ℤ 6/N is isomorphic. Justify your answers (5 marks)
 - [2026] Find a basis for the vector space M 2×2 , the space of all 2 × 2 matrices with real entries (5 marks)
 - [2026] Let T: ℝ3 → ℝ3 be a linear transformation defined by T (1, 0, 0) = 1,− , 2   2  T ( 0,1, 0) =  − 3, , − 6   2  T ( 0, 0,1) = (2, − 3, 4 ) Find nullity of T (5 marks)
 - [2026] Find the rank of the following matrix.  1 1 1 1 1   1 2 2 2 2 1 2 3 3 3   1 2 3 4 4  (5 marks)
@@ -2205,7 +2194,6 @@ mindmap
 - [2021] Explain method of moment estimation (5 marks)
 - [2021] State Gauss-Markov theorem (5 marks)
 - [2021] What are the basic assumptions used in analysis of variance ? (5 marks)
-- [2021] Define the following :  (a) Test statistic (b) Critical region (c) Level of significance (d) p value. P.T.O. ower of the following test. Reject H, : 2. = 1 in favour of H, : A = 2 whenever (7 marks)
 - [2021] Find the size and p endent observations from a Poisson distribution X, +X, 22. Assume that X, and X, are indep with parameter A
 - [2021] Write any four merits and any three demerits of standard deviation
 - [2021] Explain principle of least squares
@@ -2826,7 +2814,6 @@ mindmap
 - [2021] Convert the given decimal number to equivalent binary value : 127, (5 marks)
 - [2021] Draw the inverting amplifier using an op amp. Write the equation for the gain of the amplifier (5 marks)
 - [2021] Illustrate BPSK signaling scheme for the binary data (5 marks)
-- [2021] Illustrate total internal reflection in optic fiber with Snell’s law.  P.T.O (7 marks)
 - [2021] Draw and explain the circuit of an astable multivibrator using transistors (7 marks)
 - [2021] Explain the concept of a cell in cellular communication. What is frequency reuse ? (7 marks)
 - [2021] What is geostationary satellite ? What are conditions for geostationary ? Explain with applications (7 marks)
@@ -2909,17 +2896,10 @@ mindmap
 - [2026] Consider the following sentences:  (a) Riya only watches animated movies. (b) All movies produced by Marvel studios are super-hero action films. (c) Every movie released by Disney is animated. (d) Frozen is a movie released by Disney. (i) Represent the sentences using first order logic. (ii) Use inference to answer the question, Will Riya watch the movie Frozen? (5 marks)
 - [2026] Describe the step-by-step process of a Man-in-the-Middle attack on a Diffie-Hellman key exchange between Alice and Bob, involving an attacker, Cathy (5 marks)
 - [2026] Using the Playfair cipher with the keyword SYMPHONY, decrypt the cipher text NQQKYJNGHK (5 marks)
-- [2026] What is S/MIME? List the cryptographic algorithms that must be used in S/MIME to  (a) Create a message digest to be used in forming a digital signature. (b) Encrypt message digest to form a digital signature. (c) Encrypt session key for transmission with a message. (d) Encrypt message for transmission with a one-time session key (5 marks)
 - [2026] Write down five major differences between ReactJS and Node.js (5 marks)
 - [2026] What is the role of a proxy server, and how does it enhance security and performance in web applications? (5 marks)
 - [2026] Compare and contrast the three primary cloud delivery models: IaaS, PaaS, and SaaS. Provide real-world examples for each (5 marks)
 - [2026] Describe the differences between Type 1 and Type 2 hypervisors with examples. In what scenarios is each type typically used?  ———————— (5 marks)
-- [2025] Question cum Answer Booklets are processed by electronic means. The following instructions are to be strictly followed to avoid invalidation of answer scripts. (S\Lh|vOU D¾qvOU Aa°OÐ CT mO¨V RsãOW¥ CsWVSNaLe]WV yLSËf]W v]h|pORa yzLpS¾LaOWPRa oPs|j]¡¹pU ja¾OÐf]jL¤ Cv AyLiOvLWLf]q]¨OvL¢ fLRuÕrpOÐ j]¡SÇw°¥ kP¡¹oLpOU kLs]¨OW.)
-- [2025] The first page of this question cum Answer Booklet is an OMR data Sheet (Part I). All entries in the OMR sheet are to be made with blue or black ball point pen only. (CT kOñW¾]R£ KÐLoR¾ Sk^V KqO K.IU.B¡. cLãL x}ãLeV (kL¡ŸV I). CfV j}sSpL, WrOSÕL j]r¾]Rs SmL¥ SkLp]£V Skj DkSpLY]\ÿV oLNfSo kPq]Õ]¨LvP.)
-- [2025] Make sure that register number is bubbled correctly and completely; no correction is permitted. (q^]ð¡ jÒ¡ SqXRÕaO¾OÐf]jOç WOo]tW¥ WQf|oLpOU kP¡¹oLpOU WrOÕ]\ÿ]ŸO RºÐV DrÕO vqO¾OW. f]qO¾sOW¥ AjOvhj}posæ.)
-- [2025] Do not tamper the bar code printed on the OMR sheet and subsequent pages. Tampering of bar code will result in the invalidation of this booklet. (CT kOñW¾]¤ Iv]RapOU Nk]£V R\pÅ]q]¨OÐ mL¡ SWLc]¤ KqO WLqevwLsOU f]qO¾sOWStL, oL¡¨OWStL kLa]sæ. Cf]jO v]qOÈoLp] R\áOÐ kƒU CT kOñWU AyLiOvLWOÐfLeV.)
-- [2025] Answers should be written with blue or black ball point pen only. (D¾q°¥ j}sSpL, WrOSÕL j]r¾]Rs SmL¥ SkLp]£V Skj DkSpLY]\ÿV oLNfSo IuOfLvP.)
-- [2025] Do not write anything outside the margin of space provided for writing the answer and write only one line of answer between two lines. (kOñW¾]¤ D¾qU IuOfOvL¢ j¤W]p]q]¨OÐ òs¾]jO Rvt]p]¤ pLRfLÐOU fRÐ IuOfOvL¢ kLa]sæ. qºO vqW¥¨]ap]¤ KqO vq] D¾qU oLNfSo IuOfOvL¢ kLaOçP.)
 - [2025] Device an algorithm to transform a given binary search tree in such a way that smaller values are on the right sub-tree and larger values are on the left sub-tree of each node. Discuss the time complexity of the algorithm (5 marks)
 - [2025] Start with the following AVL tree where X, A and P are nodes and the other represent sub-trees, assume that an insertion in PR creates a sub-tree PR * which makes the tree out of balance (No longer an AVL tree) and assume that X is chosen as the lowest out of balance node Before insertion After insertion (a) Show how to restructure the tree so that it is once again an AVL tree. (b) If we define h to be the height of AR , what is the height of PR * ? Justify your answer.  ( ) (5 marks)
 - [2025] Prove that log n∈O n but n ∉O (log n ) (5 marks)
@@ -2951,7 +2931,6 @@ mindmap
 - [2025] A disease prediction model is developed, trained and tested. The number of positive and negative samples available were 1000 and 9000 respectively. 90% of both positive and negative samples were classified correctly and remaining 10% were incorrect predictions. Compute accuracy, precision and recall of the model. In this case, among the measures, which of them are more reliable? Does ROC or precision-recall curve give more meaningful insight, in this context? (5 marks)
 - [2025] (a) Consider a neural network shown in Figure. ReLU is the activation function in all the nodes (Re LU ( z ) = max ( 0, z ) , for all z in R) . Connections between the nodes and their weights are marked in the Figure and biases of all nodes set to zero. For a given input of x values as (1,1, 1) , find the output from node i.  (b) Write the derivatives of sigmoid and ReLU function. State the reason why ReLU is preferred over sigmoid in deep neural networks (2 marks)
 - [2025] Two persons A and B want to share a secret key using Diffie-Hellman Key Exchange protocol. An impersonator I intercepts the communication with man-in-the-middle attack. The following shows the credentials chosen by A, B and I. Prime number, p = 11 Generator, g = 3 Private key of A = 4 Private key of B = 5 Private key of I for communication with A = 5 Private key of I for communication with B = 7 Calculate the public key and secret key generated at A in this scenario (5 marks)
-- [2025] In a RSA cryptosystem, a participant A uses two prime numbers p = 7 and q = 13 to generate public and private keys. If the private key of A is 5, what will be the public key of A? (5 marks)
 - [2025] What is meet-in-the-middle attack? Identify a scenario where the SHA-512 algorithm is vulnerable to this attack. Give the reasoning for it (5 marks)
 - [2021] Encrypt the message ‘CRYPT’ using shift cipher with key = 10 (2 marks)
 - [2021] Point out the difference between alpha-beta and minimax search algorithms  P with seven distinct elements so that the pre order traversal gives the elements in sorted order (2 marks)
@@ -2996,16 +2975,13 @@ mindmap
 - [2021] Show the postfix expression equivalent to the infix expression A + (B - C°)/(E * F) — G. Use a to represent the power operator (5 marks)
 - [2021] plexities of the following sorting algorithms. sort and Heap sort (5 marks)
 - [2021] Suppose a processor has 32-bit virtual address, 26-bit physical address and 1 Kb Pages. Show how many bits are required for the virtual and physical page numbers ? (5 marks)
-- [2021] P.T.O. 13. Show the worst-case asymptotic time com Bubble sort, Selection sort, Merge sort, Quick a5. 17. 18. 19, 20. aa. 22. Determine to evaluat 6. What is peephole optimisation ? compute the digit-sum of n and th should repeat the process on the obtained digit- when n= 73, the single-digit- of 73 as 10in the first step a of digits of 10, which will Bi Consider three CPU-intensive Operations and they arrive at if the operating system imple: Do not count the context s nd since 10 is nota single ve the required result 1. te the minimum value of m+n. times 0, 1 and 3 respectively. eded ments a shortest remaining time first schedulin i i witches at time zero and at the end. sum until a single- sum required is 1. In this case, the pr , 10 and 15 time units to complete their How many context switches are ne sum is single-digit, if not, it digit-sum is obtained. For example, ocess should first find the digit-sum -digit number, it should again compute the sum (7 marks)
 - [2021] Write a pseudocode with linear time complexity to find the 3 largest element from a sequence S of n numbers.  ’ (7 marks)
 - [2021] Consider the following database tables : (7 marks)
 - [2021] EMP_ID NAME SALARY DEPARTMENT_ID 101 Anil 13,000 1 102 Binu 8,000 1 103 Cyril 11,000 1 104 Deepa 12,000 2 105 Emil 15,000 2 DEPARTMENT_ID DEPARTMENT_NAME HOD_EMP_ID 1 Marketing 101 2 Sales 105 Write SQL queries for the following : 1. To print the second highest salary. 2. To print the total amount of salary paid by each department. Is the class of Context-Free languages closed under the operation set union ? Argue that your answer is correct (7 marks)
 - [2021] the minimum number of arithmetic e the polynomial Q(x) = x* +8. to use only one temporary variable. Also, Proposed number of registers, 23. Let arr be a two (1... (7 marks)
 - [2021] sample output instance (10 marks)
-- [2021] Also, show the asymptotic complexity of your pseudocode. (10 marks)
 - [2021] Leth be a pointer to the first node of a linear linked list with nodes having the following structure : x data next Jv. eck: (10 marks)
 - [2021] Argue that the problem of checking whether a given undirected graph G = (V, E) is Hamiltonian, is in the complexity class NP (10 marks)
-- [2021] Consider the computational problem to search for an element e in an ordered sequence of n elements. Argue that the minimum asymptotic time complexity is O(log n) for any comparison-based algorithm to solve this problem (10 marks)
 - [2021] What is meant by normalisation in database systems ? What are the conditions to be satisfied for the second normal form (2NF) ? Normalise the following database table to make it satisfy the conditions for 2NF : (10 marks)
 - [2021] Faculty_ID Faculty_Room Faculty_Subject 101 210 Maths 102 202 English 103 210 Physics 29. Consider a set-associative cache or size 4 KB (1 KB = 210 bytes) with a cache block size of 64 bytes. Assume that the cache is byte-addressable and a 32-bit address is used for accessing the cache. Calculate the associativity of the cache if the width of the tag field is 21 bits ? (10 marks)
 - [2021] Consider four processes (say P., P,, P,, P,) assumed to have arrived at time 0. Their burst times are 9, 8, 3 and 5 respectively. These processes are scheduled on a uniprocessor using Non-preemptive Shortest Job First (SJF) algorithm. Calculate the average turn-around time (in ms) of SJF (10 marks)

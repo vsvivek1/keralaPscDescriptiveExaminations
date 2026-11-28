@@ -113,96 +113,6 @@
   "exam_date": ""
  },
  {
-  "n": 1,
-  "marks": null,
-  "text": "Question cum Answer Booklets are processed by electronic means. The following instructions are to be strictly followed to avoid invalidation of answer scripts. (",
-  "ml": "ചോദ്യവും ഉത്തരവും അടങ്ങുന്ന ഈ ബുക്ക്‌ ലെറ്റുകള്‍ ഇലക്ട്രോണിക്‌ സാങ്കേതിക വിദ്യയുടെ സഹായത്തോടുകൂടെ മൂല്യനിര്‍ണ്ണയം നടത്തുന്നതിനാല്‍ ഇവ അസാധുവാകാതിരിക്കുവാന്‍ താഴെപ്പറയുന്ന നിര്‍ദ്ദേശങ്ങള്‍ പൂര്‍ണ്ണമായും പാലിക്കുക.)",
-  "id": "2025-024-q1",
-  "paper": "2025-024-assistant-kannada-knowing-kerala-psc-paper-ii",
-  "year": "2025",
-  "exam": "Assistant (Kannada Knowing) - Kerala PSC - Paper - II",
-  "exam_date": "10.11.2025",
-  "also": [
-   "2025-025-assistant-kannada-knowing-kerala-psc-paper-i",
-   "2025-038-clerk-kannada-and-malayalam-knowing-main-examinati"
-  ]
- },
- {
-  "n": 2,
-  "marks": null,
-  "text": "The first page of this question cum Answer Booklet is an OMR data Sheet (Part I). All entries in the OMR sheet are to be made with blue or black ball point pen only. (",
-  "ml": "ഈ പുസ്തകത്തിന്റെ ഒന്നാമത്തെ പേജ്‌ ഒരു ഒ.എം.ആര്‍. ഡാറ്റാ ഷീറ്റാണ്‌ (പാര്‍ട്ട്‌ 1). ഇത്‌ നീലയോ, കറുപ്പോ നിറത്തിലെ ബോള്‍ പോയിന്റ്‌ പേന ഉപയോഗിച്ച്‌ മാത്രമേ പൂരിപ്പിക്കാവൂ.)",
-  "id": "2025-024-q2",
-  "paper": "2025-024-assistant-kannada-knowing-kerala-psc-paper-ii",
-  "year": "2025",
-  "exam": "Assistant (Kannada Knowing) - Kerala PSC - Paper - II",
-  "exam_date": "10.11.2025",
-  "also": [
-   "2025-025-assistant-kannada-knowing-kerala-psc-paper-i",
-   "2025-038-clerk-kannada-and-malayalam-knowing-main-examinati"
-  ]
- },
- {
-  "n": 3,
-  "marks": null,
-  "text": "Make sure that register number is bubbled correctly and completely; no correction is permitted. (",
-  "ml": "രജിസ്റ്റര്‍ നമ്പര്‍ രേഖപ്പെടുത്തുന്നതിനുള്ള കുമിളകള്‍ കൃത്യമായും പൂര്‍ണ്ണമായും കറുപ്പിച്ചിട്ടു ണ്ടെന്ന്‌ ഉറപ്പു വരുത്തുക. തിരുത്തലുകള്‍ അനുവദനീയമല്ല.) A, Do not tamper the bar code printed on the OMR sheet and subsequent pages. Tampering of bar code will result in the invalidation of this booklet. (ഈ പുസ്തകത്തില്‍ എവിടെയും പ്രിന്റ്‌ ചെയ്യിരിക്കുന്ന ബാർ കോഡില്‍ ഒരു കാരണവശാലും തിരുത്തലുകളോ, മാര്‍ക്കുകളോ പാടില്ല. ഇതിനു വിരുദ്ധമായി ചെയ്യുന്ന പക്ഷം ഈ പുസ്തകം അസാധുവാകുന്നതാണ്‌.?)",
-  "id": "2025-024-q3",
-  "paper": "2025-024-assistant-kannada-knowing-kerala-psc-paper-ii",
-  "year": "2025",
-  "exam": "Assistant (Kannada Knowing) - Kerala PSC - Paper - II",
-  "exam_date": "10.11.2025",
-  "also": [
-   "2025-025-assistant-kannada-knowing-kerala-psc-paper-i",
-   "2025-038-clerk-kannada-and-malayalam-knowing-main-examinati"
-  ]
- },
- {
-  "n": 5,
-  "marks": null,
-  "text": "Answers should be written with blue or black ball point pen only. (",
-  "ml": "ഉത്തരങ്ങള്‍ നീലയോ, കറുപ്പോ നിറത്തിലെ ബോള്‍ പോയിന്റ്‌ പേന ഉപയോഗിച്ച്‌ മാത്രമേ എഴുതാവൂ.)",
-  "id": "2025-024-q5",
-  "paper": "2025-024-assistant-kannada-knowing-kerala-psc-paper-ii",
-  "year": "2025",
-  "exam": "Assistant (Kannada Knowing) - Kerala PSC - Paper - II",
-  "exam_date": "10.11.2025",
-  "also": [
-   "2025-025-assistant-kannada-knowing-kerala-psc-paper-i",
-   "2025-038-clerk-kannada-and-malayalam-knowing-main-examinati"
-  ]
- },
- {
-  "n": 6,
-  "marks": null,
-  "text": "Do not write anything outside the margin of space provided for writing the answer and write only one line of answer between two lines. (",
-  "ml": "പുസ്തകത്തില്‍ ഉത്തരം എഴുതുവാ൯ നല്‍കിയിരിക്കുന്ന സ്ഥലത്തിനു വെളിയില്‍ യാതൊന്നും തന്നെ എഴുതുവാന്‍ പാടില്ല. രണ്ടു വരകള്‍ക്കിടയില്‍ ഒരു വരി ഉത്തരം മാത്രമേ എഴുതുവാന്‍ പാടുള്ളൂ.)",
-  "id": "2025-024-q6",
-  "paper": "2025-024-assistant-kannada-knowing-kerala-psc-paper-ii",
-  "year": "2025",
-  "exam": "Assistant (Kannada Knowing) - Kerala PSC - Paper - II",
-  "exam_date": "10.11.2025",
-  "also": [
-   "2025-025-assistant-kannada-knowing-kerala-psc-paper-i",
-   "2025-038-clerk-kannada-and-malayalam-knowing-main-examinati"
-  ]
- },
- {
-  "n": 7,
-  "marks": 10,
-  "text": "Rough work should be done only in the specific page provided with. (rlV v¡¨OW¥ Cf]jLp] j¤W]p]q]¨OÐ Sk^]¤ oLNfSo R\\áOvL¢ kLaOçP.) 1. Discuss various factors contributing to the rise in violence against women and propose effective solutions.  2. Write a precise of the following passage in about one-third of its length.  Passage : Social reformers are catalysts for positive change. They identify and address societal injustices, advocating for equality in education, employment, and social participation. Through their unwavering commitment, they inspire legal reforms and lasting social impact, leaving a legacy of compassion and determination. Social reformers have played a pivotal role in shaping societies throughout history. These individuals are driven by a deep sense of purpose and a vision for positive change. They identify societal issues and work tirelessly to eradicate injustice, discrimination, and inequality. Through their actions, social reformers challenge established norms and champion the rights of marginalized groups. They advocate for equal opportunities in education, employment, and social participation. Their efforts often lead to legal reforms and changes in public policy, ensuring a fairer and more inclusive society. Many social reformers are remembered for their courage, perseverance, and unwavering commitment to their causes. They inspire others to join their movements and become agents of change as well. These remarkable individuals have left a lasting legacy",
-  "ml": "",
-  "id": "2025-038-q7",
-  "paper": "2025-038-clerk-kannada-and-malayalam-knowing-main-examinati",
-  "year": "2025",
-  "exam": "Clerk (Kannada and Malayalam Knowing) (Main Examination) - Various",
-  "exam_date": "01.07.2025",
-  "also": [
-   "2025-025-assistant-kannada-knowing-kerala-psc-paper-i",
-   "2025-024-assistant-kannada-knowing-kerala-psc-paper-ii"
-  ]
- },
- {
   "n": 8,
   "marks": 20,
   "text": "ಈ ಕೆಳಗೆ ಕೊಟ್ಟಿರುವ ಕನ್ನಡ ಗದ್ಯಭಾಗವನ್ನು ಇಂಗ್ಲೀಷ್‌ಗೆ ಭಾಷಾಂತರ ಮಾಡಿ.  ನ್ಯಾಯದ ವಿಚಾರ ಮಾತಾಡುವಾಗ \"ನ್ಯಾಯ ಎಲ್ಲರಿಗೂ ಒಂದೇ ಎಂದೇನೋ ಹೇಳುತ್ತೇವೆ. ಆದರೆ ಎಷ್ಟೋ ಸಲ ನ್ಯಾಯ ಅಧಿಕಾರಸ್ಥ ಮತ್ತು ಬಲಾಢ್ಯರ ಕಡೆಗೆ ಜೋತು ಬೀಳುತ್ತದೆ. ಅಂಥ ಸಂದರ್ಭದಲ್ಲಿ ಅನೇಕ ಅಶಕ್ತರಿಗೆ, ದೀನ ದುರ್ಬಲರಿಗೆ ಅನ್ಯಾಯ ಆಗುತ್ತದೆ. ಇಂಥ ಅನ್ಯಾಯವನ್ನು ಅವರು ಬಾಯಿ ಬಿಟ್ಟು ಹೇಳುವುದಕ್ಕೂ ಸಾಧ್ಯವಾಗದಂಥ ಸಂಕಟಕ್ಕೆ ಸಿಕ್ಕಿ ಬೀಳುತ್ತಾರೆ. ಮತ್ತೆ ಕೆಲವರು ಆ ಬಲಾಢ್ಯರ ವಿರುದ್ಧ ತಿರುಗಿ ಬಿದ್ದರೆ ತಮಗೆಲ್ಲಿ ಅಪಾಯ ಆಗುತ್ತದೋ ಎಂದು ತಿಳಿದು ಅನ್ಯಾಯವನ್ನು ಒಪ್ಪಿಕೊಂಡು ಅದಕ್ಕೆ ತಲೆಬಾಗಿ ತಣ್ಣಗಿದ್ದು ಬಿಡುತ್ತಾರೆ. ಹೀಗೆ ನಡೆದುಕೊಂಡರೆ ಅದರಿಂದಾಗುವ ಕೇಡಿನಿಂದ ಪಾರಾಗಬಹುದು. ಇಲ್ಲದಿದ್ದರೆ ಸಂಕಟಕ್ಕೆ ಸಿಕ್ಕಿಕೊಳ್ಳಬೇಕಾಗುತ್ತದೆ ಎಂಬ ಸಣ್ಣ ತಿಳುವಳಿಕೆ ಅವರದು'. 2 147/2025 ಇಂಥ ವ್ಯಕ್ತಿಗಳ ಬದುಕಿನಲ್ಲಿ ಆಲೋಚನೆ ತುಂಬಾ ಮುಖ್ಯವಾಗುತ್ತದೆ. ಯಾವಾಗ, ಏನನ್ನೂ ಮಾತಾಡಬೇಕು? ಎಂತಹ ತೀರ್ಮಾನ ತೆಗೆದುಕೊಳ್ಳಬೇಕು ಎಂಬ ಅರಿವು ಅವನಲ್ಲಿರಬೇಕಾಗುತ್ತದೆ. ಸಮಯ ಸಂದರ್ಭವನ್ನು ಅರಿತುಕೊಳ್ಳದೆ ಪ್ರತಿಭಟಿಸಿ ಮಾತಾಡಿದರೆ ಅಪಾಯಗಳು ಎದುರಾಗಬಹುದು. ವಿರೋಧಿಸುವ ಮೊದಲು ಒಂದಲ್ಲ ಹತ್ತು ಸಲ ಆಲೋಚಿಸಿ, ನಂತರ ಮಾತಾಡಬೇಕು. ಒಮ್ಮೊಮ್ಮೆ ಮೌನವೂ ಆ ವ್ಯಕ್ತಿಯನ್ನು ಅಪಾಯದಿಂದ ಪಾರುಮಾಡಬಹುದು. ಹಾಗಾಗಿ ಪ್ರತಿ ವ್ಯಕ್ತಿಯ ಎದುರಿನಲ್ಲಿರುವ ಸಮಸ್ಯೆ ಎಷ್ಟೇ ದೊಡ್ಡದಾದರೂ, ಎಷ್ಟೇ ಅನ್ಯಾಯಯುತವಾಗಿದ್ದರೂ, ಅದು ಆ ವ್ಯಕ್ತಿಗೆ ಎಷ್ಟೇ ನೋವನ್ನು ತಂದುಕೊಟ್ಟೆದ್ದರೂ ತಾನು ಯಾರೊಡನೆ ವಾದಕ್ಕೆ ಇಳೆಯುತ್ತಿದ್ದೇನೆ. ಯಾರನ್ನು ಎದುರು ಹಾಕಿಕೊಳ್ಳುತ್ತಿದ್ದೇನೆ ಎಂಬ ಪ್ರಜ್ಞೆ ಮಾತ್ರ ಆತನ ಮನಸ್ಥಿನಲ್ಲಿ ಸದಾ ಜಾಗೃತವಾಗಿರಬೇಕು. ಬಡವನ ಕೋಪ ದವಡೆಗೆ ಮೂಲ ಎಂಬ ಗಾದೆಯಂತೆ ಕೋಪವೂ ಕೆಲವೊಮ್ಮೆ ಅವನ ಬದುಕಿಗೆ ಮುಳುವಾಗಬಹುದು. ಕೋಪ ವಿವೇಕವನ್ನು ಕೊಂದು ಹಾಕುತ್ತದೆ. ಕೋಪದ ಕೈಗೆ ಮನಸ್ಸು ಕೊಡಬಾರದು. ಎಂಥ ದುಃಖ ಮತ್ತು ಸಂಕಷ್ಟದಲ್ಲೂ ತಾಳ್ಮೆ ಅಥವಾ ಸಹನೆ ತೀರ ಅಗತ್ಯವಾಗಿ ಬೇಕಾಗುತ್ತದೆ. ಈ ಸಹನೆಯೇ ಮನುಷ್ಯನನ್ನು ಅನೇಕ ಅವಘಡಗಳಿಂದ ಪಾರುಮಾಡಬಲ್ಲ ಏಕೈಕ ಮಂತ್ರ. ಹೀಗಾಗಿ ಪ್ರತಿ ವ್ಯಕ್ತಿಯೂ ತನ್ನ ಜೀವನದಲ್ಲಿ ನ",
@@ -212,20 +122,6 @@
   "year": "2025",
   "exam": "Assistant (Kannada Knowing) - Kerala PSC - Paper - II",
   "exam_date": "10.11.2025"
- },
- {
-  "n": 4,
-  "marks": null,
-  "text": "Do not tamper the bar code printed on the OMR sheet and subsequent pages. Tampering of bar code will result in the invalidation of this booklet. (CT kOñW¾]¤ Iv]RapOU Nk]£V R\\pÅ]q]¨OÐ mL¡ SWLc]¤ KqO WLqevwLsOU f]qO¾sOWStL, oL¡¨OWStL kLa]sæ. Cf]jO v]qOÈoLp] R\\áOÐ kƒU CT kOñWU AyLiOvLWOÐfLeV.)",
-  "ml": "",
-  "id": "2025-025-q4",
-  "paper": "2025-025-assistant-kannada-knowing-kerala-psc-paper-i",
-  "year": "2025",
-  "exam": "Assistant (Kannada Knowing) - Kerala PSC - Paper - I",
-  "exam_date": "10.11.2025",
-  "also": [
-   "2025-038-clerk-kannada-and-malayalam-knowing-main-examinati"
-  ]
  },
  {
   "n": 8,

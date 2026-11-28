@@ -1,7 +1,7 @@
 # Assistant Professor - Statistics: study guide
 
 - **Past papers analysed:** 2 (2021, 2024)
-- **Past questions extracted:** 45
+- **Past questions extracted:** 44
 - **Syllabus:** not published separately; topics are taken from past papers
 
 ## How to use this guide
@@ -17,7 +17,7 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 
 | Rank | Topic | Questions | Marks |
 |---|---|---|---|
-| 1 | All questions (topics not yet mapped) | 45 | 192 |
+| 1 | All questions (topics not yet mapped) | 44 | 188 |
 
 ## 1. All questions (topics not yet mapped)
 
@@ -61,7 +61,6 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - [2021] Let X,, X,, .... X, be a random sample from a population having uniform distribution in the interval (u-v3 o, n+V3 0). Find the estimators of u and o by the method of moments (4 marks)
 - [2021] Given H,: Median = 5. Compute T’, T-and T for the following observations : 6, 10, 3, 5, 2, 12 (4 marks)
 - [2021] Define Weibull distribution. Find its mean and variance (4 marks)
-- [2021] P.T.O. Jf Define X’, t and F distributions. 7 20. Describe spectral decomposition of a symmetric matrix. . / 21. State Cayley — Hamilton theorem. Also using Cayley - Hamilton theorem, compute A“ in terms of P powers of A. (4 marks)
 - [2021] Let x be the mean of a random sample of size n from a population with mean | and variance (5 marks)
 - [2021] og Derive the confidence interval for the difference of means of two normal populations, based on small samples of sizes n, and n, taken from the populations by assuming the variances of the populations are same (5 marks)
 - [2021] Let X have the distribution f(x, A) = (1 — A} x 0, 1;0< <1. Construct the SPRT for testing H,: A= A, against H,: A= i: (5 marks)

@@ -1,0 +1,112 @@
+course: Chief - State Planning Board
+exam_pattern: >-
+  Descriptive papers for Chief posts in divisions of the Kerala State Planning
+  Board (Evaluation, Plan Co-ordination, Perspective Planning, Industry and
+  Infrastructure, etc.). Paper I covers development economics, Kerala economy
+  and governance; Paper II covers planning methods, decentralised planning,
+  statistics/econometrics and division-specific technical topics.
+topics:
+  - name: Development economics and measurement
+    keywords: [capabilit, poverty, per capita, gnp, gdp, development, inclusive growth, human development, sen, one size, strategy, growth model]
+    points:
+      - "Sen's capability approach: development = expansion of people's real freedoms (capabilities) to achieve valued 'functionings'; income is only a means. Basis of HDI."
+      - "Per capita GNP as a measure: easy and comparable but ignores distribution, non-market work, environment, quality of life → HDI, MPI, SDG index."
+      - "Inclusive growth (11th and 12th Plans – 'Faster, Sustainable and More Inclusive Growth'): broad-based jobs, poverty reduction, access to health/education, regional balance, gender and social equity."
+      - "'One size fits all' fails: context, institutions, resource endowments and political economy differ (Rodrik's growth diagnostics); Kerala's own path."
+    mnemonic: "Capability = 'Freedom to Be and Do' (functionings)."
+    mindmap:
+      Measures: [GNP per capita, HDI, MPI]
+      Theories: [capability approach, inclusive growth]
+      Strategies: [post-1991 reforms, context-specific planning]
+    model_answers:
+      - q: "Explain Sen's capability approach to development."
+        a: |
+          **Intro:** Amartya Sen (Development as Freedom, 1999) defines development as the expansion of the *capabilities* people have to lead the lives they value.
+
+          **Key concepts**
+          1. **Functionings** – beings and doings (being nourished, literate, taking part in community life).
+          2. **Capabilities** – the set of functionings a person can actually achieve; real freedom of choice.
+          3. **Conversion factors** – personal (health, disability), social (gender norms, caste), environmental – decide how income turns into well-being.
+          4. **Agency** – people as active participants, not passive recipients.
+
+          **Implications for planning:** poverty is capability deprivation, not just low income; focus on education, health, gender equity, democratic participation; led to UNDP's HDI (1990) and MPI.
+
+          **Kerala example:** high capabilities (literacy, life expectancy) at modest incomes through public action.
+
+          **Conclusion:** the approach shifts planning from GDP targets to people's freedoms.
+  - name: Indian economy, fiscal and monetary policy
+    keywords: [fiscal, monetary, consumer price, cpi, inflation, public expenditure, digital payment, cashless, demonet, 1991, frbm, tax, budget, finance]
+    points:
+      - "Monetary policy framework (2016): flexible inflation targeting – CPI 4% ±2%; six-member MPC; repo rate the main tool."
+      - "Fiscal rules (FRBM 2003, Kerala Fiscal Responsibility Act 2003) can be pro-cyclical: deficit caps force cuts in recessions; need escape clauses and counter-cyclical buffers."
+      - "Public expenditure trends: rising share of committed spending (interest, salaries, pensions); capex push since 2020–21; subsidies rationalised."
+      - "Digital payments post-demonetisation: UPI growth (>16 bn transactions/month by 2025), RuPay, Aadhaar-enabled payments; issues – cyber fraud, digital divide."
+    mindmap:
+      Monetary: [CPI targeting, MPC, repo]
+      Fiscal: [FRBM, deficits, public expenditure]
+      Payments: [UPI, demonetisation, digital divide]
+  - name: Kerala economy and development issues
+    keywords: [kerala, migration, demographic, traditional industr, msme, tourism, agriculture, it industr, e-governance, waste, 3 r]
+    points:
+      - "Kerala demography: TFR ~1.5, ageing (60+ about 17%), sex ratio favourable to women, high literacy; implications – care economy, pensions, labour shortage, in-migrant workers."
+      - "Migration abroad: remittances ~ one-fifth of state income; consumption, housing, education boom; issues – Gulf return migration, brain drain, dependence."
+      - "Traditional industries (coir, cashew, handloom, beedi, khadi): low wages, competition, raw-material shortage, technology gap; need modernisation, branding, cooperatives."
+      - "Responsible tourism: Kumarakom model; local procurement, community participation, waste management, carrying capacity."
+      - "Waste management 3 R's: Reduce, Reuse, Recycle; Haritha Keralam Mission, Suchitwa Mission."
+    mindmap:
+      People: [demography, migration, remittances]
+      Sectors: [agriculture, traditional industries, IT, tourism, MSME]
+      Governance: [e-governance, waste management]
+  - name: Decentralised planning and local government
+    keywords: [panchayat, grama, gramasabha, 73, fiscal decentrali, finance commission, working group, local, village republic, gandhi, icds, project]
+    points:
+      - "73rd Amendment (1992): Part IX, three tiers, Gram Sabha, direct elections every 5 years, reservation (SC/ST, 1/3 women – Kerala 50%), State Election Commission, State Finance Commission (Art. 243-I), Eleventh Schedule (29 subjects)."
+      - "Kerala's People's Plan Campaign (1996): 35–40% of plan funds devolved; Gram Sabha → development seminar → working groups → projects → DPC approval."
+      - "Working groups (one per sector) prepare project proposals from Gram Sabha needs; include experts, officials, elected members."
+      - "Gram Panchayat tax revenue: property (building) tax, profession tax, entertainment tax, advertisement tax, licence fees."
+      - "Gandhi's village republic (Gram Swaraj): self-sufficient, self-governing villages – relevant through decentralisation, local enterprise, Kudumbashree."
+      - "ICDS (1975): supplementary nutrition, immunisation, health check-up, referral, pre-school education, nutrition and health education through anganwadis."
+    mnemonic: "ICDS six services 'SIH-RPN' = Supplementary nutrition, Immunisation, Health check-up, Referral, Pre-school, Nutrition education."
+    mindmap:
+      Constitution: [73rd and 74th amendments, SFC, SEC]
+      Kerala model: [People's Plan, working groups, DPC]
+      Finance: [own taxes, grants, plan funds]
+      Schemes: [ICDS, Kudumbashree]
+  - name: Planning theory and project management
+    keywords: [perspective planning, plan, mahalanobis, planning, project management, feasibility, pre-investment, resource levell, technical analysis, change agent, governance, evaluation, five year]
+    points:
+      - "Perspective planning: long-term (15–25 years) plan setting goals and structural targets within which five-year/annual plans work (e.g. Kerala Perspective Plan 2030)."
+      - "Mahalanobis (2nd Plan, 1956): two-sector/four-sector model, heavy industry, public sector; founded ISI and NSS."
+      - "Project cycle: identification → preparation/feasibility (technical, economic, financial, social) → appraisal → implementation → monitoring → evaluation; pre-investment vs investment phase."
+      - "Resource levelling: shifting non-critical activities within float to smooth resource demand (MS Project 'level resources')."
+      - "Good governance traits (UNDP): participation, rule of law, transparency, responsiveness, consensus, equity, effectiveness, accountability."
+    mnemonic: "Project cycle 'I-PAIME' = Identify, Prepare, Appraise, Implement, Monitor, Evaluate."
+    mindmap:
+      Planning: [perspective, five-year, annual]
+      Projects: [feasibility, appraisal, monitoring, evaluation]
+      Tools: [CPM-PERT, resource levelling]
+  - name: Statistics, econometrics and quantitative methods
+    keywords: [panel data, gauss, markov, regression, correlation, time series, stationary, non-parametric, principal component, sampling, probability, random, poisson, matrix, characteristic function, prisoner, game theory, normal, estimat, basis, linear map]
+    points:
+      - "Gauss–Markov theorem: under linearity, zero-mean errors, homoscedasticity, no autocorrelation and no perfect multicollinearity, OLS estimators are BLUE."
+      - "Panel data: same units observed over time; fixed effects vs random effects (Hausman test)."
+      - "Weak stationarity: constant mean, constant variance, autocovariance depends only on lag."
+      - "Non-parametric analogs: one-sample t → sign/Wilcoxon signed-rank; two-sample t → Mann–Whitney U; one-way ANOVA → Kruskal–Wallis."
+      - "PCA: transforms correlated variables into uncorrelated components ordered by variance (eigenvectors of covariance matrix)."
+      - "Prisoner's dilemma: individually rational choices (defect) lead to a worse collective outcome; Nash equilibrium not Pareto optimal."
+    mnemonic: "OLS BLUE needs 'LZHAN' = Linear, Zero mean, Homoscedastic, no Autocorrelation, No multicollinearity."
+    mindmap:
+      Econometrics: [OLS and BLUE, panel data, time series]
+      Statistics: [sampling, tests, non-parametric]
+      Multivariate: [PCA, factor analysis]
+  - name: Engineering and infrastructure (Industry and Infrastructure division)
+    keywords: [weir, concrete, solar, entropy, bernoulli, machine, salvage, house construction, depreciation, structure, steel, hardness, spring]
+    points:
+      - "Bernoulli's equation: p/ρg + v²/2g + z = constant along a streamline; assumptions – steady, incompressible, non-viscous, irrotational flow along a streamline."
+      - "Second law: entropy of an isolated system never decreases → 'heat death' (energy degradation)."
+      - "Focusing (concentrating) solar collectors reach higher temperatures, track the sun, use direct radiation only; non-focusing (flat plate) use diffuse + direct, lower temperature, no tracking."
+      - "Depreciation (straight line) = (cost − salvage)/life."
+    mindmap:
+      Fluids: [Bernoulli, weirs, dams]
+      Energy: [thermodynamics, solar collectors]
+      Construction: [scheduling, costing, depreciation]
