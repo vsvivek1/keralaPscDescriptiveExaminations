@@ -1,0 +1,16 @@
+course: Music/Fine Arts Lecturer - Kathakali Vesham
+exam_pattern: >-
+  Descriptive paper (in Malayalam) for Lecturer in Kathakali Vesham (acting).
+  Covers history and reforms, kalari training, talas, attams for key
+  slokas, rasa theory and nayika–nayaka types, and Indian classical dances.
+include: [_shared/kathakali.yaml]
+topics:
+  - name: "Indian classical dance forms"
+    keywords: [ഭാരതത്തിലെ ശാസ്ത്രീയ, classical danc]
+    points:
+      - "Eight Sangeet Natak Akademi classical dances: Bharatanatyam (TN), Kathak (UP), Kathakali and Mohiniyattam (Kerala), Kuchipudi (AP), Odissi (Odisha), Manipuri, Sattriya (Assam)."
+      - "Music: Carnatic for Bharatanatyam, Kuchipudi, Mohiniyattam (sopana); Hindustani for Kathak; Odissi music; Manipuri with pung; Sattriya with borgeet."
+    mnemonic: "'B-K-K-K-M-M-O-S' – eight classical forms."
+    mindmap:
+      South: [Bharatanatyam, Kathakali, Mohiniyattam, Kuchipudi]
+      North and East: [Kathak, Odissi, Manipuri, Sattriya]

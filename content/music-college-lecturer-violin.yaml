@@ -1,0 +1,19 @@
+course: Music College Lecturer - Violin
+exam_pattern: >-
+  Descriptive paper for Lecturer in Violin (Music Colleges). Covers violin in
+  Carnatic music, playing technique, great violinists, raga and tala theory,
+  composers and Kerala traditions.
+include: [_shared/carnatic-music.yaml]
+topics:
+  - name: "Violin in Carnatic music"
+    keywords: [violin, gopalakrishnan, electrif, posture, duo, baluswami, muthaia, muthiah, l muthaiaha]
+    points:
+      - "Introduced by Baluswami Dikshitar (Dikshitar's brother) c. 1800s; tuned Sa–Pa–Sa–Pa; played seated with scroll on the foot – frees the left hand for gamakas."
+      - "Great violinists: Dwaram Venkataswamy Naidu, T. N. Krishnan, Lalgudi Jayaraman, M. S. Gopalakrishnan (Parur bani, also Hindustani), Mysore brothers."
+      - "Sangita Kalanidhi 2022: violin duo Lalgudi G. J. R. Krishnan and Vijayalakshmi."
+      - "Electric violin: volume, effects, fusion use; but loses acoustic tone and gamaka subtlety."
+      - "Dr Muthiah Bhagavatar: Harikesanallur, 'Sangita Kalpadrumam', many rare ragas, Travancore court."
+    mindmap:
+      History: [Baluswami Dikshitar, Varahappayyar]
+      Technique: [posture, tuning, bowing]
+      Artists: [Dwaram, Lalgudi, T. N. Krishnan, MSG]

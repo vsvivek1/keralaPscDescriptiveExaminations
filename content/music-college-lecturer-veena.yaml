@@ -1,0 +1,18 @@
+course: Music College Lecturer - Veena
+exam_pattern: >-
+  Descriptive paper for Lecturer in Veena (Music Colleges). Covers veena
+  technique and banis, raga lakshanas, treatises, composers and Tamil music
+  history.
+include: [_shared/carnatic-music.yaml]
+topics:
+  - name: "Veena: instrument, banis and artists"
+    keywords: [veena, vadana, balachander, balachandar, tharanga, kuravanji, viralimalai]
+    points:
+      - "Saraswati veena: 24 frets, 4 main strings and 3 side (tala) strings; jackwood; plucked with the right hand, notes stopped and pulled (gamaka) by the left."
+      - "Banis: Thanjavur (gayaki style, Karaikudi brothers), Mysore (Doraiswamy Iyengar), Andhra (Emani Sankara Sastri)."
+      - "S. Balachander (1927–90): self-taught, flamboyant, recorded all 72 melakartas, film director."
+      - "Viralimalai Kuravanji: Tamil dance-drama (Sarabhendra Bhupala Kuravanji tradition) – fortune-teller theme, folk and classical music."
+    mindmap:
+      Instrument: [frets, strings, gamaka]
+      Banis: [Thanjavur, Mysore, Andhra]
+      Artists: [S. Balachander, Karaikudi brothers]

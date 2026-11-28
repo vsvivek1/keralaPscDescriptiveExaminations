@@ -4,6 +4,10 @@
 - **Past questions extracted:** 17
 - **Syllabus:** not published separately; topics are taken from past papers
 
+## Exam pattern
+
+Descriptive paper (in Malayalam) for Lecturer in Kathakali Vesham (acting). Covers history and reforms, kalari training, talas, attams for key slokas, rasa theory and nayika–nayaka types, and Indian classical dances.
+
 ## How to use this guide
 
 1. Study topics in the order below (most-asked first).
@@ -17,14 +21,52 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 
 | Rank | Topic | Questions | Marks |
 |---|---|---|---|
-| 1 | All questions (topics not yet mapped) | 17 | 79 |
+| 1 | Kathakali: technique, tala and rasa | 14 | 63 |
+| 2 | Kathakali: history and reforms | 2 | 10 |
+| 3 | Kathakali: attakkathas and characters | 1 | 6 |
+| 4 | Indian classical dance forms | 0 | 0 |
+| 5 | Kathakali: percussion (melam) | 0 | 0 |
 
-## 1. All questions (topics not yet mapped)
+## 1. Kathakali: technique, tala and rasa
+
+### Key points
+
+- Kathakali talas: chempata (8), chempa (10), adantha (14), panchari (6), muriyadantha, triputa – each in three kalams (speeds); similar Carnatic talas – adi, jhampa, etc.
+- Kalasams: ending dance phrases (edakkalasam, vattamvechu kalasam, irattikalasam); 24 mudras from Hastalakshana Deepika.
+- Meyyurappadavu: body-conditioning exercises from kalari, starting with pancha namaskaram; uzhichil (oil massage).
+- Stage entry types: thiranottam (curtain-look for kathi/thadi), purappadu, sari, ilakiyattam (free improvisation).
+- Bharata's rasa theory: rasa from vibhava, anubhava, vyabhicharibhava; four commentaries – Lollata (utpatti), Sankuka (anumiti), Bhattanayaka (bhukti), Abhinavagupta (abhivyakti).
+- Natyasangraha shloka: angika, vachika, aharya, sattvika abhinaya.
+- Ritual arts (anushthana kala): Theyyam (North Malabar), Padayani (Central Travancore), Mudiyettu, Teyyattam, Kalamezhuthu.
+
+### Mnemonic
+
+> Rasa commentators 'L-S-B-A' = Lollata, Sankuka, Bhattanayaka, Abhinavagupta.
+
+### Mind map
+
+```mermaid
+mindmap
+  root((Kathakali: technique, tala and rasa))
+    Tala
+      chempata
+      chempa
+      adantha
+      panchari
+      kalams
+    Body
+      meyyurappadavu
+      kalari
+      mudras
+    Theory
+      rasa
+      abhinaya
+      nayikas
+```
 
 ### Past questions (practice)
 
 - [2023] അനൃഷ്ഥാന കലകള്‍ എന്നാല്‍ എന്ത്‌ ? കേരളത്തിലെ ഏതെങ്കില്യം moe! അനൃഷ്ലാന കലകളും അവ നിലനില്‍ക്കുന്ന പ്രദേശവ്യം ഉദാഹരിക്കുക (4 marks)
-- [2023] പട്ടിക്കാതൊടി രാവൂണ്ണിമേനോന്റെ ജീവചരിത്രക്കുറിപ്പ്‌ തയ്യാറാക്കുക.  1, രമേനാട്ടത്തില്‍ സംഭവിച്ച വെട്ടത്തു പരിഷ്ക്കാരങ്ങള്‍ ഏതെല്ലാം 7 (4 marks)
 - [2023] കഥകളിയിലെ താളങ്ങളും അവയുടെ മൂന്ന്‌ കാലങ്ങളും, അക്ഷര മാത്രകളും വിവരിച്ച്‌, അവയോട്‌ സാമ്യമുള്ള കര്‍ണ്ണാടക സംഗീത താളങ്ങളും വിശദീകരിക്കുക (4 marks)
 - [2023] പഞ്ചനമസ്‌ക്കാരത്തില്‍ തുടങ്ങിയുള്ള മെയ്യുറപ്പടവിന്റെ എണ്ണങ്ങള്‍ കളരിഭാഷയില്‍ വിവരിക്കുക (4 marks)
 - [2023] കഥകളിയുടെ ചൊല്ലിയാട്ടത്തില്‍ വരുന്ന മര്‍മ്മ പ്രധാനമായ സങ്കേതങ്ങള്‍ ഏതെല്ലാം ? (4 marks)
@@ -33,24 +75,161 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - [2023] കഥകളിയില്‍ വരൂന്ന ‘6’ ചിഹ്നങ്ങളെ അടയാളപ്പെടുത്തി പ്രയോഗിക്കുന്ന പേര്‌ വിവരിയ്ക്കുക (4 marks)
 - [2023] ശ്രീ, കലാമണ്ഡലം പത്മനാരന്‍ നായര്യടെ ചൊല്ലിയാട്ടം എന്ന ഗ്രന്ഥത്തെ പ്രയോക്താവിമ്പും ആസ്വാദകനും മറ്റൊരു അദ്ധ്യാപകന്‍ എന്നു വിശേഷിപ്പിയ്ക്കാം. വിവരിക്കുക (4 marks)
 - [2023] ഭാരതത്തിലെ ശാസ്ത്രീയ നൃത്തകലകള്‍ ഏതല്ലാം 7 അവയുടെ ഗാന-വാദ്യ സമ്പ്രദായങ്ങള്‍ ഉള്‍പ്പെടുത്തി വിവരിക്കുക (6 marks)
-- [2023] കഥകളിയുടെ ഉത്ഭവ-വികാസത്തെ സംബന്ധിച്ച്‌ ലഘൂചരിത്രം തയ്യാറാക്കുക.  23, കഥകളിയുടെ ആഹാര്യം, ആംഗികം, സട്ടേതം എന്നിവയില്‍ കപ്ലിങ്ങാട്ടു പരിഷ്‌ക്കരണങ്ങള്‍ വിശദമാക്കുക (6 marks)
 - [2023] ഭരതമുനിയുടെ 'രസ സിദ്ധാന്തവൂം' അവയുടെ നാലു വ്യാഖ്യാനങ്ങളും വ്യക്തമാക്കുക. 6 Mark
 - [2023] 'നാട്യസലഗധ്രഹം ദ്യൂ്ലാകം വിശദീകരിച്ച്‌ അവയോരോന്നും വിവരിക്കുക. യു
 - [2023] ശൃംഗാര നായികാ ഭേദങ്ങളും നായക ഭേദങ്ങള്യം ഉദാഹരണ സഹിതം വൃക്തമാക്കുക (6 marks)
 - [2023] മാലയിടല്‍ രംഗത്തിന്റെ പ്രത്യേകതകളും ചടങ്ങുകള്യം വിശദമായി എഴ്യത്യക (6 marks)
 - [2023] TITER AAG! എന്ന ശ്ലോകം എഴുതി ആട്ട പ്രകാരം വിശദമാക്കുക.  29, മഹാഭാരത കഥയിലെ ഇന്ദ്രപ്രസ്ഥം മൃത്ല്‍ യൂദ്ധം വരെ ച്യര്യക്കി എഴുതുക, ! (5 marks)
+
+## 2. Kathakali: history and reforms
+
+### Key points
+
+- Origin: Ramanattam by Kottarakkara Thampuran (17th c.) from Krishnanattam (Manaveda, 1650s), plus Koodiyattam, Kalaripayattu, Theyyam and Mudiyettu elements.
+- Vettathu reforms: chenda introduced, singers separated from actors, face make-up (chutti), hand gestures to the song.
+- Kaplingadu reforms (Kaplingadu Narayanan Nambudiri): refined aharya, angika, raga and character conventions – southern style.
+- Kalluvazhi chitta (Kalluvazhi school) systematised by Ittiraricha Menon; perfected by Pattikkamthodi Ravunni Menon (1881–1949) – strict choreography, master of Kalamandalam's early years.
+- Kerala Kalamandalam (1930) by Vallathol and Mukunda Raja revived the art.
+
+### Mnemonic
+
+> Kathakali roots 'K-K-K-K' = Krishnanattam, Koodiyattam, Kalari, Kottarakkara.
+
+### Mind map
+
+```mermaid
+mindmap
+  root((Kathakali: history and reforms))
+    Origin
+      Krishnanattam
+      Ramanattam
+      Kottarakkara Thampuran
+    Reforms
+      Vettathu
+      Kaplingadu
+      Kalluvazhi
+    Revival
+      Kalamandalam
+      Vallathol
+      Pattikkamthodi
+```
+
+### Past questions (practice)
+
+- [2023] പട്ടിക്കാതൊടി രാവൂണ്ണിമേനോന്റെ ജീവചരിത്രക്കുറിപ്പ്‌ തയ്യാറാക്കുക.  1, രമേനാട്ടത്തില്‍ സംഭവിച്ച വെട്ടത്തു പരിഷ്ക്കാരങ്ങള്‍ ഏതെല്ലാം 7 (4 marks)
+- [2023] കഥകളിയുടെ ഉത്ഭവ-വികാസത്തെ സംബന്ധിച്ച്‌ ലഘൂചരിത്രം തയ്യാറാക്കുക.  23, കഥകളിയുടെ ആഹാര്യം, ആംഗികം, സട്ടേതം എന്നിവയില്‍ കപ്ലിങ്ങാട്ടു പരിഷ്‌ക്കരണങ്ങള്‍ വിശദമാക്കുക (6 marks)
+
+## 3. Kathakali: attakkathas and characters
+
+### Key points
+
+- Kottayam Thampuran's four plays (Bakavadham, Kalyanasougandhikam, Kirmeeravadham, Nivatakavacha Kalakeyavadham) – rigorous kalari-based, demanding for actors; Nivatakavacha (Arjuna in heaven) is the most technical.
+- Unnayi Warrier's Nalacharitham (four days): literary and dramatic excellence – rich in natya (acting) rather than nritta; Kali is a kathi/special character.
+- Character types (vesham): pacha (noble – Nala, Arjuna), kathi (proud villains – Ravana, Duryodhana), thadi (chuvanna, vella, karutha – Bali, Hanuman, Kali), kari (demonesses), minukku (women, sages).
+- Randamoozham (M. T. Vasudevan Nair, 1984) retells the Mahabharata from Bhima's view – compare with Kathakali's epic treatment.
+
+### Mind map
+
+```mermaid
+mindmap
+  root((Kathakali: attakkathas and characters))
+    Playwrights
+      Kottayam Thampuran
+      Unnayi Warrier
+      Irayimman Thampi
+    Plays
+      Nalacharitham
+      Kalakeyavadham
+      Balivadham
+      Duryodhanavadham
+    Veshams
+      pacha
+      kathi
+      thadi
+      kari
+      minukku
+```
+
+### Past questions (practice)
+
 - [2023] ഇതിഹാസ ഗ്രന്ഥമായ മഹാഭാരതം എപ്രകാരമാണ്‌ അധുനിക സാഹിത്യമായ നണ്ടാമൂഴ വൃമായി ബന്ധപ്പെട്ടിരിക്ഷുന്ന്ത്‌ ? (6 marks)
+
+## 4. Indian classical dance forms
+
+### Key points
+
+- Eight Sangeet Natak Akademi classical dances: Bharatanatyam (TN), Kathak (UP), Kathakali and Mohiniyattam (Kerala), Kuchipudi (AP), Odissi (Odisha), Manipuri, Sattriya (Assam).
+- Music: Carnatic for Bharatanatyam, Kuchipudi, Mohiniyattam (sopana); Hindustani for Kathak; Odissi music; Manipuri with pung; Sattriya with borgeet.
+
+### Mnemonic
+
+> 'B-K-K-K-M-M-O-S' – eight classical forms.
+
+### Mind map
+
+```mermaid
+mindmap
+  root((Indian classical dance forms))
+    South
+      Bharatanatyam
+      Kathakali
+      Mohiniyattam
+      Kuchipudi
+    North and East
+      Kathak
+      Odissi
+      Manipuri
+      Sattriya
+```
+
+## 5. Kathakali: percussion (melam)
+
+### Key points
+
+- Kathakali orchestra: chenda (valanthala for powerful/heroic, edanthala used for ensemble), maddalam, chengila and elathalam with the singers; edakka for female characters.
+- Avanaddha (skin) instruments shape character: loud chenda for kathi/thadi entries, soft maddalam and edakka for minukku and pacha love scenes.
+- Sabdavarnana melam: percussion depicting sounds – Hanuman's leap, Narakasura's roar.
+- Chempa yuddha vattam: battle sequences in chempa tala with set drumming patterns.
+- Thayambaka structure: pathikaalam → kooru → idavattam → idanila → irikita – gradual increase in tempo; schools – Malamakkavu and Palakkad.
+
+### Mind map
+
+```mermaid
+mindmap
+  root((Kathakali: percussion  melam))
+    Instruments
+      chenda
+      maddalam
+      chengila
+      elathalam
+      edakka
+    Usage
+      character melam
+      sabdavarnana
+      battle vattam
+    Solo
+      thayambaka
+```
 
 ## 30-day spaced-repetition schedule
 
-- **Day 1:** LEARN: All questions (topics not yet mapped) (read notes, draw the mind map from memory, write 1 answer)
-- **Day 2:** REVISE: All questions (topics not yet mapped) (recall points blank-page, then check; flashcards)
-- **Day 4:** REVISE: All questions (topics not yet mapped) (recall points blank-page, then check; flashcards)
-- **Day 5:** MOCK: timed answer-writing, 5 past questions mixed from all topics
-- **Day 8:** REVISE: All questions (topics not yet mapped) (recall points blank-page, then check; flashcards)
-- **Day 10:** MOCK: timed answer-writing, 5 past questions mixed from all topics
-- **Day 15:** REVISE: All questions (topics not yet mapped) (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
-- **Day 20:** MOCK: timed answer-writing, 5 past questions mixed from all topics
+- **Day 1:** LEARN: Kathakali: technique, tala and rasa (read notes, draw the mind map from memory, write 1 answer)
+- **Day 2:** LEARN: Kathakali: history and reforms (read notes, draw the mind map from memory, write 1 answer); REVISE: Kathakali: technique, tala and rasa (recall points blank-page, then check; flashcards)
+- **Day 3:** LEARN: Kathakali: attakkathas and characters (read notes, draw the mind map from memory, write 1 answer); REVISE: Kathakali: history and reforms (recall points blank-page, then check; flashcards)
+- **Day 4:** LEARN: Indian classical dance forms (read notes, draw the mind map from memory, write 1 answer); REVISE: Kathakali: technique, tala and rasa (recall points blank-page, then check; flashcards); REVISE: Kathakali: attakkathas and characters (recall points blank-page, then check; flashcards)
+- **Day 5:** MOCK: timed answer-writing, 5 past questions mixed from all topics studied so far; REVISE: Kathakali: history and reforms (recall points blank-page, then check; flashcards); REVISE: Indian classical dance forms (recall points blank-page, then check; flashcards)
+- **Day 6:** LEARN: Kathakali: percussion (melam) (read notes, draw the mind map from memory, write 1 answer); REVISE: Kathakali: attakkathas and characters (recall points blank-page, then check; flashcards)
+- **Day 7:** REVISE: Indian classical dance forms (recall points blank-page, then check; flashcards); REVISE: Kathakali: percussion (melam) (recall points blank-page, then check; flashcards)
+- **Day 8:** REVISE: Kathakali: technique, tala and rasa (recall points blank-page, then check; flashcards)
+- **Day 9:** REVISE: Kathakali: history and reforms (recall points blank-page, then check; flashcards); REVISE: Kathakali: percussion (melam) (recall points blank-page, then check; flashcards)
+- **Day 10:** REVISE: Kathakali: attakkathas and characters (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
+- **Day 11:** REVISE: Indian classical dance forms (recall points blank-page, then check; flashcards)
+- **Day 13:** REVISE: Kathakali: percussion (melam) (recall points blank-page, then check; flashcards)
+- **Day 15:** REVISE: Kathakali: technique, tala and rasa (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
+- **Day 16:** REVISE: Kathakali: history and reforms (recall points blank-page, then check; flashcards)
+- **Day 17:** REVISE: Kathakali: attakkathas and characters (recall points blank-page, then check; flashcards)
+- **Day 18:** REVISE: Indian classical dance forms (recall points blank-page, then check; flashcards)
+- **Day 20:** REVISE: Kathakali: percussion (melam) (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
 - **Day 25:** MOCK: timed answer-writing, 5 past questions mixed from all topics
 - **Day 30:** MOCK: timed answer-writing, 5 past questions mixed from all topics
 

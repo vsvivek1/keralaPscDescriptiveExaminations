@@ -1,0 +1,52 @@
+course: Music/Fine Arts Lecturer - Bharathanatyam
+exam_pattern: >-
+  Descriptive paper for Junior Lecturer in Bharathanatyam. Covers dance
+  history, Natyashastra and lakshana granthas, abhinaya and hastas, gurus and
+  banis, music and tala for dance, folk and world theatre.
+topics:
+  - name: Dance history and patronage
+    keywords: [history, 'pre-?historic', temple dancer, devadasi, chola, mahabharat, ramayan, malavik, 'anti-?nautch', rukmini, balasaraswati, vazhuvoor, ramaiah, bani]
+    points:
+      - "Prehistoric: Bhimbetka rock paintings, Mohenjo-daro 'dancing girl' bronze."
+      - "Literary references: Mahabharata (Arjuna as Brihannala teaching Uttara), Ramayana (nata, nartaka), Malavikagnimitram (Kalidasa – Malavika's dance contest, chalika)."
+      - "Cholas: Rajaraja I's Thanjavur temple with 400 dancers and karana sculptures; temple dancers classified as rajadasi, devadasi, swadasi etc."
+      - "Anti-nautch movement (1892 onwards; Devadasi Act 1947): Rukmini Devi Arundale (Kalakshetra 1936) reformed and sanskritised; E. Krishna Iyer campaigned for revival."
+      - "T. Balasaraswati: hereditary tradition, unmatched abhinaya, music-dance unity."
+      - "Vazhuvoor Ramaiah Pillai: Vazhuvoor bani – graceful, lyrical, film dancers; other banis – Pandanallur (Meenakshisundaram Pillai), Kalakshetra."
+    mindmap:
+      Ancient: [Bhimbetka, Indus, epics, Kalidasa]
+      Medieval: [Chola temples, devadasis]
+      Modern: [anti-nautch, Rukmini Devi, Balasaraswati, banis]
+  - name: Dance theory and lakshana granthas
+    keywords: [natyasastra, natyashastra, triad, vritti, pravritti, sadharan, meyppadu, tolkapp, nayika, lakshana, rasa, abhinaya]
+    points:
+      - "Triad: nritta (pure dance), nritya (expressive dance), natya (drama) – Natyashastra, Abhinaya Darpana, Sangita Ratnakara."
+      - "Vrittis (styles): Bharati (speech), Sattvati (mental), Kaishiki (graceful), Arabhati (vigorous); Pravrittis (regional): Avanti, Dakshinatya, Odra-Magadhi, Panchali."
+      - "Sadharanikarana (Bhattanayaka): generalisation that lets the spectator relish emotion universally."
+      - "Meyppadu (Tolkappiyam): eight emotions – nakai, azhukai, ilivaral, marutkai, accam, perumitam, vekuli, uvakai."
+      - "Ashta nayikas: vasakasajjika, virahotkanthita, svadhinabhartruka, kalahantarita, khandita, vipralabdha, proshitabhartruka, abhisarika."
+    mnemonic: "Vrittis 'B-S-K-A' = Bharati, Sattvati, Kaishiki, Arabhati."
+    mindmap:
+      Texts: [Natyashastra, Abhinaya Darpana, Tolkappiyam]
+      Concepts: [triad, vritti, pravritti, rasa]
+      Characters: [ashta nayikas]
+  - name: Hastas, compositions, music and tala
+    keywords: [samyuta, asamyuta, viniyoga, kapitha, kapita, hasta, composition, vaggeyakara, saptatala, tala, rhythm, music]
+    points:
+      - "Abhinaya Darpana: 28 asamyuta (single) and 23/24 samyuta (combined) hastas; kapittha – holding cymbals, milking, Lakshmi, Saraswati."
+      - "Margam (Tanjore Quartet): alarippu, jatiswaram, sabdam, varnam, padam, javali, tillana."
+      - "Sapta talas: Dhruva, Matya, Rupaka, Jhampa, Triputa, Ata, Eka with 5 jatis = 35."
+    mnemonic: "Margam 'A-J-S-V-P-J-T'."
+    mindmap:
+      Hastas: [asamyuta, samyuta, viniyoga]
+      Repertoire: [alarippu to tillana]
+      Rhythm: [sapta talas, jatis]
+  - name: Folk dance and world theatre
+    keywords: [chau, folk, tribal, japanese, noh, kabuki, stanislavsk, stainslavsk, stanislav, theatre]
+    points:
+      - "Chau (Odisha–Jharkhand–Bengal): masked martial dance (Purulia, Seraikela; Mayurbhanj unmasked); UNESCO intangible heritage 2010."
+      - "Japanese theatre: Noh (masked, Zen, slow, supernatural themes), Kabuki (popular, stylised make-up, onnagata), Bunraku (puppets)."
+      - "Stanislavski's system: given circumstances, emotional memory, 'magic if', objectives – realistic acting."
+    mindmap:
+      India: [Chau, folk forms]
+      World: [Noh, Kabuki, Stanislavski]
