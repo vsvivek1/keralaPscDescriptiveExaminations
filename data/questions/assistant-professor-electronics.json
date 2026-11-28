@@ -178,7 +178,7 @@
  {
   "n": 18,
   "marks": 6,
-  "text": "4 1.5 MHz information signal with a dynamic range of 64 mW is sampled, quantized and encoded using @ direct binary code. The quantization is linear with 512 levels. Determine maximum possible bit deviation and amplitude of one quantization level.  -3- 112/23",
+  "text": "1.5 MHz information signal with a dynamic range of 64 mW is sampled, quantized and encoded using @ direct binary code. The quantization is linear with 512 levels. Determine maximum possible bit deviation and amplitude of one quantization level.  -3- 112/23",
   "ml": "",
   "id": "2023-119-q18",
   "paper": "2023-119-assistant-professor-electronics",

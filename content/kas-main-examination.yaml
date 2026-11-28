@@ -7,7 +7,7 @@ exam_pattern: >-
   20 questions of 5 marks each, printed in English plus Malayalam/Kannada/Tamil.
 topics:
   - name: Ancient and medieval India
-    keywords: [harappa, indus, asoka, dhamma, maurya, gupta, vedic, buddh, jain, sultan, mughal, kakatiya, chola, vijayanagar, bhakti, sufi, medieval, ancient]
+    keywords: [harappa, indus, asoka, dhamma, maurya, gupta, vedic, buddh, jain, sultan, mughal, kakatiya, chola, vijayanagar, bhakti, sufi, medieval, ancient, "akbar", "16", "century india", "common people"]
     points:
       - "Harappan cities: grid plan, baked-brick covered drains, Great Bath (Mohenjo-daro), dockyard (Lothal), reservoirs and water harvesting (Dholavira)."
       - "Asoka's Dhamma: ethical code (tolerance, non-violence, respect for elders, welfare); spread through rock and pillar edicts and Dhamma-mahamattas. Debate: personal Buddhist faith vs. political tool to hold a diverse empire together (Romila Thapar)."
@@ -37,7 +37,7 @@ topics:
 
           **Conclusion:** Dhamma was best seen as a *social-ethical policy* drawing on Buddhist values but used by the state to create harmony and legitimacy (Romila Thapar's view).
   - name: Modern India and the freedom movement
-    keywords: [freedom, national movement, congress, lahore, karachi, drain of wealth, gandhi, british, colonial, swadeshi, partition, independence, constitution making, constituent assembly]
+    keywords: [freedom, national movement, congress, lahore, karachi, drain of wealth, gandhi, british, colonial, swadeshi, partition, independence, constitution making, constituent assembly, "ryotwari", "permanent settlement", "hunter", "commercialisation", "capitalist development", "colonies"]
     points:
       - "Drain of Wealth (Dadabhai Naoroji, *Poverty and Un-British Rule in India*, 1901): home charges, salaries, interest and profits sent to Britain; turned the critique of colonialism economic and fed the Swadeshi and Purna Swaraj demands."
       - "Lahore session 1929 (Nehru president): Purna Swaraj resolution, tricolour hoisted on 31 Dec, 26 Jan 1930 Independence Day, launched Civil Disobedience."
@@ -51,7 +51,7 @@ topics:
       Mass movements: [Non-cooperation, Civil Disobedience, Quit India]
       Nation building: [Constituent Assembly, linguistic states, Kerala 1956]
   - name: Kerala history and social reform
-    keywords: [travancore, cochin, malabar, chera, kerala, breast cloth, channar, dharmarajyam, land of charity, vaikom, guruvayur, sree narayana, ayyankali, temple entry, renaissance, rosy, anna chandy, malayalam language]
+    keywords: [travancore, cochin, malabar, chera, kerala, breast cloth, channar, dharmarajyam, land of charity, vaikom, guruvayur, sree narayana, ayyankali, temple entry, renaissance, rosy, anna chandy, malayalam language, "praja sabha", "sri mulam", "ethnomedicine", "tribal"]
     points:
       - "Chera period (Sangam age): Muziris (Muchiri) the major port; pepper, pearls, ivory traded with Rome (Muziris papyrus, Pliny); Arab and Chinese trade later."
       - "'Dharmarajyam' / 'Land of Charity': Travancore rulers (Marthanda Varma's Thrippadidanam 1750) dedicated the state to Sree Padmanabha; Uttupura feeding houses, oottupura; Samuel Mateer's book *The Land of Charity* (1871)."
@@ -106,7 +106,7 @@ topics:
       Cinema: [Vigathakumaran, Nellu, Chemmeen]
       Language: [Malayalam origin, Vazhappally inscription]
   - name: Indian Constitution and polity
-    keywords: [constitution, amend, fundamental duties, fundamental rights, governor, gubernatorial, federal, parliament, president, election commission, election, basic feature, basic structure, emergency, directive, article, judiciary, supreme court, high court]
+    keywords: [constitution, amend, fundamental duties, fundamental rights, governor, gubernatorial, federal, parliament, president, election commission, election, basic feature, basic structure, emergency, directive, article, judiciary, supreme court, high court, "legislature", "judicial review", "union legislation", "list", "new states", "union territor", "centre-state", "judiciary"]
     points:
       - "Amendment (Art. 368): (1) simple majority of Parliament (outside Art. 368, e.g. new states), (2) special majority (2/3 present and voting + majority of total membership), (3) special majority + ratification by half the states (federal provisions). President must assent (24th Amendment). Limited by Basic Structure (Kesavananda Bharati 1973)."
       - "Fundamental Duties (Art. 51A, Part IV-A): added by 42nd Amendment 1976 on Swaran Singh Committee advice; 11 duties (11th added by 86th Amendment 2002: education of children 6–14); non-justiciable; inspired by USSR; Verma Committee (1999) on implementation."
@@ -136,7 +136,7 @@ topics:
 
           **Conclusion:** The process balances adaptability with protection of federalism and fundamental values; 106 amendments so far show its flexibility.
   - name: Governance, rights bodies and administrative law
-    keywords: [nhrc, human rights, quasi-judicial, natural justice, local self, panchayat, tribunal, governance, e-governance, smart governance, rti, lokayukta, ombudsman, civil service, administration, decentralisation]
+    keywords: [nhrc, human rights, quasi-judicial, natural justice, local self, panchayat, tribunal, governance, e-governance, smart governance, rti, lokayukta, ombudsman, civil service, administration, decentralisation, "rights of child", "convention"]
     points:
       - "Principles of natural justice: *nemo judex in causa sua* (no one judge in own cause – rule against bias), *audi alteram partem* (hear the other side), and reasoned decision (speaking order). Cases: A.K. Kraipak (1969), Maneka Gandhi (1978)."
       - "Quasi-judicial body: an agency with power to adjudicate like a court but not part of the judiciary (NHRC, tribunals, CIC, Election Commission in disputes). Advantages: expertise, speed, low cost, flexibility. Subject to judicial review under Art. 226/32 (L. Chandra Kumar 1997)."
@@ -157,7 +157,7 @@ topics:
       India's interest: [Global South, multipolarity, finance]
       Concerns: [China, anti-West image, consensus]
   - name: Science and technology
-    keywords: [csir, science, technology, innovation policy, artificial intelligence, ai, cyber, isro, gaganyaan, space, satellite, biotechnology, nuclear, quantum, digital]
+    keywords: [csir, science, technology, innovation policy, artificial intelligence, ai, cyber, isro, gaganyaan, space, satellite, biotechnology, nuclear, quantum, digital, "ayush", "mission shakti", "innovation", "scientist", "covid", "public health", "green chemistry", "coastline", "security"]
     points:
       - "CSIR (1942): 37 national labs; self-reliance contributions – Amul/milk powder, indelible ink (NPL), Swaraj tractor, Jaipur foot, generic drugs, Traditional Knowledge Digital Library (TKDL) to stop biopiracy, Covid tech."
       - "STIP 2020 (draft Science, Technology and Innovation Policy): decentralised, evidence-based; one nation one subscription; national STI observatory; doubling researchers and GERD; equity and inclusion; open science; strategic tech self-reliance; science diplomacy."
@@ -171,7 +171,7 @@ topics:
       Policy: [STIP 2020, Space Policy 2023, IndiaAI]
       Emerging tech: [AI, cyber security, quantum]
   - name: Energy, environment and climate
-    keywords: [energy, renewable, solar, grid, storage, net zero, paris, climate, nagoya, biopiracy, biodiversity, pollution, environment, first fuel, carbon, ecolog]
+    keywords: [energy, renewable, solar, grid, storage, net zero, paris, climate, nagoya, biopiracy, biodiversity, pollution, environment, first fuel, carbon, ecolog, "biopark", "johannesburg", "temperature change", "sdg", "sustainable development"]
     points:
       - "Energy efficiency as 'first fuel' (IEA): cheapest energy is the unit not consumed; India's PAT scheme, UJALA LEDs, BEE star labels, ECBC building code; cuts imports and emissions → net zero 2070 and energy security."
       - "Grid-scale storage needed for intermittent solar/wind (500 GW non-fossil by 2030): battery (BESS), pumped hydro; policy – Viability Gap Funding for BESS, storage obligations, PLI for ACC batteries, National Framework for Energy Storage."
@@ -184,7 +184,7 @@ topics:
       Climate regime: [UNFCCC, Kyoto, Paris, COP]
       Biodiversity: [CBD, Nagoya Protocol, biopiracy, BD Act]
   - name: Indian economy and planning
-    keywords: [plan model, mahalanobis, vakil, brahmananda, structural transformation, human development, hdi, crowd out, expenditure, capital expenditure, revenue expenditure, trade deficit, gdp, budget, fiscal, msme, udyam, railway, inflation, agriculture, krishi, poverty, reform]
+    keywords: [plan model, mahalanobis, vakil, brahmananda, structural transformation, human development, hdi, crowd out, expenditure, capital expenditure, revenue expenditure, trade deficit, gdp, budget, fiscal, msme, udyam, railway, inflation, agriculture, krishi, poverty, reform, "macro economic", "food security", "start-up", "startup", "trillion", "gst", "foreign trade", "niti", "planning commission", "creative destruction", "current account", "banking", "financial relation", "micro, small"]
     points:
       - "Vakil–Brahmananda 'wage-goods model' (1956) critiqued the Mahalanobis (Second Plan) heavy-industry model: shortage of wage goods (food), not capital, limits growth; stressed agriculture and labour-intensive consumer goods to use disguised unemployment."
       - "Structural transformation: shift of output and labour from agriculture to industry and services. India's feature: jump to services without a large manufacturing phase; agriculture still employs ~45% of workers."
@@ -202,7 +202,7 @@ topics:
       External sector: [trade deficit, CAD, exports]
       Sectors: [agriculture schemes, MSME, railways]
   - name: Kerala economy and development
-    keywords: [kudumbashree, year of enterprises, kerala model, demographic, ageing, migration, remittance, kerala economy, kiifb, disaster, flood, coastal erosion, livelihood]
+    keywords: [kudumbashree, year of enterprises, kerala model, demographic, ageing, migration, remittance, kerala economy, kiifb, disaster, flood, coastal erosion, livelihood, "life housing", "lakh housing", "literacy", "return emigration", "rice", "revenue", "gsdp", "panchayat", "iso"]
     points:
       - "Kudumbashree (1998): 46 lakh women in NHGs; agriculture via JLG collective farming (~70,000 groups), lease land farming, Samagra projects, Nutrimix, fish/dairy units → food security, women's income."
       - "Year of Enterprises (2022–23 onward): target 1 lakh enterprises per year; interns in every LSG, MSME clinics, loans at 4%, single-window K-SWIFT; 2.0 and 3.0 focus on scale-up ('Mission 1000' to make 1000 MSMEs ₹100 cr firms)."
@@ -213,7 +213,7 @@ topics:
       Enterprise: [Year of Enterprises, K-SWIFT, start-ups]
       Challenges: [ageing, migration, disasters, fiscal stress]
   - name: Physical geography and disasters
-    keywords: [karst, terra rossa, tropical cyclone, cyclone, climatology, desert, landslide, western ghats, geomorph, monsoon, atmospheric circulation, continentality, relief]
+    keywords: [karst, terra rossa, tropical cyclone, cyclone, climatology, desert, landslide, western ghats, geomorph, monsoon, atmospheric circulation, continentality, relief, "barycenter", "earth-moon", "slump", "subterranean", "suburban", "gulf", "arctic", "date line", "ring of fire", "earthquake", "epicentre", "intermontane", "troposphere", "rainfall", "heat balance", "realms", "agro-ecological", "globaliz"]
     points:
       - "Karst topography: landforms on soluble limestone/dolomite formed by carbonation solution – sinkholes, caves, stalactites/stalagmites, uvalas, poljes. Needs pure jointed limestone, rainfall, water table depth. Terra rossa: red clay residual soil left on limestone in Mediterranean climates (iron oxide)."
       - "Tropical cyclone formation: SST > 26.5 °C to 50 m depth, Coriolis force (beyond 5° latitude), low vertical wind shear, pre-existing disturbance, humid mid-troposphere, upper-level divergence. Impacts: storm surge, winds, flooding."

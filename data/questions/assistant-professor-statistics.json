@@ -2,7 +2,7 @@
  {
   "n": 1,
   "marks": 3,
-  "text": "വീ 1. A point is chosen at random inside a circle. Find the probability that the point is more close to the “centre of the circle than the circumference of the circle",
+  "text": "A point is chosen at random inside a circle. Find the probability that the point is more close to the “centre of the circle than the circumference of the circle",
   "ml": "",
   "id": "2021-168-q1",
   "paper": "2021-168-assistant-professor-statistics",
@@ -101,7 +101,7 @@
  {
   "n": 10,
   "marks": 3,
-  "text": "y 10. Explain the problem of auto-correlation in general regression model",
+  "text": "Explain the problem of auto-correlation in general regression model",
   "ml": "",
   "id": "2021-168-q10",
   "paper": "2021-168-assistant-professor-statistics",
@@ -156,7 +156,7 @@
  {
   "n": 15,
   "marks": 4,
-  "text": "y 15. If Xisa random variable with mean",
+  "text": "If Xisa random variable with mean",
   "ml": "",
   "id": "2021-168-q15",
   "paper": "2021-168-assistant-professor-statistics",
@@ -167,7 +167,7 @@
  {
   "n": 16,
   "marks": 4,
-  "text": "൦. Let X,, X,, .... X, be a random sample from a population having uniform distribution in the interval (u-v3 o, n+V3 0). Find the estimators of u and o by the method of moments",
+  "text": "Let X,, X,, .... X, be a random sample from a population having uniform distribution in the interval (u-v3 o, n+V3 0). Find the estimators of u and o by the method of moments",
   "ml": "",
   "id": "2021-168-q16",
   "paper": "2021-168-assistant-professor-statistics",
@@ -178,7 +178,7 @@
  {
   "n": 17,
   "marks": 4,
-  "text": "ക്‌ 17. Given H,: Median = 5. Compute T’, T-and T for the following observations : 6, 10, 3, 5, 2, 12",
+  "text": "Given H,: Median = 5. Compute T’, T-and T for the following observations : 6, 10, 3, 5, 2, 12",
   "ml": "",
   "id": "2021-168-q17",
   "paper": "2021-168-assistant-professor-statistics",
@@ -266,7 +266,7 @@
  {
   "n": 25,
   "marks": 5,
-  "text": "7. \\n the general linear model Y = XB+U, with usual notations and if U follows N, (0, 0°, |,), derive an unbiased estimator for",
+  "text": "n the general linear model Y = XB+U, with usual notations and if U follows N, (0, 0°, |,), derive an unbiased estimator for",
   "ml": "റ",
   "id": "2021-168-q25",
   "paper": "2021-168-assistant-professor-statistics",

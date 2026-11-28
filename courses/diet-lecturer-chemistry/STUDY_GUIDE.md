@@ -36,7 +36,7 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - [2023] Magnetite (Fe,0,) is a mineral contain Fe* and Fe* ions in its crystal lattice. Explain inverse spinal structure using FeO, as an example (3 marks)
 - [2023] “Organic compounds can be aromatic and anti-aromatic™. Substantiate this statement using suitable examples (3 marks)
 - [2023] A first order reaction takes 12 hours for completing 90% of the reaction, How many hours will it take to complete 80% of the reaction ? What is its half-life period ? (3 marks)
-- [2023] [NiCI,]* and [Ni{CO},) are two species with same co-ordination number. Are both of them have same structure ? Explain the structure and magnetic property of both the species. Atomic Number of Ni= 28 (4 marks)
+- [2023] NiCI,]* and [Ni{CO},) are two species with same co-ordination number. Are both of them have same structure ? Explain the structure and magnetic property of both the species. Atomic Number of Ni= 28 (4 marks)
 - [2023] What is coupling reaction ? Explain Heck coupling (4 marks)
 - [2023] How will CD and ORD help us in determining the absolute configuration of metal complexes ?  FT (4 marks)
 - [2023] Which of the following compounds give Cannizzaro reaction and Aldol condensation ?  a) CH.CHO b) HCHO c] C,H,CHO d) CH,CH.CHO Write the mechanism of Aldol condensation using one of the above compounds (4 marks)

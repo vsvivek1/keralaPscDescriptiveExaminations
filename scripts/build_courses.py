@@ -138,7 +138,7 @@ def build_course(name, meta):
         return (sum(q["marks"] or 4 for q in l), len(l))
 
     tnames = [t["name"] for t in topics] + [k for k in by_topic if k not in {t["name"] for t in topics}]
-    ranked = sorted(tnames, key=lambda t: weight(t), reverse=True)
+    ranked = sorted(tnames, key=lambda t: (t != "Other / unmapped", weight(t)), reverse=True)
     papers = sorted({q["paper"] for q in qs})
     years = sorted({q["year"] for q in qs if q.get("year")})
     tmap = {t["name"]: t for t in topics}

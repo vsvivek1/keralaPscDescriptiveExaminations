@@ -167,7 +167,7 @@
  {
   "n": 16,
   "marks": 5,
-  "text": "|! Fourier transform of f(x) is F(S), prove that Fourier transform of f(x) cos ax is ; [f(s—a)+ f(s +a)]..  P.T.O. . Briefly explain semi-emperical mass formula.  %",
+  "text": "Fourier transform of f(x) is F(S), prove that Fourier transform of f(x) cos ax is ; [f(s—a)+ f(s +a)]..  P.T.O. . Briefly explain semi-emperical mass formula.  %",
   "ml": "",
   "id": "2021-188-q16",
   "paper": "2021-188-assistant-professor-physics",

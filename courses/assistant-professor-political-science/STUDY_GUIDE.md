@@ -23,7 +23,7 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 
 ### Past questions (practice)
 
-- [2022] a3; 14. ao. 16. 17. Define political culture (3 marks)
+- [2022] Define political culture (3 marks)
 - [2022] Essential condition for the successful working of democracy (3 marks)
 - [2022] What are the agencies of public opinion ? (3 marks)
 - [2022] Write a note on (3 marks)

@@ -38,7 +38,7 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - [2021] Aparticle in the infinite square well potential V(x) = is prepared in a state coo, otherwise sin3| |, o<x<a with the wave function (x)= a) . Find the expectation value of the 0, otherwise energy of the particle (4 marks)
 - [2021] Let (൧, 9] be canonical variables. Check whether the following transformations are canonical ര 1 a) (Q, P) = (q tan p, log (sin p)) b) (Q, P) = (2, q ) (4 marks)
 - [2021] Find the values of a and b for which the force F =(axy +z°)i +x’) +bxz’k is conservative (4 marks)
-- [2021] |! Fourier transform of f(x) is F(S), prove that Fourier transform of f(x) cos ax is ; [f(s—a)+ f(s +a)]..  P.T.O. . Briefly explain semi-emperical mass formula.  % (5 marks)
+- [2021] Fourier transform of f(x) is F(S), prove that Fourier transform of f(x) cos ax is ; [f(s—a)+ f(s +a)]..  P.T.O. . Briefly explain semi-emperical mass formula.  % (5 marks)
 - [2021] According to the shell model, what spins and parities should be expected for the ground state of following nuclei "Li, (5 marks)
 - [2021] Give the circuit of differential amplifier with one op-amp and derive the formula for its voltage gain (5 marks)
 - [2021] Explain the principle of Mossbauer spectroscopy based on recoilness emission and absorption (5 marks)

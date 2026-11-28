@@ -35,7 +35,7 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - [2023] What do you mean by ‘Criticism of Data’ in historical research ? Differentiate ‘External Criticism’ from ‘Internal Criticism’ ? (6 marks)
 - [2023] Fora quantum system of two identical particles, each of which can be in one of (3 marks)
 - [2023] Among the following interactions, which ones are allowed ? Which ones are forbidden ? Explain why ? a) a +p3K +5" (3 marks)
-- [2023] 6, and >, are normalised eigen functions corresponding to the same eigen value, If Jo." dt=d, where d is real, find normalised linear combinations (4 marks)
+- [2023] and >, are normalised eigen functions corresponding to the same eigen value, If Jo." dt=d, where d is real, find normalised linear combinations (4 marks)
 - [2023] Adeuteron gas is heated at temperature T. For which temperature nuclear process occur ? Which is the interaction involved 7  PTO. =, ments of inertia. |=, |, about its body fixed principal axes ring which allows frictionless (4 marks)
 - [2023] Arigid wheel has principal mo at its centre of mass to a bea stant w#0 and exert no x, y and 5 The wheel is attached axis. The wheel can rotate at con on about one space-fixed rotati torque on its bearing. what conditions must the components of ch satisfy ? Find o,, @, @, and hence || (6 marks)
 - [2023] State Residue theorem. Hence evaluate the integral are where 5 the circle (6 marks)

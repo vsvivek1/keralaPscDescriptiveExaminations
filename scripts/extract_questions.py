@@ -43,6 +43,16 @@ def split(text):
     return a
 
 
+def strip_lead(t):
+    # OCR junk + stray question numbers at the start, e.g. "J 1. ", "V11. ", "a3; 14. ao. 16. "
+    prev = None
+    while prev != t:
+        prev = t
+        t = re.sub(r"^(?:[^\sA-Za-z]{1,4}|[A-Za-z]{1,2}(?=\s*\d)|[a-z]{1,2}[.;:])?\s*\d{0,2}\s*[.,;:]?\s+(?=\S)", "", t, count=1) if re.match(r"^\S{1,4}\s+\d{1,2}\s*[.,;:]|^\S{0,4}\d{1,2}\s*[.,;:]\s", t) else t.strip()
+        t = re.sub(r"^[^\w(“‘\"']{1,3}\s*", "", t).strip()
+    return t
+
+
 def split_by_marks(text):
     """Fallback when question numbers were lost in OCR: each question ends with '(n Marks)'."""
     out, buf, n = [], [], 0
@@ -56,7 +66,7 @@ def split_by_marks(text):
             t = re.sub(r"^[^A-Za-z\u0D00-\u0D7F\u0900-\u0DFF\u0600-\u06FF]*\d{0,2}\s*[.,:;)]?\s*", "", t)
             buf = []
             mk = MARKS.findall(t)
-            t2 = MARKS.sub("", t).strip(" .;")
+            t2 = strip_lead(MARKS.sub("", t).strip(" .;"))
             if len(t2) >= 12:
                 marks = int(mk[-1]) if mk and 0 < int(mk[-1]) <= 40 else None
                 en, ml = split_lang(t2)
@@ -87,7 +97,7 @@ def split_numbered(text):
     for q in qs:
         t = re.sub(r"\s+", " ", " ".join(l for l in q["lines"] if l)).strip()
         mk = MARKS.findall(t)
-        t2 = MARKS.sub("", t).strip(" .;")
+        t2 = strip_lead(MARKS.sub("", t).strip(" .;"))
         if len(t2) < 12:
             continue
         marks = int(mk[-1]) if mk and 0 < int(mk[-1]) <= 40 else None

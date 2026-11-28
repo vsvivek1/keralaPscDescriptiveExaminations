@@ -26,7 +26,7 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - [2023] How can educators effectively involve parents and caregivers in the learning process to support student success ? (4 marks)
 - [2023] Discuss any four digital learning initiatives taken by Indian Government for educational purpose (4 marks)
 - [2023] Discuss the role of mental imagery in the process of thinking (4 marks)
-- [2023] |llustrate the different maxims of teaching (4 marks)
+- [2023] llustrate the different maxims of teaching (4 marks)
 - [2023] What are the process and product of research ? Which are the different types of research reports ? (4 marks)
 - [2023] What role does community play in promoting diversity, equity and inclusion in educational environments ? (6 marks)
 - [2023] What is ICT ? Explain the potentials and disadvantages of using ICT in education (6 marks)
