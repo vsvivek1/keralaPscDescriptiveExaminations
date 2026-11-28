@@ -1,0 +1,28 @@
+course: Fine Arts College Lecturer - Sculpture
+exam_pattern: >-
+  Descriptive paper for Junior Lecturer in Sculpture. Covers Western and
+  Indian sculpture history, modern and contemporary sculpture, Kerala
+  traditions and technical knowledge of materials (clay, metal, stone).
+include: [_shared/art-history.yaml]
+topics:
+  - name: "Sculpture materials and technique"
+    keywords: [stainless, terracotta, clay, earthenware, stoneware, porcelain, firing, murti, linear, material, bronze, casting]
+    points:
+      - "Grade 316 stainless steel suits outdoor and coastal sculpture – molybdenum (2–3%) gives better corrosion resistance than 304."
+      - "Terracotta clay: kaolinite and other clay minerals, silica (quartz), feldspar, iron oxide (red colour), organic matter; often grog added."
+      - "Firing: earthenware ~1000–1150°C (porous), stoneware ~1200–1300°C (vitrified), porcelain ~1250–1400°C (translucent)."
+      - "Linear sculpture: line in space – wire and rod works (Calder, Gabo, Julio González)."
+      - "Lost-wax (cire perdue) casting: wax model → clay mould → melt wax → pour bronze (Chola bronzes, Swamimalai)."
+    mnemonic: "Firing order 'E-S-P' rises: Earthenware < Stoneware < Porcelain."
+    mindmap:
+      Clay: [terracotta, earthenware, stoneware, porcelain]
+      Metal: [bronze casting, stainless 304 vs 316]
+      Form: [linear, mass, kinetic]
+  - name: "Kerala and Indian craft traditions"
+    keywords: [kerala wooden, wooden, traditional kerala, handicraft, craftsman, viswakarma]
+    points:
+      - "Kerala wooden sculpture: temple brackets, ceilings (navagraha), dark polished jackwood and teak, ornate jewellery, Ramayana themes."
+      - "Traditional craft communities (Vishwakarma): carpenters, metal-casters (Aranmula, Mannar), stone-carvers."
+    mindmap:
+      Kerala: [wood carving, bronze, murals]
+      Crafts: [Vishwakarma guilds]

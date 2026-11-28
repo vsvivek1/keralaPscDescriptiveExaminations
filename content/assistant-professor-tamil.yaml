@@ -1,0 +1,62 @@
+course: Assistant Professor - Tamil
+exam_pattern: >-
+  Descriptive paper (in Tamil) for Assistant Professor in Tamil. Covers Sangam
+  and epic literature, Thirukkural, grammar (Tolkappiyam, Nannool, Dandi
+  Alankaram), modern poetry, literary criticism, folklore and Dravidian
+  linguistics.
+topics:
+  - name: Sangam literature (சங்க இலக்கியம்)
+    keywords: [ஆற்றுப்படை, பதிற்றுப்பத்து, சங்க, புறநானூறு, அகநானூறு, குறுந்தொகை, இடஞ்சுட்டி]
+    points:
+      - "Ettuthogai (8 anthologies) and Pattuppattu (10 idylls); akam (love) and puram (war, ethics) themes."
+      - "Arruppadai: a bard guides another bard to a patron; Sirupanarruppadai (Nallur Nattathanar on Nalliyakodan) is rich in similes."
+      - "Pathirruppathu: ten poets on ten Chera kings, each decade with a pathikam."
+      - "For 'இடஞ்சுட்டி விளக்குக': name the work, poet, context (situation), meaning and literary beauty."
+    mnemonic: "இடஞ்சுட்டல் 'நூல்-ஆசிரியர்-சூழல்-பொருள்-நயம்'."
+    mindmap:
+      Collections: [Ettuthogai, Pattuppattu]
+      Genres: [akam, puram, arruppadai]
+  - name: Epics and medieval literature
+    keywords: [சிலம்பு, சிலப்பதிகார, மாதவி, கண்ணகி, பரணி, கலிங்கத்து, பத்தினி, காப்பிய]
+    points:
+      - "Silappathikaram (Ilango Adigal): Kannagi, Kovalan, Madhavi; pattini worship, three truths (fate, chastity, justice)."
+      - "Madhavi was skilled in dance, music (yazh) and the 64 arts."
+      - "Kalingathu Parani (Jayamkondar) on Kulothunga I's Kalinga war; parani genre of war poetry."
+    mindmap:
+      Epics: [Silappathikaram, Manimekalai]
+      Parani: [Kalingathu Parani]
+  - name: Thirukkural and ethics literature
+    keywords: [திருவள்ளுவர், குறள், அறம், நிறை]
+    points:
+      - "Thirukkural: 1330 couplets in three books – Aram (virtue), Porul (wealth), Inbam (love)."
+      - "Valluvar insists on self-restraint (நிறை) for men as well as women – a gender-equal ethic."
+    mindmap:
+      Structure: [Aram, Porul, Inbam]
+      Values: [self-control, truth, justice]
+  - name: Grammar (இலக்கணம்)
+    keywords: [தொல்காப்பிய, நன்னூல், உவம, அணி, தண்டி, சந்தி, இரட்டை, உயிரொலி, போன்மை, பொற்கோ]
+    points:
+      - "Tolkappiyam: Ezhuthu, Sol and Porul atikaram; Uvamaiyiyal deals with simile types (vinai, payan, mey, uru)."
+      - "Nannool (Pavanandi) and Tolkappiyam on the origin of vowel sounds (place and effort of articulation)."
+      - "Dandi Alankaram: uvamai ani as the chief figure of speech, with its varieties."
+      - "Irattaikilavi vs adukkuthodar: double words that lose meaning when split vs repeated words for emphasis."
+    mindmap:
+      Works: [Tolkappiyam, Nannool, Dandi Alankaram]
+      Topics: [phonology, sandhi, similes, figures of speech]
+  - name: Modern literature and criticism
+    keywords: [அப்துல், ரகுமான், கவிதை, கவிஞர், ஃபிராய்டு, தமிழண்ணல், திறனாய், 'மு\.வ']
+    points:
+      - "Abdul Rahman (Kavikko) – modern poet who critiques superstition and blind belief."
+      - "Freud's three levels of personality: id, ego, superego – used in psychoanalytic criticism."
+      - "Tamilannal's four-way literary approach; Mu. Varadarasanar on pattini worship in Silambu."
+    mindmap:
+      Poets: [Bharathi, Bharathidasan, Abdul Rahman]
+      Criticism: [psychoanalytic, Tamilannal]
+  - name: Folklore and Dravidian linguistics
+    keywords: [நாட்டுப்புற, திராவிட, மலையாள, கேரள, மொழி]
+    points:
+      - "Kerala's contribution to Indian folklore studies: collections of folk songs, theyyam and padayani research."
+      - "Malayalam among Dravidian languages: loss of personal endings in verbs, strong Sanskrit influence, nasal assimilation."
+    mindmap:
+      Folklore: [folk songs, arts, Kerala studies]
+      Linguistics: [Dravidian family, Malayalam features]

@@ -1,0 +1,41 @@
+course: Assistant Professor - Teacher Education (Education Technology)
+exam_pattern: >-
+  Descriptive paper for Assistant Professor (Education Technology) in Teacher
+  Education colleges. Mixes foundations of education (philosophy, sociology,
+  psychology, research) with educational technology – systems approach,
+  multimedia, blended learning, e-resources, AI and cyber law.
+include: [_shared/teacher-education.yaml]
+topics:
+  - name: "Ed-tech: philosophy and sociology of education"
+    keywords: [vedant, philosoph, sree narayana, gandhi, cultural lag, liberalisation, nep]
+    points:
+      - "Vedanta: unity of self, inner knowledge, guru–shishya dialogue, meditation and self-realisation → reflective, learner-centred pedagogy."
+      - "Gandhi (Nai Talim, 1937): craft-centred, mother tongue, self-reliance; Sree Narayana Guru: 'Educate to be free, organise to be strong', education for social equality."
+      - "Cultural lag (Ogburn): material culture changes faster than non-material values – teachers bridge the gap, e.g. digital ethics."
+      - "NEP 2020: 5+3+3+4 structure, mother tongue till Grade 5, multidisciplinary, ABC credits, 4-year ITEP for teachers."
+    mindmap:
+      Indian thinkers: [Vedanta, Gandhi, Sree Narayana Guru, Tagore]
+      Society: [cultural lag, liberalisation, NEP 2020]
+  - name: "Ed-tech: systems approach and media"
+    keywords: [systems approach, 'chalk ?board', 'multi-?media', blended, resource cent, nmei, ciet, cemca, media, mind mapping]
+    points:
+      - "Systems approach: analyse needs → set objectives → design → select media and methods → implement → evaluate → feedback."
+      - "Blended learning types: rotation, flex, à la carte, enriched virtual; flipped classroom is a rotation model."
+      - "Resource centres: CIET (NCERT, 1984), SIET, EMMRC, CEMCA, NMEICT (SWAYAM, e-PG Pathshala)."
+      - "Chalkboard is cheap, flexible and interactive, but multimedia adds visuals, simulation and self-pacing – best used together."
+    mnemonic: "Systems approach 'A-O-D-M-I-E-F' = Analyse, Objectives, Design, Media, Implement, Evaluate, Feedback."
+    mindmap:
+      Approach: [systems approach, instructional design]
+      Media: [chalkboard, multimedia, blended]
+      Agencies: [CIET, SIET, CEMCA, NMEICT]
+  - name: "Ed-tech: digital learning, AI and cyber law"
+    keywords: [cyber, it act, virtual librar, web resource, ai, artificial, robot, 'e-?learning', mooc, swayam]
+    points:
+      - "IT Act 2000: legal recognition of e-records and digital signatures, cyber offences, CERT-In; 2008 amendment added Sec 66A (struck down 2015, Shreya Singhal), 66C identity theft, 66E privacy, 66F cyber terrorism."
+      - "Cyber crime types: hacking, phishing, cyberbullying, identity theft, ransomware; prevention – strong passwords, 2FA, awareness, reporting at cybercrime.gov.in."
+      - "AI and robotics: personalised tutoring, analytics, automated assessment; the teacher becomes mentor, facilitator and ethics guide."
+      - "Virtual libraries (NDLI, Shodhganga, INFLIBNET) support collaborative and interdisciplinary research."
+    mindmap:
+      Online: [MOOCs, virtual libraries, web resources]
+      AI: [personalisation, analytics, teacher role]
+      Law: [IT Act 2000, 2008 amendment, cyber safety]

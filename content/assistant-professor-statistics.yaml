@@ -1,0 +1,94 @@
+course: Assistant Professor - Statistics
+exam_pattern: >-
+  Descriptive paper for Assistant Professor in Statistics (Collegiate
+  Education). Questions span probability, distributions, estimation, testing,
+  sampling, design of experiments, multivariate analysis, regression and
+  stochastic processes, with short (2-5 mark) and long (10-15 mark) answers.
+topics:
+  - name: Probability and limit theorems
+    keywords: [probability, random variable, convergence, generating function, characteristic function, chebyshev, central limit, law of large, at random, expectation, moment]
+    points:
+      - "Axioms (Kolmogorov): P(A) ≥ 0, P(S) = 1, countable additivity; conditional probability and Bayes' theorem."
+      - "Modes of convergence: almost sure ⇒ in probability ⇒ in distribution; in r-th mean ⇒ in probability."
+      - "PGF G(s)=E(s^X) for non-negative integers; MGF M(t)=E(e^{tX}); characteristic function φ(t)=E(e^{itX}) always exists and determines the distribution."
+      - "Chebyshev: P(|X−μ| ≥ kσ) ≤ 1/k²; WLLN (Khinchin, iid with finite mean); CLT (Lindeberg–Lévy, iid finite variance)."
+    mnemonic: "Convergence ladder 'A-P-D': Almost sure → Probability → Distribution."
+    mindmap:
+      Basics: [axioms, conditional, Bayes]
+      Tools: [PGF, MGF, characteristic function]
+      Limits: [Chebyshev, WLLN, CLT, convergence modes]
+  - name: Probability distributions
+    keywords: [binomial, poisson, normal, weibull, exponential family, distribution, 'p\.d\.f', pdf, gamma, beta, uniform, joint, marginal, conditional]
+    points:
+      - "Binomial: mean np, variance npq; Poisson: mean = variance = λ; Normal: symmetric, mean = median = mode."
+      - "Exponential family: f(x;θ) = h(x)exp{η(θ)T(x) − A(θ)}; binomial, Poisson, normal, gamma belong; T(x) is sufficient."
+      - "Weibull f(x)=(k/λ)(x/λ)^{k−1}e^{−(x/λ)^k}; mean λΓ(1+1/k); used in reliability."
+      - "A valid pdf: f(x) ≥ 0 and ∫f = 1 – check both for 'is this a pdf' questions."
+    mindmap:
+      Discrete: [binomial, Poisson, geometric]
+      Continuous: [normal, exponential, gamma, Weibull]
+      Multivariate: [joint, marginal, conditional]
+  - name: Estimation theory
+    keywords: [unbiased, sufficien, fisher information, cramer, rao, maximum likelihood, mle, consistent, efficien, estimat, confidence interval, minimal]
+    points:
+      - "Unbiased: E(T)=θ; sample variance with divisor n−1 is unbiased for σ²."
+      - "Sufficiency: factorisation theorem f(x;θ)=g(T,θ)h(x); minimal sufficient = function of every other sufficient statistic."
+      - "Fisher information I(θ)=E[(∂logf/∂θ)²]; Cramér–Rao lower bound Var(T) ≥ 1/(nI(θ))."
+      - "Rao–Blackwell and Lehmann–Scheffé give the UMVUE; MLE is consistent, asymptotically normal and efficient."
+    mnemonic: "Good estimator 'CUES' = Consistent, Unbiased, Efficient, Sufficient."
+    mindmap:
+      Properties: [unbiased, consistent, efficient, sufficient]
+      Methods: [MLE, moments, least squares]
+      Bounds: [Fisher information, Cramér–Rao, UMVUE]
+  - name: Testing of hypotheses and non-parametric tests
+    keywords: [hypothesis, null, critical region, neyman, pearson, sprt, sequential, test, mann, whitney, median, sign, wilcoxon, chi, significance, proportion, coin]
+    points:
+      - "Type I error α (reject true H0), Type II β; power = 1 − β."
+      - "Neyman–Pearson lemma: best critical region where L1/L0 > k for simple vs simple hypotheses."
+      - "SPRT (Wald): continue while B < Λn < A, with A ≈ (1−β)/α and B ≈ β/(1−α)."
+      - "Non-parametric: sign test, Wilcoxon signed-rank (T+, T−), Mann–Whitney U, Kruskal–Wallis, run test – no normality assumption."
+    mnemonic: "NP lemma: 'Likelihood Ratio Large → Reject'."
+    mindmap:
+      Theory: [errors, power, NP lemma, LRT]
+      Sequential: [SPRT, OC and ASN]
+      Non-parametric: [sign, Wilcoxon, Mann–Whitney]
+  - name: Sampling theory
+    keywords: [sampling, sample, stratif, systematic, srs, simple random, cluster, non-random, population of]
+    points:
+      - "SRSWOR: Var(ȳ) = (1−f)S²/n with f = n/N; proportion p̂ has Var = (N−n)PQ/((N−1)n)."
+      - "Stratified sampling: proportional (n_h ∝ N_h) and Neyman (n_h ∝ N_h S_h) allocation."
+      - "Systematic sampling (N = nk): pick a random start then every k-th unit; efficient when ordering is linear but bad with periodicity."
+      - "Random (probability) sampling allows error estimation; non-random (judgement, quota, convenience) does not."
+    mindmap:
+      Probability: [SRS, stratified, systematic, cluster]
+      Non-probability: [quota, judgement, convenience]
+      Errors: [sampling, non-sampling]
+  - name: Design of experiments
+    keywords: [latin square, design, bibd, block, anova, factorial, treatment, randomi]
+    points:
+      - "Principles (Fisher): randomisation, replication, local control."
+      - "CRD → RBD → LSD: LSD controls two sources of variation (rows and columns); each treatment once per row and column."
+      - "BIBD (v,b,r,k,λ): bk = vr, λ(v−1) = r(k−1), Fisher's inequality b ≥ v; resolvable BIBD gives b ≥ v + r − 1."
+    mnemonic: "Fisher's 3 R's: Randomise, Replicate, Restrict (local control)."
+    mindmap:
+      Principles: [randomisation, replication, local control]
+      Designs: [CRD, RBD, LSD, BIBD, factorial]
+  - name: Multivariate analysis and linear models
+    keywords: [multivariate, hotelling, n_p, wishart, quadratic form, matrix, idempotent, rank, linear model, regression, 'auto-?correlation', principal]
+    points:
+      - "Hotelling's T² = n(x̄−μ0)'S⁻¹(x̄−μ0); multivariate analogue of the t-test."
+      - "Quadratic form x'Ax; if A idempotent and x ~ N(0,I) then x'Ax ~ χ² with rank(A) d.f."
+      - "Linear model Y = Xβ + U: OLS β̂ = (X'X)⁻¹X'Y; BLUE under Gauss–Markov."
+      - "Autocorrelation: OLS stays unbiased but inefficient, standard errors are biased; detect with Durbin–Watson, remedy with GLS."
+    mindmap:
+      Multivariate: [multivariate normal, Hotelling T², PCA]
+      Linear models: [OLS, Gauss–Markov, GLS]
+      Problems: [autocorrelation, multicollinearity, heteroscedasticity]
+  - name: Stochastic processes
+    keywords: [markov, transition, ergodic, stochastic, chain, queue, poisson process]
+    points:
+      - "Markov chain: future depends only on present; transition matrix P with rows summing to 1."
+      - "Ergodic theorem: an irreducible aperiodic positive-recurrent chain has a unique stationary π = πP with limiting probabilities π."
+    mindmap:
+      Chains: [transition matrix, classification, stationary distribution]
+      Processes: [Poisson process, birth-death, queues]

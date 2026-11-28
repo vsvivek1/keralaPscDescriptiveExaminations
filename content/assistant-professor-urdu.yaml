@@ -1,0 +1,26 @@
+course: Assistant Professor - Urdu
+exam_pattern: >-
+  Descriptive paper (in Urdu) for Assistant Professor in Urdu. The available
+  past paper OCR is of poor quality, so these notes cover the core syllabus –
+  prosody, ghazal and rubai, Urdu prose, Sir Syed and Aligarh, Iqbal and
+  Progressive writing.
+topics:
+  - name: Urdu poetry and prosody
+    keywords: [".", عروض, ربا, غزل, شاعر, نظم, اقبال, میر, غالب]
+    points:
+      - "Ilm-e-Arooz (prosody): bahr (metre), arkan, taqti (scansion)."
+      - "Rubai: four-line poem in 24 specific metres; Amjad Hyderabadi famed for rubai."
+      - "Ghazal masters: Wali Dakani, Mir, Ghalib; nazm: Nazir Akbarabadi, Iqbal, Josh."
+      - "Iqbal: khudi (selfhood), Bang-e-Dara, Bal-e-Jibril."
+    mindmap:
+      Forms: [ghazal, rubai, nazm, marsiya]
+      Poets: [Mir, Ghalib, Iqbal, Amjad Hyderabadi]
+  - name: Urdu prose and literary movements
+    keywords: [سرسید, سید, نثر, افسانہ, ناول, ترقی, داستان, باغ و بہار, ادب]
+    points:
+      - "Sir Syed Ahmad Khan: Aligarh movement, Tahzeeb-ul-Akhlaq, simple purposeful prose."
+      - "Bagh-o-Bahar (Mir Amman, Fort William College 1801) – milestone of simple prose."
+      - "Progressive Writers' Movement (1936): Premchand presided; realism and social change."
+    mindmap:
+      Prose: [dastan, novel, afsana]
+      Movements: [Aligarh, Progressive, modernism]

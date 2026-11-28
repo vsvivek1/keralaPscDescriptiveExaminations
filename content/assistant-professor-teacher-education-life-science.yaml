@@ -1,0 +1,30 @@
+course: Assistant Professor - Teacher Education (Life Science)
+exam_pattern: >-
+  Descriptive paper for Assistant Professor (Life Science / Biology methods) in
+  Teacher Education colleges. Covers foundations of education, research,
+  community engagement and the pedagogy of biology.
+include: [_shared/teacher-education.yaml]
+topics:
+  - name: "Biology pedagogy"
+    keywords: [biology, cellular, scientific attitude, scaffold, rubric, lesson plan, instructional planning, social inquiry, experiential, flipped, remedial, curriculum transaction]
+    points:
+      - "Scientific attitude: curiosity, open-mindedness, objectivity, suspended judgement, respect for evidence – develop through inquiry, lab work, discussing misconceptions."
+      - "Scaffolding (Vygotsky, ZPD): models, guiding questions, concept maps, partial worksheets, then fade support."
+      - "Rubric: criteria (content, teamwork, presentation, creativity) × levels (excellent to needs improvement) with descriptors."
+      - "Lesson plan: objectives (Bloom), entry behaviour, teaching–learning activities, resources, assessment, follow-up."
+      - "Experiential learning (Kolb): concrete experience → reflective observation → abstract conceptualisation → active experimentation."
+    mnemonic: "Kolb 'Do-Review-Learn-Apply'."
+    mindmap:
+      Planning: [lesson plan, unit plan, objectives]
+      Methods: [inquiry, experiential, flipped, scaffolding]
+      Assessment: [rubrics, remedial teaching]
+  - name: "Community development and research philosophy"
+    keywords: [shg, community, participatory, positivism, empiricism, related studies, review of literature]
+    points:
+      - "SHGs (Kudumbashree): savings, micro-credit, livelihood, women's empowerment, social capital."
+      - "Participatory methods: PRA, social mapping, focus groups, community action plans."
+      - "Positivism (Comte): only observable, measurable facts; empiricism (Locke, Hume): knowledge from sense experience."
+      - "Review of related literature guides the researcher – avoids duplication, sharpens the problem, suggests method and tools."
+    mindmap:
+      Community: [SHGs, participatory methods]
+      Research: [positivism, empiricism, literature review]

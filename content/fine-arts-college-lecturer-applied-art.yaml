@@ -1,0 +1,65 @@
+course: Fine Arts College Lecturer - Applied Art
+exam_pattern: >-
+  Descriptive paper for Lecturer in Applied Art. Covers advertising and
+  branding, typography and design, photography, illustration, digital media
+  and animation, and the history of Indian advertising.
+topics:
+  - name: Advertising, campaigns and media
+    keywords: [advertis, campaign, imc, media, market research, creative, communication, visuali, newspaper, internet, social and economic]
+    points:
+      - "Communication = sharing meaning; marketing = creating and delivering value; advertising = paid, identified, non-personal persuasion."
+      - "IMC: one consistent message across ads, PR, sales promotion, direct and digital marketing."
+      - "Campaign objectives (DAGMAR): awareness → comprehension → conviction → action; AIDA for copy."
+      - "Media choice factors: target audience, reach and frequency, cost (CPM), product type, message, competition, budget."
+      - "Indian newspaper advertising began with Hicky's Bengal Gazette (1780); early ads for goods, auctions and lost items."
+      - "Internet ads: search, display, social, video, email, influencer; plus targeting and measurement, minus ad fatigue, blockers, privacy."
+    mnemonic: "AIDA = Attention, Interest, Desire, Action."
+    mindmap:
+      Strategy: [IMC, DAGMAR, objectives]
+      Media: [print, TV, internet, outdoor]
+      Society: [economic role, ethics, ASCI]
+  - name: Branding and packaging
+    keywords: [brand, logo, packag, symbol, colour, color, fmcg]
+    points:
+      - "Brand equity (Aaker): awareness, perceived quality, associations, loyalty – value added by the name."
+      - "Brand identity is the whole system (name, colours, type, tone, values); the logo is one mark within it."
+      - "Colour psychology: red energy, blue trust, green nature; consistency raises recognition."
+      - "FMCG packaging: protect, inform, attract on shelf, convenience, brand cue – the 'silent salesman'."
+    mindmap:
+      Brand: [equity, identity, logo]
+      Packaging: [protection, shelf appeal, information]
+  - name: Typography and graphic design
+    keywords: [leading, kerning, tracking, type, calligraph, saturation, infographic, publication, layout, vector, raster, interaction design]
+    points:
+      - "Leading = space between lines; kerning = space between a pair of letters; tracking = uniform spacing over a range of text."
+      - "Colour: hue, saturation (purity/intensity), value (lightness)."
+      - "Vector images use mathematical paths (scalable – logos); raster images use pixels (photos, resolution-dependent)."
+      - "Publication design factors: audience, format, grid, typography hierarchy, images, white space, printing method."
+      - "Interaction design: designing user behaviour with digital products – usability, feedback, affordance."
+    mindmap:
+      Type: [leading, kerning, tracking, calligraphy]
+      Colour: [hue, saturation, value]
+      Digital: [vector, raster, infographics, UX]
+  - name: Photography
+    keywords: [photograph, iso, depth of field, exposure, press photo, camera]
+    points:
+      - "Exposure triangle: aperture (f-stop, depth of field), shutter speed (motion), ISO (sensor sensitivity – higher ISO, more noise)."
+      - "Depth of field: zone of acceptable sharpness; shallow with wide aperture, long lens, close subject."
+      - "History: camera obscura → Niépce (1826) → daguerreotype (1839) → Talbot's calotype → Kodak roll film (1888) → colour → digital (1975)."
+      - "Press photography: news value, truthfulness, timeliness, ethics."
+    mnemonic: "Exposure 'A-S-I' = Aperture, Shutter, ISO."
+    mindmap:
+      Technique: [exposure, depth of field, composition]
+      History: [daguerreotype, film, digital]
+      Genres: [press, advertising, portrait]
+  - name: Illustration, animation and new media
+    keywords: [illustrat, 'story ?board', animation, digital illustration, new media, picture, visual publicity, applied art, evaluation]
+    points:
+      - "Storyboard: sequence of panels with shots, action and dialogue – plans ads and films, saves cost, aligns team."
+      - "Animation types: traditional (cel), stop-motion, 2D vector, 3D CGI, motion graphics."
+      - "New media art: interactive, digital, networked works (net art, VR, AI art) – shape daily visual culture."
+      - "Pictures in ads: stop attention, show the product, evoke emotion, cross language barriers."
+    mindmap:
+      Planning: [visualisation, storyboard]
+      Forms: [illustration, animation, motion graphics]
+      New media: [interactive, VR, AI]

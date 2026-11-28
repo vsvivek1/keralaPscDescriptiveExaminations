@@ -1,0 +1,40 @@
+course: Assistant Professor - Teacher Education (Physical Science)
+exam_pattern: >-
+  Descriptive paper for Assistant Professor (Physical Science) in Teacher
+  Education colleges. Content questions from physics and chemistry
+  (mechanics, quantum, statistical, nuclear, electronics, solid state, food
+  chemistry) plus education pedagogy and research.
+include: [_shared/teacher-education.yaml]
+topics:
+  - name: "Physics content"
+    keywords: [metric tensor, lagrang, particle, quadrupole, quantum, operator, commute, identical particles, energy level, amplifier, lattice, bcc, packing, constrain]
+    points:
+      - "Metric tensor from line element ds² = g_ij dx^i dx^j; off-diagonal terms are halved (e.g. −6 dy dz gives g_yz = g_zy = −3)."
+      - "Lagrangian L = T − V; Euler–Lagrange d/dt(∂L/∂q̇) − ∂L/∂q = 0 for constrained motion."
+      - "Non-commuting operators [A,B] ≠ 0 cannot be measured simultaneously; uncertainty ΔAΔB ≥ ½|⟨[A,B]⟩|."
+      - "Two particles in three levels: MB 9 states, BE 6, FD 3."
+      - "BCC packing fraction = √3π/8 ≈ 0.68; atomic radius r = √3a/4."
+    mnemonic: "Statistics '9-6-3' for 2 particles in 3 levels: MB-BE-FD."
+    mindmap:
+      Mechanics: [Lagrangian, tensors]
+      Quantum and statistical: [operators, MB, BE, FD]
+      Solid state and electronics: [BCC, op-amps]
+  - name: "Chemistry content"
+    keywords: [iodine value, sodium benzoate, degrees of freedom, vibrational, preservative, fats]
+    points:
+      - "Iodine value = grams of iodine absorbed by 100 g of fat; measures unsaturation (high in drying oils)."
+      - "Sodium benzoate preserves food in acidic conditions as benzoic acid, which inhibits microbes."
+      - "Degrees of freedom: 3N total; non-linear molecule 3 translational + 3 rotational + (3N−6) vibrational; linear 3 + 2 + (3N−5)."
+    mindmap:
+      Food chemistry: [iodine value, preservatives]
+      Spectroscopy: [degrees of freedom]
+  - name: "Science education pedagogy and research"
+    keywords: [bloom, ict pedagogy, standardi, achievement test, triangulation, cross validation, reflective, multiple intelligence]
+    points:
+      - "Triangulation: use several data sources, methods or investigators to confirm findings; cross-validation tests a model on a separate sample."
+      - "Standardising an achievement test: plan (blueprint) → write items → try-out → item analysis → final form → reliability, validity, norms."
+      - "Gardner's intelligences: linguistic, logical-mathematical, spatial, musical, bodily-kinaesthetic, interpersonal, intrapersonal, naturalist."
+    mindmap:
+      Objectives: [Bloom's taxonomy]
+      Testing: [standardisation, item analysis]
+      Research: [triangulation, cross-validation]

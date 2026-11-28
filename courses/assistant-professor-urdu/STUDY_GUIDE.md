@@ -4,6 +4,10 @@
 - **Past questions extracted:** 20
 - **Syllabus:** not published separately; topics are taken from past papers
 
+## Exam pattern
+
+Descriptive paper (in Urdu) for Assistant Professor in Urdu. The available past paper OCR is of poor quality, so these notes cover the core syllabus – prosody, ghazal and rubai, Urdu prose, Sir Syed and Aligarh, Iqbal and Progressive writing.
+
 ## How to use this guide
 
 1. Study topics in the order below (most-asked first).
@@ -17,9 +21,34 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 
 | Rank | Topic | Questions | Marks |
 |---|---|---|---|
-| 1 | All questions (topics not yet mapped) | 20 | 79 |
+| 1 | Urdu poetry and prosody | 20 | 79 |
+| 2 | Urdu prose and literary movements | 0 | 0 |
 
-## 1. All questions (topics not yet mapped)
+## 1. Urdu poetry and prosody
+
+### Key points
+
+- Ilm-e-Arooz (prosody): bahr (metre), arkan, taqti (scansion).
+- Rubai: four-line poem in 24 specific metres; Amjad Hyderabadi famed for rubai.
+- Ghazal masters: Wali Dakani, Mir, Ghalib; nazm: Nazir Akbarabadi, Iqbal, Josh.
+- Iqbal: khudi (selfhood), Bang-e-Dara, Bal-e-Jibril.
+
+### Mind map
+
+```mermaid
+mindmap
+  root((Urdu poetry and prosody))
+    Forms
+      ghazal
+      rubai
+      nazm
+      marsiya
+    Poets
+      Mir
+      Ghalib
+      Iqbal
+      Amjad Hyderabadi
+```
 
 ### Past questions (practice)
 
@@ -44,15 +73,41 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - [2021] Marks) af ‏اقب لک کگری سرکھے پر اپنے خیلات فرام‎ 9
 - [2021] Marks) 2k ‏یں‎ h lat on ‏اور‎ (= a G ‏اور ان‎ GFE ele ‏پک وی‎ ye) ‏اور‎ ds yt
 
+## 2. Urdu prose and literary movements
+
+### Key points
+
+- Sir Syed Ahmad Khan: Aligarh movement, Tahzeeb-ul-Akhlaq, simple purposeful prose.
+- Bagh-o-Bahar (Mir Amman, Fort William College 1801) – milestone of simple prose.
+- Progressive Writers' Movement (1936): Premchand presided; realism and social change.
+
+### Mind map
+
+```mermaid
+mindmap
+  root((Urdu prose and literary movements))
+    Prose
+      dastan
+      novel
+      afsana
+    Movements
+      Aligarh
+      Progressive
+      modernism
+```
+
 ## 30-day spaced-repetition schedule
 
-- **Day 1:** LEARN: All questions (topics not yet mapped) (read notes, draw the mind map from memory, write 1 answer)
-- **Day 2:** REVISE: All questions (topics not yet mapped) (recall points blank-page, then check; flashcards)
-- **Day 4:** REVISE: All questions (topics not yet mapped) (recall points blank-page, then check; flashcards)
-- **Day 5:** MOCK: timed answer-writing, 5 past questions mixed from all topics
-- **Day 8:** REVISE: All questions (topics not yet mapped) (recall points blank-page, then check; flashcards)
+- **Day 1:** LEARN: Urdu poetry and prosody (read notes, draw the mind map from memory, write 1 answer)
+- **Day 2:** LEARN: Urdu prose and literary movements (read notes, draw the mind map from memory, write 1 answer); REVISE: Urdu poetry and prosody (recall points blank-page, then check; flashcards)
+- **Day 3:** REVISE: Urdu prose and literary movements (recall points blank-page, then check; flashcards)
+- **Day 4:** REVISE: Urdu poetry and prosody (recall points blank-page, then check; flashcards)
+- **Day 5:** REVISE: Urdu prose and literary movements (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
+- **Day 8:** REVISE: Urdu poetry and prosody (recall points blank-page, then check; flashcards)
+- **Day 9:** REVISE: Urdu prose and literary movements (recall points blank-page, then check; flashcards)
 - **Day 10:** MOCK: timed answer-writing, 5 past questions mixed from all topics
-- **Day 15:** REVISE: All questions (topics not yet mapped) (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
+- **Day 15:** REVISE: Urdu poetry and prosody (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
+- **Day 16:** REVISE: Urdu prose and literary movements (recall points blank-page, then check; flashcards)
 - **Day 20:** MOCK: timed answer-writing, 5 past questions mixed from all topics
 - **Day 25:** MOCK: timed answer-writing, 5 past questions mixed from all topics
 - **Day 30:** MOCK: timed answer-writing, 5 past questions mixed from all topics

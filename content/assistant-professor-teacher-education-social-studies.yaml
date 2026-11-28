@@ -1,0 +1,34 @@
+course: Assistant Professor - Teacher Education (Social Studies)
+exam_pattern: >-
+  Descriptive paper for Assistant Professor (Social Studies) in Teacher
+  Education colleges. Covers social science pedagogy, curriculum, ICT and
+  evaluation, plus content from history, geography, political science and
+  economics.
+include: [_shared/teacher-education.yaml]
+topics:
+  - name: "Social science pedagogy"
+    keywords: [social science, history, geography, correlat, pedagogic analysis, critical pedagogy, maxims, 'text ?book', project method, concept mapping, brain based, 'co-?operative', values]
+    points:
+      - "Pedagogic analysis: content analysis (concepts, facts, processes) → objectives → methods and activities → resources → evaluation tools."
+      - "Critical pedagogy (Freire): dialogue, problem-posing, conscientisation, questioning power – against 'banking education'."
+      - "Maxims of teaching: known to unknown, simple to complex, concrete to abstract, particular to general, analysis to synthesis."
+      - "Project method (Kilpatrick): situation → choosing → planning → executing → evaluating → recording."
+      - "Good textbook: accurate, up to date, graded language, illustrations, activities, unbiased, good physical format."
+    mnemonic: "Project method 'S-C-P-E-E-R' = Situation, Choose, Plan, Execute, Evaluate, Record."
+    mindmap:
+      Methods: [project, concept mapping, cooperative, brain-based]
+      Planning: [pedagogic analysis, curriculum]
+      Materials: [textbook, ICT, virtual learning]
+  - name: "Social science content"
+    keywords: [aruna asaf, aruna asif, national movement, sericulture, chinese, weathering, rainfall, fundamental right, fiscal policy, stabili]
+    points:
+      - "Aruna Asaf Ali hoisted the Congress flag at Gowalia Tank, Bombay on 9 August 1942 (Quit India); ran the underground movement; later first Mayor of Delhi."
+      - "Sericulture in China: secret of silk kept for centuries, Silk Road trade, economy and diplomacy."
+      - "Weathering (physical, chemical, biological) breaks rock in place → soil formation, mass wasting, landforms."
+      - "Rainfall in India: heavy on the Western Ghats and in the northeast (Mawsynram), low in Rajasthan and Ladakh; south-west monsoon gives about 75%."
+      - "TV telecast ban → Art. 19(1)(a) free speech (includes broadcast, Cricket Association of Bengal 1995); restriction only under 19(2)."
+      - "Fiscal policy stabilises: deficit spending and tax cuts in recession; surplus and cuts in boom (Keynes); criticisms – lags, crowding out, debt."
+    mindmap:
+      History: [Quit India, Aruna Asaf Ali, China]
+      Geography: [weathering, rainfall]
+      Polity and economics: [Art. 19, fiscal policy]

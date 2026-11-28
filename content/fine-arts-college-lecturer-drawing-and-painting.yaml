@@ -1,0 +1,25 @@
+course: Fine Arts College Lecturer - Drawing and Painting
+exam_pattern: >-
+  Descriptive paper for Junior Lecturer in Drawing and Painting. Covers
+  fundamentals and techniques (perspective, pigments, fresco), Indian and
+  Western art history, contemporary Indian artists and art education.
+include: [_shared/art-history.yaml]
+topics:
+  - name: "Painting techniques and materials"
+    keywords: [perspective, pigment, fresco, natural, tempera, medium, technique]
+    points:
+      - "Perspective: linear (one-, two-, three-point), aerial/atmospheric (colours fade with distance), reverse and isometric."
+      - "Natural pigments: ochres (iron oxides), lamp black, lapis lazuli (ultramarine), malachite, cinnabar, indigo, lime white; Kerala panchavarna from plants and minerals."
+      - "Wet fresco: pigment in water on wet lime plaster in daily 'giornate'; dry (secco) painting is less durable."
+    mindmap:
+      Perspective: [linear, aerial, isometric]
+      Materials: [pigments, binders, grounds]
+      Methods: [fresco, tempera, oil]
+  - name: "Art education"
+    keywords: [art education, necessity, society, curriculum, evaluation]
+    points:
+      - "Art education builds creativity, observation, cultural literacy, emotional expression and problem-solving; NEP 2020 integrates arts across subjects."
+      - "Needs: trained teachers, studios, museum visits, link with local crafts, continuous assessment by portfolio."
+    mindmap:
+      Why: [creativity, culture, wellbeing]
+      How: [studio, museum, crafts, portfolio]
