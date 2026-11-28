@@ -1,0 +1,31 @@
+course: Assistant Professor - Political Science
+exam_pattern: >-
+  Assistant Professor (Collegiate Education) descriptive paper: about 20
+  questions of 3, 5 and 8 marks on the subject at postgraduate (NET) level,
+  sometimes with research methodology and higher-education pedagogy.
+include: [_shared/teacher-education.yaml]
+topics:
+  - name: "Political theory and thought"
+    keywords: [political culture, democracy, public opinion, sovereignty, anarchism, satyagraha, gandhi, new humanism, roy, narayana]
+    points:
+      - "Political culture (Almond & Verba): parochial, subject, participant; civic culture is a mix."
+      - "Conditions for democracy: education, free press, rule of law, tolerance, economic equality, strong opposition, decentralisation."
+      - "Sovereignty (Bodin, Austin): absolute, permanent, universal, indivisible, inalienable, exclusive."
+      - "Anarchism: state is unnecessary and harmful (Proudhon, Bakunin, Kropotkin); voluntary cooperation."
+      - "Satyagraha techniques: non-cooperation, civil disobedience, fasting, hartal, picketing, hijrat."
+      - "M.N. Roy's Radical/New Humanism: freedom of the individual, rationalism, cooperative economy, partyless democracy."
+    mindmap:
+      Concepts: [sovereignty, democracy, political culture]
+      Ideologies: [anarchism, new humanism]
+      Indian thought: [Gandhi, Sree Narayana Guru]
+  - name: "Indian government and international politics"
+    keywords: [constitution, writ, article 32, directive, gandhian, public administration, kudumba, globali, international law, foreign policy, historical experiences]
+    points:
+      - "Writs (Art. 32/226): habeas corpus, mandamus, prohibition, certiorari, quo warranto."
+      - "Gandhian DPSPs: Art. 40 (panchayats), 43 (cottage industries), 46 (weaker sections), 47 (prohibition), 48 (cow protection)."
+      - "Foreign policy shaped by history (anti-colonialism, partition, NAM) and contemporary conditions (multipolarity, China, economy)."
+    mnemonic: "Writs 'HMPCQ'."
+    mindmap:
+      Constitution: [features, writs, DPSP]
+      Administration: [public administration, Kudumbashree]
+      World: [globalisation, international law, foreign policy]

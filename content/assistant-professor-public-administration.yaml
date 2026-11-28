@@ -1,0 +1,29 @@
+course: Assistant Professor - Public Administration
+exam_pattern: >-
+  Assistant Professor (Collegiate Education) descriptive paper: about 20
+  questions of 3, 5 and 8 marks on the subject at postgraduate (NET) level,
+  sometimes with research methodology and higher-education pedagogy.
+topics:
+  - name: "Administrative theory"
+    keywords: [new public administration, npa, taylor, scientific management, new institutional, goodnow, dichotomy, meaning of public administration]
+    points:
+      - "New Public Administration (Minnowbrook 1968): relevance, values, social equity, change, client focus."
+      - "Taylor's scientific management: time and motion study, standardisation, scientific selection and training, differential piece rate, functional foremanship."
+      - "Goodnow's politics–administration dichotomy (1900): politics expresses state will, administration executes it; today blurred but useful for neutrality of civil service."
+      - "New institutionalism: rational choice, historical (path dependence), sociological (norms) variants."
+    mindmap:
+      Classical: [Taylor, Goodnow, Wilson]
+      Modern: [NPA, new institutionalism, NPM]
+  - name: "Indian administration, governance and development"
+    keywords: [directive, judiciary, judicial activism, pil, sdg, kudumbashree, gender, performance budget, akshaya, good governance, mgnrega, people's plan, panchayat development, social capital, digital india]
+    points:
+      - "Performance budgeting: links funds to activities and outcomes; better accountability than line-item budgets."
+      - "Akshaya (2002, Malappuram): e-literacy then common service centres – improved service delivery, reduced travel and corruption."
+      - "MGNREGA (2005): 100 days' wage employment, right-based, social audit; issues – delays in wages, low wage rates, asset quality."
+      - "People's Plan Campaign (Kerala 1996) vs GPDP (2015, national): both bottom-up through gram sabhas; Kerala's devolution larger."
+      - "SDG localisation (India): NITI SDG index, state and district indicator frameworks, LSDG themes for panchayats."
+    mindmap:
+      Judiciary: [PIL, DPSP enforcement]
+      Finance: [performance budgeting]
+      Local governance: [People's Plan, GPDP, Kudumbashree]
+      E-governance: [Akshaya, Digital India]

@@ -1,0 +1,41 @@
+course: Assistant Professor - Psychology
+exam_pattern: >-
+  Assistant Professor (Collegiate Education) descriptive paper: about 20
+  questions of 3, 5 and 8 marks on the subject at postgraduate (NET) level,
+  sometimes with research methodology and higher-education pedagogy.
+topics:
+  - name: "Cognitive and biological psychology"
+    keywords: [attention, attenuation, filter, signal detection, psychophysics, memory, intelligence, pass, emotion, neurolog, polygraph, learning, razran, reinforcement, punishment]
+    points:
+      - "Broadbent's filter (early selection, all-or-none) → Treisman's attenuation (unattended inputs weakened, not blocked; dictionary thresholds) – explains cocktail-party effect."
+      - "Signal detection theory separates sensitivity (d′) from response bias (β) – better than thresholds of classical psychophysics."
+      - "PASS model (Das, Naglieri): Planning, Attention, Simultaneous and Successive processing (Luria's three functional units)."
+      - "Negative reinforcement (remove aversive → behaviour increases) vs negative punishment (remove pleasant → behaviour decreases)."
+      - "Memory types: sensory, short-term/working (Baddeley), long-term – explicit (episodic, semantic), implicit (procedural, priming)."
+      - "Neural basis of emotion: limbic system, amygdala (fear), hypothalamus, prefrontal cortex; theories – James–Lange, Cannon–Bard, Schachter–Singer."
+    mnemonic: "PASS = Planning, Attention, Simultaneous, Successive."
+    mindmap:
+      Attention: [filter, attenuation]
+      Perception: [signal detection]
+      Intelligence: [PASS, emotional intelligence]
+      Learning and memory: [reinforcement, memory systems]
+  - name: "Personality, social and clinical psychology"
+    keywords: [personal construct, kelly, hierarchy of needs, maslow, psychoanalys, freud, milgram, prejudice, discrimination, psychotherap, neurotic, psychotic, neurodevelopmental]
+    points:
+      - "Kelly's personal construct theory: people as scientists, bipolar constructs, Rep test; critique – neglects emotion."
+      - "Milgram (1963): 65% obeyed to 450 V; obedience to authority; ethics debate."
+      - "Reducing prejudice: contact hypothesis (equal status, common goals, institutional support), superordinate goals, education, recategorisation."
+      - "Neurotic spectrum (anxiety, insight retained, reality contact) vs psychotic (hallucinations, delusions, loss of reality contact)."
+      - "Neurodevelopmental disorders (DSM-5): early onset, developmental deficits – intellectual disability, ASD, ADHD, learning and communication disorders."
+    mindmap:
+      Personality: [psychoanalysis, Maslow, Kelly]
+      Social: [Milgram, prejudice]
+      Clinical: [disorders, psychotherapies]
+  - name: "Psychological research and measurement"
+    keywords: [validity, reliability, 'non-?experimental', design, research]
+    points:
+      - "Validity types: content, criterion (concurrent, predictive), construct (convergent, discriminant), face; reliability is necessary but not sufficient for validity."
+      - "Non-experimental designs: correlational, survey, case study, naturalistic observation, ex post facto."
+    mindmap:
+      Measurement: [validity, reliability]
+      Designs: [experimental, non-experimental]

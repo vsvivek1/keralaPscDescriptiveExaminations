@@ -1,0 +1,42 @@
+course: Assistant Professor - Sociology
+exam_pattern: >-
+  Assistant Professor (Collegiate Education) descriptive paper: about 20
+  questions of 3, 5 and 8 marks on the subject at postgraduate (NET) level,
+  sometimes with research methodology and higher-education pedagogy.
+topics:
+  - name: "Sociological theory"
+    keywords: [cultural dupe, garfinkel, social construction, berger, simmel, money, weber, stratification, giddens, institution, ideological state, althusser, schutz, stock knowledge]
+    points:
+      - "'Cultural dupe' (Garfinkel's critique of Parsons): actors portrayed as merely following norms; ethnomethodology shows active meaning-making."
+      - "Social construction of reality (Berger & Luckmann 1966): externalisation, objectivation, internalisation."
+      - "Simmel's Philosophy of Money (1900): money as abstraction, enabling freedom and impersonality; quantification of life."
+      - "Weber's stratification: class (economic), status (honour), party (power) – multidimensional."
+      - "Althusser's ISA: school, family, religion, media reproduce ideology vs repressive state apparatus (police, army)."
+      - "Schutz: stock of knowledge at hand – typifications, recipes, taken for granted."
+    mnemonic: "Weber 'CSP' = Class, Status, Party."
+    mindmap:
+      Classical: [Weber, Simmel]
+      Phenomenology: [Schutz, Berger-Luckmann, Garfinkel]
+      Structural Marxism: [Althusser]
+      Contemporary: [Giddens]
+  - name: "Indian society, family and caste"
+    keywords: [joint family, collateral, karve, clan exogamy, nuclear family, parsons, caste, scheduled caste, mobility, higher education]
+    points:
+      - "Collateral joint family: brothers and their families living together."
+      - "Iravati Karve: kinship zones of India; north – clan exogamy, village exogamy; south – cross-cousin marriage."
+      - "Parsons' isolated nuclear family: fits industrial society – mobility, specialised functions (socialisation, personality stabilisation)."
+      - "Caste today: weakened ritually, persists in marriage, politics (caste associations), discrimination; Srinivas' Sanskritisation and dominant caste."
+    mindmap:
+      Family: [joint, nuclear, kinship]
+      Caste: [mobility, dominant caste, modern reality]
+      Education: [higher education issues]
+  - name: "Research methods"
+    keywords: ['ex-?post', 't-?test', survey, measurement, reliability, kirk, discourse, research design, longitudinal]
+    points:
+      - "Ex post facto research: studies effect after it occurred; no manipulation of independent variable."
+      - "Kirk & Miller's reliability: quixotic, diachronic, synchronic."
+      - "Longitudinal (same sample over time) vs cross-sectional (one point in time) designs."
+    mindmap:
+      Designs: [ex post facto, longitudinal, survey]
+      Measurement: [reliability, validity]
+      Qualitative: [discourse analysis]
