@@ -1,0 +1,19 @@
+course: DIET Lecturer - Vocational Education
+exam_pattern: >-
+  DIET Lecturer paper (about 20 questions, 3-8 marks): questions 1-10 on
+  education (psychology, ICT, research, society, teaching, assessment) common
+  to all DIET subjects, then subject content and its pedagogy.
+include: [_shared/teacher-education.yaml]
+topics:
+  - name: "Vocational education: policy, curriculum and assessment"
+    keywords: [vocational, five pillars, vocationali, criterion, portfolio, competency, 'institution-?based', 'industry-?based', multiple entry]
+    points:
+      - "Objectives: employability, self-employment, reduce pressure on higher education, link education to work."
+      - "Vocationalisation history: Kothari Commission (1964–66), NPE 1986 (25% target), 1988 CSS, NSQF (2013), NEP 2020 (50% learners exposed by 2025)."
+      - "Criterion-referenced grading: judges mastery of competencies rather than ranking."
+      - "Competency-based curriculum: defined outcomes, modular, practical, industry-linked, flexible pacing."
+      - "Institution-based vs industry-based (apprenticeship, dual system) models."
+    mindmap:
+      Policy: [Kothari, NPE 1986, NSQF, NEP 2020]
+      Curriculum: [competency-based, modular]
+      Assessment: [criterion-referenced, portfolio]

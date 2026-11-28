@@ -1,0 +1,29 @@
+course: DIET Lecturer - Mathematics
+exam_pattern: >-
+  DIET Lecturer paper (about 20 questions, 3-8 marks): questions 1-10 on
+  education (psychology, ICT, research, society, teaching, assessment) common
+  to all DIET subjects, then subject content and its pedagogy.
+include: [_shared/teacher-education.yaml]
+topics:
+  - name: "Maths: algebra, functions and relations"
+    keywords: [function, fog, relation, reflexive, symmetric, number, reciprocal, ages, equation]
+    points:
+      - "Composite fog(x) = f(g(x)); f = g needs same domain, codomain and rule."
+      - "Equivalence relation: reflexive, symmetric, transitive."
+      - "Word problems: set up equations from conditions (ages, numbers)."
+    mindmap:
+      Functions: [composition, inverse]
+      Relations: [equivalence]
+      Equations: [linear, quadratic word problems]
+  - name: "Maths: arithmetic, geometry and statistics"
+    keywords: [percent, '%', increase, triangle, area, pyramid, volume, mean, standard deviation, normal, correlation, marks]
+    points:
+      - "Successive +10% then −10% → net −1%."
+      - "Areas of similar figures are in the ratio of squares of corresponding sides/heights."
+      - "Volume of pyramid = (1/3) base area × height."
+      - "Normal distribution: z = (x − μ)/σ; 68–95–99.7 rule."
+      - "Pearson's r = cov(x,y)/(σx σy); Spearman's rank ρ = 1 − 6Σd²/(n(n²−1))."
+    mindmap:
+      Arithmetic: [percentages, ratios]
+      Geometry: [similarity, mensuration]
+      Statistics: [normal curve, correlation]

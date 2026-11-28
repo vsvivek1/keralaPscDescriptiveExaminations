@@ -1,0 +1,30 @@
+course: DIET Lecturer - Geography
+exam_pattern: >-
+  DIET Lecturer paper (about 20 questions, 3-8 marks): questions 1-10 on
+  education (psychology, ICT, research, society, teaching, assessment) common
+  to all DIET subjects, then subject content and its pedagogy.
+include: [_shared/teacher-education.yaml]
+topics:
+  - name: "Geography: physical geography"
+    keywords: [adiabatic, diabetic, condensation, rejuvenation, fluvial, slope, koeppen, climate, pelagic, deposit, ocean]
+    points:
+      - "Condensation processes: adiabatic cooling (rising air), radiation cooling, contact cooling, mixing of air masses."
+      - "Rejuvenation evidence: knick points, incised meanders, river terraces, paired terraces, valley-in-valley."
+      - "Ideal slope profile: waxing (convex) slope, free face, debris (constant) slope, waning (concave) slope."
+      - "Koeppen dry climates (B): BWh, BWk (desert), BSh, BSk (steppe)."
+      - "Pelagic deposits: terrigenous vs pelagic – red clay, oozes (calcareous: globigerina, pteropod; siliceous: diatom, radiolarian)."
+    mindmap:
+      Atmosphere: [condensation, Koeppen]
+      Landforms: [slopes, rejuvenation]
+      Oceans: [pelagic deposits]
+  - name: "Geography: human, urban and applied geography"
+    keywords: [tourism, gis, mumford, town, state, research report, political]
+    points:
+      - "Mumford's stages of towns: eopolis, polis, metropolis, megalopolis, tyrannopolis, nekropolis."
+      - "GIS data sources: remote sensing images, GPS, maps, census, field surveys, open data (Bhuvan)."
+      - "Components of tourism: attractions, accessibility, accommodation, amenities, activities (5 A's)."
+    mnemonic: "Mumford 'E-P-M-M-T-N' = Eo, Polis, Metro, Megalo, Tyranno, Nekro."
+    mindmap:
+      Urban: [Mumford, town classification]
+      Applied: [GIS, tourism]
+      Political: [types of states]

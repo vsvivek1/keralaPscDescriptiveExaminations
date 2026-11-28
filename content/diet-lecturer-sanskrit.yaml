@@ -1,0 +1,28 @@
+course: DIET Lecturer - Sanskrit
+exam_pattern: >-
+  DIET Lecturer paper (about 20 questions, 3-8 marks): questions 1-10 on
+  education common to all DIET subjects, then language, literature and
+  language-teaching questions written in the subject language.
+include: [_shared/teacher-education.yaml]
+topics:
+  - name: "Sanskrit: literature, prosody and sastras"
+    keywords: [वेद, काव्य, वृत्त, शिखरिणी, कुमारसंभव, पदार्थ, गीता, गणित, '.']
+    points:
+      - "वेदाङ्गानि षट्: शिक्षा, कल्पः, व्याकरणम्, निरुक्तम्, छन्दः, ज्योतिषम्।"
+      - "शिखरिणी: 'रसै रुद्रैश्छिन्ना यमनसभला गः शिखरिणी' – य म न स भ ल ग, 17 अक्षराणि, यतिः 6, 11।"
+      - "महाकाव्यलक्षणम् (दण्डी/विश्वनाथ): सर्गबन्धः, धीरोदात्तनायकः, शृङ्गार-वीर-शान्तेषु एकः अङ्गी रसः, प्रकृतिवर्णनम् – कुमारसम्भवे सर्वं दृश्यते।"
+      - "वैशेषिकपदार्थाः सप्त: द्रव्यं, गुणः, कर्म, सामान्यं, विशेषः, समवायः, अभावः।"
+      - "गणितशास्त्रे योगदानम्: आर्यभटः, ब्रह्मगुप्तः, भास्कराचार्यः, केरलीय-माधवः (अनन्तश्रेणी)।"
+    mnemonic: "वैशेषिक 'द्र-गु-क-सा-वि-स-अ'।"
+    mindmap:
+      वेदाः: [वेदाङ्गानि, उपनिषदः]
+      काव्यम्: [महाकाव्यम्, छन्दः]
+      शास्त्रम्: [वैशेषिक, गणितम्, गीता]
+  - name: "Sanskrit: teaching and research"
+    keywords: [अध्यापन, अनुसन्धान, स्रोत, भाषासु]
+    points:
+      - "संस्कृताध्यापने डिजिटल्-स्रोतांसि: e-pathshala, Sanskrit Wikipedia, apps, audio of recitation."
+      - "भारतीयभाषासु संस्कृतस्य स्थानम्: शब्दसम्पत्, व्याकरणम्, साहित्यप्रेरणा।"
+    mindmap:
+      अध्यापनम्: [डिजिटल् स्रोतांसि, पद्धतयः]
+      अनुसन्धानम्: [आवश्यकता, विधयः]

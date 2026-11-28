@@ -1,0 +1,35 @@
+course: DIET Lecturer - English
+exam_pattern: >-
+  DIET Lecturer paper (about 20 questions, 3-8 marks): questions 1-10 on
+  education (psychology, ICT, research, society, teaching, assessment) common
+  to all DIET subjects, then subject content and its pedagogy.
+include: [_shared/teacher-education.yaml]
+topics:
+  - name: "English: drama and fiction"
+    keywords: [wilde, earnest, bronte, wuthering, canterbury, chaucer, novel, drama, shakespeare, dickens]
+    points:
+      - "Wilde's *The Importance of Being Earnest* (1895): satire of Victorian hypocrisy – double lives (Bunburying), marriage as social contract, obsession with appearance and class; epigrams and paradox."
+      - "Chaucer's *Canterbury Tales*: narrator meets 29 pilgrims at the Tabard Inn, Southwark, on the way to Becket's shrine at Canterbury; General Prologue as a portrait gallery of 14th-century society."
+      - "Emily Brontë's *Wuthering Heights*: nature (Heights, Heathcliff, wild moors, passion) vs culture (Thrushcross Grange, Lintons, civility); Catherine torn between them."
+    mindmap:
+      Medieval: [Chaucer, Canterbury Tales]
+      Victorian: [Wuthering Heights, Wilde]
+  - name: "English: poetry and criticism"
+    keywords: [eliot, waste land, dryden, dramatic poesy, whitman, cradle, byron, walks in beauty, poem, 'old play ?house', criticism]
+    points:
+      - "*The Waste Land* (1922): symbols – the waste land (spiritual sterility), water (life/death), Fisher King, Tiresias, Thames; mythic method; fragmentation of post-war Europe."
+      - "Dryden's *Essay of Dramatic Poesy* (1668): dialogue of Crites, Eugenius, Lisideius, Neander on ancients vs moderns, French vs English drama, rhyme vs blank verse; practical evaluation of Shakespeare and Jonson → 'father of English criticism' (Johnson)."
+      - "Whitman's 'Out of the Cradle Endlessly Rocking': birth of the poet from the mocking-bird's lament; sea whispers 'death'; title echoes the rocking sea and cradle of life."
+      - "Byron's 'She Walks in Beauty': balanced antithesis (dark and bright), soft musical diction, harmony of inner and outer beauty."
+      - "Kamala Das's 'An Old Playhouse': marriage as confinement; the husband's ego and lust kill the speaker's selfhood; 'you' is the husband."
+    mindmap:
+      Romantic: [Byron, Whitman]
+      Modern: [Eliot, Kamala Das]
+      Criticism: [Dryden]
+  - name: "English: linguistics and language teaching"
+    keywords: [ic analysis, immediate constituent, linguist, phonetic, morpholog, syntax, acquisition]
+    points:
+      - "IC analysis (Bloomfield): split a sentence into its two immediate constituents repeatedly ('The old man | walked slowly'); limits – ambiguity, discontinuous constituents, no labels, fails for some structures (→ phrase-structure and TG grammar)."
+    mindmap:
+      Structural: [IC analysis, Bloomfield]
+      Generative: [Chomsky, TG grammar]

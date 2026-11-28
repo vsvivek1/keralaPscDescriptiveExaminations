@@ -1,0 +1,19 @@
+course: DIET Lecturer - Foundations of Education
+exam_pattern: >-
+  DIET Lecturer paper (about 20 questions, 3-8 marks): questions 1-10 on
+  education (psychology, ICT, research, society, teaching, assessment) common
+  to all DIET subjects, then subject content and its pedagogy.
+include: [_shared/teacher-education.yaml]
+topics:
+  - name: "Foundations: philosophy and agencies of education"
+    keywords: [pragmatism, tagore, agenc, national integration, humanistic, guidance, philosoph]
+    points:
+      - "Pragmatism (Dewey, James): truth is what works; learning by doing, child-centred, problem/project method, experience-based curriculum."
+      - "Tagore: education in nature (Santiniketan), freedom, creativity, international understanding (Visva-Bharati), mother tongue."
+      - "Agencies: formal (school), informal (family, community, media), non-formal (open learning); active vs passive."
+      - "Humanistic learning (Maslow, Rogers): self-actualisation, learner autonomy, facilitator teacher, affective domain."
+      - "Guidance principles: individual differences, holistic, continuous, cooperative, based on data, for all."
+    mindmap:
+      Philosophies: [pragmatism, Tagore, humanism]
+      Agencies: [formal, informal, non-formal]
+      Guidance: [principles, types]

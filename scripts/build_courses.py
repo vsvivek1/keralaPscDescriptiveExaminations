@@ -60,10 +60,10 @@ def compile_kw(topic):
         if not k:
             continue
         if k == ".":  # catch-all topic for its subject (scores lowest)
-            pats.append(re.compile(r"^"))
+            pats.append((re.compile(r"^"), 0.5))
             continue
         # plain words match as whole-word prefixes, case-insensitive
-        pats.append(re.compile(k if any(c in k for c in "\\[]()|?*+") else r"(?<!\w)" + re.escape(k), re.I))
+        pats.append((re.compile(k if any(c in k for c in "\\[]()|?*+") else r"(?<!\w)" + re.escape(k), re.I), 1))
     return pats
 
 
@@ -90,7 +90,7 @@ def map_questions(qs, topics):
             ts = topics[i].get("subject")
             if ts and ts != q.get("subject"):
                 continue
-            s = sum(1 for p in ps if p.search(q["text"]))
+            s = sum(w for p, w in ps if p.search(q["text"]))
             if s > score:
                 best, score = i, s
         q["topic"] = topics[best]["name"] if best is not None else other_name(q.get("subject"))
@@ -148,7 +148,9 @@ def build_course(name, meta):
     qs = json.loads((QDIR / f"{s}.json").read_text()) if (QDIR / f"{s}.json").exists() else []
     cf = CDIR / f"{s}.yaml"
     content = yaml.safe_load(cf.read_text(encoding="utf-8")) if cf.exists() else {}
-    topics = content.get("topics", []) or []
+    topics = list(content.get("topics", []) or [])
+    for inc in content.get("include", []) or []:
+        topics += yaml.safe_load((CDIR / inc).read_text(encoding="utf-8")).get("topics", [])
     subjects = content.get("subjects", []) or []
     assign_subjects(qs, subjects)
     by_topic = map_questions(qs, topics) if topics else {"All questions (topics not yet mapped)": qs}
@@ -254,6 +256,8 @@ def main():
     (SITE / "data").mkdir(exist_ok=True)
     index = []
     for name, meta in metas.items():
+        if name.startswith("_"):
+            continue
         d = build_course(name, meta)
         (SITE / "data" / f"{d['slug']}.json").write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
         index.append({k: d[k] for k in ("name", "slug", "group", "papers", "years", "has_notes")}

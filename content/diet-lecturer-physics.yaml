@@ -1,0 +1,32 @@
+course: DIET Lecturer - Physics
+exam_pattern: >-
+  DIET Lecturer paper (about 20 questions, 3-8 marks): questions 1-10 on
+  education (psychology, ICT, research, society, teaching, assessment) common
+  to all DIET subjects, then subject content and its pedagogy.
+include: [_shared/teacher-education.yaml]
+topics:
+  - name: "Physics: quantum and statistical physics"
+    keywords: [quantum, identical particle, eigen, wave function, boson, fermion, statistic]
+    points:
+      - "Two identical particles in N states: Maxwell–Boltzmann N², Bose–Einstein N(N+1)/2, Fermi–Dirac N(N−1)/2 arrangements."
+      - "Eigenfunctions with the same eigenvalue (degenerate) can be orthogonalised (Gram–Schmidt)."
+    mindmap:
+      Quantum: [operators, eigenfunctions, Schrodinger]
+      Statistics: [MB, BE, FD]
+  - name: "Physics: mechanics, electromagnetism and mathematical physics"
+    keywords: [rigid, moment, residue, electric field, disc, magnetic, nickel, bond length, spectr, interaction, conservation]
+    points:
+      - "Field on axis of a charged disc: E = (σ/2ε0)[1 − z/√(z² + R²)]; R → ∞ gives σ/2ε0 (infinite sheet)."
+      - "Residue theorem: ∮f(z)dz = 2πi Σ residues inside C."
+      - "Particle interactions allowed only if charge, baryon number, lepton number (and energy) are conserved."
+      - "Rotational spectra: line spacing 2B, B = h/(8π²Ic), I = μr² → bond length."
+    mindmap:
+      Mechanics: [rigid body, moments of inertia]
+      EM: [electric fields, magnetism]
+      Methods: [complex analysis, spectroscopy]
+  - name: "Physics: science, technology and society"
+    keywords: [rural development, science and technology]
+    points:
+      - "S&T in rural development: improved agriculture, renewable energy (solar pumps, biogas), ICT (e-governance, telemedicine), clean water, rural industries (CAPART, RuTAG)."
+    mindmap:
+      Rural tech: [energy, agriculture, ICT, water]

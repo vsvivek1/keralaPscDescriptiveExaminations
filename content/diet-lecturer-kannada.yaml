@@ -1,0 +1,28 @@
+course: DIET Lecturer - Kannada
+exam_pattern: >-
+  DIET Lecturer paper (about 20 questions, 3-8 marks): questions 1-10 on
+  education common to all DIET subjects, then language, literature and
+  language-teaching questions written in the subject language.
+include: [_shared/teacher-education.yaml]
+topics:
+  - name: "Kannada: literature and history"
+    keywords: [ವಚನ, ಶಾಸನ, ದೇಕಬ್ಬೆ, ಪ್ರಗತಿಶೀಲ, ಪಂಪ, ಸಾಹಿತ್ಯ, ಜಾನಪದ, '.']
+    points:
+      - "ವಚನ ಸಾಹಿತ್ಯ (12ನೇ ಶತಮಾನ, ಬಸವಣ್ಣ, ಅಕ್ಕಮಹಾದೇವಿ, ಅಲ್ಲಮಪ್ರಭು): ಗದ್ಯ-ಪದ್ಯ ಮಿಶ್ರ, ಆಡುಭಾಷೆ, ಜಾತಿ ವಿರೋಧ, ಕಾಯಕ ತತ್ವ, ಅಂಕಿತ."
+      - "ದೇಕಬ್ಬೆಯ ಶಾಸನ (ಬೆಳತೂರು, ಕ್ರಿ.ಶ. 1057): ಸಹಗಮನ ಮಾಡಿದ ಸ್ತ್ರೀಯ ಕಥೆ – ಕಾವ್ಯಾತ್ಮಕ ಶಾಸನ."
+      - "ಪಂಪ ಯುಗ (10ನೇ ಶ.): ಚಂಪೂ ಕಾವ್ಯ; ಪಂಪ (ಆದಿಪುರಾಣ, ವಿಕ್ರಮಾರ್ಜುನ ವಿಜಯ), ಪೊನ್ನ, ರನ್ನ – ರತ್ನತ್ರಯ."
+      - "ಪ್ರಗತಿಶೀಲ ಸಾಹಿತ್ಯ (1940–50s, ಅ.ನ.ಕೃ.): ಸಾಮಾಜಿಕ ವಾಸ್ತವ, ಬಡವರ ಪರ, ಸಮಾನತೆ."
+    mnemonic: "ರತ್ನತ್ರಯ = ಪಂಪ, ಪೊನ್ನ, ರನ್ನ."
+    mindmap:
+      ಹಳಗನ್ನಡ: [ಪಂಪ ಯುಗ, ಶಾಸನಗಳು]
+      ನಡುಗನ್ನಡ: [ವಚನ ಸಾಹಿತ್ಯ]
+      ಆಧುನಿಕ: [ಪ್ರಗತಿಶೀಲ, ನವ್ಯ]
+  - name: "Kannada: grammar and prosody"
+    keywords: [ಲಿಂಗ, ಕಂದ, ಸಂಧಿ, ವ್ಯಾಕರಣ, ಪ್ರತಿರೂಪ]
+    points:
+      - "ಕನ್ನಡ ಸಂಧಿಗಳು: ಲೋಪ, ಆಗಮ, ಆದೇಶ."
+      - "ಕಂದಪದ್ಯ: ನಾಲ್ಕು ಪಾದ, ಮಾತ್ರಾಗಣ (4 ಮಾತ್ರೆ), ಪೂರ್ವಾರ್ಧ-ಉತ್ತರಾರ್ಧ, ಆದಿಪ್ರಾಸ."
+      - "ಲಿಂಗ ನಿರ್ಣಯ: ಪುಲ್ಲಿಂಗ, ಸ್ತ್ರೀಲಿಂಗ, ನಪುಂಸಕಲಿಂಗ – ಅರ್ಥಾಧಾರಿತ."
+    mindmap:
+      ವ್ಯಾಕರಣ: [ಸಂಧಿ, ಲಿಂಗ]
+      ಛಂದಸ್ಸು: [ಕಂದ, ವೃತ್ತ]
