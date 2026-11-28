@@ -1,6 +1,0 @@
-# Pilot courses (one per line). Delete this file to run all courses.
-KAS Main Examination
-DIET Lecturer - Malayalam
-Assistant Professor - Tamil
-Assistant Professor - Physics
-Clerk / Assistant (Kannada knowing)

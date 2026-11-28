@@ -1,0 +1,227 @@
+course: KAS Main Examination
+exam_pattern: >-
+  Three descriptive papers of 100 marks each (2 hours). Paper I: History of
+  India, Kerala and the world; culture and heritage of Kerala. Paper II:
+  Constitution, polity, governance, science and technology, environment.
+  Paper III: Indian and Kerala economy, planning, geography. Recent papers have
+  20 questions of 5 marks each, printed in English plus Malayalam/Kannada/Tamil.
+topics:
+  - name: Ancient and medieval India
+    keywords: [harappa, indus, asoka, dhamma, maurya, gupta, vedic, buddh, jain, sultan, mughal, kakatiya, chola, vijayanagar, bhakti, sufi, medieval, ancient]
+    points:
+      - "Harappan cities: grid plan, baked-brick covered drains, Great Bath (Mohenjo-daro), dockyard (Lothal), reservoirs and water harvesting (Dholavira)."
+      - "Asoka's Dhamma: ethical code (tolerance, non-violence, respect for elders, welfare); spread through rock and pillar edicts and Dhamma-mahamattas. Debate: personal Buddhist faith vs. political tool to hold a diverse empire together (Romila Thapar)."
+      - "Delhi Sultanate administration: iqta system, Alauddin Khalji's market reforms; Razia Sultan (1236–40) as the only woman ruler; compare with Rudrama Devi (Kakatiya, 1262–89): both ruled in male dress, faced noble opposition, symbols of women's authority."
+      - "Bhakti and Sufi movements: devotion over ritual, vernacular literature, social equality."
+      - "Mughal administration: mansabdari, zabt (Todar Mal), sulh-i-kul of Akbar."
+    mnemonic: "Harappan drains: B-C-D = Baked bricks, Covered, Dholavira reservoirs."
+    mindmap:
+      Harappa: [town planning, drainage, trade with Mesopotamia]
+      Mauryas: [Asoka's Dhamma, edicts, administration]
+      Sultanate: [iqta, Razia, market reforms]
+      Mughals: [mansabdari, zabt, sulh-i-kul]
+    model_answers:
+      - q: "Was Asoka's policy of Dhamma a religious doctrine or a political strategy?"
+        a: |
+          **Intro:** Dhamma (Prakrit for *dharma*) was the moral code Asoka preached after the Kalinga war (c. 261 BCE), recorded in his rock and pillar edicts.
+
+          **As a religious/ethical doctrine**
+          1. Inspired by Asoka's personal conversion to Buddhism (Bhabru edict, Sanchi/Sarnath pillars).
+          2. Stressed non-violence, ban on animal sacrifice, compassion, truthfulness.
+          3. Dhamma-yatras replaced hunting tours; missions sent to Sri Lanka and beyond.
+
+          **As a political strategy**
+          1. Not sectarian: no Buddhist doctrines (Four Noble Truths, Nirvana) are preached; respect for Brahmanas and Shramanas alike (Rock Edict XII).
+          2. Aimed to unify a multi-ethnic empire and reduce conflict; Dhamma-mahamattas acted as state officials.
+          3. Paternalism: "all men are my children" (Kalinga edict) built loyalty.
+
+          **Conclusion:** Dhamma was best seen as a *social-ethical policy* drawing on Buddhist values but used by the state to create harmony and legitimacy (Romila Thapar's view).
+  - name: Modern India and the freedom movement
+    keywords: [freedom, national movement, congress, lahore, karachi, drain of wealth, gandhi, british, colonial, swadeshi, partition, independence, constitution making, constituent assembly]
+    points:
+      - "Drain of Wealth (Dadabhai Naoroji, *Poverty and Un-British Rule in India*, 1901): home charges, salaries, interest and profits sent to Britain; turned the critique of colonialism economic and fed the Swadeshi and Purna Swaraj demands."
+      - "Lahore session 1929 (Nehru president): Purna Swaraj resolution, tricolour hoisted on 31 Dec, 26 Jan 1930 Independence Day, launched Civil Disobedience."
+      - "Karachi session 1931 (Patel president): resolution on Fundamental Rights and Economic Policy; endorsed Gandhi–Irwin Pact; foundation for Part III and DPSP of the Constitution."
+      - "Constitution making: Constituent Assembly (1946, Cabinet Mission plan), Objectives Resolution (13 Dec 1946), Drafting Committee under Ambedkar; borrowed features (UK parliamentary system, US rights and judicial review, Ireland DPSP, Canada federation) blended with the freedom movement's ideals."
+      - "Linguistic reorganisation: Potti Sriramulu's death (1952) → Andhra; Fazl Ali Commission (SRC 1953–55); States Reorganisation Act 1956; Kerala formed 1 Nov 1956 from Travancore–Cochin + Malabar, minus Kanyakumari taluks."
+    mnemonic: "LP-KF: Lahore = Purna swaraj; Karachi = Fundamental rights."
+    mindmap:
+      Economic critique: [Drain of Wealth, Naoroji, R.C. Dutt]
+      Congress sessions: [Lahore 1929, Karachi 1931]
+      Mass movements: [Non-cooperation, Civil Disobedience, Quit India]
+      Nation building: [Constituent Assembly, linguistic states, Kerala 1956]
+  - name: Kerala history and social reform
+    keywords: [travancore, cochin, malabar, chera, kerala, breast cloth, channar, dharmarajyam, land of charity, vaikom, guruvayur, sree narayana, ayyankali, temple entry, renaissance, rosy, anna chandy, malayalam language]
+    points:
+      - "Chera period (Sangam age): Muziris (Muchiri) the major port; pepper, pearls, ivory traded with Rome (Muziris papyrus, Pliny); Arab and Chinese trade later."
+      - "'Dharmarajyam' / 'Land of Charity': Travancore rulers (Marthanda Varma's Thrippadidanam 1750) dedicated the state to Sree Padmanabha; Uttupura feeding houses, oottupura; Samuel Mateer's book *The Land of Charity* (1871)."
+      - "Breast Cloth (Channar/Melmundu) agitation 1813–1859 in South Travancore: Nadar (Channar) women demanded right to cover the upper body; missionary support; Royal proclamation of 1859 granted partial right."
+      - "Social reformers: Sree Narayana Guru (Aruvippuram 1888, SNDP 1903), Ayyankali (villuvandi samaram, Sadhujana Paripalana Sangham 1907), Chattampi Swamikal, Mannathu Padmanabhan (NSS 1914), Vakkom Moulavi, Poikayil Appachan; Vaikom Satyagraha (1924–25), Guruvayur Satyagraha (1931–32), Temple Entry Proclamation (1936)."
+      - "P. K. Rosy: first heroine of Malayalam cinema (*Vigathakumaran*, 1928, J. C. Daniel); a Dalit woman driven out by caste violence; now a symbol of exclusion and of women in Kerala cinema (WCC's P.K. Rosy Film Society)."
+      - "Anna Chandy: first woman judge in India (munsif 1937) and first woman High Court judge (Kerala HC, 1959); feminist editor of *Shrimathi*."
+      - "Origin of Malayalam: theories – (1) offshoot of Tamil (Caldwell), (2) from Sanskrit (Kovunni Nedungadi), (3) from Proto-Dravidian independently / sister of Tamil (A. R. Raja Raja Varma, L. V. Ramaswamy Iyer); Vazhappally inscription (c. 830 CE) earliest record."
+    mnemonic: "Reformers in order of SNDP-NSS: 'Sree Ayyan Chattam Mannu' = Sree Narayana (1888), Ayyankali (1907), Chattampi, Mannathu (1914)."
+    mindmap:
+      Ancient: [Cheras, Muziris trade, Sangam literature]
+      Travancore: [Marthanda Varma, Thrippadidanam, Land of Charity]
+      Social reform: [Breast cloth agitation, SNDP, Ayyankali, Vaikom]
+      Culture icons: [P.K. Rosy, Anna Chandy, Malayalam origin]
+    model_answers:
+      - q: "What was the context of the 'Breast Cloth' struggle in 19th century Travancore?"
+        a: |
+          **Intro:** The *Channar Lahala* or Breast-cloth agitation (1813–1859) was a struggle of Nadar (Channar) and other avarna women in South Travancore for the right to cover their upper body.
+
+          **Context**
+          1. **Caste dress codes:** lower-caste women were forbidden to cover the breast before upper castes as a mark of subordination; taxes such as *mulakkaram* are linked in popular memory.
+          2. **Missionary influence:** London Missionary Society converts adopted the *kuppayam* (jacket) and upper cloth; upper castes attacked them.
+          3. **Colonial pressure:** Resident Col. Munro's 1813 order allowed Christian converts to cover; reversed under upper-caste pressure (1829).
+          4. **Violence of 1858–59:** riots in Kalkulam, Neyyattinkara; Madras Governor Charles Trevelyan intervened.
+
+          **Outcome:** Royal Proclamation of 26 July 1859 allowed Nadar women to wear a jacket or coarse cloth (not the upper-caste style); full freedom came later.
+
+          **Conclusion:** It was among the first organised anti-caste struggles of Kerala's renaissance, linking dignity, dress and caste.
+  - name: World history
+    keywords: [industrial revolution, austria, bosnia, apartheid, world war, french revolution, russian revolution, socialist, cold war, fascism, renaissance europe, colonialism]
+    points:
+      - "Industrial Revolution (Britain, c. 1760–1840): capital from colonial trade and plunder, raw cotton from colonies, captive colonial markets, mercantilist ideology and naval power; colonies de-industrialised (Indian textiles)."
+      - "Bosnian crisis 1908: Austria-Hungary annexed Bosnia–Herzegovina (occupied since 1878 Berlin Congress) to block Serbian/South Slav nationalism after the Young Turk revolution; angered Serbia and Russia → a cause of World War I (Sarajevo 1914)."
+      - "Apartheid (South Africa 1948–1994): legal racial classification (Population Registration Act 1950), Group Areas Act, pass laws, Bantustans, Bantu education; resistance – ANC, Sharpeville 1960, Soweto 1976, Mandela released 1990."
+      - "Socialist economy objectives: social ownership of means of production, central planning, equality of income, full employment, production for need not profit."
+    mnemonic: "Apartheid pillars 'P-G-B-P' = Population registration, Group areas, Bantustans, Pass laws."
+    mindmap:
+      Revolutions: [Industrial, French, Russian]
+      Road to WW I: [Bosnian crisis 1908, alliances, Sarajevo]
+      Decolonisation: [Apartheid, Mandela, Afro-Asian movement]
+      Economic systems: [capitalism, socialism, mixed]
+  - name: Kerala art, culture and literature
+    keywords: [kathakali, yakshi, kanai, nellu, kariat, film, cinema, art, sculpture, theyyam, mohiniyattam, koodiyattam, literature, poet, novel, panicker, music]
+    points:
+      - "Kanai Kunjiraman's *Yakshi* (Malampuzha, 1969): 30-ft reclining nude female figure; reclaims the folk *yakshi* as a symbol of feminine power and nature; started public modern sculpture in Kerala; debated for nudity in public space."
+      - "Kavungal Sankara Panicker: Kathakali master of the Kalladikkodan/Kaplingadan traditions; known for *pacha* and *kathi* roles, strong *nritya* and expressive *rasabhinaya*; teacher at Kerala Kalamandalam."
+      - "Ramu Kariat's *Nellu* (1974): adaptation of P. Vatsala's novel on Wayanad's Adivasi (Adiya) life; uses real landscapes, folk song, condensed narrative and visual symbolism (paddy, forest) instead of the novel's interior monologue."
+      - "Kerala's classical and folk forms: Kathakali, Koodiyattam (UNESCO 2001), Mohiniyattam, Theyyam, Ottan Thullal (Kunchan Nambiar), Chakyar Koothu."
+    mindmap:
+      Performing arts: [Kathakali, Koodiyattam, Mohiniyattam, Theyyam]
+      Visual arts: [Kanai's Yakshi, Raja Ravi Varma, mural painting]
+      Cinema: [Vigathakumaran, Nellu, Chemmeen]
+      Language: [Malayalam origin, Vazhappally inscription]
+  - name: Indian Constitution and polity
+    keywords: [constitution, amend, fundamental duties, fundamental rights, governor, gubernatorial, federal, parliament, president, election commission, election, basic feature, basic structure, emergency, directive, article, judiciary, supreme court, high court]
+    points:
+      - "Amendment (Art. 368): (1) simple majority of Parliament (outside Art. 368, e.g. new states), (2) special majority (2/3 present and voting + majority of total membership), (3) special majority + ratification by half the states (federal provisions). President must assent (24th Amendment). Limited by Basic Structure (Kesavananda Bharati 1973)."
+      - "Fundamental Duties (Art. 51A, Part IV-A): added by 42nd Amendment 1976 on Swaran Singh Committee advice; 11 duties (11th added by 86th Amendment 2002: education of children 6–14); non-justiciable; inspired by USSR; Verma Committee (1999) on implementation."
+      - "Governor's powers and checks: discretion under Art. 163; reserve bills (Art. 200–201); Art. 356 report. Checks: S.R. Bommai (1994) floor test, Nabam Rebia (2016), State of Punjab v Governor (2023) and State of Tamil Nadu v Governor (2025) on time limits for assent; Sarkaria and Punchhi Commissions."
+      - "Election Commission (Art. 324): superintendence, direction and control of elections; Model Code of Conduct; recognition of parties and symbols; advisory role in disqualification (Art. 103, 192). Election disputes go to the High Court by election petition (Representation of the People Act 1951, s. 80–81)."
+      - "Feature criticised as undemocratic: preventive detention (Art. 22(3)–(7)) or emergency provisions (Art. 352–360) / Art. 356; cite constitutional basis and safeguards (44th Amendment)."
+    mnemonic: "Amendment types 'SSR': Simple, Special, Special + Ratification."
+    mindmap:
+      Amendment: [Art 368, three methods, basic structure]
+      Rights and duties: [Part III, DPSP, Art 51A]
+      Federalism: [Governor, Art 356, inter-state relations]
+      Institutions: [Election Commission, CAG, UPSC]
+    model_answers:
+      - q: "Explain the procedure for amending the Constitution of India."
+        a: |
+          **Intro:** Article 368 (Part XX) gives Parliament power to amend the Constitution, making it partly rigid and partly flexible.
+
+          **Procedure**
+          1. A bill can be introduced in either House of Parliament (not in state legislatures), by a minister or private member; no prior presidential sanction needed.
+          2. Must pass each House separately by **special majority** – majority of total membership and 2/3 of members present and voting. No joint sitting.
+          3. If it affects federal provisions (election of President, Art. 54–55; Union/State executive power; judiciary; Seventh Schedule; representation of states in Parliament; Art. 368 itself) it must be **ratified by half the state legislatures** by simple majority.
+          4. President **must** give assent (24th Amendment, 1971).
+
+          **Other methods:** some provisions (creation of states, Art. 2–4; citizenship; quorum) are changed by **simple majority** and are not "amendments" under Art. 368.
+
+          **Limits:** Basic Structure doctrine (Kesavananda Bharati 1973; Minerva Mills 1980) – amendments cannot destroy core features.
+
+          **Conclusion:** The process balances adaptability with protection of federalism and fundamental values; 106 amendments so far show its flexibility.
+  - name: Governance, rights bodies and administrative law
+    keywords: [nhrc, human rights, quasi-judicial, natural justice, local self, panchayat, tribunal, governance, e-governance, smart governance, rti, lokayukta, ombudsman, civil service, administration, decentralisation]
+    points:
+      - "Principles of natural justice: *nemo judex in causa sua* (no one judge in own cause – rule against bias), *audi alteram partem* (hear the other side), and reasoned decision (speaking order). Cases: A.K. Kraipak (1969), Maneka Gandhi (1978)."
+      - "Quasi-judicial body: an agency with power to adjudicate like a court but not part of the judiciary (NHRC, tribunals, CIC, Election Commission in disputes). Advantages: expertise, speed, low cost, flexibility. Subject to judicial review under Art. 226/32 (L. Chandra Kumar 1997)."
+      - "NHRC (Protection of Human Rights Act 1993): chairperson a former CJI/SC judge; inquiry, intervention in courts, prison visits, recommendations. Challenges: recommendatory only, cannot probe armed forces directly, one-year limitation, staff shortage, appointments seen as political."
+      - "Local self-government: 73rd/74th Amendments (1992); Kerala's People's Plan Campaign (1996) devolved ~35–40% of plan funds; successes (participation, Kudumbashree, women's reservation 50%) vs limits (fiscal dependence, capacity, parallel bodies)."
+    mnemonic: "Natural justice = 'No Bias, Hear Both, Give Reasons' (NB-HB-GR)."
+    mindmap:
+      Natural justice: [rule against bias, audi alteram partem, reasoned order]
+      Quasi-judicial bodies: [NHRC, tribunals, CIC]
+      Local government: [73rd-74th amendments, People's Plan, Kudumbashree]
+  - name: International relations
+    keywords: [brics, international relation, foreign policy, sco, g20, quad, united nations, bilateral, neighbour]
+    points:
+      - "BRICS: Brazil, Russia, India, China (2009) + South Africa (2010); expanded 2024–25 with Egypt, Ethiopia, Iran, UAE, Indonesia. Objectives: reform of global governance (IMF, UNSC), South–South cooperation, trade in local currencies. Institutions: New Development Bank (2014, Shanghai), Contingent Reserve Arrangement."
+      - "For India: platform for multipolarity and Global South voice, NDB finance; concerns: China's dominance, anti-West tilt of new members, India's balance with Quad/US."
+    mindmap:
+      BRICS: [members, NDB, CRA, expansion]
+      India's interest: [Global South, multipolarity, finance]
+      Concerns: [China, anti-West image, consensus]
+  - name: Science and technology
+    keywords: [csir, science, technology, innovation policy, artificial intelligence, ai, cyber, isro, gaganyaan, space, satellite, biotechnology, nuclear, quantum, digital]
+    points:
+      - "CSIR (1942): 37 national labs; self-reliance contributions – Amul/milk powder, indelible ink (NPL), Swaraj tractor, Jaipur foot, generic drugs, Traditional Knowledge Digital Library (TKDL) to stop biopiracy, Covid tech."
+      - "STIP 2020 (draft Science, Technology and Innovation Policy): decentralised, evidence-based; one nation one subscription; national STI observatory; doubling researchers and GERD; equity and inclusion; open science; strategic tech self-reliance; science diplomacy."
+      - "Responsible AI: fairness, accountability, transparency, privacy, safety; NITI Aayog's #AIforAll and Responsible AI principles (2021); IndiaAI Mission (2024); use in smart governance (grievance redressal, predictive services) with human oversight."
+      - "Cyber Threat Intelligence: evidence-based knowledge on threats (indicators of compromise, TTPs); strategic, tactical, operational levels; CERT-In and NCIIPC share it; helps proactive defence."
+      - "Gaganyaan: India's first human spaceflight (3 crew, 400 km LEO); human-rated LVM3, crew module, escape system; boosts tech capability, industry, Bharatiya Antariksh Station by 2035."
+      - "Space economy segments: upstream (satellites, launch vehicles – capital intensive) vs downstream (satellite communication, earth-observation data, navigation apps – suitable for mid-size private firms); IN-SPACe and Indian Space Policy 2023 open the sector."
+    mnemonic: "Responsible AI 'FAT-PS' = Fairness, Accountability, Transparency, Privacy, Safety."
+    mindmap:
+      Institutions: [CSIR, ISRO, DRDO, IN-SPACe]
+      Policy: [STIP 2020, Space Policy 2023, IndiaAI]
+      Emerging tech: [AI, cyber security, quantum]
+  - name: Energy, environment and climate
+    keywords: [energy, renewable, solar, grid, storage, net zero, paris, climate, nagoya, biopiracy, biodiversity, pollution, environment, first fuel, carbon, ecolog]
+    points:
+      - "Energy efficiency as 'first fuel' (IEA): cheapest energy is the unit not consumed; India's PAT scheme, UJALA LEDs, BEE star labels, ECBC building code; cuts imports and emissions → net zero 2070 and energy security."
+      - "Grid-scale storage needed for intermittent solar/wind (500 GW non-fossil by 2030): battery (BESS), pumped hydro; policy – Viability Gap Funding for BESS, storage obligations, PLI for ACC batteries, National Framework for Energy Storage."
+      - "Renewables: ~50% of installed capacity non-fossil reached 2025; schemes – PM-KUSUM, PM Surya Ghar, Green Energy Corridors, National Green Hydrogen Mission."
+      - "Paris Agreement 2015: NDCs, 1.5–2 °C goal, bottom-up, global stocktake; criticism – non-binding, finance gap ($100 bn not met), weak ambition, US exit; still a diplomatic success for universality."
+      - "Nagoya Protocol (2010, in force 2014): access and benefit sharing (ABS) of genetic resources under CBD; prior informed consent, mutually agreed terms; India's Biological Diversity Act 2002 (amended 2023); limits – digital sequence information, enforcement across borders."
+    mnemonic: "Paris = 'NDC-GST-F' : Nationally Determined Contributions, Global StockTake, Finance."
+    mindmap:
+      Energy transition: [renewables, storage, efficiency, green hydrogen]
+      Climate regime: [UNFCCC, Kyoto, Paris, COP]
+      Biodiversity: [CBD, Nagoya Protocol, biopiracy, BD Act]
+  - name: Indian economy and planning
+    keywords: [plan model, mahalanobis, vakil, brahmananda, structural transformation, human development, hdi, crowd out, expenditure, capital expenditure, revenue expenditure, trade deficit, gdp, budget, fiscal, msme, udyam, railway, inflation, agriculture, krishi, poverty, reform]
+    points:
+      - "Vakil–Brahmananda 'wage-goods model' (1956) critiqued the Mahalanobis (Second Plan) heavy-industry model: shortage of wage goods (food), not capital, limits growth; stressed agriculture and labour-intensive consumer goods to use disguised unemployment."
+      - "Structural transformation: shift of output and labour from agriculture to industry and services. India's feature: jump to services without a large manufacturing phase; agriculture still employs ~45% of workers."
+      - "HDI limits: only 3 dimensions (health, education, income); ignores inequality (hence IHDI), environment, freedom, gender (GDI/GII); averages hide distribution; data lags."
+      - "Crowding in: in developing economies with idle capacity and infrastructure gaps, public capex raises private returns (roads, power), so it complements private investment (capex multiplier > 2 vs revenue spend < 1)."
+      - "Capital vs revenue expenditure for poor: revenue spending (transfers, food subsidy, MGNREGA) gives direct immediate relief; capital spending creates jobs and long-term income. Best answer: revenue for immediate uplift, capex for sustainable uplift."
+      - "Highest trade deficit / GDP in post-reform era: 2012–13 (about 10% of GDP) due to oil prices above $100/bbl, gold imports, weak exports → current account deficit 4.8%, taper tantrum 2013."
+      - "PM Dhan-Dhaanya Krishi Yojana (Budget 2025-26): 100 low-productivity districts; raise productivity, crop diversification, post-harvest storage, irrigation, credit; convergence of 36 schemes."
+      - "Udyam Assist Platform (2023): formalises informal micro enterprises (no GST/PAN needed) to give them priority-sector lending and scheme benefits."
+      - "Indian Railways' challenges: falling freight share (~27%) to roads, cross-subsidy of passengers, high operating ratio (~98%), slow speed; responses – Dedicated Freight Corridors, Gati Shakti, Vande Bharat, station redevelopment."
+    mnemonic: "HDI limits 'FIDGE' = Few dimensions, Inequality ignored, Data lag, Gender ignored, Environment ignored."
+    mindmap:
+      Planning: [Mahalanobis, Vakil-Brahmananda, NITI Aayog]
+      Public finance: [capex vs revenue, crowding in, fiscal deficit]
+      External sector: [trade deficit, CAD, exports]
+      Sectors: [agriculture schemes, MSME, railways]
+  - name: Kerala economy and development
+    keywords: [kudumbashree, year of enterprises, kerala model, demographic, ageing, migration, remittance, kerala economy, kiifb, disaster, flood, coastal erosion, livelihood]
+    points:
+      - "Kudumbashree (1998): 46 lakh women in NHGs; agriculture via JLG collective farming (~70,000 groups), lease land farming, Samagra projects, Nutrimix, fish/dairy units → food security, women's income."
+      - "Year of Enterprises (2022–23 onward): target 1 lakh enterprises per year; interns in every LSG, MSME clinics, loans at 4%, single-window K-SWIFT; 2.0 and 3.0 focus on scale-up ('Mission 1000' to make 1000 MSMEs ₹100 cr firms)."
+      - "Demographic transition: Kerala TFR ~1.5, elderly share ~17% and rising; challenges – pension burden, care economy, labour shortage, brain drain. Policy: geriatric care, silver economy, skill-based migration, retaining youth via start-ups."
+      - "Disasters (2018 flood, Kavalappara and Mundakkai landslides, coastal erosion): livelihood loss in agriculture, fisheries, tourism. Rebuild Kerala Initiative, risk-sensitive land use, early warning, insurance, nature-based solutions."
+    mindmap:
+      Social capital: [Kudumbashree, People's Plan, cooperatives]
+      Enterprise: [Year of Enterprises, K-SWIFT, start-ups]
+      Challenges: [ageing, migration, disasters, fiscal stress]
+  - name: Physical geography and disasters
+    keywords: [karst, terra rossa, tropical cyclone, cyclone, climatology, desert, landslide, western ghats, geomorph, monsoon, atmospheric circulation, continentality, relief]
+    points:
+      - "Karst topography: landforms on soluble limestone/dolomite formed by carbonation solution – sinkholes, caves, stalactites/stalagmites, uvalas, poljes. Needs pure jointed limestone, rainfall, water table depth. Terra rossa: red clay residual soil left on limestone in Mediterranean climates (iron oxide)."
+      - "Tropical cyclone formation: SST > 26.5 °C to 50 m depth, Coriolis force (beyond 5° latitude), low vertical wind shear, pre-existing disturbance, humid mid-troposphere, upper-level divergence. Impacts: storm surge, winds, flooding."
+      - "Climate change and Indian cyclones: Arabian Sea warming → more and stronger cyclones (Ockhi 2017, Tauktae 2021), rapid intensification, slower movement, more rain."
+      - "Deserts: subtropical high pressure (Hadley cell descent – Sahara, Thar), continentality (Gobi), rain-shadow (Patagonia), cold ocean currents (Atacama, Namib)."
+      - "Western Ghats landslides: steep slopes, deep weathered laterite over hard rock, intense short rainfall; human – quarrying, road cutting, plantations, construction on slopes, loss of forest cover (Gadgil and Kasturirangan reports)."
+    mnemonic: "Cyclone needs 'WCLD-HU' = Warm sea, Coriolis, Low shear, Disturbance, Humidity, Upper divergence."
+    mindmap:
+      Landforms: [karst, terra rossa, coastal]
+      Atmosphere: [cyclones, monsoon, deserts]
+      Hazards: [landslides, floods, climate change]

@@ -1,0 +1,229 @@
+#!/usr/bin/env python3
+"""Steps 3-5: map past questions to syllabus topics, rank topics, and build
+one study folder per course plus the static website.
+
+Inputs
+  data/questions/<slug>.json   (from extract_questions.py)
+  content/<slug>.yaml          (hand-written topic notes; optional)
+Outputs
+  courses/<slug>/STUDY_GUIDE.md, courses/<slug>/topic_frequency.md
+  site/                        (static site: index.html, app.js, data/*.json)
+"""
+import csv, json, re, shutil
+from collections import Counter, defaultdict
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+QDIR = ROOT / "data" / "questions"
+CDIR = ROOT / "content"
+COURSES = ROOT / "courses"
+SITE = ROOT / "site"
+WEB = ROOT / "web"  # site template (index.html, app.js, style.css, method.md)
+
+# Spaced-repetition review offsets in days after first study (expanding intervals)
+REVIEWS = [1, 3, 7, 14, 30]
+
+
+def slug(s):
+    return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", s.lower())).strip("-")
+
+
+def course_meta():
+    rows = list(csv.DictReader(open(ROOT / "data" / "descriptive_question_papers.csv", encoding="utf-8")))
+    groups = {}
+    for line in (ROOT / "COURSES.md").read_text(encoding="utf-8").splitlines():
+        m = re.match(r"\|\s*\d+\s*\|\s*(.+?)\s*\|\s*(\d+)\s*\|\s*(.*?)\s*\|$", line)
+        if m:
+            urls = re.findall(r"https?://\S+?\.pdf", m.group(3))
+            groups[m.group(1)] = {"syllabus": urls}
+    names = sorted({r["course"] for r in rows if r["course"] != "Shorthand / Reporter skill test"})
+    return {n: groups.get(n, {"syllabus": []}) for n in names}
+
+
+def group_of(name):
+    for g in ("Assistant Professor (Teacher Education)", "Assistant Professor", "DIET Lecturer",
+              "Music College Lecturer", "Fine Arts College Lecturer", "Music/Fine Arts Lecturer"):
+        if name.startswith(g):
+            return {"Assistant Professor (Teacher Education)": "Assistant Professor",
+                    "Music/Fine Arts Lecturer": "Music & Fine Arts Lecturer",
+                    "Music College Lecturer": "Music & Fine Arts Lecturer",
+                    "Fine Arts College Lecturer": "Music & Fine Arts Lecturer"}.get(g, g)
+    return "Posts (KAS, RFO, DAO, Translators & more)"
+
+
+def compile_kw(topic):
+    pats = []
+    for k in topic.get("keywords", []) or []:
+        k = k.strip()
+        if not k:
+            continue
+        # plain words match as whole-word prefixes, case-insensitive
+        pats.append(re.compile(k if any(c in k for c in "\\[]()|?*+") else r"(?<!\w)" + re.escape(k), re.I))
+    return pats
+
+
+def map_questions(qs, topics):
+    pats = [compile_kw(t) for t in topics]
+    by_topic = defaultdict(list)
+    for q in qs:
+        best, score = None, 0
+        for i, ps in enumerate(pats):
+            s = sum(1 for p in ps if p.search(q["text"]))
+            if s > score:
+                best, score = i, s
+        q["topic"] = topics[best]["name"] if best is not None else "Other / unmapped"
+        by_topic[q["topic"]].append(q)
+    return by_topic
+
+
+def mindmap_mermaid(name, mm):
+    lines = ["```mermaid", "mindmap", f"  root(({clean_mm(name)}))"]
+    for br, leaves in (mm or {}).items():
+        lines.append(f"    {clean_mm(br)}")
+        for lf in leaves or []:
+            lines.append(f"      {clean_mm(lf)}")
+    lines.append("```")
+    return "\n".join(lines)
+
+
+def clean_mm(s):
+    return re.sub(r"[()\[\]{}]", " ", str(s)).strip()
+
+
+def schedule(topics_ranked, days=30):
+    """Learn topics in priority order (2/day), revise on expanding intervals,
+    and do a timed, interleaved answer-writing mock every 5th day."""
+    plan = defaultdict(list)
+    per_day = 2 if len(topics_ranked) > 10 else 1
+    day = 1
+    learn_days = {}
+    queue = list(topics_ranked)
+    while queue and day <= days:
+        if day % 5 == 0:
+            plan[day].append("MOCK: timed answer-writing, 5 past questions mixed from all topics studied so far")
+            day += 1
+            continue
+        for _ in range(per_day):
+            if queue:
+                t = queue.pop(0)
+                learn_days[t] = day
+                plan[day].append(f"LEARN: {t} (read notes, draw the mind map from memory, write 1 answer)")
+        day += 1
+    for t, d in learn_days.items():
+        for off in REVIEWS:
+            if d + off <= days:
+                plan[d + off].append(f"REVISE: {t} (recall points blank-page, then check; flashcards)")
+    for d in range(day, days + 1):
+        if d % 5 == 0 and not any(x.startswith("MOCK") for x in plan[d]):
+            plan[d].append("MOCK: timed answer-writing, 5 past questions mixed from all topics")
+    if days not in plan or not any(x.startswith("MOCK") for x in plan[days]):
+        plan[days].append("FULL MOCK: one complete past paper under exam time")
+    return [{"day": d, "tasks": plan[d]} for d in sorted(plan)]
+
+
+def build_course(name, meta):
+    s = slug(name)
+    qs = json.loads((QDIR / f"{s}.json").read_text()) if (QDIR / f"{s}.json").exists() else []
+    cf = CDIR / f"{s}.yaml"
+    content = yaml.safe_load(cf.read_text(encoding="utf-8")) if cf.exists() else {}
+    topics = content.get("topics", []) or []
+    by_topic = map_questions(qs, topics) if topics else {"All questions (topics not yet mapped)": qs}
+    for q in qs:
+        q.setdefault("topic", "All questions (topics not yet mapped)")
+
+    def weight(tn):
+        l = by_topic.get(tn, [])
+        return (sum(q["marks"] or 4 for q in l), len(l))
+
+    tnames = [t["name"] for t in topics] + [k for k in by_topic if k not in {t["name"] for t in topics}]
+    ranked = sorted(tnames, key=lambda t: weight(t), reverse=True)
+    papers = sorted({q["paper"] for q in qs})
+    years = sorted({q["year"] for q in qs if q.get("year")})
+    tmap = {t["name"]: t for t in topics}
+
+    # ---------- markdown study guide ----------
+    md = [f"# {name}: study guide", ""]
+    md += [f"- **Past papers analysed:** {len(papers)} ({', '.join(years) or '-'})",
+           f"- **Past questions extracted:** {len(qs)}",
+           f"- **Syllabus:** " + (" ; ".join(meta['syllabus']) if meta["syllabus"] else "not published separately; topics are taken from past papers"),
+           ""]
+    if content.get("exam_pattern"):
+        md += ["## Exam pattern", "", content["exam_pattern"].strip(), ""]
+    md += ["## How to use this guide", "",
+           "1. Study topics in the order below (most-asked first).",
+           "2. For each topic: read the points, close the page, write them from memory, then check (retrieval practice).",
+           "3. Redraw the mind map from memory; use the mnemonic for lists.",
+           "4. Revise each topic 1, 3, 7, 14 and 30 days after first study (spaced repetition). The schedule below does this for you.",
+           "5. Every 5th day, write timed answers to mixed past questions (interleaving + exam rehearsal).",
+           "See [METHOD.md](../../METHOD.md) for the science behind this.", ""]
+    md += ["## Topics ranked by past-paper weight", "", "| Rank | Topic | Questions | Marks |", "|---|---|---|---|"]
+    for i, t in enumerate(ranked, 1):
+        w = weight(t)
+        md.append(f"| {i} | {t} | {w[1]} | {w[0]} |")
+    md.append("")
+    for i, t in enumerate(ranked, 1):
+        td = tmap.get(t, {})
+        md += [f"## {i}. {t}", ""]
+        if td.get("points"):
+            md += ["### Key points", ""] + [f"- {p}" for p in td["points"]] + [""]
+        if td.get("mnemonic"):
+            md += ["### Mnemonic", "", f"> {td['mnemonic']}", ""]
+        if td.get("mindmap"):
+            md += ["### Mind map", "", mindmap_mermaid(t, td["mindmap"]), ""]
+        for ma in td.get("model_answers", []) or []:
+            md += [f"### Model answer: {ma['q']}", "", ma["a"].strip(), ""]
+        ql = by_topic.get(t, [])
+        if ql:
+            md += ["### Past questions (practice)", ""]
+            for q in sorted(ql, key=lambda q: q.get("year") or "", reverse=True):
+                mk = f" ({q['marks']} marks)" if q["marks"] else ""
+                md.append(f"- [{q.get('year')}] {q['text']}{mk}")
+            md.append("")
+    sched = schedule(ranked)
+    md += ["## 30-day spaced-repetition schedule", ""]
+    for d in sched:
+        md.append(f"- **Day {d['day']}:** " + "; ".join(d["tasks"]))
+    md.append("")
+    (COURSES / s).mkdir(parents=True, exist_ok=True)
+    (COURSES / s / "STUDY_GUIDE.md").write_text("\n".join(md) + "\n", encoding="utf-8")
+
+    # ---------- site json ----------
+    data = {
+        "name": name, "slug": s, "group": group_of(name),
+        "exam_pattern": content.get("exam_pattern", ""),
+        "syllabus": meta["syllabus"], "papers": len(papers), "years": years,
+        "has_notes": bool(topics),
+        "topics": [{
+            "name": t, "questions": weight(t)[1], "marks": weight(t)[0],
+            "points": tmap.get(t, {}).get("points", []),
+            "mnemonic": tmap.get(t, {}).get("mnemonic", ""),
+            "mindmap": tmap.get(t, {}).get("mindmap", {}),
+            "model_answers": tmap.get(t, {}).get("model_answers", []),
+            "past": [{"y": q.get("year"), "m": q["marks"], "t": q["text"], "p": q["paper"]} for q in by_topic.get(t, [])],
+        } for t in ranked],
+        "schedule": sched,
+    }
+    return data
+
+
+def main():
+    metas = course_meta()
+    if SITE.exists():
+        shutil.rmtree(SITE)
+    shutil.copytree(WEB, SITE)
+    (SITE / "data").mkdir(exist_ok=True)
+    index = []
+    for name, meta in metas.items():
+        d = build_course(name, meta)
+        (SITE / "data" / f"{d['slug']}.json").write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
+        index.append({k: d[k] for k in ("name", "slug", "group", "papers", "years", "has_notes")}
+                     | {"questions": sum(t["questions"] for t in d["topics"]), "topics": len(d["topics"])})
+    (SITE / "data" / "index.json").write_text(json.dumps(index, ensure_ascii=False), encoding="utf-8")
+    shutil.copy(ROOT / "METHOD.md", SITE / "method.md")
+    print(f"{len(index)} courses, {sum(1 for i in index if i['has_notes'])} with notes")
+
+
+if __name__ == "__main__":
+    main()

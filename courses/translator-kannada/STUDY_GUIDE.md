@@ -1,0 +1,51 @@
+# Translator (Kannada): study guide
+
+- **Past papers analysed:** 1 (2022)
+- **Past questions extracted:** 12
+- **Syllabus:** not published separately; topics are taken from past papers
+
+## How to use this guide
+
+1. Study topics in the order below (most-asked first).
+2. For each topic: read the points, close the page, write them from memory, then check (retrieval practice).
+3. Redraw the mind map from memory; use the mnemonic for lists.
+4. Revise each topic 1, 3, 7, 14 and 30 days after first study (spaced repetition). The schedule below does this for you.
+5. Every 5th day, write timed answers to mixed past questions (interleaving + exam rehearsal).
+See [METHOD.md](../../METHOD.md) for the science behind this.
+
+## Topics ranked by past-paper weight
+
+| Rank | Topic | Questions | Marks |
+|---|---|---|---|
+| 1 | All questions (topics not yet mapped) | 12 | 100 |
+
+## 1. All questions (topics not yet mapped)
+
+### Past questions (practice)
+
+- [2022] ಈಕೆಳಗಿನ ವಾಕ್ಯವನ್ನು ಸರಿಪಡಿಸಿ ಬರೆಯಿರಿ :  ತಮ್ಮಿಂದ ಈ ಪುಸ್ತಕ ನೀಡುವಿರಾ ? (1 marks)
+- [2022] ಈ ಕೆಳಗಿನ ಪದಗಳನ್ನು ಜೋಡಿಸಿ ಬರೆಯಿರಿ :  ಅ) ಮಳೆ + ಕಾಲ ಆ) ಚೀಲ* ಇಲ್ಲ (1 marks)
+- [2022] ಈ ಕೆಳಗಿನ ಪದಗಳಲ್ಲಿಸರಿಯಾದ ಪದವನ್ನುಗುರುತಿಸಿ ಬರೆಯಿರಿ :  ಅ) ಬೇಧ, ಭೇದ, ಭೇಧ, ಭೆದ ಆ) ಸಂಬಂಧ, ಸಂಭಂದ, ಸಂಭಂಧ, ಸಂಬಧ (1 marks)
+- [2022] ಈಕೆಳಗಿನ ಪದಕ್ಕೆ ಸಮಾನಾರ್ಥಕ ಪದ ಬರೆಯಿರಿ :  ಕನಡಿ a (1 marks)
+- [2022] WSEAS ಪದಗಳಿಗೆ ಏಕವಚನ ಬರೆಯಿರಿ :  ಅ) ಮಕ್ಕಳು ಆ) ಗಂಡಸರು (1 marks)
+- [2022] ಈ ಕೆಳಗಿನ ಲೇಖನಕ್ಕೆ ಪದಗಳಲ್ಲಿ ಸಂಕ್ಷೇಪಣಾ ಲೇಖನ ಬರೆಯಿರಿ.  (ಶೀರ್ಷಿಕೆ ಸೇರಿಸಿ 31 ಪದಗಳು) ಮಾಲಿನಿ ಬೆಳಗ್ಗೆಹಾಲುತರಲುಹೋದಳು. ಹಾಲುಮಾರುವಲ್ಲಿಜನಹಾಲು ಕೊಳ್ಳಲುಮುಗಿಬಿದ್ದಿದ್ದರು. ಆಕೆಹಾಲು ಕೊಳ್ಳಲು ಕಾಯುತ್ತಾ ನಿಂತಳು. ಅವಳು ಕಾಯುತ್ತಿರುವುದನ್ನು ಯಾರೂ ಪರಿಗಣಿಸದೆ ಜನ ತಮಗೆ ಬೇಕಾದುದನ್ನು ಕೊಳ್ಳಲು ಮುಂದೆ ನುಗ್ಗುತ್ತಲೇ ಇದ್ದರು. ಮಾಲಿನಿ ಯೋಚಿಸಿದಳು : 'ನಾನೂ ಇವರಂತೆಯೇ ನುಗ್ಗಲೋ ಅಥವಾ ಇನ್ನಷ್ಟು ಹೊತ್ತು ಕಾಯಲೋ' ಎಂದು. ಅವಳ ಮನಸ್ಸು ಹೇಳಿತು : "ನೀನೂ ನುಗ್ಗಿದರೆ ನಿನಗೂ ಅವರಿಗೂ ಏನು ವ್ಯತ್ಯಾಸ? ಯೋಚಿಸುವ ಶಕ್ತಿ ಇರುವ ನೀನು ಇನ್ನಷ್ಟುಹೊತ್ತು ಕಾಯಿ' ಎಂದು ತನಗೇ ಹೇಳಿಕೊಂಡಳು. ಇವಳು ಹಾಲು ಕೊಳ್ಳಲು ನುಗ್ಗದೇ ಕಾಯುತ್ತಾ ಇರುವುದನ್ನು ಹಾಲು ಮಾರುವವನು ಗಮನಿಸಿದ್ದ. ತಾನಾಗಿಯೇ ಅವಳಿಗೆ ಹಾಲು ಕೊಟ್ಟನು. ಮಾಲಿನಿಯ ಯೋಚನೆ ಸರಿಯಾಗಿತ್ತು. ಎಲ್ಲರನ್ನೂ ಪಕ್ಕಕ್ಕೆ ಸರಿಸಿ ತನಗೆ ಬೇಕಾದುದನ್ನು ಪಡೆಯುವುದೋ ಅಥವಾ ತನ್ನ ಸಮಯಕ್ಕಾಗಿ ಕಾಯುವುದೋ ಎಂಬುದನ್ನು ಇಂದು ನಾವು ಯೋಚಿಸಬೇಕಾಗಿದೆ. ಆಗ ತಾಳೆ ಎನ್ನುವುದು ಸಹಜವಾಗಿ ಸಿದ್ಧಿಸುತ್ತದೆ. ಬದುಕನ್ನು ನಿಧಾನವಾಗಿ ಅನುಭವಿಸುತ್ತಾ ಜೀವನ ನಡೆಸಬಹುದು. +. 054/22 (5 marks)
+- [2022] Read the article given below and prepare a précis on it.  The definition of humane is a kind, tender and compassionate person. An example of humane is someone who stops to help push a person’s car that has stopped in the middle of the road. A person having or showing concern for the pain or suffering of another can be called as Humane. Life is a journey from human being to being humane. We are born as humans in this worldly existence but the choice for being humane is a conscious one. As far beyond we can see the human civilization has survived and will survive on humanity and compassion. It is the journey from being born as humans to higher self the idea of collective good and consciousness which makes us humane and explore the divinity within us. India is often called the land of divines it is here where all the major religions of the world have originated. All human beings when they embraced the values of compassion, empathy become humane and serve for humanity rising above their parochial interests. Since time and again the journey of life from being human to being humane has been seen in many great personalities. Starting from the ancient times, some of the great examples are, Buddha a normal human being born as a king transformed himself into the ocean of compassion, calmness and served humanity for many years and inspired many people like the great king Ashoka. Before the Kalinga war he was simply a cruel human being but after the war when he replaced bherighosha with  (5 marks)
+- [2022] വിദ്യാഭ്യാസത്തിലും ആരോഗ്യത്തിലും ആഗോളനിലവാരം പുലര്‍ത്തുന്ന സംസ്ഥാനമാണ്‌ കേരളം. ജനങ്ങളില്‍ ഉന്നതചിന്തകളും ഉയര്‍ന്ന ജീവിതനി ലവാരവും സംസ്ഥാനം ഉറപ്പുവരുത്തുന്നു. കലാഭിരുചിയിലും സാംസ്കാരിക നിലവാര ത്തിലും കേരളം ഇതര സംസ്ഥാനങ്ങളേക്കാള്‍ മുന്നിലാണ്‌. ലിംഗ സമത്വത്തിലും അവസരസമത്വത്തിലും കേരളം ഒന്നാം സ്ഥാനത്തു നില്‍ക്കുന്നു. ലോകത്തെവി ടെച്ചെന്നാലും അവിടെ ഒരു കേരളീയന്റെ സാന്നിദ്ധ്യമുണ്ടാകും. ;  oe 054/22 (5 marks)
+- [2022] ಕರ್ನಾಟಕದ ಬಸವಣ್ಣನವರು 32ನೇ ಶತಮಾನದಲ್ಲಿ ವೀರಶೈವ (ಲಿಂಗಾಯತ) ಪಂಥವನ್ನು ಸ್ಥಾಪಿಸಿದರು. ಇತರ ಶರಣರಾದ ಅಲ್ಲಮ ಪ್ರಭು, ಅಕ್ಕಮಹಾದೇವಿ ಮತ್ತು ಚೆನ್ನಬಸವಣ್ಣನವರು ಈ ಪಂಥದ ಬೆಳವಣಿಗೆಯಲ್ಲಿ ಮುಖ್ಯ ಪಾತ್ರ ವಹಿಸಿದರು. ಈ ಪಂಥಕ್ಕೆ ಸೇರಿದ ಸಂತ ಶರಣರು ವಚನಗಳನ್ನು ಮತ್ತು ಸ್ವರವಚನಗಳನ್ನು ರಚಿಸಿದರು. ಸ್ವರವಚನಗಳು ನಿರ್ದಿಷ್ಟ ರಾಗ ಮತ್ತು ತಾಳಕ್ಕೆ ಸಂಬಂಧಿಸಿದವುಗಳಾಗಿವೆ. ಮಧ್ವಾಚಾರ್ಯರುದ್ವೈತ ಪಂಥವನ್ನು ಸ್ಥಾಪಿಸಿದರು. ಅವರ ಶಿಷ್ಯರಾದ ನರಹರಿತೀರ್ಥರು14ನೇ ಶತಮಾನದ ಆರಂಭದಲ್ಲಿ ಕರ್ನಾಟಕದ ವೈಷ್ಣವ ಹರಿದಾಸ ಪಂಥವನ್ನು ಆರಂಭಿಸಿದರು ಎಂದು ನಂಬಲಾಗುತ್ತದೆ. ಅವರು ಕನ್ನಡದಲ್ಲಿ ಅನೇಕ ಕೀರ್ತನೆಗಳನ್ನು ರಚಿಸಿದ್ದಾರೆ ಎಂದು ಹೇಳಲಾಗಿದೆ. ನರಹರಿತೀರ್ಥರು ಯಕ್ಷಗಾನದ ಪೂರ್ವರೂಪವಾದ ದಶಾವತಾರ ಆಟದ ಮೇಳವನ್ನು ಉಡುಪಿಯಲ್ಲಿ ಸ್ಥಾಪಿಸಿದರೆನ್ನಲಾಗುತ್ತದೆ (20 marks)
+- [2022] 52/3]: Why was India Lost ? The English have not taken India; we have given it to them. They are not in India because of their strength, but because of we keep them. Let us now see whether these propositions can be sustained. They came to our country originally for purpose of trade. Recall the Company Bahadur. Who made it Bahadur ? They had not the slightest intention at the time of establishing a kingdom. Who assisted the Company's officers ? Who was tempted at the sight of their silver ? Who bought their goods ? History testifies that we did all this. In order to become rich all at once, we welcomed the Company’s officers with open arms. We assisted them (20 marks)
+- [2022] Translate the following passage to Malayalam.  ಭಾರತದಲ್ಲಿಮಾತ್ರವಲ್ಲ, ಪ್ರಪಂಚದ ಎಲ್ಲದೇಶಗಳಲ್ಲಿಯೂ ನಗರಗಳ ಬೆಳವಣಿಗೆ ಮಿತಿಮೀರುತ್ತಿದೆ. ನಗರಗಳಲ್ಲಿಐಶ್ವರ್ಯ ಕೇಂದ್ರೀಕೃತಗೊಳ್ಳುತ್ತಿರುವುದರಿಂದಲೂ, ಹಳ್ಳಿಗಳಲ್ಲಿಜೀವಿಸಲು ಸೂಕ್ತವಾದ ಅನುಕೂಲಗಳು ಇಲ್ಲದಿರುವುದರಿಂದಲೂ ಹಳ್ಳಿಗಳಿಂದ ನಗರಗಳಿಗೆ ವಲಸೆ ಹೋಗುವವರ ಸಂಖ್ಯೆ ದಿನಂಪ್ರತಿ ಹೆಚ್ಚಾಗುತ್ತಿದೆ. ನಗರಗಳಲ್ಲಿ ನೀರಿನ ಸಮಸ್ಯೆ, ವಾಯು, ಶಬ್ದಮಾಲಿನ್ಯಗಳ ಕಾರಣಕ್ಕೆ ಹೆಚ್ಚಿನವರು ಹಳ್ಳಿಗಳಿಗೆ ಹಿಂದಿರುಗಲು ಬಯಸುತ್ತಾರೆ. ಆದರೆ ಹಳ್ಳಿಗಳಲ್ಲಿರುವ ಅನಾನುಕೂಲಗಳಿಂದ ಹಾಗೆಮಾಡಲುಸಾಧ್ಯವಾಗುತ್ತಿಲ್ಲ, ನಗರಗಳ ಮಿತಿಮೀರಿದ ಬೆಳವಣಿಗೆಯಿಂದವವಾಹನ ದಟ್ಟಣೆ ಅಧಿಕವಾದ ಕಾರಣ ಒಂದು ಪ್ರದೇಶದಿಂದ ಇನ್ನೊಂದು ಪ್ರದೇಶಕ್ಕೆ ಹೋಗಲು ತುಂಬಾ ಪಾಡುಪಡಬೇಕಾಗುತ್ತದೆ. ಅದರಲ್ಲಿಯೂ ಮುಂಬಯಿ, ಕಲ್ಕತ್ತಾ ಮೊದಲಾದ ನಗರಗಳಲ್ಲಿ ಬದುಕು ತುಂಬ ಯಾಂತ್ರಿಕವಾಗಿ ಮಾರ್ಪಡುತ್ತದೆ. ಜನರ ಜೀವನ ಸಂಕಷ್ಠಕರವಾಗಿ ಪರಿಣಮಿಸಿದೆ. ಆದ್ದರಿಂದ ಇನ್ನು ಮುಂದಾದರೂ ನಗರಗಳ ಬೆಳವಣಿಗೆಗೆ ಕಡಿವಾಣ ಹಾಕುವುದು ಒಳ್ಳೆಯದು. ನಗರಗಳ ಬೆಳವಣಿಗೆಯನ್ನು ನಿಯಂತ್ರಿಸಲು ಸರಕಾರವು ಕ್ರಮಕೈಗೊಳ್ಳಬೇಕಾಗಿದೆ. ನಗರಗಳಲ್ಲಿ ಬೃಹತ್‌ ಕಾರ್ಯಾನೆಗಳನ್ನು ಹೊಸದಾಗಿ ಆರಂಭಿಸಲು ಸರಕಾರ ಅನುಮತಿ ನೀಡಬಾರದು. ಇದಲ್ಲದೆ ಹಳ್ಳಿಗಳಲ್ಲಿಆರೋಗ್ಯ, ಶಿಕ್ಷಣ, ನೀರಿನ ಸೌಲಭ್ಯಗಳನ್ನು ಹೆಚ್ಚಿಸಬೇಕು. ಹಳ್ಳಿಗಳ ಪ್ರಗತಿ ಪೂರ್ಣಗೊಂಡರೆ ನಗರಗಳಿಗೆ ವಲಸೆ ಹೋದವರು ಅವರ ಉಳಿದ ಬದುಕನ್ನಾದರೂ ಹಳ್ಳಿಗಳಲ್ಲಿಜೀವಿಸಲು ಬಯಸಬಹುದು. 4- 054/22 (20 marks)
+- [2022] Translate the following passage to Kannada. (20 marks)
+
+## 30-day spaced-repetition schedule
+
+- **Day 1:** LEARN: All questions (topics not yet mapped) (read notes, draw the mind map from memory, write 1 answer)
+- **Day 2:** REVISE: All questions (topics not yet mapped) (recall points blank-page, then check; flashcards)
+- **Day 4:** REVISE: All questions (topics not yet mapped) (recall points blank-page, then check; flashcards)
+- **Day 5:** MOCK: timed answer-writing, 5 past questions mixed from all topics
+- **Day 8:** REVISE: All questions (topics not yet mapped) (recall points blank-page, then check; flashcards)
+- **Day 10:** MOCK: timed answer-writing, 5 past questions mixed from all topics
+- **Day 15:** REVISE: All questions (topics not yet mapped) (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
+- **Day 20:** MOCK: timed answer-writing, 5 past questions mixed from all topics
+- **Day 25:** MOCK: timed answer-writing, 5 past questions mixed from all topics
+- **Day 30:** MOCK: timed answer-writing, 5 past questions mixed from all topics
+
