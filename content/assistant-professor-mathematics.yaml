@@ -1,0 +1,45 @@
+course: Assistant Professor - Mathematics
+exam_pattern: >-
+  Assistant Professor (Collegiate Education) descriptive paper: about 20
+  questions of 3, 5 and 8 marks on the subject at postgraduate (NET) level,
+  sometimes with research methodology and higher-education pedagogy.
+include: [_shared/teacher-education.yaml]
+topics:
+  - name: "Maths: algebra"
+    keywords: [field, extension, characteristic, matri, idempotent, solvable, 's_?5', prime ideal, ring, factori, linear transformation, null space, vector space, congruence, mod]
+    points:
+      - "A field of characteristic 0 contains a copy of ℚ, hence is infinite."
+      - "Every field has an infinite extension (e.g. F(x), rational functions)."
+      - "Centre of Mn(F) = scalar matrices ≅ F."
+      - "Idempotent matrices are diagonalisable with eigenvalues 0 and 1; similarity classes determined by rank → n + 1 classes."
+      - "S5 not solvable since A5 is simple and non-abelian."
+      - "In ℤ (non-domain example) a nonzero prime ideal need not be maximal in e.g. ℤ[x]: (x) is prime, not maximal."
+      - "ℤ[i] is a UFD; 10 = (3+i)(3−i) = 2×5 is not non-unique factorisation (associates of the same Gaussian primes)."
+      - "Linear congruence ax ≡ b (mod m) solvable iff gcd(a,m) | b; number of solutions = gcd."
+    mindmap:
+      Groups: [solvable groups, S5]
+      Rings and fields: [characteristic, extensions, ideals, UFD]
+      Linear algebra: [centre, idempotents, rank-nullity]
+  - name: "Maths: analysis, topology and complex analysis"
+    keywords: [integral, improper, sequence, converge, directional derivative, entire, liouville, normed, topolog, metric, connected, continuous, open, complex function, cardinality, differential equation, 'initial-?value']
+    points:
+      - "Liouville: bounded entire function is constant; |f| ≤ |g| with g non-vanishing ⇒ f = cg."
+      - "Composition of continuous maps is continuous (preimage of open is open)."
+      - "X connected iff no continuous onto map X → {0,1}; if A ⊂ B ⊂ Ā with A connected, B is connected."
+      - "Weierstrass approximation: if ∫ f(x)xⁿ dx = 0 for all n then f ≡ 0."
+      - "Picard's theorem gives uniqueness for IVPs with Lipschitz right-hand side."
+    mindmap:
+      Real analysis: [sequences, integrals, uniform convergence]
+      Topology: [continuity, connectedness, discrete topology]
+      Complex: [entire functions, Liouville]
+  - name: "Maths: philosophy and pedagogy of mathematics"
+    keywords: [programmed instruction, tpck, a priori, spiral, 20th century, link practice, process abilities, bruner]
+    points:
+      - "Programmed instruction (Skinner): small steps, active response, immediate feedback, self-pacing, student testing."
+      - "Maths knowledge a priori (Kant): known independently of experience through reason; contrast empiricist view."
+      - "Spiral curriculum: revisit concepts with increasing depth (Bruner – any subject can be taught in some honest form to any child)."
+      - "Process abilities: problem solving, reasoning, communication, connections, representation."
+    mindmap:
+      Philosophy: [a priori, formalism, intuitionism]
+      Curriculum: [spiral, process skills]
+      Teacher training: [programmed instruction, link practice, TPCK]

@@ -1,0 +1,38 @@
+course: Assistant Professor - Electronics
+exam_pattern: >-
+  Assistant Professor (Collegiate Education) descriptive paper: about 20
+  questions of 3, 5 and 8 marks on the subject at postgraduate (NET) level,
+  sometimes with research methodology and higher-education pedagogy.
+topics:
+  - name: "Devices, circuits and VLSI"
+    keywords: [fill factor, solar, ccd, cmos, nmos, scaling, regulator, scr, adder, carry, dac]
+    points:
+      - "Fill factor = Pmax/(Voc × Isc); squareness of I–V curve."
+      - "CCD (charge shifted to one output amplifier – low noise) vs CMOS sensor (amplifier per pixel – low power, fast, cheap)."
+      - "NMOS saturation: ID = ½ μnCox (W/L)(VGS − Vt)²."
+      - "Constant-field scaling by S: dimensions and voltages /S, delay /S, power per device /S², power density constant."
+      - "Carry look-ahead: Pi = Ai⊕Bi, Gi = AiBi, Ci+1 = Gi + PiCi."
+      - "DAC: full scale = step × (2ⁿ − 1); resolution % = 1/(2ⁿ − 1) × 100."
+    mindmap:
+      Devices: [MOSFET, SCR, solar cell, sensors]
+      Analog: [regulators, op-amps]
+      Digital and VLSI: [adders, DAC, scaling]
+  - name: "Communication, signals and control"
+    keywords: [radar, fiber, fibre, pulse broadening, sampled, quantized, pcm, lti, discrete, transfer function, block diagram]
+    points:
+      - "Radar range: Rmax = [Pt G Ae σ / ((4π)² Smin)]^(1/4)."
+      - "PCM bit rate = n × fs (fs ≥ 2fm); SQNR ≈ 6.02n + 1.76 dB."
+      - "LTI output = convolution x[n] * h[n]."
+    mindmap:
+      Communication: [radar, fibre, PCM]
+      Signals: [LTI, convolution]
+      Control: [block diagram reduction]
+  - name: "Microprocessors, EM and instrumentation"
+    keywords: [8085, 8051, mov, interrupt, ampere, maxwell, potentiometer, piezoelectric, transducer]
+    points:
+      - "Maxwell added displacement current ε0 ∂E/∂t to Ampère's law to satisfy continuity (capacitor charging paradox)."
+      - "8051 external interrupts INT0/INT1: edge or level triggered (TCON IT0/IT1), enabled via IE, vector addresses 0003H, 0013H."
+    mindmap:
+      Processors: [8085, 8051]
+      Fields: [Maxwell's equations]
+      Instruments: [potentiometer, piezo transducer]

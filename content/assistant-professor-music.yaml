@@ -1,0 +1,38 @@
+course: Assistant Professor - Music
+exam_pattern: >-
+  Assistant Professor (Collegiate Education) descriptive paper: about 20
+  questions of 3, 5 and 8 marks on the subject at postgraduate (NET) level,
+  sometimes with research methodology and higher-education pedagogy.
+topics:
+  - name: "Carnatic theory: ragas, melas and sruti"
+    keywords: [raga, swara, graha, jiva, sampoorna, murchana, mela, sruti, sruthi, yati, pitch, kalpanasvara, pallavi, notate]
+    points:
+      - "Murchanakaraka melas: melas whose swaras on graha bhedam yield other melas (e.g. Sankarabharanam, Kharaharapriya); Mayamalavagaula is amurchanakaraka."
+      - "Graha (starting), jiva (life note), nyasa (ending), amsa, durbala (weak) swaras."
+      - "Yati: srotovaha, gopuchha, mridanga, damaru, sama, vishama."
+    mindmap:
+      Raga: [melas, janya ragas, swara roles]
+      Sruti: [22 srutis, pitch]
+      Creative music: [kalpanasvara, pallavi]
+  - name: "Composers, compositions and history"
+    keywords: [krithi, kriti, trinity, tyagaraja, pancharatnam, shyama, svarajati, dikshitar, samudaya, vaggeyakara, irayimman, treatise, venkatamakhi, matanga, bharata, narada, medieval, tevaram, composer]
+    points:
+      - "Treatises in order: Bharata (Natyasastra) → Matanga (Brihaddesi) → Narada (Sangita Makaranda) → Sarngadeva (Sangita Ratnakara) → Venkatamakhi (Chaturdandi Prakasika, 72 melas)."
+      - "Shyama Sastri's three svarajatis: Bhairavi, Yadukulakambhoji, Todi."
+      - "Vaggeyakara = composer of both music and lyrics; uttama, madhyama, adhama."
+      - "Irayimman Thampi: Kathakali plays (Keechakavadham), Omanathinkal kidavo lullaby, padams."
+      - "Tevaram: Tamil Saiva hymns of Appar, Sambandar, Sundarar."
+    mindmap:
+      Treatises: [Bharata to Venkatamakhi]
+      Trinity: [Tyagaraja, Dikshitar, Shyama Sastri]
+      Kerala: [Swathi Thirunal, Irayimman Thampi]
+  - name: "Instruments, forms and music in society"
+    keywords: [khayal, yazh, gottuvadyam, thiruvathira, geographical, electronic media, instrument]
+    points:
+      - "Khayal: Hindustani vocal form – bada (vilambit) and chhota (drut) khayal, sthayi–antara, improvisation."
+      - "Gottuvadyam (chitravina): fretless 21-string lute played with a slide."
+      - "Yazh: ancient Tamil harp."
+    mindmap:
+      Forms: [khayal, kriti, padam]
+      Instruments: [yazh, gottuvadyam, veena]
+      Society: [geography, electronic media]

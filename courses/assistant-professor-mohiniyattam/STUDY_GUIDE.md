@@ -4,6 +4,10 @@
 - **Past questions extracted:** 19
 - **Syllabus:** not published separately; topics are taken from past papers
 
+## Exam pattern
+
+Assistant Professor (Collegiate Education) descriptive paper: about 20 questions of 3, 5 and 8 marks on the subject at postgraduate (NET) level, sometimes with research methodology and higher-education pedagogy.
+
 ## How to use this guide
 
 1. Study topics in the order below (most-asked first).
@@ -17,41 +21,136 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 
 | Rank | Topic | Questions | Marks |
 |---|---|---|---|
-| 1 | All questions (topics not yet mapped) | 19 | 90 |
+| 1 | Mohiniyattam: history, repertoire and style | 8 | 36 |
+| 2 | Natyasastra and dance theory | 7 | 34 |
+| 3 | Indian classical dance and culture | 4 | 20 |
 
-## 1. All questions (topics not yet mapped)
+## 1. Mohiniyattam: history, repertoire and style
+
+### Key points
+
+- Revival: Swathi Thirunal's patronage (19th c.), decline, revival by Vallathol at Kerala Kalamandalam (1930) with Kalyanikutty Amma, Chinnammu Amma.
+- Kalamandalam Kalyanikutty Amma: codified adavus, introduced new items, research (Mohiniyattam – History, Technique), lasya style.
+- Repertoire: cholkettu, jathiswaram, varnam (padavarnam), padam, thillana, saptham, slokam.
+- Hand gestures: Hastalakshana Deepika (24 basic mudras, used in Kerala arts) and Balaramabharatam (Karthika Thirunal Balarama Varma).
+- Nayika: ashta nayikas (vasakasajja, virahotkhandita, svadhinabhartruka, kalahantarita, khandita, vipralabdha, proshitabhartruka, abhisarika).
+
+### Mind map
+
+```mermaid
+mindmap
+  root((Mohiniyattam: history, repertoire and style))
+    History
+      Swathi Thirunal
+      Vallathol
+      Kalamandalam
+    Technique
+      adavus
+      mudras
+      lasya
+    Repertoire
+      varnam
+      padam
+      thillana
+```
 
 ### Past questions (practice)
 
 - [2023] Give a general introduction of hand-gestures mentioned in ‘Hasthalakehanadipika’ and “Balaramabharatar’, (4 Miarks)
-- [2023] Define the terms Samgraha, Karika and Nirukta mentioned in Natyasastra, Chapter VI. (4 Maries)
 - [2023] What do you mean by ‘Padavarnam’ ? Name the raga and tala of Padavarnams written by Swathithirunal which are used in Mohiniyattam performance. _ (4 marks)
 - [2023] Briefly explain the style and structure of Mohiniyattam performance in Kalamandam Kallyanikutty Amma Bani (4 marks)
-- [2023] Explain Lokadharmi and Natyadharmi with appropriate examples (4 marks)
 - [2023] Explain the Nayika concept of Mohiniyattam based on the traditional compositions of thisartform (4 marks)
-- [2023] What is the Rasa theory of Sankuka ? (4 marks)
-- [2023] Describe the classical dance forms of India upon the place of Origin and the speciality of Aharya of each form (4 marks)
-- [2023] Compare and contrast the theatre architecture of Ranga Mandapa of Natya Sastra to Modern proscenium stage (4 marks)
-- [2023] Explain the historical development of Kerala performing arts, applying two important theories of cultural studies (4 marks)
-- [2023] Define the term Ripaka and explain Nataka, Prakarana and Vyayoga with example (6 marks)
-- [2023] Analyse the Rasabhinaya in Mohiniyattam, Kathakali and Koodiyattam (6 marks)
 - [2023] Summarize the history of Mohiniyattam during the period of institutionalization (6 marks)
-- [2023] Do you believe that the National Movement influenced the conceptualization of Shanthinikethan and Adyar Kala Kshetra ? Elucidate (6 marks)
-- [2023] Abhinaya is a tool for an actor/actress to communicate the ideas with the audience. Discuss (6 marks)
 - [2023] In the contemporary cultural space of classical dances, several portrayals of women centred themes has been performed and presented by the Mohiniyattam dancers of today. This includes mythycal and living women characters. Choose any one of such new choreographies of leading Mohiniyattam dancers and write an appreciation based on the novelty of theme and presentation (6 marks)
 - [2023] Write about the classifications of dancing women of the Chola period (850 - 1279 period) in Tanjur. | Marks)
-- [2023] Explain the Tandava and Lasya classifications in Natyasastra.  13. Compare and contrast Bharata’s Rasa theory to Aristotle's theory of imitation (6 marks)
 - [2023] Even though the growth and development of Mohiniyattam was slow in the initial stages of its establishment, when compared to other dance forms, Mohiniyattam now turned out to be the most noted art forms of today in terms of its Nritta, Nritya, Natya and other possibilities — develop this with your reasons. (& Marks)
+
+## 2. Natyasastra and dance theory
+
+### Key points
+
+- Natyasastra ch. VI: Samgraha (summary), Karika (aphoristic verse), Nirukta (etymological explanation).
+- Lokadharmi (realistic, worldly representation) vs Natyadharmi (stylised, theatrical conventions – hand gestures, symbolic movements).
+- Sankuka's anumitivada: rasa is inferred by the spectator from the actor's imitation (citraturaga nyaya).
+- Dasarupaka: ten rupakas; Nataka (famous story, royal hero, 5–10 acts), Prakarana (invented story, middle-class hero), Vyayoga (one act, battle, heroic).
+- Natyasastra theatre types: vikrishta (rectangular), chaturasra (square), tryasra (triangular); vs proscenium (picture frame).
+- Four abhinayas: angika, vachika, aharya, sattvika.
+
+### Mnemonic
+
+> Abhinaya 'AVAS' = Angika, Vachika, Aharya, Sattvika.
+
+### Mind map
+
+```mermaid
+mindmap
+  root((Natyasastra and dance theory))
+    Text
+      Natyasastra
+      Dasarupaka
+    Concepts
+      Lokadharmi-Natyadharmi
+      Tandava-Lasya
+    Rasa
+      Bharata
+      Sankuka
+      Abhinavagupta
+```
+
+### Past questions (practice)
+
+- [2023] Define the terms Samgraha, Karika and Nirukta mentioned in Natyasastra, Chapter VI. (4 Maries)
+- [2023] Explain Lokadharmi and Natyadharmi with appropriate examples (4 marks)
+- [2023] What is the Rasa theory of Sankuka ? (4 marks)
+- [2023] Compare and contrast the theatre architecture of Ranga Mandapa of Natya Sastra to Modern proscenium stage (4 marks)
+- [2023] Define the term Ripaka and explain Nataka, Prakarana and Vyayoga with example (6 marks)
+- [2023] Abhinaya is a tool for an actor/actress to communicate the ideas with the audience. Discuss (6 marks)
+- [2023] Explain the Tandava and Lasya classifications in Natyasastra.  13. Compare and contrast Bharata’s Rasa theory to Aristotle's theory of imitation (6 marks)
+
+## 3. Indian classical dance and culture
+
+### Key points
+
+- Eight classical dances (Sangeet Natak Akademi): Bharatanatyam, Kathak, Kathakali, Kuchipudi, Odissi, Sattriya, Manipuri, Mohiniyattam (+ Chhau recognised by Ministry of Culture).
+- National movement and arts: Santiniketan (Tagore) and Kerala Kalamandalam (Vallathol) revived traditional arts as part of cultural nationalism.
+
+### Mind map
+
+```mermaid
+mindmap
+  root((Indian classical dance and culture))
+    Forms
+      eight classical dances
+    Kerala
+      Kathakali
+      Koodiyattam
+      Mohiniyattam
+    Society
+      national movement
+      women-centred themes
+```
+
+### Past questions (practice)
+
+- [2023] Describe the classical dance forms of India upon the place of Origin and the speciality of Aharya of each form (4 marks)
+- [2023] Explain the historical development of Kerala performing arts, applying two important theories of cultural studies (4 marks)
+- [2023] Analyse the Rasabhinaya in Mohiniyattam, Kathakali and Koodiyattam (6 marks)
+- [2023] Do you believe that the National Movement influenced the conceptualization of Shanthinikethan and Adyar Kala Kshetra ? Elucidate (6 marks)
 
 ## 30-day spaced-repetition schedule
 
-- **Day 1:** LEARN: All questions (topics not yet mapped) (read notes, draw the mind map from memory, write 1 answer)
-- **Day 2:** REVISE: All questions (topics not yet mapped) (recall points blank-page, then check; flashcards)
-- **Day 4:** REVISE: All questions (topics not yet mapped) (recall points blank-page, then check; flashcards)
-- **Day 5:** MOCK: timed answer-writing, 5 past questions mixed from all topics
-- **Day 8:** REVISE: All questions (topics not yet mapped) (recall points blank-page, then check; flashcards)
-- **Day 10:** MOCK: timed answer-writing, 5 past questions mixed from all topics
-- **Day 15:** REVISE: All questions (topics not yet mapped) (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
+- **Day 1:** LEARN: Mohiniyattam: history, repertoire and style (read notes, draw the mind map from memory, write 1 answer)
+- **Day 2:** LEARN: Natyasastra and dance theory (read notes, draw the mind map from memory, write 1 answer); REVISE: Mohiniyattam: history, repertoire and style (recall points blank-page, then check; flashcards)
+- **Day 3:** LEARN: Indian classical dance and culture (read notes, draw the mind map from memory, write 1 answer); REVISE: Natyasastra and dance theory (recall points blank-page, then check; flashcards)
+- **Day 4:** REVISE: Mohiniyattam: history, repertoire and style (recall points blank-page, then check; flashcards); REVISE: Indian classical dance and culture (recall points blank-page, then check; flashcards)
+- **Day 5:** REVISE: Natyasastra and dance theory (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
+- **Day 6:** REVISE: Indian classical dance and culture (recall points blank-page, then check; flashcards)
+- **Day 8:** REVISE: Mohiniyattam: history, repertoire and style (recall points blank-page, then check; flashcards)
+- **Day 9:** REVISE: Natyasastra and dance theory (recall points blank-page, then check; flashcards)
+- **Day 10:** REVISE: Indian classical dance and culture (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
+- **Day 15:** REVISE: Mohiniyattam: history, repertoire and style (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
+- **Day 16:** REVISE: Natyasastra and dance theory (recall points blank-page, then check; flashcards)
+- **Day 17:** REVISE: Indian classical dance and culture (recall points blank-page, then check; flashcards)
 - **Day 20:** MOCK: timed answer-writing, 5 past questions mixed from all topics
 - **Day 25:** MOCK: timed answer-writing, 5 past questions mixed from all topics
 - **Day 30:** MOCK: timed answer-writing, 5 past questions mixed from all topics

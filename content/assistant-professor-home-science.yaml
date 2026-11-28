@@ -1,0 +1,49 @@
+course: Assistant Professor - Home Science
+exam_pattern: >-
+  Assistant Professor (Collegiate Education) descriptive paper: about 20
+  questions of 3, 5 and 8 marks on the subject at postgraduate (NET) level,
+  sometimes with research methodology and higher-education pedagogy.
+topics:
+  - name: "Extension, community development and gender"
+    keywords: [participatory, community, gerontology, development, gender, rural technology, 'life ?long', adoption, diffusion, adult, entrepreneur, women, communication, behaviour change, programme planning, inclusive]
+    points:
+      - "Participatory planning principles: people's involvement at every stage, felt needs, local resources, transparency, empowerment."
+      - "Adoption process (Rogers): awareness → interest → evaluation → trial → adoption; adopter categories – innovators, early adopters, early majority, late majority, laggards."
+      - "Gender mainstreaming: assessing implications for women and men of any planned action; tools – gender analysis, gender budgeting, sex-disaggregated data."
+      - "SBCC stages: analysis, strategic design, development and testing, implementation, monitoring and evaluation."
+    mnemonic: "Adoption 'AIETA' = Awareness, Interest, Evaluation, Trial, Adoption."
+    mindmap:
+      Extension: [diffusion, adult learning, SBCC]
+      Gender: [mainstreaming, women's movement, entrepreneurship]
+      Development: [indicators, NITI Aayog, globalisation]
+  - name: "Food, nutrition and health"
+    keywords: [malnutrition, protein, pellagra, food security, health, nutrition]
+    points:
+      - "Pellagra (niacin deficiency): 4 Ds – dermatitis, diarrhoea, dementia, death."
+      - "Food security dimensions (FAO): availability, access, utilisation, stability."
+      - "Proteins by function: enzymes, structural (collagen), transport (haemoglobin), hormonal (insulin), defensive (antibodies), contractile, storage."
+    mnemonic: "Pellagra 4D = Dermatitis, Diarrhoea, Dementia, Death."
+    mindmap:
+      Nutrients: [proteins, vitamins]
+      Problems: [malnutrition, deficiency diseases]
+      Policy: [food security, national health agencies]
+  - name: "Textiles, clothing and interior design"
+    keywords: [phulkari, pulkari, kashida, chikankari, fibre, fiber, fashion cycle, design, window]
+    points:
+      - "Traditional embroideries: Phulkari (Punjab, darning stitch), Kashida (Kashmir, chain/satin stitch), Chikankari (Lucknow, white on muslin), Kantha (Bengal, running stitch)."
+      - "Fashion cycle: introduction, rise, peak (culmination), decline, obsolescence."
+      - "Elements of design: line, shape/form, colour, texture, space, pattern."
+    mindmap:
+      Textiles: [fibres, embroideries]
+      Fashion: [fashion cycle]
+      Interiors: [elements of design, windows]
+  - name: "Child development, management and research"
+    keywords: [reggio, early childhood, mbo, maslow, herzberg, sampling, variable, primary data, central tendency, waste, '5 ?r']
+    points:
+      - "Reggio Emilia: child as competent, environment as third teacher, projects, documentation, 'hundred languages of children'."
+      - "MBO (Drucker): jointly set objectives, periodic review, performance appraisal against objectives."
+      - "Waste 5 R's: refuse, reduce, reuse, repurpose, recycle."
+    mindmap:
+      Child: [Reggio Emilia, ECCE]
+      Management: [MBO, motivation theories]
+      Research: [sampling, variables, data]

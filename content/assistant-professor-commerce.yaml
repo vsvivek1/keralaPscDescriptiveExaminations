@@ -1,0 +1,38 @@
+course: Assistant Professor - Commerce
+exam_pattern: >-
+  Assistant Professor (Collegiate Education) descriptive paper: about 20
+  questions of 3, 5 and 8 marks on the subject at postgraduate (NET) level,
+  sometimes with research methodology and higher-education pedagogy.
+topics:
+  - name: "Accounting and taxation"
+    keywords: [consolidated, mutual owing, current cost, price level, income, compute, gst, transfer pricing]
+    points:
+      - "Consolidated balance sheet: mutual owings (inter-company debts, bills) are cancelled; unrealised profit on stock eliminated."
+      - "Current Cost Accounting: assets at current replacement cost; adjustments – depreciation, cost of sales, monetary working capital, gearing."
+      - "Transfer pricing bases: market price, cost-based (full, variable, cost-plus), negotiated, dual pricing."
+    mindmap:
+      Group accounts: [consolidation, mutual owings]
+      Inflation: [CPP, CCA]
+      Tax: [GST Council, income computation]
+  - name: "Finance and investment"
+    keywords: [beta, portfolio, futures, behavioural bias, diversif, working capital, aggressive, project, capital budget, jit]
+    points:
+      - "Hedging beta with index futures: number of contracts = (β_target − β_current) × portfolio value / futures value."
+      - "Diversification reduces unsystematic risk; systematic (market) risk remains (Markowitz)."
+      - "Behavioural biases: overconfidence, anchoring, herding, loss aversion, mental accounting, disposition effect."
+      - "Aggressive working-capital financing: short-term funds finance part of permanent current assets – higher return, higher risk."
+    mindmap:
+      Portfolio: [diversification, beta, futures]
+      Behaviour: [biases]
+      Corporate finance: [working capital, capital budgeting]
+  - name: "Management, economy and law"
+    keywords: [social systems, organisational culture, equity theory, econometric, insolvency, ibc, mnc, balance of payment, corporate governance, survey, cross sectional]
+    points:
+      - "IBC 2016: time-bound resolution (180 + 90 days, max 330), CIRP, NCLT/NCLAT, IBBI, insolvency professionals, committee of creditors."
+      - "Adams' equity theory: compare outcome/input ratio with others; perceived unfairness reduces motivation – link with procedural justice."
+      - "BoP disequilibrium remedies: devaluation, deflationary policy, exchange control, import restrictions, export promotion."
+      - "Indian corporate governance moved from insider (German/Japanese) to Anglo-American outsider model – independent directors, SEBI LODR, Companies Act 2013."
+    mindmap:
+      Management: [social systems, culture, motivation]
+      Law: [IBC, corporate governance]
+      Economy: [MNCs, BoP]

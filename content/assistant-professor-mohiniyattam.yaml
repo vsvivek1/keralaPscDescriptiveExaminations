@@ -1,0 +1,41 @@
+course: Assistant Professor - Mohiniyattam
+exam_pattern: >-
+  Assistant Professor (Collegiate Education) descriptive paper: about 20
+  questions of 3, 5 and 8 marks on the subject at postgraduate (NET) level,
+  sometimes with research methodology and higher-education pedagogy.
+topics:
+  - name: "Natyasastra and dance theory"
+    keywords: [natyasastra, samgraha, karika, nirukta, lokadharmi, natyadharmi, rasa, sankuka, rupaka, nataka, prakarana, vyayoga, ranga mandapa, tandava, lasya, abhinaya]
+    points:
+      - "Natyasastra ch. VI: Samgraha (summary), Karika (aphoristic verse), Nirukta (etymological explanation)."
+      - "Lokadharmi (realistic, worldly representation) vs Natyadharmi (stylised, theatrical conventions – hand gestures, symbolic movements)."
+      - "Sankuka's anumitivada: rasa is inferred by the spectator from the actor's imitation (citraturaga nyaya)."
+      - "Dasarupaka: ten rupakas; Nataka (famous story, royal hero, 5–10 acts), Prakarana (invented story, middle-class hero), Vyayoga (one act, battle, heroic)."
+      - "Natyasastra theatre types: vikrishta (rectangular), chaturasra (square), tryasra (triangular); vs proscenium (picture frame)."
+      - "Four abhinayas: angika, vachika, aharya, sattvika."
+    mnemonic: "Abhinaya 'AVAS' = Angika, Vachika, Aharya, Sattvika."
+    mindmap:
+      Text: [Natyasastra, Dasarupaka]
+      Concepts: [Lokadharmi-Natyadharmi, Tandava-Lasya]
+      Rasa: [Bharata, Sankuka, Abhinavagupta]
+  - name: "Mohiniyattam: history, repertoire and style"
+    keywords: [mohiniyattam, padavarnam, swathi, kalyanikutty, kallyanikutty, nayika, hastha, hasthalak, balarama, institutional, kalamandalam, shanthiniketan, chola, women]
+    points:
+      - "Revival: Swathi Thirunal's patronage (19th c.), decline, revival by Vallathol at Kerala Kalamandalam (1930) with Kalyanikutty Amma, Chinnammu Amma."
+      - "Kalamandalam Kalyanikutty Amma: codified adavus, introduced new items, research (Mohiniyattam – History, Technique), lasya style."
+      - "Repertoire: cholkettu, jathiswaram, varnam (padavarnam), padam, thillana, saptham, slokam."
+      - "Hand gestures: Hastalakshana Deepika (24 basic mudras, used in Kerala arts) and Balaramabharatam (Karthika Thirunal Balarama Varma)."
+      - "Nayika: ashta nayikas (vasakasajja, virahotkhandita, svadhinabhartruka, kalahantarita, khandita, vipralabdha, proshitabhartruka, abhisarika)."
+    mindmap:
+      History: [Swathi Thirunal, Vallathol, Kalamandalam]
+      Technique: [adavus, mudras, lasya]
+      Repertoire: [varnam, padam, thillana]
+  - name: "Indian classical dance and culture"
+    keywords: [classical dance, aharya, kathakali, koodiyattam, kerala performing, national movement, shanthinikethan, contemporary]
+    points:
+      - "Eight classical dances (Sangeet Natak Akademi): Bharatanatyam, Kathak, Kathakali, Kuchipudi, Odissi, Sattriya, Manipuri, Mohiniyattam (+ Chhau recognised by Ministry of Culture)."
+      - "National movement and arts: Santiniketan (Tagore) and Kerala Kalamandalam (Vallathol) revived traditional arts as part of cultural nationalism."
+    mindmap:
+      Forms: [eight classical dances]
+      Kerala: [Kathakali, Koodiyattam, Mohiniyattam]
+      Society: [national movement, women-centred themes]

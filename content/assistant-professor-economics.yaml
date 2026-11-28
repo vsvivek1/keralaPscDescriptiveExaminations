@@ -1,0 +1,47 @@
+course: Assistant Professor - Economics
+exam_pattern: >-
+  Assistant Professor (Collegiate Education) descriptive paper: about 20
+  questions of 3, 5 and 8 marks on the subject at postgraduate (NET) level,
+  sometimes with research methodology and higher-education pedagogy.
+topics:
+  - name: "Microeconomics and welfare"
+    keywords: [snob, veblen, euler, adding up, stackelberg, duopoly, pareto, marginal productivity, distribution]
+    points:
+      - "Snob effect: demand falls as others buy (exclusivity); Veblen effect: demand rises with price (conspicuous consumption)."
+      - "Euler's theorem: with constant returns, paying factors their marginal products exhausts total product (adding-up problem solved, Wicksteed)."
+      - "Stackelberg: leader moves first anticipating follower's reaction function; leader earns more than in Cournot."
+      - "Pareto optimality: efficiency in exchange (equal MRS), production (equal MRTS), and product mix (MRS = MRT)."
+    mindmap:
+      Demand: [Snob, Veblen, bandwagon]
+      Markets: [Stackelberg, Cournot]
+      Welfare: [Pareto conditions, distribution]
+  - name: "Macroeconomics and monetary economics"
+    keywords: [consumption puzzle, natural rate, real balance, efficiency wage, fiscal and monetary, classical, keynes]
+    points:
+      - "Consumption puzzle (Kuznets): short-run APC falls with income, long-run APC constant → life-cycle (Modigliani), permanent income (Friedman)."
+      - "Natural rate hypothesis (Friedman–Phelps): no long-run trade-off between inflation and unemployment; vertical long-run Phillips curve."
+      - "Real balance (Pigou) effect: falling prices raise real money balances → consumption."
+      - "Efficiency wages: higher wages raise productivity (less shirking, turnover) → wage rigidity and unemployment."
+      - "IS-LM: classical – fiscal policy ineffective (vertical LM); Keynesian liquidity trap – monetary policy ineffective (horizontal LM)."
+    mindmap:
+      Consumption: [Keynes, life-cycle, permanent income]
+      Labour: [natural rate, efficiency wages]
+      Policy: [IS-LM, fiscal vs monetary]
+  - name: "Indian and Kerala economy, public finance"
+    keywords: [planning, banking, federal finance, agriculture, kerala model, structural change, india]
+    points:
+      - "Banking reforms (Narasimham Committees 1991, 1998): lower CRR/SLR, deregulated interest, prudential norms, NPAs recognition, private banks, SARFAESI, IBC."
+      - "Principles of federal finance: independence, adequacy, elasticity, equity, administrative economy, accountability."
+      - "Kerala model: high HDI with low per capita income (earlier), via land reform, public health, education, decentralisation, remittances."
+    mindmap:
+      Planning: [objectives, Five-Year Plans]
+      Sectors: [agriculture, banking]
+      Kerala: [Kerala model]
+  - name: "Quantitative economics"
+    keywords: [normal distribution, probability, linear programming, lpp, anova]
+    points:
+      - "LPP assumptions: linearity, additivity, divisibility, certainty, non-negativity."
+      - "ANOVA: compares group means using F = between-group variance / within-group variance."
+    mindmap:
+      Statistics: [normal, probability, ANOVA]
+      Optimisation: [LPP]

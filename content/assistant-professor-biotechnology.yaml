@@ -1,0 +1,46 @@
+course: Assistant Professor - Biotechnology
+exam_pattern: >-
+  Assistant Professor (Collegiate Education) descriptive paper: about 20
+  questions of 3, 5 and 8 marks on the subject at postgraduate (NET) level,
+  sometimes with research methodology and higher-education pedagogy.
+topics:
+  - name: "Molecular biology and genetic engineering"
+    keywords: [klenow, dna, repetitive, zinc finger, leucine zipper, lac operon, recombinant, cloned gene, expression, electroporation, bt gene, transgenic, plasmid, hybridoma, hat medium]
+    points:
+      - "Klenow fragment: large fragment of DNA Pol I (5'→3' polymerase + 3'→5' exonuclease, no 5'→3' exo); used for filling 5' overhangs, labelling, Sanger sequencing."
+      - "Repetitive DNA: highly repetitive (satellite – minisatellite, microsatellite), moderately repetitive (SINEs – Alu; LINEs – L1; transposons)."
+      - "DNA-binding motifs: zinc finger (Cys2His2 coordinating Zn²⁺, fits major groove), leucine zipper (leucine every 7th residue, dimerisation via coiled coil, basic region binds DNA)."
+      - "Lac operon negative regulation: repressor (lacI) binds operator; allolactose (inducer) inactivates repressor → transcription; catabolite repression via cAMP–CAP (positive)."
+      - "Cloned gene expression factors: promoter strength, copy number, codon usage, mRNA stability, ribosome binding site, protein folding, host proteases."
+      - "Bt toxin: Cry proteins activated in alkaline insect midgut → bind receptors → pores → gut lysis."
+      - "HAT medium: aminopterin blocks de novo nucleotide synthesis; only hybridomas (HGPRT⁺ from B cell, immortal from myeloma) survive."
+    mnemonic: "HAT = Hypoxanthine, Aminopterin, Thymidine."
+    mindmap:
+      Genes: [repetitive DNA, operons, motifs]
+      Tools: [Klenow, vectors, electroporation]
+      Applications: [Bt crops, hybridoma, rDNA products]
+  - name: "Biochemistry, biophysics and immunology"
+    keywords: [glycoprotein, 'sds-?page', 'beer-?lambert', michaelis, enzyme, immunoglobulin, antibod]
+    points:
+      - "Michaelis–Menten: v = Vmax[S]/(Km + [S]); Km = [S] at ½Vmax; hyperbola; Lineweaver–Burk 1/v vs 1/[S]."
+      - "Beer–Lambert: A = εcl; limits – high concentration, scattering, chemical changes, polychromatic light."
+      - "SDS-PAGE: SDS denatures and gives uniform negative charge → separation by size; a homodimer runs as monomer under reducing conditions."
+      - "Immunoglobulin: 2 heavy + 2 light chains, Fab and Fc; classes IgG (most, crosses placenta), IgA (secretions), IgM (pentamer, first), IgD, IgE (allergy)."
+    mnemonic: "Ig classes 'GAMED'."
+    mindmap:
+      Proteins: [glycoproteins, SDS-PAGE]
+      Kinetics: [Michaelis-Menten]
+      Immunity: [antibody classes, structure]
+  - name: "Cell culture, environment, genetics and IPR"
+    keywords: [stem cell, preservation, hardy, composting, waste, patent, infringement, catabolic]
+    points:
+      - "Hardy–Weinberg: p² + 2pq + q² = 1; deviations by mutation, selection, migration, drift, non-random mating."
+      - "Stem cells: embryonic (pluripotent, from inner cell mass) vs adult (multipotent, tissue-specific)."
+      - "Cryopreservation (−196 °C, DMSO/glycerol) keeps cell lines genetically stable."
+      - "Composting: aerobic (windrow, in-vessel), anaerobic, vermicomposting."
+      - "Patent infringement: making, using, selling patented invention without consent (Patents Act 1970, s.48); remedies – injunction, damages/account of profits, seizure."
+    mindmap:
+      Genetics: [Hardy-Weinberg]
+      Cells: [stem cells, cryopreservation]
+      Environment: [composting, catabolic plasmids]
+      IPR: [patents, infringement]
