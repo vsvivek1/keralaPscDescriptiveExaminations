@@ -1,0 +1,1215 @@
+2025-052-q8:
+  a: |
+    **Soil moisture constants** are fixed reference points of soil water content at which water is held with a definite force (tension).
+
+    **(a) Field capacity (FC)**
+    - The amount of water **held in the soil after excess gravitational water has drained away** and the rate of downward movement has materially decreased, usually **2–3 days after a thorough rain or irrigation** in a well-drained soil.
+    - Macropores are filled with air and micropores with water.
+    - It is the **upper limit of available water** to plants.
+    - **Tension: 1/3 bar (0.33 bar; about 0.1 bar in sandy soils)**
+    - **pF value: 2.54 (about 2.5)**
+
+    **(b) Permanent wilting point (PWP) / wilting coefficient**
+    - The soil moisture content at which plants **wilt permanently and do not recover** even when placed in a humid, dark chamber, because roots can no longer extract water.
+    - Water is held as thin films so tightly that it is unavailable.
+    - It is the **lower limit of available water**. Found using sunflower as the indicator plant.
+    - **Tension: 15 bars**
+    - **pF value: 4.18 (about 4.2)**
+
+    | Constant | Tension (bar) | pF |
+    |---|---|---|
+    | Saturation | 0 | 0 |
+    | Field capacity | 0.33 | 2.54 |
+    | Permanent wilting point | 15 | 4.18 |
+    | Hygroscopic coefficient | 31 | 4.5 |
+    | Oven dry | 10,000 | 7.0 |
+
+    **Available water = FC − PWP.** (pF = log₁₀ of the tension expressed as height of a water column in cm; 1 bar ≈ 1023 cm of water.)
+  more:
+    - |
+      **In simple words:** think of soil as a sponge. Dip it in water and lift it: water drips for a while and then stops. What the sponge holds when the dripping stops is "field capacity": the fullest useful tank. As plants drink, the sponge dries until the last water clings so tightly that roots cannot pull it out. The plant droops and will not recover. That is the "permanent wilting point": the empty-tank mark. Water between the two marks is what the crop can actually use.
+    - |
+      **Why two units?** Bars measure the suction directly; pF is just the logarithm, which squeezes the huge range (0 to 10,000 bars) into a handy 0–7 scale. **Check:** 15 bar ≈ 15,300 cm of water, and log₁₀ 15,300 = 4.18. **Hook: "One-third to fifteen" – plants live between 1/3 bar and 15 bar.** Clay holds more total water than sand, but loam gives the most *available* water.
+
+2025-052-q9:
+  a: |
+    **Fertiliser (Control) Order, 1985 (FCO)**
+    - Issued by the Government of India (Department of Agriculture and Cooperation) under **Section 3 of the Essential Commodities Act, 1955**. It replaced the Fertiliser (Control) Order of 1957.
+
+    **Purpose**
+    - To **regulate the trade, price, quality and distribution of fertilisers** in the country.
+    - To ensure that farmers get **fertilisers of standard quality at the right price**, and to prevent adulteration, misbranding and black-marketing.
+
+    **Main provisions**
+    1. **Definitions and specifications:** only fertilisers listed in the Schedules, meeting the laid-down **nutrient content and physical standards**, can be made or sold (Schedule I – chemical fertilisers; later Schedules cover **biofertilisers, organic fertilisers**, non-edible de-oiled cakes, and biostimulants).
+    2. **Compulsory registration / authorisation:** manufacturers, importers and dealers must hold a certificate of registration (now an authorisation letter) from the notified authority.
+    3. **Price control:** the Central Government may fix maximum prices; dealers must display stock and price lists and issue cash memos.
+    4. **Packing and marking:** bags must carry name, grade, nutrient content, weight, maximum retail price, batch and manufacturer's details.
+    5. **Restrictions:** bans manufacture, sale and distribution of **sub-standard, adulterated, spurious or misbranded** fertilisers; regulates mixtures and customised fertilisers.
+    6. **Enforcement:** appointment of **Fertiliser Inspectors** with powers of entry, sampling, seizure and stop-sale; analysis in notified **Fertiliser Quality Control Laboratories**; time limits for analysis; provision for referee analysis and appeal.
+    7. **Penalties:** contravention is punishable under the Essential Commodities Act (imprisonment and fine); licences can be suspended or cancelled.
+    8. **Movement control** of fertilisers may be ordered to ensure equitable distribution.
+
+    **Significance:** FCO is the legal backbone of fertiliser quality control in India; it protects farmers and supports balanced nutrient use.
+  more:
+    - |
+      **In simple words:** a farmer cannot tell by looking whether a bag of urea really has 46 % nitrogen. The FCO is the law that protects the farmer. It says what each fertiliser must contain, who is allowed to make and sell it, what must be printed on the bag, and what price can be charged. Inspectors can take samples from shops and factories, and cheating is punishable.
+    - |
+      **Think of FCO as the "food safety law" for plant food.** Just as FSSAI checks what is in a food packet, FCO checks what is in a fertiliser bag. **Hook: "FCO = Quality, Price, Licence, Label, Inspector."** Good to quote: it was widened in 2006 to include biofertilisers and organic fertilisers, later nano urea, and in 2021 biostimulants.
+
+2025-052-q10:
+  a: |
+    **Nutrient use efficiency (NUE)** is the ability of a crop to **take up and convert applied nutrients into economic yield**. In simple terms it is the output (yield or nutrient uptake) obtained per unit of nutrient applied.
+
+    **Formulae** (F = nutrient applied; Y = yield and U = nutrient uptake in fertilised (f) and control (0) plots)
+
+    | Index | Formula | Meaning |
+    |---|---|---|
+    | **Agronomic efficiency (AE)** | (Y_f − Y_0) / F | kg extra grain per kg nutrient applied |
+    | **Apparent recovery efficiency (RE)** | [(U_f − U_0) / F] × 100 | % of applied nutrient taken up |
+    | **Physiological efficiency (PE)** | (Y_f − Y_0) / (U_f − U_0) | kg extra grain per kg nutrient absorbed |
+    | **Partial factor productivity (PFP)** | Y_f / F | kg grain per kg nutrient applied |
+
+    AE = RE × PE.
+
+    **Typical recovery in India:** N 30–50 %, P 15–20 %, K 60–70 %, micronutrients below 5 %.
+
+    **Ways to increase NUE – the "4R" approach**
+    1. **Right source:** neem-coated urea, slow- and controlled-release fertilisers, nitrification and urease inhibitors, nano urea, water-soluble and customised fertilisers.
+    2. **Right rate:** soil-test-based and site-specific nutrient management; Soil Health Card; leaf colour chart, SPAD meter, GreenSeeker.
+    3. **Right time:** **split application** matched to crop demand stages.
+    4. **Right place:** band placement, deep placement of urea super granules, fertigation, foliar spray.
+
+    **Other measures**
+    - **Balanced fertilisation** (N:P:K with secondary and micronutrients) and **integrated nutrient management** (organic manures, green manures, biofertilisers).
+    - Correcting soil acidity, salinity and other problems (liming, gypsum).
+    - Proper **water management** to cut leaching, runoff, volatilisation and denitrification.
+    - Nutrient-efficient varieties, optimum plant population, weed and pest control, legumes in rotation, conservation agriculture.
+  more:
+    - |
+      **In simple words:** if you give a crop 100 kg of nitrogen and it actually uses only 35 kg, the other 65 kg is wasted into air and water. Nutrient use efficiency is the crop's "mileage": how much grain you get for each kilogram of fertiliser. Better mileage means lower cost for the farmer and less pollution.
+    - |
+      **Worked example:** fertilised plot yields 5000 kg/ha, unfertilised plot 3000 kg/ha, nitrogen applied 100 kg/ha. AE = (5000 − 3000)/100 = **20 kg grain per kg N**. PFP = 5000/100 = 50. **Hook: "4R – Right source, Right rate, Right time, Right place."** Neem coating of urea slows its conversion in soil, which is why all urea in India is now neem-coated.
+
+2025-052-q11:
+  a: |
+    **Green hydrogen** is hydrogen produced by **splitting water (electrolysis) using electricity from renewable sources** such as solar, wind and hydro power, so that practically **no carbon dioxide** is emitted. (Grey hydrogen is made from natural gas with CO₂ released; blue hydrogen is the same with carbon capture.)
+
+    2H₂O → 2H₂ + O₂ (with renewable electricity)
+
+    **Kerala's green hydrogen initiative**
+    - Kerala aims at **100 % renewable energy by 2040 and carbon neutrality by 2050**; green hydrogen is a key pillar.
+    - A **State Green Hydrogen Policy** has been framed, with **ANERT** (Agency for New and Renewable Energy Research and Technology) as the nodal agency and a Hydrogen Empowered Committee.
+    - **Green hydrogen hubs / valleys** are proposed at **Kochi and Thiruvananthapuram (Vizhinjam)**, taking advantage of ports, refinery, fertiliser industry and shipping; the State budget set apart funds (about ₹200 crore) for these hubs.
+    - **Cochin International Airport (CIAL)**, the world's first fully solar-powered airport, is setting up a **green hydrogen plant with BPCL** to fuel airport vehicles.
+    - Pilot **hydrogen fuel-cell buses** and hydrogen-fuelled vessels (Cochin Shipyard built India's first indigenous hydrogen fuel-cell ferry) are part of the mobility plan.
+    - Incentives: support for electrolyser capacity, land and single-window clearances, R&D, skill development; alignment with the **National Green Hydrogen Mission (2023)**.
+
+    **How it supports a sustainable energy future**
+    1. **Decarbonises hard-to-abate sectors:** refineries, fertiliser (ammonia), steel, shipping, heavy transport.
+    2. **Stores renewable energy:** surplus solar power is converted to hydrogen, solving intermittency.
+    3. **Energy security:** cuts dependence on imported fossil fuels.
+    4. **Clean air and climate:** the only by-product at the point of use is water.
+    5. **Economy:** new industries, exports of green ammonia/hydrogen through ports, and skilled jobs.
+
+    **Challenges:** high cost of electrolysers and renewable power, limited land for solar in Kerala, water needs, storage and transport safety. Floating solar, offshore wind and pumped storage are being explored.
+  more:
+    - |
+      **In simple words:** hydrogen is a clean fuel: when it burns or runs a fuel cell, it gives only water. But making hydrogen usually uses gas or coal and causes pollution. "Green" hydrogen is made by passing electricity from the sun or wind through water to split it. So the whole chain is clean. Kerala wants to make such hydrogen near its ports at Kochi and Vizhinjam and use it in buses, boats, the airport and industry.
+    - |
+      **Colour code hook: Grey = gas, Blue = gas + carbon capture, Green = renewable electricity + water.** Think of green hydrogen as a **"battery in a bottle"**: sunshine at noon is stored as gas and used at night or in a ship's engine. About 9 litres of water and 50 units (kWh) of electricity make 1 kg of hydrogen, which can drive a car roughly 100 km.
+
+2025-052-q12:
+  a: |
+    **Human–wildlife conflict (HWC)** covers crop raiding, livestock loss, property damage and human injury or death, and retaliatory killing of animals. Emerging technologies help in **early warning, prevention, quick response and planning**.
+
+    **1. Early warning and detection**
+    - **AI-enabled camera traps and thermal cameras** at forest fringes identify elephants, tigers or leopards and send instant alerts.
+    - **SMS / WhatsApp / app-based alert systems**, digital display boards and sirens warn villagers of animal movement (for example elephant alert systems in Valparai and Wayanad).
+    - **Seismic, infrared and acoustic sensors**; fibre-optic **intrusion detection along railway lines** (Gajraj system) to prevent elephant–train collisions.
+    - **Bio-acoustic monitoring** recognises animal calls.
+
+    **2. Tracking of animals**
+    - **GPS / satellite radio-collars** on problem elephants and big cats give real-time location and allow **geofencing** alerts.
+    - **Drones (UAVs)** with thermal imaging locate animals at night and help guide herds back to the forest.
+
+    **3. Smart barriers and deterrents**
+    - **Solar-powered hanging fences**, sensor-triggered lights, sound and smell deterrents; **bee-hive fences**; LED flash lights (fox lights); animal-activated alarms.
+
+    **4. Data, mapping and prediction**
+    - **Remote sensing and GIS** map habitats, corridors and **conflict hotspots**.
+    - **Machine learning** predicts where and when conflict is likely, guiding patrols and crop planning.
+    - **M-STrIPES** and e-surveillance ("e-Eye") for patrol monitoring.
+
+    **5. Rapid response and relief**
+    - Mobile apps and helplines for reporting; **Rapid Response Teams** guided by live data (Kerala's **SARPA** app for snake rescue).
+    - **Online, time-bound compensation / ex-gratia** portals reduce anger and retaliation.
+
+    **6. Genetics and forensics**
+    - DNA from scat or kills identifies the individual problem animal, avoiding wrongful capture.
+
+    **Promoting coexistence**
+    - Timely warnings save lives on both sides; non-lethal tools keep animals unharmed.
+    - Data-based corridor restoration and land-use planning address the root cause.
+    - Community participation through apps and citizen reporting builds trust.
+
+    **Limits:** cost, connectivity and maintenance in remote areas, need for trained staff; technology must go together with habitat improvement and community involvement.
+  more:
+    - |
+      **In simple words:** most accidents with elephants or leopards happen because people do not know the animal is near. Today cameras with artificial intelligence, collars with GPS and drones with heat cameras can spot the animal and send a warning to every phone in the village within seconds. Smart fences and lights turn the animal back without hurting it. Maps made from the data show where the trouble spots are, so that the forest staff can act before something happens.
+    - |
+      **Remember the chain: "Detect → Warn → Deter → Respond → Compensate → Plan".** Example to quote: in Valparai (Tamil Nadu), elephant-location SMS alerts and red warning lights sharply reduced human deaths. In Kerala, think of Wayanad's radio-collared elephants and AI cameras at forest edges, and the SARPA app that links snake sightings to trained rescuers.
+
+2025-052-q13:
+  a: |
+    **SDG 15 – "Life on Land":** *Protect, restore and promote sustainable use of terrestrial ecosystems, sustainably manage forests, combat desertification, halt and reverse land degradation and halt biodiversity loss.* It is one of the 17 Sustainable Development Goals adopted by the UN in 2015 (Agenda 2030).
+
+    **Why it is essential**
+    - **Forests** cover about 31 % of land, hold over 80 % of terrestrial species, and support the livelihoods of about 1.6 billion people.
+    - Land ecosystems provide **food, water, medicine, timber, clean air, pollination and climate regulation** (carbon sinks).
+    - About **10 million hectares of forest are lost every year**; land degradation affects billions of people; around **1 million species face extinction**.
+    - Healthy ecosystems reduce disasters (floods, landslides, droughts) and the risk of zoonotic diseases.
+    - It underpins other goals: no poverty (1), zero hunger (2), clean water (6), climate action (13).
+
+    **Key targets**
+
+    | Target | Content |
+    |---|---|
+    | 15.1 | Conserve and restore terrestrial and inland freshwater ecosystems (forests, wetlands, mountains, drylands) |
+    | 15.2 | Sustainable management of all forests; halt deforestation; increase afforestation |
+    | 15.3 | Combat desertification; achieve a **land-degradation-neutral** world |
+    | 15.4 | Conserve mountain ecosystems |
+    | 15.5 | Reduce habitat degradation; halt biodiversity loss; protect threatened species |
+    | 15.6 | Fair and equitable sharing of benefits from genetic resources |
+    | 15.7 | End poaching and trafficking of protected species |
+    | 15.8 | Prevent and control invasive alien species |
+    | 15.9 | Integrate ecosystem and biodiversity values into planning and accounts |
+    | 15.a, 15.b | Mobilise finance for biodiversity and sustainable forest management |
+    | 15.c | Global support to combat poaching and trafficking |
+
+    **India's actions:** National Forest Policy target of 33 % cover, CAMPA, Green India Mission, commitment to restore 26 million ha of degraded land by 2030, Project Tiger/Elephant, Biological Diversity Act, 2002.
+  more:
+    - |
+      **In simple words:** SDG 15 is the world's promise to look after everything that lives on land: forests, grasslands, mountains, wetlands, and the plants and animals in them. It matters because our food, water, air and medicines come from these living systems. If forests vanish and soils turn to desert, people suffer first.
+    - |
+      **Easy number hooks:** **14 = Life below water, 15 = Life on land** (water first, then land, as in evolution). Target keywords in order: **Ecosystems, Forests, Deserts, Mountains, Species, Genes, Poaching, Invasives, Planning.** For a forest service answer, link SDG 15 to your own future job: protecting forest, restoring degraded land, curbing wildlife crime and removing invasive weeds like *Senna spectabilis* in Wayanad.
+
+2025-052-q14:
+  a: |
+    **Current practice in Kerala (overview)**
+    - Kerala generates roughly **10,000 tonnes of solid waste a day**, a large share biodegradable.
+    - The State follows a **decentralised, source-level model**: segregation at source; household and community composting and biogas (pipe compost, bio-bins, **Thumboormuzhi aerobic units**); door-to-door collection of non-biodegradables by **Haritha Karma Sena (HKS)**; **Material Collection / Resource Recovery Facilities**; **Clean Kerala Company** for recycling and disposal; **Suchitwa Mission** and Haritha Keralam Mission for coordination; **Malinya Muktham Nava Keralam** campaign; Green Protocol for events; ban on single-use plastics.
+
+    **Environmental dimension**
+    - *Strengths:* less waste transported and dumped; composting returns nutrients; models such as **Alappuzha** ("clean home, clean city") earned UN recognition.
+    - *Weaknesses:* legacy dump sites (**Brahmapuram fire, 2023**; Vilappilsala, Njeliyanparambu); burning and dumping in water bodies and roadsides; poor handling of **sanitary, biomedical, e-waste, construction and septage** waste; leachate polluting backwaters and groundwater; high rainfall and high water table complicate landfilling.
+
+    **Economic dimension**
+    - *Strengths:* low capital cost of decentralised units; user fees fund HKS; recyclables sold; plastic used in road tarring; compost and biogas have value.
+    - *Weaknesses:* irregular user-fee collection; weak markets for low-value plastic and compost; local bodies are short of funds, land and technical staff; costly legacy-waste bio-mining; waste-to-energy projects delayed.
+
+    **Social dimension**
+    - *Strengths:* over 35,000 **HKS women (Kudumbashree)** get livelihoods and dignity; strong local self-government and high literacy aid participation.
+    - *Weaknesses:* "not in my backyard" protests against any treatment plant; uneven segregation by households; occupational health risks and low, uncertain income for workers; urban flats lack space for composting.
+
+    **Assessment**
+    Kerala's approach is **sound in principle and partly sustainable**: strong in decentralisation and social participation, but weak in handling non-biodegradable, hazardous and legacy waste, in financing and in enforcement.
+
+    **Way forward**
+    - Scientific regional **sanitary landfills and waste-to-energy/RDF** facilities for rejects; bio-mining of legacy dumps.
+    - **Extended Producer Responsibility**, strict enforcement and fines; digital monitoring (Haritha Mithram app).
+    - Assured wages, safety gear and social security for HKS; markets for compost and recyclables; sustained public awareness.
+  more:
+    - |
+      **In simple words:** Kerala has little spare land for dumping, so its idea is: deal with kitchen waste at home or in the neighbourhood by composting, and let trained women workers (Haritha Karma Sena) collect clean plastic and other dry waste for recycling. This is good for the environment and gives jobs. But it works only if every house sorts its waste and pays the fee, and the State still lacks proper plants for what cannot be composted or recycled. The Brahmapuram fire showed what happens when mixed waste just piles up.
+    - |
+      **Answer frame for any "how sustainable" question: three pillars – Planet, Profit, People.** Give one strength and one weakness under each, then a verdict and a way forward. **Names to drop:** Suchitwa Mission, Haritha Karma Sena, Clean Kerala Company, Thumboormuzhi model, Alappuzha model, Brahmapuram. **Hook: "My waste, my responsibility" – the Kerala slogan.**
+
+2025-052-q15:
+  a: |
+    **How robust are India's environmental regulations?**
+
+    *Strong on paper*
+    - **Constitution:** Article 21 (right to a healthy environment), Article 48A (State's duty), Article 51A(g) (citizens' duty).
+    - **Comprehensive laws:** Wildlife (Protection) Act 1972; Water Act 1974; Forest (Conservation) Act 1980; Air Act 1981; **Environment (Protection) Act 1986**; Biological Diversity Act 2002; Forest Rights Act 2006; **National Green Tribunal Act 2010**; rules on EIA, coastal zones, wastes and plastics.
+    - **Institutions:** MoEFCC, Central and State Pollution Control Boards, NGT, Wildlife Crime Control Bureau.
+    - **Active judiciary:** polluter pays, precautionary and public trust principles.
+
+    *Weak in practice*
+    - Poor **enforcement and monitoring**; understaffed, under-funded pollution control boards.
+    - **Low conviction rates** and long court delays; small penalties treated as a cost of doing business.
+    - Dilution of safeguards (post-facto clearances, weakened EIA and public hearings, exemptions); decriminalisation of several offences under the Jan Vishwas Act, 2023.
+    - Overlapping jurisdictions, poor data and limited public participation.
+
+    **Key drivers of rising environmental crimes**
+    1. **High profit, low risk:** illegal wildlife trade, sand and mineral mining, timber smuggling and waste dumping pay well and are rarely punished.
+    2. Rapid **urbanisation, industrial and infrastructure growth** and demand for land and resources.
+    3. **Corruption** and the nexus of offenders, officials and politicians.
+    4. **Organised transnational networks** and online trade.
+    5. Poverty and lack of livelihood alternatives near forests.
+    6. Low awareness; weak detection and forensic capacity.
+
+    (NCRB records tens of thousands of environment-related offences annually, a large share under tobacco, noise and forest laws.)
+
+    **Mitigation**
+    - **Strengthen enforcement:** more staff, funds and autonomy for PCBs and forest departments; specialised environmental police and prosecutors.
+    - **Technology:** satellite and drone surveillance, real-time emission monitoring, DNA forensics, digital tracking of timber and minerals.
+    - **Deterrent, graded penalties**, fast-track courts, stronger NGT benches; apply polluter-pays with full restoration cost.
+    - **Transparent, science-based EIA** with real public hearings; no post-facto regularisation.
+    - **Community participation:** gram sabhas, JFM, biodiversity management committees, whistle-blower protection.
+    - **Livelihood alternatives** and awareness; inter-agency and international cooperation (CITES, INTERPOL).
+  more:
+    - |
+      **In simple words:** India has plenty of good laws to protect air, water, forests and wildlife, and courts that take them seriously. The trouble is on the ground: too few inspectors, slow cases, small fines and corruption. So people who dig sand illegally, dump waste or trade in wildlife make big money with little fear. The cure is not more laws but better enforcement: catch quickly, punish surely, use technology, and involve local people.
+    - |
+      **Frame: "Law – Enforcement gap."** Laws = strong; enforcement = weak; so crime = high profit, low risk. **Hook for drivers: "5 Cs" – Cash (profit), Corruption, Construction boom, Criminal networks, Capacity gaps.** Kerala examples: river sand mining, quarrying in the Western Ghats, wetland filling, ivory and sandalwood cases. Environmental crime is ranked among the world's largest criminal activities by value.
+
+2025-052-q16:
+  a: |
+    **Landslide:** the downslope movement of rock, debris or earth under gravity. It occurs when the **driving (shear) stress exceeds the resisting (shear) strength** of the slope material.
+
+    **Triggering factors**
+
+    *Natural*
+    1. **Intense or prolonged rainfall** – the most common trigger; water raises pore pressure, adds weight and reduces cohesion (Kerala: Puthumala and Kavalappara 2019, Pettimudi 2020, **Wayanad Mundakkai–Chooralmala 2024**).
+    2. **Earthquakes** and tremors shake slopes loose (Himalaya).
+    3. **Slope undercutting** by rivers, waves or glaciers.
+    4. Rapid snowmelt, cloudbursts, volcanic activity.
+    5. **Soil piping** (subsurface erosion) – important in Kerala's lateritic highlands.
+    6. Predisposing factors: steep slopes, weak or weathered rock, joints dipping out of the slope, thick soil cover.
+
+    *Human-induced*
+    1. **Deforestation** and loss of deep-rooted vegetation.
+    2. **Unscientific slope cutting** for roads, buildings and railways.
+    3. **Quarrying, mining and blasting.**
+    4. **Blocking natural drainage**, rain pits and unlined ponds on slopes.
+    5. Change of land use to plantations and seasonal crops; overloading slopes with construction; leaking pipes.
+    6. Climate change increasing extreme rainfall.
+
+    **Risk reduction measures**
+
+    *Structural*
+    - **Drainage control:** surface and sub-surface drains to keep water out of the slope (most cost-effective).
+    - **Slope stabilisation:** terracing, benching, flattening; retaining and gabion walls, rock bolts, soil nailing, shotcrete, wire netting.
+    - **Bio-engineering:** deep-rooted grasses (vetiver), shrubs and trees, coir geotextiles.
+    - Check dams and debris barriers in gullies.
+
+    *Non-structural*
+    - **Landslide hazard zonation maps** (GSI, NCESS) and strict **land-use regulation**: no construction or quarrying in high-hazard zones.
+    - **Early warning systems:** rainfall thresholds, sensors and alerts (GSI's regional forecast; Amrita's sensor system at Munnar).
+    - **Relocation** of people from highly vulnerable sites; safe building codes.
+    - Afforestation and protection of natural drainage; ecologically sensitive area management (Gadgil / Kasturirangan reports).
+    - Community awareness, mock drills, evacuation plans; disaster management authority (NDMA guidelines).
+  more:
+    - |
+      **In simple words:** a slope stays in place as long as the grip holding the soil is stronger than gravity's pull. Heavy rain is the usual culprit: water soaks in, makes the soil heavy and slippery, and pushes the grains apart. If people have already cut the hill for a road, removed the trees or blocked the natural drains, the slope gives way more easily. To reduce risk: keep water out of slopes, keep trees on them, do not cut or build on dangerous ones, and warn and move people in time.
+    - |
+      **Sandcastle test:** damp sand stands; pour a bucket of water on it and it slumps. **Hook for causes: "Rain loads, Roads cut, Roots lost."** **Hook for measures: "Drain, Retain, Green, Zone, Warn."** For Kerala answers always mention the Western Ghats, the 2018–2024 monsoon disasters and soil piping. Roughly 15 % of India's land is landslide-prone.
+
+2025-052-q17:
+  a: |
+    **Tropical cyclone:** an intense **low-pressure system with a warm core** that develops over warm tropical oceans, with strong winds spiralling inwards (anticlockwise in the Northern Hemisphere, clockwise in the Southern) and heavy rain.
+
+    **Types**
+
+    *By region (names)*
+    - **Cyclones** – Indian Ocean; **Hurricanes** – Atlantic and East Pacific; **Typhoons** – West Pacific (China Sea); **Willy-willies** – Australia.
+
+    *By intensity (IMD classification, wind speed)*
+
+    | Category | Wind speed (km/h) |
+    |---|---|
+    | Low pressure area | < 31 |
+    | Depression | 31–49 |
+    | Deep depression | 50–61 |
+    | Cyclonic storm | 62–88 |
+    | Severe cyclonic storm | 89–117 |
+    | Very severe cyclonic storm | 118–165 |
+    | Extremely severe cyclonic storm | 166–220 |
+    | Super cyclonic storm | > 220 |
+
+    **Formation requirements**
+    1. **Warm sea surface, above 27 °C**, to a depth of about 60 m.
+    2. **Coriolis force** sufficient to create rotation: forms **beyond 5° latitude** (none at the Equator).
+    3. A **pre-existing low-pressure disturbance** (easterly wave, ITCZ).
+    4. **High humidity** in the lower and middle troposphere.
+    5. **Low vertical wind shear**, so the storm column is not torn apart.
+    6. **Upper-level divergence** (outflow) to remove rising air.
+
+    **Energy source:** **latent heat of condensation** released by moist air rising in towering cumulonimbus clouds.
+
+    **Key characteristics**
+    - **Eye:** calm, clear, warm centre (20–50 km wide) with lowest pressure and descending air.
+    - **Eye wall:** ring of the tallest clouds with the **strongest winds and heaviest rain**.
+    - **Spiral rain bands** around the eye wall.
+    - Diameter 150–1000 km; closely spaced, circular isobars; steep pressure gradient; **no fronts**.
+    - Moves **east to west** with the trade winds, then recurves poleward.
+    - Seasonal: late summer and autumn (in India **pre-monsoon April–June and post-monsoon October–December**); more in the **Bay of Bengal** than the Arabian Sea.
+    - **Weakens on landfall** or over cold water (moisture supply cut, friction increases).
+    - Hazards: violent winds, torrential rain and floods, and **storm surge**, the biggest killer.
+  more:
+    - |
+      **In simple words:** a tropical cyclone is a giant heat engine over the sea. Warm sea water evaporates; the moist air rises and its vapour turns into cloud, releasing heat. That heat makes the air rise faster, pulling in more moist air from all around. The Earth's spin makes the in-rushing air swirl. The storm keeps growing as long as it sits over warm water, and dies when it moves over land, like a stove with the gas cut off.
+    - |
+      **Eye and wall:** the centre is strangely calm (the eye), but just around it is the worst part (the eye wall). People are often fooled when the eye passes and the wind suddenly drops, only to return from the opposite direction. **Hook for conditions: "Warm Water, Whirl (Coriolis), Wet air, Weak shear" – the 4 Ws.** Cyclone Ockhi (2017) hit Kerala's coast; the Bay of Bengal gets about four times as many cyclones as the Arabian Sea.
+
+2025-052-q18:
+  a: |
+    **Global pressure belts and planetary winds**
+
+    ```
+    90°N ------ POLAR HIGH (H) ------------------------
+                     |  Polar easterlies  (from NE)
+                     v
+    60°N ====== SUB-POLAR LOW (L) =====================
+                     ^
+                     |  Westerlies  (from SW)
+    30°N ------ SUB-TROPICAL HIGH (H) -- Horse latitudes
+                     |
+                     v  NE Trade winds
+     0°  ====== EQUATORIAL LOW (L) ===== Doldrums / ITCZ
+                     ^
+                     |  SE Trade winds
+    30°S ------ SUB-TROPICAL HIGH (H) -- Horse latitudes
+                     |
+                     v  Westerlies  (from NW)
+                        Roaring 40s, Furious 50s
+    60°S ====== SUB-POLAR LOW (L) =====================
+                     ^
+                     |  Polar easterlies  (from SE)
+    90°S ------ POLAR HIGH (H) ------------------------
+    ```
+
+    **Pressure belts (seven)**
+
+    | Belt | Latitude | Cause |
+    |---|---|---|
+    | Equatorial low (Doldrums) | 5°N–5°S | **Thermal:** intense heating, rising air |
+    | Sub-tropical highs (Horse latitudes) | 30°–35° N and S | **Dynamic:** descending air |
+    | Sub-polar lows | 60°–65° N and S | **Dynamic:** converging air rises |
+    | Polar highs | 90° N and S | **Thermal:** intense cold, sinking air |
+
+    **Planetary winds**
+    - **Trade winds:** from sub-tropical highs to the equatorial low; NE in the north, SE in the south.
+    - **Westerlies:** from sub-tropical highs to sub-polar lows; SW in the north, NW in the south.
+    - **Polar easterlies:** from polar highs to sub-polar lows.
+
+    **Notes to add on the diagram**
+    - Winds blow from **high to low pressure** and are **deflected right in the Northern Hemisphere and left in the Southern (Ferrel's law / Coriolis force)**.
+    - Three cells: **Hadley (0–30°), Ferrel (30–60°), Polar (60–90°)**.
+    - Belts **shift north and south with the apparent movement of the sun** (about 5°–10°).
+  more:
+    - |
+      **In simple words:** the sun heats the Equator most, so air there rises, leaving low pressure at the ground. That air travels away high up, cools, and sinks at about 30° on both sides, piling up as high pressure. At the poles, very cold heavy air also gives high pressure. Between these highs lie the lows at about 60°. Air always flows along the ground from high to low, and the spinning Earth bends it. That gives three sets of steady winds in each hemisphere.
+    - |
+      **Drawing shortcut:** draw a circle with seven horizontal lines and label them from top **H-L-H-L-H-L-H** (high at the poles, low at the Equator in the middle). Then draw slanting arrows from every H to the neighbouring L, bent right in the top half and left in the bottom half. **Hook: "Hot Equator Low, Cold Poles High; 30 High, 60 Low."** Sailors named the calm 30° belt "horse latitudes" because becalmed ships are said to have thrown horses overboard to save water.
+
+2025-052-q19:
+  a: |
+    **Agriculture as a driver of climate change**
+    Agriculture, forestry and other land use account for roughly **one-fifth to one-quarter of global greenhouse gas emissions** (about 14 % of India's emissions come from agriculture).
+
+    | Gas | Agricultural sources |
+    |---|---|
+    | **Methane (CH₄)** | Enteric fermentation in ruminant livestock; **flooded paddy fields**; manure |
+    | **Nitrous oxide (N₂O)** (about 270–300 times as potent as CO₂) | Nitrogen fertilisers and manures in soil |
+    | **Carbon dioxide (CO₂)** | **Deforestation and land-use change** for farming; burning of crop residues; loss of soil organic carbon by tillage; diesel pumps, machinery, fertiliser manufacture |
+
+    Other effects: peatland drainage, black carbon from stubble burning, food loss and waste.
+
+    **Agriculture as a casualty of climate change**
+    - **Higher temperature:** shorter crop duration, heat stress at flowering and grain filling (terminal heat in wheat); each 1 °C rise can cut wheat and rice yields by several per cent.
+    - **Erratic rainfall:** more droughts, floods and unseasonal rain; uncertain monsoon onset.
+    - **Extreme events:** cyclones, hailstorms, heat waves, landslides (Kerala floods 2018).
+    - **Water stress:** glacier retreat, falling groundwater, higher evaporation.
+    - **Sea-level rise and salinity** in coastal and below-sea-level farms (Kuttanad, Pokkali).
+    - **Pests, diseases and weeds** expand their range and number of generations.
+    - **Lower quality:** higher CO₂ reduces protein, zinc and iron in grains.
+    - **Livestock and fisheries:** heat stress lowers milk yield; fish stocks shift.
+    - **Socio-economic:** income loss for small and marginal farmers, food insecurity, price volatility; plantation crops (cardamom, coffee, tea, pepper) are very climate-sensitive.
+
+    **Breaking the cycle – climate-smart agriculture**
+    - *Mitigation:* alternate wetting and drying and direct seeding in rice, neem-coated urea and precise nutrient use, improved feeds, biogas, no residue burning, agroforestry and soil carbon building, solar pumps.
+    - *Adaptation:* stress-tolerant varieties, changed sowing dates, micro-irrigation, crop diversification, weather advisories and crop insurance (NICRA, PMFBY, National Mission for Sustainable Agriculture).
+
+    **Conclusion:** agriculture is both culprit and victim; it can also be part of the solution by storing carbon and cutting emissions.
+  more:
+    - |
+      **In simple words:** farming warms the planet in three main ways: cattle burp methane, flooded rice fields bubble methane, and nitrogen fertiliser gives off a powerful warming gas; and forests are cleared to make farms. But farming also suffers most from the warming: heat shrivels the grain, rains come at the wrong time, floods and droughts destroy crops, and new pests arrive. So the farmer is both adding to the problem and paying the price.
+    - |
+      **Hook for the three farm gases: "Cow, Paddy, Urea" = methane, methane, nitrous oxide.** One simple fix shows both sides: letting a paddy field dry out between irrigations (alternate wetting and drying) cuts methane by 30–50 % and saves water too. **Frame for the answer: Driver → Casualty → Solution.** The term for the win-win approach is "climate-smart agriculture" (productivity, adaptation, mitigation).
+
+2025-052-q20:
+  a: |
+    **Context:** rainfed agriculture covers about **half of India's net sown area**, produces about 40 % of food grains and most pulses, oilseeds and millets, yet suffers from **low, erratic rainfall, soil erosion, poor fertility and low, unstable yields**. Soil and water conservation (SWC) is the foundation for improving it.
+
+    **Measures**
+
+    *Agronomic (biological)*
+    - Contour farming, strip cropping, cover crops, mixed and intercropping.
+    - **Mulching**, crop residue retention, conservation tillage.
+    - Vegetative barriers (vetiver, lemon grass), agroforestry, grassed waterways.
+
+    *Mechanical (engineering)*
+    - **Contour and graded bunds**, bench terraces, contour trenches.
+    - Broad bed and furrow, ridge and furrow, compartmental bunding, tied ridges (in-situ moisture conservation).
+    - Gully plugs, check dams, percolation ponds.
+
+    *Water harvesting*
+    - **Farm ponds**, tanks, nala bunds, roof and runoff harvesting for life-saving irrigation; micro-irrigation.
+
+    *Approach:* **integrated watershed management** – ridge-to-valley treatment with people's participation.
+
+    **Role in enhancing productivity**
+    - More rain **infiltrates and is stored in the root zone**; crops survive dry spells.
+    - **Supplemental irrigation** from harvested water at critical stages can raise yields by 30–100 %.
+    - Topsoil and nutrients are retained; fertiliser response improves.
+    - Cropping intensity rises (a second crop becomes possible); allows higher-value crops.
+
+    **Role in enhancing sustainability**
+    - **Controls erosion** (India loses about 5 billion tonnes of soil a year) and maintains soil depth and organic carbon.
+    - **Recharges groundwater**, revives wells and streams; reduces floods and siltation of reservoirs.
+    - Builds **resilience to drought and climate change**; stabilises yields and income.
+    - Improves biomass, fodder and biodiversity; reduces distress migration (Ralegan Siddhi, Hiware Bazar, Sukhomajri).
+
+    **Evaluation – limitations**
+    - High initial cost and labour; benefits are slow and shared, so individual farmers under-invest.
+    - Poor maintenance of structures; small, fragmented holdings; upstream–downstream conflicts.
+    - Location-specific design is essential: wrong structures can cause waterlogging or breaches.
+
+    **Conclusion:** SWC measures are indispensable for rainfed farming, converting rainfall into stored soil moisture and harvested water. They work best when combined with improved varieties and nutrient management, and implemented on a watershed basis with community ownership (PMKSY–Watershed Development, MGNREGS).
+  more:
+    - |
+      **In simple words:** in rainfed farming there is no canal or well; the crop depends on rain alone. Often the rain comes in a few heavy bursts and most of it runs off, taking the good topsoil with it. Soil and water conservation means slowing that water down: making it walk instead of run, and soak in instead of flow away. Then the soil stays, moisture lasts longer, and some water can be saved in a pond for a dry spell.
+    - |
+      **The slogan of watershed work: "Make running water walk, walking water stop, and stopped water sink."** **Order of treatment: ridge to valley** (start at the top of the slope, or the lower works get silted up). **Hook for in-situ methods: "Bund, Bed, Mulch, Pond."** One life-saving irrigation from a farm pond at flowering can decide between a harvest and a failed crop.
+
+2025-052-q21:
+  a: |
+    The life of a rice plant (about **3–6 months**, depending on variety) has **three main growth phases**, subdivided into stages.
+
+    **I. Vegetative phase** (germination to panicle initiation; duration variable: this decides whether a variety is short or long duration)
+
+    | Stage | Features |
+    |---|---|
+    | **0. Germination to emergence** | Radicle and coleoptile emerge from the seed |
+    | **1. Seedling** | From emergence until just before the first tiller; 5 leaves; nursery stage (about 14–25 days) |
+    | **2. Tillering** | Tillers arise from nodes; continues to **maximum tillering**; needs nitrogen and shallow water |
+    | **3. Stem elongation** | Internodes lengthen; late tillers may die (in long-duration types this is a lag phase) |
+
+    **II. Reproductive phase** (about **35 days** in all varieties)
+
+    | Stage | Features |
+    |---|---|
+    | **4. Panicle initiation to booting** | Panicle primordium forms at the tip of the growing shoot; later the flag-leaf sheath bulges (**booting**) |
+    | **5. Heading** | Panicle emerges from the flag-leaf sheath |
+    | **6. Flowering (anthesis)** | Spikelets open, pollination and fertilisation; lasts about 7 days; **most sensitive to water stress, heat and cold** |
+
+    **III. Ripening phase** (about **30 days**; longer in cool weather)
+
+    | Stage | Features |
+    |---|---|
+    | **7. Milk stage** | Grain filled with white milky fluid |
+    | **8. Dough stage** | Contents turn to soft, then hard dough; panicle droops |
+    | **9. Mature grain** | Grain hard, yellow; 80–85 % of grains straw-coloured; harvest at about 20 % moisture |
+
+    **Critical stages for water and nutrients:** active tillering, panicle initiation, booting and flowering.
+
+    **Yield components fixed at each phase:** number of panicles (tillering), number of grains per panicle (reproductive phase), grain weight and filled-grain percentage (ripening).
+  more:
+    - |
+      **In simple words:** a rice plant's life has three chapters. First it builds its body: it sprouts, makes leaves and produces side shoots (tillers). Then it makes the flower head (panicle) inside the stem, pushes it out and flowers. Finally the grains fill, first with a milky juice, then a soft dough, and at last become hard grain. The first chapter is long or short depending on the variety; the last two take about the same time in all varieties: roughly 35 days and 30 days.
+    - |
+      **Handy sum: duration of a variety = vegetative phase + 35 + 30 days.** So a 120-day variety has a 55-day vegetative phase and a 100-day variety only 35. **Hook: "Sprout, Seedling, Tiller, Stretch; Boot, Head, Flower; Milk, Dough, Mature" – the 0-to-9 stages (IRRI).** Top-dress nitrogen at tillering and panicle initiation; never let the field dry at flowering.
+
+2025-052-q22:
+  a: |
+    **"Dirty dozen" – the twelve most troublesome weeds of rice** (lists vary slightly between sources; the commonly cited one is given)
+
+    | No. | Scientific name | Common name | Group |
+    |---|---|---|---|
+    | 1 | *Echinochloa crus-galli* | Barnyard grass (kavada) | Grass |
+    | 2 | *Echinochloa colona* | Jungle rice | Grass |
+    | 3 | *Leptochloa chinensis* | Chinese (red) sprangletop | Grass |
+    | 4 | *Ischaemum rugosum* | Wrinkle grass / saramolla grass | Grass |
+    | 5 | *Oryza sativa* f. *spontanea* | **Weedy rice / red rice (varinellu)** | Grass |
+    | 6 | *Cyperus iria* | Rice flat sedge | Sedge |
+    | 7 | *Cyperus difformis* | Small-flower umbrella sedge | Sedge |
+    | 8 | *Cyperus rotundus* | Purple nut sedge | Sedge |
+    | 9 | *Fimbristylis miliacea* | Globe fringe rush / hoorah grass | Sedge |
+    | 10 | *Schoenoplectus juncoides* | Bulrush | Sedge |
+    | 11 | *Sphenoclea zeylanica* | Goose weed | Broad-leaved |
+    | 12 | *Monochoria vaginalis* (also *Ludwigia*, *Eclipta prostrata*) | Pickerel weed | Broad-leaved |
+
+    (In Kerala, *Sacciolepis interrupta* (polla) and *Isachne miliacea* (changali pullu) are also major rice weeds.)
+
+    **Weedy rice** resembles cultivated rice until flowering, is taller, flowers earlier and **shatters its grain**, building a soil seed bank; it cannot be killed selectively by the usual rice herbicides.
+
+    **Management of weedy rice recommended by Kerala Agricultural University (integrated approach)**
+    1. **Clean seed:** use certified seed free of weedy rice; clean machinery and channels.
+    2. **Stale seed-bed technique:** irrigate to make weedy rice germinate, then destroy the flush by shallow tillage or a non-selective herbicide (glyphosate / glufosinate); repeat twice before sowing.
+    3. **Pre-sowing herbicide:** apply **oxyfluorfen (about 0.2–0.3 kg/ha) in a thin film of standing water about 3 days before sowing**, then drain and sow sprouted seed.
+    4. **Change the establishment method:** **transplanting** (or drum/line seeding) instead of broadcast wet seeding; maintain standing water to suppress emergence; use higher seed rate where direct seeding continues.
+    5. **Direct contact application (DCA):** at 60–65 days after sowing, when weedy rice stands taller and has headed, wipe its panicles with a broad-spectrum herbicide (glyphosate or glufosinate) using the **KAU weed wiper / wick applicator**, so that only the weedy rice is touched and its seeds dry up.
+    6. **Hand-rogue / cut the earheads** of weedy rice before the grains shatter.
+    7. **Exhaust the seed bank:** deep ploughing, summer tillage, straw burning or removal, crop rotation with pulses or vegetables, fish/duck integration.
+    8. Community-level action over whole padasekharams.
+  more:
+    - |
+      **In simple words:** weedy rice (varinellu) is rice gone wild. It looks just like the crop when young, so farmers cannot pull it out, and any chemical that kills it kills the crop too. It grows taller, ripens early and drops its seeds before harvest, so there is more of it next year. KAU's answer is to trick and trap it: make its seeds sprout before the crop and kill them; put a herbicide film on the water before sowing; and later, when it stands above the crop, wipe weedkiller only on its tall heads.
+    - |
+      **Why the wiper works:** the weed's one difference from the crop is height at heading. A rope or sponge soaked in herbicide is passed just above the crop canopy, touching only the taller weedy rice panicles. **Hook for KAU package: "Clean seed, Stale bed, Oxyfluorfen film, Transplant, Wipe the tall heads."** Weedy rice became serious in Kuttanad, Kole and Palakkad after farmers shifted from transplanting to broadcast wet seeding.
+
+2025-052-q23:
+  a: |
+    The **Central Soil Salinity Research Institute (CSSRI), Karnal** classifies irrigation (ground) waters into three main groups on the basis of **EC (salinity), SAR (sodium hazard) and RSC (residual sodium carbonate, alkalinity hazard)**.
+
+    | Water class | EC (dS/m) | SAR | RSC (me/L) |
+    |---|---|---|---|
+    | **A. Good** | < 2 | < 10 | < 2.5 |
+    | **B. Saline** | | | |
+    | (i) Marginally saline | 2–4 | < 10 | < 2.5 |
+    | (ii) Saline | > 4 | < 10 | < 2.5 |
+    | (iii) High-SAR saline | > 4 | > 10 | < 2.5 |
+    | **C. Alkali** | | | |
+    | (i) Marginally alkali | < 4 | < 10 | 2.5–4.0 |
+    | (ii) Alkali | < 4 | < 10 | > 4.0 |
+    | (iii) Highly alkali | Variable | > 10 | > 4.0 |
+
+    **Terms**
+    - **EC:** electrical conductivity, a measure of total dissolved salts.
+    - **SAR = Na⁺ / √[(Ca²⁺ + Mg²⁺)/2]** (concentrations in me/L): the tendency of water to make the soil sodic.
+    - **Adjusted SAR:** SAR corrected for the precipitation or dissolution of calcium caused by bicarbonates and carbonates in the water: adj. SAR = SAR [1 + (8.4 − pHc)]. It gives a truer picture of the sodium hazard of bicarbonate-rich waters.
+    - **RSC = (CO₃²⁻ + HCO₃⁻) − (Ca²⁺ + Mg²⁺)**.
+
+    **Interpretation and management**
+    - **Good water:** safe for all crops and soils.
+    - **Saline water:** causes salt build-up and osmotic stress. Use on light-textured, well-drained soils with salt-tolerant crops (barley, mustard, cotton), extra leaching, conjunctive use or blending with good water.
+    - **Alkali water:** causes soil dispersion, poor infiltration and high pH. Needs **gypsum** (to neutralise RSC above 2.5 me/L), organic manures and tolerant crops.
+
+    The suitability finally depends also on soil texture, rainfall, crop tolerance and drainage.
+  more:
+    - |
+      **In simple words:** not all well water is fit for crops. Two things can spoil it. One is too much salt of any kind, which makes it hard for roots to drink: "saline" water, measured by EC. The other is too much sodium compared with calcium, which makes clay swell and seal up so water cannot enter the soil: "alkali" water, judged by SAR and RSC. CSSRI's table simply sorts water into good, salty and alkali, each with mild and strong grades.
+    - |
+      **Three numbers, three limits: EC 2 and 4; SAR 10; RSC 2.5 and 4.** Saline classes have high EC; alkali classes have high RSC. **Hook: "Saline water – wash it out (leaching); Alkali water – gypsum it."** Why adjusted SAR? Bicarbonate in the water knocks calcium out as lime, so the real sodium danger in the soil is worse than plain SAR suggests.
+
+2025-052-q24:
+  a: |
+    **Agroforestry** is a land-use system in which woody perennials (trees, shrubs, palms, bamboos) are deliberately grown on the same land with crops and/or animals, in spatial or temporal arrangement, with ecological and economic interactions. The classification follows **P. K. R. Nair (1985)**.
+
+    **1. Structural basis** (composition and arrangement of components)
+
+    *(a) Nature of components*
+    - **Agrisilviculture:** crops + trees (alley cropping, taungya, shifting cultivation, multipurpose trees on crop land, plantation-crop combinations, shelterbelts).
+    - **Silvopastoral:** trees + pasture/animals (protein bank, live fences, trees on rangeland).
+    - **Agrosilvopastoral:** crops + trees + animals (**home gardens**, woody hedgerows for browse and mulch).
+    - **Others:** apiculture with trees, aquaforestry, sericulture, multipurpose wood lots.
+
+    *(b) Arrangement of components*
+    - **Spatial:** mixed dense (home garden), mixed sparse, strip, boundary planting.
+    - **Temporal:** coincident, concomitant, intermittent, interpolated, overlapping, separate (for example, taungya is concomitant; shifting cultivation is separate).
+
+    *(c) Vertical stratification:* single-layered, double-layered, multi-layered.
+
+    **2. Functional basis** (main role of the tree component)
+    - **Productive:** food, fodder, fuelwood, timber, fibre, other products.
+    - **Protective:** windbreaks and shelterbelts, soil conservation, moisture conservation, soil improvement, shade.
+
+    **3. Ecological basis** (environment where practised)
+    - **Humid / sub-humid lowland tropics:** home gardens, plantation-crop combinations, multistorey cropping.
+    - **Semi-arid and arid tropics:** silvopastoral systems, windbreaks, shelterbelts.
+    - **Tropical highlands:** plantation crops (coffee, tea) with shade trees, soil-conservation hedges.
+    - Also by agro-climatic zone or soil type.
+
+    **4. Socio-economic basis** (scale and level of inputs)
+    - **Commercial:** production for sale (plantations with shade trees, commercial poplar or eucalyptus with crops).
+    - **Intermediate:** between commercial and subsistence; some sale, some home use.
+    - **Subsistence:** for the family's own needs (shifting cultivation, home gardens).
+    - By technology level: low, medium, high input.
+
+    **Example:** the **Kerala home garden** is structurally agrosilvopastoral, multi-layered and mixed-dense; functionally productive and protective; ecologically humid-tropical; socio-economically subsistence to intermediate.
+  more:
+    - |
+      **In simple words:** agroforestry means growing trees together with crops or animals on the same land. There are four ways to sort such systems. Ask: (1) *What is in it and how is it arranged?* (structure) (2) *What is the tree there for: to give products or to protect?* (function) (3) *What kind of climate is it in?* (ecology) (4) *Is it for selling or for the family's own use?* (socio-economic).
+    - |
+      **Memory: "S-F-E-S" – Structure, Function, Ecology, Socio-economics.** Structural trio: **Agri + Silvi; Silvi + Pasture; Agri + Silvi + Pasture.** Classify one familiar example in all four ways and you will never forget: a Kerala homestead with coconut, jack, pepper, banana, tapioca and a cow is a multi-storeyed agrosilvopastoral, productive-cum-protective, humid tropical, subsistence system.
+
+2025-052-q25:
+  a: |
+    **HEIA – High External Input Agriculture**
+    The "Green Revolution" model that depends heavily on inputs **bought from outside the farm**.
+
+    *Characteristics*
+    - Heavy use of **chemical fertilisers, pesticides, herbicides**, HYV/hybrid seeds, irrigation, fossil fuel and machinery.
+    - **Monoculture**, specialisation, market-oriented and capital-intensive.
+    - High yields in favourable areas, but high cost and risk.
+    - Problems: soil degradation, nutrient imbalance, water depletion and pollution, pest resistance and resurgence, loss of biodiversity, pesticide residues, farmer indebtedness.
+
+    **LEISA – Low External Input Sustainable Agriculture**
+    Farming that **optimises the use of locally available natural and human resources** (soil, water, vegetation, local plants and animals, labour, knowledge) and uses external inputs only to supply what is deficient, in a complementary way.
+
+    *Characteristics*
+    - Relies on **on-farm resources, recycling and biological processes**.
+    - **Diversified**, mixed and integrated farming; knowledge- and labour-intensive rather than capital-intensive.
+    - Ecologically sound, economically viable, socially just, adaptable; uses indigenous knowledge and farmer participation.
+    - Not strictly "no chemical": limited external inputs are allowed.
+
+    | Aspect | HEIA | LEISA |
+    |---|---|---|
+    | Inputs | Purchased, external | Local, internal |
+    | System | Monoculture | Diversified, integrated |
+    | Cost and risk | High | Low |
+    | Environment | Often degrading | Conserving |
+    | Aim | Maximum yield | Optimum, stable yield |
+
+    **Techniques in LEISA**
+    - **Nutrient recycling:** composting, vermicompost, farmyard manure, green manuring, crop residue use, biofertilisers, legumes.
+    - **Crop diversification:** crop rotation, intercropping, mixed and relay cropping, agroforestry.
+    - **Integrated farming systems:** crop + livestock + fish + poultry.
+    - **Soil and water conservation:** mulching, cover crops, minimum tillage, contour bunds, rainwater harvesting.
+    - **Eco-friendly pest management:** IPM, botanical pesticides (neem), biocontrol agents, trap crops, resistant local varieties.
+    - Use of local seeds and breeds; farmer-saved seed.
+
+    **Advantages of LEISA**
+    - Lower cost of cultivation and debt; suited to small and marginal, rainfed farmers.
+    - Maintains soil health, biodiversity and water quality; safer food.
+    - Stable yields, lower risk, climate resilience.
+    - Self-reliance, employment and use of local knowledge.
+  more:
+    - |
+      **In simple words:** HEIA is like running a house entirely on things bought from the shop: quick and plentiful, but costly, and you are in trouble if prices rise or supplies stop. LEISA is like running the house mainly from your own kitchen garden, cow and compost pit, buying only the little you cannot make. It may give a bit less, but it costs far less, lasts longer and keeps the land healthy.
+    - |
+      **LEISA is not the same as organic farming:** organic bans synthetic inputs; LEISA only *minimises* them. **Hook: "LEISA = Local first, External last."** Good Kerala illustration: a homestead where cow dung feeds a biogas plant, the slurry feeds vegetables and coconut, crop waste feeds the cow, and a pond gives fish and irrigation. Nothing is wasted and little is bought.
+
+2025-052-q26:
+  a: |
+    **NPOP – National Programme for Organic Production**
+    - Launched in **2001** by the Government of India under the **Ministry of Commerce and Industry**, notified under the Foreign Trade (Development and Regulation) Act.
+    - Provides **national standards for organic production**, a system for **accreditation of certification bodies**, and the **"India Organic" logo**; it is a third-party certification system, recognised as equivalent by the European Union and Switzerland for unprocessed plant products.
+
+    **Organisational set-up and responsibilities**
+
+    | Body | Responsibilities |
+    |---|---|
+    | **Government of India – Department of Commerce, Ministry of Commerce and Industry** | Apex authority; owns and notifies the programme and the India Organic logo |
+    | **National Steering Committee (NSC)** | Apex advisory body; frames and amends **policy, national standards and accreditation criteria**; oversees implementation |
+    | **National Accreditation Body (NAB)** | **Grants, renews, suspends or cancels accreditation** of certification bodies; chaired by the Commerce Department with members from Agriculture, APEDA and commodity boards |
+    | **Technical Committee** | Reviews and recommends revisions of the **National Standards for Organic Production (NSOP)** and procedures |
+    | **Evaluation Committee** | **Assesses and audits applicant certification bodies** and submits reports to the NAB; conducts surveillance evaluations |
+    | **APEDA (Agricultural and Processed Food Products Export Development Authority)** | **Secretariat and implementing agency**; receives applications, coordinates evaluation, maintains the web-based traceability system **TraceNet**, promotes exports |
+    | **Accredited Certification Bodies (inspection and certification agencies)** | **Inspect and certify** operators (farmers, grower groups, processors, traders) against NPOP standards; issue scope and transaction certificates |
+    | **Operators** | Farmers, grower groups with Internal Control System, processors and exporters who follow the standards and keep records |
+
+    **Flow:** NSC (policy) → NAB (accredits) → Certification bodies (inspect and certify) → Operators (produce) ; APEDA services the whole system.
+
+    **Scope of standards:** crop production, livestock, aquaculture, apiculture, wild harvest collection, processing and handling, mushroom and others.
+
+    **Related:** the **PGS-India** (Participatory Guarantee System) under the Ministry of Agriculture serves the domestic market; FSSAI's "Jaivik Bharat" logo covers both.
+  more:
+    - |
+      **In simple words:** anyone can write "organic" on a packet, so buyers need proof. NPOP is India's official system for that proof. A top committee makes the rules. An accreditation body approves the inspecting agencies. Those agencies visit farms and factories, check records and give the certificate. APEDA runs the office work and the online tracking. Only then can the product carry the "India Organic" mark.
+    - |
+      **Think of it like school exams:** NSC = the education board that sets the syllabus; NAB = the body that recognises schools; certification bodies = the examiners; operators = the students; APEDA = the board office that keeps the records. **Hook: "Steer – Accredit – Certify – Produce."** NPOP is third-party certification for export; **PGS is farmer-group, peer certification for the local market**.
+
+2025-052-q27:
+  a: |
+    **Aerobic composting** is the **biological decomposition and stabilisation of organic wastes by micro-organisms in the presence of oxygen**, under controlled conditions, producing a dark, humus-like, stable product (compost) with the release of **CO₂, water and heat**.
+
+    **Stages**
+
+    | Stage | Temperature | What happens |
+    |---|---|---|
+    | **1. Mesophilic (initial)** | 20–45 °C, first few days | Mesophilic bacteria and fungi attack sugars, starch and proteins; heat builds up |
+    | **2. Thermophilic (active)** | 45–70 °C, days to weeks | Heat-loving bacteria and actinomycetes break down cellulose, hemicellulose, fats; **pathogens and weed seeds are killed**; needs turning for air |
+    | **3. Cooling (second mesophilic)** | falls to 40 °C and below | Food runs short; mesophilic organisms and fungi return and work on lignin and tougher material |
+    | **4. Maturation / curing** | ambient | Humus formation; compost becomes stable, dark, earthy-smelling; C:N about 15–20:1 |
+
+    **Factors affecting aerobic composting**
+    - **C:N ratio:** ideal **25–30:1**. Higher slows decomposition; lower loses nitrogen as ammonia.
+    - **Moisture:** 50–60 %.
+    - **Aeration / oxygen:** by turning, perforated pipes or porous heaps; less than 5 % oxygen makes it anaerobic and smelly.
+    - **Temperature:** 55–65 °C optimum in the active stage.
+    - **Particle size:** 2–5 cm; smaller particles give more surface but too fine restricts air.
+    - **pH:** 6.5–8.0.
+    - Nature of material, microbial inoculum, heap size and frequency of turning.
+
+    **Advantages**
+    - **Fast** (4–12 weeks) compared with anaerobic methods.
+    - **High temperature** destroys pathogens, insect eggs and weed seeds.
+    - **No foul smell**; no methane (a potent greenhouse gas).
+    - Product is stable, safe and rich in humus; reduces waste volume by half or more.
+
+    **Disadvantages**
+    - Needs **regular turning**, labour or power, and space.
+    - **Loss of nitrogen** (as ammonia) and of carbon as CO₂; more moisture loss, so watering needed.
+    - Needs careful control of moisture and C:N; heaps must be protected from rain.
+    - No energy (biogas) recovery.
+
+    **Examples:** windrow composting, Indore method, NADEP, Thumboormuzhi aerobic bin (Kerala), in-vessel composting.
+  more:
+    - |
+      **In simple words:** aerobic composting is letting waste rot *with air*. Tiny organisms eat the waste and, like us, they breathe oxygen and give out carbon dioxide and heat. The heap gets hot enough to kill germs and weed seeds. When the easy food is finished, the heap cools and slowly matures into dark, crumbly compost that smells of earth. Keep it airy, damp like a squeezed sponge, and with the right mix of "browns" (carbon) and "greens" (nitrogen).
+    - |
+      **Temperature curve to sketch: up – peak – down – flat** (mesophilic, thermophilic, cooling, maturation). **Hook: "30-60-60" – C:N 30, moisture 60 %, temperature 60 °C.** A bad smell means the heap has gone anaerobic: turn it and add dry leaves. The Thumboormuzhi model, developed by Kerala Veterinary and Animal Sciences University, layers waste with dry leaves and cow-dung inoculum in a ventilated box.
+
+2025-052-q28:
+  a: |
+    **Carbon sequestration** is the **capture and long-term storage of atmospheric carbon dioxide** in plants, soils, oceans or geological formations, so that it does not add to global warming.
+
+    **Types**
+
+    **1. Biological (terrestrial) sequestration**
+    - **Vegetation:** forests, plantations, agroforestry, grasslands fix CO₂ by photosynthesis and store it in biomass.
+    - **Soil:** carbon stored as **soil organic carbon** (humus) and as soil inorganic carbon (carbonates). Soils hold about **2–3 times more carbon than the atmosphere**.
+    - **Wetlands and peatlands;** "blue carbon" in mangroves, seagrasses and salt marshes.
+
+    **2. Oceanic sequestration**
+    - Physical dissolution of CO₂ in sea water (solubility pump) and uptake by phytoplankton (biological pump); proposed ocean fertilisation.
+
+    **3. Geological sequestration**
+    - CO₂ captured from power plants and industry is compressed and injected into **depleted oil and gas fields, deep saline aquifers, unmineable coal seams and basalt formations** (carbon capture and storage, CCS).
+
+    **4. Chemical / technological sequestration**
+    - Mineral carbonation (CO₂ reacted with minerals to form stable carbonates), direct air capture, conversion to products (CCUS), **biochar**.
+
+    **Ways to enhance soil carbon sequestration**
+    - **Conservation agriculture:** zero or minimum tillage, residue retention, crop rotation.
+    - **Add organic matter:** farmyard manure, compost, green manure, **biochar**; integrated nutrient management.
+    - **Cover crops, mulching** and no burning of crop residues.
+    - **Agroforestry**, perennial crops, afforestation of wastelands, improved pasture and controlled grazing.
+    - Legumes in rotation, deep-rooted crops, balanced fertilisation for more biomass.
+    - Soil and water conservation; reclamation of degraded and salt-affected soils; restoring wetlands.
+
+    **Why it is important for climate change**
+    - **Mitigation:** removes CO₂, the main greenhouse gas, from the air, slowing warming. It is essential for **net-zero** targets because some emissions cannot be avoided.
+    - **"4 per 1000" initiative:** raising soil carbon stocks by 0.4 % a year could offset a large part of annual emissions.
+    - **Co-benefits:** better soil fertility, water holding, yield and resilience (adaptation); biodiversity.
+    - India's commitment (NDC): an **additional carbon sink of 2.5–3 billion tonnes CO₂-equivalent by 2030** through forest and tree cover.
+    - Supports carbon credit income for farmers and forest communities.
+  more:
+    - |
+      **In simple words:** we have put too much carbon dioxide into the air and it is warming the Earth. Carbon sequestration means taking it back out and locking it away. Trees do it by building wood. Soil does it when plant remains turn into humus. The sea soaks some up. Engineers can pump it deep underground. For farmers, the practical way is to keep adding organic matter and disturb the soil less, so that carbon stays in the ground as fertility instead of going up as gas.
+    - |
+      **Bank picture: the atmosphere is over-drawn; forests, soils, oceans and rocks are savings accounts.** **Hook for types: "BOG-C" – Biological, Oceanic, Geological, Chemical.** A simple fact to quote: 1 % increase in soil organic matter lets a hectare hold roughly 1.5 lakh litres more water. Ploughing and residue burning are "withdrawals"; mulch, manure and trees are "deposits".
+
+2025-052-q29:
+  a: |
+    **Definition:** **Precision agriculture (precision farming / site-specific crop management)** is a management strategy that uses **information technology to observe, measure and respond to variability within and between fields**, so that inputs are applied in the **right amount, at the right place and at the right time**, to optimise returns while protecting resources.
+
+    **Basic principles**
+    1. **Assess variability:** measure spatial and temporal differences in soil, crop, water and pests (data collection).
+    2. **Manage variability:** analyse the data and apply **site-specific, variable-rate** inputs.
+    3. **Evaluate:** monitor yield, economics and environmental effects and feed back into decisions.
+    - The **"5 Rs":** right input, right amount, right place, right time, right manner.
+
+    **Major components**
+    - **GPS / GNSS** – positioning and guidance.
+    - **GIS** – storing, mapping and analysing spatial data.
+    - **Remote sensing** – satellites, **drones**, crop-health indices (NDVI).
+    - **Sensors** – soil moisture, nutrient, crop canopy (GreenSeeker, SPAD), weather stations; IoT.
+    - **Grid soil sampling and yield monitors / yield mapping.**
+    - **Variable rate technology (VRT)** – applicators, seeders, sprayers; auto-steer tractors.
+    - **Decision support systems**, crop models, artificial intelligence, big data, mobile apps.
+    - Precision irrigation (drip, fertigation), laser land levelling.
+
+    **Advantages**
+    - **Higher input-use efficiency:** saves fertiliser, water, seed, pesticide and fuel.
+    - Higher yield and quality; lower cost of cultivation; better profit.
+    - **Less environmental pollution** (nitrate leaching, pesticide load, greenhouse gases).
+    - Better farm records, traceability and timely decisions; less drudgery.
+
+    **Barriers to adoption (especially in India)**
+    - **Small and fragmented holdings.**
+    - **High initial cost** of equipment and software; poor access to credit.
+    - Lack of **technical knowledge, skills and training**; low digital literacy.
+    - Poor rural connectivity, power and service support; lack of local data and decision rules.
+    - Diversity of crops and cropping systems; uncertainty of returns; data ownership and privacy concerns.
+    - Weak extension and custom-hiring systems.
+
+    **Indian scope:** drone spraying (Kisan drones), laser levelling, leaf colour chart, fertigation in high-value crops, Precision Farming Development Centres, custom hiring centres and FPO-based sharing.
+  more:
+    - |
+      **In simple words:** a field is never the same everywhere: one corner is rich, another is poor, one patch is wet, another dry. Ordinary farming treats the whole field alike. Precision agriculture treats each patch according to its need, like a doctor prescribing for each patient instead of giving the whole ward the same medicine. Satellites, drones and sensors find the differences, and smart machines apply just the right dose in each spot.
+    - |
+      **Three-step loop: "Measure – Manage – Monitor".** **Hook for components: "G-G-R-S-V" – GPS, GIS, Remote sensing, Sensors, Variable rate technology.** Low-cost Indian examples count too: the leaf colour chart tells a rice farmer exactly when to top-dress urea; laser land levelling saves about a quarter of irrigation water.
+
+2025-052-q30:
+  a: |
+    **Irrigation scheduling** is deciding **when to irrigate and how much water to apply**.
+
+    **Advantages**
+    - **Saves water** and raises **water use efficiency**; more area can be irrigated with the same supply.
+    - **Higher yield and quality** by avoiding stress at critical stages.
+    - Prevents **over-irrigation**: no waterlogging, salinity, leaching of nutrients or runoff.
+    - Saves **energy, labour and cost**.
+    - Better use of fertilisers; fewer pest, disease and weed problems linked with excess moisture.
+    - Helps plan water delivery and rotational supply; maintains soil health.
+
+    **Approaches based on plant factors (plant indices)**
+    The plant integrates soil and climate, so it is the best indicator of its own water need.
+
+    1. **Visual plant symptoms**
+       - Wilting, drooping, rolling or curling of leaves, change of colour (dark bluish-green), slow growth.
+       - Simple, but by the time symptoms show, yield is already affected. Indicator plants (for example sunflower in a field) can be used.
+
+    2. **Critical growth stage approach**
+       - Irrigate at stages most sensitive to stress. Examples: **wheat** – crown root initiation, flowering; **rice** – panicle initiation, flowering; **maize** – tasselling and silking; **groundnut** – pegging and pod formation; **pulses** – flowering and pod filling.
+       - Very useful when water is limited.
+
+    3. **Plant water status**
+       - **Relative water content (RWC)** of leaves.
+       - **Leaf water potential** measured with a **pressure chamber** (pressure bomb) or psychrometer; irrigate when it falls to a threshold.
+
+    4. **Canopy temperature**
+       - Stressed plants transpire less and are warmer. Measured with an **infrared thermometer**; expressed as canopy–air temperature difference, **stress degree days** or the **Crop Water Stress Index (CWSI)**.
+
+    5. **Stomatal resistance / leaf diffusion resistance**
+       - Measured with a porometer; stomata close under stress.
+
+    6. **Plant growth and other indices**
+       - Rate of stem or leaf elongation, **stem/trunk diameter shrinkage** (dendrometer), **sap flow** sensors, leaf colour and cell sap concentration.
+       - Plant population/indicator-plot methods (higher-density micro-plot wilts earlier and signals irrigation).
+
+    **Limitation:** plant-based methods tell *when* to irrigate, not *how much*; they are combined with soil-moisture or climatological approaches (IW/CPE ratio) to fix the depth.
+  more:
+    - |
+      **In simple words:** irrigation scheduling is about watering at the right time with the right amount: not too early, not too late, not too much. One clever way is to "ask the plant". The plant shows thirst by drooping, by its leaves getting warmer, by closing its pores, or by its stem shrinking slightly. Also, like a student before an exam, a crop has certain stages when it must not go without water; if water is short, save it for those stages.
+    - |
+      **Why canopy temperature works:** a plant sweats (transpires) to stay cool, just like us. When water runs short it stops sweating and heats up above the air temperature. An infrared "gun" reads this from a distance. **Hook: "Look, Stage, Status, Temperature" – the four plant-based approaches.** Must-know critical stage: **CRI in wheat, 21 days after sowing**.
+
+2025-052-q31:
+  a: |
+    Both are **earthen embankments built across the slope** to break its length, reduce runoff velocity and control erosion. They differ in purpose and design.
+
+    | Point | Contour bunding | Graded bunding |
+    |---|---|---|
+    | **Alignment** | Exactly along the **contour** (level line) | Along a **predetermined longitudinal grade** (about 0.2–0.4 %) |
+    | **Main aim** | **Conserve moisture**: impound runoff so it soaks in | **Safely dispose of excess runoff** at non-erosive velocity |
+    | **Rainfall zone** | **Low rainfall, below about 600 mm** | **Medium to high rainfall, above 600–750 mm** |
+    | **Soil type** | **Light, permeable soils** (red, alluvial, lateritic) | **Heavy, poorly permeable soils** (black clay) where water stagnates |
+    | **Land slope** | Up to about 6 % | 2–10 % |
+    | **Water behaviour** | Water **stands** behind the bund | Water **flows slowly** along a channel on the upstream side |
+    | **Outlet** | Usually none; surplus weirs only for exceptional storms | **Essential**: leads to a grassed waterway or natural drain |
+    | **Channel** | No channel | Has a channel of variable or uniform grade |
+    | **Cross-section** | Larger (must hold water) | Smaller |
+    | **Crop effect** | Extra moisture benefits crop; risk of waterlogging near the bund in heavy soil | Avoids waterlogging; little moisture storage |
+    | **Farming across** | Not crossed by implements | Narrow-based ones not crossed |
+
+    **Common design terms**
+    - **Vertical interval:** VI = (S/a + b) × 0.3 m, where S is slope %, and a, b depend on rainfall.
+    - **Horizontal interval:** HI = VI × 100 / S.
+
+    **Summary:** contour bunds are **"storage" structures for dry areas with absorbent soils**; graded bunds are **"drainage" structures for wetter areas or heavy soils**.
+  more:
+    - |
+      **In simple words:** both are low mud walls built across a slope so rainwater cannot rush downhill. A contour bund is perfectly level, so water is trapped behind it like behind a small dam and soaks into the soil: ideal where rain is scarce and soil drinks water easily. A graded bund is given a slight tilt, so water trickles sideways along it to a safe drain: ideal where there is too much rain or the soil is sticky clay that would otherwise get waterlogged.
+    - |
+      **One-line hook: "Contour bund holds water; graded bund guides water."** Rainfall rule: **below 600 mm → contour; above 600 mm → graded.** Soil rule: **red light soil → contour; black heavy soil → graded.** A related structure for steep hill slopes above about 16 % is the bench terrace, common in Kerala's highlands.
+
+2025-052-q32:
+  a: |
+    **Cultivator:** a **secondary tillage and intercultural implement** with a frame carrying a number of **tines (shanks) fitted with shovels or sweeps**, drawn by a tractor (or animals), used to stir and pulverise the soil to a shallow depth.
+
+    **Purposes**
+    1. **Seed-bed preparation:** breaks clods left after ploughing and makes a fine tilth.
+    2. **Weed control:** uproots and destroys weeds before sowing and **between crop rows** (interculture).
+    3. **Soil aeration and moisture conservation:** loosens the surface, forming a soil mulch that reduces evaporation.
+    4. **Mixing** manures and fertilisers into the soil; covering broadcast seed.
+    5. Breaking surface crust; earthing up with ridger attachment; seed-cum-fertiliser drilling with attachments.
+
+    **Types**
+    - By power: animal-drawn (three-tine, five-tine), tractor-drawn.
+    - By hitching: **trailed** and **mounted** (three-point linkage).
+    - By tine: **rigid tine**, **spring-loaded tine** (for stony or rooty soils), **spring tine**; also duck-foot (sweep) cultivators.
+
+    **Main parts:** frame (tool bar), tines in two staggered rows, reversible shovels or sweeps, springs, three-point hitch, depth wheels.
+
+    **Working method in the field**
+    - The cultivator is attached to the tractor's **three-point linkage** and lowered by the **hydraulic system**; depth is set by the hydraulic lever or gauge wheels (usually 8–15 cm).
+    - As the tractor moves, the **shovels penetrate, cut, lift and stir the soil**, shattering clods and cutting weed roots; soil flows between the staggered tines without clogging.
+    - In a **spring-loaded** type, when a tine hits a stone or stump the spring lets it swing back and return, avoiding damage.
+    - For seed-bed work the field is covered in overlapping passes, often a second pass **across** the first.
+    - For **interculture**, tine spacing is adjusted to the row spacing so that tines run between the rows without injuring plants.
+    - At headlands the implement is lifted by hydraulics for turning.
+  more:
+    - |
+      **In simple words:** a cultivator is like a giant comb or a set of hoes fixed on a frame behind a tractor. After the plough has turned the soil into big lumps, the cultivator is dragged through to break the lumps and make a fine bed for seeds. Later it can be run between crop rows to dig out weeds and loosen the soil. Its teeth scratch and stir the top layer; they do not turn the soil over as a plough does.
+    - |
+      **Plough against cultivator: the plough *inverts* soil (primary tillage, deep); the cultivator *stirs* soil (secondary tillage, shallow).** **Hook: "Tines that Till and kill Weeds."** Spring-loaded tines act like a car's suspension: they give way over a stone and snap back. The standard tractor cultivator in India has 9 or 11 tines.
+
+2025-052-q33:
+  a: |
+    **Load concept:** a greenhouse is a light structure with a large surface, so its frame, foundation and cladding must be **designed to safely carry all the forces (loads) that may act on it**, singly and in combination, **without failure or excessive deflection**, and transfer them to the ground. The loads considered are:
+
+    **1. Dead load**
+    - **Permanent weight** of the structure itself: frame, purlins, glazing or cladding film, and permanently fixed equipment such as heating and cooling units, water pipes and ventilators.
+
+    **2. Live load**
+    - **Temporary loads** from use: workers on the roof during repair, **hanging baskets**, shelves, movable equipment, and trellised crops.
+    - Design value generally taken as about **15 kg/m²** of ground area; each roof member should also bear a concentrated load of about **45 kg** (a worker) at its centre.
+
+    **3. Wind load**
+    - Pressure and suction from wind on walls and roof; often the **most critical load** for film-clad houses, causing **uplift**.
+    - Depends on wind speed, height, shape and orientation of the house and exposure. The structure is usually designed for winds of about **110–130 km/h**, and anchored firmly through the foundation.
+
+    **4. Snow load**
+    - Weight of accumulated snow on the roof in temperate and hilly regions; depends on roof slope and local snowfall (about 15 kg/m² minimum where applicable). Not relevant in the plains or in Kerala.
+
+    **5. Crop load**
+    - Weight of crops such as **tomato, cucumber and capsicum trained on wires hung from the structure**; taken as about 15–20 kg/m² (included with live load if short-term, as a separate load if supported for more than 30 days).
+
+    **6. Other loads**
+    - Equipment and service loads (irrigation booms, screens, fans), seismic load in earthquake zones, rain/ponding and thermal effects.
+
+    **Load combinations**
+    - The frame is checked for the worst realistic combinations, for example **dead + live**, **dead + wind**, **dead + crop + half wind**, rather than all loads at their maximum together.
+    - Loads pass from cladding → purlins → trusses/arches → columns → **foundation**, which must resist both downward load and **uplift and overturning**.
+
+    **Importance:** correct load design gives a house that is **safe, durable and economical**, with minimum structural members so that **light interception is not reduced**.
+  more:
+    - |
+      **In simple words:** a greenhouse is like a big, light tent, and many things push and pull on it. Its own weight presses down (dead load). People, hanging pots and climbing tomato vines add weight at times (live and crop load). Wind pushes the sides and tries to lift the roof like an umbrella in a storm (wind load). In cold places snow piles on top (snow load). The designer adds up these forces in sensible combinations and makes the frame and the footing strong enough, but not so heavy that it blocks sunlight.
+    - |
+      **Umbrella test:** an umbrella rarely collapses from its own weight; it fails when the wind gets under it. The same is true for a polyhouse: **wind uplift** is the usual killer, so anchoring matters more than thick pipes. **Hook: "D-L-W-S-C" – Dead, Live, Wind, Snow, Crop.** In Kerala, design chiefly for wind and heavy rain, with good gutters and firm foundations.
+
+2025-052-q34:
+  a: |
+    **Rocker sprayer:** a **manually operated, high-pressure, hydraulic sprayer** in which the pump is mounted on a **wooden platform** kept on the ground and worked by **rocking a long lever to and fro**. It has **no built-in tank**; spray fluid is drawn from a separate container. It is widely used for **tall trees and orchards (coconut, arecanut, rubber, mango)**.
+
+    **Main parts**
+    - Pump assembly (barrel, plunger/piston) fixed on the platform
+    - **Operating (rocking) lever**
+    - **Pressure chamber (air vessel)**
+    - **Suction hose with strainer**
+    - Ball valves (suction and delivery)
+    - **Long delivery hose** (up to 30 m)
+    - **Extension rod / spray lance** (bamboo lance 3–6 m or more) with **spray gun or nozzle**
+
+    **Mode of action**
+    1. The operator holds the platform down with a foot and **rocks the lever backward and forward**.
+    2. On the **suction stroke** the plunger moves out, a partial vacuum forms in the barrel, the suction valve opens and liquid is drawn from the bucket or drum through the strainer and suction hose.
+    3. On the **delivery stroke** the plunger moves in, the suction valve closes, the delivery valve opens and liquid is forced into the **pressure chamber**.
+    4. Air trapped in the pressure chamber is **compressed**; it acts as a cushion and keeps the pressure steady, giving a **continuous, uniform discharge** even between strokes.
+    5. A pressure of about **14–18 kg/cm²** is built up, much higher than a knapsack sprayer.
+    6. The pressurised liquid passes through the long delivery hose to the lance. A **second person directs the lance or spray gun** at the crown of the tree; the high pressure breaks the liquid into a jet or fine spray that can be thrown **to a height of 10–15 m or more**, using a long bamboo lance or by climbing part of the way.
+    7. The cut-off valve on the lance starts and stops the spray.
+
+    **Features**
+    - Needs **two persons** (one to pump, one to spray); output about **1–1.5 ha per day**; discharge about 70–90 litres per hour.
+    - Used for Bordeaux mixture spraying against bud rot of coconut, mahali (koleroga) of arecanut and abnormal leaf fall of rubber.
+
+    **Advantages:** high pressure and reach, simple, cheap, no engine or fuel. **Limitations:** laborious, needs two people, low coverage compared with power sprayers.
+  more:
+    - |
+      **In simple words:** a rocker sprayer is a strong hand pump on a wooden board. One person stands on the board and pushes a long handle back and forth, like rowing a boat. This sucks the spray liquid out of a bucket and pushes it at high pressure through a long hose. A second person holds a long pole with a nozzle at the tip and aims it at the top of the tree. A small air-filled chamber on the pump smooths out the pulses so the spray comes out steadily.
+    - |
+      **Why the air chamber matters:** liquid cannot be squeezed, but air can. The trapped air acts like a spring: it is compressed on each push and keeps pushing the liquid out while the handle goes back. It is the same reason a pumped-up football keeps pushing back when you press it. **Hook: "Rock the lever, the air keeps the jet steady, the lance carries it high."** Classic Kerala use: spraying Bordeaux mixture on arecanut bunches before the monsoon.
+
+2025-052-q35:
+  a: |
+    **Parthenocarpy** is the development of **fruit without fertilisation**, giving **seedless fruits** (Greek *parthenos* = virgin, *karpos* = fruit).
+
+    **Types / methods**
+
+    **A. Natural (genetic) parthenocarpy**
+    1. **Vegetative (autonomic) parthenocarpy:** fruit develops **without pollination** or any external stimulus. Examples: **banana, pineapple**, Washington Navel orange, Satsuma mandarin, some figs, parthenocarpic cucumber.
+    2. **Stimulative parthenocarpy:** fruit develops only after the **stimulus of pollination** (or pollen tube growth), but **fertilisation does not occur**. Example: **Black Corinth grape**, some pears and triploid watermelon (needs a diploid pollinator).
+    3. **Stenospermocarpy** (false parthenocarpy): **pollination and fertilisation occur, but the embryo aborts early**, leaving soft seed traces. Example: **Thompson Seedless (Sultanina) grape**, some mango and seedless citrus types.
+
+    **B. Induced (artificial) parthenocarpy**
+    1. **Plant growth regulators:** auxins (IAA, NAA, 2,4-D, 4-CPA) on tomato, brinjal, fig; **gibberellic acid** on grape, apple, pear, guava; cytokinins (CPPU). Applied to flowers as spray, paste or injection.
+    2. **Pollen-related stimuli:** dead, irradiated or incompatible pollen, or pollen extract, placed on the stigma.
+    3. **Environmental:** low or high temperature, fog, low light (seedless tomato in cool weather).
+    4. **Genetic manipulation:** **triploidy** (seedless watermelon: 4x × 2x; triploid banana), chromosome irregularities, parthenocarpy genes (*pat* in tomato), and transgenic expression of auxin-synthesis genes (*DefH9-iaaM*) in the ovule.
+    5. Mechanical stimulus, girdling.
+
+    **Why seedless grapes need pollination but bananas do not**
+    - **Grapes:** common seedless varieties are **stenospermocarpic** (Thompson Seedless) or **stimulatively parthenocarpic** (Black Corinth). The ovary is not self-sufficient in hormones; **pollination, pollen tube growth and (in stenospermocarpy) fertilisation** are needed to trigger the surge of **auxin and gibberellin** that starts fruit set. The embryo then aborts, so the fruit is seedless, but without that initial stimulus the flowers would drop. Because the aborted seeds give little hormone later, growers spray **GA₃** to enlarge the berries.
+    - **Banana:** edible bananas are mostly **sterile triploids (AAA, AAB, ABB)** showing **vegetative parthenocarpy**. Their ovaries have **inherently high levels of auxin and gibberellin**, controlled by parthenocarpy genes (*P* genes from *Musa acuminata*), so the pulp develops **autonomously without any pollination**. Triploidy also causes irregular meiosis and female sterility, so no seeds form.
+
+    **Importance:** better consumer quality, more edible pulp, fruit set under conditions unfavourable for pollination (greenhouses), suitability for processing.
+  more:
+    - |
+      **In simple words:** normally a flower makes a fruit only after pollen fertilises it, and the growing seeds send out hormones that tell the fruit to swell. Parthenocarpy is a fruit growing without that. A banana's ovary makes enough hormone by itself, so it needs no pollen at all. A seedless grape is different: it still needs pollen to land and start things off, like a push to start a bicycle, but the baby seed dies early, so we find only a tiny soft trace inside.
+    - |
+      **Three natural kinds in one line: "No pollen (banana), pollen but no fertilisation (Black Corinth), fertilisation but embryo dies (Thompson Seedless)."** **Hook: "Banana is self-starting; grape needs a kick-start."** Look inside a seedless grape and you can see the tiny aborted seed traces: proof of stenospermocarpy. Wild bananas, by contrast, are full of hard black seeds.
+
+2025-052-q36:
+  a: |
+    **Common principle**
+    Salt and sugar preserve food chiefly by **osmosis and lowering of water activity (a_w)**. A high concentration of solute **draws water out of the food and out of microbial cells (plasmolysis)** and binds the remaining water, so that bacteria, yeasts and moulds cannot grow. Most bacteria need a_w above 0.90; preserved foods have 0.85 or less.
+
+    **A. Preservation with salt**
+
+    Principle: **15–20 % salt** inhibits most spoilage organisms; salt also reduces oxygen solubility, interferes with enzymes, and the chloride ion is toxic to microbes. At lower levels (2–10 %) salt selectively allows **lactic acid bacteria**, giving preservation by acid.
+
+    Methods
+    1. **Dry salting:** vegetables or fish packed in alternate layers with dry salt (for example lime, mango, fish, meat); juice drawn out forms brine.
+    2. **Brining:** steeping in salt solution (brine of 10–20 %), used for raw mango, gherkin, olive, cauliflower, amla.
+    3. **Pickling:** salt combined with **oil, vinegar and spices**; in fermented pickles (sauerkraut, cucumber) low salt (2–3 % dry, 8–10 % brine) promotes **lactic fermentation**.
+    4. **Curing** of meat and fish with salt (with nitrite/nitrate and sugar), often followed by smoking or drying.
+
+    **B. Preservation with sugar**
+
+    Principle: sugar at **65–70 % total soluble solids (68 °Brix or more)** gives high osmotic pressure and low water activity; together with **acid, pectin and heat** it makes a stable product.
+
+    Methods / products
+    1. **Jam:** fruit pulp boiled with sugar to 68 °Brix minimum.
+    2. **Jelly:** clear fruit extract + sugar + pectin + acid, 65 °Brix; **pectin–sugar–acid gel**.
+    3. **Marmalade:** jelly with suspended citrus peel shreds.
+    4. **Preserve (murabba):** whole fruit or large pieces impregnated with heavy syrup till tender and transparent (amla, apple, carrot); 68–70 °Brix.
+    5. **Candied fruit:** preserve drained and dried (75 °Brix; petha, ginger candy). **Crystallised** fruit is coated with sugar crystals; **glazed** fruit has a glossy sugar coat.
+    6. **Squash, cordial, syrup, sharbat:** 40–65 % sugar, usually with a chemical preservative.
+    7. Sweetened condensed milk, fruit bars, osmotic dehydration.
+
+    **Points to note**
+    - Sugar below about 65 % and salt below about 15 % do not preserve by themselves; they need acid, heat, preservative or airtight packing.
+    - Osmophilic yeasts and moulds may still grow on the surface, so hot filling, sealing and hygiene are needed.
+  more:
+    - |
+      **In simple words:** germs need water to live. Salt and sugar are "water thieves". When food is packed with lots of salt or sugar, water is pulled out of the food and out of any germ that lands on it, so the germ shrivels and cannot multiply. That is why salted fish, mango pickle, jam and honey keep for months without a fridge.
+    - |
+      **See it yourself:** sprinkle salt on cucumber slices and within minutes water oozes out: that is osmosis. The same happens to a bacterial cell. **Numbers hook: "Salt 15, Sugar 65"** (per cent needed for preservation). Jam sets because of the "PSA" trio: **Pectin, Sugar, Acid**. In low-salt pickles, friendly lactic bacteria make acid, which is a second line of defence.
+
+2025-052-q37:
+  a: |
+    **Lawn:** an area of ground covered with closely mown turf grass, forming the "green carpet" and heart of a garden.
+
+    **Methods of lawn making**
+    1. **Seeding:** sowing grass seed (mixed with fine sand or soil) on a finely prepared bed; about 25–30 kg/ha (2.5 g/m²) for doob grass; germinates in 3–5 weeks.
+    2. **Dibbling:** planting small rooted pieces or slips of grass at **7–10 cm spacing** in moist soil; they spread and cover the ground.
+    3. **Turfing (sodding):** laying ready-grown sheets of grass with roots and a thin layer of soil ("turfs") closely side by side on prepared ground, beaten down with a turf beater, gaps filled with soil and watered.
+    4. **Turf plastering:** chopped grass stems (5–7 cm bits) mixed into a paste of garden soil, cow dung and water, spread 2–3 cm thick on moist ground and covered lightly with dry soil.
+    5. **Bricking:** like dibbling, using small brick-sized clumps at wider spacing.
+    6. **Hydro-seeding / astro-turfing:** spraying a slurry of seed, mulch and fertiliser (modern, for slopes and large areas); synthetic turf is an alternative where grass cannot be grown.
+
+    **Comparison**
+
+    | Method | Cost | Establishment time | Long-term maintenance and suitability |
+    |---|---|---|---|
+    | **Seeding** | **Lowest** | **Slow:** 3–4 months or more | Needs careful watering, weeding and bird protection early on; risk of patchy stand and weeds; seed washes away in heavy rain; best in mild weather; good where planting material is scarce (cool-season grasses in hills) |
+    | **Dibbling** | **Low**; needs labour | **Moderate:** 2–3 months (longer than turfing) | **Most popular in India**; reliable, uniform lawn; easy upkeep after establishment; best in the **rainy season**; needs frequent watering in dry heat |
+    | **Turfing** | **Highest** (turf, transport, labour) | **Quickest:** usable in 2–4 weeks ("instant lawn") | Few weeds at the start, even surface; needs good watering till rooted; ideal for small areas, slopes, sports grounds; suited to all climates if water is available; may carry weeds or pests from the source |
+    | **Turf plastering** | Low to moderate | Moderate: about 2–3 months; shoots appear in 2 weeks | Good for large flat areas; fails in dry, hot, windy weather and on heavy rain (washing off); **not suitable for arid conditions** |
+    | **Hydro-seeding** | High equipment cost; low labour | Moderate | Good on slopes and large sites; mulch protects against erosion |
+
+    **Conclusion**
+    - **Cheapest:** seeding. **Fastest:** turfing. **Best balance of cost and reliability in Indian (and Kerala) conditions:** dibbling at the onset of the monsoon.
+    - Long-term maintenance (mowing, rolling, irrigation, weeding, top-dressing, aeration) is similar once any lawn is established; what differs is the early care and the uniformity achieved.
+    - Common grasses: *Cynodon dactylon* (doob/Bermuda), *Zoysia*, *Stenotaphrum* (St Augustine/buffalo grass, for shade), *Axonopus* (carpet grass, for humid Kerala), *Paspalum*.
+  more:
+    - |
+      **In simple words:** you can start a lawn in three main ways. Sow seeds: cheapest but slow, like growing a plant from seed. Plant little bits of grass a hand's width apart and let them spread: the common, dependable way. Or roll out ready-made grass carpets: costly but green within days. A fourth way is to plaster the ground with a mud-and-grass paste. Once grown, all lawns need the same care: cut, water, weed and feed.
+    - |
+      **Trade-off triangle: cheap, fast, reliable – pick two.** Seeding = cheap but slow; turfing = fast but dear; dibbling = fairly cheap and reliable. **Hook: "Seed is slow, Sod is swift, Dibble is the desi way."** In rainy, humid Kerala, carpet grass and buffalo grass do better than doob, and planting is timed with the first monsoon showers so that nature does the watering.
+
+2025-052-q38:
+  a: |
+    **Meaning**
+    A **marketing function** is any **single activity, act or service performed in moving a product from the producer to the final consumer**, each of which **adds time, place, form or possession utility** to the product. Marketing functions are specialised, can be shifted among agencies but cannot be eliminated.
+
+    **Classification (Kohls and Uhl)**
+
+    **A. Exchange functions** (transfer of ownership – possession utility)
+    1. **Buying / assembling:** collecting the small, scattered surpluses of many farmers at one place.
+    2. **Selling:** finding buyers, negotiating price and terms, transfer of title; includes price discovery through auction (open auction, tender, e-NAM).
+
+    **B. Physical functions**
+    3. **Transportation:** moving produce from farm to market and to consuming centres (place utility) by head load, cart, truck, rail, refrigerated van.
+    4. **Storage and warehousing:** holding produce from harvest to the time of need (time utility); evens out seasonal supply and prices; includes cold storage.
+    5. **Processing:** changing the form (form utility): milling paddy, crushing oilseeds, ginning cotton, making copra, juice and pickle.
+    6. **Packaging** and handling: protects produce, makes handling easy, carries information.
+
+    **C. Facilitative functions** (make exchange and physical functions smoother)
+    7. **Standardisation and grading:** fixing quality standards and sorting produce into grades (AGMARK); enables sale by description and fair price.
+    8. **Financing:** credit to carry stocks and bridge the gap between purchase and sale (banks, commission agents, warehouse receipts).
+    9. **Risk bearing:** physical risks (fire, spoilage) covered by insurance; price risks reduced by hedging, forward and futures contracts, MSP.
+    10. **Market information / intelligence:** collection and dissemination of prices, arrivals, demand (AGMARKNET, mobile apps).
+    11. Promotion, demand creation and market research.
+
+    **Special features in farm products:** produce is **bulky, perishable, seasonal and variable in quality**, and comes from many small producers. Hence assembling, grading, storage, transport and processing are especially important, and take a large share of the consumer's rupee.
+
+    **Significance:** efficient performance of these functions raises the farmer's share, reduces post-harvest losses and keeps consumer prices reasonable.
+  more:
+    - |
+      **In simple words:** between the farm gate and your plate, many jobs must be done: someone buys the produce and collects it, sorts it, packs it, carries it, stores it, perhaps processes it, finances it, bears the risk, and tells everyone the price. Each of these jobs is a marketing function. You can remove a middleman, but you cannot remove the job: somebody must still do it.
+    - |
+      **Three groups: "Exchange, Physical, Facilitating" – E-P-F.** Exchange = buy and sell; Physical = move, store, process, pack; Facilitating = grade, finance, risk, information. **Follow a coconut:** bought at the farm (buying), carried to Kozhikode (transport), dried to copra and crushed (processing), oil graded and packed (grading, packaging), stocked for Onam (storage), sold in a shop (selling). Each step adds a "utility": form, place, time or possession.
+
+2025-052-q39:
+  a: |
+    **Marketing efficiency** is the **effectiveness or competence with which a market structure performs its functions**: the movement of goods from producers to consumers **at the lowest possible cost consistent with the services that consumers desire**. In ratio terms, it is the **ratio of market output (satisfaction, value added) to marketing input (cost of resources)**. An increase in this ratio means improved efficiency.
+
+    **Two approaches to assessment**
+
+    **1. Technical (operational / physical) efficiency**
+    - Concerned with the **cost of performing marketing functions**: transport, storage, processing, handling.
+    - Efficiency improves when the same services are provided at **lower cost**, or more services at the same cost (better technology, less wastage, economies of scale).
+
+    **2. Pricing (allocative / economic) efficiency**
+    - Concerned with how well **prices reflect costs and consumer preferences** and guide resources.
+    - Judged by the degree of **competition and market integration**: price differences between markets should not exceed transport cost; between time periods, storage cost; between forms, processing cost.
+
+    (Alternatively stated as the *structure–conduct–performance* approach and the *empirical / marketing margin* approach.)
+
+    **Methods of measurement**
+    Conventional output–input ratio, **Shepherd's method**, **Acharya's modified method**, and the composite index method.
+
+    **One method explained: Acharya's Modified Measure of Marketing Efficiency (MME)**
+
+    **MME = FP / (MC + MM)**
+
+    where
+    - FP = net price received by the farmer
+    - MC = total marketing costs
+    - MM = total net marketing margins of intermediaries
+
+    Since consumer's price (RP) = FP + MC + MM, this is also MME = [RP / (MC + MM)] − 1.
+
+    *Interpretation:* MME shows the **price received by the farmer for every rupee of marketing cost and margin**. A higher value means a more efficient channel.
+
+    *Example:* consumer pays ₹100 per kg; farmer receives ₹60; marketing costs ₹25; margins ₹15.
+    MME = 60 / (25 + 15) = **1.5**.
+    If farmers sell directly through a farmers' market and receive ₹80 with costs and margins of ₹20, MME = 80/20 = **4.0**: the direct channel is more efficient.
+
+    **(Shepherd's formula for comparison:** ME = (V / I) − 1, where V = value of goods sold (consumer's price) and I = total marketing cost.)
+
+    **Related indicator:** producer's share in the consumer's rupee = (FP / RP) × 100.
+  more:
+    - |
+      **In simple words:** a marketing system is efficient if it gets produce from farmer to consumer cheaply, with little waste, and with the farmer getting a fair share of what the consumer pays. There are two things to check. First, are the jobs (transport, storage, handling) done at low cost? Second, are prices fair and competitive, with no trader making an unjustified profit? A simple score is the farmer's price divided by everything that is added on the way.
+    - |
+      **Think of a water pipe from farmer to consumer:** technical efficiency is about leaks and friction in the pipe (costs, wastage); pricing efficiency is about whether the meter is honest (competition, fair prices). **Hook: "MME = Farmer's price over the Middle."** A longer chain with more middlemen usually has a lower MME, which is why direct marketing (VFPCK markets, Rythu Bazaars, FPOs, e-NAM) is promoted.
+
+2025-052-q40:
+  a: |
+    **Administered prices**
+    - **Minimum Support Price (MSP):** the price announced by the Government of India before each sowing season, on the recommendation of the **Commission for Agricultural Costs and Prices (CACP)**, at which it stands ready to buy; a guaranteed **floor price** and insurance against a price crash. Announced for **22 mandated crops** (plus Fair and Remunerative Price for sugarcane).
+    - **Procurement price:** the price at which government agencies (FCI, NAFED, state agencies) actually purchase grain for the public distribution system and buffer stock; since the 1970s it is generally the **same as MSP** (with state bonus in some cases).
+    - **Issue price:** the price at which grain is released to the PDS.
+
+    **Factors considered by CACP:** cost of production (A2, A2+FL, C2), demand and supply, domestic and international prices, **inter-crop price parity**, terms of trade between agriculture and non-agriculture, and effect on consumers. Since 2018–19, MSP is fixed at **at least 1.5 times the A2+FL cost**.
+
+    **Role in achieving a balanced and integrated price structure**
+    1. **Assured, remunerative prices to farmers:** protects against post-harvest price crashes and distress sales; reduces risk and encourages investment and adoption of new technology (a key factor in the Green Revolution).
+    2. **Balance between producers and consumers:** procured grain is supplied through the PDS at subsidised issue prices, protecting poor consumers; **buffer stocks** stabilise open-market prices and ensure food security.
+    3. **Inter-crop parity and desired crop pattern:** relative MSPs can be adjusted to shift area towards deficit crops such as **pulses, oilseeds and millets**, and away from surplus, water-intensive crops.
+    4. **Stability over time and space:** reduces seasonal and year-to-year fluctuations and inter-regional disparities; sets a benchmark for private trade.
+    5. **Integration with the overall economy:** takes account of input prices, wages, cost of living, industrial raw material needs and trade parity, so that farm prices move in harmony with other prices.
+
+    **Limitations (critical view)**
+    - Effective procurement is concentrated in **rice and wheat** and in a few states (Punjab, Haryana, Madhya Pradesh, Telangana); only a minority of farmers benefit directly.
+    - Has **distorted cropping patterns** (paddy–wheat monoculture), depleted groundwater and neglected pulses and oilseeds.
+    - Excess stocks, heavy **food subsidy** and storage losses; can fuel food inflation.
+    - Market prices often rule below MSP for crops without procurement; issues with WTO limits on support.
+    - Kerala's main crops (plantation and spices) are largely outside MSP, though the State gives a bonus on paddy and base prices for vegetables.
+
+    **Way forward:** widen and decentralise procurement to pulses, oilseeds and millets (PM-AASHA: price support, price deficiency payment), crop-neutral and region-specific prices, stronger markets (e-NAM, FPOs), warehousing and direct income support alongside MSP.
+
+    **Conclusion:** administered prices are a major instrument for stabilising farm incomes and food supplies, but a truly balanced price structure needs MSP to be rationalised across crops and backed by effective procurement and market reforms.
+  more:
+    - |
+      **In simple words:** farming is risky: when the harvest is good, prices crash and the farmer loses. So before sowing, the government announces a minimum price and promises to buy at that price if the market falls below it. This gives the farmer courage to grow the crop. The grain the government buys is then sold cheaply to the poor through ration shops. By setting a higher support price for a crop the country lacks, such as pulses, the government can also nudge farmers to grow more of it.
+    - |
+      **Three prices, three people: MSP protects the farmer; procurement price fills the government's stock; issue price protects the consumer.** **Hook: "Floor for the farmer, Food for the poor, Signal for the crop pattern."** Cost terms: A2 = paid-out costs; A2+FL adds family labour; C2 adds rent and interest on owned land and capital. The M. S. Swaminathan Commission recommended MSP at 50 % above C2 cost.
