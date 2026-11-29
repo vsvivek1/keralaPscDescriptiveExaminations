@@ -293,3 +293,19 @@ html[data-look="toy"] .foot{text-align:center}
 html[data-look="toy"] .map path{stroke:var(--edge)}
 html[data-look="toy"] .map path.go{stroke:var(--g)}
 html[data-look="toy"] .node{border-color:#fff;box-shadow:0 0 0 2px var(--ink),0 7px 0 var(--drop)}
+
+/* ---------- plans (plans.js) ---------- */
+.pill.acct{cursor:pointer;max-width:42vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.plans{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin:12px 0}
+.plan{border:var(--bw) solid var(--line);border-radius:18px;background:var(--card);padding:14px;box-shadow:var(--sh1);display:grid;gap:6px;align-content:start}
+.plan.best{border-color:var(--p);box-shadow:var(--sh2)}
+.plan h3{margin:0;display:flex;justify-content:space-between;align-items:center;gap:6px}
+.plan .price{font-family:var(--fd);font-size:30px;font-weight:800}
+.plan .price small{font-size:14px;font-weight:600;opacity:.7}
+.plan ul{margin:0;padding-left:18px;font-size:14px}
+.plan .tagb{font-size:12px;background:var(--p);color:#fff;border-radius:99px;padding:2px 8px}
+.lock{border:var(--bw) dashed var(--line);border-radius:14px;padding:10px 12px;background:var(--card)}
+.aimark{white-space:pre-wrap;border:var(--bw) solid var(--line);border-radius:14px;padding:12px;background:var(--card);font-size:15px}
+.rep{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin:10px 0}
+.rep .stat{display:grid;gap:2px}
+.rep .stat b{font-size:26px}
