@@ -1,0 +1,784 @@
+2023-126-q1:
+  a: |
+    **Clear profit** is a term from the **Sixth Schedule to the Electricity (Supply) Act, 1948**, used in the accounts of electricity supply companies (licensees). It is the profit of the year left after meeting all permitted expenses and special appropriations, and it is compared with the **reasonable return** to see whether the company has charged its consumers too much.
+
+    **Calculation**
+
+    Clear profit = **Total income − Total expenditure − Special appropriations**
+
+    - **Income:** gross receipts from sale of energy (less discounts), meter rent, rental of apparatus, sale and repair of lamps, rents, transfer fees, investment and bank interest, and other general receipts.
+    - **Expenditure:** cost of generation and purchase of energy, distribution and selling cost, rents, rates and taxes, interest on loans from the Board and on debentures and security deposits, legal charges, bad debts, auditors' fees, management expenses, depreciation, contribution to provident fund and bonus to staff.
+    - **Special appropriations:** previous losses written off, taxes on income and profits, instalments written off intangible assets and new capital issue expenses, **contribution to the Contingencies Reserve**, **contribution to the Development Reserve**, and other appropriations allowed by the State Government.
+
+    If clear profit exceeds the reasonable return, the surplus is disposed of (one-third to the company, limited to 5 % of reasonable return, the rest to Tariffs and Dividends Control Reserve and consumers' benefit reserve).
+  more:
+    - |
+      **In simple words:** an electricity company is not allowed to earn as much as it likes. Clear profit is what it actually earned after expenses and compulsory reserves; the law then checks this figure against the fair profit it is permitted.
+    - |
+      **Hook:** "**Clear profit = Income − Expenditure − Special appropriations**". Compare with **reasonable return** (bank rate + 2 % on capital base, plus extras). Surplus rule: **1/3 to the company (max 5 % of reasonable return), 1/3 to Tariffs and Dividends Control Reserve, 1/3 to consumers**.
+2023-126-q2:
+  a: |
+    Interest must be allowed on consumers' security deposits at the bank (RBI) rate. The deposit was held for **6 months** (1 October 2020 to 31 March 2021).
+
+    Interest = 1,00,000 × 10 % × 6/12 = **Rs. 5,000**
+
+    | Date | Particulars | Dr (Rs.) | Cr (Rs.) |
+    |---|---|---|---|
+    | 1 Oct 2020 | Bank A/c Dr | 1,00,000 | |
+    | | To Security Deposit (Consumers) A/c | | 1,00,000 |
+    | | *(Security deposit received from consumers)* | | |
+    | 31 Mar 2021 | Interest on Security Deposit A/c Dr | 5,000 | |
+    | | To Interest Accrued on Security Deposit A/c | | 5,000 |
+    | | *(Interest at 10 % for six months provided)* | | |
+    | 31 Mar 2021 | Revenue (Profit and Loss) A/c Dr | 5,000 | |
+    | | To Interest on Security Deposit A/c | | 5,000 |
+    | | *(Interest transferred to revenue)* | | |
+
+    The deposit appears as a liability in the balance sheet, with the accrued interest (usually adjusted later against the consumers' bills).
+  steps:
+    - "**Step 1. Count the months.** 1 October 2020 to 31 March 2021 is 6 months."
+    - "**Step 2. Work out the interest.** 1,00,000 × 10 % × 6/12 = Rs. 5,000."
+    - "**Step 3. Record the receipt.** Debit Bank, credit Security Deposit (Consumers) with Rs. 1,00,000."
+    - "**Step 4. Provide the interest.** Debit Interest on Security Deposit, credit Interest Accrued on Security Deposit with Rs. 5,000."
+    - "**Step 5. Close the expense.** Debit Revenue Account, credit Interest on Security Deposit with Rs. 5,000."
+  more:
+    - |
+      **In simple words:** the company is holding the consumers' money, so it owes them interest for the time it held it. Half a year at 10 % on one lakh is five thousand.
+    - |
+      **Hook:** "**deposit = liability; interest on it = expense**". Rate to use is the RBI bank rate on 1 April of the year. Do not forget to cut the interest to the months actually held (here 6/12).
+2023-126-q4:
+  a: |
+    The **Accelerated Power Development and Reforms Programme (APDRP)** was launched by the Government of India in **2002–03** (it replaced the Accelerated Power Development Programme of 2000–01) to reform the **distribution** side of the power sector.
+
+    **Objectives**
+    - Reduce **aggregate technical and commercial (AT&C) losses** from about 60 % to around 15 %.
+    - Improve the quality and reliability of power supply and consumer satisfaction.
+    - Make State power utilities commercially viable and bring transparency through metering and energy accounting.
+
+    **Two components**
+    - **Investment component:** central assistance for strengthening sub-transmission and distribution: 100 % metering of feeders and consumers, energy audit, replacing transformers, reconductoring and IT applications.
+    - **Incentive component:** a grant of up to 50 % of the actual reduction in cash losses, to reward States that improve.
+
+    **Later development:** restructured as **R-APDRP in 2008** (Part A for IT and baseline data, Part B for system strengthening) and later subsumed in the **Integrated Power Development Scheme (2014)**.
+  more:
+    - |
+      **In simple words:** a large part of India's electricity was lost through weak wires, theft and unbilled supply. APDRP gave the States central money to fix distribution, plus a reward if their losses actually fell.
+    - |
+      **Hook:** "**APDP 2000–01 → APDRP 2002–03 → R-APDRP 2008 → IPDS 2014**". Target: AT&C losses down to 15 %. Two parts: **investment + incentive**.
+2023-126-q5:
+  a: |
+    **Yes, I agree.** Both increase the number of shares and paid-up capital, but they differ in nature.
+
+    | Basis | Rights issue | Bonus issue |
+    |---|---|---|
+    | Meaning | New shares **offered** to existing shareholders in proportion to their holding (Section 62) | Free shares **given** to existing shareholders by capitalising reserves (Section 63) |
+    | Payment | Shareholder pays the issue price (usually below market price) | Nothing is paid |
+    | Effect on funds | Fresh cash comes into the company; net worth rises | No cash comes in; reserves merely become share capital, net worth unchanged |
+    | Purpose | To raise additional capital | To capitalise accumulated profits and bring the share price to a popular range |
+    | Shareholder's choice | May accept, reject or renounce the right to another person | No choice or renunciation; shares come automatically |
+    | Partly paid shares | Can be issued as partly paid | Must be fully paid; also used to make partly paid shares fully paid |
+    | Minimum subscription | Applicable | Not applicable |
+    | Source | Shareholders' money | Free reserves, securities premium, capital redemption reserve |
+  more:
+    - |
+      **In simple words:** a rights issue is the company asking its owners for more money in return for more shares. A bonus issue is the company moving its own saved profits into share capital and handing out free shares. In the first, the cake grows; in the second, the same cake is cut into more pieces.
+    - |
+      **Hook:** "**Rights = pay and get; Bonus = get free**". Sections **62 (rights)** and **63 (bonus)** of the Companies Act, 2013. Bonus cannot be issued out of revaluation reserve and cannot be issued in place of dividend.
+2023-126-q6:
+  a: |
+    | Item | Disclosure under Schedule III (Part I, Balance Sheet) |
+    |---|---|
+    | 1. Proposed dividend | Not a liability until declared at the AGM, so **not provided in the balance sheet**; disclosed in the **Notes to Accounts** (earlier practice: under Current Liabilities, sub-head *Short-term provisions*) |
+    | 2. Calls in advance | Equity and Liabilities, **Current Liabilities, sub-head Other current liabilities** (it is not part of share capital) |
+    | 3. Calls in arrear | Shareholders' Funds, **Share capital**: shown in the note as a **deduction from called-up (subscribed) capital**, separately for directors and others |
+    | 4. Outstanding expenses | **Current Liabilities, sub-head Other current liabilities** |
+    | 5. Provision for tax | **Current Liabilities, sub-head Short-term provisions** |
+    | 6. Advance tax paid | Assets, **Current Assets, sub-head Short-term loans and advances** (or set off against the provision for tax and the net figure shown) |
+  more:
+    - |
+      **In simple words:** ask of each item, "who owes whom?" Money the company owes soon goes under current liabilities; money already paid ahead (advance tax) is a current asset; unpaid call money reduces share capital.
+    - |
+      **Hook:** "**Advance from members = liability; arrears from members = minus from capital**". Provisions (tax) go to *short-term provisions*; expenses due go to *other current liabilities*. Proposed dividend now lives only in the Notes (AS 4 revised).
+2023-126-q7:
+  a: |
+    **Buy-back of shares** means a company **purchasing its own shares** (or other specified securities) from its shareholders. It is permitted by **Sections 68 to 70 of the Companies Act, 2013**. Shares bought back must be cancelled and physically destroyed within 7 days.
+
+    **Objectives**
+    - To return **surplus cash** to shareholders when the company has no profitable use for it.
+    - To **raise earnings per share** and the market price by reducing the number of shares.
+    - To **increase promoters' holding** and guard against hostile takeover.
+    - To **improve return on equity** and reach a better capital structure (debt-equity mix).
+    - To support the share price when the share is undervalued.
+    - To give an exit route to shareholders and to buy out odd lots or dissenting holders.
+
+    **Main conditions:** authorised by articles; special resolution (board resolution is enough up to 10 % of paid-up capital and free reserves); not more than **25 %** of paid-up capital and free reserves in a year; debt-equity ratio after buy-back not above **2 : 1**; shares must be fully paid; sources are free reserves, securities premium or proceeds of a different kind of issue; a sum equal to the nominal value is transferred to **Capital Redemption Reserve** when paid out of reserves.
+  more:
+    - |
+      **In simple words:** the company uses its spare money to take back some of its own shares from the market and tears them up. Fewer shares remain, so each remaining share owns a bigger slice of the company.
+    - |
+      **Hook:** numbers to remember: "**Section 68; 25 % limit; debt-equity 2 : 1; destroy in 7 days; no fresh issue of the same kind for 6 months; one year gap between buy-backs**". Transfer to **CRR**.
+2023-126-q9:
+  a: |
+    The **intrinsic value** of a share is its value based on the **net assets** of the company. It is also called the net asset value, asset backing or break-up value method.
+
+    **Formula**
+
+    Intrinsic value per equity share = **Net assets available to equity shareholders ÷ Number of equity shares**
+
+    **Steps**
+    1. Take all assets at their **realisable (market) value**, including goodwill and non-trading investments; leave out fictitious assets such as preliminary expenses.
+    2. Deduct all outside liabilities (creditors, debentures, provisions, proposed dividend).
+    3. Deduct preference share capital and arrears of preference dividend.
+    4. Divide the balance by the number of equity shares.
+
+    **Example:** assets worth Rs. 12,00,000, liabilities Rs. 3,00,000, preference capital Rs. 1,00,000, equity shares 80,000. Intrinsic value = 8,00,000 ÷ 80,000 = **Rs. 10 per share**.
+
+    **Use:** suitable for amalgamation, liquidation, and valuing a controlling interest. **Limitation:** it ignores earning capacity, so it is often averaged with the yield value to get the **fair value**.
+  more:
+    - |
+      **In simple words:** if the company sold everything it owns today and paid off everyone it owes, intrinsic value is what each share would get from what is left.
+    - |
+      **Hook:** "**Assets at market value − outsiders − preference = equity's net assets; divide by shares**". Fair value = (intrinsic value + yield value) ÷ 2.
+2023-126-q10:
+  a: |
+    Under **AS 14 (Accounting for Amalgamations)** there are two methods in the books of the acquirer (transferee) company.
+
+    **1. Pooling of Interests Method** (for amalgamation in the nature of **merger**)
+    - Assets, liabilities **and reserves** of the transferor are taken at their **existing book values**.
+    - The identity of reserves is preserved (general reserve stays general reserve).
+    - Difference between purchase consideration and the share capital of the transferor is **adjusted in reserves**. No goodwill or capital reserve arises.
+
+    **2. Purchase Method** (for amalgamation in the nature of **purchase**)
+    - Assets and liabilities are taken at **book value or at fair (agreed) value**.
+    - Reserves of the transferor are **not** taken over, except statutory reserves, which are kept through an **Amalgamation Adjustment Reserve**.
+    - Excess of purchase consideration over net assets is **goodwill** (amortised, normally over 5 years); the reverse is **capital reserve**.
+
+    Under **Ind AS 103**, business combinations are accounted by the **acquisition method** (fair values), and pooling is used only for common control combinations.
+  more:
+    - |
+      **In simple words:** in a merger the two companies simply add their books together as they are. In a purchase, one company buys the other like buying a shop: it records what it got at today's value, and any extra price paid is goodwill.
+    - |
+      **Hook:** "**Merger → Pooling → book values, reserves kept, no goodwill. Purchase → Purchase method → fair values, reserves dropped, goodwill or capital reserve**". Standard: **AS 14**.
+2023-126-q11:
+  a: |
+    **Dissenting shareholder**
+
+    When a scheme for transfer of shares or undertaking of one company (transferor) to another (transferee) is approved by holders of at least **nine-tenths (90 %) in value** of the shares concerned within **4 months** of the offer, the shareholders who have **not assented** to the scheme, or who have failed or refused to transfer their shares, are called dissenting shareholders (**Section 235, Companies Act, 2013**).
+
+    **How their shares are acquired**
+    1. Within **2 months** after the four months, the **transferee company** gives the dissenting shareholders a notice that it wants to acquire their shares.
+    2. A dissenting shareholder may apply to the **Tribunal (NCLT)** within **one month** of the notice.
+    3. If no application is made, or the Tribunal does not order otherwise, the transferee company is entitled and bound to acquire the shares **on the same terms** as those given to the approving shareholders.
+    4. The transferee sends a copy of the notice and the consideration to the transferor company, which registers the transferee as holder and holds the money **in a separate bank account in trust** for the dissenting shareholders, paying them within 60 days.
+
+    **Situations of inter-company holdings** (question 12, printed with this one)
+    1. **The transferee holds shares in the transferor company:** it need not pay itself; purchase consideration is paid only to outside shareholders.
+    2. **The transferor holds shares in the transferee company:** those shares are either taken over as an asset or kept for distribution to the transferor's own shareholders.
+    3. **Cross (mutual) holdings:** each company holds shares in the other; the net assets of each are found by simultaneous equations.
+  more:
+    - |
+      **In simple words:** if nine out of ten shareholders agree to sell to the acquiring company, the last one cannot block the deal. The acquirer can compel the few who said no to sell at the same price, unless the Tribunal stops it.
+    - |
+      **Hook:** "**90 % in 4 months → notice in 2 months → Tribunal in 1 month → same terms**" (Section 235). Inter-company holdings: "**A in B, B in A, both in each other**".
+2023-126-q13:
+  a: |
+    A **contributory** is every person **liable to contribute to the assets of a company in the event of its winding up** (Section 2(26), Companies Act, 2013). A holder of fully paid shares is also treated as a contributory, though he has no further liability; he has the rights of a contributory, such as sharing in any surplus.
+
+    **Two lists (Section 285)**
+    - **List A:** present members on the date of winding up. Liable for the amount remaining unpaid on their shares.
+    - **List B:** past members who ceased to be members **within one year** before the commencement of winding up.
+
+    **Liability of a List B contributory arises only if**
+    - the present members (List A) cannot pay the unpaid amount;
+    - the debt was contracted **before** he ceased to be a member;
+    - and it is limited to the amount unpaid on the shares he held.
+
+    In a company limited by guarantee the liability is up to the amount guaranteed. The liability of a contributory is a debt due from the time he became a member, payable when a call is made by the liquidator.
+  more:
+    - |
+      **In simple words:** a contributory is a shareholder who can be asked to pay up the unpaid part of his shares when the company is being closed down and cannot pay its debts. People who sold their shares in the last year can also be called on, as a second line.
+    - |
+      **Hook:** "**A list = present members (first); B list = past members within 1 year (only if A fails, only for old debts, only up to unpaid amount)**". Fully paid holder: contributory in name, nothing to pay.
+2023-126-q14:
+  a: |
+    A **Deficiency Account (or Surplus Account), List H**, is a statement attached to the **Statement of Affairs** of a company in liquidation. The Statement of Affairs shows *how much* the deficiency towards creditors and members is; the Deficiency Account explains **how that deficiency arose**.
+
+    **Period covered:** normally the **three years** before the winding-up order or resolution (or from the date of formation if later).
+
+    **Form**
+    - **Part A, items contributing to deficiency (or reducing surplus):** excess of capital and liabilities over assets three years ago, net trading losses, dividends and bonuses declared, losses written off, estimated losses now written off on realisation of assets (bad debts, fall in value of stock and plant), and other items.
+    - **Part B, items reducing deficiency (or contributing to surplus):** excess of assets over capital and liabilities three years ago, net trading profits, profits and income other than trading profits.
+
+    The difference between Part A and Part B equals the deficiency (or surplus) shown by the Statement of Affairs.
+  more:
+    - |
+      **In simple words:** the Statement of Affairs says "we are short by this much". The Deficiency Account answers the next question: "where did the money go?", listing the losses of the last three years.
+    - |
+      **Hook:** "**Statement of Affairs = the gap; List H = the reasons for the gap**". Lists: A assets not pledged, B pledged assets, C preferential creditors, D debenture holders, E unsecured creditors, F preference, G equity, **H deficiency**.
+2023-126-q15:
+  a: |
+    Goodwill appearing in the **balance sheet of the subsidiary company** is a recorded asset of the subsidiary (for example, goodwill it paid for when buying a business). In the consolidated balance sheet:
+
+    - It is **not eliminated** and is **not treated as a pre-acquisition loss**; it is carried into the consolidated balance sheet like any other asset.
+    - It is **added to the goodwill** in the holding company's own balance sheet and to the **goodwill (cost of control)** arising on consolidation.
+    - If consolidation gives a **capital reserve** instead, the subsidiary's goodwill is **set off against the capital reserve** and only the net figure is shown.
+    - If the goodwill is revalued at the date of acquisition, the increase or decrease is a **capital profit or loss**, shared between the holding company and the minority interest.
+
+    **Example:** goodwill in subsidiary's books Rs. 20,000; goodwill on consolidation Rs. 30,000. Consolidated balance sheet shows goodwill Rs. 50,000. If consolidation had given a capital reserve of Rs. 30,000, the balance sheet would show a capital reserve of Rs. 10,000.
+  more:
+    - |
+      **In simple words:** the subsidiary's own goodwill simply travels into the group balance sheet. Add it to any goodwill created by the takeover, or net it off against a capital reserve.
+    - |
+      **Hook:** "**existing goodwill + cost-of-control goodwill = consolidated goodwill; against capital reserve, set off**". Do not confuse the two: one is in the subsidiary's books already, the other is *calculated* (cost of investment − share of net assets).
+2023-126-q16:
+  a: |
+    When a subsidiary issues **bonus shares**, the holding company receives more shares without paying anything. It passes **no journal entry**; only the number of shares held increases, with the cost of investment unchanged. The effect on consolidation depends on the source of the bonus.
+
+    **1. Bonus out of pre-acquisition (capital) profits**
+    - Share capital of the subsidiary rises and capital profits fall by the same amount.
+    - The holding company's share of (paid-up value + capital profits) is unchanged, so **cost of control (goodwill or capital reserve) is not affected**.
+
+    **2. Bonus out of post-acquisition (revenue) profits**
+    - Revenue profits of the subsidiary are reduced, so the holding company's share of revenue profit in the consolidated profit and loss balance falls.
+    - Paid-up value of the shares held rises, so **goodwill is reduced (or capital reserve increased)** by the holding company's share of the bonus.
+
+    **Minority interest** is not affected in total in either case: its share of capital rises and its share of reserves falls equally.
+  more:
+    - |
+      **In simple words:** a bonus issue only moves money from the subsidiary's reserves to its share capital. If the reserves used were earned before the takeover, nothing changes for the group. If they were earned after, profit that could have been shown as group profit gets locked into capital, and goodwill becomes smaller.
+    - |
+      **Hook:** "**Pre-acquisition bonus: no effect on cost of control. Post-acquisition bonus: goodwill down, group revenue profit down**". In both cases update the number of shares and the holding percentage stays the same.
+2023-126-q17:
+  a: |
+    **Given:** P/V ratio 50 %, margin of safety 40 %, sales Rs. 1,00,000.
+
+    - Margin of safety (in rupees) = 40 % of 1,00,000 = Rs. 40,000
+    - Profit = Margin of safety × P/V ratio = 40,000 × 50 % = **Rs. 20,000**
+
+    **Check:** break-even sales = 1,00,000 − 40,000 = 60,000. Contribution = 50 % of 1,00,000 = 50,000. Fixed cost = 50 % of 60,000 = 30,000. Profit = 50,000 − 30,000 = Rs. 20,000.
+  steps:
+    - "**Step 1. Find the margin of safety in rupees.** 40 % of sales of 1,00,000 = Rs. 40,000. These are the sales above the break-even point."
+    - "**Step 2. Use the rule Profit = Margin of safety × P/V ratio.** Fixed costs are already covered at break-even, so every rupee of sales above it leaves its full contribution as profit."
+    - "**Step 3. Calculate.** 40,000 × 50 % = Rs. 20,000."
+    - "**Step 4. Check.** Contribution 50,000 less fixed cost 30,000 (50 % of break-even sales 60,000) = Rs. 20,000."
+  more:
+    - |
+      **In simple words:** the first Rs. 60,000 of sales only pays for the fixed costs. The last Rs. 40,000 is the safety cushion, and half of every rupee in it is profit.
+    - |
+      **Hook:** "**Profit = MoS × P/V ratio**" and "**MoS = Profit ÷ P/V ratio**". Also BEP sales = Fixed cost ÷ P/V ratio.
+2023-126-q18:
+  a: |
+    A **cost driver** is any factor or activity that **causes a cost to be incurred** or causes the cost of an activity to change. In **Activity Based Costing**, overheads are first collected in activity cost pools and then charged to products according to how much of each cost driver the product uses.
+
+    **Examples**
+    - **Number of purchase orders** drives the cost of the purchasing department.
+    - **Number of machine set-ups** (or production runs) drives set-up cost.
+
+    Others: number of inspections for quality control cost, machine hours for machining cost, number of material movements for material handling cost, number of customer orders for despatch cost.
+
+    A *resource cost driver* measures the resources used by an activity; an *activity cost driver* measures the activity used by a product.
+  more:
+    - |
+      **In simple words:** a cost driver is the thing that makes a cost go up. The more times you set up a machine, the more set-up cost you incur, so "number of set-ups" is the driver of that cost.
+    - |
+      **Hook:** "**activity → driver**": purchasing → orders; set-up → set-ups; inspection → inspections; machining → machine hours; handling → movements.
+2023-126-q19:
+  a: |
+    **ERP (Enterprise Resource Planning)** is an integrated software system that links all the functions of an organisation (finance, production, materials, sales, human resources) through a **single common database**, so that data entered once is available to every department in real time. Examples: SAP, Oracle, Microsoft Dynamics, Tally ERP.
+
+    **Core sub-systems (modules)**
+    - **Financial accounting and management accounting (controlling)**
+    - **Sales and distribution (marketing)**
+    - **Materials management:** purchasing and inventory
+    - **Production planning and control**
+    - **Human resource management and payroll**
+    - **Plant maintenance and quality management**
+    - Project systems, supply chain and customer relationship management in extended ERP.
+
+    **Benefits:** no duplicate data entry, faster information for decisions, lower inventory, better customer service, uniform processes.
+
+    **Techniques used for target costing** (printed with this question): **value engineering, value analysis, tear-down (reverse engineering) analysis, functional cost analysis, kaizen costing, quality function deployment and design for manufacture and assembly**.
+  more:
+    - |
+      **In simple words:** instead of the accounts section, the stores and the sales office each keeping their own separate records, ERP puts everybody on one system. A sale entered by the sales staff at once updates stock, accounts and production plans.
+    - |
+      **Hook:** core modules "**F-S-M-P-H**: Finance, Sales, Materials, Production, Human resources". Key idea: **one database, real time, integrated**.
+2023-126-q20:
+  a: |
+    **Target costing** is a market-driven cost management technique in which the cost of a product is **fixed in advance** by working backwards from the price customers are willing to pay.
+
+    **Target cost = Target selling price − Target (desired) profit**
+
+    **Steps**
+    1. Study the market and customers and fix the **target selling price**.
+    2. Deduct the **required profit margin** to get the target (allowable) cost.
+    3. Estimate the current cost of the product as designed.
+    4. Find the **cost gap** (estimated cost − target cost).
+    5. Close the gap at the **design stage** through **value engineering**, value analysis, tear-down analysis and working with suppliers.
+    6. After production starts, keep reducing cost by **kaizen costing**.
+
+    **Features:** price decides cost (not cost-plus pricing); customer focused; applied at the design and development stage, where most costs are committed; uses cross-functional teams; considers the whole life-cycle cost.
+
+    **Example:** market price Rs. 500, desired profit 20 % of price. Target cost = 500 − 100 = Rs. 400. If the estimated cost is Rs. 440, a cost reduction of Rs. 40 must be found.
+  more:
+    - |
+      **In simple words:** the usual way is "cost + profit = price". Target costing turns it round: "the customer will pay this much, we need this much profit, so the product must be made for no more than the rest".
+    - |
+      **Hook:** "**Price − Profit = Target cost**". Origin: Japan (Toyota, 1960s). Tools: **value engineering before production, kaizen after**.
+2023-126-q21:
+  a: |
+    **Definition**
+
+    **Accounting standards** are written policy documents issued by an expert accounting body, the government or a regulatory body, covering the **recognition, measurement, presentation and disclosure** of accounting transactions and events in financial statements. In India they are formulated by the **Accounting Standards Board of the ICAI (set up in 1977)** and notified by the Central Government under **Section 133 of the Companies Act, 2013** on the advice of the **National Financial Reporting Authority (NFRA)**.
+
+    **Objectives**
+    1. **Uniformity:** to standardise the different accounting policies and remove non-comparability of financial statements.
+    2. **Comparability:** to allow comparison between companies and between years of the same company.
+    3. **Reliability and credibility:** to make financial statements more trustworthy for investors, lenders and the government.
+    4. **Transparency:** to require adequate disclosure of policies and information beyond the legal minimum.
+    5. **Reduce manipulation:** to narrow the choices available to management and prevent window dressing and fraud.
+    6. **Guidance:** to help accountants and auditors and reduce scope for dispute.
+    7. **Harmonisation:** to bring Indian accounting in line with international practice (IFRS).
+
+    **Limitations:** choice between alternatives may remain, they can be rigid, and they cannot override the law.
+  more:
+    - |
+      **In simple words:** accounting standards are the common rule book for preparing accounts. If every company measures stock, depreciation and revenue in the same agreed way, readers can trust and compare the figures.
+    - |
+      **Hook:** four things a standard covers: "**R-M-P-D: Recognition, Measurement, Presentation, Disclosure**". Bodies: **ASB of ICAI (1977), Section 133, NFRA**. Aim in two words: **uniformity and comparability**.
+2023-126-q22:
+  a: |
+    **Ind AS (Indian Accounting Standards)** are the accounting standards **converged with the International Financial Reporting Standards (IFRS)**, notified by the Ministry of Corporate Affairs under the **Companies (Indian Accounting Standards) Rules, 2015** (Section 133 of the Companies Act, 2013). They are IFRS adapted to Indian conditions with certain "carve-outs".
+
+    **Applicability (phased):** voluntary from 2015–16; compulsory from **2016–17** for listed and unlisted companies with net worth of **Rs. 500 crore or more**; from **2017–18** for all listed companies and unlisted companies with net worth of **Rs. 250 crore or more**; with their holding, subsidiary, joint venture and associate companies. NBFCs from 2018–19.
+
+    **Benefits of Ind AS** (the question is partly unreadable; this is the usual second part)
+    1. **Global comparability:** Indian financial statements can be compared with those of foreign companies.
+    2. **Easier access to foreign capital** and lower cost of capital, since foreign investors understand the accounts.
+    3. **Fair value measurement** shows a truer picture of assets and liabilities.
+    4. **Substance over form** and better disclosure give more transparency.
+    5. **Lower cost for multinational groups:** no need to prepare two sets of accounts.
+    6. **Consolidated financial statements** become the main statements, showing the group as a whole.
+    7. Wider opportunities for Indian accounting professionals.
+
+    **Features:** principle based, fair value oriented, includes Other Comprehensive Income and a Statement of Changes in Equity.
+  more:
+    - |
+      **In simple words:** Ind AS is India's version of the world's accounting language (IFRS). Large Indian companies now speak almost the same accounting language as companies abroad, so investors anywhere can read their accounts.
+    - |
+      **Hook:** "**Ind AS = IFRS converged, not adopted**". Dates: **Rules 2015; Rs. 500 crore from 2016–17; Rs. 250 crore and all listed from 2017–18**. Key words: fair value, substance over form, OCI.
+2023-126-q23:
+  a: |
+    The figures of this question did not survive in the scanned paper; only the headings can be read (loan from Electricity Board, reserve fund investment at 5 %, development reserve, 10 % debentures, contingency reserve investment at 4 %, capital base, bank rate). These are exactly the items needed to compute the **reasonable return** of an electricity company under the Sixth Schedule to the Electricity (Supply) Act, 1948. The method is shown with assumed figures.
+
+    **Reasonable return is the total of**
+    1. **Standard rate on capital base:** bank rate + 2 % (5 % for older investment);
+    2. **Income from investments**, other than investments of the Contingencies Reserve;
+    3. **½ % on loans advanced by the Electricity Board**;
+    4. **½ % on debentures** (and on loans from approved institutions);
+    5. **½ % on the Development Reserve**.
+
+    **Illustration (assumed):** capital base Rs. 20,00,000; bank rate 6 %; loan from Board Rs. 4,00,000; reserve fund investment Rs. 2,00,000 at 5 %; development reserve Rs. 1,00,000; 10 % debentures Rs. 2,00,000; contingency reserve investment Rs. 1,00,000 at 4 %.
+
+    | Item | Rs. |
+    |---|---|
+    | 8 % (6 % + 2 %) on capital base 20,00,000 | 1,60,000 |
+    | Income from reserve fund investment, 5 % of 2,00,000 | 10,000 |
+    | ½ % on loan from Electricity Board 4,00,000 | 2,000 |
+    | ½ % on debentures 2,00,000 | 1,000 |
+    | ½ % on development reserve 1,00,000 | 500 |
+    | **Reasonable return** | **1,73,500** |
+
+    Income from the contingency reserve investment (Rs. 4,000) is **left out**.
+  steps:
+    - "**Step 1. Standard rate.** Add 2 % to the bank rate and apply it to the capital base. Assumed: 8 % of 20,00,000 = 1,60,000."
+    - "**Step 2. Investment income.** Add income from reserve fund investments: 5 % of 2,00,000 = 10,000. Leave out income from contingency reserve investments."
+    - "**Step 3. Half per cent on Board loan.** 0.5 % of 4,00,000 = 2,000."
+    - "**Step 4. Half per cent on debentures.** 0.5 % of 2,00,000 = 1,000."
+    - "**Step 5. Half per cent on development reserve.** 0.5 % of 1,00,000 = 500."
+    - "**Step 6. Add up.** 1,60,000 + 10,000 + 2,000 + 1,000 + 500 = Rs. 1,73,500."
+  more:
+    - |
+      **In simple words:** the law tells an electricity company how much profit is fair. Mainly it is a fixed percentage on the money invested in the business, with a few small extras. The interest earned on the contingency reserve is not counted.
+    - |
+      **Hook:** "**Bank rate + 2 on capital base; add investment income (not contingency); then three halves: ½ % on Board loans, ½ % on debentures, ½ % on development reserve**".
+2023-126-q24:
+  a: |
+    The **Electricity Act, 2003** (in force from 10 June 2003) replaced the Indian Electricity Act 1910, the Electricity (Supply) Act 1948 and the Electricity Regulatory Commissions Act 1998.
+
+    **Main features**
+    1. **Delicensing of generation:** no licence is needed to set up a generating station (hydro projects need the concurrence of the Central Electricity Authority). **Captive generation** is freely allowed.
+    2. **Open access:** non-discriminatory use of transmission lines, and in phases of distribution lines, on payment of charges and surcharge.
+    3. **Licensing** of transmission, distribution and trading; **trading** recognised as a separate activity; more than one distribution licensee allowed in the same area.
+    4. **Unbundling of State Electricity Boards** into separate generation, transmission and distribution companies.
+    5. **Regulatory commissions:** CERC, SERCs and Joint Commissions fix tariffs; the **Appellate Tribunal for Electricity** hears appeals.
+    6. **Tariff reform:** tariff by commissions, gradual reduction of cross-subsidy; any subsidy must be paid by the State Government in advance.
+    7. **Compulsory metering** of all supply.
+    8. **Stringent provisions against theft** of electricity (Section 135) with special courts.
+    9. **Rural electrification:** stand-alone systems, role for panchayats, co-operatives and franchisees; National Electricity Policy and Tariff Policy.
+    10. **Central Electricity Authority** continues as the technical adviser; national and regional load despatch centres manage the grid.
+    11. **Consumer protection:** standards of performance, consumer grievance redressal forum and **ombudsman**.
+    12. Promotion of **renewable energy** through purchase obligations.
+  more:
+    - |
+      **In simple words:** before 2003 the State Electricity Board did everything and competition was absent. The Act opened the sector: anyone can generate power, wires must be shared for a fee, tariffs are fixed by independent regulators, and stealing power became a serious offence.
+    - |
+      **Hook:** "**D-O-U-R-T-M**: Delicensed generation, Open access, Unbundling of SEBs, Regulators (CERC/SERC/APTEL), Trading recognised, Metering and theft control". Replaced three Acts: **1910, 1948, 1998**.
+2023-126-q25:
+  a: |
+    **Reading of the data** (the scan is damaged): X Ltd. has share capital Rs. 2,00,000 (20,000 shares of Rs. 10), reserves Rs. 40,000, 7 % debentures Rs. 1,00,000 and other liabilities Rs. 50,000; its assets are sundry assets Rs. 3,10,000, loan to Y Ltd. Rs. 30,000 and 5,000 shares in Y Ltd. at Rs. 50,000 (total Rs. 3,90,000). Y Ltd. takes over X Ltd., issuing its shares at **Rs. 11** each and paying **50 paise** cash per share of X Ltd.
+
+    **Net assets of X Ltd. taken over**
+
+    | | Rs. |
+    |---|---|
+    | Sundry assets | 3,10,000 |
+    | Loan to Y Ltd. | 30,000 |
+    | 5,000 shares in Y Ltd. at the agreed value of Rs. 11 | 55,000 |
+    | Total assets | 3,95,000 |
+    | Less: 7 % debentures | (1,00,000) |
+    | Less: other liabilities | (50,000) |
+    | **Net assets** | **2,45,000** |
+
+    **Discharge**
+
+    | | Rs. |
+    |---|---|
+    | Cash: 20,000 shares × Re. 0.50 | 10,000 |
+    | Balance payable in shares of Y Ltd. | 2,35,000 |
+    | Less: value of Y's shares already held by X (5,000 × 11) | (55,000) |
+    | New shares to be issued by Y Ltd. | 1,80,000 |
+
+    Number of new shares = 1,80,000 ÷ 11 = about **16,364 shares** (16,363 shares and cash for the fraction).
+
+    **Purchase consideration payable by Y Ltd. = Rs. 10,000 cash + Rs. 1,80,000 in shares = Rs. 1,90,000.** The shareholders of X Ltd. also keep the 5,000 Y shares already held (Rs. 55,000), so they receive Rs. 2,45,000 in all.
+  steps:
+    - "**Step 1. List the assets taken over.** Sundry assets 3,10,000 + loan to Y 30,000 + 5,000 Y shares valued at the issue price of Rs. 11 = 55,000. Total 3,95,000."
+    - "**Step 2. Deduct liabilities taken over.** Debentures 1,00,000 and other liabilities 50,000. Net assets = 3,95,000 − 1,50,000 = 2,45,000."
+    - "**Step 3. Cash part.** X has 20,000 shares; at 50 paise each the cash is Rs. 10,000."
+    - "**Step 4. Share part.** 2,45,000 − 10,000 = 2,35,000 is to be satisfied in Y shares at Rs. 11."
+    - "**Step 5. Remove the shares X already holds.** X already owns Y shares worth 55,000, so Y needs to issue only 2,35,000 − 55,000 = 1,80,000, about 16,364 shares."
+    - "**Step 6. State the consideration.** Cash 10,000 + new shares 1,80,000 = Rs. 1,90,000 payable by Y Ltd."
+  more:
+    - |
+      **In simple words:** work out what X is really worth (assets minus debts). Y pays a little in cash and the rest in its own shares. Since X already owns some Y shares, those can simply be handed to X's shareholders, and Y prints fewer new ones.
+    - |
+      **Hook:** net asset method: "**agreed value of assets − liabilities taken over = purchase consideration**". When the transferor holds shares in the transferee: "**value them at the issue price and deduct from the shares to be issued**". Y cannot hold its own shares.
+2023-126-q26:
+  a: |
+    The rupee figures are partly misread in the scan; item (i) is taken as stock of Rs. 17,00,000 (the usual textbook figure). Entries are for alteration of share capital under **Section 61 of the Companies Act, 2013**.
+
+    | | Particulars | Dr (Rs.) | Cr (Rs.) |
+    |---|---|---|---|
+    | (i) | Equity Share Capital A/c Dr | 20,00,000 | |
+    | | To Equity Stock A/c | | 17,00,000 |
+    | | To 12 % Fully Convertible Debentures A/c | | 3,00,000 |
+    | | *(2,00,000 equity shares of Rs. 10 converted into stock and debentures)* | | |
+    | (ii) | Equity Share Capital (Rs. 2.50) A/c Dr | 1,00,00,000 | |
+    | | To Equity Share Capital (Rs. 10) A/c | | 1,00,00,000 |
+    | | *(40 lakh shares of Rs. 2.50 consolidated into 10 lakh shares of Rs. 10)* | | |
+    | (iii) | 11 % Preference Share Capital (Rs. 50) A/c Dr | 5,00,00,000 | |
+    | | To 11 % Preference Share Capital (Rs. 10) A/c | | 5,00,00,000 |
+    | | *(10 lakh shares of Rs. 50 sub-divided into 50 lakh shares of Rs. 10)* | | |
+    | (iv) | 12 % Preference Share Capital A/c Dr | 5,00,000 | |
+    | | To 14 % Preference Share Capital A/c | | 3,00,000 |
+    | | To 12 % Non-cumulative Preference Share Capital A/c | | 2,00,000 |
+    | | *(Conversion of 12 % preference shares)* | | |
+
+    If the stock in (i) is Rs. 7,00,000 as printed, the debentures would be Rs. 13,00,000.
+  steps:
+    - "**Step 1. Find the total being altered.** (i) 2,00,000 × 10 = 20,00,000. (ii) 40,00,000 × 2.50 = 1,00,00,000. (iii) 10,00,000 × 50 = 5,00,00,000. (iv) 5,00,000."
+    - "**Step 2. Debit the old form.** In every case the old share capital account is debited with its full amount, because that form of capital ceases to exist."
+    - "**Step 3. Credit the new form.** Credit the new account or accounts. Where the old capital splits into two, credit each with its part: 17,00,000 + 3,00,000 and 3,00,000 + 2,00,000."
+    - "**Step 4. Check.** Total capital is the same before and after each entry; only the label or the face value per share changes."
+  more:
+    - |
+      **In simple words:** none of these entries brings in or pays out money. The company is only re-packing its capital: joining small shares into big ones, cutting big shares into small ones, or changing the kind of security. Debit the old packet, credit the new packet.
+    - |
+      **Hook:** "**Consolidation = fewer shares, bigger face value; sub-division = more shares, smaller face value; total unchanged**". Section 61; needs authority in the articles and an ordinary resolution. Only fully paid shares can be converted into stock.
+2023-126-q27:
+  a: |
+    **Reading of the data:** secured creditors Rs. 40,000 (securities realised Rs. 50,000); preferential creditors Rs. 1,200; unsecured creditors Rs. 61,000; liquidation expenses Rs. 500; remuneration 3 % on amounts realised (including the securities) and 1½ % on the amount distributed to unsecured creditors; other assets realised Rs. 52,000.
+
+    **Liquidator's Statement of Account**
+
+    | Receipts | Rs. | Payments | Rs. |
+    |---|---|---|---|
+    | Assets realised | 52,000 | Liquidation expenses | 500.00 |
+    | Surplus from securities (50,000 − 40,000) | 10,000 | Liquidator's remuneration: 3 % on 1,02,000 | 3,060.00 |
+    | | | 1½ % on 56,394.09 | 845.91 |
+    | | | Preferential creditors | 1,200.00 |
+    | | | Unsecured creditors (about 92.45 paise in the rupee) | 56,394.09 |
+    | **Total** | **62,000** | **Total** | **62,000.00** |
+
+    **Workings**
+    - Amount realised for commission = 52,000 + 50,000 = 1,02,000; 3 % = 3,060.
+    - Balance for unsecured creditors and the commission on them = 62,000 − 500 − 3,060 − 1,200 = 57,240.
+    - Commission = 57,240 × 1.5/101.5 = **845.91**; unsecured creditors get 57,240 − 845.91 = **Rs. 56,394.09** against Rs. 61,000.
+  steps:
+    - "**Step 1. Cash available.** Assets realised 52,000 plus surplus from secured creditors (50,000 − 40,000) 10,000 = 62,000."
+    - "**Step 2. Commission on realisation.** The 3 % applies to all realisations including the securities: 3 % of 1,02,000 = 3,060."
+    - "**Step 3. Pay in order.** Liquidation expenses 500, remuneration 3,060, preferential creditors 1,200. Balance = 62,000 − 4,760 = 57,240."
+    - "**Step 4. Split the balance.** The 57,240 must cover both the payment to unsecured creditors and the 1.5 % commission on that payment, so commission = 57,240 × 1.5 ÷ 101.5 = 845.91."
+    - "**Step 5. Pay unsecured creditors.** 57,240 − 845.91 = 56,394.09, which is less than their claim of 61,000, so they get about 92.45 paise per rupee."
+  more:
+    - |
+      **In simple words:** the liquidator collects the cash, pays the costs and himself first, then the preferential creditors, and gives what is left to ordinary creditors. Because his second commission depends on what he pays them, the last sum has to be shared between him and them in the ratio 1.5 : 100.
+    - |
+      **Hook:** when money is short, "**commission = balance × rate ÷ (100 + rate)**". Order: "**secured (from own security) → legal and liquidation expenses → liquidator's remuneration → preferential → floating charge → unsecured → preference → equity**".
+2023-126-q28:
+  a: |
+    **Remuneration on assets realised** = 2 % of 25,00,000 = **Rs. 50,000**
+
+    **Amount left for unsecured creditors**
+
+    | | Rs. |
+    |---|---|
+    | Assets realised | 25,00,000 |
+    | Less: secured creditors | (10,00,000) |
+    | Less: liquidation expenses | (25,000) |
+    | Less: remuneration on assets realised | (50,000) |
+    | Less: preferential creditors | (75,000) |
+    | Balance for unsecured creditors, including commission on it | 13,50,000 |
+
+    **Remuneration on amount distributed to unsecured creditors** = 13,50,000 × 3/103 = **Rs. 39,320** (39,320.39)
+
+    Unsecured creditors receive 13,50,000 − 39,320 = Rs. 13,10,680.
+
+    **Total remuneration = 50,000 + 39,320 = Rs. 89,320**
+
+    (This assumes the balance is not enough to pay the unsecured creditors in full, as their claim is not given. If they were paid in full, the second part would be 3 % of their claim.)
+  steps:
+    - "**Step 1. First commission.** 2 % of assets realised 25,00,000 = 50,000."
+    - "**Step 2. Find the balance.** 25,00,000 − secured 10,00,000 − expenses 25,000 − commission 50,000 − preferential 75,000 = 13,50,000."
+    - "**Step 3. Second commission.** The 13,50,000 contains both the payment and 3 % on that payment, so commission = 13,50,000 × 3 ÷ 103 = 39,320."
+    - "**Step 4. Total.** 50,000 + 39,320 = Rs. 89,320. Unsecured creditors get 13,10,680."
+  more:
+    - |
+      **In simple words:** the liquidator earns twice: once on what he collects, once on what he hands to ordinary creditors. The second fee is paid out of the same pot as the creditors, so use 3/103, not 3/100.
+    - |
+      **Hook:** "**on amount realised: straight percentage; on amount distributed: rate ÷ (100 + rate) of the balance**". Check: 3 % of 13,10,680 = 39,320.
+2023-126-q29:
+  a: |
+    **Given:** fixed cost Rs. 2,00,000; sales mix X : Y = 2 : 1; contribution X Rs. 10, Y Rs. 20 per unit.
+
+    - Contribution of one composite batch (2 units of X + 1 unit of Y) = (2 × 10) + (1 × 20) = **Rs. 40**
+    - Break-even batches = Fixed cost ÷ Contribution per batch = 2,00,000 ÷ 40 = **5,000 batches**
+    - **X = 5,000 × 2 = 10,000 units; Y = 5,000 × 1 = 5,000 units**
+
+    **Check:** (10,000 × 10) + (5,000 × 20) = 1,00,000 + 1,00,000 = Rs. 2,00,000 = fixed cost.
+
+    (Alternative: weighted average contribution per unit = 40 ÷ 3 = Rs. 13.33; BEP = 2,00,000 ÷ 13.33 = 15,000 units, split 2 : 1.)
+  steps:
+    - "**Step 1. Make a composite unit.** Since the products sell in the ratio 2 : 1, treat 2 units of X and 1 unit of Y as one batch."
+    - "**Step 2. Contribution per batch.** (2 × 10) + (1 × 20) = Rs. 40."
+    - "**Step 3. Break-even batches.** Fixed cost 2,00,000 ÷ 40 = 5,000 batches."
+    - "**Step 4. Convert to units.** X = 5,000 × 2 = 10,000 units; Y = 5,000 × 1 = 5,000 units."
+    - "**Step 5. Check.** 10,000 × 10 + 5,000 × 20 = 2,00,000, exactly the fixed cost, so profit is nil."
+  more:
+    - |
+      **In simple words:** bundle the two products into a packet in the ratio they sell. Find how many packets are needed for their contribution to pay the fixed costs, then open the packets to count each product.
+    - |
+      **Hook:** multi-product BEP: "**Fixed cost ÷ contribution of the sales-mix batch**". The answer is true only while the mix stays 2 : 1.
+2023-126-q30:
+  a: |
+    **(i) Cost Sheet**
+
+    | | Rs. |
+    |---|---|
+    | Materials | 2,00,000 |
+    | Wages | 1,50,000 |
+    | **Prime cost** | 3,50,000 |
+    | Works overhead (60 % of wages) | 90,000 |
+    | **Works cost** | 4,40,000 |
+    | Office overhead (20 % of works cost) | 88,000 |
+    | **Cost of production** | 5,28,000 |
+    | Less: closing stock (10 %) | (52,800) |
+    | **Cost of goods sold** | 4,75,200 |
+    | Profit | 44,800 |
+    | **Sales** | 5,20,000 |
+
+    **(ii) Profit and Loss Account (financial books)**
+
+    | Dr | Rs. | Cr | Rs. |
+    |---|---|---|---|
+    | Materials | 2,00,000 | Sales | 5,20,000 |
+    | Wages | 1,50,000 | Closing stock | 52,800 |
+    | Factory expenses | 1,00,000 | | |
+    | Office expenses | 85,000 | | |
+    | Net profit | 37,800 | | |
+    | **Total** | **5,72,800** | **Total** | **5,72,800** |
+
+    **(iii) Reconciliation Statement**
+
+    | | Rs. |
+    |---|---|
+    | Profit as per cost accounts | 44,800 |
+    | Add: office overhead over-absorbed (88,000 − 85,000) | 3,000 |
+    | Less: works overhead under-absorbed (1,00,000 − 90,000) | (10,000) |
+    | **Profit as per financial accounts** | **37,800** |
+
+    Closing stock is valued at the cost-sheet figure in both sets of books.
+  steps:
+    - "**Step 1. Prime cost.** Materials 2,00,000 + wages 1,50,000 = 3,50,000."
+    - "**Step 2. Absorb overheads at the given rates.** Works overhead 60 % of 1,50,000 = 90,000, giving works cost 4,40,000. Office overhead 20 % of 4,40,000 = 88,000, giving cost of production 5,28,000."
+    - "**Step 3. Closing stock and costing profit.** Stock 10 % of 5,28,000 = 52,800. Cost of goods sold 4,75,200. Profit = 5,20,000 − 4,75,200 = 44,800."
+    - "**Step 4. Financial profit.** Actual spending is 2,00,000 + 1,50,000 + 1,00,000 + 85,000 = 5,35,000. Profit = 5,20,000 + 52,800 − 5,35,000 = 37,800."
+    - "**Step 5. Find the differences.** Works overhead actual 1,00,000 against 90,000 absorbed: under-absorbed 10,000. Office overhead actual 85,000 against 88,000 absorbed: over-absorbed 3,000."
+    - "**Step 6. Reconcile.** 44,800 + 3,000 − 10,000 = 37,800."
+  more:
+    - |
+      **In simple words:** the cost books charge overheads by estimate (percentages), the financial books by what was actually paid. The two profits differ only by those estimate errors. Too little charged in costing made costing profit too high, so subtract it; too much charged, add it back.
+    - |
+      **Hook:** starting from costing profit: "**under-absorbed = subtract, over-absorbed = add**". Under-absorption means actual is more than charged.
+2023-126-q31:
+  a: |
+    Three eight-mark questions (31, 32 and 33) are printed together here and several figures are lost in the scan. Each is answered with the readable data; any assumption is stated.
+
+    **Q31. Green Electricity Co. Ltd.: accounts under the Double Account System**
+
+    Most balances are unreadable, so the layout and the place of each readable item are given.
+
+    - **(a) Receipts and Expenditure on Capital Account:** *Receipts side:* equity shares, debentures. *Expenditure side:* land, buildings, plant, mains, meters (shown in three columns: up to last year, during the year, total). The balance is carried to the General Balance Sheet.
+    - **(b) Revenue Account:** *Dr:* cost of generation, **cost of distribution of electricity**, **rent, rates and taxes**, **management expenses**, **depreciation**. *Cr:* **sale of current Rs. 40,000**, **meter rent Rs. 2,000**. Balance goes to the Net Revenue Account.
+    - **(c) Net Revenue Account:** *Dr:* **interest on debentures**, **interim dividend**, contingency reserve, balance carried down. *Cr:* **balance on 1-4-2020 Rs. 7,000**, balance from Revenue Account.
+    - **(d) General Balance Sheet:** *Liabilities:* capital account receipts (balance), **sundry creditors on open accounts Rs. 1,000**, **Depreciation Fund Rs. 75,000**, Net Revenue Account balance. *Assets:* capital account expenditure (balance), stores, debtors, cash.
+
+    Fixed assets stay at cost; depreciation is credited to the Depreciation Fund.
+
+    **Q32. Forfeiture and re-issue of shares**
+
+    Assumed: 10,000 shares of Rs. 10 at a premium of Re. 1, payable Rs. 3 on application (including premium), Rs. 4 on allotment, Rs. 4 on call; 11,000 applications allotted pro rata (11 : 10).
+
+    - **Ajin (100 shares):** applied for 110, paid Rs. 330. Application due 300, so Rs. 30 is carried to allotment. Allotment unpaid = 400 − 30 = 370. Call unpaid = 400. Received from him Rs. 330, of which premium Rs. 100 and capital Rs. 230.
+    - **Balu (200 shares):** call unpaid Rs. 800. Capital received = 200 × 6 = Rs. 1,200.
+
+    | Particulars | Dr (Rs.) | Cr (Rs.) |
+    |---|---|---|
+    | Share Capital A/c Dr (300 × 10) | 3,000 | |
+    | To Share Allotment A/c | | 370 |
+    | To Share First and Final Call A/c (400 + 800) | | 1,200 |
+    | To Share Forfeiture A/c (230 + 1,200) | | 1,430 |
+    | *(300 shares forfeited)* | | |
+    | Bank A/c Dr (150 × 9) | 1,350 | |
+    | Share Forfeiture A/c Dr | 150 | |
+    | To Share Capital A/c | | 1,500 |
+    | *(150 shares re-issued at Rs. 9 as fully paid)* | | |
+    | Share Forfeiture A/c Dr | 380 | |
+    | To Capital Reserve A/c | | 380 |
+    | *(Profit on re-issue: Ajin 230 + Balu 50 shares × 6 = 530, less 150)* | | |
+
+    Balance left in Share Forfeiture Account = 150 shares of Balu × Rs. 6 = **Rs. 900**.
+
+    **Q33. SISCO Ltd. absorbed by Dreamers Ltd.**
+
+    Creditors are Rs. 3,00,000 (balancing figure) and the missing asset of Rs. 1,00,000 is taken as bank balance, taken over by Dreamers Ltd. Purchase consideration = 14,000 shares × Rs. 140 = Rs. 19,60,000.
+
+    **Realisation Account**
+
+    | Dr | Rs. | Cr | Rs. |
+    |---|---|---|---|
+    | Land and buildings | 10,00,000 | Debentures | 2,00,000 |
+    | Plant and machinery | 5,00,000 | Creditors | 3,00,000 |
+    | Investments | 2,00,000 | Dreamers Ltd. (purchase consideration) | 19,60,000 |
+    | Stock | 3,00,000 | Bank (debtors realised) | 1,00,000 |
+    | Debtors | 4,00,000 | | |
+    | Bank | 1,00,000 | | |
+    | Equity shareholders (profit) | 60,000 | | |
+    | **Total** | **25,60,000** | **Total** | **25,60,000** |
+
+    **Equity Shareholders Account**
+
+    | Dr | Rs. | Cr | Rs. |
+    |---|---|---|---|
+    | Equity shares in Dreamers Ltd. | 19,60,000 | Equity share capital | 15,00,000 |
+    | Bank | 1,00,000 | Profit and Loss A/c | 2,00,000 |
+    | | | General reserve | 3,00,000 |
+    | | | Realisation A/c (profit) | 60,000 |
+    | **Total** | **20,60,000** | **Total** | **20,60,000** |
+  steps:
+    - "**Step 1. Q31: sort every balance into four statements.** Capital raised and fixed assets go to the Capital Account; working income and expenses to the Revenue Account; interest, dividend and opening balance to the Net Revenue Account; everything else to the General Balance Sheet."
+    - "**Step 2. Q32: find what Ajin really paid.** He applied for 110 shares and paid 330. Only 300 was due on application, so 30 reduces his allotment dues to 370. Of his 330, the premium of 100 is not forfeitable capital, so 230 goes to forfeiture."
+    - "**Step 3. Q32: forfeit.** Debit Share Capital 3,000; credit unpaid allotment 370, unpaid call 1,200, and Share Forfeiture 1,430. Securities premium is not touched because it was received."
+    - "**Step 4. Q32: re-issue.** 150 shares at Rs. 9 bring 1,350; the shortfall of 150 is debited to Share Forfeiture. Forfeited amount on these 150 shares is 530, so 380 goes to Capital Reserve and 900 stays for the 150 shares not yet re-issued."
+    - "**Step 5. Q33: Realisation Account.** Debit all assets at book value (25,00,000). Credit liabilities taken over (5,00,000), purchase consideration 19,60,000 and cash from debtors 1,00,000. The credit side is larger by 60,000, a profit."
+    - "**Step 6. Q33: shareholders.** Credit capital, reserves and the profit (20,60,000). Settle by giving Dreamers shares 19,60,000 and cash 1,00,000."
+  more:
+    - |
+      **In simple words:** three different skills are tested. An electricity company's accounts are split into a capital part and a revenue part. A shareholder who does not pay loses his shares and what he paid; the company can sell them again cheaper. And when a company is taken over, a Realisation Account shows whether the owners gained or lost on the sale.
+    - |
+      **Hook:** double account: "**Capital A/c, Revenue A/c, Net Revenue A/c, General Balance Sheet**". Forfeiture: "**debit capital called, credit what is unpaid, balance to forfeiture; premium received is never reversed**". Absorption: "**assets Dr, liabilities and consideration Cr, difference to shareholders**".
+2023-126-q34:
+  a: |
+    The table is damaged: the dates and number of shares can be read (P 1,000; Q 1,250 on 15-08-2013; R 500 on 01-10-2013; S 2,000 on 01-12-2013; T 250 on 01-04-2014) but the creditors outstanding on each date are missing. Shares are of Rs. 10 with Rs. 5 paid, so Rs. 5 per share can still be called. The method is shown with assumed creditor figures.
+
+    **Rules for B-list contributories (past members)**
+    1. Liable only if they ceased to be members **within one year** before winding up began (2 July 2014). P transferred before 2 July 2013 (assumed), so **P is not liable**.
+    2. Liable only for **debts existing when they ceased to be members** and still unpaid.
+    3. Liable only up to the **amount unpaid on the shares** (Rs. 5 per share): Q 6,250; R 2,500; S 10,000; T 1,250.
+    4. Each layer of debt is shared in the **ratio of shares held** by those liable for it.
+
+    **Assumed unpaid creditors on the dates of transfer:** Q's date Rs. 5,000; R's date Rs. 7,500; S's date Rs. 9,000; T's date Rs. 9,250.
+
+    | Debt layer | Ratio | Q | R | S | T |
+    |---|---|---|---|---|---|
+    | First 5,000 | 5 : 2 : 8 : 1 | 1,562.50 | 625.00 | 2,500.00 | 312.50 |
+    | Next 2,500 (7,500 − 5,000) | 2 : 8 : 1 | – | 454.55 | 1,818.18 | 227.27 |
+    | Next 1,500 (9,000 − 7,500) | 8 : 1 | – | – | 1,333.33 | 166.67 |
+    | Next 250 (9,250 − 9,000) | T only | – | – | – | 250.00 |
+    | **Amount payable** | | **1,562.50** | **1,079.55** | **5,651.51** | **956.44** |
+    | Maximum (Rs. 5 per share) | | 6,250 | 2,500 | 10,000 | 1,250 |
+
+    Each amount is within the maximum, so these are the sums to be contributed (total Rs. 9,250).
+  steps:
+    - "**Step 1. Drop anyone outside one year.** Winding up began on 2 July 2014, so only transfers after 2 July 2013 count. P is out; Q, R, S and T remain."
+    - "**Step 2. Fix each person's ceiling.** Rs. 5 unpaid per share: Q 6,250, R 2,500, S 10,000, T 1,250."
+    - "**Step 3. Slice the debts by date.** Debts up to Q's date are shared by all four; the increase up to R's date by R, S and T; the next increase by S and T; the last by T alone."
+    - "**Step 4. Share each slice in the ratio of shares.** 1,250 : 500 : 2,000 : 250 = 5 : 2 : 8 : 1. For example Q pays 5,000 × 5/16 = 1,562.50."
+    - "**Step 5. Total each column and compare with the ceiling.** If someone's total is above his ceiling, he pays only the ceiling and the creditors bear the shortfall."
+  more:
+    - |
+      **In simple words:** people who sold partly paid shares in the last year before the company closed can still be asked to pay, but only for debts that existed while they were members, and never more than what was unpaid on their shares. Someone who left earlier is liable for fewer debts.
+    - |
+      **Hook:** B list: "**within 1 year, old debts only, up to unpaid amount, ratio of shares, layer by layer**". The earliest leaver shares only the first layer; the last leaver shares every layer.
+2023-126-q35:
+  a: |
+    **Data as read:** cost pools and driver volumes: purchasing Rs. 75,000 for 1,500 purchase orders; setting Rs. 1,12,000 for 2,800 batches (the scan shows 2,200; 2,800 is used as inspection has the same driver); materials handling Rs. 96,000 for 8,000 movements; inspection Rs. 70,000 for 2,800 batches; machining Rs. 1,50,000 for 50,000 machine hours.
+
+    **New Magic:** 25 purchase orders; output 15,000 units; batch size 100, so **150 batches**; 6 movements per batch, so **900 movements**; 0.1 machine hour per unit, so **1,500 machine hours**.
+
+    **(i) Overhead under Activity Based Costing**
+
+    | Activity | Rate per driver (Rs.) | Driver units used | Cost (Rs.) |
+    |---|---|---|---|
+    | Purchasing | 75,000 ÷ 1,500 = 50 | 25 orders | 1,250 |
+    | Setting | 1,12,000 ÷ 2,800 = 40 | 150 batches | 6,000 |
+    | Materials handling | 96,000 ÷ 8,000 = 12 | 900 movements | 10,800 |
+    | Inspection | 70,000 ÷ 2,800 = 25 | 150 batches | 3,750 |
+    | Machining | 1,50,000 ÷ 50,000 = 3 | 1,500 hours | 4,500 |
+    | **Total** | | | **26,300** |
+
+    Overhead per unit = 26,300 ÷ 15,000 = **Rs. 1.75**
+
+    **(ii) Overhead under absorption costing** (single machine-hour rate)
+
+    Total overhead = 75,000 + 1,12,000 + 96,000 + 70,000 + 1,50,000 = Rs. 5,03,000. Rate = 5,03,000 ÷ 50,000 = Rs. 10.06 per machine hour. Overhead = 1,500 × 10.06 = **Rs. 15,090** (about Re. 1.01 per unit).
+
+    **(iii) How to reduce the ABC cost of New Magic**
+    - **Increase the batch size** (say 200 units): batches fall to 75, halving setting, inspection and handling costs.
+    - **Reduce material movements per batch** by a better plant layout.
+    - **Reduce the number of purchase orders** by buying in larger lots or using long-term supply contracts.
+    - Reduce machine time per unit through better methods.
+
+    ABC shows the product costs more than absorption costing suggests, because it is made in small batches with many movements.
+  steps:
+    - "**Step 1. Driver rates.** Divide each cost pool by its yearly driver volume: 50 per order, 40 per batch set, 12 per movement, 25 per batch inspected, 3 per machine hour."
+    - "**Step 2. Driver use by the product.** Batches = 15,000 ÷ 100 = 150. Movements = 150 × 6 = 900. Machine hours = 15,000 × 0.1 = 1,500. Purchase orders = 25."
+    - "**Step 3. Multiply and add.** 1,250 + 6,000 + 10,800 + 3,750 + 4,500 = 26,300."
+    - "**Step 4. Absorption costing.** One blanket rate: 5,03,000 ÷ 50,000 hours = 10.06 per hour; 1,500 hours gives 15,090."
+    - "**Step 5. Compare and advise.** ABC cost is higher because of batch-related activities, so bigger batches, fewer movements and fewer orders will cut it."
+  more:
+    - |
+      **In simple words:** the old method spreads all overheads by machine hours, as if only machine time caused cost. ABC asks what really causes each cost: orders, batches, movements. A product made in many small batches then shows its true, higher cost, and you can see what to change.
+    - |
+      **Hook:** ABC in three moves: "**pool the cost → rate per driver → rate × driver units used**". To cut ABC cost, **cut the driver**: fewer batches, movements and orders.

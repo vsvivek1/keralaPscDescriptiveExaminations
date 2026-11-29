@@ -224,3 +224,72 @@ html[data-look="clean"] .pts li{background:#f6f8fc}
 .ans code{background:var(--soft);padding:1px 5px;border-radius:6px;font-size:.92em}
 .ans pre{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:10px 12px;overflow-x:auto;max-width:100%;font-size:.88em;line-height:1.45}
 .ans pre code{background:none;padding:0;border-radius:0;font-size:1em;white-space:pre}
+
+/* ---------- toy look: cream paper, chunky cards, hard brown shadow ---------- */
+html[data-look="toy"]{
+  --fd:"Baloo 2","Baloo Chettan 2",system-ui,sans-serif;--fb:"Inter","Baloo Chettan 2",system-ui,sans-serif;
+  --bg:#fdf6e3;--bg2:#f6ecd2;--card:#ffffff;--ink:#1f1a14;--muted:#5f574b;--line:#1f1a14;--soft:#fbf1d6;--edge:#dccfb0;
+  --p:#5b3df5;--p2:#f0554a;--y:#ffc93c;--g:#3fb96b;--b:#2f7de1;--o:#ff9f43;--bad:#e5484d;--onacc:#1f1a14;
+  --c0:#5b3df5;--c1:#f0554a;--c2:#3fb96b;--c3:#e09a12;--c4:#b5651d;--c5:#2f7de1;
+  --bw:3px;--drop:#a8672f;--sh1:3px 3px 0 var(--drop);--sh2:6px 6px 0 var(--drop);--shadow:#a8672f;
+  --hero:linear-gradient(#fff,#fff);--heroink:#1f1a14;--herots:3px 3px 0 #ffc93c;
+  --bgimg:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='520' fill='none' stroke='%23eadfc4' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M60 70l8 17 19 3-14 13 4 19-17-9-17 9 4-19-14-13 19-3z'/%3E%3Ccircle cx='330' cy='60' r='22'/%3E%3Cpath d='M180 190c20-30 40 30 60 0s40 30 60 0'/%3E%3Cpath d='M440 200l30 30m0-30l-30 30'/%3E%3Cpath d='M80 330l26 26m0-26l-26 26'/%3E%3Ccircle cx='250' cy='360' r='14'/%3E%3Cpath d='M400 380l7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2z'/%3E%3Cpath d='M30 470c18-26 36 26 54 0s36 26 54 0'/%3E%3Cpath d='M330 480q30-40 60 0'/%3E%3Cpath d='M480 90q20 20 0 40'/%3E%3C/svg%3E");--pastel-a:1;color-scheme:light;
+}
+html[data-look="toy"] body{background-size:520px 520px;background-attachment:scroll}
+html[data-look="toy"] h1,html[data-look="toy"] h2{letter-spacing:-.01em}
+html[data-look="toy"] h2{font-size:27px;text-shadow:2px 2px 0 #ffd76a}
+html[data-look="toy"] .top{background:rgba(253,246,227,.94)}
+html[data-look="toy"] .pill,html[data-look="toy"] .chip,html[data-look="toy"] .stat,html[data-look="toy"] .y,html[data-look="toy"] .card .tag,html[data-look="toy"] .xbtn{border-width:2px;border-color:var(--ink);box-shadow:2px 2px 0 var(--drop)}
+html[data-look="toy"] .y,html[data-look="toy"] .card .tag{box-shadow:none}
+html[data-look="toy"] .chip.on{background:var(--y);color:var(--ink);transform:translate(1px,1px);box-shadow:1px 1px 0 var(--drop)}
+html[data-look="toy"] .hero{border-radius:30px;padding:26px 24px 22px}
+html[data-look="toy"] .hero h1{font-size:44px;line-height:1.05}
+html[data-look="toy"] .hero h1 span{color:var(--p)}
+html[data-look="toy"] .hero::after{content:"⭐";position:absolute;right:22px;top:14px;font-size:64px;transform:rotate(14deg);filter:drop-shadow(3px 3px 0 var(--drop));animation:bob 4s ease-in-out infinite}
+html[data-look="toy"] .hero p{font-weight:500;color:var(--muted);max-width:560px}
+html[data-look="toy"] .stat{background:var(--soft)}
+html[data-look="toy"] .meter{height:22px;border-width:3px;box-shadow:var(--sh1)}
+html[data-look="toy"] .meter i{background:repeating-linear-gradient(45deg,#3fb96b 0 12px,#6fd595 12px 24px)}
+html[data-look="toy"] input.search{border-radius:22px;font-weight:600}
+html[data-look="toy"] input.search:focus{border-color:var(--ink);box-shadow:6px 6px 0 var(--p)}
+html[data-look="toy"] .grid{grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px 22px}
+html[data-look="toy"] .card{display:flex;gap:14px;align-items:flex-start;border-radius:26px;padding:18px 16px 16px;overflow:visible}
+html[data-look="toy"] .card:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--drop)}
+html[data-look="toy"] .card:active{transform:translate(4px,4px);box-shadow:2px 2px 0 var(--drop)}
+html[data-look="toy"] .card .cb{flex:1;min-width:0}
+html[data-look="toy"] .card .ic,html[data-look="toy"] .chead .ic{flex:none;width:68px;height:68px;margin:0;font-size:34px;border-radius:20px;border:3px solid #fff;
+  background:linear-gradient(150deg,color-mix(in srgb,var(--hue) 55%,#fff),color-mix(in srgb,var(--hue) 78%,#1f1a14));
+  box-shadow:0 0 0 2px color-mix(in srgb,var(--hue) 45%,#cfc4a8),4px 5px 0 color-mix(in srgb,var(--hue) 45%,#1f1a14);transform:rotate(-3deg)}
+html[data-look="toy"] .chead .ic{width:78px;height:78px;font-size:40px}
+html[data-look="toy"] .card:hover .ic{transform:rotate(3deg) scale(1.05);transition:transform .15s}
+html[data-look="toy"] .card .t{font:800 19px/1.15 var(--fd)}
+.ctag{display:none}
+html[data-look="toy"] .ctag{display:inline-block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:top;margin:6px 0 2px;padding:1px 10px;border-radius:99px;font:600 12.5px/1.6 var(--fb);color:var(--ink);background:color-mix(in srgb,var(--hue) 30%,#fff)}
+html[data-look="toy"] .card .s{font-weight:500;font-size:14px}
+html[data-look="toy"] .card .prog,html[data-look="toy"] .bar{border:2px solid var(--ink);background:var(--soft)}
+html[data-look="toy"] .card .tag{top:-10px;right:14px}
+html[data-look="toy"] .box,html[data-look="toy"] .md,html[data-look="toy"] .fc,html[data-look="toy"] .topic{border-radius:26px}
+html[data-look="toy"] .tabs button{border-radius:18px}
+html[data-look="toy"] .tabs button.on{background:var(--y);color:var(--ink);transform:translate(2px,2px);box-shadow:1px 1px 0 var(--drop)}
+html[data-look="toy"] .btn{border-radius:18px}
+html[data-look="toy"] .btn:hover{transform:translate(-1px,-1px)}
+html[data-look="toy"] .btn:active{transform:translate(4px,4px);box-shadow:2px 2px 0 var(--drop)}
+html[data-look="toy"] .topic .num{border-radius:16px;box-shadow:2px 2px 0 var(--drop)}
+html[data-look="toy"] .topic .in{border-top:3px dashed var(--edge)}
+html[data-look="toy"] .pts li{background:var(--soft)}
+html[data-look="toy"] .mn{border-radius:18px}
+html[data-look="toy"] .qlist li,html[data-look="toy"] .ans,html[data-look="toy"] .step,html[data-look="toy"] .ans pre{border:2px solid var(--edge);box-shadow:none}
+html[data-look="toy"] .ans{background:#fffdf5}
+html[data-look="toy"] td,html[data-look="toy"] th,html[data-look="toy"] .ans th,html[data-look="toy"] .ans td{border:1.5px solid var(--edge)}
+html[data-look="toy"] .ans th{background:var(--soft)}
+html[data-look="toy"] .xm .lv{border-left-width:5px;border-radius:0 14px 14px 0}
+html[data-look="toy"] .opt,html[data-look="toy"] .day{box-shadow:var(--sh1)}
+html[data-look="toy"] .day.now{border-color:var(--ink);box-shadow:5px 5px 0 var(--p2)}
+html[data-look="toy"] textarea{background:#fffdf5}
+html[data-look="toy"] .looks button,html[data-look="toy"] .mm .b{border-width:2px}
+html[data-look="toy"] #tip{background:#1f1a14;border-radius:14px;box-shadow:4px 4px 0 var(--drop)}
+html[data-look="toy"] .foot{text-align:center}
+@media (max-width:600px){html[data-look="toy"] .hero h1{font-size:31px}html[data-look="toy"] .hero::after{font-size:40px;opacity:.9;right:10px;top:6px}html[data-look="toy"] .grid{grid-template-columns:1fr;gap:16px}html[data-look="toy"] .card .ic{width:58px;height:58px;font-size:29px}html[data-look="toy"]{--sh2:5px 5px 0 var(--drop)}}
+html[data-look="toy"] .map path{stroke:var(--edge)}
+html[data-look="toy"] .map path.go{stroke:var(--g)}
+html[data-look="toy"] .node{border-color:#fff;box-shadow:0 0 0 2px var(--ink),0 7px 0 var(--drop)}

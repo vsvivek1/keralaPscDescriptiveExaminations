@@ -104,9 +104,10 @@ function card(c) {
   const short = c.name.replace(/^(Assistant Professor|DIET Lecturer|Music College Lecturer|Fine Arts College Lecturer|Music\/Fine Arts Lecturer)\s*-\s*/, "");
   return `<a class="card" href="#/c/${c.slug}" style="--hue:${PASTEL[hueOf(c.slug)]}">
     ${pct === 100 ? `<span class="tag">🏆 done</span>` : pct ? `<span class="tag">${pct}%</span>` : ""}
-    <div class="ic">${icon(c.name)}</div><div class="t">${esc(short)}</div>
+    <div class="ic">${icon(c.name)}</div><div class="cb"><div class="t">${esc(short)}</div>
+    <span class="ctag">${esc(SHORT(c.group || "Kerala PSC"))}</span>
     <div class="s">${c.topics} topics · ${c.questions} questions</div>
-    <div class="prog"><i style="width:${pct}%;background:var(--g)"></i></div></a>`;
+    <div class="prog"><i style="width:${pct}%;background:var(--g)"></i></div></div></a>`;
 }
 
 async function method() {
