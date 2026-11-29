@@ -327,3 +327,240 @@
   more:
     - "**Why the answer is not zero:** Cauchy's theorem gives zero only for analytic functions. f(z) = x = Re z is not analytic (it fails the Cauchy-Riemann equations), so its closed-loop integral need not vanish."
     - "**General fact:** for any simple closed curve, ∮ x dz = i × (enclosed area) and ∮ z̄ dz = 2i × (enclosed area)."
+
+2025-045-q10:
+  a: |
+    **Reading used (from the scan):** A = [[1, 1, 2], [9, 2, 0], [5, 0, 3]].
+
+    **Cayley–Hamilton theorem:** every square matrix satisfies its own characteristic equation.
+
+    **Characteristic equation:** λ³ − (trace)λ² + (sum of principal 2×2 minors)λ − det A = 0
+    - trace = 1 + 2 + 3 = **6**
+    - minors: (1·2 − 1·9) + (1·3 − 2·5) + (2·3 − 0·0) = −7 − 7 + 6 = **−8**
+    - det A = 1(6) − 1(27) + 2(−10) = **−41**
+
+    So **λ³ − 6λ² − 8λ + 41 = 0**, hence **A³ − 6A² − 8A + 41I = 0**.
+
+    Multiply by A⁻¹: A² − 6A − 8I + 41A⁻¹ = 0, so **A⁻¹ = −(1/41)(A² − 6A − 8I)**.
+
+    A² = [[20, 3, 8], [27, 13, 18], [20, 5, 19]]
+
+    A² − 6A − 8I = [[6, −3, −4], [−27, −7, 18], [−10, 5, −7]]
+
+    **A⁻¹ = (1/41) [[−6, 3, 4], [27, 7, −18], [10, −5, 7]]**
+
+    **Check:** first row of A times first column of A⁻¹ = (−6 + 27 + 20)/41 = 1. ✓
+  steps:
+    - "**Step 1. Write the theorem.** A satisfies its own characteristic equation |A − λI| = 0."
+    - "**Step 2. Find the three numbers.** Trace = 1 + 2 + 3 = 6. Sum of principal 2×2 minors = (2 − 9) + (3 − 10) + (6 − 0) = −8. Determinant = 1(2·3 − 0) − 1(9·3 − 0) + 2(0 − 2·5) = 6 − 27 − 20 = −41."
+    - "**Step 3. Characteristic equation.** λ³ − 6λ² − 8λ + 41 = 0. Replace λ by A: A³ − 6A² − 8A + 41I = 0."
+    - "**Step 4. Bring out A⁻¹.** Multiply every term by A⁻¹: A² − 6A − 8I + 41A⁻¹ = 0, so A⁻¹ = −(1/41)(A² − 6A − 8I). The inverse exists because det A = −41 is not zero."
+    - "**Step 5. Compute A².** Row 1: [1+9+10, 1+2+0, 2+0+6] = [20, 3, 8]. Row 2: [9+18, 9+4, 18+0] = [27, 13, 18]. Row 3: [5+15, 5+0, 10+9] = [20, 5, 19]."
+    - "**Step 6. Combine.** A² − 6A − 8I = [[20−6−8, 3−6, 8−12], [27−54, 13−12−8, 18−0], [20−30, 5−0, 19−18−8]] = [[6, −3, −4], [−27, −7, 18], [−10, 5, −7]]."
+    - "**Step 7. Answer.** A⁻¹ = (1/41)[[−6, 3, 4], [27, 7, −18], [10, −5, 7]]."
+    - "**Step 8. Verify.** A × A⁻¹: row 2 with column 2 gives (27 + 14 + 0)/41 = 1; row 1 with column 2 gives (3 + 7 − 10)/41 = 0. It is the identity."
+  more:
+    - |
+      **In simple words:** the matrix obeys its own equation, like a person who follows their own rule. That rule links A³, A², A and I. Dividing the rule by A leaves A⁻¹ on one side, so the inverse comes from just squaring the matrix, with no cofactors needed.
+    - |
+      **Shortcut for any 3×3:** characteristic equation is **λ³ − S₁λ² + S₂λ − S₃ = 0**, with S₁ = trace, S₂ = sum of the three diagonal minors, S₃ = determinant. Then **A⁻¹ = (A² − S₁A + S₂I)/S₃**. Here (A² − 6A − 8I)/(−41). Always finish with one row-times-column check.
+
+2025-045-q15:
+  a: |
+    **Reading used:** Σ (n = 0 to ∞) of **2ⁿ sin²(4n) / (3ⁿ + cos²(2n))**.
+
+    **Answer: the series converges** (direct comparison test).
+
+    - All terms are ≥ 0.
+    - Numerator: 0 ≤ sin²(4n) ≤ 1, so numerator ≤ 2ⁿ.
+    - Denominator: cos²(2n) ≥ 0, so denominator ≥ 3ⁿ.
+    - Hence **0 ≤ aₙ ≤ 2ⁿ/3ⁿ = (2/3)ⁿ**.
+    - Σ (2/3)ⁿ is a **geometric series with ratio 2/3 < 1**, so it converges (sum = 3).
+    - By the comparison test, Σ aₙ converges, and its sum is at most 3.
+  steps:
+    - "**Step 1. Check the sign.** sin² and cos² are never negative, so every term aₙ ≥ 0. The comparison test can be used."
+    - "**Step 2. Make the top bigger.** sin²(4n) ≤ 1, so 2ⁿ sin²(4n) ≤ 2ⁿ."
+    - "**Step 3. Make the bottom smaller.** cos²(2n) ≥ 0, so 3ⁿ + cos²(2n) ≥ 3ⁿ. A smaller bottom gives a bigger fraction."
+    - "**Step 4. Combine.** aₙ ≤ 2ⁿ/3ⁿ = (2/3)ⁿ."
+    - "**Step 5. Known series.** Σ(2/3)ⁿ is geometric with r = 2/3, |r| < 1, so it converges to 1/(1 − 2/3) = 3."
+    - "**Step 6. Conclude.** 0 ≤ aₙ ≤ (2/3)ⁿ and the bigger series converges, so the given series **converges**."
+  more:
+    - |
+      **In simple words:** the sin² and cos² bits only wobble between 0 and 1; they are decoration. The real fight is 2ⁿ against 3ⁿ, and 3ⁿ wins, so the terms shrink like (2/3)ⁿ and the total stays finite.
+    - |
+      **Why not the ratio test?** sin²(4n) jumps about, so aₙ₊₁/aₙ has no limit. Bounded "wobbly" factors are a signal to use the **comparison test**: replace the wobble by its largest value on top and its smallest value below. If the paper printed slightly different powers, the same method works whenever the top base is smaller than the bottom base.
+
+2025-045-q30:
+  a: |
+    **Reading used:** density ρ = 1/(x² + y² + z²), as printed in the scan. Radii of the spheres: √2 and √8 = 2√2.
+
+    Use **spherical coordinates**: x² + y² + z² = r², dV = r² sin φ dr dφ dθ.
+
+    Mass = ∭ ρ dV = ∫₀^{2π} ∫₀^{π} ∫_{√2}^{2√2} (1/r²) r² sin φ dr dφ dθ
+
+    = (2π)(2)(2√2 − √2) = **4√2 π ≈ 17.77 units**
+
+    **If the printed density had a square root** (ρ = 1/√(x² + y² + z²), a common textbook form): mass = 4π ∫ r dr = 2π(8 − 2) = **12π**.
+  steps:
+    - "**Step 1. Recognise the shape.** The solid is a spherical shell between radius √2 and radius √8 = 2√2. Spherical coordinates fit best."
+    - "**Step 2. Convert.** x² + y² + z² = r², so ρ = 1/r². Volume element dV = r² sin φ dr dφ dθ."
+    - "**Step 3. Set up.** Mass = ∫ (θ: 0 to 2π) ∫ (φ: 0 to π) ∫ (r: √2 to 2√2) (1/r²)(r² sin φ) dr dφ dθ. The r² cancels."
+    - "**Step 4. Integrate one by one.** ∫ dr = 2√2 − √2 = √2. ∫ sin φ dφ from 0 to π = 2. ∫ dθ = 2π."
+    - "**Step 5. Multiply.** Mass = √2 × 2 × 2π = **4√2 π**."
+    - "**Step 6. Alternative reading.** With ρ = 1/r (square root in the denominator): integrand is r sin φ, ∫ r dr = (8 − 2)/2 = 3, so mass = 3 × 2 × 2π = **12π**."
+  more:
+    - |
+      **In simple words:** mass = density added up over every tiny piece of the solid. Because both the solid and the density depend only on distance from the centre, think of it as onion layers: each thin layer has area 4πr² and thickness dr, so mass = ∫ ρ(r) · 4πr² dr.
+    - |
+      **Onion-layer shortcut:** for ρ = 1/r², mass = ∫ 4π dr = 4π(2√2 − √2) = 4√2π, in one line. Remember ∫₀^π sin φ dφ = 2 and ∫ dθ = 2π always give the factor **4π** for a full sphere.
+
+2025-045-q31:
+  a: |
+    **Reading used:** ∫ from (1, 2, 2) to (2, 3, 4) of (yz − 1) dx + (z + xz + z²) dy + (y + xy + 2yz) dz.
+
+    **Check that the field is conservative** (P = yz − 1, Q = z + xz + z², R = y + xy + 2yz):
+    - ∂P/∂y = z = ∂Q/∂x ✓
+    - ∂P/∂z = y = ∂R/∂x ✓
+    - ∂Q/∂z = 1 + x + 2z = ∂R/∂y ✓
+
+    So the integral is **independent of path**.
+
+    **Potential function:** f = **xyz − x + yz + yz²** (check: f_x = yz − 1, f_y = xz + z + z², f_z = xy + y + 2yz).
+
+    Integral = f(2, 3, 4) − f(1, 2, 2) = (24 − 2 + 12 + 48) − (4 − 1 + 4 + 8) = 82 − 15 = **67**
+  steps:
+    - "**Step 1. Name the parts.** P = yz − 1, Q = z + xz + z², R = y + xy + 2yz. No path is given, so the integral must be path independent; test it."
+    - "**Step 2. Test (curl = 0).** P_y = z and Q_x = z. P_z = y and R_x = y. Q_z = 1 + x + 2z and R_y = 1 + x + 2z. All three pairs match, so the field is conservative."
+    - "**Step 3. Integrate P with respect to x.** f = xyz − x + g(y, z)."
+    - "**Step 4. Match Q.** f_y = xz + g_y must equal z + xz + z², so g_y = z + z², giving g = yz + yz² + h(z)."
+    - "**Step 5. Match R.** f_z = xy + y + 2yz + h′(z) must equal y + xy + 2yz, so h′ = 0. Take h = 0. Thus f = xyz − x + yz + yz²."
+    - "**Step 6. End point.** f(2, 3, 4) = 24 − 2 + 12 + 48 = 82."
+    - "**Step 7. Start point.** f(1, 2, 2) = 4 − 1 + 4 + 8 = 15."
+    - "**Step 8. Answer.** 82 − 15 = **67**."
+  more:
+    - |
+      **In simple words:** some force fields are like height on a hill: the work done going from A to B depends only on the heights of A and B, not on the route. Here the "height" is f = xyz − x + yz + yz², so we only subtract its values at the two points.
+    - |
+      **Exam habit:** when limits are given as two points and no curve is named, always (1) check the three cross-derivative pairs, (2) build f by integrating P, then fixing with Q and R, (3) use f(end) − f(start). This is the **fundamental theorem of line integrals**.
+
+2025-045-q32:
+  a: |
+    **Reading used:** ∮_C (y³ − xy) dx + (xy + 3xy²) dy, C = boundary (anticlockwise) of the first-quadrant region enclosed by x = 0, y = 1 − x² and y = x².
+
+    **Green's theorem:** ∮ P dx + Q dy = ∬ (∂Q/∂x − ∂P/∂y) dA.
+
+    - ∂Q/∂x = y + 3y², ∂P/∂y = 3y² − x, difference = **x + y**.
+    - The parabolas meet where x² = 1 − x², x = **1/√2**. Region: 0 ≤ x ≤ 1/√2, x² ≤ y ≤ 1 − x².
+
+    ∬ (x + y) dA = ∫₀^{1/√2} [x(1 − 2x²) + ½(1 − 2x²)] dx
+
+    = [x²/2 − x⁴/2 + x/2 − x³/3] from 0 to 1/√2
+
+    = 1/4 − 1/8 + 1/(2√2) − 1/(6√2) = **1/8 + √2/6 ≈ 0.361**
+  steps:
+    - "**Step 1. Choose the tool.** A closed curve in the plane with messy pieces: use Green's theorem to turn the line integral into a double integral."
+    - "**Step 2. Differentiate.** P = y³ − xy gives P_y = 3y² − x. Q = xy + 3xy² gives Q_x = y + 3y². So Q_x − P_y = x + y (the 3y² cancels)."
+    - "**Step 3. Sketch the region.** y = x² opens up, y = 1 − x² opens down, x = 0 is the y-axis. They cross where x² = 1 − x², so x = 1/√2 (y = 1/2). The region runs from x = 0 to 1/√2, with y between x² (below) and 1 − x² (above)."
+    - "**Step 4. Inner integral over y.** ∫ (x + y) dy from x² to 1 − x² = x[(1 − x²) − x²] + ½[(1 − x²)² − x⁴] = x(1 − 2x²) + ½(1 − 2x²)."
+    - "**Step 5. Outer integral over x.** ∫ (x − 2x³ + ½ − x²) dx = x²/2 − x⁴/2 + x/2 − x³/3."
+    - "**Step 6. Put x = 1/√2.** x² = 1/2, x⁴ = 1/4, x³ = 1/(2√2): 1/4 − 1/8 + 1/(2√2) − 1/(6√2) = 1/8 + 1/(3√2)."
+    - "**Step 7. Answer.** 1/8 + √2/6 ≈ 0.125 + 0.236 = **0.361**."
+  more:
+    - |
+      **In simple words:** Green's theorem says "walking round the fence and adding up" equals "adding up a simpler quantity over the whole field inside". Here the simpler quantity is just x + y, far easier than working along three separate curve pieces.
+    - |
+      **Checks worth a mark:** the awkward 3y² terms cancel, a sign that Green's theorem was intended. The answer is positive, as expected, because x + y > 0 everywhere in the first quadrant. Clockwise travel would give the negative of this value.
+
+2025-045-q34:
+  a: |
+    **Reading used** (the scan lost the root signs; this is the standard problem):
+    **[ e^(−2√x)/√x − y/√x ] dx/dy = 1**, x > 0.
+
+    Rewrite: dy/dx = e^(−2√x)/√x − y/√x, i.e.
+
+    **dy/dx + (1/√x) y = e^(−2√x)/√x** — linear, with P = 1/√x, Q = e^(−2√x)/√x.
+
+    **Integrating factor:** e^(∫ dx/√x) = **e^(2√x)**.
+
+    Solution: y · e^(2√x) = ∫ [e^(−2√x)/√x] e^(2√x) dx = ∫ dx/√x = 2√x + C
+
+    **y = (2√x + C) e^(−2√x)**
+  steps:
+    - "**Step 1. Flip dx/dy.** The equation says (bracket) × dx/dy = 1, so dy/dx = bracket = e^(−2√x)/√x − y/√x."
+    - "**Step 2. Standard form.** Move the y term left: dy/dx + y/√x = e^(−2√x)/√x. This is dy/dx + Py = Q with P = 1/√x."
+    - "**Step 3. Integrating factor.** ∫ P dx = ∫ x^(−1/2) dx = 2√x. So IF = e^(2√x)."
+    - "**Step 4. Use the formula.** y × IF = ∫ Q × IF dx + C."
+    - "**Step 5. Simplify the right side.** Q × IF = [e^(−2√x)/√x] × e^(2√x) = 1/√x. Its integral is 2√x."
+    - "**Step 6. Answer.** y e^(2√x) = 2√x + C, so **y = (2√x + C) e^(−2√x)**."
+    - "**Step 7. Verify.** Differentiate y e^(2√x) = 2√x + C: (dy/dx + y/√x) e^(2√x) = 1/√x, which is the equation in Step 2."
+  more:
+    - |
+      **In simple words:** the equation looks strange only because it is written upside down (dx/dy). Turn it over and it becomes the familiar "dy/dx + P·y = Q" type, which always yields to one trick: multiply by the integrating factor so the left side becomes the derivative of a single product.
+    - |
+      **Recipe to memorise: "Standard form, IF = e^∫P, then y·IF = ∫Q·IF".** Notice how nicely the exponentials cancel in Step 5; in exam problems of this type they nearly always do, which is a useful check that you read P correctly.
+
+2025-045-q36:
+  a: |
+    **Decision variables**
+    - x = number of **windows** made per week
+    - y = number of **doors** made per week
+
+    **Objective function** (profit ₹100 per window, ₹150 per door):
+
+    **Maximise Z = 100x + 150y**
+
+    **Subject to the constraints**
+
+    | Condition in words | Constraint |
+    |---|---|
+    | Not more than 30 pieces in all | **x + y ≤ 30** |
+    | Not more than 15 doors can be sold | **y ≤ 15** |
+    | At least 10 windows must be supplied | **x ≥ 10** |
+    | Numbers cannot be negative | **x ≥ 0, y ≥ 0** |
+
+    (Strictly, x and y are whole numbers.)
+
+    *Not asked, but as a check:* corner points are (10, 0), (30, 0), (15, 15), (10, 15), giving Z = 1,000, 3,000, **3,750**, 3,000. Best plan: 15 windows and 15 doors, profit ₹3,750.
+  steps:
+    - "**Step 1. What can the manufacturer decide?** How many windows and how many doors to make. Call them x and y."
+    - "**Step 2. What is to be maximised?** Profit = 100 for each window + 150 for each door. So Z = 100x + 150y."
+    - "**Step 3. Turn each sentence into an inequality.** 'No more than 30 pieces' means x + y ≤ 30. 'No more than 15 doors' means y ≤ 15. 'At least 10 windows' means x ≥ 10."
+    - "**Step 4. Add non-negativity.** x ≥ 0, y ≥ 0."
+    - "**Step 5. Write the full model.** Maximise Z = 100x + 150y subject to x + y ≤ 30, y ≤ 15, x ≥ 10, x, y ≥ 0."
+  more:
+    - |
+      **In simple words:** formulating an LPP is translating a story into maths. Three things must be found: **what you choose** (variables), **what you want** (objective), **what limits you** (constraints).
+    - |
+      **Word-to-symbol dictionary:** "no more than / at most" → ≤; "at least / committed to supply" → ≥; "exactly" → =. **Hook: "VOC"** = Variables, Objective, Constraints. Never forget the non-negativity line; examiners give a mark for it.
+
+2025-045-q37:
+  a: |
+    **Reading used:** Σ (k = 0 to ∞) **zᵏ / [(1 − zᵏ⁺¹)(1 − zᵏ⁺²)]**, z ≠ 1.
+
+    **Key identity (telescoping):**
+    1/(1 − zᵏ⁺¹) − 1/(1 − zᵏ⁺²) = zᵏ⁺¹(1 − z) / [(1 − zᵏ⁺¹)(1 − zᵏ⁺²)]
+
+    so each term = **[1/(z(1 − z))] · [1/(1 − zᵏ⁺¹) − 1/(1 − zᵏ⁺²)]**.
+
+    **Partial sum:** S_N = [1/(z(1 − z))] · [1/(1 − z) − 1/(1 − z^(N+2))].
+
+    | Case | Behaviour of z^(N+2) | Result |
+    |---|---|---|
+    | **\|z\| < 1** | → 0 | Converges to **1/(1 − z)²** |
+    | **\|z\| > 1** | → ∞, so 1/(1 − z^(N+2)) → 0 | Converges to **1/[z(1 − z)²]** |
+    | **\|z\| = 1, z ≠ 1** | Does not settle; terms do not tend to 0 (and are undefined when z is a root of unity) | **Diverges** |
+
+    So the series converges everywhere **except on the unit circle**, but to **two different functions** inside and outside the circle. Convergence is uniform on closed sets that keep away from |z| = 1.
+  steps:
+    - "**Step 1. Look for a telescoping form.** The denominator has two neighbours, (1 − zᵏ⁺¹) and (1 − zᵏ⁺²). Try the difference of their reciprocals."
+    - "**Step 2. Compute the difference.** 1/(1 − zᵏ⁺¹) − 1/(1 − zᵏ⁺²) = (zᵏ⁺¹ − zᵏ⁺²)/[(1 − zᵏ⁺¹)(1 − zᵏ⁺²)] = zᵏ · z(1 − z)/[...]."
+    - "**Step 3. Rewrite the term.** Term = [1/(z(1 − z))] × [1/(1 − zᵏ⁺¹) − 1/(1 − zᵏ⁺²)]."
+    - "**Step 4. Add from k = 0 to N.** Everything in the middle cancels: S_N = [1/(z(1 − z))] × [1/(1 − z) − 1/(1 − z^(N+2))]."
+    - "**Step 5. Inside the unit circle, |z| < 1.** z^(N+2) → 0, so the bracket → 1/(1 − z) − 1 = z/(1 − z). Sum = 1/(1 − z)²."
+    - "**Step 6. Outside, |z| > 1.** |z^(N+2)| → ∞, so 1/(1 − z^(N+2)) → 0. Sum = 1/[z(1 − z)²]."
+    - "**Step 7. On the circle, |z| = 1.** |zᵏ| = 1 and each denominator factor has size at most 2, so |term| ≥ 1/4. Terms do not go to zero, so the series diverges."
+  more:
+    - |
+      **In simple words:** each term is secretly "something minus the next something". When you add them, the middle pieces cancel like a row of dominoes and only the first and last pieces remain. Whether the last piece settles down depends on whether powers of z shrink (|z| < 1), blow up (|z| > 1) or keep circling (|z| = 1).
+    - |
+      **Quick check with numbers:** z = 0 gives only the first term, 1, and the formula 1/(1 − 0)² = 1 ✓. z = 2: formula gives 1/[2(1)] = 0.5; first terms are 1/3 + 2/21 + 4/105 + ... = 0.333 + 0.095 + 0.038 + ... → 0.5 ✓. A nice point to state: the same series represents **different analytic functions in two regions**.
