@@ -1,0 +1,1141 @@
+2025-042-q8:
+  a: |
+    **Prediction: with both inputs HIGH, the output of a NAND gate is LOW (about 0.2 V).** NAND gives 0 only when all inputs are 1.
+
+    **(a) Internal circuit of a standard TTL NAND gate (7400)**
+
+    Draw four transistors between V_CC = +5 V and ground:
+    - **Q1:** multi-emitter input transistor. Emitters = inputs A and B. Base to V_CC through **4 kΩ**. Collector to the base of Q2.
+    - **Q2:** phase splitter. Collector to V_CC through **1.6 kΩ** and to the base of Q3. Emitter to ground through **1 kΩ** and to the base of Q4.
+    - **Q3:** upper (pull-up) output transistor. Collector to V_CC through **130 Ω**. Emitter through diode **D1** to the output.
+    - **Q4:** lower (pull-down) output transistor. Collector = output, emitter grounded.
+    - Q3, D1 and Q4 form the **totem-pole output**.
+
+    **Transistor states for A = B = HIGH**
+
+    | Transistor | State | Reason |
+    |---|---|---|
+    | Q1 | **inverse (reverse) active** | both base-emitter junctions are reverse biased; the base-collector junction is forward biased, so current flows from V_CC through 4 kΩ and Q1's base-collector junction into Q2's base |
+    | Q2 | **ON (saturated)** | receives base current from Q1 |
+    | Q4 | **ON (saturated)** | Q2's emitter current drives its base |
+    | Q3 | **OFF** | Q2's collector is at only about 0.9 V (V_BE4 + V_CEsat2 = 0.7 + 0.2); turning on Q3 and D1 would need 0.2 + 0.7 + 0.7 = 1.6 V at Q3's base |
+
+    Output = V_CE(sat) of Q4 ≈ **0.2 V = logic LOW**.
+
+    **(b) Current flow and output stage**
+
+    - **Input side:** V_CC → 4 kΩ → base-collector of Q1 → base of Q2. Voltage at Q1's base = 0.7 + 0.7 + 0.7 = **2.1 V** (three junction drops). Only a tiny leakage current I_IH (at most 40 μA) flows into each HIGH input.
+    - **Phase splitter:** V_CC → 1.6 kΩ → Q2 (collector to emitter) → partly through 1 kΩ to ground, mostly into the base of Q4.
+    - **Totem pole:** **Q4 ON (saturated), Q3 OFF, D1 OFF.** D1 is there precisely to guarantee that Q3 stays off in this state.
+    - **Output current path:** the gate **sinks** current: from the load (the inputs of the driven gates, via their 4 kΩ resistors) → output terminal → Q4 collector to emitter → ground. A standard gate can sink I_OL = 16 mA (fan-out of 10).
+    - **Output voltage:** V_OL ≈ **0.2 V** typical (guaranteed maximum 0.4 V).
+
+    For comparison, if any input is LOW: Q1 saturates, Q2 and Q4 are OFF, Q3 conducts as an emitter follower, and the output is HIGH, about 5 − 0.7 − 0.7 = 3.6 V.
+  more:
+    - |
+      **In simple words:** The output stage is like two taps stacked on one pipe: the top tap connects the output to +5 V, the bottom tap connects it to ground. Only one is open at a time. With both inputs HIGH, the control transistor Q2 opens the bottom tap and shuts the top one, so the output is pulled down to almost 0 V.
+    - |
+      **Numbers to remember (standard TTL):** V_IH(min) 2.0 V, V_IL(max) 0.8 V, V_OH(min) 2.4 V, V_OL(max) 0.4 V, noise margin 0.4 V, propagation delay about 10 ns, power about 10 mW per gate, fan-out 10. An unconnected TTL input behaves as HIGH.
+
+2025-042-q9:
+  a: |
+    The circuit figure is missing from the scan, so the numbers cannot be read. The procedure for Norton's equivalent is fixed; a worked illustration follows.
+
+    **Norton's theorem:** any linear two-terminal network can be replaced by a **current source I_N in parallel with a resistance R_N**.
+
+    - **I_N** = current through a **short circuit** placed across the terminals.
+    - **R_N** = resistance seen from the terminals with all independent sources switched off (voltage sources shorted, current sources opened). R_N = R_Th.
+    - Relation: **I_N = V_Th/R_Th**.
+
+    **Worked illustration**
+
+    Circuit assumed: 12 V source in series with 4 Ω; then 12 Ω from that node to ground; then 3 Ω in series to terminal a; terminal b is ground.
+
+    | Quantity | Calculation | Value |
+    |---|---|---|
+    | R_N | 3 + (4 ∥ 12) = 3 + 3 | **6 Ω** |
+    | V_Th (open circuit) | 12 × 12/(4 + 12) | 9 V |
+    | I_N | V_Th/R_N = 9/6 | **1.5 A** |
+
+    Check by shorting a-b directly: total resistance = 4 + (12 ∥ 3) = 6.4 Ω; source current = 1.875 A; share through 3 Ω = 1.875 × 12/15 = 1.5 A. Same.
+
+    **If the circuit has dependent sources:** do not switch them off. Find V_oc and I_sc separately and use R_N = V_oc/I_sc, or apply a 1 V test source with independent sources off and use R_N = 1/I_test.
+  steps:
+    - "**Step 1. Mark the terminals a and b** and remove the load, if any."
+    - "**Step 2. Find R_N.** Short every independent voltage source, open every independent current source, and reduce the resistors seen from a-b by series and parallel rules."
+    - "**Step 3. Find I_N.** Restore the sources, short a to b, and find the current in the short by mesh or nodal analysis or the current-divider rule."
+    - "**Step 4. Cross-check.** Find the open-circuit voltage V_Th; it must equal I_N × R_N."
+    - "**Step 5. Draw the equivalent.** Current source I_N (arrow pointing towards terminal a if the short-circuit current flowed from a to b) in parallel with R_N."
+  more:
+    - |
+      **In simple words:** However complicated the box of sources and resistors is, from outside it behaves like one current source with one resistor across it. To find them: short the terminals and measure the current (I_N); then kill the sources and measure the resistance (R_N).
+    - |
+      **Memory hook:** "Thevenin: Voltage in Series. Norton: Current in Parallel." Convert freely between them: V_Th = I_N·R_N, with the same resistance in both.
+
+2025-042-q10:
+  a: |
+    The circuit figure is missing from the scan. The method and a worked illustration are given; use the same steps with the values in your figure.
+
+    **Superposition theorem:** in a linear circuit with several independent sources, the current in any branch is the **algebraic sum** of the currents produced by each source acting alone, the other voltage sources being **shorted** and the other current sources **opened**. Dependent sources are left in place.
+
+    **Worked illustration**
+
+    Circuit assumed: 20 V source in series with 5 Ω to node X; a 10 Ω resistor from X to ground carries the wanted current I (downwards); a 3 A current source pushes current into node X.
+
+    | Source acting | Circuit | Current I in 10 Ω |
+    |---|---|---|
+    | 20 V alone (3 A opened) | 5 Ω and 10 Ω in series | I′ = 20/15 = 1.333 A |
+    | 3 A alone (20 V shorted) | 5 Ω and 10 Ω in parallel | I″ = 3 × 5/15 = 1.0 A |
+    | **Total** | | **I = 2.333 A** |
+
+    Check by nodal analysis: (V − 20)/5 + V/10 = 3 gives V = 23.33 V, so I = 2.333 A. Correct.
+  steps:
+    - "**Step 1. Mark the direction of I.** Every partial current is signed with respect to this arrow."
+    - "**Step 2. First source alone.** Replace the other voltage sources by short circuits and the other current sources by open circuits. Solve for I′."
+    - "**Step 3. Second source alone.** Repeat, giving I″ (use the current-divider rule for a current source)."
+    - "**Step 4. Add algebraically.** I = I′ + I″; subtract a term if its direction is opposite to the reference arrow."
+    - "**Step 5. Verify** by one nodal or mesh equation with all sources present."
+  more:
+    - |
+      **In simple words:** Find what each source does on its own, as if the others were asleep, then add the results. A sleeping voltage source is a plain wire; a sleeping current source is a cut wire.
+    - |
+      **Exam traps:** superposition holds for current and voltage, **not for power** (compute power only from the total current); and with AC sources of **different frequencies** each must be solved in its own phasor domain and the results added as time functions.
+
+2025-042-q11:
+  a: |
+    The circuit figure is missing from the scan. The rule and method are given with a worked illustration.
+
+    **Maximum power transfer theorem (AC):** a source network delivers maximum average power to a load when the **load impedance equals the complex conjugate of the Thevenin impedance** seen from the load terminals:
+
+    **Z_L = Z_Th\* = R_Th − jX_Th**
+
+    | Situation | Condition for maximum power |
+    |---|---|
+    | Load freely adjustable (R and X) | Z_L = Z_Th\* |
+    | Purely resistive load | R_L = |Z_Th| = √(R_Th² + X_Th²) |
+    | DC or purely resistive network | R_L = R_Th |
+
+    - Maximum power: **P_max = |V_Th|²/(4·R_Th)** with V_Th in rms (or |V_Th|²/(8R_Th) with peak value).
+    - Efficiency at maximum power transfer is only 50 %.
+
+    **Worked illustration**
+
+    Circuit assumed: source 10∠0° V (rms) in series with (4 + j3) Ω, then a (−j6) Ω capacitor across terminals a-b.
+
+    - Z_Th = (4 + j3) ∥ (−j6) = (4 + j3)(−j6)/(4 − j3) = (18 − j24)/(4 − j3) = **5.76 − j1.68 Ω**
+    - **Z_L = 5.76 + j1.68 Ω**
+    - V_Th = 10 × (−j6)/(4 − j3) = 12∠−53.13° V; P_max = 12²/(4 × 5.76) = **6.25 W**
+  steps:
+    - "**Step 1. Remove the load** and mark terminals a-b."
+    - "**Step 2. Switch off independent sources** (short voltage sources, open current sources) and find Z_Th looking into a-b. Keep everything in complex form R + jX."
+    - "**Step 3. Take the conjugate.** Z_L = R_Th − jX_Th. An inductive Thevenin impedance needs a capacitive load part, and vice versa."
+    - "**Step 4. If asked for the power,** find the open-circuit voltage V_Th and use P_max = |V_Th|²/(4R_Th)."
+    - "**Step 5. If the load must be a pure resistor,** use R_L = |Z_Th| instead."
+    - "**Step 6. With dependent sources,** find Z_Th = V_oc/I_sc or with a test source."
+  more:
+    - |
+      **In simple words:** The load's reactance is chosen to cancel the source's reactance exactly (so nothing opposes the current except resistance), and then the load's resistance is matched to the source's resistance, which is the best compromise between "too little voltage" and "too little current".
+    - |
+      **Where it matters:** matching is essential in communication circuits (antenna to transmitter, speaker to amplifier) where signal power is precious. It is **not** used in power systems, because 50 % efficiency would be unacceptable there.
+
+2025-042-q12:
+  a: |
+    The network figure is missing from the scan. Definitions, method and the standard result for a T-network are given; apply them to your figure.
+
+    **Z (open-circuit impedance) parameters**
+
+    - V1 = Z11·I1 + Z12·I2
+    - V2 = Z21·I1 + Z22·I2
+
+    | Parameter | Found with | Name |
+    |---|---|---|
+    | Z11 = V1/I1 | I2 = 0 (output open) | input driving-point impedance |
+    | Z21 = V2/I1 | I2 = 0 | forward transfer impedance |
+    | Z12 = V1/I2 | I1 = 0 (input open) | reverse transfer impedance |
+    | Z22 = V2/I2 | I1 = 0 | output driving-point impedance |
+
+    **Reciprocity condition: Z12 = Z21.** Symmetry condition: Z11 = Z22.
+
+    **Standard result: T-network** with series arms Z_a (input side) and Z_b (output side) and shunt arm Z_c:
+
+    | Z11 | Z12 = Z21 | Z22 |
+    |---|---|---|
+    | Z_a + Z_c | Z_c | Z_b + Z_c |
+
+    **Worked illustration:** Z_a = 2 Ω, Z_b = 4 Ω, Z_c = 6 Ω gives Z11 = 8 Ω, Z12 = Z21 = 6 Ω, Z22 = 10 Ω. Since Z12 = Z21, the network is **reciprocal**; since Z11 ≠ Z22, it is not symmetrical.
+
+    **About reciprocity in your figure**
+    - A network made only of **R, L, C and transformers** (linear, bilateral, passive) is **always reciprocal**: Z12 = Z21.
+    - If the figure contains a **dependent (controlled) source**, Z12 and Z21 generally differ and the reciprocity condition is **not satisfied**. Example: adding a voltage source 3·I1 in series with the output arm of the T above gives Z21 = Z_c + 3 = 9 Ω while Z12 = 6 Ω: not reciprocal.
+  steps:
+    - "**Step 1. Open the output (I2 = 0).** Drive port 1 with I1. Find V1 and V2 in terms of I1. Z11 = V1/I1, Z21 = V2/I1."
+    - "**Step 2. Open the input (I1 = 0).** Drive port 2 with I2. Find V1 and V2 in terms of I2. Z12 = V1/I2, Z22 = V2/I2."
+    - "**Step 3. Alternative: write two mesh equations** with I1 and I2 as the mesh currents and read the coefficients directly."
+    - "**Step 4. For a π-network,** find the Y parameters first (they are easy for a π) and invert the matrix: [Z] = [Y]⁻¹."
+    - "**Step 5. Test reciprocity.** Compare Z12 with Z21. Equal: reciprocal. Unequal (caused by a dependent source): not reciprocal."
+  more:
+    - |
+      **In simple words:** Z parameters tell how the voltage at each port depends on the currents pushed into both ports. Reciprocity means the network behaves the same in both directions: a current pushed in at one end produces the same open-circuit voltage at the other end as it would if the roles were swapped.
+    - |
+      **Reciprocity and symmetry in each parameter set:** Z: Z12 = Z21, Z11 = Z22. Y: Y12 = Y21, Y11 = Y22. ABCD: AD − BC = 1, A = D. h: h12 = −h21, h11h22 − h12h21 = 1.
+
+2025-042-q13:
+  a: |
+    **Given:** sinusoidal input, frequency 200 Hz to 4000 Hz, peak amplitude 1 V, sampling at 8 times the Nyquist rate.
+
+    - Nyquist rate = 2 × 4000 = 8000 Hz
+    - **Sampling frequency f_s = 8 × 8000 = 64 000 Hz**
+
+    **Condition for no slope overload:** the staircase must be able to climb as fast as the signal:
+
+    **Δ·f_s ≥ 2π·f_m·A_m** (maximum slope of A_m·sin(2πf_m·t) is 2πf_m·A_m)
+
+    | Part | Working | Answer |
+    |---|---|---|
+    | (a) Minimum step size at 800 Hz | Δ = 2π × 800 × 1/64 000 | **Δ_min ≈ 0.0785 V (78.5 mV)** |
+    | (b) Amplitude that just overloads at 200 Hz | A = Δ·f_s/(2π × 200) = (2π × 800)/(2π × 200) | **A = 4 V** |
+    | (c) Overloaded at 400 Hz? | permissible A = Δ·f_s/(2π × 400) = 2 V; actual A = 1 V | **No**, since 1 V < 2 V |
+
+    With this step size, slope overload begins only when A_m·f_m exceeds 800 V·Hz: above 800 Hz for a 1 V signal.
+  steps:
+    - "**Step 1. Sampling rate.** Highest frequency 4 kHz, Nyquist rate 8 kHz, so f_s = 8 × 8 kHz = 64 kHz. T_s = 15.625 μs."
+    - "**Step 2. Maximum slope the modulator can follow.** One step Δ per sample: Δ/T_s = Δ·f_s."
+    - "**Step 3. Maximum slope of the signal.** d/dt of A·sin(2πft) has peak 2πfA."
+    - "**Step 4. Part (a).** Δ ≥ 2π(800)(1)/64 000 = 5026.5/64 000 = 0.0785 V."
+    - "**Step 5. Part (b).** Keep Δ = 0.0785 V. At 200 Hz the frequency is 4 times lower, so the amplitude can be 4 times higher: 4 V."
+    - "**Step 6. Part (c).** At 400 Hz the limit is 800/400 = 2 V. The input is 1 V, below the limit, so no overload."
+  more:
+    - |
+      **In simple words:** A delta modulator follows the signal by going up or down one small step at every tick. If the signal rises faster than "one step per tick", the staircase falls behind: that is slope overload. A low-frequency wave rises slowly, so it can be much taller before the staircase is left behind.
+    - |
+      **Two errors of delta modulation:** **slope overload** (step too small for a steep signal) and **granular noise** (step too large for a flat signal, causing hunting). They pull in opposite directions; **adaptive delta modulation** changes the step size automatically to reduce both.
+
+2025-042-q14:
+  a: |
+    **Given:** DSB full-carrier AM, peak carrier voltage E_c = 10 V, load R = 10 Ω, modulation index m = 0.5, sinusoidal carrier and modulating signal.
+
+    **(a) Time-domain equation**
+
+    **v_AM(t) = 10·[1 + 0.5·cos(2πf_m·t)]·cos(2πf_c·t) volts**
+
+    Expanded into carrier and sidebands:
+
+    v_AM(t) = 10·cos(2πf_c·t) + 2.5·cos[2π(f_c + f_m)t] + 2.5·cos[2π(f_c − f_m)t]
+
+    - Carrier peak 10 V; each sideband peak = m·E_c/2 = 2.5 V.
+    - Envelope: V_max = 10(1 + 0.5) = 15 V, V_min = 10(1 − 0.5) = 5 V.
+
+    **(b) Powers**
+
+    | Quantity | Formula | Value |
+    |---|---|---|
+    | **Carrier power** | P_c = E_c²/(2R) = 100/20 | **5 W** |
+    | Each sideband | P_USB = P_LSB = m²·P_c/4 = 0.25 × 5/4 | 0.3125 W |
+    | Total sideband power | m²·P_c/2 | 0.625 W |
+    | **Total power** | P_t = P_c·(1 + m²/2) = 5 × 1.125 | **5.625 W** |
+
+    - Transmission efficiency = sideband power/total power = 0.625/5.625 = **11.1 %**; the carrier, which carries no information, takes 88.9 %.
+  steps:
+    - "**Step 1. General form.** v(t) = E_c[1 + m·cos(ω_m·t)]·cos(ω_c·t). Substitute E_c = 10 and m = 0.5."
+    - "**Step 2. Expand** using cosA·cosB = ½[cos(A + B) + cos(A − B)]: sideband amplitudes are m·E_c/2 = 2.5 V."
+    - "**Step 3. Carrier power.** RMS carrier voltage = 10/√2 = 7.07 V. P_c = 7.07²/10 = 5 W."
+    - "**Step 4. Sideband power.** Each: (2.5/√2)²/10 = 0.3125 W. Two sidebands: 0.625 W."
+    - "**Step 5. Total.** 5 + 0.625 = 5.625 W, the same as P_c(1 + m²/2)."
+    - "**Step 6. Check.** With m = 1 the total would be 1.5·P_c = 7.5 W; with m = 0.5 it must be less. 5.625 W is consistent."
+  more:
+    - |
+      **In simple words:** An AM signal is a steady carrier whose height is made to swell and shrink in step with the message. Mathematically it turns out to be three steady waves: the carrier and two small copies, one just above and one just below it. Most of the power sits in the carrier, which is why plain AM is wasteful.
+    - |
+      **Memory hook:** P_t = P_c(1 + m²/2); I_t = I_c·√(1 + m²/2); efficiency = m²/(2 + m²), at best 33.3 % when m = 1. DSB-SC removes the carrier; SSB also removes one sideband.
+
+2025-042-q15:
+  a: |
+    This entry also contains question 16 (superheterodyne mixer stage), which the scan ran together with question 15. Both are answered.
+
+    ## Coherent binary PSK (BPSK)
+
+    In BPSK the **phase** of a constant-amplitude carrier is switched between **0° and 180°** according to the data bit:
+
+    - bit 1: s₁(t) = +√(2E_b/T_b)·cos(2πf_c·t)
+    - bit 0: s₂(t) = −√(2E_b/T_b)·cos(2πf_c·t), for 0 ≤ t ≤ T_b
+
+    **Generation**
+    1. The binary data go to a **polar NRZ level encoder**: 1 → +√E_b, 0 → −√E_b.
+    2. A **product modulator (balanced modulator)** multiplies this bipolar wave by the carrier φ(t) = √(2/T_b)·cos(2πf_c·t).
+    3. The output is the BPSK wave: a DSB-SC signal with a digital message. The carrier frequency is chosen as f_c = n/T_b for an integer n, so that each bit holds a whole number of carrier cycles.
+
+    **Coherent detection**
+    1. The received signal x(t) (signal plus noise) is multiplied by a **locally generated carrier** φ(t) that is **synchronised in frequency and phase** with the transmitter's carrier (obtained by a carrier-recovery circuit such as a squaring loop or Costas loop). This is why the detector is called coherent.
+    2. The product is passed through an **integrator** over one bit period (a correlator, equivalent to a matched filter), giving x₁ = ∫x(t)·φ(t)dt from 0 to T_b = ±√E_b plus noise.
+    3. A **decision device** samples the integrator output at t = T_b (bit timing recovery supplies the clock) and compares it with a **threshold of 0**: x₁ > 0 → bit 1, x₁ < 0 → bit 0.
+
+    **Properties**
+    - Signal space: one dimension, two points at ±√E_b, distance 2√E_b apart (antipodal signalling).
+    - Bit error probability: **P_e = ½·erfc(√(E_b/N₀)) = Q(√(2E_b/N₀))**, the best of the binary schemes (3 dB better than coherent BFSK).
+    - Bandwidth ≈ 2/T_b (null to null).
+    - Drawback: needs carrier recovery, which has a 180° **phase ambiguity**; solved by differential encoding (DPSK).
+
+    ## Superheterodyne first stage (question 16)
+
+    **Given:** desired signal f_RF = 700 MHz, f_LO = 1 GHz, f_IF = 300 MHz, mixer = ideal multiplier.
+
+    **(a) Image frequency**
+
+    The mixer gives |f_LO − f_in|. Besides 700 MHz, the input that also produces 300 MHz is
+
+    **f_image = f_LO + f_IF = 1000 + 300 = 1300 MHz (1.3 GHz)** (= f_RF + 2f_IF)
+
+    **(b) Type of LPF for perfect image rejection**
+
+    - The filter must pass 700 MHz and give **zero output at 1300 MHz**.
+    - Perfect rejection needs either an **ideal (brick-wall) low-pass filter** with cut-off between 700 MHz and 1300 MHz (not realisable), or, in practice, a low-pass filter having a **transmission zero (notch) exactly at 1.3 GHz**, that is an **elliptic (Cauer) or inverse-Chebyshev (Chebyshev type II)** filter. All-pole filters such as Butterworth or Chebyshev type I only attenuate the image; they never null it.
+
+    **(c) Q of the second-order BPF**
+
+    - The undesired 750 MHz signal mixes down to |1000 − 750| = **250 MHz**, with the same amplitude as the wanted 300 MHz IF.
+    - Second-order band-pass response centred at f₀ = 300 MHz: |H(f)| = 1/√[1 + Q²(f/f₀ − f₀/f)²]
+    - At 250 MHz: f/f₀ − f₀/f = 0.8333 − 1.2 = −0.3667
+    - Need 20 dB (a factor of 10 in amplitude): 1 + Q²(0.3667)² = 100, so Q² = 99/0.1344 = 736.4
+
+    **Q ≈ 27** (3 dB bandwidth = f₀/Q ≈ 11 MHz)
+  steps:
+    - "**Step 1 (BPSK transmitter).** Map bits to ±1 levels, multiply by the carrier. Bit 1 leaves the carrier as it is; bit 0 inverts it."
+    - "**Step 2 (BPSK receiver).** Multiply by the synchronised carrier: (±A·cos ω_c t)(cos ω_c t) = ±A/2 ± (A/2)cos 2ω_c t. Integrating over a bit removes the double-frequency term and leaves ±A·T_b/2."
+    - "**Step 3 (decision).** Positive → 1, negative → 0."
+    - "**Step 4 (image frequency).** IF = LO − RF = 300 MHz. The image lies the same distance on the other side of the LO: 1000 + 300 = 1300 MHz."
+    - "**Step 5 (interferer).** 750 MHz becomes 1000 − 750 = 250 MHz at the mixer output, 50 MHz away from the IF."
+    - "**Step 6 (Q).** Set 20·log₁₀√[1 + Q²(0.3667)²] = 20 dB, so 1 + 0.1344Q² = 100 and Q = √736.4 = 27.1."
+  more:
+    - |
+      **In simple words:** BPSK sends a 1 as a normal wave and a 0 as the same wave turned upside down. The receiver holds up its own copy of the normal wave and checks whether the incoming wave agrees with it (bit 1) or opposes it (bit 0). In the receiver question, the mixer shifts the wanted station to a fixed, convenient frequency; the "image" is a second station that would land on exactly the same spot unless it is filtered out beforehand.
+    - |
+      **Memory hooks:** BPSK = "DSB-SC with ±1 data", threshold zero, P_e = Q(√(2E_b/N₀)). Image frequency = signal ± 2 × IF (on the far side of the LO). A higher IF pushes the image further away (better image rejection) but makes sharp IF filtering harder (needs higher Q).
+
+2025-042-q17:
+  a: |
+    **Given:** x[n] = e^(j(2π/3)n) + e^(j(3π/4)n)
+
+    A discrete-time complex exponential e^(jω₀n) is periodic only if **ω₀/2π is a rational number**, say k/N in lowest terms; its fundamental period is then N.
+
+    | Term | ω₀ | ω₀/2π | Fundamental period |
+    |---|---|---|---|
+    | e^(j(2π/3)n) | 2π/3 | 1/3 | **N₁ = 3** |
+    | e^(j(3π/4)n) | 3π/4 | 3/8 | **N₂ = 8** |
+
+    The sum is periodic with period equal to the **least common multiple** of the two periods:
+
+    **N = LCM(3, 8) = 24 samples**
+  steps:
+    - "**Step 1. Periodicity condition.** e^(jω₀(n + N)) = e^(jω₀n) requires ω₀N = 2πk for integers k and N."
+    - "**Step 2. First term.** (2π/3)N = 2πk gives N = 3k. Smallest N (k = 1): 3."
+    - "**Step 3. Second term.** (3π/4)N = 2πk gives N = 8k/3. Smallest integer N (k = 3): 8."
+    - "**Step 4. Combine.** The sum repeats when both terms repeat: LCM(3, 8) = 24."
+    - "**Step 5. Verify.** (2π/3)(24) = 16π and (3π/4)(24) = 18π, both multiples of 2π. No smaller N works, because N must be a multiple of both 3 and 8."
+  more:
+    - |
+      **In simple words:** One pattern repeats every 3 samples and the other every 8 samples. They are both back at their starting points together only after 24 samples, just as two runners with lap times 3 and 8 minutes meet at the start line every 24 minutes.
+    - |
+      **Trap to remember:** in continuous time every sinusoid is periodic, but in discrete time it is periodic **only if ω₀/2π is rational**. For example cos(2n) is not periodic. And the period is N from ω₀/2π = k/N in lowest terms: for ω₀ = 3π/4 it is 8, not 8/3.
+
+2025-042-q18:
+  a: |
+    **Given:** x₁(t) = 100·cos(2π·1000t), x₂(t) = 50·sin(2π·500t), x₃(t) = x₁(t)·x₂(t).
+
+    **Multiply and expand** using sinA·cosB = ½[sin(A + B) + sin(A − B)] with A = 2π·500t and B = 2π·1000t:
+
+    x₃(t) = 5000·cos(2π·1000t)·sin(2π·500t) = **2500·[sin(2π·1500t) − sin(2π·500t)]**
+
+    - Frequencies present in x₃(t): **500 Hz and 1500 Hz** (difference and sum).
+    - Highest frequency f_max = 1500 Hz.
+
+    **Nyquist sampling frequency = 2·f_max = 2 × 1500 = 3000 Hz (3 kHz)**
+  steps:
+    - "**Step 1. Identify the frequencies.** x₁: 1000 Hz. x₂: 500 Hz."
+    - "**Step 2. Product of sinusoids gives sum and difference frequencies.** 1000 + 500 = 1500 Hz and 1000 − 500 = 500 Hz."
+    - "**Step 3. Write it out.** sin(2π500t)·cos(2π1000t) = ½[sin(2π1500t) + sin(−2π500t)] = ½[sin(2π1500t) − sin(2π500t)]. Multiply by 5000."
+    - "**Step 4. Highest frequency.** 1500 Hz."
+    - "**Step 5. Nyquist rate.** 2 × 1500 = 3000 Hz. In practice sample faster than this."
+  more:
+    - |
+      **In simple words:** Multiplying two tones does not keep the original tones; it produces two new tones at the sum and the difference of their frequencies (this is how a mixer or modulator works). The sampling rate must be at least twice the fastest tone actually present, which is now 1500 Hz, not 1000 Hz.
+    - |
+      **Rule of thumb:** multiplication in time = convolution in frequency, so **bandwidths add**: f_max(x₁·x₂) = f₁ + f₂. For a sum x₁ + x₂ the highest frequency is just the larger of the two (Nyquist rate 2000 Hz here).
+
+2025-042-q19:
+  a: |
+    **Given:** G(s) = 100/(s + 100), cut-off 100 rad/s, sampling frequency 50 Hz, bilinear transformation **s ≈ (2/T)·(1 − z⁻¹)/(1 + z⁻¹)**.
+
+    - T = 1/50 = 0.02 s, so **2/T = 100**.
+    - Substitute s = 100·(1 − z⁻¹)/(1 + z⁻¹):
+
+    G(z) = 100 / [100·(1 − z⁻¹)/(1 + z⁻¹) + 100] = (1 + z⁻¹) / [(1 − z⁻¹) + (1 + z⁻¹)]
+
+    **G(z) = (1 + z⁻¹)/2 = 0.5 + 0.5·z⁻¹ = (z + 1)/(2z)**
+
+    **Interpretation**
+    - Difference equation: **y[n] = 0.5·x[n] + 0.5·x[n − 1]**: a two-point moving average (an FIR low-pass filter).
+    - DC gain (z = 1) = 1, same as G(0) = 1. Gain at the Nyquist frequency (z = −1) = 0: the bilinear transform maps s = ∞ to z = −1.
+    - The pole has moved to z = 0 because the analog cut-off (100 rad/s) happens to equal 2/T.
+    - Because of **frequency warping**, the digital −3 dB point falls at π/2 rad/sample, that is f_s/4 = 12.5 Hz = 78.5 rad/s, rather than at 100 rad/s (15.9 Hz). **Pre-warping** the analog cut-off before transforming would correct this if an exact 100 rad/s is required.
+  steps:
+    - "**Step 1. Sampling period.** T = 1/f_s = 1/50 = 0.02 s. Then 2/T = 100."
+    - "**Step 2. Substitute for s.** G(z) = 100/[100(1 − z⁻¹)/(1 + z⁻¹) + 100]."
+    - "**Step 3. Cancel 100 and multiply top and bottom by (1 + z⁻¹).** G(z) = (1 + z⁻¹)/[(1 − z⁻¹) + (1 + z⁻¹)]."
+    - "**Step 4. Simplify the denominator.** (1 − z⁻¹) + (1 + z⁻¹) = 2. So G(z) = (1 + z⁻¹)/2."
+    - "**Step 5. Check the DC gain.** Put z = 1: (1 + 1)/2 = 1 = G(s) at s = 0. Correct."
+    - "**Step 6. Check the −3 dB point.** |G(e^jω)| = cos(ω/2) = 0.707 at ω = π/2 rad/sample, which corresponds to analog Ω = (2/T)·tan(ω/2) = 100·tan(45°) = 100 rad/s on the warped scale. Consistent."
+  more:
+    - |
+      **In simple words:** The bilinear transformation is a recipe for turning an analog filter formula into a digital one: wherever you see s, write (2/T)(1 − z⁻¹)/(1 + z⁻¹). Here the numbers are chosen so nicely that the result is just "average the present sample and the previous one", which is the simplest smoothing (low-pass) filter.
+    - |
+      **Why bilinear is popular:** it maps the entire left half of the s-plane inside the unit circle (stable stays stable) and the whole jΩ axis once round the unit circle, so there is **no aliasing**. The price is **frequency warping**: Ω = (2/T)·tan(ω/2). Impulse invariance, in contrast, has no warping but suffers aliasing.
+
+2025-042-q20:
+  a: |
+    **Q1.15 format:** a 16-bit two's-complement fixed-point fraction with 1 sign/integer bit and 15 fractional bits:
+
+    value = −2⁰·b₁₅ + 2⁻¹·b₁₄ + 2⁻²·b₁₃ + ... + 2⁻¹⁵·b₀
+
+    **Hexadecimal A000 in binary**
+
+    | Hex | A | 0 | 0 | 0 |
+    |---|---|---|---|---|
+    | Binary | 1010 | 0000 | 0000 | 0000 |
+
+    So b₁₅ = 1, b₁₄ = 0, b₁₃ = 1, and all other bits are 0.
+
+    value = −1 × 1 + 0.5 × 0 + 0.25 × 1 = **−0.75**
+
+    **A000 (hex) represents −0.75 in Q1.15.**
+
+    Check by the integer method: A000 hex = 40960 unsigned; as a signed 16-bit number it is 40960 − 65536 = −24576; divide by 2¹⁵ = 32768: −24576/32768 = **−0.75**.
+  steps:
+    - "**Step 1. Convert each hex digit to 4 bits.** A = 1010, 0 = 0000. So A000 = 1010 0000 0000 0000."
+    - "**Step 2. Label the bits.** b₁₅ = 1, b₁₄ = 0, b₁₃ = 1, b₁₂ = 0, the rest 0."
+    - "**Step 3. Apply the weights.** b₁₅ has weight −1, b₁₄ has +½, b₁₃ has +¼."
+    - "**Step 4. Add.** −1 + 0 + 0.25 = −0.75."
+    - "**Step 5. Verify.** Signed integer value −24576 divided by 32768 = −0.75."
+  more:
+    - |
+      **In simple words:** Q1.15 is a way of storing fractions between −1 and just under +1 in an ordinary 16-bit integer: imagine the binary point placed right after the first bit. The first bit counts as −1, the next as ½, then ¼, and so on.
+    - |
+      **Useful facts:** range −1 (8000 hex) to +0.99997 (7FFF hex); resolution 2⁻¹⁵ ≈ 0.0000305; 4000 hex = 0.5, C000 hex = −0.5, 2000 hex = 0.25. To convert any value: real number = signed integer ÷ 32768. It is the standard number format of fixed-point DSP processors.
+
+2025-042-q21:
+  a: |
+    **Comparison of MOSFET and BJT**
+
+    | Feature | BJT | MOSFET |
+    |---|---|---|
+    | Type of device | **bipolar**: both electrons and holes carry current | **unipolar**: majority carriers only |
+    | Control | **current-controlled** (base current controls collector current) | **voltage-controlled** (gate voltage controls drain current) |
+    | Terminals | emitter, base, collector | source, gate, drain (and body) |
+    | Input impedance | low (about kΩ), draws input current | **very high** (10⁹ to 10¹⁵ Ω), gate is insulated by SiO₂ |
+    | Drive power | needs continuous base current | almost none at DC; only charges the gate capacitance |
+    | Transconductance / gain | **higher** g_m; better voltage gain per stage | lower g_m |
+    | Transfer law | exponential (I_C ∝ e^(V_BE/V_T)) | square law (I_D ∝ (V_GS − V_T)²) |
+    | Switching speed | slower, **minority-carrier storage** time | **faster**, no storage delay |
+    | Temperature coefficient | positive for I_C: risk of **thermal runaway**, second breakdown | on-resistance rises with temperature: **thermally stable**, easy to parallel |
+    | Noise | higher | lower |
+    | On-state loss | low V_CE(sat) (good at high current) | I²·R_DS(on), rises with voltage rating |
+    | Size and integration | larger; lower packing density | very small; **high packing density**, simpler fabrication |
+    | Power in logic | higher (TTL, ECL) | very low static power (CMOS) |
+    | Handling | rugged | gate oxide sensitive to **static (ESD)** |
+    | Typical uses | analog amplifiers, RF, high-current low-frequency stages | digital VLSI (CMOS), memories, high-frequency switching power supplies |
+
+    **Summary:** the BJT offers higher gain and better current drive; the MOSFET offers very high input impedance, low power, high speed of switching and tiny size, which is why it dominates integrated circuits.
+  more:
+    - |
+      **In simple words:** A BJT is a tap you must keep pushing with a steady flow (base current) to hold it open. A MOSFET is a tap opened by pressure alone (gate voltage) with no flow needed to hold it. That makes the MOSFET far less hungry, and it can be made so small that billions fit on one chip.
+    - |
+      **Memory hook:** BJT = **B**ipolar, **B**ase **c**urrent controlled, **b**igger gain. MOSFET = unipolar, **v**oltage controlled, **v**ery high input impedance, **V**LSI. The IGBT combines the two: MOS gate input with bipolar output conduction.
+
+2025-042-q22:
+  a: |
+    **Frequency response of an RC-coupled amplifier**
+
+    The gain versus frequency curve (frequency on a log scale) **rises at low frequencies, stays flat over the mid band, and falls at high frequencies**. The two frequencies where the gain is 0.707 of the mid-band value (−3 dB) are the lower and upper cut-off frequencies f_L and f_H; **bandwidth = f_H − f_L**.
+
+    **(a) Low-frequency region (below f_L): gain falls**
+
+    - The reactance X_C = 1/(2πfC) of the **coupling capacitors** (C_C) becomes large at low frequency. Each coupling capacitor with the resistance it feeds is a **high-pass network**: a larger part of the signal is dropped across the capacitor, so less reaches the next stage.
+    - The **emitter bypass capacitor** (C_E) no longer bypasses R_E effectively, so R_E introduces **negative feedback** and reduces the gain.
+    - Gain: A_L = A_mid/√[1 + (f_L/f)²]; slope 20 dB/decade per capacitor; phase leads (up to +90° relative to mid band). f_L ≈ 1/(2πRC), usually set by C_E.
+
+    **(b) Mid-frequency range (f_L to f_H): gain constant and maximum**
+
+    - Coupling and bypass capacitors are large enough to act as **short circuits**; the small junction and stray capacitances are small enough to act as **open circuits**.
+    - The circuit is purely resistive: gain **A_mid = −g_m·R_L′** (or −h_fe·R_L′/h_ie), **independent of frequency**, with a constant 180° phase shift.
+    - (Another view: as frequency rises, X_C of the coupling capacitor falls, which increases the gain, but the loading of the next stage increases, which decreases it; the two effects cancel.)
+
+    **(c) High-frequency region (above f_H): gain falls**
+
+    - The **internal junction capacitances** (C_be, and C_bc magnified by the **Miller effect** to C_bc(1 + |A|)), together with **wiring/stray capacitance** and the input capacitance of the next stage, now have low reactance. They **shunt the signal to ground**, forming **low-pass networks**.
+    - The current gain β of the transistor itself also falls at high frequency.
+    - Gain: A_H = A_mid/√[1 + (f/f_H)²]; slope −20 dB/decade per capacitance; phase lags. f_H ≈ 1/(2πR_eq·C_shunt).
+
+    **Summary table**
+
+    | Region | Capacitors that matter | Network formed | Gain |
+    |---|---|---|---|
+    | Low | coupling, emitter bypass | high-pass | falls as f decreases |
+    | Mid | none | resistive | flat, maximum |
+    | High | junction, Miller, stray | low-pass | falls as f increases |
+  more:
+    - |
+      **In simple words:** The big capacitors we add on purpose block slow signals, so bass is lost at the low end. The tiny capacitances we never asked for (inside the transistor and in the wiring) leak fast signals to ground, so treble is lost at the top end. In between, neither kind matters and the amplifier works at full, steady gain.
+    - |
+      **Memory hook:** "Series capacitors hurt the lows; shunt capacitors hurt the highs." At f_L and f_H: gain = 0.707·A_mid, power = half, level = −3 dB. Gain-bandwidth product is roughly constant: more gain means less bandwidth.
+
+2025-042-q23:
+  a: |
+    **Naming:** the first word tells how the feedback signal is **mixed at the input** (series = as a voltage in series with the input); the second tells **what is sampled at the output** (current or voltage).
+
+    | Feature | Series current feedback (current-series) | Series voltage feedback (voltage-series) |
+    |---|---|---|
+    | Output quantity sampled | output **current** (sensing element in series with the load) | output **voltage** (sampling network across the load) |
+    | Feedback signal at input | voltage, in **series** | voltage, in **series** |
+    | Amplifier type stabilised | **transconductance** amplifier (G_m = I_o/V_s) | **voltage** amplifier (A_v = V_o/V_s) |
+    | Feedback factor β | V_f/I_o (ohms) | V_f/V_o (no unit) |
+    | Gain with feedback | G_mf = G_m/(1 + βG_m) ≈ 1/β | A_vf = A_v/(1 + βA_v) ≈ 1/β |
+    | **Input resistance** | **increases**: R_if = R_i(1 + βG_m) | **increases**: R_if = R_i(1 + βA_v) |
+    | **Output resistance** | **increases**: R_of = R_o(1 + βG_m) | **decreases**: R_of = R_o/(1 + βA_v) |
+    | Behaves as | a good **voltage-controlled current source** (constant output current) | a good **voltage-controlled voltage source** (constant output voltage) |
+    | Example circuits | CE amplifier with **unbypassed emitter resistor**; FET amplifier with unbypassed source resistor | **emitter follower / source follower**; op-amp **non-inverting amplifier** |
+
+    **Common to both** (as negative feedback): gain reduced by the factor (1 + Aβ), gain stabilised against device and temperature variations, bandwidth increased by (1 + Aβ), distortion and noise reduced, and input resistance raised because of series mixing.
+
+    **Key difference:** the effect on **output resistance**: current sampling raises it; voltage sampling lowers it.
+  more:
+    - |
+      **In simple words:** Feedback makes the amplifier "care about" whatever is measured at the output and hold it steady. Measure the output voltage and the amplifier holds voltage steady, behaving like a stiff voltage source (low output resistance). Measure the output current and it holds current steady, behaving like a current source (high output resistance).
+    - |
+      **Memory hook:** "**Series raises, shunt lowers**" the resistance, at whichever end it is applied: series mixing raises R_in, shunt mixing lowers it; current (series) sampling raises R_out, voltage (shunt) sampling lowers it. Four topologies: voltage-series (voltage amplifier), current-series (transconductance), current-shunt (current amplifier), voltage-shunt (transresistance).
+
+2025-042-q24:
+  a: |
+    **Circuit considered:** CE amplifier with collector resistor R_C, emitter resistor R_E bypassed by C_E, and a capacitively coupled load R_L.
+
+    | Point | DC load line | AC load line |
+    |---|---|---|
+    | Meaning | locus of all possible (V_CE, I_C) points under **DC (no-signal)** conditions | locus of the instantaneous (v_CE, i_C) operating point **when an AC signal is applied** |
+    | Capacitors treated as | **open circuits** | **short circuits** (C_E shorts R_E; coupling capacitor connects R_L) |
+    | Resistance in collector-emitter loop | **R_DC = R_C + R_E** | **R_ac = R_C ∥ R_L** (R_E is bypassed, so it does not appear) |
+    | Equation | V_CE = V_CC − I_C(R_C + R_E) | v_ce = −i_c·R_ac, that is i_C = I_CQ + (V_CEQ − v_CE)/R_ac |
+    | Slope | −1/(R_C + R_E) | −1/R_ac (**steeper**, since R_ac < R_DC) |
+    | End points | V_CE(cut-off) = V_CC; I_C(sat) = V_CC/(R_C + R_E) | v_CE(max) = V_CEQ + I_CQ·R_ac; i_C(max) = I_CQ + V_CEQ/R_ac |
+    | Use | to fix and check the **Q-point** (biasing) | to find the **maximum undistorted output swing**, gain and clipping |
+
+    **Relationship between the two**
+    - Both lines **pass through the Q-point**, because with zero signal the AC operating point is the DC operating point.
+    - The AC load line is steeper. Maximum symmetrical swing is the smaller of V_CEQ and I_CQ·R_ac; for the largest swing the Q-point is placed at the **centre of the AC load line**: I_CQ = V_CC/(R_ac + R_DC).
+    - If R_E were **not bypassed** and there were no separate load, the two lines would coincide.
+
+    **Example:** V_CC = 12 V, R_C = 2 kΩ, R_E = 1 kΩ, R_L = 2 kΩ, I_CQ = 2 mA. DC line: 12 V to 4 mA, V_CEQ = 12 − 2 × 3 = 6 V. AC: R_ac = 1 kΩ; line through (6 V, 2 mA) reaching v_CE = 6 + 2 = 8 V and i_C = 2 + 6 = 8 mA. Maximum undistorted swing = 2 V peak (limited by cut-off).
+  more:
+    - |
+      **In simple words:** The DC load line is the road the transistor's resting point must sit on. When the signal arrives, the capacitors change the circuit as seen by the signal (they hide R_E and add the load), so the operating point runs up and down a different, steeper road that crosses the first one at the resting point.
+    - |
+      **Memory hook:** "DC: capacitors open, R_C + R_E. AC: capacitors shorted, R_C ∥ R_L." The emitter resistor stabilises the bias at DC, and the bypass capacitor hides it from the signal so the gain is not lost.
+
+2025-042-q25:
+  a: |
+    This entry also contains question 26 (pulse generation for a three-phase inverter with the 8051), which the scan ran together with question 25. Both are answered.
+
+    ## Internal program memory and data memory of the 8051
+
+    The 8051 follows the **Harvard architecture**: program memory and data memory are separate.
+
+    **Internal program memory (ROM): 4 KB**
+    - Addresses **0000H to 0FFFH**; holds the program code and constant tables. (8031: none, 8052: 8 KB.)
+    - Selected by the **EA pin**: EA = 1 runs from internal ROM (going to external ROM beyond 0FFFH); EA = 0 uses external ROM only. Expandable to **64 KB** using the 16-bit program counter; read with the PSEN signal.
+    - After reset the PC = 0000H. **Interrupt vectors:** external 0 at 0003H, timer 0 at 000BH, external 1 at 0013H, timer 1 at 001BH, serial at 0023H.
+
+    **Internal data memory (RAM): 128 bytes, 00H to 7FH**
+
+    | Address | Area | Details |
+    |---|---|---|
+    | 00H to 1FH | **Register banks** (32 bytes) | four banks of eight registers R0 to R7; bank chosen by bits RS1, RS0 of the PSW; bank 0 is the default; stack pointer starts at 07H |
+    | 20H to 2FH | **Bit-addressable area** (16 bytes) | 128 individually addressable bits, bit addresses 00H to 7FH |
+    | 30H to 7FH | **General-purpose (scratch-pad) RAM** (80 bytes) | variables and the stack |
+
+    **Special function registers (SFRs): 80H to FFH**
+    - 21 registers scattered in this range, reached by **direct addressing only**: ACC (E0H), B (F0H), PSW (D0H), SP (81H), DPL/DPH (82H/83H), P0 to P3 (80H, 90H, A0H, B0H), TMOD, TCON, TH0/TL0, TH1/TL1, SCON, SBUF, IE, IP, PCON.
+    - SFRs whose addresses end in 0 or 8 are bit-addressable.
+    - External data memory up to **64 KB** can be added, accessed with MOVX through DPTR (RD and WR signals).
+
+    ## Algorithm to generate inverter pulses with the 8051 (question 26)
+
+    The pulse-pattern figure is missing from the scan. The standard pattern for a three-phase VSI, **180° conduction (six-step) mode**, is assumed: each switch conducts for 180°, the two switches of a leg are complementary, and the three legs are 120° apart. Upper switches 1, 2, 3; lower switches 1′, 2′, 3′.
+
+    **Port assignment:** P1.0 → 1d, P1.1 → 2d, P1.2 → 3d, P1.3 → 1′d′, P1.4 → 2′d′, P1.5 → 3′d′.
+
+    | Step (60° each) | Switches ON | P1 pattern (P1.5 ... P1.0) | Hex |
+    |---|---|---|---|
+    | 1 | 1, 2′, 3 | 01 0101 | 15H |
+    | 2 | 1, 2′, 3′ | 11 0001 | 31H |
+    | 3 | 1, 2, 3′ | 10 0011 | 23H |
+    | 4 | 1′, 2, 3′ | 10 1010 | 2AH |
+    | 5 | 1′, 2, 3 | 00 1110 | 0EH |
+    | 6 | 1′, 2′, 3 | 01 1100 | 1CH |
+
+    **Algorithm**
+    1. Initialise: set the stack pointer; write 00H to P1 (all switches off); set Timer 0 in mode 1 (16-bit) through TMOD.
+    2. Store the six patterns in a **look-up table** in program memory; point DPTR to the table; set a counter R0 = 0.
+    3. Read the pattern: A ← table[R0] (MOVC A, @A+DPTR).
+    4. **Dead time:** first write 00H to P1 (or switch off only the outgoing device) and wait a few microseconds, so that the two switches of a leg are never on together (prevents shoot-through).
+    5. Output the pattern: P1 ← A.
+    6. Load the timer for a delay of **T/6** (for 50 Hz output: 20 ms/6 = **3.33 ms**), start it, and wait for the overflow flag TF0 (or use the timer interrupt); clear the flag.
+    7. Increment R0; if R0 = 6, reset R0 = 0.
+    8. Go to step 3 and repeat for ever.
+
+    The output frequency is changed by changing the timer reload value: f_out = 1/(6 × step delay).
+  steps:
+    - "**Step 1. Fix the output frequency.** 50 Hz → period 20 ms → six steps of 3.33 ms each."
+    - "**Step 2. Write the switching table.** Phase A upper switch is on for steps 1 to 3 and its lower switch for steps 4 to 6. Phase B is the same pattern delayed by two steps (120°); phase C by four steps (240°)."
+    - "**Step 3. Convert each row to a byte** according to the port wiring: for step 1, switches 1, 3 and 2′ are on → bits 0, 2 and 4 → 0001 0101 = 15H."
+    - "**Step 4. Timer value.** With a 12 MHz crystal one machine cycle is 1 μs; 3333 counts are needed; reload = 65536 − 3333 = 62203 = F2FBH (TH0 = F2H, TL0 = FBH)."
+    - "**Step 5. Main loop.** Read table entry → blank for dead time → output to port → wait for the timer → next entry; wrap after the sixth."
+    - "**Step 6. Check safety.** In every row exactly one switch of each leg is on (1 or 1′, 2 or 2′, 3 or 3′), never both."
+  more:
+    - |
+      **In simple words:** The 8051 keeps its program in one cupboard (ROM) and its working data in another (RAM). The RAM cupboard has three shelves: quick-use registers, a shelf of single on/off bits, and general storage; above them sit the control knobs (SFRs). For the inverter, the processor simply plays a six-line "song" on its port pins over and over, holding each line for one-sixth of a cycle.
+    - |
+      **Memory hooks:** 8051 = 4 KB ROM, 128 bytes RAM, 4 ports (32 I/O lines), 2 timers, 1 serial port, 5 interrupt sources. RAM map "**32 + 16 + 80**". Inverter: at any instant **three switches are on** in 180° mode (two in 120° mode); always insert dead time between complementary switches.
+
+2025-042-q27:
+  a: |
+    An **addressing mode** is the way an instruction specifies where its operand (data) is. The 8051 has the following modes.
+
+    | Mode | How the operand is given | Example | Meaning |
+    |---|---|---|---|
+    | **Immediate** | the data itself follows the opcode, marked with **#** | `MOV A, #25H` | A ← 25H |
+    | **Register** | operand is in a register R0 to R7 of the selected bank | `MOV A, R2` | A ← (R2) |
+    | **Direct** | the 8-bit **address** of an internal RAM location (00H to 7FH) or SFR is given | `MOV A, 40H` | A ← contents of RAM location 40H |
+    | **Register indirect** | R0 or R1 (or DPTR for external RAM) holds the **address**; marked with **@** | `MOV A, @R0` ; `MOVX A, @DPTR` | A ← contents of the location pointed to by R0 |
+    | **Indexed** | address = base register (DPTR or PC) + A; used to read **program memory** look-up tables | `MOVC A, @A+DPTR` | A ← code byte at address (A + DPTR) |
+    | **Relative** | an 8-bit signed offset (−128 to +127) is added to the PC; used for short jumps | `SJMP LOOP` ; `JZ NEXT` | PC ← PC + offset |
+    | **Absolute** | 11-bit address within the current 2 KB page | `AJMP addr11` ; `ACALL addr11` | jump or call within 2 KB |
+    | **Long** | full 16-bit address anywhere in 64 KB | `LJMP 2000H` ; `LCALL DELAY` | PC ← 2000H |
+    | **Bit (bit direct)** | address of a single bit in the bit-addressable RAM or SFRs | `SETB P1.0` ; `CLR C` | sets one bit |
+    | **Implied / register specific** | the operand is fixed by the opcode | `RLA` ; `CPL A` ; `SWAP A` | works on A only |
+
+    **Points to note**
+    - SFRs can be reached **only by direct addressing**.
+    - Only **R0 and R1** can be used as 8-bit pointers for indirect addressing; DPTR is the 16-bit pointer.
+    - Immediate data cannot be a destination; `MOV DPTR, #1234H` is the only 16-bit immediate load.
+    - The basic five usually asked for are **immediate, register, direct, register indirect and indexed**.
+  more:
+    - |
+      **In simple words:** These are different ways of telling a helper where to find something. Immediate: "here it is, in my hand". Register: "it is in drawer R2". Direct: "it is in locker number 40". Indirect: "the locker number is written on the slip in drawer R0". Indexed: "start at the table and count A entries forward".
+    - |
+      **Memory hook:** the symbols give the mode away: **#** = immediate, **@** = indirect, **@A+** = indexed, a bare number = direct, Rn = register. Indexed mode is the only way to read constants stored in ROM (MOVC).
+
+2025-042-q28:
+  a: |
+    **Data processing instructions of the ARM processor**
+
+    These instructions manipulate data **within registers**; they do not access memory (ARM is a load-store architecture). General form:
+
+    `<opcode>{cond}{S} Rd, Rn, <Operand2>`
+
+    - **Rd** = destination register, **Rn** = first operand register, **Operand2** = a register, a **shifted register** (by the barrel shifter) or an **immediate** value (8 bits rotated right by an even amount).
+    - **{cond}** makes the instruction conditional (EQ, NE, GT, LT...). **{S}** makes it update the flags **N, Z, C, V** in the CPSR.
+
+    | Group | Instructions | Operation |
+    |---|---|---|
+    | **Move** | `MOV Rd, op2` ; `MVN Rd, op2` | Rd ← op2 ; Rd ← NOT op2 |
+    | **Arithmetic** | `ADD`, `ADC` | Rd ← Rn + op2 (+ carry) |
+    | | `SUB`, `SBC` | Rd ← Rn − op2 (− NOT carry) |
+    | | `RSB`, `RSC` | reverse subtract: Rd ← op2 − Rn |
+    | **Logical** | `AND`, `ORR`, `EOR` | bitwise AND, OR, exclusive OR |
+    | | `BIC` | bit clear: Rd ← Rn AND NOT op2 |
+    | **Comparison** (no result stored, flags always set) | `CMP Rn, op2` | flags from Rn − op2 |
+    | | `CMN Rn, op2` | flags from Rn + op2 |
+    | | `TST Rn, op2` | flags from Rn AND op2 |
+    | | `TEQ Rn, op2` | flags from Rn EOR op2 |
+    | **Multiply** | `MUL Rd, Rm, Rs` ; `MLA Rd, Rm, Rs, Rn` | Rd ← Rm × Rs ; Rd ← Rm × Rs + Rn |
+    | | `UMULL`, `SMULL`, `UMLAL`, `SMLAL` | 64-bit unsigned or signed multiply (and accumulate) |
+
+    **Barrel shifter operations on Operand2:** LSL (logical shift left), LSR (logical shift right), ASR (arithmetic shift right), ROR (rotate right), RRX (rotate right through carry).
+
+    **Examples**
+
+    ```
+    MOV   R0, #10          ; R0 = 10
+    ADD   R2, R0, R1       ; R2 = R0 + R1
+    ADDS  R2, R0, R1       ; same, and update flags
+    SUB   R3, R3, #1       ; R3 = R3 - 1
+    RSB   R0, R0, #0       ; R0 = -R0
+    ADD   R0, R1, R1, LSL #2   ; R0 = R1 + 4*R1 = 5*R1
+    AND   R4, R4, #0xFF    ; keep the low byte
+    BIC   R5, R5, #0x80    ; clear bit 7
+    CMP   R0, #5           ; compare R0 with 5
+    ADDEQ R1, R1, #1       ; add only if they were equal
+    ```
+
+    **Special features:** three-address format; every instruction can be conditional (fewer branches); flags change only when S is specified; a shift can be combined with another operation in a single instruction.
+  more:
+    - |
+      **In simple words:** These are the ARM's "calculator" instructions: move, add, subtract, AND/OR/XOR, compare and multiply. They always work on numbers already sitting in registers. Uniquely, ARM lets each instruction also shift one operand for free and run only if a condition is true.
+    - |
+      **Memory hook:** 16 basic opcodes in four families: **Move** (MOV, MVN), **Arithmetic** (ADD, ADC, SUB, SBC, RSB, RSC), **Logic** (AND, ORR, EOR, BIC), **Compare** (CMP, CMN, TST, TEQ). The four compare instructions are just SUB, ADD, AND, EOR "without keeping the answer".
+
+2025-042-q29:
+  a: |
+    The figure is only partly legible in the scan: an op-amp with a **0.6 mA current source**, a **10 kΩ** resistor, and a **40 kΩ / 60 kΩ** pair, with node voltages v₁, v₂ and output v₀. The most consistent reading is:
+
+    - the 0.6 mA source drives the **inverting input** (node v₁);
+    - the 10 kΩ resistor is the **feedback** resistor from v₀ to v₁;
+    - the 40 kΩ (from v₀ to v₂) and 60 kΩ (from v₂ to ground) resistors form a **divider feeding the non-inverting input** (node v₂).
+
+    **Ideal op-amp rules:** no current enters either input; with negative feedback v₁ = v₂.
+
+    | Relation | Equation |
+    |---|---|
+    | Divider | v₂ = v₀ × 60/(40 + 60) = 0.6·v₀ |
+    | Virtual short | v₁ = v₂ |
+    | KCL at v₁ (0.6 mA flows on through 10 kΩ to the output) | v₀ = v₁ − (0.6 mA)(10 kΩ) = v₁ − 6 |
+
+    Solving: v₀ = 0.6·v₀ − 6, so 0.4·v₀ = −6.
+
+    **v₀ = −15 V, v₁ = v₂ = −9 V**
+
+    (If in your figure the current source points the other way, all three signs reverse: v₀ = +15 V, v₁ = v₂ = +9 V. If the connections differ, apply the same two rules and one KCL equation.)
+  steps:
+    - "**Step 1. Write the two golden rules.** i₊ = i₋ = 0 and v₊ = v₋ (negative feedback present)."
+    - "**Step 2. Non-inverting input.** No current enters it, so the 40 kΩ and 60 kΩ form an unloaded divider: v₂ = 0.6·v₀."
+    - "**Step 3. Inverting input.** No current enters it, so the whole 0.6 mA flows through the 10 kΩ feedback resistor: v₁ − v₀ = 0.6 mA × 10 kΩ = 6 V."
+    - "**Step 4. Equate v₁ and v₂.** 0.6·v₀ = v₀ + 6."
+    - "**Step 5. Solve.** v₀ = −15 V; v₁ = v₂ = −9 V."
+    - "**Step 6. Check.** Current in 10 kΩ = (−9 − (−15))/10 kΩ = 0.6 mA. Divider: −15 × 0.6 = −9 V. Consistent."
+  more:
+    - |
+      **In simple words:** An ideal op-amp does whatever is needed at its output to make its two inputs equal, and it takes no current at either input. So the source current has only one path, through the feedback resistor, and the divider is not loaded. Two simple equations then give everything.
+    - |
+      **Exam tip:** in every op-amp problem write (1) v₊ from whatever is connected to the non-inverting input, (2) v₋ = v₊, (3) one KCL equation at the inverting node. Always check that the answer is within the supply rails (±15 V typically); here −15 V is right at the limit of a ±15 V supply.
+
+2025-042-q30:
+  a: |
+    **Required:** V_sum = v₁ + v₂ and V_dif = v₁ − v₂, using only two op-amps and as few components as possible.
+
+    **Design (two op-amps, six equal resistors R, for example 10 kΩ)**
+
+    **Op-amp A: difference amplifier → V_dif**
+    - v₂ → R → inverting input; R from output to inverting input (feedback).
+    - v₁ → R → non-inverting input; R from non-inverting input to ground.
+    - Output: **V_dif = v₁ − v₂**
+
+    **Op-amp B: produces V_sum from v₁ and V_dif**
+    - v₁ connected **directly** to the non-inverting input.
+    - V_dif → R → inverting input; R from output to inverting input.
+    - Output: V_sum = v₁(1 + R/R) − V_dif(R/R) = 2v₁ − (v₁ − v₂) = **v₁ + v₂**
+
+    **Why this is economical:** a separate non-inverting summer would need four resistors and a separate difference amplifier another four (eight in all). Re-using V_dif to form the sum needs only two resistors for the second stage: **six resistors in total**.
+
+    **Check with numbers:** v₁ = 3 V, v₂ = 1 V → V_dif = 2 V; V_sum = 2 × 3 − 2 = 4 V. Correct.
+
+    **Practical notes:** use matched (1 % or better) resistors, since accuracy and common-mode rejection depend on the ratios; the sources should have low output resistance (or be buffered), because the difference amplifier's inputs draw current.
+  steps:
+    - "**Step 1. Difference amplifier (op-amp A).** Non-inverting input voltage = v₁/2 (equal divider). Inverting input is at the same voltage. Current from v₂: (v₂ − v₁/2)/R flows through the feedback resistor."
+    - "**Step 2. Output of A.** V_dif = v₁/2 − (v₂ − v₁/2) = v₁ − v₂."
+    - "**Step 3. Look for a cheap way to get the sum.** v₁ + v₂ = 2v₁ − (v₁ − v₂) = 2v₁ − V_dif."
+    - "**Step 4. Build 2v₁ − V_dif (op-amp B).** A single op-amp with equal input and feedback resistors gives gain +2 to the signal on its non-inverting input and gain −1 to the signal on its inverting resistor."
+    - "**Step 5. Output of B.** By superposition: 2v₁ − V_dif = v₁ + v₂."
+    - "**Step 6. Count parts.** Two op-amps and six resistors of the same value."
+  more:
+    - |
+      **In simple words:** First make "the difference" with a standard subtractor. Then notice a trick of arithmetic: twice the first number minus the difference equals the sum. One more op-amp with just two resistors does "twice this, minus that".
+    - |
+      **Gain rules to remember for one op-amp with R_in and R_f:** a signal through R_in to the inverting input gets gain −R_f/R_in; a signal applied directly to the non-inverting input gets gain 1 + R_f/R_in. With equal resistors: −1 and +2.
+
+2025-042-q31:
+  a: |
+    The circuit figure is missing from the scan. The standard **linearised strain-gauge bridge** (the one whose output is exactly proportional to δ) is the bridge with the gauge placed in the **feedback path of an op-amp**; the proof is given for it, along with the contrast with the ordinary bridge.
+
+    **Why an ordinary bridge is not linear**
+
+    Quarter bridge with three resistors R, one gauge R(1 + δ) and excitation V:
+
+    v₀ = V·[ (1 + δ)/(2 + δ) − ½ ] = **(V/4)·δ/(1 + δ/2)**
+
+    The δ in the denominator makes the output non-linear (it is only approximately Vδ/4 for small δ).
+
+    **Linearised (active) bridge**
+
+    Circuit: reference voltage V. Left arm: R from V to node A, R from node A to ground, node A to the non-inverting input. Right arm: R from V to the inverting input (node B); the **gauge R(1 + δ) connected from node B to the op-amp output v₀**.
+
+    **Proof**
+    1. Non-inverting input: v₊ = V/2 (equal divider, no input current).
+    2. Virtual short: v₋ = V/2.
+    3. Current into node B through R: I = (V − V/2)/R = **V/(2R)**. This current is **constant**: it does not depend on δ.
+    4. No current enters the op-amp, so the same I flows through the gauge: v₋ − v₀ = I·R(1 + δ) = (V/2)(1 + δ).
+    5. v₀ = V/2 − (V/2)(1 + δ)
+
+    **v₀ = −(V/2)·δ**
+
+    The output is **exactly proportional to δ** for any size of δ: the circuit is linear. Its sensitivity (V/2) is also twice that of the passive quarter bridge (V/4).
+
+    **Reason for linearity:** the op-amp forces a **constant current** through the gauge, so the voltage across it is strictly proportional to its resistance; the fixed part (V/2) is cancelled by the reference arm, leaving only the δ term.
+
+    Since δ = ΔR/R = (gauge factor) × strain, v₀ is linear in strain as well.
+  steps:
+    - "**Step 1. Identify the op-amp input voltages.** The arm without the gauge fixes v₊ (here V/2)."
+    - "**Step 2. Apply the virtual short.** v₋ = v₊."
+    - "**Step 3. Find the current into the inverting node.** It depends only on fixed resistors and V, so it is constant."
+    - "**Step 4. Push that current through the gauge R(1 + δ).** Voltage across the gauge = I·R(1 + δ)."
+    - "**Step 5. Write v₀.** v₀ = v₋ − I·R(1 + δ) = V/2 − (V/2)(1 + δ) = −Vδ/2."
+    - "**Step 6. Conclude.** v₀ contains δ only to the first power and no δ in any denominator, so v₀ ∝ δ: linear."
+  more:
+    - |
+      **In simple words:** In a plain bridge, when the gauge resistance changes, the current through it changes too, and the two changes multiply to give a slightly curved response. The op-amp holds the gauge current rock steady, so voltage follows resistance in a perfectly straight line.
+    - |
+      **Other ways to get a linear bridge output:** use a **half bridge** with two active gauges in opposite arms (one in tension, one in compression) or a **full bridge** with four active gauges: v₀ = V·δ/2 and V·δ respectively, exactly linear and also temperature-compensated; or excite the bridge with a constant current.
+
+2025-042-q32:
+  a: |
+    The phrase "three-input" is unusual; the standard circuit meant is the **three-op-amp instrumentation amplifier**, which has two signal inputs (V₁, V₂) and a reference terminal. It is designed and derived below.
+
+    **Circuit**
+
+    **Input stage (two non-inverting buffers with shared gain resistor)**
+    - Op-amp A1: V₁ to its non-inverting input. Op-amp A2: V₂ to its non-inverting input.
+    - A resistor **R_G** joins the two inverting inputs.
+    - Feedback resistor **R₁** from each op-amp's output to its own inverting input.
+
+    **Output stage (difference amplifier, op-amp A3)**
+    - Output of A1 (V_o1) → **R₂** → inverting input of A3; **R₃** from A3's output to its inverting input.
+    - Output of A2 (V_o2) → **R₂** → non-inverting input of A3; **R₃** from the non-inverting input to ground (the reference terminal).
+
+    **Derivation**
+    1. Virtual short in A1 and A2: the voltages at the two ends of R_G are V₁ and V₂.
+    2. Current through R_G: I = (V₁ − V₂)/R_G. No current enters the op-amps, so the same I flows through both resistors R₁.
+    3. V_o1 = V₁ + I·R₁, V_o2 = V₂ − I·R₁.
+    4. V_o2 − V_o1 = (V₂ − V₁) − 2I·R₁ = (V₂ − V₁)(1 + 2R₁/R_G).
+    5. Difference amplifier: V_o = (R₃/R₂)(V_o2 − V_o1).
+
+    **V_o = (R₃/R₂)·(1 + 2R₁/R_G)·(V₂ − V₁)**
+
+    With R₂ = R₃: V_o = (1 + 2R₁/R_G)(V₂ − V₁). If the reference terminal is at V_ref instead of ground, V_ref is added to the output.
+
+    **Design example (gain 101):** R₁ = 25 kΩ, R₂ = R₃ = 10 kΩ, R_G = 2R₁/(101 − 1) = **500 Ω**.
+
+    **Features**
+    - **Very high input impedance** at both inputs (signals go straight to non-inverting inputs).
+    - **High CMRR:** a common-mode input produces no current in R_G, so the first stage passes it with gain 1 while the differential signal gets gain (1 + 2R₁/R_G); the difference stage then rejects it.
+    - Gain set by the **single resistor R_G** without disturbing the matching.
+    - Low offset and drift; used with bridges, strain gauges, thermocouples and biomedical signals (ECG).
+  steps:
+    - "**Step 1. Voltages across R_G.** Each input op-amp forces its inverting input to equal its non-inverting input: V₁ and V₂."
+    - "**Step 2. Current in R_G.** I = (V₁ − V₂)/R_G."
+    - "**Step 3. Outputs of the first stage.** The same current flows through R₁, R_G, R₁ in series: V_o1 − V_o2 = I(2R₁ + R_G) = (V₁ − V₂)(1 + 2R₁/R_G)."
+    - "**Step 4. Second stage.** A difference amplifier with resistors R₂ (input) and R₃ (feedback and ground) gives V_o = (R₃/R₂)(V_o2 − V_o1)."
+    - "**Step 5. Combine.** V_o = (R₃/R₂)(1 + 2R₁/R_G)(V₂ − V₁)."
+    - "**Step 6. Check common mode.** V₁ = V₂ = V_cm gives I = 0, V_o1 = V_o2 = V_cm, and V_o = 0."
+  more:
+    - |
+      **In simple words:** It is a very careful subtractor. Two buffer amplifiers at the front make sure the delicate sensor is not loaded at all and amplify only the **difference** between the two wires; the third amplifier then subtracts, throwing away whatever is common to both wires, such as mains hum.
+    - |
+      **Memory hook:** gain = (1 + 2R₁/R_G) × (R₃/R₂): "one plus two R over R_G". One resistor sets the gain. Compared with a single op-amp difference amplifier, it offers far higher input impedance, easy gain change and much better CMRR.
+
+2025-042-q33:
+  a: |
+    **Reading of the garbled question:** the transfer function printed as "G(s) = s + 20" has lost its fraction bar; a first-order system **G(s) = K/(s + 20)** is intended. The answer is given for the general K and for the two usual cases.
+
+    **Input:** step of magnitude 0.1, R(s) = 0.1/s.
+
+    **Output:** C(s) = G(s)·R(s) = 0.1K/[s(s + 20)]
+
+    Partial fractions: C(s) = (0.1K/20)·[1/s − 1/(s + 20)]
+
+    **c(t) = (0.1K/20)·(1 − e^(−20t)), t ≥ 0**
+
+    | If G(s) is | Step response | Final value |
+    |---|---|---|
+    | **1/(s + 20)** | **c(t) = 0.005·(1 − e^(−20t))** | 0.005 |
+    | **20/(s + 20)** (unity DC gain) | **c(t) = 0.1·(1 − e^(−20t))** | 0.1 |
+
+    **Characteristics**
+    - Pole at s = −20; **time constant τ = 1/20 = 0.05 s**.
+    - The output rises exponentially without overshoot: 63.2 % of the final value at t = 0.05 s, 98 % at 4τ = **0.2 s** (settling time).
+    - Rise time (10 % to 90 %) = 2.2τ = 0.11 s.
+    - Final value = 0.1 × G(0) = 0.1K/20.
+
+    (If the transfer function really were the improper G(s) = s + 20, then C(s) = 0.1 + 2/s and c(t) = 0.1·δ(t) + 2·u(t): an impulse plus a step of height 2.)
+  steps:
+    - "**Step 1. Laplace transform of the input.** Step of size 0.1: R(s) = 0.1/s."
+    - "**Step 2. Output in the s-domain.** C(s) = G(s)R(s) = 0.1K/[s(s + 20)]."
+    - "**Step 3. Partial fractions.** A/s + B/(s + 20) with A = 0.1K/20 and B = −0.1K/20."
+    - "**Step 4. Inverse transform.** 1/s ↔ 1, 1/(s + 20) ↔ e^(−20t). So c(t) = (0.1K/20)(1 − e^(−20t))."
+    - "**Step 5. Check the ends.** c(0) = 0. c(∞) = 0.1K/20, which agrees with the final value theorem: lim s·C(s) as s → 0."
+    - "**Step 6. Put in K.** K = 1 gives 0.005(1 − e^(−20t)); K = 20 gives 0.1(1 − e^(−20t))."
+  more:
+    - |
+      **In simple words:** A first-order system responds to a sudden change like a cup of hot tea cooling to room temperature: fast at first, then slower and slower, never overshooting. The number next to s (here 20) tells the speed: the time constant is 1/20 second.
+    - |
+      **Memory hook:** first-order step response = final value × (1 − e^(−t/τ)). After 1τ: 63.2 %; 2τ: 86.5 %; 3τ: 95 %; 4τ: 98.2 %; 5τ: 99.3 %.
+
+2025-042-q34:
+  a: |
+    **Reading of the garbled question:** F(s) = (s + k₂)/(s⁴ + 2s³ + 2s² + 2s − k₁).
+
+    Stability depends only on the **poles**, the roots of the denominator:
+
+    **s⁴ + 2s³ + 2s² + 2s − k₁ = 0**
+
+    **Routh array**
+
+    | Row | Column 1 | Column 2 | Column 3 |
+    |---|---|---|---|
+    | s⁴ | 1 | 2 | −k₁ |
+    | s³ | 2 | 2 | |
+    | s² | 1 | −k₁ | |
+    | s¹ | 2 + 2k₁ | | |
+    | s⁰ | −k₁ | | |
+
+    **Conditions (all first-column entries positive)**
+    - 2 + 2k₁ > 0 → **k₁ > −1**
+    - −k₁ > 0 → **k₁ < 0**
+
+    **Result**
+    - **−1 < k₁ < 0**
+    - **k₂ can be any real number**: k₂ only fixes the zero at s = −k₂, and zeros do not affect stability. (A positive k₂ puts the zero in the left half plane, giving a minimum-phase system; a negative k₂ gives a non-minimum-phase but still stable system.)
+
+    **Boundary cases (not stable in the strict sense)**
+    - k₁ = 0: constant term vanishes, a pole at the origin (marginal).
+    - k₁ = −1: the s¹ row becomes zero; auxiliary equation s² + 1 = 0 gives poles at s = ±j (sustained oscillation at 1 rad/s).
+  steps:
+    - "**Step 1. Necessary condition.** All coefficients must be present and of the same sign: −k₁ > 0, so k₁ < 0."
+    - "**Step 2. First two rows.** s⁴: 1, 2, −k₁. s³: 2, 2, 0."
+    - "**Step 3. s² row.** (2×2 − 1×2)/2 = 1; (2×(−k₁) − 1×0)/2 = −k₁."
+    - "**Step 4. s¹ row.** (1×2 − 2×(−k₁))/1 = 2 + 2k₁."
+    - "**Step 5. s⁰ row.** −k₁."
+    - "**Step 6. Combine.** 2 + 2k₁ > 0 and −k₁ > 0 give −1 < k₁ < 0. k₂ does not appear in the array, so it is unrestricted."
+  more:
+    - |
+      **In simple words:** Whether a system settles down or runs away is decided entirely by the bottom line (denominator) of its transfer function. The top line (where k₂ lives) only shapes the response; it cannot make a stable system unstable. Routh's table shows the bottom line is "safe" only when k₁ lies between −1 and 0.
+    - |
+      **Exam tip:** one subtle point is pole-zero cancellation: a zero placed exactly on an unstable pole would hide it from the transfer function but not make the system internally stable. That is why the answer keeps k₁ in the range where **all** poles are in the left half plane and lets k₂ be free.
+
+2025-042-q35:
+  a: |
+    **Reading of the garbled matrices:**
+
+    ẋ = A·x + B·u, y = C·x + D·u with
+
+    - A = [−δ, 0; 0, δ]
+    - B = [1; 1]
+    - C = [1, 1]
+    - D = 1
+
+    **Transfer function:** G(s) = C·(sI − A)⁻¹·B + D
+
+    Because A is diagonal, (sI − A)⁻¹ = diag[1/(s + δ), 1/(s − δ)].
+
+    G(s) = 1/(s + δ) + 1/(s − δ) + 1 = 2s/(s² − δ²) + 1
+
+    **G(s) = Y(s)/U(s) = (s² + 2s − δ²)/(s² − δ²)**
+
+    **Remarks**
+    - Poles at **s = +δ and s = −δ**: for any δ ≠ 0 one pole lies in the right half plane, so the system is **unstable**.
+    - For δ = 0: A = 0, G(s) = 1 + 2/s (the two modes coincide; the realisation is then not minimal).
+    - The direct term D = 1 makes numerator and denominator of equal degree (a proper but not strictly proper transfer function).
+  steps:
+    - "**Step 1. Form sI − A.** [s + δ, 0; 0, s − δ]."
+    - "**Step 2. Invert.** A diagonal matrix is inverted element by element: diag[1/(s + δ), 1/(s − δ)]."
+    - "**Step 3. Multiply by B.** (sI − A)⁻¹B = [1/(s + δ); 1/(s − δ)]."
+    - "**Step 4. Multiply by C.** C × that = 1/(s + δ) + 1/(s − δ) = [(s − δ) + (s + δ)]/(s² − δ²) = 2s/(s² − δ²)."
+    - "**Step 5. Add D.** G(s) = 2s/(s² − δ²) + 1 = (s² + 2s − δ²)/(s² − δ²)."
+    - "**Step 6. Check.** As s → ∞, G → 1 = D. Correct."
+  more:
+    - |
+      **In simple words:** The state-space form describes the system by its internal variables; the transfer function describes only "what comes out for what goes in". Here the two internal variables do not interact (diagonal A), so each contributes its own simple term, and the direct path from input to output adds 1.
+    - |
+      **Memory hook:** G(s) = C(sI − A)⁻¹B + D. The poles of G(s) are eigenvalues of A (here −δ and +δ). For a diagonal A with eigenvalues λᵢ: G(s) = Σ cᵢbᵢ/(s − λᵢ) + D.
+
+2025-042-q36:
+  a: |
+    **System:** ẋ₁ = 2x₁ + 5x₂, ẋ₂ = 4x₁ + 7x₂ + α·u, y = φ·x₁
+
+    - A = [2, 5; 4, 7]
+    - B = [0; α]
+    - C = [φ, 0]
+
+    **Kalman's test for controllability**
+
+    Q_c = [B, AB]. AB = [2×0 + 5α; 4×0 + 7α] = [5α; 7α]
+
+    Q_c = [0, 5α; α, 7α], det(Q_c) = 0×7α − 5α×α = **−5α²**
+
+    Controllable if rank Q_c = 2, that is det ≠ 0: **α ≠ 0**
+
+    **Kalman's test for observability**
+
+    Q_o = [C; CA]. CA = [φ×2 + 0×4, φ×5 + 0×7] = [2φ, 5φ]
+
+    Q_o = [φ, 0; 2φ, 5φ], det(Q_o) = φ×5φ − 0 = **5φ²**
+
+    Observable if rank Q_o = 2: **φ ≠ 0**
+
+    **Condition for the system to be both controllable and observable:**
+
+    **α ≠ 0 and φ ≠ 0** (any non-zero real values)
+
+    **Justification in physical terms**
+    - α = 0 disconnects the input from the system entirely, so no state can be steered.
+    - With α ≠ 0 the input drives x₂ directly, and x₂ drives x₁ through the coupling term 5x₂, so both states can be controlled.
+    - φ = 0 makes the output identically zero, so nothing can be observed.
+    - With φ ≠ 0 the output shows x₁ directly, and since ẋ₁ contains 5x₂, x₂ can be deduced from how x₁ changes.
+  steps:
+    - "**Step 1. Write A, B, C from the equations.**"
+    - "**Step 2. Compute AB.** [5α; 7α]."
+    - "**Step 3. Controllability matrix and determinant.** [B AB] has determinant −5α². Non-zero if and only if α ≠ 0."
+    - "**Step 4. Compute CA.** [2φ, 5φ]."
+    - "**Step 5. Observability matrix and determinant.** [C; CA] has determinant 5φ². Non-zero if and only if φ ≠ 0."
+    - "**Step 6. Combine.** Both conditions together: α ≠ 0 and φ ≠ 0."
+  more:
+    - |
+      **In simple words:** Controllable means the input can push every state where we want; observable means the output lets us work out every state. Here the input enters at x₂ and the output reads x₁, and the two states are linked to each other, so everything is reachable and visible as long as the input and output connections are not zero.
+    - |
+      **Memory hook:** controllability: rank [B AB A²B ... Aⁿ⁻¹B] = n. Observability: rank of [C; CA; ...; CAⁿ⁻¹] = n. A system that is both gives a **minimal realisation**: no pole-zero cancellation in its transfer function.
+
+2025-042-q37:
+  a: |
+    **Reflex klystron versus other cavity devices** (the two-cavity klystron and passive cavity resonators)
+
+    A **cavity resonator** by itself is a **passive** metal enclosure that stores electromagnetic energy at its resonant frequency (a microwave tuned circuit). A **reflex klystron** is an **active** vacuum tube that uses one such cavity together with an electron beam to **generate** microwaves.
+
+    | Feature | Reflex klystron | Two-cavity (or multi-cavity) klystron / plain cavity |
+    |---|---|---|
+    | Number of cavities | **one** cavity, used as both buncher and catcher | two or more: separate **buncher** and **catcher** cavities (a plain resonator has no beam at all) |
+    | Function | **oscillator** only | basically an **amplifier** (oscillates only with external feedback); a plain cavity only resonates or filters |
+    | Feedback | **internal**: the electron beam itself returns to the same cavity | external feedback path needed for oscillation |
+    | Special electrode | **repeller (reflector)** at a negative voltage, which turns the electrons back | collector at positive potential; no repeller |
+    | Electron path | beam passes the cavity gap **twice** (forward and return) | beam passes each cavity once, in one direction |
+    | Bunching | in the **repeller space**, by velocity modulation followed by reflection; bunch forms around the electron that passed the gap as the field went from accelerating to retarding | in the **drift space** between the cavities |
+    | Condition for oscillation | round-trip transit time in the repeller space = **(n + ¾) cycles**, n = 0, 1, 2 ... (the modes) so that the returning bunch meets a retarding field and gives up energy | bunches must reach the catcher gap when its field is retarding |
+    | Tuning | **mechanical** (changing the cavity) and **electronic** (varying the repeller voltage, a few tens of MHz) | mechanical tuning of each cavity |
+    | Power and efficiency | **low**: 10 mW to a few watts, efficiency about 10 to 20 % (theoretical maximum 22.8 %) | high: kilowatts to megawatts, efficiency 40 % or more |
+    | Frequency range | about 1 to 25 GHz and beyond | 0.5 to 100 GHz |
+    | Uses | local oscillator in microwave receivers and radar, laboratory signal source, pump for parametric amplifiers | high-power amplifier in radar, TV and satellite transmitters, accelerators |
+
+    **Summary of the differences:** a reflex klystron (1) uses a **single re-entrant cavity**, (2) has a **repeller** that sends the beam back, giving **built-in feedback**, (3) therefore works as a compact, **electronically tunable low-power oscillator**, whereas other cavity arrangements are either passive resonators or multi-cavity amplifiers.
+  more:
+    - |
+      **In simple words:** A cavity is like a bell: it rings at one note but needs something to strike it. In a reflex klystron, a stream of electrons passes through the bell's mouth, is bounced back by a negatively charged plate, and returns in bunches timed to give the bell a push on every swing. So a single bell keeps itself ringing.
+    - |
+      **Memory hook:** "Reflex = reflect: one cavity, one repeller, one job (oscillate)." Mode condition: transit time = n + ¾ cycles. Changing the repeller voltage changes the mode, the power and slightly the frequency, which is useful for electronic tuning and frequency modulation. Today it is largely replaced by Gunn diodes and other solid-state sources.
+
+2025-042-q38:
+  a: |
+    **Inverted-F antenna (IFA) and its planar form (PIFA)**
+
+    **Structure**
+    - It is derived from a **quarter-wave monopole** that has been **bent parallel to the ground plane** to reduce height (giving an inverted-L antenna), with a **shorting stub** added.
+    - Three parts over a **ground plane** (the phone's circuit board):
+      1. a **horizontal radiating arm**, about **λ/4** long, parallel to the ground plane at a small height h;
+      2. a **shorting pin or strip** connecting one end of the arm to the ground plane;
+      3. a **feed pin** (from the transmitter/receiver) connected to the arm a short distance from the shorted end.
+    - Seen from the side, the two vertical pieces and the long arm look like the letter **F lying on its side**, hence the name.
+    - In the **PIFA** the wire arm is replaced by a **flat metal patch**, giving wider bandwidth; slots in the patch create several resonances for multi-band operation.
+
+    **Working principle**
+    - The arm and the ground plane form a **quarter-wavelength resonator**: short-circuited at one end (voltage zero, current maximum) and open at the other (voltage maximum, current zero). Resonance: **L + h ≈ λ/4** (for a PIFA patch, L + W ≈ λ/4).
+    - Bending the monopole close to the ground adds **capacitance**, which would make matching difficult. The **shorting stub adds parallel inductance** that cancels this capacitance.
+    - The input impedance varies along the arm from **zero at the shorted end to very high at the open end**. By choosing the **feed position**, the impedance is set to **50 Ω without any external matching network**.
+    - Radiation comes from the currents on the arm, the vertical parts and, importantly, the **ground plane** (the whole phone board radiates). The pattern is nearly **omnidirectional**, with both vertical and horizontal polarisation components.
+
+    **Why it is used in mobile phones**
+    - **Low profile and compact:** fits inside the handset, can be printed on the board.
+    - **Easy impedance matching** by feed placement.
+    - **Mixed polarisation and near-omnidirectional pattern:** works in any orientation of the phone and in multipath conditions.
+    - **Lower radiation towards the user's head** (lower SAR), since the ground plane lies between the antenna and the head.
+    - Easily made **multi-band** (GSM, LTE, Wi-Fi, Bluetooth, GPS) and cheap to manufacture.
+
+    **Limitations:** narrow bandwidth (improved by greater height or a wider patch), performance depends on the size of the ground plane, and detuning by the user's hand.
+  more:
+    - |
+      **In simple words:** Take the old pull-out aerial of a phone, fold it over so it lies flat inside the case, and tie one end to the metal board. Folding it would normally upset the tuning; the tied end corrects that, and the place where the signal wire is attached is chosen so the radio sees just the right load.
+    - |
+      **Memory hook:** "IFA = bent quarter-wave monopole + shorting pin + offset feed." Short end: zero impedance; open end: high impedance; feed in between for 50 Ω. Example: at 2.4 GHz, λ = 12.5 cm, so the arm is only about 3 cm long.
+
+2025-042-q39:
+  a: |
+    **TCP/IP protocol suite: layered architecture**
+
+    | Layer | Functions | Protocols | Data unit |
+    |---|---|---|---|
+    | **Application** | services used directly by programs and users; combines the OSI application, presentation and session layers | HTTP/HTTPS, FTP, SMTP, DNS, DHCP, SSH, SNMP | message |
+    | **Transport** | **process-to-process** delivery using port numbers; segmentation and reassembly; reliability, flow control and congestion control (TCP) or fast connectionless delivery (UDP) | TCP, UDP | segment / datagram |
+    | **Internet (network)** | **host-to-host** delivery across networks: logical (IP) addressing, **routing**, fragmentation; best-effort, connectionless | IPv4, IPv6, ICMP, ARP, routing protocols (OSPF, BGP) | packet (datagram) |
+    | **Network access (link + physical)** | delivery over one physical link: framing, MAC addressing, error detection, media access, transmission of bits | Ethernet, Wi-Fi (802.11), PPP | frame / bits |
+
+    Each layer adds its own header (**encapsulation**) at the sender and removes it at the receiver.
+
+    **How reliable transmission is ensured (TCP)**
+    - **Connection establishment:** three-way handshake (SYN, SYN-ACK, ACK); orderly release with FIN.
+    - **Sequence numbers** on every byte: the receiver reorders segments and discards duplicates.
+    - **Acknowledgements** (cumulative, and selective with SACK) confirm receipt.
+    - **Retransmission** of lost segments, on **time-out** (adaptive timer based on measured round-trip time) or on three duplicate ACKs (fast retransmit).
+    - **Flow control:** sliding window; the receiver advertises its window so that it is not overrun.
+
+    **Error handling**
+    - **Checksums** in the TCP, UDP and IPv4 headers; **CRC** (frame check sequence) at the link layer. Corrupted data are discarded and then recovered by TCP retransmission.
+    - **ICMP** reports problems such as destination unreachable and time exceeded; the **TTL** field stops packets looping for ever.
+
+    **Congestion control (TCP)**
+    - **Slow start:** congestion window doubles each round trip up to a threshold.
+    - **Congestion avoidance:** additive increase, multiplicative decrease (AIMD).
+    - **Fast retransmit and fast recovery** on duplicate ACKs.
+    - Network assistance: **Explicit Congestion Notification (ECN)** and active queue management (RED) in routers. Modern variants: CUBIC, BBR.
+
+    **Security mechanisms**
+    The original suite had no built-in security; protection is added at each layer:
+
+    | Layer | Mechanism |
+    |---|---|
+    | Application | HTTPS, SSH, DNSSEC, S/MIME, PGP |
+    | Transport | **TLS/SSL** (encryption, authentication, integrity) |
+    | Internet | **IPsec** (AH and ESP), VPNs |
+    | Link | WPA2/WPA3 for Wi-Fi, MACsec, port security |
+    | Across layers | firewalls, intrusion detection/prevention systems, NAT, SYN cookies against SYN-flood attacks, rate limiting against denial of service |
+  more:
+    - |
+      **In simple words:** Sending data on the internet is like sending a book by post, one page per envelope. The application writes the page; the transport layer numbers the pages and asks for missing ones again; the internet layer writes the destination address and chooses the route; the link layer is the van that carries the envelope over each stretch of road.
+    - |
+      **Memory hook:** four layers, top down: "**A**ll **T**eachers **I**nspire **N**ow": **A**pplication, **T**ransport, **I**nternet, **N**etwork access. TCP = reliable, ordered, connection-oriented (web, mail, file transfer). UDP = fast, no guarantees (DNS queries, streaming, voice calls). IP itself is unreliable "best effort"; reliability is added by TCP at the ends.
+
+2025-042-q40:
+  a: |
+    **Attenuation** is the loss of optical power as light travels along a fibre, measured in **dB/km**: α = (10/L)·log₁₀(P_in/P_out). Typical silica single-mode values: about 0.35 dB/km at 1310 nm and **0.2 dB/km at 1550 nm**.
+
+    **Key factors causing attenuation**
+
+    | Category | Mechanism | Explanation |
+    |---|---|---|
+    | **Absorption** | **Intrinsic** | absorption by the glass itself: electronic transitions in the ultraviolet and molecular vibrations (Si-O bonds) in the infrared beyond about 1.6 μm |
+    | | **Extrinsic (impurity)** | **OH⁻ (water) ions** give peaks near 950, 1240 and 1380 nm; transition-metal ions (Fe, Cu, Cr, Ni) absorb strongly |
+    | | Atomic defects | imperfections in the glass structure, radiation-induced or hydrogen-induced losses |
+    | **Scattering** | **Rayleigh scattering** | microscopic density and composition fluctuations frozen into the glass; proportional to **1/λ⁴**; the dominant loss at short wavelengths and the fundamental floor |
+    | | Mie scattering | irregularities comparable to the wavelength: core-cladding interface roughness, bubbles, diameter variations |
+    | | Non-linear scattering | stimulated Raman and Brillouin scattering at high optical power |
+    | **Bending losses** | Macrobending | bends of radius of centimetres: light strikes the boundary below the critical angle and radiates out |
+    | | Microbending | tiny random bends caused by pressure, cabling or temperature change |
+    | **Connection losses** | splices and connectors | core misalignment, air gaps (Fresnel reflection), mismatch of core size or numerical aperture, dirty end faces |
+
+    **Strategies and technologies to mitigate the losses**
+
+    1. **Operate in the low-loss windows:** 1310 nm (O-band) and especially **1550 nm (C-band)**, where Rayleigh scattering is low and infrared absorption has not yet risen.
+    2. **Ultra-pure glass manufacture:** vapour deposition processes (MCVD, OVD, VAD) reduce metal impurities to parts per billion; **dehydration** removes OH⁻, giving **low-water-peak (zero-water-peak) fibre** (ITU-T G.652D) usable from 1260 to 1625 nm.
+    3. **Pure-silica-core and ultra-low-loss fibres** with fluorine-doped cladding: about 0.15 to 0.17 dB/km, used in submarine cables.
+    4. **Bend-insensitive fibres** (G.657) with a low-index trench around the core; observing minimum bend radius; proper buffering, loose-tube cable design and stress-free installation to avoid microbends.
+    5. **Low-loss joints:** fusion splicing (less than 0.05 dB), precision connectors with physical-contact or angled polish (PC/APC), index-matching gel, clean end faces.
+    6. **Optical amplification instead of regeneration:** **erbium-doped fibre amplifiers (EDFA)** at 1550 nm, **distributed Raman amplification** along the line, and semiconductor optical amplifiers; these restore power without converting to electrical form.
+    7. **System techniques:** coherent detection with digital signal processing and forward error correction to tolerate lower received power; keeping launch power below non-linear thresholds; wavelength-division multiplexing in the lowest-loss band.
+    8. **Emerging fibres:** **hollow-core (photonic band-gap or anti-resonant) fibres** that guide light mostly in air, with reported losses approaching or below those of silica; mid-infrared fluoride and chalcogenide glasses for special uses.
+    9. **Maintenance:** OTDR testing to locate lossy splices, bends and breaks.
+  more:
+    - |
+      **In simple words:** Light in a fibre weakens for the same reasons a torch beam weakens in slightly foggy, slightly tinted glass: some light is soaked up (absorption), some is knocked sideways by tiny lumps (scattering), and some leaks out at bends and joints. The cures: make the glass extremely pure, use the colour of light the glass likes best (1550 nm), lay and join the fibre carefully, and add optical "booster stations" along the way.
+    - |
+      **Memory hook: "A-S-B-C"**: **A**bsorption, **S**cattering, **B**ending, **C**onnection losses. Three windows: 850 nm (about 2.5 dB/km), 1310 nm (about 0.35 dB/km, zero dispersion), 1550 nm (about 0.2 dB/km, lowest loss, EDFA band). Do not confuse attenuation (loss of power) with dispersion (spreading of pulses).
