@@ -1,0 +1,490 @@
+2026-017-q1:
+  a: |
+    **(a) R₁ is not an equivalence relation on ℤ.** It is reflexive (a·a = a² ≥ 0) and symmetric (ab = ba), but **not transitive**: 1 R₁ 0 because 1·0 = 0 ≥ 0, and 0 R₁ (−1) because 0·(−1) = 0 ≥ 0, yet 1·(−1) = −1 < 0, so 1 is not related to −1.
+
+    **(b) R₂ is an equivalence relation on ℤ \ {0}.**
+    - Reflexive: a·a = a² > 0 for a ≠ 0.
+    - Symmetric: ab > 0 implies ba > 0.
+    - Transitive: ab > 0 and bc > 0 give (ab)(bc) = ab²c > 0. Since b² > 0, ac > 0.
+
+    There are two equivalence classes: the positive integers and the negative integers.
+  more:
+    - "**In simple words:** 'ab > 0' means 'a and b have the same sign'. Having the same sign is clearly an equivalence. Trouble enters in R₁ only because 0 has no sign: zero is 'friends' with everybody, and so links positive numbers to negative numbers."
+    - "**Exam tip:** to disprove transitivity you need just one counterexample. Whenever a relation uses ≥ 0 or ≤, test the value 0 first."
+2026-017-q2:
+  a: |
+    **Yes.** Taking ℕ = {1, 2, 3, …}, define
+
+    f(n) = n/2 if n is even, and f(n) = −(n − 1)/2 if n is odd.
+
+    This gives 1 → 0, 2 → 1, 3 → −1, 4 → 2, 5 → −2, …
+
+    **One-to-one.** Even n give positive values, and odd n give values ≤ 0, so an even and an odd number never share an image. If n, m are both even and n/2 = m/2 then n = m. If both are odd and −(n − 1)/2 = −(m − 1)/2 then n = m.
+
+    **Onto.** Take any k ∈ ℤ. If k > 0, then n = 2k is even and f(2k) = k. If k ≤ 0, then n = 1 − 2k is an odd natural number and f(n) = −(−2k)/2 = k.
+
+    Hence f is a bijection, and ℤ is countably infinite.
+  more:
+    - "**In simple words:** line up the integers by zig-zagging out from zero: 0, 1, −1, 2, −2, 3, −3, … Every integer gets a place in the queue, and the place number is the natural number matched to it."
+    - "**Why it feels strange:** ℤ looks 'twice as big' as ℕ, yet they can be paired off exactly. For infinite sets, a part can be the same size as the whole."
+2026-017-q3:
+  a: |
+    **gcd(252, 198) = 18, and 18 = 4 × 252 − 5 × 198.**
+  steps:
+    - "**Divide.** 252 = 198 × 1 + 54."
+    - "**Divide again.** 198 = 54 × 3 + 36."
+    - "**And again.** 54 = 36 × 1 + 18."
+    - "**Stop at remainder 0.** 36 = 18 × 2 + 0. The last non-zero remainder is the gcd: **18**."
+    - "**Work backwards.** 18 = 54 − 36 = 54 − (198 − 3 × 54) = 4 × 54 − 198."
+    - "**Replace 54.** 54 = 252 − 198. So 18 = 4(252 − 198) − 198 = **4 × 252 − 5 × 198**. Check: 1008 − 990 = 18. ✓"
+  more:
+    - "**Why the algorithm works:** any number that divides both 252 and 198 also divides their remainder 54. So the pair (252, 198) has the same common divisors as (198, 54), and so on down the chain."
+    - "**What the linear combination is for:** writing gcd = ax + by (Bézout's identity) is how you find inverses in modular arithmetic, which is the heart of RSA encryption."
+2026-017-q4:
+  a: |
+    **The remainder is 14.**
+  steps:
+    - "**State the theorem.** If p is prime and p does not divide a, then a^(p−1) ≡ 1 (mod p). Here 5¹⁶ ≡ 1 (mod 17)."
+    - "**Reduce the exponent.** 101 = 16 × 6 + 5. So 5¹⁰¹ = (5¹⁶)⁶ × 5⁵ ≡ 5⁵ (mod 17)."
+    - "**Compute 5⁵ in small steps.** 5² = 25 ≡ 8. 5⁴ ≡ 8² = 64 ≡ 13. 5⁵ ≡ 13 × 5 = 65 ≡ 14 (mod 17)."
+    - "**Answer.** 5¹⁰¹ leaves remainder **14** when divided by 17."
+  more:
+    - "**In simple words:** powers of 5 modulo 17 go round in a cycle that returns to 1 after 16 steps. So only the leftover part of the exponent (101 − 96 = 5) matters."
+    - "**Check:** 5⁵ = 3125 and 17 × 183 = 3111. 3125 − 3111 = 14. ✓"
+2026-017-q5:
+  a: |
+    **Roots: x = 2 + √3, 2 − √3, (1 + i√3)/2, (1 − i√3)/2.**
+  steps:
+    - "**Divide by x².** (x² + 1/x²) − 5(x + 1/x) + 6 = 0. This is allowed because x = 0 is not a root."
+    - "**Substitute t = x + 1/x.** Then x² + 1/x² = t² − 2. The equation becomes t² − 2 − 5t + 6 = 0, that is t² − 5t + 4 = 0."
+    - "**Solve for t.** (t − 1)(t − 4) = 0, so t = 1 or t = 4."
+    - "**Case t = 4.** x + 1/x = 4 gives x² − 4x + 1 = 0, so x = 2 ± √3."
+    - "**Case t = 1.** x + 1/x = 1 gives x² − x + 1 = 0, so x = (1 ± i√3)/2."
+  more:
+    - "**What is a reciprocal equation?** The coefficients read the same from both ends (1, −5, 6, −5, 1). So if x is a root, 1/x is also a root. That symmetry is why the substitution t = x + 1/x halves the degree."
+    - "**Check the pairing:** (2 + √3)(2 − √3) = 1, so the two real roots are reciprocals of each other. The two complex roots also multiply to 1. ✓"
+2026-017-q6:
+  a: |
+    **Σα² = 10 and Σα²β² = 37.**
+  steps:
+    - "**Read the symmetric sums from f(x) = x⁴ + 0x³ − 5x² + 0x + 6.** Σα = 0, Σαβ = −5, Σαβγ = 0, αβγδ = 6."
+    - "**Sum of squares.** Σα² = (Σα)² − 2Σαβ = 0 − 2(−5) = **10**."
+    - "**Sum of products of squares.** (Σαβ)² = Σα²β² + 2(Σα)(Σαβγ) − 2αβγδ. So Σα²β² = (Σαβ)² − 2(Σα)(Σαβγ) + 2αβγδ = 25 − 0 + 12 = **37**."
+    - "**Check with the actual roots.** x⁴ − 5x² + 6 = (x² − 2)(x² − 3), so the roots are ±√2, ±√3. Squares: 2, 2, 3, 3. Their sum is 10 ✓. Products in pairs: 4 + 6 + 6 + 6 + 6 + 9 = 37 ✓."
+  more:
+    - "**Quicker idea:** α², β², γ², δ² are the roots of the equation you get by putting y = x². Here y² − 5y + 6 = 0 is satisfied twice over, so the four squares are the roots of (y² − 5y + 6)² = y⁴ − 10y³ + 37y² − 60y + 36. Read off Σ = 10 and Σ of pairs = 37."
+    - "**Why symmetric functions matter:** they let you answer questions about roots without solving the equation. This is Vieta's relations at work."
+2026-017-q7:
+  a: |
+    **(a) (ℝ, +) is isomorphic to (ℝ⁺, ×).** Define φ(x) = eˣ.
+    - Homomorphism: φ(x + y) = e^(x+y) = eˣ·eʸ = φ(x)φ(y).
+    - One-to-one: eˣ = eʸ implies x = y.
+    - Onto: for any r > 0, φ(ln r) = r.
+
+    **(b) (ℝ, +) is not isomorphic to (ℂ\*, ×).** In ℂ\* the element −1 has order 2, since (−1)² = 1 and −1 ≠ 1. In (ℝ, +) the only element of finite order is 0, because nx = 0 with n ≥ 1 forces x = 0. An isomorphism preserves the order of elements, so no isomorphism can exist.
+  more:
+    - "**In simple words:** the exponential function is a perfect dictionary between adding and multiplying. That is exactly why logarithm tables and slide rules worked: they turned multiplication into addition."
+    - "**How to disprove an isomorphism:** find a structural property that one group has and the other lacks. Common ones: elements of finite order, being cyclic, being abelian, number of elements."
+2026-017-q9:
+  a: |
+    A basis for M₂ₓ₂(ℝ) is the set of four matrix units
+
+    **E₁₁ = [[1, 0], [0, 0]], E₁₂ = [[0, 1], [0, 0]], E₂₁ = [[0, 0], [1, 0]], E₂₂ = [[0, 0], [0, 1]].**
+
+    **Spanning:** any matrix [[a, b], [c, d]] = aE₁₁ + bE₁₂ + cE₂₁ + dE₂₂.
+    **Linear independence:** aE₁₁ + bE₁₂ + cE₂₁ + dE₂₂ = 0 means [[a, b], [c, d]] is the zero matrix, so a = b = c = d = 0.
+
+    Hence dim M₂ₓ₂ = 4.
+  more:
+    - "**In simple words:** a 2 × 2 matrix has four free slots. Each basis matrix switches on exactly one slot. So a matrix is really just a list of 4 numbers, and M₂ₓ₂ behaves like ℝ⁴."
+    - "**Generalise:** the space of m × n matrices has dimension mn. The symmetric 2 × 2 matrices form a subspace of dimension 3."
+2026-017-q10:
+  a: |
+    Reading the data as T(1, 0, 0) = (1, −3/2, 2), T(0, 1, 0) = (−3, 9/2, −6), T(0, 0, 1) = (2, −3, 4):
+
+    **rank T = 1 and nullity T = 2.**
+  steps:
+    - "**Write the matrix of T.** Its columns are the three given images."
+    - "**Look for dependence.** (1, −3/2, 2) = ½ (2, −3, 4) and (−3, 9/2, −6) = −(3/2)(2, −3, 4). All three columns are multiples of (2, −3, 4)."
+    - "**Rank.** The column space is the line spanned by (2, −3, 4). So rank T = 1."
+    - "**Rank-nullity theorem.** rank + nullity = dim ℝ³ = 3. So nullity = 3 − 1 = **2**."
+  more:
+    - "**In simple words:** T squashes all of 3-D space onto a single line. Two whole dimensions get crushed to zero. Those crushed directions are the null space."
+    - "**Find the null space:** T(x, y, z) = (x/2 − 3y/2 + z)(2, −3, 4). It is zero when x − 3y + 2z = 0, which is a plane through the origin: dimension 2. ✓"
+2026-017-q11:
+  a: |
+    **Rank = 4.**
+  steps:
+    - "**Start.** Rows: R₁ = (1, 1, 1, 1, 1), R₂ = (1, 2, 2, 2, 2), R₃ = (1, 2, 3, 3, 3), R₄ = (1, 2, 3, 4, 4)."
+    - "**R₄ → R₄ − R₃.** (0, 0, 0, 1, 1)."
+    - "**R₃ → R₃ − R₂.** (0, 0, 1, 1, 1)."
+    - "**R₂ → R₂ − R₁.** (0, 1, 1, 1, 1)."
+    - "**Count the non-zero rows.** The matrix is now in echelon form with 4 non-zero rows. **Rank = 4.**"
+  more:
+    - "**In simple words:** rank counts how many rows carry genuinely new information. Here each row adds something the earlier rows did not have."
+    - "**Upper limit:** a 4 × 5 matrix can have rank at most 4 (the smaller of its two dimensions). So this matrix has full row rank. Note that columns 4 and 5 are identical, so the column rank is also 4."
+2026-017-q12:
+  a: |
+    V = polynomials of degree ≤ n over ℂ, so dim V = n + 1. T sends p to the constant polynomial p′(1).
+
+    **Proof.**
+    1. T is linear: (ap + bq)′(1) = a p′(1) + b q′(1).
+    2. The range of T is contained in the constants, which form a 1-dimensional subspace. For p(x) = x we get T(p) = 1 ≠ 0 (taking n ≥ 1), so the range is exactly the constants and **rank T = 1**.
+    3. By the rank-nullity theorem, dim ker T = dim V − rank T = (n + 1) − 1 = **n**.
+
+    An explicit basis of the kernel is {1, (x − 1)², (x − 1)³, …, (x − 1)ⁿ}, which has n elements, each with derivative zero at x = 1.
+  more:
+    - "**In simple words:** the kernel is 'all polynomials whose slope at x = 1 is zero'. That is one single condition on n + 1 free coefficients, so n freedoms remain."
+    - "**Why the basis works:** write any polynomial in powers of (x − 1). The slope at 1 is just the coefficient of (x − 1). Setting it to zero removes exactly that one term."
+2026-017-q13:
+  a: |
+    Let s = sup A, which exists because A is non-empty and bounded.
+
+    **Step 1: −s is a lower bound of −A.** For every a ∈ A, a ≤ s, so −a ≥ −s.
+
+    **Step 2: −s is the greatest lower bound.** Let m be any lower bound of −A. Then m ≤ −a for all a ∈ A, so a ≤ −m for all a ∈ A. Thus −m is an upper bound of A, and since s is the *least* upper bound, s ≤ −m, that is m ≤ −s.
+
+    Hence inf(−A) = −s = −sup(A). ∎
+  more:
+    - "**In simple words:** multiplying by −1 flips the number line like a mirror. The highest point of A becomes the lowest point of −A."
+    - "**Example:** A = (1, 5]. sup A = 5. −A = [−5, −1), and inf(−A) = −5 = −sup A. ✓"
+2026-017-q14:
+  a: |
+    Taking the sequence as (n bⁿ) with 0 < b < 1: **yes, it converges, and its limit is 0.**
+  steps:
+    - "**Ratio of consecutive terms.** xₙ₊₁/xₙ = (n + 1)b/n → b as n → ∞."
+    - "**Pick a number between b and 1.** Choose r with b < r < 1. For all large n, xₙ₊₁/xₙ < r."
+    - "**Compare with a geometric sequence.** From some N onwards, 0 < xₙ ≤ x_N · r^(n − N)."
+    - "**Squeeze.** r^(n − N) → 0, so xₙ → **0**."
+  more:
+    - "**In simple words:** n grows steadily, but bⁿ shrinks by a fixed factor every step. Repeated shrinking always beats steady growth, so the product dies out. Exponentials beat polynomials."
+    - "**Try numbers:** with b = ½: 0.5, 0.5, 0.375, 0.25, 0.156, 0.094, … heading to 0."
+2026-017-q15:
+  a: |
+    Reading the series as Σ n! e^(−n²): it **converges** by the ratio test.
+
+    aₙ₊₁/aₙ = (n + 1)! e^(−(n+1)²) ÷ [n! e^(−n²)] = (n + 1) e^(−(2n+1)) → 0 < 1.
+
+    *(If the series is read as Σ n! e^(−n), then aₙ₊₁/aₙ = (n + 1)/e → ∞, the terms do not tend to 0, and the series diverges.)*
+  more:
+    - "**In simple words:** n! grows very fast, but e^(n²) grows faster still, because the exponent itself keeps growing. In the other reading, e^n is no match for n!."
+    - "**Order of growth to remember:** log n < n^k < aⁿ < n! < nⁿ < a^(n²). Each one eventually beats everything on its left."
+2026-017-q16:
+  a: |
+    **Proof.** A set is countable if it is finite or its elements can be listed as a sequence.
+
+    If S or T is empty the result is immediate. Otherwise list S = {s₁, s₂, s₃, …} and T = {t₁, t₂, t₃, …} (repeating terms if a set is finite). Form the interleaved list
+
+    s₁, t₁, s₂, t₂, s₃, t₃, …
+
+    Every element of S ∪ T appears somewhere in this list, so there is a map from ℕ **onto** S ∪ T: g(2n − 1) = sₙ and g(2n) = tₙ. A set that is the image of ℕ under some map is countable (delete repeated entries to get a one-to-one listing). Hence S ∪ T is countable. ∎
+  more:
+    - "**In simple words:** if you can call the roll of S and you can call the roll of T, then alternate: one name from S, one from T. Everyone is eventually called."
+    - "**The same trick, stronger:** a countable union of countable sets is countable (list them in a grid and walk the diagonals). That is how ℚ is shown to be countable."
+2026-017-q17:
+  a: |
+    **Proof.** Since f′(x) → 1 as x → ∞, taking ε = ½ there is an M such that f′(x) > ½ for all x > M.
+
+    For any x > M, the mean value theorem on [M, x] gives a point c in (M, x) with
+
+    f(x) − f(M) = f′(c)(x − M) > ½ (x − M).
+
+    So f(x) > f(M) + ½(x − M), and the right side → ∞ as x → ∞. Hence f is not bounded above, so f is unbounded. ∎
+  more:
+    - "**In simple words:** if a car's speed settles near 1 km per minute, then after some time it is always doing more than half that. A car that keeps moving forward at more than a fixed speed travels without limit."
+    - "**Why the hypothesis matters:** f′ → 0 would not be enough. For example f(x) = sin(ln x)-type functions can have small derivative and stay bounded, while ln x has f′ → 0 and is unbounded."
+2026-017-q18:
+  a: |
+    **FALSE.** No such continuous function exists.
+
+    **Proof.** Suppose f is such a function.
+    - f(ℚ) is countable, because ℚ is countable.
+    - f(ℝ \ ℚ) ⊆ ℚ, so it is countable.
+    - Therefore the range f(ℝ) is a countable set.
+
+    But f is not constant: f(0) is irrational while f(√2) is rational, so f(0) ≠ f(√2). By the intermediate value theorem a continuous f takes *every* value between f(0) and f(√2). That is a whole interval, which is uncountable. This contradicts the countability of f(ℝ). ∎
+  more:
+    - "**In simple words:** a continuous function cannot jump. To get from one value to another it must pass through everything in between, and 'everything in between' is far too many numbers for the rule to allow."
+    - "**The two tools:** (1) the intermediate value theorem and (2) the fact that an interval is uncountable while ℚ is countable. Many true/false questions in analysis fall to this pair."
+2026-017-q19:
+  a: |
+    **Proof.**
+    1. f(0) = f(0 + 0) = 2f(0), so f(0) = 0. Also f(x) + f(−x) = f(0) = 0, so f(−x) = −f(x).
+    2. **Continuity everywhere.** For any a, f(a + h) − f(a) = f(h) → f(0) = 0 as h → 0, since f is continuous at 0. So f is continuous at every a.
+    3. **Natural numbers.** By induction f(nx) = n f(x). In particular f(n) = n f(1).
+    4. **Rationals.** For q = m/n: n f(m/n) = f(m) = m f(1), so f(q) = q f(1). With step 1 this holds for negative rationals too.
+    5. **Reals.** Take any real x and rationals qₖ → x. By continuity f(x) = lim f(qₖ) = lim qₖ f(1) = x f(1).
+
+    Hence f(x) = f(1)·x for all real x. ∎
+  more:
+    - "**In simple words:** the rule 'f of a sum is the sum of f's' forces f to scale whole numbers, then fractions. Continuity then fills in the gaps between fractions, leaving only straight lines through the origin."
+    - "**Why continuity is needed:** without it, there exist wildly discontinuous solutions (built using a Hamel basis). One point of continuity is enough to rule them all out."
+2026-017-q20:
+  a: |
+    **Proof.** Let h(x) = p(x) − g(x), which is continuous. Let |g(x)| ≤ M for all x.
+
+    Because p has odd degree, p(x) → +∞ in one direction and −∞ in the other (say p(x) → ∞ as x → ∞ and p(x) → −∞ as x → −∞, if the leading coefficient is positive). So there are a < b with p(a) < −M and p(b) > M. Then h(a) = p(a) − g(a) < 0 and h(b) = p(b) − g(b) > 0. By the intermediate value theorem there is x₀ in (a, b) with h(x₀) = 0, that is p(x₀) = g(x₀). ∎
+
+    **Application.** Write the equation x⁹ − 4x⁶ + x⁵ + 1/(1 + x²) = sin 3x + 17 as p(x) = g(x), where
+    - p(x) = x⁹ − 4x⁶ + x⁵, a polynomial of odd degree 9;
+    - g(x) = sin 3x + 17 − 1/(1 + x²), which is continuous and bounded (15 ≤ g(x) ≤ 18).
+
+    By the result, there is a real x₀ with p(x₀) = g(x₀). So the equation has at least one real root.
+  more:
+    - "**In simple words:** an odd-degree polynomial runs from minus infinity to plus infinity. A bounded function stays inside a horizontal band. A curve that goes from far below the band to far above it must cross whatever is inside the band."
+    - "**The technique:** to show two functions are equal somewhere, study their difference and look for a sign change. Then quote the intermediate value theorem."
+2026-017-q21:
+  a: |
+    **Proof.** Let P = {x₀, x₁, …, xₙ} be any partition of [0, 1]. Every sub-interval [xᵢ₋₁, xᵢ] contains both a rational and an irrational number (density). So on each sub-interval
+
+    Mᵢ = sup f = 1 and mᵢ = inf f = 0.
+
+    Upper sum: U(P, f) = Σ 1·Δxᵢ = 1. Lower sum: L(P, f) = Σ 0·Δxᵢ = 0.
+
+    Hence the upper integral is 1 and the lower integral is 0. Since they are not equal, f is **not Riemann integrable** on [0, 1]. ∎
+  more:
+    - "**In simple words:** Riemann's method squeezes the area between an over-estimate and an under-estimate. For this function the over-estimate is always 1 and the under-estimate is always 0, however fine the slices. The squeeze never closes."
+    - "**Beyond Riemann:** the function is Lebesgue integrable with integral 0, because the rationals have measure zero. This example is the classic motivation for the Lebesgue integral."
+2026-017-q22:
+  a: |
+    **Area = 125/6 ≈ 20.83 square units.**
+  steps:
+    - "**Intersection points.** x² = x + 6 gives x² − x − 6 = 0, so (x − 3)(x + 2) = 0. x = −2 and x = 3."
+    - "**Top and bottom.** At x = 0 the line gives 6 and the parabola gives 0. The line is on top."
+    - "**Set up.** A = ∫ from −2 to 3 of (x + 6 − x²) dx."
+    - "**Integrate.** [x²/2 + 6x − x³/3] from −2 to 3."
+    - "**Evaluate.** At 3: 4.5 + 18 − 9 = 13.5. At −2: 2 − 12 + 8/3 = −22/3. A = 13.5 + 22/3 = **125/6**."
+  more:
+    - "**Shortcut check:** for a parabola y = x² and a chord between x₁ and x₂, area = (x₂ − x₁)³/6 = 5³/6 = 125/6. ✓"
+    - "**Typical error:** integrating parabola minus line gives −125/6. Area is never negative, so always subtract the lower curve from the upper one."
+2026-017-q23:
+  a: |
+    **Length of the loop = 4a/√3.**
+  steps:
+    - "**Locate the loop.** y = 0 at x = 0 and x = a, and y² ≥ 0 between them. The loop lies over 0 ≤ x ≤ a and is symmetric about the x-axis."
+    - "**Solve for y (upper half).** y = √x (a − x) ÷ √(3a)."
+    - "**Differentiate.** dy/dx = (a − 3x) ÷ (2√(3ax))."
+    - "**Simplify 1 + y′².** 1 + (a − 3x)²/(12ax) = (a² + 6ax + 9x²)/(12ax) = (a + 3x)²/(12ax)."
+    - "**Half the loop.** ∫₀ᵃ (a + 3x) ÷ (2√(3a) √x) dx = [1/(2√(3a))] · [2a√x + 2x^(3/2)]₀ᵃ = [1/(2√(3a))] · 4a^(3/2) = 2a/√3."
+    - "**Whole loop.** Double it: **4a/√3**."
+  more:
+    - "**How to find a loop:** look for two x-values where the curve crosses the axis of symmetry with real y in between. Here the factor (x − a)² makes the curve return to the axis at x = a."
+    - "**Again a perfect square:** as in many arc-length questions, the term −6ax in (a − 3x)² becomes +6ax after adding 12ax, which gives (a + 3x)². Look for this pattern."
+2026-017-q24:
+  a: |
+    **V = ⅓ π r² h.**
+  steps:
+    - "**Place the cone.** Put the vertex at the origin and the axis along the x-axis, so the base is at x = h."
+    - "**Radius of a slice.** By similar triangles, the slice at distance x from the vertex is a disc of radius y = r x/h."
+    - "**Area of the slice.** A(x) = π y² = π r² x²/h²."
+    - "**Add up the slices.** V = ∫₀ʰ A(x) dx = (π r²/h²) ∫₀ʰ x² dx = (π r²/h²)(h³/3)."
+    - "**Result.** V = **⅓ π r² h**."
+  more:
+    - "**In simple words:** cut the cone like a carrot into thin coins. Each coin's volume is its face area times its thickness. Integration adds up all the coins."
+    - "**Why one-third?** The slice area grows like x², and the integral of x² brings in the factor ⅓. A cone is exactly one-third of the cylinder that encloses it."
+2026-017-q25:
+  a: |
+    Let the fixed point be A(a, b, c) and let P(α, β, γ) be the foot of the perpendicular from the origin O to a variable plane through A.
+
+    OP is normal to the plane, so the plane is α(x − α) + β(y − β) + γ(z − γ) = 0, that is
+
+    αx + βy + γz = α² + β² + γ².
+
+    The plane passes through A, so aα + bβ + cγ = α² + β² + γ².
+
+    Hence the locus of P is
+
+    **x² + y² + z² − ax − by − cz = 0.**
+
+    This is a sphere on OA as diameter. It has no constant term, so (0, 0, 0) satisfies it: **the locus passes through the origin.** ∎
+  more:
+    - "**Geometric reason:** OP is perpendicular to the plane and PA lies in the plane, so angle OPA is 90°. All points P that see the segment OA at a right angle lie on the sphere with OA as diameter."
+    - "**Check:** the origin and the point A are both on the sphere (put (a, b, c): a² + b² + c² − a² − b² − c² = 0). Centre is (a/2, b/2, c/2)."
+2026-017-q26:
+  a: |
+    **The plane touches the sphere at (4, −1, 2).**
+  steps:
+    - "**Centre and radius.** x² + y² + z² − 4x + 6y − 2z + 5 = 0 has centre C(2, −3, 1) and radius √(4 + 9 + 1 − 5) = 3."
+    - "**Confirm tangency.** Distance from C to the plane 2x + 2y + z − 8 = 0 is |4 − 6 + 1 − 8| ÷ √(4 + 4 + 1) = 9/3 = 3 = radius. So the plane is tangent."
+    - "**Line from the centre along the normal.** (x, y, z) = (2 + 2t, −3 + 2t, 1 + t)."
+    - "**Where it meets the plane.** 2(2 + 2t) + 2(−3 + 2t) + (1 + t) − 8 = 0 gives 9t − 9 = 0, so t = 1."
+    - "**Point of contact.** **(4, −1, 2)**. Check on the sphere: 16 + 1 + 4 − 16 − 6 − 4 + 5 = 0. ✓"
+  more:
+    - "**In simple words:** the point where a plane touches a ball is the foot of the perpendicular dropped from the ball's centre to the plane."
+    - "**Tangency test to memorise:** plane touches sphere ⇔ distance from centre to plane = radius. Less than the radius means it cuts in a circle. More means it misses."
+2026-017-q27:
+  a: |
+    **Line of intersection: (x + 2)/1 = (y − 3)/(−2) = z/1.**
+    In parametric form: x = −2 + t, y = 3 − 2t, z = t.
+  steps:
+    - "**Direction of the line.** It is perpendicular to both normals n₁ = (2, 3, 4) and n₂ = (1, 2, 3). n₁ × n₂ = (3·3 − 4·2, 4·1 − 2·3, 2·2 − 3·1) = (1, −2, 1)."
+    - "**Find one point.** Put z = 0: 2x + 3y = 5 and x + 2y = 4. Solving: y = 3, x = −2. Point (−2, 3, 0)."
+    - "**Write the line.** (x + 2)/1 = (y − 3)/(−2) = (z − 0)/1."
+    - "**Check with t = 1.** Point (−1, 1, 1): first plane 2(−1) + 3 + 4 − 5 = 0 ✓, second plane −1 + 2 + 3 − 4 = 0 ✓."
+  more:
+    - "**In simple words:** two walls meet along an edge. The edge lies in both walls, so it is at right angles to both walls' normals. The cross product gives exactly such a direction."
+    - "**Any point will do:** setting z = 0 is just a convenient choice. Setting x = 0 would give another point on the same line."
+2026-017-q28:
+  a: |
+    **The points are not coplanar.** The scalar triple product of the three edge vectors is 36 ≠ 0.
+  steps:
+    - "**Form three vectors from A(1, −1, −5).** AB = (3, 3, 6), AC = (4, 4, 2), AD = (−3, −1, −4)."
+    - "**Geometric meaning.** [AB AC AD] is the volume of the parallelepiped with these edges. Four points are coplanar exactly when this volume is zero."
+    - "**Cross product.** AC × AD = (4·(−4) − 2·(−1), 2·(−3) − 4·(−4), 4·(−1) − 4·(−3)) = (−14, 10, 8)."
+    - "**Dot with AB.** 3(−14) + 3(10) + 6(8) = −42 + 30 + 48 = **36**."
+    - "**Conclude.** Volume = 36 ≠ 0, so the four points do **not** lie in one plane. (The tetrahedron ABCD has volume 36/6 = 6.)"
+  more:
+    - "**In simple words:** three edges from one corner make a slanted box. If the box is completely flat (volume zero), all four corners lie on one sheet of paper."
+    - "**Determinant form:** the triple product is the 3 × 3 determinant with rows AB, AC, AD. Expand it as a check: 3(−16 + 2) − 3(−16 + 6) + 6(−4 + 12) = −42 + 30 + 48 = 36. ✓"
+2026-017-q29:
+  a: |
+    **Volume = 54π cubic units.**
+  steps:
+    - "**Describe the solid.** Its base is the disc x² + y² ≤ 9 in the plane z = 0. Its top is the slanted plane z = 6 − y. Since y ≤ 3 on the disc, the height 6 − y is always positive."
+    - "**Set up.** V = ∬ (6 − y) dA over the disc."
+    - "**Split.** V = 6 ∬ dA − ∬ y dA."
+    - "**Evaluate each part.** ∬ dA = area of disc = 9π. ∬ y dA = 0 by symmetry (the disc is symmetric about the x-axis)."
+    - "**Result.** V = 6 × 9π − 0 = **54π**."
+  more:
+    - "**In simple words:** the top is tilted, but it is as much above height 6 on one side as it is below 6 on the other. So the solid has the same volume as a plain cylinder of radius 3 and height 6."
+    - "**Polar check:** ∫₀^{2π}∫₀³ (6 − r sin θ) r dr dθ = ∫₀^{2π} (27 − 9 sin θ) dθ = 54π. ✓"
+2026-017-q30:
+  a: |
+    **Area = 3π/2 square units.**
+  steps:
+    - "**Set up in polar form.** A = ∫₀^{2π} ∫₀^{1 + cos θ} r dr dθ."
+    - "**Inner integral.** ∫₀^{1 + cos θ} r dr = ½ (1 + cos θ)²."
+    - "**Expand.** ½ (1 + 2 cos θ + cos² θ)."
+    - "**Integrate over 0 to 2π.** ∫ 1 dθ = 2π. ∫ 2 cos θ dθ = 0. ∫ cos² θ dθ = π."
+    - "**Result.** A = ½ (2π + 0 + π) = **3π/2**."
+  more:
+    - "**In simple words:** in polar coordinates you sweep out the region with thin pizza slices from the origin. Each slice has area ½ r² dθ."
+    - "**Fact worth memorising:** the cardioid r = a(1 + cos θ) has area 3πa²/2, which is one and a half times the area of the circle of radius a."
+2026-017-q31:
+  a: |
+    **Work done = −4.**
+  steps:
+    - "**Identify M and N.** F = M i + N j with M = x² + y and N = y² − x."
+    - "**Green's theorem.** ∮ M dx + N dy = ∬ (∂N/∂x − ∂M/∂y) dA."
+    - "**Partial derivatives.** ∂N/∂x = −1 and ∂M/∂y = 1. So the integrand is −1 − 1 = −2."
+    - "**Area of the region.** The triangle has vertices (0, 0), (2, 0), (0, 2). Area = ½ × 2 × 2 = 2."
+    - "**Result.** Work = −2 × 2 = **−4**."
+  more:
+    - "**In simple words:** Green's theorem swaps a walk around the fence for a sum over the field inside. Here the 'swirl' of the force is the same (−2) everywhere, so you only need the area."
+    - "**Meaning of the minus sign:** the force field tends to turn clockwise, while the particle goes anticlockwise. The field works against the motion."
+2026-017-q32:
+  a: |
+    **Outward flux = 6.**
+  steps:
+    - "**Divergence theorem.** Flux through the closed surface = ∭ div F dV."
+    - "**Divergence.** div F = ∂(4x)/∂x + ∂(y)/∂y + ∂(z²)/∂z = 4 + 1 + 2z = 5 + 2z."
+    - "**Integrate over the cube.** ∫₀¹∫₀¹∫₀¹ (5 + 2z) dx dy dz = ∫₀¹ (5 + 2z) dz."
+    - "**Evaluate.** [5z + z²]₀¹ = 5 + 1 = **6**."
+  more:
+    - "**In simple words:** divergence measures how much the field 'springs out' of each point. Adding up all the little sources inside the box gives the total flow through its walls."
+    - "**Why the theorem saves work:** directly you would need six surface integrals, one per face. Check: faces x = 1 give 4, y = 1 give 1, z = 1 give 1, and the faces at 0 give 0. Total 6. ✓"
+2026-017-q33:
+  a: |
+    **Orthogonal trajectories: x = y − 2 + C e^(−y).**
+  steps:
+    - "**Differentiate the family.** y = x + c e^(−x) gives y′ = 1 − c e^(−x)."
+    - "**Eliminate c.** c e^(−x) = y − x. So y′ = 1 − (y − x) = 1 + x − y."
+    - "**Replace y′ by −1/y′.** For the orthogonal family: dy/dx = −1/(1 + x − y), that is dx/dy = y − x − 1."
+    - "**Rearrange as linear in x.** dx/dy + x = y − 1. Integrating factor = e^y."
+    - "**Solve.** x e^y = ∫ (y − 1) e^y dy = (y − 2) e^y + C."
+    - "**Result.** **x = y − 2 + C e^(−y)**."
+  more:
+    - "**In simple words:** orthogonal trajectories are a second family of curves that cross every curve of the first family at right angles, like the lines of latitude and longitude."
+    - "**The three-step recipe:** (1) get the differential equation of the family with the constant removed, (2) swap y′ for −1/y′ because perpendicular slopes multiply to −1, (3) solve the new equation."
+2026-017-q34:
+  a: |
+    **Integrating factor = y². Solution: x y² = e^y (y² − 2y + 2) + C.**
+  steps:
+    - "**Rewrite as linear in x.** y dx + (2x − y e^y) dy = 0 gives dx/dy + (2/y) x = e^y."
+    - "**Integrating factor.** e^(∫ 2/y dy) = e^(2 ln y) = **y²**."
+    - "**Multiply through.** d/dy (x y²) = y² e^y."
+    - "**Integrate by parts twice.** ∫ y² e^y dy = e^y (y² − 2y + 2)."
+    - "**Result.** **x y² = e^y (y² − 2y + 2) + C**."
+  more:
+    - "**The key idea:** the equation is not linear in y, but it *is* linear in x if you treat y as the independent variable. Always try swapping roles when y appears in awkward places like e^y."
+    - "**Alternative view:** multiplying the original equation by y makes it exact: M = y², N = 2xy − y² e^y, and ∂M/∂y = 2y = ∂N/∂x. ✓"
+2026-017-q35:
+  a: |
+    **(a)**
+    (i) **Slack variable:** a non-negative variable added to the left side of a '≤' constraint to convert it into an equation. It represents the unused amount of that resource. Example: 3x₁ + 2x₂ ≤ 16 becomes 3x₁ + 2x₂ + s₁ = 16, s₁ ≥ 0.
+    (ii) **Unrestricted variable:** a variable that may take positive, negative or zero values. It is replaced by the difference of two non-negative variables: x = x′ − x″, with x′, x″ ≥ 0.
+
+    **(b) Standard form.** Put x₄ = x₄′ − x₄″ and add slack variables s₁, s₂:
+
+    Maximize Z = 2x₁ + 2x₂ + 4x₃ + x₄′ − x₄″ + 0s₁ + 0s₂
+
+    subject to
+    3x₁ + 2x₂ + x₃ + 9x₄′ − 9x₄″ + s₁ = 16
+    7x₁ + 2x₂ + 4x₃ + x₄′ − x₄″ + s₂ = 24
+    x₁, x₂, x₃, x₄′, x₄″, s₁, s₂ ≥ 0.
+  more:
+    - "**In simple words:** if a job allows at most 16 hours and you use 13, the slack is the 3 hours left over. Adding the slack turns 'at most' into 'exactly'."
+    - "**Why split x₄:** the simplex method only works with variables that are ≥ 0. A number that can be negative, like −5, is written as 0 − 5, a difference of two non-negative numbers."
+2026-017-q36:
+  a: |
+    **Initial basic feasible solution (North-West Corner Rule):**
+    x₁₁ = 6, x₁₂ = 8, x₂₂ = 2, x₂₃ = 14, x₃₃ = 1, x₃₄ = 4.
+    **Total cost = 128.**
+  steps:
+    - "**Check balance.** Supply = 14 + 16 + 5 = 35. Demand = 6 + 10 + 15 + 4 = 35. Balanced."
+    - "**Cell (O1, D1).** Allocate min(14, 6) = 6. D1 is satisfied. O1 has 8 left."
+    - "**Cell (O1, D2).** Allocate min(8, 10) = 8. O1 is exhausted. D2 still needs 2."
+    - "**Cell (O2, D2).** Allocate 2. D2 is satisfied. O2 has 14 left."
+    - "**Cell (O2, D3).** Allocate min(14, 15) = 14. O2 is exhausted. D3 still needs 1."
+    - "**Cells (O3, D3) and (O3, D4).** Allocate 1 and then 4. Everything is satisfied."
+    - "**Cost.** 6×6 + 8×4 + 2×9 + 14×2 + 1×6 + 4×2 = 36 + 32 + 18 + 28 + 6 + 8 = **128**. Allocations = 6 = m + n − 1, so the solution is non-degenerate."
+  more:
+    - "**In simple words:** start in the top-left cell and ship as much as possible. Then step right when a demand is met, or step down when a supply runs out. You walk a staircase to the bottom-right corner."
+    - "**Its weakness:** the rule ignores costs completely, so 128 is only a starting point. Vogel's method usually starts closer to the best answer, and the MODI method then improves it."
+2026-017-q37:
+  a: |
+    **U is harmonic**, and an analytic function with real part U is
+
+    **f(z) = 2i z³ + (4 + 7i/2) z² + (3 − 4i) z − 4 + iC.**
+  steps:
+    - "**First derivatives.** U_x = −12xy + 8x − 7y + 3. U_y = 6y² − 6x² − 7x − 8y + 4."
+    - "**Second derivatives.** U_xx = −12y + 8. U_yy = 12y − 8. Sum = 0, so U is harmonic."
+    - "**Milne-Thomson method.** f′(z) = U_x(z, 0) − i U_y(z, 0)."
+    - "**Substitute x = z, y = 0.** U_x(z, 0) = 8z + 3. U_y(z, 0) = −6z² − 7z + 4. So f′(z) = 8z + 3 + i(6z² + 7z − 4)."
+    - "**Integrate.** f(z) = 4z² + 3z + i(2z³ + 7z²/2 − 4z) + constant."
+    - "**Fix the real constant.** U(0, 0) = −4, so the constant is −4 + iC. Hence f(z) = 2i z³ + (4 + 7i/2) z² + (3 − 4i) z − 4 + iC."
+  more:
+    - "**Check a couple of terms:** the real part of 2i z³ is −2(3x²y − y³) = 2y³ − 6x²y ✓. The real part of (7i/2) z² is −7xy ✓. The real part of −4i z is 4y ✓."
+    - "**Why Milne-Thomson works:** an analytic function is determined by its values on the real axis. Putting y = 0 and x = z rebuilds the function directly, with no need to find v first."
+2026-017-q38:
+  a: |
+    For f(z) = e^z/z on the rectangle −1 ≤ Re z ≤ 1, 1 ≤ Im z ≤ 2:
+
+    **Maximum of |f(z)| = e/√2 ≈ 1.92, attained at z = 1 + i.**
+  steps:
+    - "**Modulus.** |f(z)| = |e^z| ÷ |z| = eˣ ÷ √(x² + y²)."
+    - "**Dependence on y.** For fixed x, the modulus is largest when y is smallest. So take y = 1."
+    - "**Dependence on x along y = 1.** g(x) = eˣ ÷ √(x² + 1). g′(x) has the sign of (x² + 1) − x = x² − x + 1, which is always positive. So g increases with x."
+    - "**Largest x.** Take x = 1. |f(1 + i)| = e ÷ √2 ≈ **1.92**."
+    - "**Agrees with theory.** f is analytic on the rectangle (z = 0 is outside), so by the maximum modulus principle the maximum must lie on the boundary. It does: at a corner."
+  more:
+    - "**In simple words:** to make a fraction big, make the top big and the bottom small. The top eˣ wants x large. The bottom |z| wants the point close to the origin. The corner 1 + i is the best compromise."
+    - "**Maximum modulus principle:** a non-constant analytic function never has its largest size at an interior point. So you only ever need to search the boundary."
+2026-017-q39:
+  a: |
+    Taking f(z) = 1 ÷ [(z − 1)(z − 2)] = 1/(z − 2) − 1/(z − 1):
+
+    **(a) |z| < 1 (Taylor series):** f(z) = Σₙ₌₀^∞ (1 − 1/2ⁿ⁺¹) zⁿ = ½ + ¾ z + ⅞ z² + …
+
+    **(b) 1 < |z| < 2 (Laurent series):** f(z) = −Σₙ₌₀^∞ zⁿ/2ⁿ⁺¹ − Σₙ₌₀^∞ 1/zⁿ⁺¹.
+
+    **(c) |z| > 2:** f(z) = Σₙ₌₀^∞ (2ⁿ − 1)/zⁿ⁺¹ = 1/z² + 3/z³ + 7/z⁴ + …
+  steps:
+    - "**Partial fractions.** 1/[(z − 1)(z − 2)] = 1/(z − 2) − 1/(z − 1)."
+    - "**The rule.** Use 1/(1 − w) = Σ wⁿ, valid only for |w| < 1. Choose w = z/a when |z| < a and w = a/z when |z| > a."
+    - "**Region (a): |z| < 1.** 1/(z − 2) = −½ · 1/(1 − z/2) = −Σ zⁿ/2ⁿ⁺¹. And −1/(z − 1) = 1/(1 − z) = Σ zⁿ. Add them."
+    - "**Region (b): 1 < |z| < 2.** Keep the first expansion (still |z/2| < 1). For the second, −1/(z − 1) = −(1/z) · 1/(1 − 1/z) = −Σ 1/zⁿ⁺¹."
+    - "**Region (c): |z| > 2.** Now also 1/(z − 2) = (1/z) · 1/(1 − 2/z) = Σ 2ⁿ/zⁿ⁺¹. Subtract Σ 1/zⁿ⁺¹ to get Σ (2ⁿ − 1)/zⁿ⁺¹."
+  more:
+    - "**In simple words:** the same function has different power series in different rings, because the singular points z = 1 and z = 2 act as walls. Inside a wall you expand in powers of z. Outside it you expand in powers of 1/z."
+    - "**Quick check of (a):** at z = 0, f = 1/[(−1)(−2)] = ½, which matches the first term. ✓"
