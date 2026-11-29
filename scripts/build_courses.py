@@ -262,7 +262,14 @@ def build_course(name, meta):
     af = ROOT / "content" / "answers" / f"{s}.yaml"
     answers = (yaml.safe_load(af.read_text(encoding="utf-8")) or {}) if af.exists() else {}
     for pf in sorted((ROOT / "content" / "answers" / s).glob("*.yaml")):
-        answers.update(yaml.safe_load(pf.read_text(encoding="utf-8")) or {})
+        for k, v in (yaml.safe_load(pf.read_text(encoding="utf-8")) or {}).items():
+            old = answers.get(k)
+            # an entry with only steps/more is layered on top of the existing answer text
+            if isinstance(v, dict) and not v.get("a") and old is not None:
+                base = {"a": old} if isinstance(old, str) else dict(old)
+                base.update({kk: vv for kk, vv in v.items() if vv})
+                v = base
+            answers[k] = v
     explain = {}
     for ef in sorted((ROOT / "content" / "explain").glob("_*.yaml")) + [ROOT / "content" / "explain" / f"{s}.yaml"]:
         if ef.exists():
