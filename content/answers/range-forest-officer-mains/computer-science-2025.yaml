@@ -1,0 +1,1298 @@
+2025-041-q8:
+  a: |
+    **Idea:** the required tree is the **mirror image** of the BST. At **every node, swap the left and right children**. After this, larger keys are on the left and smaller keys on the right of every node.
+
+    **Algorithm (recursive)**
+
+    ```c
+    void mirror(Node *root) {
+        if (root == NULL) return;        // empty tree: nothing to do
+        Node *temp  = root->left;        // swap the two children
+        root->left  = root->right;
+        root->right = temp;
+        mirror(root->left);              // repeat for both subtrees
+        mirror(root->right);
+    }
+    ```
+
+    **Example**
+
+    | | Before | After |
+    |---|---|---|
+    | Root | 50 | 50 |
+    | Left child | 30 (children 20, 40) | 70 (children 80, 60) |
+    | Right child | 70 (children 60, 80) | 30 (children 40, 20) |
+    | Inorder | 20 30 40 50 60 70 80 | 80 70 60 50 40 30 20 |
+
+    **Time complexity**
+    - Each node is visited **exactly once** and a constant amount of work (one swap) is done: **T(n) = O(n)**. Recurrence: T(n) = T(k) + T(n − k − 1) + O(1).
+    - This is optimal, since every node must be touched: Θ(n).
+
+    **Space complexity**
+    - No extra data structure; only the recursion stack: **O(h)**, h = height. O(log n) for a balanced tree, O(n) for a skewed tree.
+    - An iterative version with a queue (level order) uses O(w) space, w = maximum width.
+
+    **Note:** searching in the new tree still takes O(h); just go **left for larger** and **right for smaller** keys.
+  steps:
+    - "**Step 1. Base case.** If the node is NULL, return."
+    - "**Step 2. Swap.** Exchange the node's left and right pointers using a temporary pointer."
+    - "**Step 3. Recurse.** Call the same routine on the (new) left child and the (new) right child."
+    - "**Step 4. Check with inorder traversal.** A BST's inorder is ascending. After mirroring, inorder must come out **descending**. If it does, the transformation is correct."
+    - "**Step 5. Count the work.** n nodes × one swap each = O(n) time; stack depth equals the height = O(h) space."
+  more:
+    - |
+      **In simple words:** Hold the tree in front of a mirror. Everything that was on the left appears on the right. To build the mirror tree, go to every node and make its two children exchange seats.
+    - |
+      **Memory hook:** "Swap, then recurse" (or recurse, then swap; preorder and postorder both work). Do **not** do it inorder-style (left, swap, left again by mistake): after the swap the old right subtree is now on the left, so calling "right" would process the same subtree twice.
+
+2025-041-q9:
+  a: |
+    The figure is missing from the scan. The standard reading (the only one in which A_R exists as a separate subtree and an insertion into P_R forces restructuring at X) is:
+
+    - **X** is the lowest unbalanced node, with left subtree **X_L** and right child **A**.
+    - **A** has left child **P** and right subtree **A_R**.
+    - **P** has subtrees **P_L** and **P_R**. The insertion goes into **P_R**, making it **P_R\***.
+
+    The new key lies in the **left** subtree of the **right** child of X: a **Right-Left (RL) case**, which needs a **double rotation**.
+
+    **(a) Restructuring**
+
+    1. **Right rotation at A:** P moves up, A becomes P's right child, and P's old right subtree P_R\* becomes A's left subtree.
+    2. **Left rotation at X:** P becomes the root of this part, X becomes P's left child, and P's old left subtree P_L becomes X's right subtree.
+
+    | Node | Left | Right |
+    |---|---|---|
+    | **P** (new root) | X | A |
+    | **X** | X_L | P_L |
+    | **A** | P_R\* | A_R |
+
+    Inorder is unchanged: X_L, X, P_L, P, P_R\*, A, A_R, so the BST property is kept.
+
+    **(b) Height of P_R\* = h**
+
+    | Subtree | Height before | Height after insertion |
+    |---|---|---|
+    | A_R | h | h |
+    | P | h | h + 1 |
+    | P_L | h − 1 | h − 1 |
+    | P_R | h − 1 | **h** (P_R\*) |
+    | A | h + 1 | h + 2 |
+    | X_L | h | h |
+
+    After the double rotation: X has height h + 1 (children h and h − 1), A has height h + 1 (children h and h), and P has height h + 2, **the same as X's subtree before the insertion**. So no ancestor needs further rebalancing.
+
+    (If your figure is the mirror image, with A as the left child of X, the answer is the mirror: left rotation at A, then right rotation at X; the height of P_R\* is again h.)
+  steps:
+    - "**Step 1. A stays balanced but X does not.** After insertion A is still an AVL node, yet its height grew (otherwise X would not be disturbed). So A's taller side is P\\*, taller than A_R by exactly 1: height(P\\*) = h + 1."
+    - "**Step 2. Height of P before insertion.** The insertion raised P's height by 1, so P had height h before."
+    - "**Step 3. P itself stays balanced.** X is the **lowest** unbalanced node, so P is fine after insertion. P's height grew through P_R, so before insertion P_L and P_R were equal: both h − 1. (If they had been unequal, inserting into the shorter side would not raise P's height, and into the taller side would unbalance P.)"
+    - "**Step 4. Height of P_R\\*.** It grew by one: h − 1 + 1 = **h**."
+    - "**Step 5. Why X is unbalanced.** X's right side (A) now has height h + 2. For X to have been balanced before and unbalanced now, X_L has height h. Difference = 2."
+    - "**Step 6. Rotate and verify.** Right at A, left at X. New heights: X = 1 + max(h, h − 1) = h + 1; A = 1 + max(h, h) = h + 1; P = h + 2. All balance factors are within ±1."
+  more:
+    - |
+      **In simple words:** The tree has become heavy in a "zig-zag" shape: right, then left. One rotation cannot fix a zig-zag; it only moves the bend. So first straighten the bend (rotate at A), then tip the straight line over (rotate at X). The middle node P ends up on top with X and A as its two children.
+    - |
+      **Memory hook:** four cases, named by the path from the unbalanced node to the insertion: **LL** → single right rotation; **RR** → single left rotation; **LR** → left then right; **RL** → right then left. In both double rotations the **grandchild becomes the new root** and its two subtrees are split between the other two nodes.
+
+2025-041-q10:
+  a: |
+    **Definition:** f(n) ∈ O(g(n)) if there exist constants **c > 0** and **n0** such that **f(n) ≤ c·g(n) for all n ≥ n0**.
+
+    **Part 1: log n ∈ O(n)**
+
+    - Claim: log₂n ≤ n for all n ≥ 1.
+    - This is the same as n ≤ 2ⁿ, proved by induction: 1 ≤ 2¹ is true; if k ≤ 2ᵏ then k + 1 ≤ 2ᵏ + 1 ≤ 2ᵏ + 2ᵏ = 2ᵏ⁺¹.
+    - So with **c = 1 and n0 = 1**, log n ≤ c·n for all n ≥ n0. Hence **log n ∈ O(n)**.
+
+    **Part 2: n ∉ O(log n)** (proof by contradiction)
+
+    - Suppose n ∈ O(log n). Then there are constants c, n0 with n ≤ c·log n for all n ≥ n0, that is **n/log n ≤ c** for all large n.
+    - But lim (n → ∞) of n/log n = lim of 1/(1/(n·ln 2))·... by L'Hôpital's rule = lim of n·ln 2 = **∞**.
+    - So n/log n grows beyond every constant c: a contradiction. Hence **n ∉ O(log n)**.
+
+    **Conclusion:** log n grows strictly slower than n: log n ∈ o(n). Big-O is not symmetric.
+  steps:
+    - "**Step 1. Write the definition.** f ∈ O(g) means f(n) ≤ c·g(n) for all n ≥ n0, for some fixed c and n0."
+    - "**Step 2. To prove membership, exhibit c and n0.** For log n ≤ n choose c = 1, n0 = 1. Justify by n ≤ 2ⁿ (induction) and taking log of both sides."
+    - "**Step 3. To prove non-membership, assume it and reach a contradiction.** Assume n ≤ c·log n for all n ≥ n0."
+    - "**Step 4. Use the limit.** n/log₂n → ∞ (L'Hôpital: derivative of n is 1, derivative of log₂n is 1/(n ln 2); ratio = n ln 2 → ∞)."
+    - "**Step 5. Or use a concrete witness.** Take n = 2ᵏ. The assumption says 2ᵏ ≤ c·k. But 2ᵏ > c·k for every k large enough (for example with c = 100, k = 10 gives 1024 > 1000). Contradiction."
+    - "**Step 6. Conclude.** No constant c works, so n ∉ O(log n)."
+  more:
+    - |
+      **In simple words:** O(g) means "grows no faster than g, apart from a constant factor". The number of digits of n (that is what log n is) is always smaller than n itself, so log n is O(n). But n is not "at most a fixed multiple of its number of digits": a 10-digit number is far more than, say, 100 × 10.
+    - |
+      **Limit rule to remember:** if lim f/g = 0 then f ∈ O(g) but g ∉ O(f); if the limit is a positive constant, each is O of the other (Θ); if it is ∞ then g ∈ O(f) only. Order of growth: 1 < log n < √n < n < n log n < n² < 2ⁿ < n!.
+
+2025-041-q11:
+  a: |
+    A **constructor** is a special member function with the **same name as the class** and **no return type**, called automatically when an object is created, to initialise it.
+
+    | | Non-parameterized (default) constructor | Parameterized constructor |
+    |---|---|---|
+    | Arguments | none | one or more |
+    | Purpose | gives every object the same default initial values | lets each object start with values supplied by the caller |
+    | Call | `Box b1;` | `Box b2(4, 5);` |
+    | Provided by compiler? | yes, if the class defines no constructor at all | no, must be written by the programmer |
+
+    **Example (C++)**
+
+    ```cpp
+    #include <iostream>
+    using namespace std;
+
+    class Box {
+        int length, breadth;
+    public:
+        Box() {                    // non-parameterized constructor
+            length = 1;
+            breadth = 1;
+        }
+        Box(int l, int b) {        // parameterized constructor
+            length = l;
+            breadth = b;
+        }
+        int area() { return length * breadth; }
+    };
+
+    int main() {
+        Box b1;          // calls Box()
+        Box b2(4, 5);    // calls Box(int, int)
+        cout << b1.area() << endl;   // 1
+        cout << b2.area() << endl;   // 20
+        return 0;
+    }
+    ```
+
+    **Points to note**
+    - Having both in one class is **constructor overloading**; the compiler picks one by the arguments given.
+    - If a class defines only a parameterized constructor, `Box b1;` is an **error**, because the compiler no longer supplies a default one.
+    - A parameterized constructor with **default arguments**, such as `Box(int l = 1, int b = 1)`, can serve as both.
+    - In Java the idea is identical: `Box() { ... }` and `Box(int l, int b) { this.length = l; ... }`.
+  more:
+    - |
+      **In simple words:** A constructor is the "birth routine" of an object. The default one gives every newborn the same standard kit. The parameterized one is a made-to-order kit: you say what you want at the time of creation.
+    - |
+      **Related terms examiners like:** **copy constructor** `Box(const Box &b)` creates an object from another object; **initializer list** `Box(int l, int b) : length(l), breadth(b) {}` is the preferred C++ style; **destructor** `~Box()` is the opposite of a constructor and takes no arguments, so it cannot be overloaded.
+
+2025-041-q12:
+  a: |
+    **Dynamic binding (late binding, run-time polymorphism)**
+
+    Binding means linking a function call to the code that will run. In **dynamic binding** this link is made **at run time**, according to the **actual type of the object**, not the type of the pointer or reference used to call it.
+
+    - In C++ it needs **inheritance + a virtual function + a base-class pointer or reference**.
+    - Implemented with a **virtual table (vtable)** per class and a hidden **vptr** in each object.
+    - In Java all non-static, non-final, non-private methods are bound dynamically by default.
+
+    **Example (C++)**
+
+    ```cpp
+    #include <iostream>
+    using namespace std;
+
+    class Shape {
+    public:
+        virtual void draw() { cout << "Drawing a shape" << endl; }
+        virtual ~Shape() {}
+    };
+
+    class Circle : public Shape {
+    public:
+        void draw() override { cout << "Drawing a circle" << endl; }
+    };
+
+    class Square : public Shape {
+    public:
+        void draw() override { cout << "Drawing a square" << endl; }
+    };
+
+    int main() {
+        Shape *s[2] = { new Circle(), new Square() };
+        for (int i = 0; i < 2; i++)
+            s[i]->draw();     // decided at run time
+        return 0;
+    }
+    ```
+
+    Output: `Drawing a circle` then `Drawing a square`. Without the keyword `virtual`, both calls would print `Drawing a shape` (static binding).
+
+    **Benefits**
+    1. **Flexibility and extensibility:** new derived classes can be added without changing existing calling code.
+    2. **Code reuse and generality:** one loop or function works for all present and future subclasses.
+    3. **Loose coupling:** the caller depends only on the base-class interface.
+    4. **Cleaner code:** removes long `if/else` or `switch` chains that test object types.
+    5. Supports frameworks, plug-ins and callbacks.
+
+    **Cost:** a small run-time overhead (one indirect call through the vtable) and the call cannot be inlined.
+  more:
+    - |
+      **In simple words:** You press the "play" button on a remote without knowing whether it is connected to a TV or a music system. The right device responds. The decision about **which** play happens is made at the moment of pressing, by the device actually connected, not when the remote was manufactured.
+    - |
+      **Static versus dynamic binding:** static (early) binding is decided at **compile time**: function overloading, operator overloading, non-virtual calls; it is faster. Dynamic (late) binding is decided at **run time**: virtual functions, method overriding; it is more flexible. Memory hook: "**O**verloading is **O**ld (early), ove**rr**iding is **r**un-time."
+
+2025-041-q13:
+  a: |
+    **OR gate using only NAND gates: three NAND gates are needed.**
+
+    **Basis (De Morgan's theorem):** A + B = (A′ · B′)′
+
+    So: invert A, invert B, and NAND the results.
+
+    **Circuit**
+    1. **NAND 1:** both inputs tied to A → output **A′**
+    2. **NAND 2:** both inputs tied to B → output **B′**
+    3. **NAND 3:** inputs A′ and B′ → output **(A′·B′)′ = A + B**
+
+    ```
+    A ──┬──┐
+        └──┤NAND1├── A' ──┐
+                          ├──┤NAND3├── Y = A + B
+    B ──┬──┐              │
+        └──┤NAND2├── B' ──┘
+    ```
+
+    **Verification**
+
+    | A | B | A′ | B′ | A′·B′ | Y = (A′·B′)′ | A + B |
+    |---|---|---|---|---|---|---|
+    | 0 | 0 | 1 | 1 | 1 | 0 | 0 |
+    | 0 | 1 | 1 | 0 | 0 | 1 | 1 |
+    | 1 | 0 | 0 | 1 | 0 | 1 | 1 |
+    | 1 | 1 | 0 | 0 | 0 | 1 | 1 |
+
+    The last two columns match, so the circuit is an OR gate.
+  steps:
+    - "**Step 1. Write the target.** Y = A + B."
+    - "**Step 2. Double-complement it.** Y = ((A + B)′)′."
+    - "**Step 3. Apply De Morgan inside.** (A + B)′ = A′·B′, so Y = (A′·B′)′. This is a NAND of A′ and B′."
+    - "**Step 4. Make the inverters from NAND.** A NAND with both inputs joined gives (A·A)′ = A′."
+    - "**Step 5. Draw and count.** Two NAND inverters feeding one NAND: 3 gates, 2 levels."
+    - "**Step 6. Check with the truth table.** Output is 0 only when A = B = 0."
+  more:
+    - |
+      **In simple words:** NAND says "not both". If you first flip both inputs, "not both of the flipped inputs are 1" means "at least one original input is 1", which is exactly OR.
+    - |
+      **Gate counts with NAND only:** NOT = 1, AND = 2, OR = 3, NOR = 4, XOR = 4, XNOR = 5. With NOR only, the list mirrors: NOT = 1, OR = 2, AND = 3, NAND = 4.
+
+2025-041-q14:
+  a: |
+    The question's wording is confused; what it describes ("it will have a D flip flop and 2 inputs J and K", "K-map for D in terms of J, K and Qp") is the standard design: **use a D flip-flop plus gates to behave as a JK flip-flop**. The available flip-flop is D; the required behaviour is JK.
+
+    **Conversion table** (Qp = present state, Qn = next state)
+
+    | J | K | Qp | Qn (JK behaviour) | D needed (D = Qn) |
+    |---|---|---|---|---|
+    | 0 | 0 | 0 | 0 | 0 |
+    | 0 | 0 | 1 | 1 | 1 |
+    | 0 | 1 | 0 | 0 | 0 |
+    | 0 | 1 | 1 | 0 | 0 |
+    | 1 | 0 | 0 | 1 | 1 |
+    | 1 | 0 | 1 | 1 | 1 |
+    | 1 | 1 | 0 | 1 | 1 |
+    | 1 | 1 | 1 | 0 | 0 |
+
+    **K-map for D**
+
+    | J \ K Qp | 00 | 01 | 11 | 10 |
+    |---|---|---|---|---|
+    | **0** | 0 | 1 | 0 | 0 |
+    | **1** | 1 | 1 | 0 | 1 |
+
+    - Group 1 (J = 1, Qp = 0): cells (1,00) and (1,10) → **J·Qp′**
+    - Group 2 (K = 0, Qp = 1): cells (0,01) and (1,01) → **K′·Qp**
+
+    **D = J·Qp′ + K′·Qp**
+
+    **Circuit**
+    - AND gate 1: inputs J and Q′ (from the flip-flop's complement output).
+    - NOT gate on K; AND gate 2: inputs K′ and Q.
+    - OR gate combines the two AND outputs and drives the **D input**.
+    - Clock goes to the D flip-flop; outputs Q and Q′ are fed back to the AND gates.
+
+    **Check:** J = K = 0 → D = Q (hold). J = 0, K = 1 → D = 0 (reset). J = 1, K = 0 → D = Q′ + Q = 1 (set). J = K = 1 → D = Q′ (toggle). Exactly the JK behaviour.
+
+    **If the reverse is wanted (JK flip-flop available, D required):** J = D, K = D′ (one inverter).
+  steps:
+    - "**Step 1. Identify available and required flip-flops.** Available: D. Required: JK. External inputs: J, K."
+    - "**Step 2. Write the required flip-flop's characteristic table.** For each J, K, Qp find Qn using Qn = J·Qp′ + K′·Qp."
+    - "**Step 3. Add the excitation of the available flip-flop.** For a D flip-flop, D must simply equal the desired next state: D = Qn."
+    - "**Step 4. Draw the K-map of D** with variables J, K, Qp and mark the 1s (rows 2, 5, 6, 7 of the table)."
+    - "**Step 5. Group and simplify.** Two pairs give D = J·Qp′ + K′·Qp."
+    - "**Step 6. Draw the circuit and verify** each of the four JK modes."
+  more:
+    - |
+      **In simple words:** A D flip-flop is obedient: it stores whatever you give it. A JK flip-flop makes its own decision from J, K and what it already holds. So we build a small "decision box" of gates in front of the D input that works out what a JK flip-flop would do next, and hand that answer to D.
+    - |
+      **General recipe for any flip-flop conversion:** (1) characteristic table of the **required** one, (2) excitation table of the **available** one, (3) K-map, (4) circuit. Results worth memorising: JK from D: D = JQ′ + K′Q; T from D: D = T ⊕ Q; D from JK: J = D, K = D′; T from JK: J = K = T.
+
+2025-041-q15:
+  a: |
+    **Direct versus indirect addressing in the 8086**
+
+    | | Direct addressing | Indirect (register indirect) addressing |
+    |---|---|---|
+    | Where is the operand's address? | The **16-bit offset (effective address) is written in the instruction itself** | The offset is held **in a register** (BX, SI, DI or BP) named in the instruction |
+    | Example | `MOV AX, [5000H]` | `MOV AX, [BX]` |
+    | Meaning | AX ← contents of memory at DS:5000H | AX ← contents of memory at DS:(value in BX) |
+    | Effective address | EA = 5000H (fixed) | EA = (BX), can change at run time |
+    | Physical address | DS × 10H + 5000H | DS × 10H + (BX) |
+    | Instruction length | longer (carries 2 address bytes) | shorter |
+    | Use | simple variables at fixed locations | pointers, arrays, tables, loops |
+
+    Worked example: DS = 1000H, BX = 2000H.
+    - `MOV AX, [5000H]` reads from 10000H + 5000H = **15000H** (AL) and 15001H (AH).
+    - `MOV AX, [BX]` reads from 10000H + 2000H = **12000H** and 12001H.
+
+    (With BP as the pointer, the default segment is SS instead of DS.)
+
+    **Addressing mode of `MOV AX, 55H[BX][SI]`**
+
+    - It is **relative based indexed addressing** (also called **based indexed addressing with displacement**).
+    - **EA = (BX) + (SI) + 55H**; the operand is at physical address **DS × 10H + (BX) + (SI) + 55H**.
+    - Example: DS = 1000H, BX = 2000H, SI = 0100H → EA = 2155H → physical address **12155H**.
+    - Typical use: two-dimensional arrays or an array of records (BX = start of record, SI = index, 55H = field offset).
+  more:
+    - |
+      **In simple words:** Direct addressing is "go to house number 5000". Indirect addressing is "go to the house whose number is written on this slip (BX)"; change the slip and the same instruction visits another house. The last instruction is "start at BX, walk SI more houses, then 55H more".
+    - |
+      **8086 memory addressing modes in order of build-up:** direct `[1234H]`; register indirect `[BX]`; based `[BX+d]`; indexed `[SI+d]`; based indexed `[BX+SI]`; relative based indexed `[BX+SI+d]`. Plus the non-memory ones: immediate `MOV AX, 55H` and register `MOV AX, BX`.
+
+2025-041-q16:
+  a: |
+    **Reading of the garbled grammar** (the usual textbook example):
+
+    - S → ACB | Cbb | Ba
+    - A → da | BC
+    - B → g | ε
+    - C → h | ε
+
+    **FIRST sets**
+
+    | Non-terminal | FIRST |
+    |---|---|
+    | **B** | { g, ε } |
+    | **C** | { h, ε } |
+    | **A** | { d, g, h, ε } |
+    | **S** | { d, g, h, b, a, ε } |
+
+    **Rules used**
+    1. If X → aα (a terminal), add a to FIRST(X).
+    2. If X → ε, add ε.
+    3. If X → Y1Y2...Yk, add FIRST(Y1) − {ε}; if Y1 can give ε, also add FIRST(Y2) − {ε}, and so on; if **all** Yi can give ε, add ε.
+  steps:
+    - "**Step 1. Start with the simplest.** B → g | ε gives FIRST(B) = {g, ε}. C → h | ε gives FIRST(C) = {h, ε}."
+    - "**Step 2. FIRST(A).** From A → da: d. From A → BC: FIRST(B) − ε = {g}; B is nullable so add FIRST(C) − ε = {h}; both B and C are nullable so add ε. FIRST(A) = {d, g, h, ε}."
+    - "**Step 3. FIRST(S) from S → ACB.** FIRST(A) − ε = {d, g, h}; A nullable → FIRST(C) − ε = {h}; C nullable → FIRST(B) − ε = {g}; all three nullable → ε. Contribution: {d, g, h, ε}."
+    - "**Step 4. From S → Cbb.** FIRST(C) − ε = {h}; C nullable → next symbol b. Contribution: {h, b}. (No ε, because b is a terminal.)"
+    - "**Step 5. From S → Ba.** FIRST(B) − ε = {g}; B nullable → a. Contribution: {g, a}."
+    - "**Step 6. Union.** FIRST(S) = {d, g, h, b, a, ε}."
+  more:
+    - |
+      **In simple words:** FIRST(X) is the set of letters that can appear as the **very first letter** of any string X can produce. If X can also vanish completely, we put ε in the set. When the first symbol of a rule can vanish, we must "look through" it to the next symbol.
+    - |
+      **For completeness, the FOLLOW sets:** FOLLOW(S) = {$}; FOLLOW(A) = {h, g, $}; FOLLOW(B) = {$, a, h, g}; FOLLOW(C) = {g, $, b, h}. FIRST and FOLLOW are what an LL(1) parser uses to fill its parsing table. Common mistake: forgetting to add ε to FIRST(S) when every symbol of ACB is nullable.
+
+2025-041-q17:
+  a: |
+    A **two-pass assembler** reads the source program twice. **Pass 1** assigns addresses and collects symbols; **Pass 2** generates the object code.
+
+    **Main data structures**
+
+    | Data structure | Contents | Used in |
+    |---|---|---|
+    | **OPTAB / MOT** (operation code table, machine opcode table) | mnemonic, machine opcode, instruction length and format; static | Pass 1 (to find length and update LOCCTR), Pass 2 (to translate) |
+    | **POT** (pseudo-operation table) | assembler directives (START, END, EQU, ORG, DS, DC, USING...) and the routine that handles each | both passes |
+    | **SYMTAB** (symbol table) | each label, its address (value), length, relocatable/absolute flag, error flags | **built in Pass 1, searched in Pass 2** |
+    | **LITTAB** (literal table) and **POOLTAB** | literals such as `='5'` and the addresses given to them at LTORG or END | built in Pass 1, used in Pass 2 |
+    | **LOCCTR** (location counter) | address of the next instruction or data item | Pass 1 (and Pass 2) |
+    | **Intermediate file** | each source line with its address, opcode and pointers into the tables | written by Pass 1, read by Pass 2 |
+    | **Base table (BT)** | base registers in use and their contents | Pass 2, to compute displacements |
+
+    **How forward references are handled**
+
+    A **forward reference** is the use of a symbol **before it is defined**, for example `JMP LOOP` appearing earlier than the line labelled `LOOP`.
+
+    - **Pass 1** does **not** try to generate code. It only scans every line, advances LOCCTR by each instruction's length, and whenever a **label is defined** enters (label, current LOCCTR) into SYMTAB. Operands are ignored, so an undefined symbol in an operand causes no problem.
+    - By the **end of Pass 1 every symbol has an address** in SYMTAB.
+    - **Pass 2** re-reads the program (the intermediate file) and translates each instruction, looking up operand symbols in SYMTAB. Since the table is complete, forward and backward references are resolved in the same way.
+    - A symbol still missing in Pass 2 is reported as an **undefined symbol** error.
+
+    **Contrast:** a one-pass assembler must handle forward references by leaving a blank and **backpatching** later using a list of unresolved references.
+  steps:
+    - "**Step 1. Example program.** Line 1: `START 100`. Line 2: `JMP NEXT` (length 3). Line 3: `ADD B` (length 3). Line 4: `NEXT: HLT` (length 1)."
+    - "**Step 2. Pass 1, line 2.** LOCCTR = 100. NEXT is in the operand and not yet defined: ignore it. LOCCTR becomes 103."
+    - "**Step 3. Pass 1, line 3.** LOCCTR = 103, becomes 106."
+    - "**Step 4. Pass 1, line 4.** Label NEXT is defined here: enter (NEXT, 106) in SYMTAB."
+    - "**Step 5. Pass 2, line 2.** Look up JMP in OPTAB for its opcode, look up NEXT in SYMTAB: 106. Emit `opcode 106`. The forward reference is resolved."
+  more:
+    - |
+      **In simple words:** Imagine writing "see page ___" in a book before you know the page number of that chapter. A two-pass method: first go through the whole book and make the table of contents; then go through it again and fill in every "see page" from that table.
+    - |
+      **Memory hook:** "Pass 1 **defines**, Pass 2 **refers**." Pass 1: LOCCTR + SYMTAB + LITTAB. Pass 2: OPTAB + SYMTAB → object code, listing and error report.
+
+2025-041-q18:
+  a: |
+    A **page fault** is a trap raised by the hardware (MMU) when a process refers to a page whose page-table entry is marked **invalid / not present** in main memory. It is the basis of **demand paging**.
+
+    **Actions taken by the operating system**
+
+    1. **Trap to the OS:** the MMU finds the valid bit = 0 and raises the page-fault trap; the CPU switches to kernel mode.
+    2. **Save the state** of the faulting process (registers, program counter) so the instruction can be restarted.
+    3. **Check the reference:** consult the process's internal table (in the PCB) to see whether the address is legal.
+       - **Illegal** address or protection violation → **terminate** the process (segmentation fault).
+       - **Legal** but page not in memory → continue.
+    4. **Find a free frame** from the free-frame list.
+       - If none is free, run the **page replacement algorithm** (FIFO, LRU, Clock...) to choose a victim; if the victim is **dirty** (modified), write it back to disk first; mark its page-table entry invalid.
+    5. **Schedule a disk read** to bring the required page from the backing store (swap space or file) into the frame. The process is put in the **waiting** state and the CPU is given to another process.
+    6. **On completion of the I/O (interrupt):** update the **page table** (frame number, valid bit = 1, clear dirty and reference bits), update the frame table and flush or update the **TLB** entry.
+    7. Move the process to the **ready** queue.
+    8. When it is scheduled again, **restore its state and restart the instruction** that faulted; the access now succeeds.
+
+    **Performance:** effective access time = (1 − p) × memory access time + p × page-fault service time, where p is the page-fault rate. Since disk service time is in milliseconds, p must be kept very small; too many faults lead to **thrashing**.
+  more:
+    - |
+      **In simple words:** You are reading a book and need a page that is not on your desk but in the cupboard. You stop, check that the page really belongs to your book, clear space on the desk (perhaps putting another page back in the cupboard), fetch the page, note where you kept it, and continue reading from the very sentence where you stopped.
+    - |
+      **Memory hook: "T-C-F-R-U-R"**: **T**rap, **C**heck validity, **F**ind a frame, **R**ead from disk, **U**pdate tables, **R**estart instruction. Types: a **minor (soft)** fault needs no disk read (page already in memory, for example shared or in the page cache); a **major (hard)** fault needs disk I/O.
+
+2025-041-q19:
+  a: |
+    **Given:** cylinders 0 to 99, head at **50**, requests: 4, 34, 10, 7, 19, 73, 2, 15, 6, 20; 1 ms per cylinder; **SSTF** (shortest seek time first: always serve the pending request nearest to the current head position).
+
+    | Move | From | To | Seek distance |
+    |---|---|---|---|
+    | 1 | 50 | 34 | 16 |
+    | 2 | 34 | 20 | 14 |
+    | 3 | 20 | 19 | 1 |
+    | 4 | 19 | 15 | 4 |
+    | 5 | 15 | 10 | 5 |
+    | 6 | 10 | 7 | 3 |
+    | 7 | 7 | 6 | 1 |
+    | 8 | 6 | 4 | 2 |
+    | 9 | 4 | 2 | 2 |
+    | 10 | 2 | 73 | 71 |
+    | | | **Total** | **119 cylinders** |
+
+    **Order of service:** 50 → 34 → 20 → 19 → 15 → 10 → 7 → 6 → 4 → 2 → 73
+
+    **Time taken = 119 × 1 ms = 119 ms**
+
+    Average seek per request = 11.9 cylinders.
+  steps:
+    - "**Step 1. From 50.** Nearest candidates: 34 (distance 16) and 73 (distance 23). Choose 34."
+    - "**Step 2. From 34.** 20 is at 14, 19 at 15, 73 at 39. Choose 20."
+    - "**Step 3. Keep going down.** 19 (1), 15 (4), 10 (5), 7 (3), 6 (1), 4 (2), 2 (2). At every step the next lower request is far closer than 73."
+    - "**Step 4. Last request.** Only 73 remains: 73 − 2 = 71."
+    - "**Step 5. Add.** 16 + 14 + 1 + 4 + 5 + 3 + 1 + 2 + 2 + 71 = 119."
+    - "**Step 6. Shortcut check.** The head went from 50 down to 2 (48 cylinders) and then up to 73 (71 cylinders): 48 + 71 = 119. Correct."
+  more:
+    - |
+      **In simple words:** SSTF is a delivery boy who always goes to the nearest pending address. It saves a lot of travel compared with visiting in the order the calls came, but a far-away customer (here cylinder 73) can be kept waiting a long time.
+    - |
+      **Compare:** FCFS on the same list would move 46 + 30 + 24 + 3 + 12 + 54 + 71 + 13 + 9 + 14 = 276 cylinders. SSTF is not always optimal and can cause **starvation**; SCAN, C-SCAN and LOOK give fairer service.
+
+2025-041-q20:
+  a: |
+    **Armstrong's axioms** are a set of inference rules for **functional dependencies (FDs)**, given by William W. Armstrong (1974). They are used to derive all the FDs that logically follow from a given set F (the **closure F⁺**).
+
+    They are **sound** (they produce only valid FDs) and **complete** (they can produce every valid FD in F⁺).
+
+    **Primary (basic) axioms**
+
+    | Rule | Statement | Example |
+    |---|---|---|
+    | **Reflexivity** | If Y ⊆ X, then X → Y (trivial dependency) | {RollNo, Name} → Name |
+    | **Augmentation** | If X → Y, then XZ → YZ for any Z | RollNo → Name gives {RollNo, Course} → {Name, Course} |
+    | **Transitivity** | If X → Y and Y → Z, then X → Z | RollNo → Dept and Dept → HOD give RollNo → HOD |
+
+    **Secondary (derived) rules** (provable from the three above)
+
+    | Rule | Statement |
+    |---|---|
+    | **Union (additive)** | If X → Y and X → Z, then X → YZ |
+    | **Decomposition (projective)** | If X → YZ, then X → Y and X → Z |
+    | **Pseudo-transitivity** | If X → Y and WY → Z, then WX → Z |
+    | **Composition** | If X → Y and A → B, then XA → YB |
+
+    **Proof of the union rule (as a sample):** X → Y gives X → XY (augment with X). X → Z gives XY → YZ (augment with Y). By transitivity X → YZ.
+
+    **Uses:** computing attribute closure X⁺, finding candidate keys, testing whether an FD is implied by F, finding a minimal (canonical) cover, checking equivalence of FD sets, and normalisation (2NF, 3NF, BCNF).
+  more:
+    - |
+      **In simple words:** A functional dependency says "if you know X you can look up Y". Armstrong's axioms are common-sense rules about such look-ups: knowing a set tells you its parts (reflexivity); carrying extra information on both sides changes nothing (augmentation); look-ups can be chained (transitivity).
+    - |
+      **Memory hook: "RAT"** for the basic three: **R**eflexivity, **A**ugmentation, **T**ransitivity. And **"UDP"** for the derived three: **U**nion, **D**ecomposition, **P**seudo-transitivity.
+
+2025-041-q21:
+  a: |
+    **Given:** R1(A, B, C, D, E) with F = { A → B, C → D }.
+
+    **Candidate key**
+
+    - A, C and E never appear on the right-hand side of any FD, so they must be in every key.
+    - (ACE)⁺ = {A, C, E} → add B (A → B) → add D (C → D) = {A, B, C, D, E} = all attributes.
+    - No proper subset works. **The only candidate key is ACE.**
+    - Prime attributes: A, C, E. Non-prime: B, D.
+
+    **Is R1 in BCNF?**
+
+    BCNF requires the left side of every non-trivial FD to be a **superkey**.
+    - A → B: A⁺ = {A, B}, not a superkey. **Violation.**
+    - C → D: C⁺ = {C, D}, not a superkey. **Violation.**
+
+    R1 is **not in BCNF** (it is not even in 2NF, since B and D depend on parts of the key).
+
+    **BCNF decomposition**
+
+    | Relation | Attributes | FD | Key |
+    |---|---|---|---|
+    | **R11** | (A, B) | A → B | A |
+    | **R12** | (C, D) | C → D | C |
+    | **R13** | (A, C, E) | none (trivial only) | ACE |
+
+    - Each relation is in BCNF.
+    - **Lossless:** each split was made on an FD whose left side is a key of the piece removed (A for R11, C for R12).
+    - **Dependency preserving:** A → B lives in R11 and C → D in R12.
+  steps:
+    - "**Step 1. Find attributes that must be in the key.** Those not on any right side: A, C, E."
+    - "**Step 2. Compute the closure.** (ACE)⁺ = ABCDE. So ACE is a key; it is minimal because dropping any of A, C, E loses that attribute."
+    - "**Step 3. Test each FD for BCNF.** A is not a superkey; C is not a superkey. Two violations."
+    - "**Step 4. Decompose on A → B.** Split R1 into (A⁺) = (A, B) and (R1 − B) = (A, C, D, E)."
+    - "**Step 5. Decompose the remainder on C → D.** (A, C, D, E) becomes (C, D) and (A, C, E)."
+    - "**Step 6. Verify.** (A,B): key A. (C,D): key C. (A,C,E): no non-trivial FD, key ACE. All in BCNF, lossless, dependencies preserved."
+  more:
+    - |
+      **In simple words:** The table mixes three separate facts: "A decides B", "C decides D", and "which A, C, E go together". Keeping them in one table repeats B for every row with the same A, and D for every row with the same C. Splitting into three small tables stores each fact once.
+    - |
+      **Memory hook:** BCNF = "every determinant is a (super)key". Algorithm: find an FD X → Y that breaks the rule; replace R by (X⁺) and (R − (X⁺ − X)); repeat. BCNF decomposition is always lossless but does **not always** preserve dependencies (here it does).
+
+2025-041-q22:
+  a: |
+    **Two-phase locking (2PL)** is a concurrency-control protocol in which every transaction acquires and releases its locks in **two phases**:
+
+    1. **Growing phase:** the transaction may **obtain** locks (shared S for read, exclusive X for write) but may **not release** any.
+    2. **Shrinking phase:** the transaction may **release** locks but may **not obtain** any new one.
+
+    The moment it holds its last lock is its **lock point**.
+
+    **How 2PL preserves consistency**
+
+    - Each transaction, run alone, takes the database from one consistent state to another. So any **serial** execution preserves consistency, and so does any schedule **equivalent to a serial one** (a serializable schedule).
+    - **2PL guarantees conflict serializability.** Transactions can be ordered by their **lock points**, and the interleaved schedule is equivalent to the serial schedule in that order.
+    - Reason: if T_i's operation on item Q conflicts with and precedes T_j's, then T_i must have unlocked Q before T_j locked it. T_i is therefore already in its shrinking phase, so its lock point came before T_j's. Every conflict edge T_i → T_j in the precedence graph thus points from an earlier lock point to a later one, so the graph **cannot contain a cycle**.
+    - Because no transaction can lock again after unlocking, it cannot "peek" at a partial result of another transaction and then build on it: anomalies such as **lost update** and **inconsistent retrieval** are prevented.
+
+    **Example:** T1 transfers ₹50 from A to B; T2 computes A + B. If T1 unlocks A straight after debiting it and before locking B (not 2PL), T2 can read the new A and the old B and report a total ₹50 short. Under 2PL, T1 must lock B before it releases A, so T2 sees either both old values or both new values.
+
+    **Variants and limits**
+
+    | Variant | Rule | Extra guarantee |
+    |---|---|---|
+    | Basic 2PL | as above | serializable, but cascading rollbacks and deadlocks possible |
+    | **Strict 2PL** | hold all **exclusive** locks until commit or abort | recoverable, no cascading aborts |
+    | **Rigorous 2PL** | hold **all** locks until commit or abort | serializable in commit order |
+    | Conservative 2PL | take all locks before starting | no deadlock |
+
+    2PL does **not** prevent **deadlock** (except the conservative form); deadlock detection or prevention is needed alongside.
+  more:
+    - |
+      **In simple words:** Think of a shopper who must gather every item into the basket before starting to put anything back. Once the first item goes back on the shelf, no new item may be picked up. This simple discipline means two shoppers can never see each other's half-finished work.
+    - |
+      **Memory hook:** "Grow, then shrink, never grow again." Serializability order = order of lock points. For exams remember the three add-ons: strict (X locks till commit), rigorous (all locks till commit), conservative (all locks at start).
+
+2025-041-q23:
+  a: |
+    **Given:** bandwidth B = 1 MHz, L = 8 signal levels.
+
+    **Bit rate (Nyquist, noiseless channel)**
+
+    **C = 2B·log₂L = 2 × 10⁶ × log₂8 = 2 × 10⁶ × 3 = 6 Mbps**
+
+    **If the bandwidth is doubled (B = 2 MHz)**
+
+    - **Theoretically (Nyquist):** bit rate is directly proportional to B, so it **doubles to 12 Mbps**.
+    - **Practically (Shannon, noisy channel):** C = B·log₂(1 + S/N). Noise power N = N₀·B also **doubles** when bandwidth doubles, so for the same signal power the **SNR is halved**. The capacity therefore rises by **less than double**.
+      - Example: SNR = 63 at 1 MHz gives C = 10⁶ × log₂64 = 6 Mbps. At 2 MHz, SNR = 31.5 and C = 2 × 10⁶ × log₂32.5 = 2 × 10⁶ × 5.02 ≈ **10.05 Mbps**, not 12 Mbps.
+      - In addition, real channels attenuate and distort more at higher frequencies.
+
+    **If the SNR is doubled (bandwidth unchanged)**
+
+    - C₂ = B·log₂(1 + 2·SNR). For SNR ≫ 1, C₂ ≈ B·[log₂(SNR) + 1] = **C₁ + B**.
+    - Capacity rises by only about **1 bit/s per hertz**, that is **about 1 Mbps for a 1 MHz channel**: a small, **logarithmic** gain.
+      - Example: SNR 63 → 126: C goes from 6 Mbps to 10⁶ × log₂127 = 6.99 Mbps.
+
+    **Conclusion:** capacity grows nearly **linearly with bandwidth** but only **logarithmically with SNR**, so bandwidth is the more effective resource.
+  steps:
+    - "**Step 1. Choose the formula.** Signal levels given and no noise mentioned → Nyquist: C = 2B·log₂L."
+    - "**Step 2. Substitute.** log₂8 = 3 bits per signal element. C = 2 × 1 MHz × 3 = 6 Mbps."
+    - "**Step 3. Double B in Nyquist.** C = 2 × 2 MHz × 3 = 12 Mbps: exactly double."
+    - "**Step 4. Double B in Shannon.** C = B·log₂(1 + S/(N₀B)). The factor outside doubles, but the SNR inside halves, removing about 1 bit per hertz. Net gain is less than 2×."
+    - "**Step 5. Double SNR in Shannon.** log₂(2·SNR) = log₂(SNR) + 1. Capacity increases by about B bits per second."
+    - "**Step 6. Numbers.** With SNR = 63: 6 Mbps → about 10 Mbps for double bandwidth; 6 Mbps → about 7 Mbps for double SNR."
+  more:
+    - |
+      **In simple words:** Bandwidth is the width of the road; SNR is how clearly drivers can see. Doubling the road width nearly doubles the traffic. Making visibility twice as good lets each lane carry only a little more. And a wider road also lets in more dust (noise), so in practice you get slightly less than double.
+    - |
+      **Memory hook:** Nyquist = "how fast can I signal" (2B log₂L, noiseless, depends on levels). Shannon = "what is the absolute limit" (B log₂(1 + SNR), noisy, independent of levels). In practice use Shannon for the upper limit, then Nyquist to find how many levels are needed.
+
+2025-041-q24:
+  a: |
+    **Set-up.** The 12-bit Hamming code word, positions 12 down to 1, uses the standard layout with **check bits at the power-of-two positions 8, 4, 2, 1** (even parity):
+
+    | Position | 12 | 11 | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 |
+    |---|---|---|---|---|---|---|---|---|---|---|---|---|
+    | Bit | d8 | d7 | d6 | d5 | c8 | d4 | d3 | d2 | c4 | d1 | c2 | c1 |
+    | Value | 1 | 1 | 0 | 0 | x | 0 | y | 0 | 0 | z | 1 | 0 |
+
+    (The scanned question lists c4 one place early; the check bit c4 belongs at position 4, as in the original form of this well-known question.)
+
+    **Parity equations (even parity)**
+
+    | Check bit | Covers positions | Equation |
+    |---|---|---|
+    | c1 | 3, 5, 7, 9, 11 | c1 = d1 ⊕ d2 ⊕ d4 ⊕ d5 ⊕ d7 |
+    | c2 | 3, 6, 7, 10, 11 | c2 = d1 ⊕ d3 ⊕ d4 ⊕ d6 ⊕ d7 |
+    | c4 | 5, 6, 7, 12 | c4 = d2 ⊕ d3 ⊕ d4 ⊕ d8 |
+    | c8 | 9, 10, 11, 12 | c8 = d5 ⊕ d6 ⊕ d7 ⊕ d8 |
+
+    **Answer: x = 0, y = 1, z = 1**
+  steps:
+    - "**Step 1. Use c1 = 0.** c1 = z ⊕ 0 ⊕ 0 ⊕ 0 ⊕ 1 = z ⊕ 1. For this to be 0, **z = 1**."
+    - "**Step 2. Use c4 = 0.** c4 = d2 ⊕ d3 ⊕ d4 ⊕ d8 = 0 ⊕ y ⊕ 0 ⊕ 1 = y ⊕ 1. For this to be 0, **y = 1**."
+    - "**Step 3. Cross-check with c2 = 1.** c2 = z ⊕ y ⊕ 0 ⊕ 0 ⊕ 1 = 1 ⊕ 1 ⊕ 1 = 1. Matches the given c2 = 1, so y and z are consistent."
+    - "**Step 4. Find x = c8.** c8 = d5 ⊕ d6 ⊕ d7 ⊕ d8 = 0 ⊕ 0 ⊕ 1 ⊕ 1 = 0. So **x = 0**."
+    - "**Step 5. Write the code word.** Positions 12 to 1: 1 1 0 0 0 0 1 0 0 1 1 0."
+    - "**Step 6. Verify.** Count the 1s in each group including its check bit: c1 group (1,3,5,7,9,11) = 0+1+0+0+0+1 = 2, even. c2 group (2,3,6,7,10,11) = 1+1+1+0+0+1 = 4, even. c4 group (4,5,6,7,12) = 0+0+1+0+1 = 2, even. c8 group (8..12) = 0+0+0+1+1 = 2, even. All correct."
+  more:
+    - |
+      **In simple words:** Each check bit is a watchman for a fixed group of positions and makes the number of 1s in its group even. Knowing the watchman's bit and all but one member of the group, the missing member can be worked out, like finding a missing number when the total is known.
+    - |
+      **How to remember which positions a check bit covers:** write the position number in binary. Check bit c1 covers every position whose binary form has a 1 in the units place (1, 3, 5, 7, 9, 11); c2 those with a 1 in the twos place (2, 3, 6, 7, 10, 11); c4 the fours place (4 to 7, 12); c8 the eights place (8 to 12). On reception, the failed checks, read as a binary number, give the position of the single-bit error.
+
+2025-041-q25:
+  a: |
+    **Comparison of GSM (2G), 4G (LTE) and 5G (NR)**
+
+    | Feature | GSM (2G) | 4G (LTE / LTE-Advanced) | 5G (New Radio) |
+    |---|---|---|---|
+    | **Channel bandwidth** | **200 kHz** per carrier (900/1800 MHz bands) | **1.4 to 20 MHz** per carrier; up to 100 MHz with carrier aggregation | **Up to 100 MHz** below 6 GHz and **up to 400 MHz** in millimetre-wave bands (24 GHz and above) |
+    | Peak data rate | 9.6 to 14.4 kbps (GPRS 171 kbps, EDGE 384 kbps) | about 100 Mbps to 1 Gbps | up to 10 to 20 Gbps |
+    | Latency | several hundred ms | 30 to 50 ms | 1 to 10 ms |
+    | **Switching type** | **Circuit switching** for voice and data (packet switching added by GPRS) | **All-IP packet switching**; voice as VoLTE | **Packet switching**, cloud-native service-based core, with **network slicing** |
+    | Access technique | TDMA/FDMA, GMSK modulation | OFDMA (downlink), SC-FDMA (uplink), MIMO, up to 64/256-QAM | OFDM with flexible numerology, massive MIMO, beamforming |
+    | **Applications** | voice calls, SMS, low-speed data, basic machine-to-machine | mobile broadband, HD video streaming, video calls, apps, online gaming, mobile payments | enhanced mobile broadband, ultra-reliable low-latency communication (autonomous vehicles, remote surgery, industry automation), massive IoT, AR/VR, smart cities |
+    | **Challenges** | very low data rate, weak security (one-way authentication, weak ciphers), limited capacity, being phased out | spectrum scarcity and congestion in dense areas, latency too high for real-time control, higher battery drain, backhaul needs | high deployment cost, short range and poor penetration of millimetre waves needing dense small cells and fibre, energy consumption, device cost, security of a large software-based attack surface, spectrum availability |
+
+    **Summary:** GSM digitised **voice**; 4G made the phone a **broadband internet** device; 5G aims to connect **everything** with high speed, very low delay and huge device density.
+  more:
+    - |
+      **In simple words:** GSM is a narrow village road built for phone calls. 4G is a highway built for internet traffic. 5G is a many-lane expressway with special reserved lanes (slices) for ambulances and robots, but its fastest lanes are short and need many more towers.
+    - |
+      **Memory hook for generations:** 1G analog voice; 2G digital voice + SMS; 3G mobile data; 4G all-IP broadband; 5G "eMBB, URLLC, mMTC" (speed, low delay, massive number of devices). Switching: 2G circuit, 3G both, 4G and 5G packet only.
+
+2025-041-q26:
+  a: |
+    **(a) Minimum frame size for CSMA/CD**
+
+    **Given:** data rate R = 100 Mbps, cable length d = 2 km, signal speed v = 100,000 km/s.
+
+    | Quantity | Formula | Value |
+    |---|---|---|
+    | Propagation delay | T_p = d/v = 2/100 000 | 20 μs |
+    | Round-trip time | 2·T_p | 40 μs |
+    | **Minimum frame size** | L = 2·T_p·R = 40 × 10⁻⁶ × 100 × 10⁶ | **4000 bits = 500 bytes** |
+
+    For collision detection the sender must still be transmitting when the collision signal returns, so the **frame transmission time must be at least 2·T_p**. Frames shorter than 500 bytes must be padded.
+
+    **(b) CSMA for wireless networks**
+
+    - **CSMA/CA: Carrier Sense Multiple Access with Collision Avoidance** (used in IEEE 802.11 Wi-Fi).
+    - **Why not CSMA/CD:** a radio cannot listen while it transmits (its own signal drowns everything), and the **hidden terminal** problem means a collision at the receiver may not be heard by the sender.
+    - **Working principle:**
+      1. **Sense** the channel. If idle for a period **DIFS**, proceed; if busy, wait.
+      2. Wait a further **random back-off** time (a random number of slots from the contention window); the counter is frozen while the channel is busy.
+      3. Optionally exchange **RTS / CTS** (request to send, clear to send) to reserve the channel; other stations set their **NAV** timer and stay silent.
+      4. **Transmit** the frame.
+      5. The receiver waits **SIFS** and returns an **ACK**. No ACK means a collision is assumed: the contention window is doubled (binary exponential back-off) and the frame is retransmitted.
+  steps:
+    - "**Step 1. Propagation time.** T_p = distance/speed = 2 km ÷ 100 000 km/s = 2 × 10⁻⁵ s = 20 μs."
+    - "**Step 2. Worst case.** A's frame almost reaches B when B starts sending. The collision news takes another T_p to return. So A must transmit for at least 2·T_p = 40 μs."
+    - "**Step 3. Convert time to bits.** Bits sent in 40 μs at 100 Mbps = 40 × 10⁻⁶ × 10⁸ = 4000 bits."
+    - "**Step 4. Convert to bytes.** 4000/8 = 500 bytes."
+    - "**Step 5. Sanity check.** Classic Ethernet: 10 Mbps, 2.5 km gives 51.2 μs slot time and a 512-bit (64-byte) minimum frame. Ten times the rate needs about ten times the frame for a similar length. Reasonable."
+  more:
+    - |
+      **In simple words:** With CSMA/CD you keep talking long enough to hear whether someone at the far end of the room interrupted you; a faster talker or a bigger room needs a longer sentence. On wireless you cannot hear while talking, so instead of detecting collisions you **avoid** them: wait, pick a random extra wait, optionally ask permission, talk, and expect a nod (ACK).
+    - |
+      **Memory hook:** CD = wired = **detect** (frame ≥ 2·T_p·R). CA = wireless = **avoid** (IFS + random back-off + ACK, RTS/CTS optional). The relation a = T_p/T_frame ≤ 0.5 is the same condition written another way.
+
+2025-041-q27:
+  a: |
+    **Given:** initial congestion window (cwnd) = 1 MSS, threshold (ssthresh) = 16 MSS, timeout at the 8th transmission.
+
+    **Rules**
+    - **Slow start:** cwnd doubles every transmission round until it reaches ssthresh.
+    - **Congestion avoidance (additive increase):** cwnd increases by 1 MSS per round.
+    - **Timeout:** ssthresh = half of the current cwnd; cwnd restarts at 1 MSS in slow start.
+
+    | Transmission | cwnd (MSS) | Phase |
+    |---|---|---|
+    | 1 | 1 | slow start |
+    | 2 | 2 | slow start |
+    | 3 | 4 | slow start |
+    | 4 | 8 | slow start |
+    | 5 | 16 | threshold reached |
+    | 6 | 17 | congestion avoidance |
+    | 7 | 18 | congestion avoidance |
+    | 8 | 19 | **timeout** → ssthresh = 19/2 = 9 (9.5 rounded down), cwnd = 1 |
+    | 9 | 1 | slow start |
+    | 10 | 2 | slow start |
+    | 11 | 4 | slow start |
+    | 12 | 8 | slow start |
+    | 13 | 9 | capped at new threshold |
+    | 14 | 10 | congestion avoidance |
+    | 15 | **11** | congestion avoidance |
+
+    **Congestion window at the 15th transmission = 11 MSS**
+
+    (This follows the usual convention for this type of question: the window size "at the end of the nth transmission" is the window used in the nth round. If the half value 9.5 is kept without rounding, the result is 11.5 MSS; whole segments give 11.)
+  steps:
+    - "**Step 1. Slow start from 1.** 1, 2, 4, 8, 16 in rounds 1 to 5. At 16 the threshold is reached."
+    - "**Step 2. Additive increase.** Rounds 6, 7, 8: 17, 18, 19."
+    - "**Step 3. Timeout in round 8.** New ssthresh = 19/2 = 9.5, taken as 9 MSS. cwnd falls to 1."
+    - "**Step 4. Slow start again.** Rounds 9 to 12: 1, 2, 4, 8."
+    - "**Step 5. Next doubling would give 16, above the threshold 9.** So round 13 uses 9."
+    - "**Step 6. Additive increase again.** Round 14: 10. Round 15: 11 MSS."
+  more:
+    - |
+      **In simple words:** TCP drives like a careful learner. It speeds up quickly at first (doubling) until it reaches the speed where it had trouble last time, then creeps up one step at a time. When it hits a jam (timeout), it remembers half of that speed as the new caution mark and starts again from the slowest speed.
+    - |
+      **Memory hook: "AIMD"**: additive increase, multiplicative decrease. Timeout (TCP Tahoe and Reno): cwnd = 1. Three duplicate ACKs in Reno: cwnd = ssthresh = half (fast recovery), no return to 1.
+
+2025-041-q28:
+  a: |
+    **Given (order of entries: A, B, C, D, E, F).** B's neighbours and measured delays: A = 5, C = 8, E = 4, F = 5.
+
+    | Vector from | A | B | C | D | E | F |
+    |---|---|---|---|---|---|---|
+    | A | 0 | 5 | 11 | 15 | 8 | 1 |
+    | C | 11 | 8 | 0 | 4 | 3 | 10 |
+    | E | 8 | 4 | 3 | 10 | 0 | 7 |
+    | F | 1 | 5 | 10 | 14 | 7 | 0 |
+
+    **Bellman-Ford rule:** cost(B → X) = minimum over neighbours N of [delay(B, N) + N's distance to X].
+
+    | Destination | via A (5 +) | via C (8 +) | via E (4 +) | via F (5 +) | **Best** | **Line** |
+    |---|---|---|---|---|---|---|
+    | A | **5** | 19 | 12 | 6 | **5** | **A** |
+    | B | | | | | **0** | **(itself)** |
+    | C | 16 | 8 | **7** | 15 | **7** | **E** |
+    | D | 20 | **12** | 14 | 19 | **12** | **C** |
+    | E | 13 | 11 | **4** | 12 | **4** | **E** |
+    | F | 6 | 18 | 11 | **5** | **5** | **F** |
+
+    **New routing table of B:** A (5, A), B (0, –), C (7, E), D (12, C), E (4, E), F (5, F).
+
+    **Count-to-infinity if link B–E fails**
+
+    - B uses E for destinations **C and E**. After the failure B recomputes from the other vectors: to **E** = min(5 + 8, 8 + 3, 5 + 7) = **11 via C**; to **C** = **8 via C** (direct).
+    - Count-to-infinity happens only when a neighbour's advertised route to the lost destination actually **passes through the router that lost it**, so that the two feed each other stale information.
+    - Here that is **not the case**: C reaches E directly (cost 3), A reaches E through F (1 + 7 = 8, less than 5 + 4 = 9 through B), and F reaches E directly (7). None of them depends on B for E.
+    - So the **chance of count-to-infinity is low**; the network converges quickly to the valid alternative route B → C → E. It would arise only if further failures left E reachable solely through B, or partitioned the network.
+    - Usual safeguards: **split horizon**, **split horizon with poisoned reverse**, **triggered updates**, hold-down timers, and defining infinity as a small number (16 in RIP).
+  steps:
+    - "**Step 1. List neighbour costs.** A 5, C 8, E 4, F 5."
+    - "**Step 2. For each destination add the neighbour cost to that neighbour's advertised distance.** Example for D: 5 + 15 = 20, 8 + 4 = 12, 4 + 10 = 14, 5 + 14 = 19."
+    - "**Step 3. Take the minimum and note the neighbour.** D: 12 via C."
+    - "**Step 4. Repeat for A, C, E, F.** Note that C is reached more cheaply through E (4 + 3 = 7) than directly (8)."
+    - "**Step 5. Remove E as a neighbour (link failure) and recompute.** E: 11 via C. C: 8 via C. Others unchanged."
+    - "**Step 6. Test for count-to-infinity.** Ask: does any remaining neighbour's route to E go through B? No. So the new routes are genuine and no slow counting occurs."
+  more:
+    - |
+      **In simple words:** Each router asks its neighbours "how far is every town from you?", adds the distance to that neighbour, and picks the cheapest. Count-to-infinity is the rumour problem: "I can reach E through you" and "I can reach E through you" said to each other after E has actually become unreachable, each slowly raising the figure. Here real alternative roads exist, so no such rumour loop forms.
+    - |
+      **Memory hook:** "Good news travels fast, bad news travels slowly" in distance vector routing. Distance vector (RIP) uses Bellman-Ford and tells neighbours about everyone; link state (OSPF) uses Dijkstra and tells everyone about neighbours, and does not suffer from count-to-infinity.
+
+2025-041-q29:
+  a: |
+    **(a) Can a finite automaton recognise aⁿbⁿ?**
+
+    **No.** L = { aⁿbⁿ | n ≥ 0 } is **not a regular language**.
+
+    - **Intuitive reason:** a finite automaton has a fixed, finite number of states and **no memory**. To accept aⁿbⁿ it must remember how many a's it has read, and n is unbounded, so infinitely many different situations would have to be distinguished.
+    - **Proof by the pumping lemma:** assume L is regular with pumping length p. Take w = aᵖbᵖ. Write w = xyz with |xy| ≤ p and |y| ≥ 1. Then y consists only of a's, say y = aᵏ, k ≥ 1. Pumping gives xy²z = aᵖ⁺ᵏbᵖ, which has more a's than b's and is **not in L**. Contradiction.
+    - It **is** a context-free language (S → aSb | ε) and is accepted by a **pushdown automaton**, which uses a stack to count.
+
+    **(b) DFA for strings over {a, b} with number of b's a multiple of 3 and number of a's a multiple of 2**
+
+    Track (number of a's mod 2, number of b's mod 3): **2 × 3 = 6 states**. Name the states q_ij where i = a's mod 2 and j = b's mod 3.
+
+    - Start state: **q00**
+    - Final state: **q00** only
+    - On **a**: i changes (0 ↔ 1), j stays.
+    - On **b**: j goes 0 → 1 → 2 → 0, i stays.
+
+    | State | on a | on b |
+    |---|---|---|
+    | → \*q00 | q10 | q01 |
+    | q01 | q11 | q02 |
+    | q02 | q12 | q00 |
+    | q10 | q00 | q11 |
+    | q11 | q01 | q12 |
+    | q12 | q02 | q10 |
+
+    **Check:** "aabbb": q00 → q10 → q00 → q01 → q02 → q00, accepted. "abab": q00 → q10 → q11 → q01 → q02, rejected (two b's). The empty string is accepted (0 is a multiple of both).
+  steps:
+    - "**Step 1. Decide what must be remembered.** Only the count of a's modulo 2 and the count of b's modulo 3."
+    - "**Step 2. Build the two small machines.** A 2-state cycle for a's and a 3-state cycle for b's."
+    - "**Step 3. Take the product.** Each combined state is a pair (i, j): 6 states."
+    - "**Step 4. Fill the transitions.** Reading a moves only the first component; reading b moves only the second."
+    - "**Step 5. Mark start and final states.** Both are (0, 0)."
+    - "**Step 6. Test a few strings,** including ε, 'aa', 'bbb', and a rejected one such as 'ab'."
+  more:
+    - |
+      **In simple words:** A finite automaton is like a person who can remember only which of a few rooms they are standing in. Counting "even or odd" or "remainder when divided by 3" needs only a few rooms. Matching an unlimited number of a's with the same number of b's would need unlimited rooms, which a finite machine does not have.
+    - |
+      **Memory hook:** "Mod counting is regular; matching counts is not." For "a's divisible by m and b's divisible by n" the minimal DFA has m × n states. Machine hierarchy: finite automaton (regular) ⊂ pushdown automaton (context-free, aⁿbⁿ) ⊂ Turing machine (aⁿbⁿcⁿ and beyond).
+
+2025-041-q30:
+  a: |
+    **Language:** L = { w c wᴿ | w ∈ {a, b}\* }: any string of a's and b's, then the marker c, then the same string reversed (for example c, aca, abcba, abbcbba).
+
+    **Context-free grammar**
+
+    **S → aSa | bSb | c**
+
+    Derivation of abcba: S ⇒ aSa ⇒ abSba ⇒ abcba.
+
+    **Is it in Chomsky normal form (CNF)?**
+
+    CNF allows only productions of the form **A → BC** (two non-terminals) or **A → a** (one terminal).
+    - S → c is fine.
+    - S → aSa and S → bSb have three symbols and mix terminals with non-terminals. **Not in CNF.**
+
+    **Conversion to CNF**
+
+    | Production | Purpose |
+    |---|---|
+    | **S → A X** | replaces S → aSa |
+    | **S → B Y** | replaces S → bSb |
+    | **S → c** | already in CNF |
+    | **X → S A** | X generates "S a" |
+    | **Y → S B** | Y generates "S b" |
+    | **A → a** | terminal a |
+    | **B → b** | terminal b |
+
+    **Check:** S ⇒ AX ⇒ aX ⇒ aSA ⇒ aBYA ⇒ abYA ⇒ abSBA ⇒ abcBA ⇒ abcbA ⇒ abcba.
+
+    A string of length n is derived in exactly 2n − 1 steps in CNF (here n = 5, 9 steps).
+  steps:
+    - "**Step 1. Write the grammar from the structure.** The first and last symbols always match, around a centre c: S → aSa | bSb | c."
+    - "**Step 2. Preliminary clean-up.** No ε-productions, no unit productions, no useless symbols, and the start symbol does not appear on a right side in a way that causes trouble (there is no ε-rule), so nothing to remove."
+    - "**Step 3. Replace terminals in long rules.** Introduce A → a and B → b. Rules become S → A S A and S → B S B."
+    - "**Step 4. Break rules longer than two.** S → A S A becomes S → A X, X → S A. S → B S B becomes S → B Y, Y → S B."
+    - "**Step 5. List the final grammar.** S → AX | BY | c; X → SA; Y → SB; A → a; B → b."
+    - "**Step 6. Verify with a derivation** of a sample string such as aca or abcba."
+  more:
+    - |
+      **In simple words:** The grammar builds the string from the outside in, like putting on matching bangles on both wrists one pair at a time, and finally placing c in the middle. Chomsky normal form insists that every rule either splits into exactly two parts or produces exactly one letter, so we give names (A, B, X, Y) to the pieces.
+    - |
+      **Why CNF matters:** every parse tree becomes a binary tree; the CYK parsing algorithm (O(n³)) requires it; and it is used in proofs such as the pumping lemma for context-free languages. Compare Greibach normal form: every rule is A → aα (a terminal followed by non-terminals).
+
+2025-041-q31:
+  a: |
+    **JSON (JavaScript Object Notation)** is a lightweight text format for data made of name/value pairs and arrays. The client and server exchange **JSON text**; each side converts it to and from its own objects.
+
+    - `JSON.stringify(object)` → JavaScript object to JSON text (before sending).
+    - `JSON.parse(text)` or `response.json()` → JSON text to JavaScript object (after receiving).
+
+    **Client (browser JavaScript)**
+
+    ```javascript
+    const student = { name: "Anu", marks: 87 };
+
+    fetch("/api/student", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(student)        // object -> JSON text
+    })
+      .then(response => response.json())   // JSON text -> object
+      .then(data => {
+        console.log(data.message);         // "Saved Anu"
+        console.log(data.grade);           // "A"
+      })
+      .catch(err => console.error(err));
+    ```
+
+    **Server (Node.js with Express)**
+
+    ```javascript
+    const express = require("express");
+    const app = express();
+    app.use(express.json());               // parses incoming JSON body
+
+    app.post("/api/student", (req, res) => {
+      const s = req.body;                  // already an object
+      const grade = s.marks >= 80 ? "A" : "B";
+      res.json({ message: "Saved " + s.name, grade: grade });
+    });
+
+    app.listen(3000);
+    ```
+
+    Data on the wire: request body `{"name":"Anu","marks":87}`, response body `{"message":"Saved Anu","grade":"A"}`.
+
+    **Is XML better than JSON here? No. JSON is the better choice.**
+
+    | Point | JSON | XML |
+    |---|---|---|
+    | Size | compact | verbose (opening and closing tags): `<student><name>Anu</name><marks>87</marks></student>` |
+    | Parsing in JavaScript | built in, one call, gives a native object | needs DOMParser and tree walking |
+    | Data types | numbers, strings, booleans, arrays, objects, null | everything is text unless a schema is used |
+    | Speed | faster to transmit and parse | slower |
+    | Readability | simple | heavier |
+
+    **Where XML is still better:** document-style data with mixed content, attributes and namespaces; strict validation with XSD; transformation with XSLT; legacy and enterprise standards such as SOAP. For a simple client-server data exchange in JavaScript, JSON wins.
+  more:
+    - |
+      **In simple words:** JSON is like sending a short, neat form: "name: Anu, marks: 87". XML sends the same information wrapped in labelled envelopes inside envelopes. JavaScript can read the JSON form directly because it is written in JavaScript's own style.
+    - |
+      **Points to remember:** JSON keys and strings must be in **double quotes**; no comments, no functions, no trailing commas. Content type is `application/json`. Older code used `XMLHttpRequest`; modern code uses `fetch` with promises or `async/await`.
+
+2025-041-q32:
+  a: |
+    **ReactJS versus Node.js: different purposes**
+
+    | | ReactJS | Node.js |
+    |---|---|---|
+    | What it is | a JavaScript **library** for building user interfaces | a JavaScript **runtime environment** (built on Chrome's V8 engine) |
+    | Where it runs | **front end**: in the browser (client side) | **back end**: on the server (outside the browser) |
+    | Purpose | build reusable UI **components**, manage state, update the page efficiently with a **virtual DOM** | run server code: handle HTTP requests, files, databases, APIs, real-time sockets |
+    | Key ideas | JSX, components, props, state, hooks, one-way data flow | event loop, non-blocking I/O, modules, npm |
+    | Typical output | HTML shown to the user | data (JSON), files or pages sent to clients |
+    | Developed by | Facebook (Meta), 2013 | Ryan Dahl, 2009 |
+
+    They are **complementary**, not competitors: React draws the screen, Node.js serves the data (as in the MERN stack: MongoDB, Express, React, Node).
+
+    **How non-blocking I/O improves web-server performance**
+
+    - A web server spends most of its time **waiting** for I/O: database queries, file reads, network calls.
+    - In the traditional **blocking, thread-per-request** model each waiting request holds a whole thread; thousands of connections need thousands of threads, costing memory and context-switch time.
+    - Node.js uses a **single-threaded event loop**. When a request needs I/O, Node **starts the operation, registers a callback and immediately moves on** to the next request. When the operating system (or the libuv thread pool) finishes the I/O, the callback is queued and run by the event loop.
+    - Result: one thread serves **many thousands of concurrent connections** with low memory use and no thread-switching overhead. This suits I/O-heavy applications: APIs, chat, streaming, real-time dashboards.
+    - **Limitation:** long CPU-heavy calculations block the single thread; they should go to worker threads or separate services.
+
+    **Simple HTTP server in Node.js**
+
+    ```javascript
+    const http = require("http");
+
+    const server = http.createServer((req, res) => {
+      res.writeHead(200, { "Content-Type": "text/plain" });
+      res.end("Hello from Node.js");
+    });
+
+    server.listen(3000, () => {
+      console.log("Server running at http://localhost:3000/");
+    });
+    ```
+
+    Save as `server.js`, run `node server.js`, and open `http://localhost:3000/` in a browser.
+  more:
+    - |
+      **In simple words:** In a restaurant, React is the menu card and table display the customer sees; Node.js is the kitchen. Node's style of working is like a single smart waiter who takes an order, hands it to the kitchen, and serves other tables instead of standing idle until the dish is ready. One waiter can then handle a full hall.
+    - |
+      **Memory hook:** "React **renders**, Node **responds**." Blocking: `const data = fs.readFileSync(f)` makes everyone wait. Non-blocking: `fs.readFile(f, callback)` lets the server carry on and calls you back.
+
+2025-041-q33:
+  a: |
+    **Virtualization** is the technique of creating **virtual (software) versions** of computing resources (servers, storage, networks) so that **several isolated virtual machines (VMs)**, each with its own operating system, run on **one physical machine**.
+
+    **How virtualization enables cloud computing**
+
+    | Cloud characteristic | Made possible by virtualization |
+    |---|---|
+    | **Resource pooling and multi-tenancy** | one physical server is safely shared among many customers; each gets an isolated VM |
+    | **On-demand self-service** | a VM is just software: it can be created in minutes through an API, with no hardware purchase |
+    | **Rapid elasticity and scalability** | VMs can be added, resized or removed as load changes |
+    | **Measured service (pay per use)** | the hypervisor meters CPU, memory, storage and network per VM |
+    | **High utilisation, lower cost** | server consolidation: idle capacity of a machine is used by other VMs |
+    | **Availability and disaster recovery** | snapshots, cloning and **live migration** move VMs between hosts without downtime |
+    | **Hardware independence** | the same VM image runs on different physical machines |
+
+    Virtualization is the foundation of IaaS (for example Amazon EC2, Azure VMs, Google Compute Engine).
+
+    **Role of the hypervisor (virtual machine monitor, VMM)**
+
+    The hypervisor is the software layer that **creates, runs and manages VMs**. It:
+    - **abstracts** the physical hardware and presents virtual CPUs, memory, disks and network cards to each VM;
+    - **allocates and schedules** physical resources among the VMs;
+    - **isolates** VMs from one another (a crash or attack in one should not affect others);
+    - intercepts and handles **privileged instructions** of guest operating systems;
+    - provides management functions: start, stop, snapshot, clone, migrate, monitor.
+
+    **Type 1 versus Type 2 hypervisors**
+
+    | | Type 1 (bare-metal, native) | Type 2 (hosted) |
+    |---|---|---|
+    | Runs on | **directly on the hardware** | **on top of a host operating system**, as an application |
+    | Layers | hardware → hypervisor → guest OS | hardware → host OS → hypervisor → guest OS |
+    | Performance | high, near native (low overhead) | lower (extra host-OS layer) |
+    | Security and stability | better (small attack surface) | depends on the host OS |
+    | Hardware access | direct | through the host OS |
+    | Used in | data centres, cloud, enterprise servers | desktops, development, testing, learning |
+    | Examples | VMware ESXi, Microsoft Hyper-V, Xen, KVM | Oracle VirtualBox, VMware Workstation / Fusion, Parallels Desktop |
+  more:
+    - |
+      **In simple words:** A big building (one physical server) is divided by partition walls into many independent flats (virtual machines). The hypervisor is the building manager: it decides who gets how much water and electricity and makes sure no tenant can walk into another's flat. Cloud providers simply rent out these flats by the hour.
+    - |
+      **Memory hook:** "Type **1** sits **first** on the hardware; Type **2** sits **second**, on an OS." Related idea: **containers** (Docker) virtualise the operating system rather than the hardware; they share the host kernel, so they are lighter and start faster than VMs but give weaker isolation.
+
+2025-041-q34:
+  a: |
+    **The three cloud service models**
+
+    | Aspect | IaaS (Infrastructure as a Service) | PaaS (Platform as a Service) | SaaS (Software as a Service) |
+    |---|---|---|---|
+    | What is offered | virtual machines, storage, networks | a ready platform to build, run and deploy applications | complete application, used over the internet |
+    | **User controls** | operating system, middleware, runtime, applications, data, some network settings (firewalls) | only the **application code and data**, and some configuration | only **own data and user settings** |
+    | **Provider manages** | physical data centre, servers, storage, networking, virtualization | all of IaaS **plus** operating system, runtime, middleware, databases, scaling, patching | **everything**: infrastructure, platform and the application itself, including updates and security |
+    | User control | **highest** | medium | **lowest** |
+    | Users | system administrators, IT teams | developers | end users |
+    | **Typical use cases** | hosting websites, test and development environments, backup and disaster recovery, big-data and high-performance computing, migrating existing servers | rapid application and API development, web and mobile back ends, analytics pipelines | e-mail, office suites, CRM, collaboration and video meetings |
+    | Examples | Amazon EC2 and S3, Microsoft Azure VMs, Google Compute Engine | Google App Engine, Heroku, Azure App Service, AWS Elastic Beanstalk | Gmail, Google Workspace, Microsoft 365, Salesforce, Zoom |
+    | Flexibility vs ease | most flexible, most work | balanced | easiest, least flexible |
+
+    **Similarities:** all are delivered on demand over the internet, pay-per-use, elastic, and follow a **shared responsibility model** (the customer is always responsible for its own data and access control).
+
+    **XaaS (Anything / Everything as a Service)**
+
+    XaaS extends the same idea, **renting instead of owning, on demand, over a network, paying for use**, to almost every IT function and beyond:
+
+    - **FaaS** (Function as a Service, serverless): AWS Lambda
+    - **DBaaS** (Database): Amazon RDS, MongoDB Atlas
+    - **DaaS** (Desktop as a Service): virtual desktops
+    - **STaaS** (Storage), **NaaS** (Network), **CaaS** (Containers), **DRaaS** (Disaster recovery), **SECaaS** (Security), **AIaaS / MLaaS** (machine-learning services), **BaaS** (Backend for mobile apps)
+
+    It turns capital expenditure into operating expenditure and lets an organisation assemble its entire IT from services; the trade-offs are dependence on connectivity, vendor lock-in, and data-security and compliance concerns.
+  more:
+    - |
+      **In simple words: the pizza comparison.** IaaS: you rent a kitchen and oven, and make the pizza yourself. PaaS: you bring only the toppings; the base, oven and kitchen are provided. SaaS: you order a ready pizza and just eat it. XaaS says: not only pizza, anything at all can be delivered this way.
+    - |
+      **Memory hook:** "**I** = **I**nfrastructure for IT admins (host), **P** = **P**latform for **p**rogrammers (build), **S** = **S**oftware for users (consume)." Going from IaaS to SaaS, your control falls and your convenience rises.
+
+2025-041-q35:
+  a: |
+    **(a) Gain of the attribute "Court type"**
+
+    **Data summary** (10 matches; Boris wins 6, Andre wins 4)
+
+    | Court type | Matches | Boris | Andre |
+    |---|---|---|---|
+    | Hard (H) | 1, 4, 6, 10 | 1 | 3 |
+    | Grass (G) | 2, 3, 5 | 3 | 0 |
+    | Clay (C) | 7, 8, 9 | 2 | 1 |
+    | **Total** | 10 | 6 | 4 |
+
+    **Using entropy**
+
+    | Set | Entropy |
+    |---|---|
+    | Whole set (6, 4) | −0.6·log₂0.6 − 0.4·log₂0.4 = 0.442 + 0.529 = **0.971** |
+    | Hard (1, 3) | −0.25·log₂0.25 − 0.75·log₂0.75 = 0.5 + 0.311 = 0.811 |
+    | Grass (3, 0) | 0 (pure) |
+    | Clay (2, 1) | −(2/3)·log₂(2/3) − (1/3)·log₂(1/3) = 0.390 + 0.528 = 0.918 |
+
+    - Weighted entropy after the split = (4/10)(0.811) + (3/10)(0) + (3/10)(0.918) = 0.324 + 0 + 0.275 = **0.600**
+    - **Information gain (Court type) = 0.971 − 0.600 ≈ 0.371 bits**
+
+    **Using the Gini index (alternative)**
+    - Gini of whole set = 1 − (0.6² + 0.4²) = 0.48
+    - Hard: 1 − (0.25² + 0.75²) = 0.375; Grass: 0; Clay: 1 − (4/9 + 1/9) = 0.444
+    - Weighted Gini = 0.4 × 0.375 + 0.3 × 0 + 0.3 × 0.444 = 0.283
+    - **Gini gain = 0.48 − 0.283 ≈ 0.197**
+
+    **(b) How gain ratio removes the bias**
+
+    - Information gain favours attributes with **many distinct values** (an ID number splits the data into pure single-record groups and gets the maximum gain, yet is useless for prediction).
+    - C4.5 divides the gain by the **split information**, the entropy of the split itself:
+      - **SplitInfo(A) = −Σ (|Sᵢ|/|S|)·log₂(|Sᵢ|/|S|)**
+      - **GainRatio(A) = Gain(A) / SplitInfo(A)**
+    - SplitInfo is **large when an attribute breaks the data into many small partitions**, so such attributes are penalised; an attribute with few, balanced branches is not.
+    - Here: SplitInfo(Court) = −0.4·log₂0.4 − 0.3·log₂0.3 − 0.3·log₂0.3 = 0.529 + 0.521 + 0.521 = 1.571, so **GainRatio = 0.371/1.571 ≈ 0.236**.
+    - (To avoid choosing attributes with a very small SplitInfo, C4.5 considers only attributes whose gain is at least average.)
+  steps:
+    - "**Step 1. Count the classes.** Boris: matches 1, 2, 3, 5, 7, 9 = 6. Andre: 4, 6, 8, 10 = 4."
+    - "**Step 2. Parent entropy.** −0.6 × (−0.737) − 0.4 × (−1.322) = 0.442 + 0.529 = 0.971."
+    - "**Step 3. Split by court type and count.** H: 1 Boris, 3 Andre. G: 3 Boris. C: 2 Boris, 1 Andre."
+    - "**Step 4. Entropy of each branch.** H = 0.811, G = 0, C = 0.918."
+    - "**Step 5. Weighted average.** 0.4 × 0.811 + 0.3 × 0 + 0.3 × 0.918 = 0.600."
+    - "**Step 6. Gain.** 0.971 − 0.600 = 0.371. Then gain ratio = 0.371/1.571 = 0.236."
+  more:
+    - |
+      **In simple words:** Entropy measures how mixed a group is: all one winner = 0 (no surprise), half and half = 1 (maximum surprise). A good question (attribute) splits the matches into groups that are much less mixed. "Court type" removes about 0.37 of the 0.97 bits of uncertainty; grass courts alone give a certain answer (Boris).
+    - |
+      **Memory hook:** ID3 uses **information gain**; C4.5 uses **gain ratio**; CART uses the **Gini index** and binary splits. Gain ratio = "benefit of the split ÷ cost (complexity) of the split".
+
+2025-041-q36:
+  a: |
+    **Given:** 1000 positive and 9000 negative samples; 90 % of each classified correctly.
+
+    **Confusion matrix**
+
+    | | Predicted positive | Predicted negative | Total |
+    |---|---|---|---|
+    | **Actual positive** | TP = 900 | FN = 100 | 1000 |
+    | **Actual negative** | FP = 900 | TN = 8100 | 9000 |
+
+    | Measure | Formula | Value |
+    |---|---|---|
+    | **Accuracy** | (TP + TN)/Total = 9000/10 000 | **90 %** |
+    | **Precision** | TP/(TP + FP) = 900/1800 | **50 %** |
+    | **Recall (sensitivity)** | TP/(TP + FN) = 900/1000 | **90 %** |
+    | F1 score | 2PR/(P + R) = 2 × 0.5 × 0.9/1.4 | 0.643 |
+    | Specificity | TN/(TN + FP) = 8100/9000 | 90 % |
+
+    **Which measures are more reliable here?**
+
+    - The data are **imbalanced** (1 : 9). **Accuracy is misleading**: a useless model that says "negative" for everyone would score 90 % accuracy while detecting no patient at all.
+    - **Precision and recall (and the F1 score)** are more reliable because they focus on the rare **positive (disease)** class. They reveal what accuracy hides: although 90 % of patients are caught, **half of all positive predictions are false alarms** (precision 50 %).
+    - For disease prediction **recall is the most critical** (a missed patient is costly), with precision showing the burden of unnecessary follow-up tests.
+
+    **ROC or precision-recall curve?**
+
+    - The **precision-recall (PR) curve** gives more meaningful insight for this imbalanced problem.
+    - The ROC curve plots TPR against FPR. FPR = FP/(FP + TN) has the very large number of true negatives in its denominator, so 900 false positives look small (FPR = 10 %) and the ROC curve appears **over-optimistic**.
+    - The PR curve uses precision, which compares false positives directly with true positives, so it **exposes the poor quality of positive predictions** and is sensitive to class imbalance.
+    - ROC is preferable when the classes are roughly balanced or when both classes matter equally.
+  steps:
+    - "**Step 1. True positives and false negatives.** 90 % of 1000 = 900 TP; the other 100 are FN."
+    - "**Step 2. True negatives and false positives.** 90 % of 9000 = 8100 TN; the other 900 are FP."
+    - "**Step 3. Accuracy.** (900 + 8100)/10 000 = 0.90."
+    - "**Step 4. Precision.** Of everything predicted positive (900 + 900 = 1800), 900 are right: 0.50."
+    - "**Step 5. Recall.** Of all actual positives (1000), 900 were found: 0.90."
+    - "**Step 6. Interpret.** High accuracy and recall but low precision: a typical effect of class imbalance, since 10 % of a big negative class equals the whole of the correctly found positive class."
+  more:
+    - |
+      **In simple words:** The test catches 9 of every 10 sick people (good recall). But because healthy people are nine times as many, even a 10 % mistake rate among them produces as many false alarms as real cases. So when the test says "sick", it is right only half the time (precision 50 %). The "90 % accurate" headline hides this.
+    - |
+      **Memory hook:** **P**recision = how **p**ure are my positive predictions (TP ÷ predicted positive). **R**ecall = how many **r**eal positives did I **r**ecover (TP ÷ actual positive). Rare positive class → trust precision, recall, F1 and the PR curve, not accuracy.
+
+2025-041-q37:
+  a: |
+    **(a) Output of node i**
+
+    The figure with the connections and weights is missing from the scan, so the exact number cannot be read off. The method is fixed and short; apply it to the weights printed in your paper.
+
+    **Method (forward propagation, biases = 0)**
+    - For each node: **z = Σ (weight × input from the previous layer)**, then **output = ReLU(z) = max(0, z)**.
+    - Work layer by layer from the inputs (1, 1, 1) to node i.
+    - Any node whose weighted sum is negative outputs **0** and contributes nothing further.
+
+    **Worked illustration** (assumed weights): hidden node h1 has weights (1, −2, 1), hidden node h2 has weights (2, 1, −1); output node i has weights 3 from h1 and −1 from h2.
+    - h1: z = 1 − 2 + 1 = 0 → ReLU = 0
+    - h2: z = 2 + 1 − 1 = 2 → ReLU = 2
+    - i: z = 3 × 0 + (−1) × 2 = −2 → ReLU = **0**
+
+    **(b) Derivatives**
+
+    | Function | Definition | Derivative |
+    |---|---|---|
+    | **Sigmoid** | σ(z) = 1/(1 + e^(−z)) | **σ′(z) = σ(z)·(1 − σ(z))**; maximum value 0.25 at z = 0 |
+    | **ReLU** | f(z) = max(0, z) | **f′(z) = 1 for z > 0, 0 for z < 0** (undefined at 0; taken as 0 or 1) |
+
+    **Why ReLU is preferred over sigmoid in deep networks**
+    1. **No vanishing gradient for positive inputs:** the sigmoid's derivative is at most 0.25 and nearly 0 when it saturates; multiplying many such factors during backpropagation makes gradients vanish in early layers. ReLU's derivative is exactly 1 for z > 0, so gradients pass through unchanged.
+    2. **Cheap to compute:** a simple comparison, no exponential.
+    3. **Sparse activation:** negative inputs give exactly 0, so only some neurons are active, which is efficient and acts as a mild regulariser.
+    4. **Faster convergence** in practice (several times faster training was reported for deep convolutional networks).
+    5. Sigmoid outputs are not zero-centred, causing zig-zag weight updates.
+
+    **Limitation of ReLU:** the "**dying ReLU**" problem (a neuron stuck with negative input always outputs 0 and stops learning); remedies are Leaky ReLU, PReLU, ELU and careful initialisation.
+  steps:
+    - "**Step 1. Label the layers.** Inputs x1 = x2 = x3 = 1. Identify which nodes feed which, following the arrows in the figure."
+    - "**Step 2. First hidden layer.** For each node add up (weight × 1) over its incoming arrows; that is just the sum of its incoming weights."
+    - "**Step 3. Apply ReLU.** Replace every negative sum by 0; keep positive sums."
+    - "**Step 4. Next layer.** Multiply each activated value by the weight on its outgoing arrow and add at the receiving node. Apply ReLU again."
+    - "**Step 5. Continue until node i.** The value after ReLU at node i is the answer."
+    - "**Step 6. Quick check.** If all weights into i's path are positive, the answer is simply a sum of products; a single negative sum anywhere on the path cuts that branch to 0."
+  more:
+    - |
+      **In simple words:** Each node adds up its incoming signals, each multiplied by the strength of its wire. ReLU is a one-way valve: positive totals pass through unchanged, negative totals are blocked to zero. Sigmoid instead squeezes everything between 0 and 1, and that squeezing is what weakens the learning signal in deep stacks.
+    - |
+      **Memory hook:** sigmoid derivative "s times one minus s", never above ¼; tanh derivative 1 − tanh², never above 1; ReLU derivative "0 or 1". Usual practice: ReLU family in hidden layers, sigmoid for a binary output, softmax for a multi-class output.
+
+2025-041-q38:
+  a: |
+    **Given:** p = 11, g = 3; private keys: A = 4, B = 5; impersonator I uses private key 5 towards A and 7 towards B.
+
+    **Public key of A**
+
+    Y_A = g^(x_A) mod p = 3⁴ mod 11 = 81 mod 11 = **4**
+
+    **What happens under the man-in-the-middle attack**
+
+    | Party | Private key | Public key computed | Value |
+    |---|---|---|---|
+    | A | 4 | 3⁴ mod 11 | **4** |
+    | B | 5 | 3⁵ mod 11 | 1 |
+    | I (towards A) | 5 | 3⁵ mod 11 | 1 |
+    | I (towards B) | 7 | 3⁷ mod 11 | 9 |
+
+    - A sends Y_A = 4 towards B; I **intercepts** it and instead sends its own value to B.
+    - A **receives I's public key (1)**, believing it is B's.
+
+    **Secret key generated at A**
+
+    K_A = (public key received from I)^(x_A) mod p = 1⁴ mod 11 = **1**
+
+    - I computes the same key: (Y_A)^5 mod 11 = 4⁵ mod 11 = 1024 mod 11 = **1**. So A and I share K = 1, and A wrongly believes it is shared with B.
+    - (Similarly B computes 9⁵ mod 11 = 1 and I computes 1⁷ mod 11 = 1 for the B-side key.)
+
+    **Answer: public key of A = 4; secret key generated at A = 1.**
+
+    **Remark:** the keys come out as 1 because 3 is not a primitive root of 11 (3⁵ ≡ 1 mod 11, so 3 has order 5); a weak choice of generator. The attack succeeds because plain Diffie-Hellman **does not authenticate** the parties; the remedy is authenticated key exchange (digital signatures or certificates, as in the station-to-station protocol and TLS).
+  steps:
+    - "**Step 1. Powers of 3 modulo 11.** 3¹ = 3, 3² = 9, 3³ = 27 mod 11 = 5, 3⁴ = 15 mod 11 = 4, 3⁵ = 12 mod 11 = 1."
+    - "**Step 2. A's public key.** Y_A = 3⁴ mod 11 = 4."
+    - "**Step 3. I's public key sent to A.** I uses private key 5 with A: 3⁵ mod 11 = 1."
+    - "**Step 4. A's secret key.** A raises the received value to its private key: 1⁴ mod 11 = 1."
+    - "**Step 5. Check from I's side.** I raises A's public key to its private key: 4⁵ = 1024 = 93 × 11 + 1, so 1. Both sides agree: K = 1."
+    - "**Step 6. Note the deception.** Without the attack, A and B would share 3^(4×5) mod 11 = (3⁵)⁴ mod 11 = 1 as well here; but in general A's key is shared with I, who can read and re-encrypt every message."
+  more:
+    - |
+      **In simple words:** A and B try to agree on a secret by shouting numbers across a room. A sneaky person in the middle catches A's number, shouts his own number to B, and does the same in the other direction. Now each of A and B has a secret with the sneak, not with each other, and he can read everything while passing it along.
+    - |
+      **Formulas to remember:** public key Y = g^x mod p; shared key K = (other's public key)^(own private key) mod p = g^(xy) mod p. Security rests on the **discrete logarithm problem**. Diffie-Hellman gives secrecy against a listener but **no authentication**, which is exactly what the man-in-the-middle exploits.
+
+2025-041-q40:
+  a: |
+    **Meet-in-the-middle (MITM) attack**
+
+    A **time-memory trade-off** attack on a cryptographic operation that can be **split into two independent parts**. The attacker:
+    1. computes **forward** from the known input for all possible values of the first part and **stores** the intermediate results in a table;
+    2. computes **backward** from the known output for all possible values of the second part;
+    3. looks for a **match in the middle**. A match gives the right pair of secrets.
+
+    **Classic example: double DES.** C = E_K2(E_K1(P)). Brute force appears to need 2¹¹² trials. With a known (P, C) pair, encrypt P under all 2⁵⁶ values of K1 and store; decrypt C under all 2⁵⁶ values of K2 and compare. Work ≈ 2 × 2⁵⁶ = **2⁵⁷**, with 2⁵⁶ memory. So double encryption adds almost no strength, which is why **triple DES** is used.
+
+    **Where SHA-512 is vulnerable**
+
+    The **full 80-round SHA-512 is not practically vulnerable** to meet-in-the-middle; no attack better than brute force (2⁵¹² for preimage, 2²⁵⁶ for collision) is known. The attack applies in these scenarios:
+
+    | Scenario | Why MITM works |
+    |---|---|
+    | **Reduced-round SHA-512** (preimage attacks on roughly 42 to 50 of the 80 steps have been published) | The compression function can be cut into a forward chunk and a backward chunk. With few rounds, some message words affect only one chunk ("**neutral words**"), so the two halves can be computed independently and matched in the middle with less than 2⁵¹² work. With all 80 rounds the message schedule mixes every word into both halves, and the split fails. |
+    | **Hash used in a splittable, invertible construction** | If SHA-512 is used inside a scheme whose two halves depend on **independent, small secrets** (for example a cascaded or chained hash-based cipher with two short keys, or a chained block scheme without a secret key), the attacker can enumerate each half separately and match, exactly as in double DES. |
+    | **Truncated or short outputs** | If only a small part of the digest is used (say 64 bits), a birthday-style match between two independently generated sets needs only about 2³² work. |
+
+    **Reasoning:** MITM needs (i) a structure that **separates into two independently computable halves** and (ii) a way to compute the second half **backwards**. SHA-512's compression function is built on a block-cipher-like round function (Davies-Meyer style), whose steps are individually invertible when the message words are known; this is what makes the backward chunk possible in reduced-round attacks. The full number of rounds and the message expansion provide the safety margin.
+
+    **Defences:** use the full-round algorithm, do not truncate the output too far, avoid double or cascaded constructions with independent short keys, and use standard constructions such as HMAC.
+  more:
+    - |
+      **In simple words:** Two workers dig a tunnel through a mountain from opposite sides and meet in the middle; each digs only half the distance. In the same way, an attacker who can work from the input and from the output at the same time needs far fewer trials than one who tries every full combination, but must keep a big notebook (memory) of the halfway points.
+    - |
+      **Do not confuse:** **meet**-in-the-middle is a mathematical attack on a cipher or hash structure (double DES, 2⁵⁷ instead of 2¹¹²). **Man**-in-the-middle is a network attack in which someone sits between two parties and relays or alters messages. A **birthday attack** finds collisions in about 2^(n/2) trials; for SHA-512 that is 2²⁵⁶, still infeasible.
