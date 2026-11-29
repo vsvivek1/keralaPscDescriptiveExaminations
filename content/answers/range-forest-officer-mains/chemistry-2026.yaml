@@ -1,0 +1,977 @@
+2026-009-q1:
+  a: |
+    **Answer: about 1.2 × 10²³ molecules.**
+
+    - Molar mass of CO = 12 + 16 = **28 g/mol**.
+    - Moles of CO = mass ÷ molar mass = 5.6 ÷ 28 = **0.2 mol**.
+    - Number of molecules = moles × Avogadro number = 0.2 × 6.022 × 10²³ = **1.204 × 10²³ molecules**.
+  steps:
+    - "**Step 1. Find the molar mass.** CO has one C (12) and one O (16): 12 + 16 = **28 g/mol**."
+    - "**Step 2. Convert grams to moles.** Moles = 5.6 g ÷ 28 g/mol = **0.2 mol**."
+    - "**Step 3. Convert moles to molecules.** 1 mol holds 6.022 × 10²³ molecules, so 0.2 × 6.022 × 10²³ = **1.204 × 10²³**."
+    - "**Check.** 5.6 is one-fifth of 28, so the answer must be one-fifth of Avogadro's number: 6.022 ÷ 5 = 1.204. Correct."
+  more:
+    - "**In simple words:** a mole is just a counting word, like 'dozen', but for 6.022 × 10²³ things. First ask 'how many moles do I have?', then multiply by that big number."
+    - "**Road map for every such sum:** *grams → (÷ molar mass) → moles → (× 6.022 × 10²³) → molecules*. If atoms are asked, multiply again by atoms per molecule (here 2, giving 2.4 × 10²³ atoms)."
+2026-009-q2:
+  a: |
+    | Z | Element | Expected (Aufbau) | **Actual configuration** |
+    |---|---|---|---|
+    | 24 | Chromium (Cr) | [Ar] 3d⁴ 4s² | **1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵ 4s¹** = [Ar] 3d⁵ 4s¹ |
+    | 28 | Nickel (Ni) | [Ar] 3d⁸ 4s² | **1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁸ 4s²** = [Ar] 3d⁸ 4s² |
+
+    **Why chromium is exceptional**
+    - A **half-filled d subshell (d⁵)** is extra stable because of symmetrical electron distribution and maximum **exchange energy**.
+    - The 3d and 4s levels are very close in energy, so one 4s electron moves to 3d.
+    - Chromium therefore has **six unpaired electrons**.
+
+    Nickel follows the normal filling order and has **two unpaired electrons** in 3d.
+  more:
+    - "**In simple words:** electrons fill orbitals like passengers filling bus seats from the front. Chromium breaks the queue: it shifts one electron so that every d seat has exactly one passenger, because that arrangement is specially stable."
+    - "**Exceptions to remember:** *Cr = 3d⁵ 4s¹* (half-filled) and *Cu = 3d¹⁰ 4s¹* (fully filled). Everything else in the 3d row follows the normal order."
+2026-009-q3:
+  a: |
+    **SnCl₂ (gas phase) is bent (V-shaped or angular).**
+
+    - Central atom: **Sn** (group 14) with **4 valence electrons** (5s² 5p²).
+    - Two electrons form two Sn–Cl sigma bonds: **2 bond pairs**.
+    - The remaining two electrons stay as **1 lone pair**.
+    - Total electron pairs round Sn = 3, so the electron-pair geometry is **trigonal planar** (type **AB₂E**, sp² hybridisation).
+    - One corner is occupied by the lone pair, so the **molecular shape is bent**.
+    - **Lone pair-bond pair repulsion is greater than bond pair-bond pair repulsion**, so the Cl–Sn–Cl angle closes to **less than 120°** (about 95° to 100°).
+
+    Because of the lone pair, SnCl₂ is polar and acts as a Lewis base as well as a Lewis acid (it has a vacant p orbital). In the solid it forms chains through chlorine bridges.
+  more:
+    - "**In simple words:** VSEPR says electron pairs push each other as far apart as possible. Tin has three pairs, so they point to the corners of a triangle. But one pair is invisible (a lone pair), so what you 'see' is only a V."
+    - "**Compare:** BeCl₂ has 2 pairs, no lone pair, and is **linear**. SnCl₂ has 2 bond pairs + 1 lone pair and is **bent**. Same formula type, different shape, purely because of the lone pair."
+2026-009-q4:
+  a: |
+    Use molecular orbital theory. **Bond order = ½ (N_b − N_a)**.
+
+    Configuration of O₂ (16 electrons): σ1s² σ*1s² σ2s² σ*2s² σ2p_z² π2p_x² π2p_y² π*2p_x¹ π*2p_y¹
+
+    | Species | Electrons | Electrons in π* | N_b | N_a | **Bond order** | Unpaired electrons |
+    |---|---|---|---|---|---|---|
+    | **O₂⁺** | 15 | 1 | 10 | 5 | **2.5** | 1 |
+    | **O₂** | 16 | 2 | 10 | 6 | **2.0** | 2 |
+    | **O₂⁻** (superoxide) | 17 | 3 | 10 | 7 | **1.5** | 1 |
+
+    - Order of bond order and bond strength: **O₂⁺ > O₂ > O₂⁻**.
+    - Bond length is inversely related to bond order: **O₂⁺ (112 pm) < O₂ (121 pm) < O₂⁻ (about 128 to 133 pm)**.
+    - **O₂⁺ has the shortest bond length.**
+    - All three are paramagnetic.
+  steps:
+    - "**Step 1. Count electrons.** O has 8, so O₂ = 16, O₂⁺ = 15, O₂⁻ = 17."
+    - "**Step 2. Fill the MOs for O₂.** Bonding electrons N_b = 10; antibonding N_a = 6 (two of them in π*)."
+    - "**Step 3. Bond order of O₂.** ½ (10 − 6) = **2**."
+    - "**Step 4. O₂⁺.** Remove one electron from the antibonding π*: N_a = 5. Bond order = ½ (10 − 5) = **2.5**."
+    - "**Step 5. O₂⁻.** Add one electron to the antibonding π*: N_a = 7. Bond order = ½ (10 − 7) = **1.5**."
+    - "**Step 6. Compare.** Highest bond order = strongest and shortest bond, so **O₂⁺** is shortest."
+  more:
+    - "**In simple words:** the last electrons of oxygen sit in *antibonding* orbitals, which weaken the bond. Take one away (O₂⁺) and the bond gets stronger and shorter. Add one (O₂⁻) and it gets weaker and longer."
+    - "**Shortcut:** from O₂ (bond order 2), each electron removed adds 0.5 and each electron added subtracts 0.5. So O₂²⁻ (peroxide) is 1.0, the longest of all."
+2026-009-q5:
+  a: |
+    **Entropy (S)** is a state function that measures the **disorder or randomness** of a system, or the dispersal of energy. For a reversible process the change is defined by
+
+    **dS = dq_rev ÷ T**  (unit J K⁻¹ mol⁻¹)
+
+    **Derivation for isothermal expansion of a perfect gas from V_i to V_f**
+    1. Entropy is a state function, so ΔS can be found along a **reversible** isothermal path: ΔS = q_rev ÷ T.
+    2. For a perfect gas, internal energy depends only on temperature, so at constant T, **ΔU = 0**.
+    3. First law: ΔU = q + w, hence **q_rev = −w_rev**.
+    4. Reversible work: w_rev = −∫ p dV = −∫ (nRT/V) dV from V_i to V_f = **−nRT ln(V_f/V_i)**.
+    5. So q_rev = nRT ln(V_f/V_i).
+    6. **ΔS = q_rev ÷ T = nR ln(V_f / V_i)**.
+
+    **Points**
+    - Since pressure is inversely proportional to volume at constant T, ΔS = nR ln(p_i/p_f).
+    - Expansion (V_f > V_i) gives **ΔS > 0**.
+    - The result holds for irreversible (e.g. free) expansion between the same states too, because S is a state function.
+    - Example: doubling the volume of 1 mol gives ΔS = R ln 2 = 8.314 × 0.693 = **5.76 J K⁻¹**.
+  steps:
+    - "**Step 1. Start from the definition.** ΔS = q_rev ÷ T (isothermal, so T comes outside the integral)."
+    - "**Step 2. Use the perfect gas property.** At constant T, ΔU = 0."
+    - "**Step 3. Apply the first law.** ΔU = q + w = 0, so q_rev = −w_rev."
+    - "**Step 4. Write the reversible work.** w_rev = −∫ p dV, with p = nRT/V."
+    - "**Step 5. Integrate.** w_rev = −nRT ∫ dV/V = −nRT ln(V_f/V_i)."
+    - "**Step 6. Get the heat.** q_rev = +nRT ln(V_f/V_i)."
+    - "**Step 7. Divide by T.** ΔS = nR ln(V_f/V_i). **Check:** for V_f = 2V_i and n = 1, ΔS = 8.314 × 0.693 = 5.76 J K⁻¹, positive as expected for expansion."
+  more:
+    - "**In simple words:** entropy counts how many ways the molecules can be arranged. Give a gas a bigger room and each molecule has more places to be, so entropy goes up."
+    - "**Why a log?** Doubling the volume doubles the choices for *each* molecule. Choices multiply, entropy adds, and the function that turns multiplying into adding is the logarithm. That is why ΔS = nR ln(V_f/V_i)."
+2026-009-q6:
+  a: |
+    **Colligative properties** of dilute solutions depend only on the **number of solute particles**, not on their nature: relative lowering of vapour pressure, elevation of boiling point, depression of freezing point and osmotic pressure.
+
+    **Origin**
+    - A non-volatile solute **lowers the chemical potential of the liquid solvent**: μ_A = μ_A* + RT ln x_A (with x_A < 1).
+    - This is an **entropy effect**: the solution is more disordered than the pure solvent, so the solvent has less tendency to escape as vapour or to freeze.
+    - The solute is absent from the vapour and from the solid, so their chemical potentials are unchanged.
+    - Hence the vapour pressure is lowered (Raoult's law: **Δp/p° = x_solute**), and the liquid range is widened at both ends.
+
+    **Boiling point elevation**
+    - The solution must be heated more for its vapour pressure to reach atmospheric pressure.
+    - **ΔT_b = K_b m**, with **K_b = R T_b² M₁ ÷ (1000 Δ_vapH)** (ebullioscopic constant; 0.52 K kg mol⁻¹ for water).
+
+    **Freezing point depression**
+    - The solution must be cooled more before its chemical potential equals that of the pure solid solvent.
+    - **ΔT_f = K_f m**, with **K_f = R T_f² M₁ ÷ (1000 Δ_fusH)** (cryoscopic constant; 1.86 K kg mol⁻¹ for water).
+
+    Here m = molality = (w₂ × 1000) ÷ (M₂ × w₁). For electrolytes multiply by the van't Hoff factor *i*: ΔT = i K m. Molar mass of solute: **M₂ = K × w₂ × 1000 ÷ (ΔT × w₁)**. Osmotic pressure: π = cRT.
+  more:
+    - "**In simple words:** solute particles get in the way of the solvent. Fewer solvent molecules can escape as vapour, so you must heat more to boil it. They also disturb the neat packing needed for ice, so you must cool more to freeze it."
+    - "**Everyday proof:** salt is spread on icy roads because salt water freezes below 0 °C. Car radiators use antifreeze (glycol) to lower the freezing point and raise the boiling point at once. Only the *number* of particles matters, so NaCl (2 ions) works about twice as well as sugar mole for mole."
+2026-009-q7:
+  a: |
+    **Hess's law of constant heat summation:** the total enthalpy change of a reaction is the same whether it occurs in one step or in several steps. It follows from enthalpy being a **state function**, so thermochemical equations can be added and subtracted like algebraic equations.
+
+    **Given** (these reactions are exothermic, so the values are negative)
+    1. C₃H₆(g) + H₂(g) → C₃H₈(g)  ΔH₁ = −124 kJ
+    2. C₃H₈(g) + 5O₂(g) → 3CO₂(g) + 4H₂O(l)  ΔH₂ = −2220 kJ
+    3. H₂(g) + ½O₂(g) → H₂O(l)  ΔH₃ = −286 kJ
+
+    **Required:** C₃H₆(g) + 9/2 O₂(g) → 3CO₂(g) + 3H₂O(l)
+
+    **Combination:** (1) + (2) − (3)
+
+    ΔH = ΔH₁ + ΔH₂ − ΔH₃ = (−124) + (−2220) − (−286) = **−2058 kJ mol⁻¹**
+
+    **The standard enthalpy of combustion of propene is −2058 kJ mol⁻¹.**
+  steps:
+    - "**Step 1. Write the target equation.** C₃H₆ + 9/2 O₂ → 3CO₂ + 3H₂O."
+    - "**Step 2. Bring in propene.** Equation (1) has C₃H₆ on the left, as needed. Keep it: ΔH = −124 kJ."
+    - "**Step 3. Burn the propane formed.** Add equation (2): ΔH = −2220 kJ. C₃H₈ cancels."
+    - "**Step 4. Add (1) and (2).** C₃H₆ + H₂ + 5O₂ → 3CO₂ + 4H₂O, ΔH = −2344 kJ."
+    - "**Step 5. Remove the extra H₂.** The sum has one H₂ and one extra H₂O that the target does not have. Subtract equation (3), i.e. add H₂O → H₂ + ½O₂, ΔH = +286 kJ."
+    - "**Step 6. Add up.** −2344 + 286 = **−2058 kJ mol⁻¹**."
+    - "**Check.** Left side now has 5 − ½ = 9/2 O₂; right side has 4 − 1 = 3 H₂O. The equation matches the target."
+  more:
+    - "**In simple words:** the height difference between your house and the hilltop is the same whichever path you climb. In the same way, the heat change from reactants to products is the same whichever route the reaction takes."
+    - "**Method tip:** treat the given equations like jigsaw pieces. Flip a piece (reverse the equation) and its ΔH changes sign. Double a piece and its ΔH doubles. Then cancel what appears on both sides."
+2026-009-q8:
+  a: |
+    This is an **electrolyte concentration cell**: both electrodes are silver, and only the AgNO₃ concentrations differ.
+
+    **Half-reactions**
+    - Left (anode, oxidation): **Ag(s) → Ag⁺(aq, b_L) + e⁻**
+    - Right (cathode, reduction): **Ag⁺(aq, b_R) + e⁻ → Ag(s)**
+
+    **Cell reaction:** **Ag⁺(aq, b_R) → Ag⁺(aq, b_L)**
+
+    **Cell potential (Nernst equation)**
+    - E°_cell = 0, since both electrodes are the same.
+    - **E = −(RT/F) ln(b_L / b_R) = (RT/F) ln(b_R / b_L)** (using molalities for activities), n = 1.
+    - At 25 °C: E = 0.0592 log(b_R / b_L) volt.
+    - The cell works spontaneously (E > 0) when **b_R > b_L**.
+
+    **Effect of increasing the concentration in the left-hand compartment**
+    - b_L appears in the denominator, so **the cell potential decreases**.
+    - A tenfold rise in b_L lowers E by about **59 mV** at 25 °C.
+    - When b_L = b_R, E = 0; if b_L exceeds b_R, E becomes negative and the cell reaction reverses.
+  steps:
+    - "**Step 1. Identify the cell.** Same metal, same salt, different concentrations: a concentration cell, so E° = 0."
+    - "**Step 2. Write the electrodes.** Left is the anode by convention: Ag → Ag⁺(b_L) + e⁻. Right is the cathode: Ag⁺(b_R) + e⁻ → Ag."
+    - "**Step 3. Add.** Ag⁺(b_R) → Ag⁺(b_L)."
+    - "**Step 4. Nernst equation.** E = E° − (RT/nF) ln Q, with Q = b_L/b_R and n = 1. So E = (RT/F) ln(b_R/b_L)."
+    - "**Step 5. Try numbers.** b_R = 0.1, b_L = 0.01: E = 0.0592 × log 10 = +0.059 V."
+    - "**Step 6. Raise b_L.** b_L = 0.05: E = 0.0592 × log 2 = 0.018 V. The potential has fallen, as predicted."
+  more:
+    - "**In simple words:** the cell runs only because one side has more silver ions than the other. Nature wants to even them out. If you top up the weaker (left) side, the difference shrinks, and so does the voltage."
+    - "**Picture it:** like two water tanks joined by a pipe with a turbine. The turbine turns only while the levels differ. Fill the lower tank and the flow slows; at equal levels it stops (E = 0)."
+2026-009-q9:
+  a: |
+    | Point | Galvanic (voltaic) cell | Fuel cell |
+    |---|---|---|
+    | Definition | Converts chemical energy of a spontaneous redox reaction into electricity | A galvanic cell that converts the energy of **combustion of a fuel** directly into electricity |
+    | Reactants | **Stored inside** the cell in limited amount | **Supplied continuously** from outside (fuel and oxidant) |
+    | Working life | Stops when reactants are used up (or must be recharged) | Works as long as fuel is supplied; no recharging |
+    | Electrodes | Usually take part and are consumed (e.g. Zn) | Inert, porous, catalytic (Pt, Ni); not consumed |
+    | Products | Accumulate inside | Removed continuously (e.g. water) |
+    | Efficiency | Moderate | High: about 60 to 70% (not limited by the Carnot cycle) |
+    | Pollution | Disposal of heavy metals | Clean; H₂–O₂ cell gives only water |
+    | Example | Daniell cell, dry cell, lead storage battery | H₂–O₂ fuel cell (Apollo missions), methanol fuel cell |
+
+    **H₂–O₂ fuel cell (alkaline):** anode 2H₂ + 4OH⁻ → 4H₂O + 4e⁻; cathode O₂ + 2H₂O + 4e⁻ → 4OH⁻; overall 2H₂ + O₂ → 2H₂O.
+
+    **Why a salt bridge is used**
+    - It **completes the electrical circuit** by letting ions move between the two half-cells.
+    - It **maintains electrical neutrality**: anions move to the anode half-cell and cations to the cathode half-cell, so charge does not build up and stop the cell.
+    - It **prevents direct mixing** of the two solutions.
+    - It **minimises the liquid junction potential**, because it uses an inert electrolyte whose cation and anion have nearly equal mobility (KCl, KNO₃, NH₄NO₃ in agar gel). This makes measured EMF values accurate.
+  more:
+    - "**In simple words:** an ordinary cell is like a torch battery: a sealed box of chemicals that runs out. A fuel cell is like a generator: keep feeding it fuel and it keeps giving current."
+    - "**Salt bridge in one line:** electrons travel through the wire, but the circuit is closed only when ions travel through the salt bridge. Without it, the cell stops within moments because charge piles up in each beaker."
+2026-009-q10:
+  a: |
+    **Arrhenius equation:** **k = A e^(−E_a/RT)**
+    - k = rate constant; A = pre-exponential (frequency) factor; E_a = activation energy; R = gas constant; T = absolute temperature.
+    - The factor e^(−E_a/RT) is the fraction of collisions with energy at least E_a.
+
+    **Logarithmic (straight-line) form:** **ln k = ln A − (E_a/R)(1/T)**
+
+    **Arrhenius plot:** plot **ln k (y-axis) against 1/T (x-axis)**.
+    - It is a straight line of the form y = c + mx.
+    - **Slope = −E_a/R**, so **E_a = −slope × R** (with log₁₀, slope = −E_a/2.303R).
+    - **Intercept on the y-axis (at 1/T = 0) = ln A**, so A = e^(intercept).
+    - With two temperatures: ln(k₂/k₁) = (E_a/R)(1/T₁ − 1/T₂).
+
+    **Reaction with zero activation energy**
+    - If E_a = 0, then e⁰ = 1 and **k = A**.
+    - The **rate constant is independent of temperature**; the Arrhenius plot is a horizontal line.
+    - Example: combination of free radicals or atoms. (Only a slight change may arise from the weak temperature dependence of A itself.)
+
+    A higher E_a means a steeper slope and a stronger temperature dependence.
+  steps:
+    - "**Step 1. Write the equation.** k = A e^(−E_a/RT)."
+    - "**Step 2. Take natural logs.** ln k = ln A − E_a/RT."
+    - "**Step 3. Match with y = c + mx.** y = ln k, x = 1/T, slope m = −E_a/R, intercept c = ln A."
+    - "**Step 4. Use an example.** Suppose the slope is −6,000 K. E_a = 6,000 × 8.314 = 49,884 J/mol ≈ **49.9 kJ/mol**."
+    - "**Step 5. Zero activation energy.** Put E_a = 0: k = A × e⁰ = A. Temperature has dropped out, so the rate does not change with temperature."
+  more:
+    - "**In simple words:** activation energy is a hill that molecules must climb before they can react. Heating gives more molecules the energy to get over. If there is no hill (E_a = 0), heating makes no difference."
+    - "**Rule of thumb:** for many reactions near room temperature, the rate roughly doubles for every 10 °C rise. That corresponds to an activation energy of about 50 kJ/mol."
+2026-009-q11:
+  a: |
+    **Le Chatelier's principle:** when a system at equilibrium is disturbed by a change in temperature, pressure or concentration, the equilibrium shifts in the direction that tends to **oppose (minimise) the change**.
+
+    **Effect of temperature**
+    | Change | Endothermic reaction (ΔH > 0) | Exothermic reaction (ΔH < 0) |
+    |---|---|---|
+    | **Raise temperature** | Shifts **forward**; more products; **K increases** | Shifts **backward**; more reactants; **K decreases** |
+    | **Lower temperature** | Shifts backward; K decreases | Shifts forward; K increases |
+
+    - Reason: heat behaves like a reactant in an endothermic reaction and like a product in an exothermic one.
+    - van't Hoff equation: d ln K/dT = ΔH°/RT².
+    - Examples: N₂O₄ ⇌ 2NO₂ (endothermic: brown colour deepens on heating); N₂ + 3H₂ ⇌ 2NH₃ (exothermic: yield falls on heating).
+
+    **Other changes (both types):** adding a reactant or removing a product shifts forward; raising pressure shifts to the side with fewer gas moles; a catalyst or inert gas at constant volume causes no shift.
+
+    **Nitric oxide in jet exhausts**
+    - **N₂(g) + O₂(g) ⇌ 2NO(g), ΔH = +180 kJ mol⁻¹**: strongly **endothermic**.
+    - At ordinary temperature K is extremely small (about 10⁻³⁰), so air is stable.
+    - In the very hot exhaust (above 2,000 K) the equilibrium shifts forward, K rises sharply, and N₂ and O₂ from the air form significant NO.
+    - High temperature also supplies the large activation energy needed to break the N≡N bond, so the reaction is fast.
+    - The gases then cool so quickly that the reverse reaction is too slow; NO is **'frozen in'** and released.
+    - The number of gas moles is the same on both sides, so pressure has no effect.
+  more:
+    - "**In simple words:** an equilibrium is stubborn. Whatever you do to it, it pushes back. Add heat, and it moves in the direction that uses up heat."
+    - "**Trick:** write 'heat' into the equation. Endothermic: *reactants + heat ⇌ products*. Exothermic: *reactants ⇌ products + heat*. Then treat heat like any other chemical being added or removed."
+2026-009-q12:
+  a: |
+    **Langmuir adsorption isotherm**
+
+    **Assumptions**
+    - Adsorption is limited to a **monolayer**.
+    - All surface sites are **equivalent** and the surface is uniform.
+    - Each site holds one molecule; adsorbed molecules **do not interact**.
+    - There is a dynamic equilibrium: A(g) + M(surface) ⇌ AM.
+
+    **Formulation**
+    - Let θ = fraction of sites covered, p = pressure.
+    - Rate of adsorption = k_a p (1 − θ).
+    - Rate of desorption = k_d θ.
+    - At equilibrium: k_a p (1 − θ) = k_d θ.
+    - **θ = Kp ÷ (1 + Kp)**, where **K = k_a/k_d**.
+    - In terms of volume adsorbed: θ = V/V_mono, giving the linear form **p/V = p/V_mono + 1/(K V_mono)**; a plot of p/V against p is a straight line.
+
+    **Limiting conditions**
+    | Condition | Result |
+    |---|---|
+    | **High pressure** (Kp ≫ 1), or large K (strong adsorption), or low temperature | **θ → 1**: the monolayer is complete; adsorption is independent of pressure (zero order) |
+    | **Low pressure** (Kp ≪ 1), or small K, or high temperature | **θ ≈ Kp → 0**: coverage is proportional to pressure (first order) |
+    | Intermediate pressure | θ ∝ p^(1/n), 0 < 1/n < 1 (Freundlich-like) |
+
+    K falls as temperature rises, because adsorption is exothermic.
+  steps:
+    - "**Step 1. Rate of adsorption.** Needs gas molecules and empty sites: k_a p (1 − θ)."
+    - "**Step 2. Rate of desorption.** Needs filled sites: k_d θ."
+    - "**Step 3. Equate at equilibrium.** k_a p (1 − θ) = k_d θ."
+    - "**Step 4. Divide by k_d and put K = k_a/k_d.** Kp (1 − θ) = θ."
+    - "**Step 5. Solve for θ.** Kp = θ (1 + Kp), so θ = Kp/(1 + Kp)."
+    - "**Step 6. Test the limits.** If Kp = 99, θ = 99/100 = 0.99 (nearly 1). If Kp = 0.01, θ = 0.01/1.01 ≈ 0.0099 ≈ Kp (nearly 0)."
+  more:
+    - "**In simple words:** think of a car park. At first, cars find places easily, and the number parked rises with the number arriving. When the park is full, more cars arriving change nothing. That full car park is θ = 1."
+    - "**The three regions of the curve:** low pressure, a straight rising line (θ ∝ p); middle, a bend; high pressure, a flat plateau (θ = 1). Sketch it; the plateau is what separates Langmuir from Freundlich."
+2026-009-q13:
+  a: |
+    **Cuprammonium ion: [Cu(NH₃)₄]²⁺ (tetraamminecopper(II)), deep blue.**
+
+    **Valence bond explanation**
+    - Cu: [Ar] 3d¹⁰ 4s¹; **Cu²⁺: [Ar] 3d⁹** (one unpaired electron).
+    - Coordination number is 4 and experiments (X-ray) show a **square planar** arrangement.
+    - To free one 3d orbital, the unpaired electron is considered **promoted from 3d to 4p**.
+    - The vacant 3d(x²−y²), 4s, 4p_x and 4p_y orbitals mix to give four **dsp² hybrid orbitals** directed to the corners of a square.
+    - Each accepts a lone pair from the nitrogen of an NH₃ ligand.
+    - **Hybridisation: dsp². Shape: square planar. Bond angles 90°. Paramagnetic** with one unpaired electron (μ ≈ 1.73 BM).
+
+    **Limitation and the modern view**
+    - An electron in 4p should be lost easily, yet Cu(II) here is not easily oxidised to Cu(III); VBT cannot explain this.
+    - Crystal field theory treats Cu²⁺ (d⁹) as a **Jahn-Teller distorted octahedron**: in water the ion is really [Cu(NH₃)₄(H₂O)₂]²⁺, with four short Cu–N bonds in a plane and two long, weak Cu–OH₂ bonds along the axis, which is effectively square planar.
+    - The blue colour comes from d–d transitions.
+
+    **Formation:** Cu²⁺ + 4NH₃ → [Cu(NH₃)₄]²⁺. Its hydroxide solution (Schweizer's reagent) dissolves cellulose and is used in making cuprammonium rayon.
+  more:
+    - "**In simple words:** the copper ion sits at the centre of a square, with four ammonia molecules at the corners, each donating a pair of electrons to it."
+    - "**Rule to remember:** four ligands can give *tetrahedral (sp³)* or *square planar (dsp²)*. Cu²⁺ with ammonia, and Ni²⁺ with cyanide, go square planar. The deep blue colour you see when excess ammonia is added to copper sulphate is this ion."
+2026-009-q14:
+  a: |
+    **[Fe(CN)₆]³⁻ (ferricyanide) contains Fe³⁺; [Fe(CN)₆]⁴⁻ (ferrocyanide) contains Fe²⁺.** The ligand, geometry (octahedral) and spin state (low spin) are the same, so the large difference in stability constant, as given in the question, comes from the **metal ion**.
+
+    **Reasons for the higher stability constant of the Fe(III) complex**
+    - **Higher charge:** Fe³⁺ (+3) attracts the negatively charged CN⁻ ligands more strongly than Fe²⁺ (+2).
+    - **Smaller size:** Fe³⁺ is smaller than Fe²⁺, so its **charge density (charge/radius ratio)** is much greater and the metal-ligand bonds are shorter and stronger.
+    - **Greater polarising power** of Fe³⁺ gives more covalent character to the Fe–C sigma bond.
+    - General rule: for the same metal and ligand, the stability constant **increases with the oxidation state** of the metal ion (the thermodynamic stability rises with ionic potential).
+    - The overall stability constant β₆ is the product of six stepwise constants, so a modest gain in each step multiplies into a difference of many powers of ten.
+
+    **Note on a common confusion**
+    - **Thermodynamic stability** (measured by β) is different from **kinetic inertness**.
+    - [Fe(CN)₆]⁴⁻ (low-spin d⁶, t₂g⁶) is kinetically very **inert** and releases cyanide extremely slowly, so it is much less poisonous.
+    - [Fe(CN)₆]³⁻ (low-spin d⁵, t₂g⁵) exchanges ligands faster even though it is thermodynamically more stable.
+    - The difference in β also explains why the Fe³⁺/Fe²⁺ reduction potential drops from +0.77 V (aqua ions) to +0.36 V in the cyanide complexes: cyanide stabilises Fe(III) more than Fe(II).
+  more:
+    - "**In simple words:** the Fe³⁺ ion is smaller and carries more positive charge than Fe²⁺, so it holds the negative cyanide ions more tightly. A tighter hold means a larger stability constant."
+    - "**Two different questions:** *'How strongly is it held?'* (thermodynamic stability, β) and *'How fast does it let go?'* (kinetic lability). A complex can score high on one and low on the other; ferrocyanide is the classic example."
+2026-009-q15:
+  a: |
+    **Method:** calculate the density for each cubic unit cell from **ρ = Z M ÷ (a³ N_A)** and see which matches 8.95 g cm⁻³.
+
+    **Given:** r = 127.8 pm; M = 63.54 g mol⁻¹; N_A = 6.02 × 10²³ mol⁻¹.
+
+    | Unit cell | Z | Edge length a | a (pm) | a³ (cm³) | Density (g cm⁻³) |
+    |---|---|---|---|---|---|
+    | Simple cubic | 1 | 2r | 255.6 | 1.670 × 10⁻²³ | 6.32 |
+    | Body-centred cubic | 2 | 4r/√3 | 295.1 | 2.570 × 10⁻²³ | 8.21 |
+    | **Face-centred cubic** | 4 | 2√2 r | 361.5 | 4.724 × 10⁻²³ | **8.94** |
+
+    **FCC calculation**
+    - a = 2√2 × 127.8 = 361.5 pm = 3.615 × 10⁻⁸ cm.
+    - a³ = 4.724 × 10⁻²³ cm³.
+    - ρ = (4 × 63.54) ÷ (4.724 × 10⁻²³ × 6.02 × 10²³) = 254.16 ÷ 28.44 = **8.94 g cm⁻³**.
+
+    This agrees with the observed 8.95 g cm⁻³, while the simple cubic (6.32) and BCC (8.21) values do not. **Hence copper crystallises in the FCC (cubic close-packed) lattice.**
+  steps:
+    - "**Step 1. Write the density formula.** ρ = Z M ÷ (a³ N_A)."
+    - "**Step 2. Relate edge to radius for FCC.** Atoms touch along the face diagonal: √2 a = 4r, so a = 2√2 r."
+    - "**Step 3. Calculate a.** 2 × 1.4142 × 127.8 = **361.5 pm** = 3.615 × 10⁻⁸ cm."
+    - "**Step 4. Cube it.** (3.615)³ = 47.24, so a³ = **4.724 × 10⁻²³ cm³**."
+    - "**Step 5. Denominator.** 4.724 × 10⁻²³ × 6.02 × 10²³ = **28.44 cm³ mol⁻¹**."
+    - "**Step 6. Numerator.** Z M = 4 × 63.54 = **254.16 g mol⁻¹**."
+    - "**Step 7. Density.** 254.16 ÷ 28.44 = **8.94 g cm⁻³**, matching 8.95."
+    - "**Step 8. Rule out BCC.** a = 4r/√3 = 295.1 pm; a³ = 2.570 × 10⁻²³ cm³; ρ = (2 × 63.54) ÷ 15.47 = 8.21 g cm⁻³. Does not match."
+    - "**Step 9. Rule out simple cubic.** a = 2r = 255.6 pm; a³ = 1.670 × 10⁻²³ cm³; ρ = 63.54 ÷ 10.05 = 6.32 g cm⁻³. Does not match. So the cell is FCC."
+  more:
+    - "**In simple words:** we do not know how the copper atoms are stacked, so we try each possible stacking, work out how heavy a cubic centimetre would be, and pick the one that matches the real metal."
+    - "**Alternative quick route:** find Z directly. Z = ρ a³ N_A ÷ M using the FCC edge gives 8.95 × 28.44 ÷ 63.54 = 4.0. Four atoms per cell is the signature of FCC. Remember *Z = 1, 2, 4* for simple, body-centred, face-centred."
+2026-009-q16:
+  a: |
+    **Answer: θ ≈ 30°.**
+
+    **Given:** cubic cell, a = 3.24 Å; plane (110); λ = 2.29 Å (Cr Kα); order n = 1.
+
+    1. **Interplanar spacing** for a cubic crystal: d_hkl = a ÷ √(h² + k² + l²).
+       - d₁₁₀ = 3.24 ÷ √(1 + 1 + 0) = 3.24 ÷ 1.414 = **2.291 Å**.
+    2. **Bragg's law:** nλ = 2d sin θ.
+       - sin θ = nλ ÷ 2d = (1 × 2.29) ÷ (2 × 2.291) = 2.29 ÷ 4.582 = **0.4998**.
+    3. θ = sin⁻¹(0.4998) ≈ **30°** (so the diffraction angle 2θ ≈ 60°).
+  steps:
+    - "**Step 1. Find h² + k² + l².** For (110): 1 + 1 + 0 = 2."
+    - "**Step 2. Find the spacing.** d = a/√2 = 3.24 ÷ 1.4142 = **2.291 Å**."
+    - "**Step 3. Write Bragg's law.** nλ = 2d sin θ, with n = 1."
+    - "**Step 4. Solve for sin θ.** sin θ = 2.29 ÷ (2 × 2.291) = 2.29 ÷ 4.582 = **0.4998**."
+    - "**Step 5. Find θ.** sin 30° = 0.5, so θ ≈ **30°**."
+    - "**Check.** 2 × 2.291 × sin 30° = 2.291 Å ≈ λ = 2.29 Å. Correct."
+  more:
+    - "**In simple words:** X-rays bounce off layers of atoms like light off a stack of glass sheets. Only at one special angle do the reflections from all the layers add up. Bragg's law gives that angle."
+    - "**Two formulas, one sum:** first the *spacing* formula d = a/√(h² + k² + l²), then *Bragg's law* nλ = 2d sin θ. Note the answer is θ, the glancing angle; the instrument reads 2θ = 60°."
+2026-009-q17:
+  a: |
+    **Radioactivity** is the **spontaneous disintegration of unstable atomic nuclei** with the emission of particles and/or electromagnetic radiation, forming a more stable nucleus. It was discovered by **Henri Becquerel (1896)**; it is a nuclear property, unaffected by temperature, pressure or chemical state, and follows first-order kinetics (N = N₀ e^(−λt), t½ = 0.693/λ).
+
+    **Types of decay**
+    | Decay | Emitted | Change in nucleus | Example |
+    |---|---|---|---|
+    | **Alpha (α)** | Helium nucleus ⁴₂He | A falls by 4, Z falls by 2 | ²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He |
+    | **Beta-minus (β⁻)** | Electron + antineutrino (n → p + e⁻ + ν̄) | A same, Z rises by 1 | ¹⁴₆C → ¹⁴₇N + e⁻ + ν̄ |
+    | **Positron (β⁺)** | Positron + neutrino (p → n + e⁺ + ν) | A same, Z falls by 1 | ²²₁₁Na → ²²₁₀Ne + e⁺ + ν |
+    | **Electron (K) capture** | Nucleus captures an inner electron; X-ray emitted | A same, Z falls by 1 | ⁷₄Be + e⁻ → ⁷₃Li + ν |
+    | **Gamma (γ)** | High-energy photon from an excited nucleus | No change in A or Z | ⁶⁰Co* → ⁶⁰Co + γ |
+    | **Spontaneous fission** | Two lighter nuclei + neutrons | Nucleus splits | ²⁵²Cf |
+
+    **Properties**
+    - α: charge +2, heavy, highest ionising power, least penetrating (stopped by paper).
+    - β: charge −1, light, medium ionising and penetrating power (stopped by thin aluminium).
+    - γ: no charge or mass, lowest ionising power, most penetrating (needs thick lead).
+
+    **Which decay occurs:** heavy nuclei (Z > 83) give α; neutron-rich nuclei give β⁻; proton-rich nuclei give β⁺ or electron capture. **Group displacement law** (Soddy and Fajans): α moves the element two places left in the periodic table, β⁻ one place right.
+  more:
+    - "**In simple words:** some nuclei are overweight or badly balanced. They fix themselves by throwing something out: a chunk (alpha), an electron (beta) or just extra energy (gamma)."
+    - "**Memory line:** *Alpha = −4, −2. Beta = 0, +1. Gamma = 0, 0* (change in mass number, change in atomic number). Stopping power: *paper, aluminium, lead* for α, β, γ."
+2026-009-q18:
+  a: |
+    **Carbon dating** (radiocarbon dating; **Willard Libby**, Nobel Prize 1960)
+    - Cosmic-ray neutrons convert nitrogen in the upper air into radioactive carbon-14: ¹⁴₇N + ¹₀n → ¹⁴₆C + ¹₁H.
+    - ¹⁴C is oxidised to ¹⁴CO₂ and taken up by plants through photosynthesis and by animals through food, so **all living things keep a constant ¹⁴C/¹²C ratio**.
+    - When the organism **dies**, intake stops and ¹⁴C decays: ¹⁴₆C → ¹⁴₇N + β⁻, with **t½ = 5,730 years**.
+    - Measuring the remaining ¹⁴C activity gives the time since death.
+    - Formula: **t = (2.303/λ) log(N₀/N)**, with λ = 0.693/t½.
+    - Useful up to about 50,000 years, only for once-living material (wood, bone, cloth, charcoal).
+
+    **Age of the wooden bowl**
+    - Remaining ¹⁴C = 25% = ¼ = (½)².
+    - So **two half-lives** have passed.
+    - Age = 2 × 5,730 = **11,460 years**.
+
+    By formula: λ = 0.693 ÷ 5,730 = 1.209 × 10⁻⁴ yr⁻¹; t = (2.303 ÷ 1.209 × 10⁻⁴) × log(100/25) = 19,049 × 0.6021 ≈ **11,460 years**.
+  steps:
+    - "**Step 1. Write the fraction left.** 25% = 25/100 = **¼**."
+    - "**Step 2. Express it as halves.** ¼ = ½ × ½ = (½)². So n = **2 half-lives**."
+    - "**Step 3. Multiply by the half-life.** Age = 2 × 5,730 = **11,460 years**."
+    - "**Step 4. Check with the formula.** λ = 0.693 ÷ 5,730 = 1.209 × 10⁻⁴ per year."
+    - "**Step 5. Apply t = (2.303/λ) log(N₀/N).** log 4 = 0.6021; t = (2.303 ÷ 1.209 × 10⁻⁴) × 0.6021 = 19,049 × 0.6021 ≈ **11,470 years**, the same within rounding."
+  more:
+    - "**In simple words:** a living tree keeps topping up its carbon-14, like a clock being wound. At death the winding stops and the clock runs down at a known rate. Reading how far it has run down tells you when the tree died."
+    - "**Halving ladder:** 100% → 50% (5,730 yr) → 25% (11,460 yr) → 12.5% (17,190 yr) → 6.25% (22,920 yr). When the percentage is on this ladder, no formula is needed."
+2026-009-q19:
+  a: |
+    **VSEPR (Valence Shell Electron Pair Repulsion) theory** (Sidgwick and Powell, 1940; Gillespie and Nyholm, 1957)
+    - The shape of a molecule depends on the **number of electron pairs** (bond pairs and lone pairs) in the valence shell of the central atom.
+    - Electron pairs **repel one another** and arrange themselves as far apart as possible to minimise repulsion.
+    - Order of repulsion: **lone pair-lone pair > lone pair-bond pair > bond pair-bond pair**.
+    - A multiple bond is counted as one electron group.
+
+    | Molecule | Central atom valence electrons | Bond pairs | Lone pairs | Type | Shape | Bond angle |
+    |---|---|---|---|---|---|---|
+    | **BeCl₂** | Be: 2 | 2 | 0 | AB₂ | **Linear** | **180°** |
+    | **BF₃** | B: 3 | 3 | 0 | AB₃ | **Trigonal planar** | **120°** |
+    | **CH₄** | C: 4 | 4 | 0 | AB₄ | **Tetrahedral** | **109°28′** |
+
+    - **BeCl₂:** two bond pairs lie on opposite sides of Be: Cl–Be–Cl in a straight line (sp).
+    - **BF₃:** three bond pairs point to the corners of an equilateral triangle, all atoms in one plane (sp²).
+    - **CH₄:** four bond pairs point to the corners of a regular tetrahedron with carbon at the centre (sp³).
+    - None has a lone pair on the central atom, so the shapes are regular and the molecules are non-polar.
+  more:
+    - "**In simple words:** tie balloons together at their necks. Two balloons point opposite ways (linear), three make a flat triangle, four make a tetrahedron. Electron pairs behave exactly like those balloons."
+    - "**Counting rule:** pairs round the central atom = (its valence electrons + one for each bonded atom) ÷ 2. Be: (2 + 2)/2 = 2. B: (3 + 3)/2 = 3. C: (4 + 4)/2 = 4. Then read the shape off the number."
+2026-009-q20:
+  a: |
+    **Why bonds form**
+    - Atoms combine to reach a **lower energy, more stable state**.
+    - By the **octet rule** (Kossel and Lewis, 1916), atoms tend to gain the stable noble gas configuration of eight valence electrons (two for hydrogen).
+    - This is achieved in two ways:
+      - **Ionic (electrovalent) bond:** complete **transfer** of electrons from a metal of low ionisation energy to a non-metal of high electron affinity; the ions are held by electrostatic attraction. Favoured by a large electronegativity difference (above about 1.7) and high lattice energy. Example: Na (2,8,1) + Cl (2,8,7) → Na⁺Cl⁻.
+      - **Covalent bond:** mutual **sharing** of electron pairs between atoms of similar electronegativity (usually non-metals), by overlap of half-filled orbitals. Example: H–H, Cl–Cl, CH₄.
+
+    | Property | Ionic compounds | Covalent compounds |
+    |---|---|---|
+    | Formation | Transfer of electrons | Sharing of electrons |
+    | Between | Metal and non-metal | Non-metals |
+    | Constituent units | Ions | Molecules |
+    | Nature of bond | Non-directional, electrostatic | Directional; definite shape |
+    | Physical state | Hard, brittle crystalline solids | Gases, liquids or soft solids (except network solids such as diamond) |
+    | Melting and boiling points | High | Low |
+    | Solubility | In polar solvents such as water | In non-polar solvents such as benzene |
+    | Electrical conductivity | Conduct when molten or in solution | Generally non-conductors |
+    | Reactions | Fast, ionic | Slow, molecular |
+    | Isomerism | Absent | Shown |
+    | Examples | NaCl, MgO, CaF₂ | H₂, CH₄, CO₂, CCl₄ |
+
+    No bond is purely ionic or purely covalent: **Fajans' rules** describe covalent character in ionic bonds, and unequal sharing gives polar covalent bonds (H–Cl).
+  more:
+    - "**In simple words:** every atom wants a full outer shell. Sodium has one electron too many and chlorine one too few, so sodium *gives* and chlorine *takes*: an ionic bond. Two chlorine atoms both want one more, so they *share*: a covalent bond."
+    - "**Kitchen test:** salt (ionic) melts only at 801 °C and its solution conducts electricity. Sugar (covalent) melts easily and its solution does not conduct. Those two jars show the whole table."
+2026-009-q21:
+  a: |
+    Direct bromination of benzene cannot give the 1,3,5-isomer, because bromine is ortho-para directing. So the strongly activating **–NH₂ group is used to place the three bromines and is then removed**.
+
+    **Step 1. Bromination**
+    - Aniline + **bromine water** (3 Br₂) at room temperature → **2,4,6-tribromoaniline** (white precipitate) + 3HBr.
+    - No catalyst is needed, since –NH₂ strongly activates the ortho and para positions.
+
+    **Step 2. Diazotisation**
+    - 2,4,6-Tribromoaniline + **NaNO₂ + HCl (or H₂SO₄) at 0 to 5 °C** → **2,4,6-tribromobenzenediazonium chloride** + NaCl + 2H₂O.
+
+    **Step 3. Reductive removal of the diazo group (deamination)**
+    - Diazonium salt + **hypophosphorous acid, H₃PO₂ + H₂O** (or warm ethanol) → **1,3,5-tribromobenzene** + N₂ + H₃PO₃ + HCl.
+
+    **Scheme:** C₆H₅NH₂ → (Br₂/H₂O) → 2,4,6-Br₃C₆H₂NH₂ → (NaNO₂/HCl, 0 to 5 °C) → 2,4,6-Br₃C₆H₂N₂⁺Cl⁻ → (H₃PO₂/H₂O) → 1,3,5-Br₃C₆H₃.
+
+    After the amino group is replaced by hydrogen, the three bromines that were at positions 2, 4 and 6 are renumbered 1, 3 and 5.
+  more:
+    - "**In simple words:** the amino group is used as a 'traffic policeman'. It directs the three bromine atoms to the right places, and once its job is done it is removed, leaving the bromines in a pattern they could never have reached by themselves."
+    - "**Idea to remember:** *'put in, direct, take out'*. The diazonium route (NaNO₂/HCl then H₃PO₂) is the standard way of replacing –NH₂ by –H. This synthesis is a favourite example of using a removable directing group."
+2026-009-q22:
+  a: |
+    **(a) CH₃–CH₂–CO–CH₂–CH₂–COOCH₃**
+    - Principal group: **ester** (higher priority than ketone).
+    - Acid part: six carbons counted from the ester carbon (C1): hexanoate.
+    - Ketone at C4 is a substituent: **oxo**.
+    - Alkyl part of the ester: methyl.
+    - **Name: methyl 4-oxohexanoate.**
+
+    **(b) CH₂=CH–CH₂–CH₂–CO–NH₂**
+    - Principal group: **amide**; its carbon is C1.
+    - Five-carbon chain with a double bond between C4 and C5.
+    - **Name: pent-4-enamide.**
+
+    **(c) (CH₃)₂C=CH–CH(CH₃)–C≡CH** (the printed structure is read as CH₃–C(CH₃)=CH–CH(CH₃)–C≡CH)
+    - Longest chain containing both the double and the triple bond: six carbons.
+    - Numbering from the alkyne end gives the multiple bonds the lowest set of locants (1 and 4, against 2 and 5 from the other end).
+    - C1≡C2, C3 carries a methyl, C4=C5, C5 carries a methyl, C6 is the end CH₃.
+    - **Name: 3,5-dimethylhex-4-en-1-yne.**
+  steps:
+    - "**Step 1 (a). Pick the senior group.** Ester beats ketone, so the name ends in *-oate*."
+    - "**Step 2 (a). Number from the ester carbon.** C1 (COO), C2, C3, C4 (C=O), C5, C6: six carbons, keto group at C4."
+    - "**Step 3 (a). Assemble.** Alkyl of the ester first: *methyl* + *4-oxohexanoate*."
+    - "**Step 4 (b). Senior group is the amide.** CONH₂ carbon is C1; chain has 5 carbons; C=C starts at C4: *pent-4-enamide*."
+    - "**Step 5 (c). Number the ene-yne chain.** From the triple-bond end the locants are 1 (yne) and 4 (ene); from the other end 2 and 5. Choose 1, 4."
+    - "**Step 6 (c). Add substituents and write 'en' before 'yne'.** Methyls at 3 and 5: *3,5-dimethylhex-4-en-1-yne*."
+  more:
+    - "**In simple words:** an IUPAC name is an address. Find the most important group (it gives the surname), count the longest chain through it (the street), then give house numbers to everything else."
+    - "**Priority order to remember:** *acid > ester > amide > nitrile > aldehyde > ketone > alcohol > amine > alkene/alkyne*. The lower-priority group becomes a prefix: a ketone becomes 'oxo', an alcohol becomes 'hydroxy'."
+2026-009-q23:
+  a: |
+    **2,3-Butanediol, CH₃–CH(OH)–CH(OH)–CH₃, has two chiral centres (C2 and C3).**
+
+    - Maximum number of stereoisomers = 2ⁿ = 2² = 4.
+    - But the two chiral carbons carry the **same set of groups** (H, OH, CH₃, CH(OH)CH₃), so one arrangement has a plane of symmetry and is a **meso** form.
+    - **Actual number = 3: a pair of enantiomers and one meso compound.**
+
+    **Fischer projections** (CH₃ at the top and bottom of the vertical chain)
+
+    | Isomer | C2 (upper carbon) | C3 (lower carbon) | Optical activity |
+    |---|---|---|---|
+    | **I. (2R,3R)** | H on right, OH on left | OH on right, H on left | Active |
+    | **II. (2S,3S)** | OH on right, H on left | H on right, OH on left | Active (mirror image of I) |
+    | **III. meso (2R,3S)** | OH on right, H on left | OH on right, H on left | **Inactive** (internal plane of symmetry) |
+
+    In I and II the two OH groups are on **opposite sides** of the Fischer projection; in III both OH groups are on the **same side**.
+
+    **Stereochemical relationships**
+    - **I and II: enantiomers** (non-superimposable mirror images); an equal mixture is the racemic (±) form.
+    - **I and III: diastereomers.**
+    - **II and III: diastereomers.**
+    - The mirror image of III is identical with III, so it counts only once.
+
+    Enantiomers have identical physical properties except the direction of optical rotation; the meso form differs from them in melting point, boiling point and solubility.
+  more:
+    - "**In simple words:** with two 'handed' carbons you expect four isomers. But because the top half and bottom half of this molecule are the same, one of the four is its own mirror image, so two of them collapse into one. That leaves three."
+    - "**Quick test for meso:** draw a horizontal line through the middle of the Fischer projection. If the top half is the reflection of the bottom half (both OH on the same side), it is meso and optically inactive. Tartaric acid behaves the same way."
+2026-009-q24:
+  a: |
+    **Order of basic strength: CH₃NH₂ > NH₃ > NF₃**
+    (pK_b about 3.4 for methylamine, 4.75 for ammonia; NF₃ is practically non-basic.)
+
+    Basicity depends on how **available the lone pair on nitrogen** is for donation to a proton, and on how stable the conjugate acid is.
+
+    **CH₃NH₂ (strongest)**
+    - The methyl group is **electron releasing (+I effect)**.
+    - It increases the electron density on nitrogen, so the lone pair is donated more easily.
+    - The +I effect also stabilises the positive charge on the conjugate acid CH₃NH₃⁺.
+
+    **NH₃ (intermediate)**
+    - No group pushes or pulls electrons; the lone pair in an sp³ orbital is reasonably available.
+
+    **NF₃ (weakest)**
+    - Fluorine is the most electronegative element and has a strong **electron-withdrawing (−I) effect**.
+    - The three fluorines pull electron density away from nitrogen, so the lone pair is held tightly and is hardly available.
+    - The lone pair has more s-character (F–N–F angle about 102°), so it is closer to the nucleus.
+    - The conjugate acid HNF₃⁺ would be strongly destabilised.
+    - Evidence: the dipole moment of NF₃ (0.24 D) is far lower than that of NH₃ (1.47 D), because the N–F bond moments oppose the lone pair moment; NF₃ does not form salts with acids.
+  more:
+    - "**In simple words:** a base is a giver of electrons. The methyl group pushes electrons towards nitrogen, making it a generous giver. Fluorine pulls electrons away, leaving nitrogen with nothing to give."
+    - "**One-line rule:** *electron-donating groups raise basicity; electron-withdrawing groups lower it.* So CH₃ (pusher) > H (neutral) > F (puller)."
+2026-009-q25:
+  a: |
+    **Aniline (C₆H₅NH₂)** is an aromatic primary amine; **ethylamine (C₂H₅NH₂)** is an aliphatic primary amine.
+
+    **1. Azo dye test (diazotisation and coupling)**
+    - Treat each with **NaNO₂ + dilute HCl at 0 to 5 °C**, then add an alkaline solution of **β-naphthol**.
+    - **Aniline:** forms a stable benzenediazonium chloride, which couples to give a **brilliant orange-red azo dye**.
+    - **Ethylamine:** the aliphatic diazonium salt is unstable and decomposes at once, with **brisk effervescence of nitrogen gas**, forming ethanol; **no dye**.
+
+    **2. Bromine water test**
+    - **Aniline:** decolourises bromine water at once and gives a **white precipitate of 2,4,6-tribromoaniline**.
+    - **Ethylamine:** no precipitate.
+
+    **Other differences**
+    - **Solubility and litmus:** ethylamine is freely soluble in water and turns red litmus blue strongly; aniline is sparingly soluble and is a much weaker base.
+    - **Bleaching powder test:** aniline gives a purple-violet colour; ethylamine does not.
+    - Both give the carbylamine test (both are primary amines), so it cannot distinguish them.
+  more:
+    - "**In simple words:** both are amines, but aniline has a benzene ring. The ring makes aniline's diazonium salt stable enough to form a coloured dye, and makes it react with bromine water at once. Ethylamine can do neither."
+    - "**Result to remember:** *aniline → orange-red dye and white precipitate; ethylamine → only bubbles of nitrogen.* The carbylamine test is a trap here: both pass it."
+2026-009-q26:
+  a: |
+    **A = butan-2-ol, CH₃–CH(OH)–CH₂–CH₃. B = butan-2-one (ethyl methyl ketone), CH₃–CO–CH₂–CH₃.**
+
+    **Reasoning**
+    1. **A is C₄H₁₀O:** fits CₙH₂ₙ₊₂O, a saturated alcohol or ether. Since it can be oxidised, it is an **alcohol**.
+    2. **B is C₄H₈O:** A has lost two hydrogens, so B is a carbonyl compound (aldehyde or ketone).
+    3. **B forms an oxime** with hydroxylamine: confirms a **C=O** group.
+    4. **B does not give Tollens' test:** it is **not an aldehyde**, so it is a **ketone**.
+    5. The only four-carbon ketone is **butan-2-one**.
+    6. **B gives the iodoform test** with I₂ and KOH: it has a **CH₃–CO–** group, which agrees with butan-2-one.
+    7. A ketone comes from oxidation of a **secondary alcohol**, so A is **butan-2-ol** (which also has the CH₃–CH(OH)– group).
+
+    **Reactions**
+    - CH₃CH(OH)CH₂CH₃ + [O] → CH₃COCH₂CH₃ + H₂O (K₂Cr₂O₇/H₂SO₄).
+    - CH₃COCH₂CH₃ + NH₂OH → CH₃C(=NOH)CH₂CH₃ + H₂O (butanone oxime).
+    - CH₃COCH₂CH₃ + 3I₂ + 4KOH → **CHI₃ (yellow precipitate)** + CH₃CH₂COOK + 3KI + 3H₂O.
+  steps:
+    - "**Step 1. Read the formula of A.** C₄H₁₀O is saturated: an alcohol or an ether. Ethers are not oxidised like this, so A is an alcohol."
+    - "**Step 2. Compare A and B.** C₄H₁₀O → C₄H₈O: loss of 2 H. Alcohol → carbonyl compound."
+    - "**Step 3. Oxime test positive.** B has a C=O group (aldehyde or ketone)."
+    - "**Step 4. Tollens' test negative.** Not an aldehyde, so B is a ketone."
+    - "**Step 5. Count the possibilities.** With four carbons, the only ketone is CH₃COCH₂CH₃."
+    - "**Step 6. Iodoform test positive.** Needs CH₃CO–; butan-2-one has it. Consistent."
+    - "**Step 7. Work back to A.** Ketones come from secondary alcohols, so A is CH₃CH(OH)CH₂CH₃."
+  more:
+    - "**In simple words:** it is a detective problem. Each test removes suspects: the oxime says 'carbonyl', Tollens' says 'not an aldehyde', iodoform says 'has a CH₃CO end'. Only one four-carbon compound fits all three clues."
+    - "**Rule to remember:** *primary alcohol → aldehyde → acid; secondary alcohol → ketone; tertiary alcohol → no easy oxidation.* And iodoform is given by CH₃CO– or CH₃CH(OH)– groups."
+2026-009-q27:
+  a: |
+    **Chiral centre (stereogenic centre):** an atom, usually an sp³ carbon, bonded to **four different atoms or groups**. A molecule with one such centre is not superimposable on its mirror image, exists as a pair of **enantiomers** and is optically active. Example: C2 of butan-2-ol or of lactic acid, CH₃–C*H(OH)–COOH.
+
+    **Can a carbon radical act as a chiral centre? Normally, no.**
+
+    - A carbon radical is **trivalent**: it has three substituents and one unpaired electron.
+    - Simple alkyl radicals are **sp² hybridised and planar** (or a very shallow pyramid that **inverts extremely rapidly**), with the unpaired electron in a p orbital.
+    - A planar centre has a **plane of symmetry** (the plane of the three bonds), so it is achiral, even when the three groups are different.
+    - Even if it is slightly pyramidal, the two mirror-image forms interconvert so fast that the configuration cannot be held.
+    - Consequence: a reagent can attack the radical from **either face with equal probability**.
+    - So when a radical is formed at a chiral carbon, the **stereochemistry is lost** and a **racemic mixture** is obtained.
+    - Example: free-radical chlorination of butane at C2 gives (±)-2-chlorobutane; radical halogenation at the chiral carbon of optically active 1-chloro-2-methylbutane gives a racemic product at that centre.
+
+    **Exception:** a radical held rigidly in a pyramidal shape, as at a bridgehead or in some cyclopropyl and α-fluoro radicals, can keep its configuration for a short time. In general, however, a carbon radical is not a stable chiral centre.
+  more:
+    - "**In simple words:** a chiral carbon is like a hand with four different fingers pointing in space: it has a left and a right form. A radical carbon has only three groups and lies flat like a plate. A plate has no left or right."
+    - "**Compare the three intermediates:** *carbocation, flat, gives racemic product; radical, flat or fast-flipping, gives racemic product; carbanion, pyramidal but flips rapidly, usually racemic too.* That is why S_N1 and radical reactions lose optical activity."
+2026-009-q28:
+  a: |
+    The task is **ascent of the series**: adding one carbon to CH₃COOH to get CH₃CH₂COOH.
+
+    **Method 1: Arndt-Eistert synthesis** (direct homologation of an acid)
+    1. CH₃COOH + **SOCl₂** → **CH₃COCl** (acetyl chloride) + SO₂ + HCl.
+    2. CH₃COCl + 2 **CH₂N₂** (diazomethane) → **CH₃COCHN₂** (diazoketone) + CH₃Cl + N₂.
+    3. CH₃COCHN₂ + H₂O, with **Ag₂O** catalyst and heat → **Wolff rearrangement** through the ketene CH₃CH=C=O → **CH₃CH₂COOH** + N₂.
+
+    **Method 2: through the nitrile** (uses common reagents)
+    1. **Reduction:** CH₃COOH + **LiAlH₄** (then H₃O⁺) → CH₃CH₂OH (ethanol).
+    2. **Halogenation:** CH₃CH₂OH + **PBr₃** (or HBr) → CH₃CH₂Br (bromoethane).
+    3. **Cyanation:** CH₃CH₂Br + **alcoholic KCN** → CH₃CH₂CN (propanenitrile); this step adds the extra carbon.
+    4. **Hydrolysis:** CH₃CH₂CN + 2H₂O + H⁺, heat → **CH₃CH₂COOH** (propanoic acid) + NH₄⁺.
+
+    **Alternative to steps 3 and 4:** CH₃CH₂Br + Mg (dry ether) → CH₃CH₂MgBr; then **CO₂** (dry ice) followed by H₃O⁺ → CH₃CH₂COOH.
+  more:
+    - "**In simple words:** propanoic acid has one more carbon than acetic acid. So you need a reagent that brings one carbon with it: diazomethane (Arndt-Eistert), cyanide (KCN) or carbon dioxide (Grignard)."
+    - "**Memory line for Method 2:** *Reduce, Brominate, Cyanide, Hydrolyse* = acid → alcohol → bromide → nitrile → acid with one more carbon. Any 'increase the chain by one carbon' question can be solved this way."
+2026-009-q29:
+  a: |
+    **(a) Diphenylmethane from benzophenone**
+
+    The carbonyl group must be reduced to a methylene group: **C₆H₅–CO–C₆H₅ → C₆H₅–CH₂–C₆H₅**.
+
+    - **Clemmensen reduction:** heat benzophenone with **zinc amalgam and concentrated HCl**.
+      - (C₆H₅)₂C=O + 4[H] → (C₆H₅)₂CH₂ + H₂O.
+    - **Wolff-Kishner reduction (alternative):** heat with **hydrazine (NH₂NH₂)** to form the hydrazone, then with **KOH in ethylene glycol** at about 180 to 200 °C.
+      - (C₆H₅)₂C=O → (C₆H₅)₂C=NNH₂ → (C₆H₅)₂CH₂ + N₂.
+    - Use Clemmensen for acid-stable compounds and Wolff-Kishner for base-stable ones.
+
+    **(b) Salicylaldehyde from phenol: Reimer-Tiemann reaction**
+
+    - Heat phenol with **chloroform and aqueous NaOH at 60 to 70 °C**, then acidify.
+    - C₆H₅OH + CHCl₃ + 3NaOH → o-HO–C₆H₄–CHO + 3NaCl + 2H₂O.
+    - **Mechanism in brief:**
+      1. CHCl₃ + OH⁻ → ⁻CCl₃ → **:CCl₂ (dichlorocarbene)**, the electrophile.
+      2. Phenoxide ion is attacked at the **ortho** position by :CCl₂, giving an o-(dichloromethyl)phenoxide.
+      3. Hydrolysis of –CHCl₂ by alkali gives –CHO; acidification gives **salicylaldehyde (2-hydroxybenzaldehyde)**.
+    - A little para isomer also forms; salicylaldehyde is separated by **steam distillation**, being steam volatile because of intramolecular hydrogen bonding.
+  more:
+    - "**In simple words:** (a) removes an oxygen: C=O becomes CH₂. (b) adds a –CHO group next to the –OH of phenol. Each has a named reaction made for the job."
+    - "**Names to remember:** *C=O → CH₂ = Clemmensen (acid, Zn-Hg/HCl) or Wolff-Kishner (base, N₂H₄/KOH)*. *Phenol + CHCl₃ + NaOH = Reimer-Tiemann*. With CCl₄ in place of CHCl₃ the same reaction gives salicylic acid."
+2026-009-q30:
+  a: |
+    Acetone has **α-hydrogens**, so with dilute base it undergoes **aldol condensation**.
+
+    **Step 1. Aldol addition (base, low temperature)**
+    - Two molecules of acetone combine to give a β-hydroxy ketone.
+    - **2 CH₃COCH₃ ⇌ (CH₃)₂C(OH)–CH₂–CO–CH₃**
+    - Product: **diacetone alcohol (4-hydroxy-4-methylpentan-2-one)**.
+    - The equilibrium lies to the left, so Ba(OH)₂ in a Soxhlet apparatus is commonly used to obtain a good yield.
+
+    **Step 2. Dehydration on heating**
+    - The β-hydroxy ketone loses water to give an α,β-unsaturated ketone.
+    - **(CH₃)₂C(OH)–CH₂–CO–CH₃ → (CH₃)₂C=CH–CO–CH₃ + H₂O**
+    - Final product: **mesityl oxide (4-methylpent-3-en-2-one)**.
+
+    **Mechanism**
+    1. OH⁻ removes an α-hydrogen: CH₃COCH₃ + OH⁻ ⇌ CH₃COCH₂⁻ (enolate) + H₂O.
+    2. The enolate attacks the carbonyl carbon of a second acetone molecule (nucleophilic addition), giving an alkoxide.
+    3. The alkoxide takes a proton from water: diacetone alcohol.
+    4. On heating, base removes an α-hydrogen and OH⁻ is lost (E1cB): mesityl oxide, stabilised by conjugation of C=C with C=O.
+
+    With more vigorous conditions, further condensation gives **phorone**, (CH₃)₂C=CH–CO–CH=C(CH₃)₂.
+  more:
+    - "**In simple words:** base pulls a hydrogen off one acetone molecule, which then attacks a second acetone molecule. The two join into one bigger molecule with an –OH group. Heating knocks out water and leaves a double bond."
+    - "**Pattern for every aldol question:** *α-hydrogen + dilute base → β-hydroxy carbonyl (aldol); heat → α,β-unsaturated carbonyl + H₂O.* No α-hydrogen (e.g. benzaldehyde) means no aldol; such compounds give the Cannizzaro reaction."
+2026-009-q31:
+  a: |
+    Both starch and cellulose are polymers of **D-glucose**, but the glucose units are joined differently.
+
+    | Point | Starch | Cellulose |
+    |---|---|---|
+    | Monomer | **α-D-glucose** | **β-D-glucose** |
+    | Linkage | **α-1,4-glycosidic** in amylose; amylopectin has α-1,4 chains with **α-1,6 branches** every 24 to 30 units | **β-1,4-glycosidic** only |
+    | Orientation of units | All units face the same way | Every alternate unit is **rotated by 180°** |
+    | Shape of chain | **Coiled helix** (amylose, about 6 glucose per turn); branched and bushy (amylopectin) | **Straight, extended, unbranched** chains |
+    | Hydrogen bonding | Mostly within the helix | Extensive **between neighbouring chains**, bundling them into microfibrils |
+    | Physical nature | Granular, forms a paste with hot water; amylose gives blue colour with iodine | Fibrous, strong, insoluble; no colour with iodine |
+    | Function | **Storage** food of plants | **Structural** material of cell walls |
+    | Digestibility in humans | **Digested** by amylase (saliva, pancreas) and maltase to glucose | **Not digested**: humans have no cellulase to break β-1,4 links |
+
+    **How the linkage affects structure**
+    - The α-link puts a bend at each unit, so the chain curls into an open helix: compact, accessible to water and enzymes, ideal for storage.
+    - The β-link gives a flat ribbon; many ribbons lie side by side and lock together by hydrogen bonds: high tensile strength, ideal for building walls.
+
+    **How it affects digestibility**
+    - Enzymes are specific to the shape of the linkage. Human α-amylase fits α-1,4 links only.
+    - Cellulose passes through as **dietary fibre (roughage)**. Ruminants and termites digest it with the help of cellulase-producing microbes.
+  more:
+    - "**In simple words:** rice and cotton are both made of glucose. The only difference is the angle at which the glucose units are joined. One angle gives a loose coil we can digest (starch); the other gives stiff straight rods we cannot (cellulose)."
+    - "**Picture it:** α-links are like a spiral staircase, easy for enzymes to walk up. β-links are like flat planks stacked and nailed together into a wall. Same bricks, different building."
+2026-009-q32:
+  a: |
+    **Secondary structure** is the regular, local folding of the polypeptide backbone, held by **hydrogen bonds between the C=O and N–H groups of peptide bonds** (Pauling and Corey, 1951). The two main types are the α-helix and the β-pleated sheet.
+
+    **1. α-Helix**
+    - The chain coils into a **right-handed spiral**.
+    - **3.6 amino acid residues per turn**; **pitch 5.4 Å**; rise per residue 1.5 Å.
+    - Each C=O of residue *n* is hydrogen bonded to the N–H of residue *n + 4*: **intrachain** hydrogen bonds, running parallel to the axis.
+    - Side chains (R groups) point **outwards** from the helix.
+    - Proline (no N–H, rigid ring) and glycine (too flexible) break the helix.
+    - Examples: α-keratin of hair and wool, myoglobin, haemoglobin.
+    - *Diagram to draw:* a coiled ribbon with a vertical axis; dotted lines between C=O and N–H of successive turns; labels: axis, 3.6 residues per turn, pitch 0.54 nm, R groups outside.
+
+    **2. β-Pleated sheet**
+    - Chains are **almost fully extended** and lie side by side.
+    - Hydrogen bonds form **between adjacent chains** (or between distant segments of the same chain), perpendicular to the chain direction.
+    - The sheet is **pleated (zig-zag)**; R groups project alternately above and below it.
+    - **Parallel** sheet: chains run in the same N→C direction. **Antiparallel** sheet: chains run in opposite directions, with straighter and stronger hydrogen bonds.
+    - Example: silk fibroin.
+    - *Diagram to draw:* two or three zig-zag strands side by side with arrows showing direction; dotted hydrogen bonds between C=O and N–H of neighbouring strands; labels: parallel, antiparallel, R groups above and below.
+
+    **Others:** β-turns (reverse turns of four residues, often with glycine and proline), loops, and the collagen triple helix.
+  more:
+    - "**In simple words:** a protein chain does not stay as a loose thread. Parts of it curl up like a telephone cord (α-helix) and parts fold like a paper fan (β-sheet). Hydrogen bonds hold both shapes."
+    - "**Key contrast:** *helix: H-bonds within one chain, along the axis, stretchy (wool). Sheet: H-bonds between chains, across them, strong but not stretchy (silk).* Number to remember: 3.6 residues per turn."
+2026-009-q33:
+  a: |
+    **Gel electrophoresis** separates DNA fragments **according to size** by making them move through a gel under an electric field.
+
+    **Principle**
+    - DNA is **negatively charged** because of its phosphate groups, so it moves towards the **positive electrode (anode)**.
+    - Every DNA fragment has nearly the same charge-to-mass ratio, so charge alone cannot separate them.
+    - The gel (**agarose** for large fragments, polyacrylamide for small ones) is a porous mesh that acts as a **molecular sieve**.
+    - **Small fragments pass through the pores easily and travel far; large fragments are held back.**
+    - Distance moved is inversely proportional to the logarithm of fragment size (in base pairs).
+
+    **Procedure**
+    1. Cast an agarose gel (0.8 to 2%) with wells, in a buffer such as TAE or TBE.
+    2. Mix DNA samples with **loading dye** (glycerol to make them sink, tracking dye to follow the run) and load into the wells at the **negative** end.
+    3. Load a **DNA ladder** (marker of known sizes) in one lane.
+    4. Apply voltage (about 5 to 10 V/cm).
+    5. Stain with **ethidium bromide** (or a safer dye such as SYBR Safe), which slips between the bases.
+    6. View under **UV light**: DNA appears as bright orange bands.
+    7. Compare with the ladder to estimate sizes; cut out a band to recover the DNA (**elution**).
+
+    **Factors affecting movement:** fragment size, gel concentration, voltage, DNA shape (supercoiled, linear, nicked), buffer.
+
+    **Uses:** checking PCR products and restriction digests, DNA fingerprinting, RFLP, Southern blotting, purification of fragments for cloning.
+  more:
+    - "**In simple words:** the gel is a thick forest and the DNA pieces are runners all pulled towards the positive end. Small runners slip between the trees quickly; big ones get stuck. After some time, they are spread out by size."
+    - "**Memory line:** *'Run to red'*: DNA is negative and runs to the positive (red) electrode. Small goes far, large stays near the well, and the ladder is your ruler."
+2026-009-q34:
+  a: |
+    **Translation** is the synthesis of a polypeptide on ribosomes using the base sequence of mRNA. The mRNA is read **5′ → 3′** in triplet **codons**; the protein grows from the **N-terminus to the C-terminus**.
+
+    **Stages**
+    1. **Activation (charging) of amino acids**
+       - Amino acid + ATP + tRNA → aminoacyl-tRNA + AMP + PPi, by **aminoacyl-tRNA synthetase**.
+    2. **Initiation**
+       - The small ribosomal subunit binds mRNA near the start codon **AUG**.
+       - Initiator tRNA carrying methionine (formyl-methionine in bacteria) pairs with AUG at the **P site**.
+       - The large subunit joins, with initiation factors and GTP.
+    3. **Elongation** (repeated for each codon)
+       - **Codon recognition:** the next aminoacyl-tRNA enters the **A site** (elongation factor + GTP).
+       - **Peptide bond formation:** **peptidyl transferase** (a ribozyme, rRNA of the large subunit) joins the growing chain to the new amino acid.
+       - **Translocation:** the ribosome moves one codon along; the empty tRNA leaves from the **E site**.
+    4. **Termination**
+       - A stop codon (**UAA, UAG or UGA**) reaches the A site.
+       - **Release factors** free the polypeptide; the ribosome subunits separate.
+    - Several ribosomes on one mRNA form a **polysome**.
+
+    **Roles of the three RNAs**
+    | RNA | Role |
+    |---|---|
+    | **mRNA (messenger)** | Carries the genetic message from DNA as a sequence of codons; decides the order of amino acids; has start and stop signals |
+    | **tRNA (transfer, adapter)** | Clover-leaf molecule; its **anticodon** reads the codon and its 3′ CCA end carries the matching amino acid to the ribosome |
+    | **rRNA (ribosomal)** | Structural framework of the ribosome with proteins; 16S/18S rRNA positions the mRNA; 23S/28S rRNA **catalyses peptide bond formation** |
+  more:
+    - "**In simple words:** mRNA is the recipe, the ribosome (rRNA) is the kitchen and cook, and tRNAs are the helpers who fetch each ingredient (amino acid) the recipe calls for, one at a time."
+    - "**Memory line:** *mRNA = Message, tRNA = Transport, rRNA = Reaction site*. And for the ribosome sites: *A = Arrival, P = Peptide, E = Exit*."
+2026-009-q35:
+  a: |
+    **(a) Quantum yield (quantum efficiency), φ**
+
+    **φ = number of molecules reacting (or formed) ÷ number of photons (quanta) absorbed**, in a given time.
+    - Equivalently: moles reacted ÷ einsteins absorbed.
+    - By the **Stark-Einstein law of photochemical equivalence**, each molecule absorbs one quantum in the primary step, so ideally φ = 1.
+    - Observed values range from about 10⁻² to 10⁶ because of what happens after the primary step.
+
+    **(b) Reasons**
+
+    **High quantum yield (φ > 1)**
+    - The primary step produces reactive atoms or free radicals that start a **chain reaction**; one photon leads to the reaction of many molecules.
+    - Example: **H₂ + Cl₂ → 2HCl, φ ≈ 10⁴ to 10⁶**.
+      - Cl₂ + hν → 2Cl; Cl + H₂ → HCl + H; H + Cl₂ → HCl + Cl. Both propagation steps are fast and exothermic.
+    - The intermediate may react with a second reactant molecule: 2HI → H₂ + I₂ has φ = 2.
+    - Decomposition of ozone (φ about 2 or more).
+
+    **Low quantum yield (φ < 1)**
+    - Excited molecules are **deactivated** before reacting: by fluorescence, phosphorescence or collisions (quenching).
+    - The absorbed energy may be too small to break the bond.
+    - The primary fragments **recombine** (cage effect in solution).
+    - A propagation step is slow or endothermic: **H₂ + Br₂ → 2HBr, φ ≈ 0.01**, because Br + H₂ → HBr + H is endothermic, so most Br atoms recombine.
+    - The products absorb light and reverse the reaction.
+  more:
+    - "**In simple words:** quantum yield asks 'for every photon I paid, how many molecules reacted?' One photon, one molecule is the fair price. Chain reactions give a huge bonus; wasted photons give a poor return."
+    - "**Domino picture:** in H₂ + Cl₂, one photon topples the first domino and thousands fall (very high φ). In H₂ + Br₂ the dominoes are too far apart, so the row stops almost at once (very low φ)."
+2026-009-q36:
+  a: |
+    **(a) Fluorescence and phosphorescence**
+    | Point | Fluorescence | Phosphorescence |
+    |---|---|---|
+    | Transition | Excited **singlet → ground singlet** (S₁ → S₀) | Excited **triplet → ground singlet** (T₁ → S₀), after intersystem crossing |
+    | Spin rule | Spin allowed | Spin forbidden |
+    | Lifetime | Very short: 10⁻⁹ to 10⁻⁶ s | Long: 10⁻³ s to minutes or hours |
+    | After the light is switched off | **Stops at once** | **Continues** (afterglow) |
+    | Wavelength | Longer than the absorbed light | Longer still than fluorescence |
+    | Examples | Fluorescein, quinine sulphate, chlorophyll solution, tube-light coating | ZnS on watch dials, glow-in-the-dark toys |
+
+    **(b) Photochemistry of vision**
+    - The rod cells of the retina contain **rhodopsin (visual purple)**: the protein **opsin** bound to **11-cis-retinal** (an aldehyde of vitamin A) through a Schiff base link with a lysine residue.
+    - A photon is absorbed and **11-cis-retinal isomerises to all-trans-retinal** within about 200 femtoseconds. This is the only light-dependent step.
+    - The straightened retinal no longer fits its pocket, so opsin changes shape to **metarhodopsin II** (bleaching).
+    - This activates the G-protein **transducin**, which activates phosphodiesterase; cGMP falls, sodium channels close, the cell hyperpolarises, and a **nerve impulse** goes through the optic nerve to the brain.
+    - All-trans-retinal is released, converted back to 11-cis-retinal by the enzyme retinal isomerase (through vitamin A), and rejoins opsin to regenerate rhodopsin.
+    - Lack of vitamin A causes **night blindness**. Cone cells use similar pigments for colour vision.
+  more:
+    - "**In simple words:** (a) fluorescence is a flash that ends the moment the light goes off; phosphorescence is a slow glow that carries on in the dark. (b) Seeing starts when light flips a bent molecule (11-cis-retinal) straight; that tiny flip is the switch that sends a signal to the brain."
+    - "**Why eat carrots:** β-carotene gives vitamin A, which gives retinal. No vitamin A, no retinal, no rhodopsin, and you cannot see in dim light."
+2026-009-q37:
+  a: |
+    **(a) 2SO₂(g) + O₂(g) → 2SO₃(g), catalysed by NO(g)**
+
+    - Reactants and catalyst are all gases, in the **same phase**: this is **homogeneous catalysis** (the lead chamber process).
+    - **Mechanism: intermediate compound formation**
+      1. 2NO + O₂ → **2NO₂** (the catalyst forms an intermediate with one reactant).
+      2. NO₂ + SO₂ → SO₃ + **NO** (the intermediate reacts with the other reactant and the catalyst is regenerated); this step occurs twice.
+    - Sum: 2SO₂ + O₂ → 2SO₃.
+    - NO acts as an **oxygen carrier**, offering a path of lower activation energy than the direct reaction.
+
+    **(b) Michaelis-Menten mechanism**
+    - The enzyme (E) binds the substrate (S) at its active site to form an **enzyme-substrate complex (ES)**, which then breaks down to product (P) and free enzyme.
+    - **E + S ⇌ ES → E + P** (rate constants k₁, k₋₁ for the first step and k₂ for the second).
+    - Applying the steady-state approximation to ES gives
+      **v = V_max [S] ÷ (K_m + [S])**, where V_max = k₂[E]₀ and **K_m = (k₋₁ + k₂)/k₁**.
+    - At low [S] (≪ K_m): v ∝ [S], first order.
+    - At high [S] (≫ K_m): v = V_max, zero order, because the enzyme is saturated.
+    - **K_m is the substrate concentration at which v = ½ V_max**; a small K_m means high affinity.
+  more:
+    - "**In simple words:** (a) NO is a go-between. It picks up oxygen, hands it to SO₂, and comes out unchanged, ready to do it again. (b) An enzyme works like a lock: the substrate key fits in, is changed, and the product drops out, leaving the lock free for the next key."
+    - "**Why the rate levels off:** a ticket counter with five clerks can serve only so many people per minute. Once all clerks are busy, a longer queue (more substrate) does not speed things up. That ceiling is V_max."
+2026-009-q38:
+  a: |
+    **(a) Why real gases deviate from ideal behaviour**
+
+    The kinetic theory makes two assumptions that fail for real gases:
+    1. **'The volume of the molecules is negligible compared with the volume of the gas.'** Molecules have a finite size. At **high pressure** the gas is compressed and the molecular volume is no longer negligible, so the gas is less compressible than predicted (Z > 1).
+    2. **'There are no forces of attraction between molecules.'** Real molecules attract one another (van der Waals forces). At **low temperature** and moderate pressure these attractions reduce the pressure on the walls, so the gas is more compressible than predicted (Z < 1).
+
+    - Deviation is measured by the **compressibility factor Z = PV/nRT** (Z = 1 for an ideal gas).
+    - Real gases approach ideal behaviour at **low pressure and high temperature**.
+    - H₂ and He show Z > 1 at ordinary temperatures because their attractions are very weak.
+
+    **(b) van der Waals equation for n moles**
+
+    **(P + an²/V²)(V − nb) = nRT**
+
+    | Term | Meaning |
+    |---|---|
+    | P, V, T | Observed pressure, volume of the container, absolute temperature |
+    | n, R | Number of moles, gas constant |
+    | **an²/V²** | **Pressure correction (internal pressure):** added because attractions make the observed pressure lower than the ideal pressure |
+    | **a** | Measure of the **strength of intermolecular attraction**; unit atm L² mol⁻² |
+    | **nb** | **Volume correction (excluded volume):** subtracted because molecules occupy space |
+    | **b** | **Effective volume of one mole of molecules** (co-volume), four times their actual volume; unit L mol⁻¹ |
+
+    Gases with large *a* (NH₃, CO₂) are easily liquefied.
+  more:
+    - "**In simple words:** an ideal gas is made of points that ignore each other. Real molecules are tiny balls that take up room and also tug at each other. Fix those two things and you get the van der Waals equation."
+    - "**Which constant fixes which fault:** *a = attraction (corrects pressure), b = bulk (corrects volume).* Pressure gets a plus sign because the real pressure is too low; volume gets a minus sign because the free space is less than the container."
+2026-009-q39:
+  a: |
+    **Green chemistry** is the design of chemical products and processes that **reduce or eliminate the use and generation of hazardous substances**. The twelve principles were given by **Paul Anastas and John Warner (1998)**.
+
+    1. **Prevention:** it is better to prevent waste than to treat it afterwards.
+    2. **Atom economy:** design syntheses so that most atoms of the reactants end up in the product.
+    3. **Less hazardous chemical syntheses:** use and generate substances of low toxicity.
+    4. **Designing safer chemicals:** products should do their job with minimum toxicity.
+    5. **Safer solvents and auxiliaries:** avoid them or use harmless ones (water, supercritical CO₂, ionic liquids).
+    6. **Design for energy efficiency:** carry out reactions at ambient temperature and pressure where possible; use microwaves or ultrasound.
+    7. **Use of renewable feedstocks:** biomass instead of depleting petroleum.
+    8. **Reduce derivatives:** avoid unnecessary protecting groups and extra steps.
+    9. **Catalysis:** selective catalytic reagents are better than stoichiometric reagents.
+    10. **Design for degradation:** products should break down into harmless substances after use.
+    11. **Real-time analysis for pollution prevention:** monitor processes in-line to stop hazardous by-products forming.
+    12. **Inherently safer chemistry for accident prevention:** choose substances and conditions that minimise the risk of explosions, fires and releases.
+
+    **Examples**
+    - Dry cleaning with liquid CO₂ in place of tetrachloroethene.
+    - Bleaching paper with H₂O₂ instead of chlorine.
+    - Ibuprofen made in 3 steps (about 77% atom economy) instead of 6 (about 40%).
+    - Biodegradable polymers such as polylactic acid.
+
+    Atom economy (%) = (molar mass of desired product ÷ total molar mass of reactants) × 100.
+  more:
+    - "**In simple words:** old chemistry made the product first and cleaned up the mess later. Green chemistry plans the reaction so that the mess is never made."
+    - "**Grouping the twelve into four ideas:** *less waste* (1, 2, 8), *safer stuff* (3, 4, 5, 12), *less energy and renewable inputs* (6, 7, 9), *clean exit* (10, 11). Learn the four ideas and the twelve points follow."
+2026-009-q40:
+  a: |
+    | Point | Top-down approach | Bottom-up approach |
+    |---|---|---|
+    | Idea | **Break bulk material down** into nanosized particles | **Build up** nanostructures from atoms, ions or molecules |
+    | Starting material | Bulk solid | Atomic or molecular precursors |
+    | Nature | Mostly physical | Mostly chemical or biological |
+    | Methods | Ball milling, lithography (photo, electron-beam), laser ablation, sputtering, etching, arc discharge | Sol-gel, chemical vapour deposition, co-precipitation, hydrothermal, chemical reduction, self-assembly, green (biological) synthesis |
+    | Control of size and shape | Poor; broad size distribution | Good; uniform, narrow size distribution |
+    | Defects | Surface defects, strain and contamination | Fewer defects, more homogeneous composition |
+    | Cost and scale | Simple and suited to bulk production, but energy intensive and wasteful | Economical and less wasteful; scale-up can be difficult |
+    | Example | Nano powders by milling; microchip patterning | Gold and silver nanoparticles by reduction; quantum dots |
+
+    **Sol-gel method** (a bottom-up, wet chemical route for metal oxides)
+    - **Precursors:** metal alkoxides, e.g. tetraethyl orthosilicate Si(OC₂H₅)₄ or titanium isopropoxide, or metal salts.
+    1. **Hydrolysis:** M–OR + H₂O → M–OH + ROH (acid or base catalysed).
+    2. **Condensation (polycondensation):** M–OH + HO–M → M–O–M + H₂O. A colloidal suspension of nanoparticles, the **sol**, forms.
+    3. **Gelation:** particles link into a continuous three-dimensional network holding the liquid: the **gel**.
+    4. **Ageing:** the network strengthens.
+    5. **Drying:** ordinary drying gives a **xerogel**; supercritical drying gives a highly porous **aerogel**.
+    6. **Calcination:** heating removes organics and gives the crystalline nano-oxide.
+    - **Advantages:** low temperature, high purity and homogeneity, control of size and porosity, thin films and coatings possible.
+    - **Limits:** costly precursors, shrinkage and cracking on drying, long processing time.
+    - **Used for:** SiO₂, TiO₂, ZnO nanoparticles, coatings, ceramics, fibres.
+  more:
+    - "**In simple words:** top-down is like a sculptor chipping a big stone into a small statue. Bottom-up is like a mason building it brick by brick. Sol-gel is a bottom-up method: dissolve, let the molecules join into a jelly, then dry and bake it."
+    - "**Memory line for sol-gel:** *Hydrolysis → Condensation → Gel → Age → Dry → Calcine*. 'Sol' is the liquid stage, 'gel' is the jelly stage; that is all the name means."
