@@ -1,0 +1,1283 @@
+"2024-073-q1":
+  "a": |
+    Let {Xₙ} be a sequence of random variables and X a random variable on the same probability space.
+
+    ## 1. Convergence in probability
+    Xₙ → X in probability if for every ε > 0,
+
+    **P(|Xₙ − X| > ε) → 0 as n → ∞.**
+
+    - Large deviations become rare.
+    - Example: the weak law of large numbers, X̄ₙ → μ in probability.
+    - Used to define consistency of estimators.
+
+    ## 2. Convergence in distribution (in law)
+    Xₙ → X in distribution if
+
+    **Fₙ(x) → F(x) at every continuity point x of F.**
+
+    - Only the distribution functions come close; the variables need not be near each other, or even be defined on the same space.
+    - Equivalent: E g(Xₙ) → E g(X) for all bounded continuous g; or the characteristic functions converge (Lévy's continuity theorem).
+    - Example: the central limit theorem, √n(X̄ₙ − μ)/σ → N(0, 1).
+
+    ## 3. Convergence in mean (in r-th mean)
+    Xₙ → X in r-th mean (r ≥ 1) if E|Xₙ|ʳ is finite and
+
+    **E|Xₙ − X|ʳ → 0.**
+
+    - r = 1: convergence in mean. r = 2: convergence in mean square (quadratic mean).
+    - If E(Tₙ) → θ and Var(Tₙ) → 0, then Tₙ → θ in mean square.
+
+    ## Relationships
+
+    **r-th mean ⇒ probability ⇒ distribution.**
+
+    (Almost sure convergence also implies convergence in probability; almost sure and r-th mean convergence do not imply each other in general.)
+
+    **(a) r-th mean ⇒ probability.** By Markov's inequality,
+
+    P(|Xₙ − X| > ε) ≤ E|Xₙ − X|ʳ / εʳ → 0.
+
+    **(b) Higher mean ⇒ lower mean.** If s > r ≥ 1, convergence in s-th mean implies convergence in r-th mean (Lyapunov's inequality).
+
+    **(c) Probability ⇒ distribution.** For any ε > 0,
+
+    F(x − ε) − P(|Xₙ − X| > ε) ≤ Fₙ(x) ≤ F(x + ε) + P(|Xₙ − X| > ε).
+
+    Let n → ∞ and then ε → 0 at a continuity point x of F to get Fₙ(x) → F(x).
+
+    **The converses fail**
+
+    - **Probability does not give mean.** Let Xₙ = n with probability 1/n and 0 with probability 1 − 1/n. P(|Xₙ| > ε) = 1/n → 0, so Xₙ → 0 in probability. But E|Xₙ| = 1 for all n, so there is no convergence in mean.
+    - **Distribution does not give probability.** Let X ~ N(0, 1) and Xₙ = −X for all n. Each Xₙ has the same distribution as X, so Xₙ → X in distribution. But |Xₙ − X| = 2|X| does not tend to 0 in probability.
+
+    **Partial converses**
+    - If Xₙ → c in distribution, where c is a **constant**, then Xₙ → c in probability.
+    - If Xₙ → X in probability and the Xₙ are uniformly bounded (or |Xₙ|ʳ is uniformly integrable), then Xₙ → X in r-th mean.
+    - If Xₙ → X in probability, a subsequence converges almost surely.
+
+    **Useful results**
+    - **Slutsky's theorem:** if Xₙ → X in distribution and Yₙ → c in probability, then Xₙ + Yₙ → X + c and XₙYₙ → cX in distribution.
+    - **Continuous mapping theorem:** a continuous function preserves convergence in probability and in distribution.
+
+    ## Summary
+
+    | Mode | Definition | Typical theorem |
+    |---|---|---|
+    | In r-th mean | E\|Xₙ − X\|ʳ → 0 | Mean square consistency |
+    | In probability | P(\|Xₙ − X\| > ε) → 0 | Weak law of large numbers |
+    | In distribution | Fₙ(x) → F(x) | Central limit theorem |
+
+    The chain runs from strongest to weakest: mean ⇒ probability ⇒ distribution.
+  "more":
+  - |
+    **In simple words:** There are different ways a sequence of random quantities can "settle down". In mean: the average size of the gap goes to zero. In probability: big gaps become very unlikely. In distribution: only the shape of the histogram settles. The first is the strongest and the last is the weakest: mean gives probability, probability gives distribution, but not the other way round.
+  - |
+    **Hook:** **M ⇒ P ⇒ D** ("**M**y **P**et **D**og"). Proof tool for M ⇒ P: Markov's inequality. Counterexamples: Xₙ = n with chance 1/n (P but not M); Xₙ = −X for a standard normal (D but not P).
+"2024-073-q2":
+  "a": |
+    Three "transforms" summarise a distribution in one function.
+
+    ## 1. Probability generating function (p.g.f.)
+    For a random variable X taking values 0, 1, 2, ... with pₖ = P(X = k):
+
+    **P(s) = E(sˣ) = Σ pₖ sᵏ, |s| ≤ 1.**
+
+    **Properties**
+    - P(1) = 1.
+    - Recovers probabilities: pₖ = P⁽ᵏ⁾(0)/k!.
+    - Factorial moments: P′(1) = E(X), P″(1) = E[X(X − 1)]. So Var(X) = P″(1) + P′(1) − [P′(1)]².
+    - Sum of independent variables: P_{X+Y}(s) = P_X(s) P_Y(s).
+    - Random sum S_N = X₁ + ... + X_N: P_S(s) = P_N(P_X(s)). This is basic to branching processes.
+    - Uniqueness: the p.g.f. determines the distribution.
+    - Example: Poisson(λ) has P(s) = e^(λ(s−1)); Binomial has (q + ps)ⁿ.
+
+    ## 2. Moment generating function (m.g.f.)
+
+    **M(t) = E(e^(tX))**, for those real t where the expectation is finite.
+
+    **Properties**
+    - M(0) = 1.
+    - Moments: E(Xʳ) = M⁽ʳ⁾(0); M(t) = Σ μᵣ′ tʳ/r!.
+    - Linear change: M_{aX+b}(t) = e^(bt) M_X(at).
+    - Sum of independent variables: product of m.g.f.s.
+    - Uniqueness: if M(t) exists in an open interval around 0, it determines the distribution.
+    - Cumulant generating function: K(t) = ln M(t).
+    - **Limitation: it may not exist.** The Cauchy and t distributions have no m.g.f.; the lognormal has all moments but no m.g.f.
+    - Example: N(μ, σ²) has M(t) = exp(μt + σ²t²/2).
+
+    ## 3. Characteristic function (c.f.)
+
+    **φ(t) = E(e^(itX)) = E(cos tX) + i E(sin tX), t real.**
+
+    **Properties**
+    - **Always exists**, since |e^(itX)| = 1.
+    - φ(0) = 1, |φ(t)| ≤ 1, φ(−t) is the complex conjugate of φ(t).
+    - φ is uniformly continuous and non-negative definite (Bochner's theorem).
+    - Moments: if E|X|ʳ is finite, φ⁽ʳ⁾(0) = iʳ E(Xʳ).
+    - φ_{aX+b}(t) = e^(ibt) φ_X(at); for independent sums, the product.
+    - **Inversion theorem:** F(b) − F(a) = lim (T→∞) (1/2π) ∫_{−T}^{T} [(e^(−ita) − e^(−itb))/(it)] φ(t) dt. If φ is absolutely integrable, f(x) = (1/2π) ∫ e^(−itx) φ(t) dt.
+    - **Uniqueness theorem:** φ determines F.
+    - **Continuity theorem (Lévy):** Fₙ → F in distribution if and only if φₙ(t) → φ(t) for all t, with φ continuous at 0.
+    - Example: N(μ, σ²) has φ(t) = exp(iμt − σ²t²/2); Cauchy has e^(−|t|).
+
+    ## Links between them
+    - M(t) = P(eᵗ); φ(t) = P(e^(it)); φ(t) = M(it) when M exists.
+
+    ## Comparison
+
+    | Point | p.g.f. | m.g.f. | c.f. |
+    |---|---|---|---|
+    | Definition | E(sˣ) | E(e^(tX)) | E(e^(itX)) |
+    | Applies to | Non-negative integer variables | Any, if it exists | Any random variable |
+    | Existence | Always for \|s\| ≤ 1 | Not always | Always |
+    | Argument | Real (or complex) s | Real t | Real t, complex value |
+    | Gives directly | Probabilities, factorial moments | Raw moments | Moments (if they exist), distribution by inversion |
+    | Uniqueness | Yes | Yes, if it exists near 0 | Yes |
+    | Independent sums | Product | Product | Product |
+    | Main use | Counting processes, branching, queues | Moments, finding distributions of sums | Limit theorems, general proofs, stable laws |
+
+    ## Role in statistical analysis
+    1. **Finding moments** without direct integration.
+    2. **Distribution of sums and linear combinations:** additive (reproductive) property of Binomial, Poisson, Normal, Gamma, chi-square.
+    3. **Identifying distributions** through the uniqueness property.
+    4. **Limit theorems:** the central limit theorem is proved with characteristic functions; Poisson limit of the binomial with p.g.f.s.
+    5. **Sampling distributions:** deriving χ², distribution of X̄, and so on.
+    6. **Stochastic processes:** extinction probability in branching processes, compound Poisson models.
+    7. **Multivariate analysis:** the joint c.f. characterises the multivariate normal and proves independence (the Cramér–Wold device).
+
+    **Conclusion:** The p.g.f. is the simplest but only for count variables; the m.g.f. is convenient but may not exist; the c.f. is the most general, always exists and is the main tool of probability theory.
+  "more":
+  - |
+    **In simple words:** All three squeeze a whole distribution into one formula, so sums of independent variables become simple products. The p.g.f. works only for counts (0, 1, 2, ...). The m.g.f. gives moments by differentiating but sometimes blows up and does not exist. The characteristic function uses the imaginary number i, so it never blows up and exists for every distribution.
+  - |
+    **Hook:** **s, e^t, e^(it).** p.g.f. for counts, m.g.f. for moments, c.f. for everything. Only the c.f. **always exists**. Cauchy is the standard example: no m.g.f., but c.f. = e^(−|t|).
+"2024-073-q3":
+  "a": |
+    ## Sufficiency
+
+    **Definition:** Let X₁, ..., Xₙ be a random sample from f(x; θ). A statistic T = T(X₁, ..., Xₙ) is **sufficient** for θ if the conditional distribution of the sample given T = t **does not depend on θ**.
+
+    Meaning: T holds all the information about θ that the sample contains. Once T is known, the rest of the data is pure noise as far as θ is concerned. Sufficiency gives **data reduction without loss of information**.
+
+    **Neyman–Fisher factorisation theorem:** T is sufficient for θ if and only if the joint density can be written as
+
+    **L(x; θ) = g(T(x); θ) · h(x),**
+
+    where g depends on the data only through T, and h does not involve θ.
+
+    ## Minimal sufficiency
+
+    There are many sufficient statistics (the whole sample is one). A sufficient statistic T is **minimal sufficient** if it is a function of every other sufficient statistic. It gives the **greatest possible reduction** of the data.
+
+    **Lehmann–Scheffé criterion:** T is minimal sufficient if, for two sample points x and y,
+
+    L(x; θ)/L(y; θ) is free of θ **if and only if** T(x) = T(y).
+
+    A complete sufficient statistic is minimal sufficient (Bahadur).
+
+    ## Examples of how sufficiency is determined
+
+    **1. Bernoulli(p).**
+    L = p^(Σxᵢ) (1 − p)^(n − Σxᵢ) = g(Σxᵢ; p) · 1.
+    T = ΣXᵢ is sufficient.
+    Direct check: P(X = x | T = t) = pᵗ(1 − p)^(n−t) / [C(n, t) pᵗ(1 − p)^(n−t)] = 1/C(n, t), free of p.
+
+    **2. Poisson(λ).**
+    L = e^(−nλ) λ^(Σxᵢ) / Π xᵢ!. Here g = e^(−nλ) λ^(Σxᵢ) and h = 1/Π xᵢ!. T = ΣXᵢ is sufficient.
+
+    **3. Normal N(μ, σ²), both unknown.**
+    L = (2πσ²)^(−n/2) exp{ −[Σxᵢ² − 2μΣxᵢ + nμ²]/(2σ²) }.
+    T = (ΣXᵢ, ΣXᵢ²), or equivalently (X̄, S²), is jointly sufficient and minimal.
+
+    **4. Uniform U(0, θ).**
+    L = θ^(−n) · I(x₍ₙ₎ ≤ θ) · I(x₍₁₎ ≥ 0). T = X₍ₙ₎, the largest observation, is sufficient. (Here the range depends on θ, so the indicator matters.)
+
+    **5. Minimal sufficiency for N(μ, 1).**
+    L(x; μ)/L(y; μ) = exp{ −½[Σxᵢ² − Σyᵢ²] + μ[Σxᵢ − Σyᵢ] }. This is free of μ if and only if Σxᵢ = Σyᵢ. So ΣXᵢ (or X̄) is minimal sufficient.
+
+    **6. A case with little reduction:** for the Cauchy location family, the order statistics are minimal sufficient.
+
+    **Exponential family:** if f(x; θ) = h(x) exp{η(θ)T(x) − A(θ)}, then ΣT(Xᵢ) is sufficient, and it is complete and minimal when the parameter space contains an open interval.
+
+    ## Significance in estimation and choice of estimators
+
+    **1. Rao–Blackwell theorem.** If U is any unbiased estimator of g(θ) and T is sufficient, then φ(T) = E(U | T) is
+    - a statistic (free of θ, because T is sufficient),
+    - unbiased for g(θ),
+    - with Var(φ(T)) ≤ Var(U).
+    So we need only look at estimators that are **functions of a sufficient statistic**.
+
+    **2. Lehmann–Scheffé theorem.** If T is **complete** and sufficient, then an unbiased estimator that is a function of T is the unique **UMVUE**.
+
+    **3. Maximum likelihood.** By factorisation, the MLE is a function of the sufficient statistic.
+
+    **4. Efficiency.** If an efficient estimator attaining the Cramér–Rao bound exists, it is sufficient. Fisher information in T equals the information in the whole sample if and only if T is sufficient.
+
+    **Illustration (Rao–Blackwell at work).** For Poisson(λ), estimate g(λ) = P(X = 0) = e^(−λ).
+    - Crude unbiased estimator: U = 1 if X₁ = 0, else 0.
+    - Sufficient statistic: T = ΣXᵢ. Given T = t, X₁ ~ Binomial(t, 1/n).
+    - E(U | T) = P(X₁ = 0 | T) = **(1 − 1/n)ᵀ**.
+    This is the UMVUE of e^(−λ), far better than U, which uses only one observation.
+
+    **Illustration (uniform).** For U(0, θ), 2X̄ is unbiased for θ but ignores sufficiency. The estimator based on the sufficient statistic, [(n + 1)/n] X₍ₙ₎, is the UMVUE, with variance θ²/[n(n + 2)] against θ²/(3n) for 2X̄.
+
+    **Conclusion:** Sufficiency tells us which summary of the data to keep; minimal sufficiency tells us the smallest such summary. Good estimators (UMVUE, MLE) are always functions of it.
+  "steps":
+  - "**Step 1.** Write the joint density (likelihood) of the sample."
+  - "**Step 2.** Split it into a factor that involves θ and the data only through some T(x), and a factor h(x) free of θ."
+  - "**Step 3.** By the factorisation theorem, T is sufficient."
+  - "**Step 4.** For minimality, form L(x;θ)/L(y;θ) and find when it is free of θ. If that happens exactly when T(x) = T(y), T is minimal sufficient."
+  - "**Step 5.** To use it: take any unbiased estimator U and compute E(U | T). This is unbiased with smaller variance (Rao–Blackwell)."
+  - "**Step 6.** If T is also complete, the result is the UMVUE (Lehmann–Scheffé)."
+  "more":
+  - |
+    **In simple words:** A sufficient statistic is a summary that keeps everything the data can tell you about the unknown parameter. For coin tosses, the total number of heads is enough; the order of heads and tails adds nothing. A minimal sufficient statistic is the shortest such summary. Any good estimator should be built only from this summary, and averaging a rough estimator over it always makes it better.
+  - |
+    **Hook:** **Factorise: L = g(T, θ) × h(x).** Whatever sits with θ is sufficient. Then **Rao–Blackwell** improves, **Lehmann–Scheffé** crowns the UMVUE. Examples: ΣX for Bernoulli and Poisson, (ΣX, ΣX²) for normal, X₍ₙ₎ for U(0, θ).
+"2024-073-q4":
+  "a": |
+    ## Definition
+
+    Let X have density f(x; θ), θ a real parameter, under the usual regularity conditions (the support does not depend on θ, and differentiation under the integral sign is allowed).
+
+    **Score function:** S(θ) = ∂ ln f(X; θ)/∂θ. It satisfies E[S(θ)] = 0.
+
+    **Fisher information in one observation:**
+
+    **I(θ) = E[(∂ ln f(X; θ)/∂θ)²] = Var[S(θ)] = −E[∂² ln f(X; θ)/∂θ²].**
+
+    **Why the two forms agree:** differentiate ∫ f dx = 1 once to get E(S) = 0, and again to get E(∂² ln f/∂θ²) + E(S²) = 0.
+
+    ## Information in a sample
+
+    For a random sample X₁, ..., Xₙ, the log-likelihood is the sum of n independent terms, so
+
+    **Iₙ(θ) = n I(θ).**
+
+    Information is **additive** over independent observations.
+
+    ## What it measures
+
+    1. **Sensitivity of the likelihood to θ.** I(θ) is the expected curvature of the log-likelihood at θ. A sharply peaked likelihood (large I) means the data distinguish nearby values of θ well, so θ can be estimated precisely. A flat likelihood (small I) means little information.
+    2. **Non-negative**, and zero only if the distribution does not depend on θ.
+    3. **Sufficiency:** for any statistic T, I_T(θ) ≤ Iₙ(θ), with equality if and only if T is sufficient. No statistic has more information than the sample; a sufficient statistic loses none.
+    4. **Reparametrisation:** if η = g(θ), then I(η) = I(θ)/[g′(θ)]².
+    5. **Several parameters:** the information matrix has elements Iⱼₖ = −E[∂² ln f/∂θⱼ∂θₖ].
+
+    ## Examples
+
+    | Distribution | I(θ) for one observation |
+    |---|---|
+    | Bernoulli(p) | 1/[p(1 − p)] |
+    | Poisson(λ) | 1/λ |
+    | N(μ, σ²), σ² known | 1/σ² |
+    | Exponential, mean θ | 1/θ² |
+
+    **Working for Poisson:** ln f = −λ + x ln λ − ln x!. ∂/∂λ = −1 + x/λ. ∂²/∂λ² = −x/λ². I(λ) = E(X)/λ² = 1/λ.
+
+    ## Relation to the Cramér–Rao inequality
+
+    **Statement:** If T is an unbiased estimator of ψ(θ), then
+
+    **Var(T) ≥ [ψ′(θ)]² / [n I(θ)].**
+
+    For ψ(θ) = θ: **Var(T) ≥ 1/[n I(θ)]**.
+
+    **Sketch of proof:** Let S = ∂ ln L/∂θ be the sample score. E(S) = 0 and Var(S) = nI(θ). Differentiating E(T) = ψ(θ) gives Cov(T, S) = ψ′(θ). By the Cauchy–Schwarz inequality, [Cov(T, S)]² ≤ Var(T) Var(S), which gives the result.
+
+    **So Fisher information sets the limit of precision:** the more information, the smaller the least possible variance. The reciprocal 1/[nI(θ)] is the Cramér–Rao lower bound (CRLB).
+
+    **Consequences**
+    - **Efficiency:** e(T) = CRLB / Var(T). An estimator attaining the bound is efficient (an MVB estimator).
+    - **Condition for equality:** ∂ ln L/∂θ = A(θ)[T − ψ(θ)]. This happens only in the one-parameter exponential family.
+    - **Example:** for N(μ, σ²), CRLB for μ is σ²/n = Var(X̄), so X̄ is efficient. For Poisson, CRLB is λ/n = Var(X̄).
+    - **Maximum likelihood:** under regularity, √n(θ̂ − θ) → N(0, 1/I(θ)). The MLE attains the bound asymptotically. The observed information −∂² ln L/∂θ² at θ̂ gives standard errors in practice.
+
+    **Limits**
+    - The inequality needs regularity. For U(0, θ) the range depends on θ, and the estimator [(n+1)/n]X₍ₙ₎ has variance of order 1/n², below the formal bound.
+    - The bound may not be attained; the Bhattacharyya bounds are then sharper.
+
+    **Conclusion:** Fisher information measures how much a sample tells us about θ, adds up over independent observations, and through the Cramér–Rao inequality fixes the smallest variance an unbiased estimator can have.
+  "steps":
+  - "**Step 1.** Take ln f(x; θ)."
+  - "**Step 2.** Differentiate with respect to θ to get the score."
+  - "**Step 3.** Differentiate again and take minus the expectation: I(θ) = −E[∂² ln f/∂θ²]."
+  - "**Step 4.** For n i.i.d. observations multiply by n."
+  - "**Step 5.** Cramér–Rao bound for unbiased estimators of θ: 1/[n I(θ)]."
+  - "**Step 6.** Compare with the variance of your estimator. Example, Poisson: I = 1/λ, bound = λ/n = Var(X̄), so X̄ is efficient."
+  "more":
+  - |
+    **In simple words:** Fisher information measures how sharply the likelihood curve peaks around the true parameter. A sharp peak means the data pin the parameter down well; a flat curve means the data say little. Each extra independent observation adds the same amount. The Cramér–Rao inequality then says no unbiased estimator can have variance smaller than 1 divided by the total information.
+  - |
+    **Hook:** **Information = curvature of the log-likelihood. Best variance = 1/(n × information).** Three faces of I(θ): E(score²), Var(score), −E(second derivative). Quick values: Bernoulli 1/pq, Poisson 1/λ, Normal mean 1/σ².
+"2024-073-q5":
+  "a": |
+    The **Mann–Whitney U test** (Wilcoxon rank-sum test) is a non-parametric test for comparing **two independent samples**. It is the distribution-free alternative to the two-sample t test.
+
+    **Hypotheses**
+    - H₀: the two populations have the same distribution, F(x) = G(x).
+    - H₁: one population tends to give larger values (location shift), one-sided or two-sided.
+
+    **Assumptions**
+    - Two independent random samples of sizes n₁ and n₂.
+    - Continuous populations; data at least ordinal.
+    - Normality is not required.
+
+    **Procedure**
+    1. Combine the n₁ + n₂ observations and rank them from smallest to largest. Give tied values the average rank.
+    2. Find R₁ = sum of ranks of sample 1 and R₂ = sum of ranks of sample 2.
+    3. Compute
+       - **U₁ = n₁n₂ + n₁(n₁ + 1)/2 − R₁**
+       - **U₂ = n₁n₂ + n₂(n₂ + 1)/2 − R₂**
+       - Check: U₁ + U₂ = n₁n₂.
+    4. Test statistic: **U = min(U₁, U₂)**.
+
+    **Meaning of U:** U₁ is the number of pairs (x, y), one value from each sample, in which the sample 1 value is smaller than the sample 2 value. Under H₀ it should be near n₁n₂/2.
+
+    **Decision**
+    - **Small samples:** reject H₀ if U ≤ the critical value from the Mann–Whitney table.
+    - **Large samples (both above about 8 to 10):** under H₀,
+      - E(U) = n₁n₂/2,
+      - Var(U) = n₁n₂(n₁ + n₂ + 1)/12,
+      - **Z = [U − n₁n₂/2] / √[n₁n₂(n₁ + n₂ + 1)/12] ~ N(0, 1)** approximately.
+      Reject if |Z| > z_{α/2}. A correction to the variance is used when there are many ties.
+
+    **Example**
+    Sample A: 12, 15, 18. Sample B: 14, 20, 22, 25.
+    Ranks: 12(1), 14(2), 15(3), 18(4), 20(5), 22(6), 25(7).
+    R₁ = 1 + 3 + 4 = 8, R₂ = 2 + 5 + 6 + 7 = 20.
+    U₁ = 12 + 6 − 8 = 10, U₂ = 12 + 10 − 20 = 2. U = 2. (Check: 10 + 2 = 12.)
+
+    **Merits**
+    - No normality assumption; works with ranks and ordinal data; not affected by outliers.
+    - Asymptotic relative efficiency against the t test is 3/π ≈ 0.955 for normal data, and it can be more powerful for heavy-tailed data.
+
+    **Limitations**
+    - It is for independent samples only (for paired data use the Wilcoxon signed-rank test).
+    - It is sensitive to differences in shape and spread as well as location, so "difference in medians" holds only if the shapes are the same.
+    - For more than two samples the extension is the Kruskal–Wallis test.
+  "steps":
+  - "**Step 1.** Pool both samples and rank all values from 1 upward (average ranks for ties)."
+  - "**Step 2.** Add the ranks for each sample: R₁ and R₂."
+  - "**Step 3.** U₁ = n₁n₂ + n₁(n₁+1)/2 − R₁ and U₂ = n₁n₂ + n₂(n₂+1)/2 − R₂."
+  - "**Step 4.** Check U₁ + U₂ = n₁n₂. Take U = the smaller."
+  - "**Step 5.** Small samples: compare U with the table value; reject H₀ if U is at or below it."
+  - "**Step 6.** Large samples: Z = (U − n₁n₂/2)/√[n₁n₂(n₁+n₂+1)/12]; reject if |Z| exceeds the normal critical value."
+  "more":
+  - |
+    **In simple words:** To compare two groups without assuming a bell curve, mix all the values together and rank them. If one group's ranks are mostly small and the other's mostly large, the groups differ. The U statistic turns the rank totals into a number that is looked up in a table, or converted to a Z score for bigger samples.
+  - |
+    **Hook:** **Pool, rank, sum, U.** U = n₁n₂ + n₁(n₁+1)/2 − R₁. Mean n₁n₂/2, variance n₁n₂(n₁+n₂+1)/12. It is the t test's rank-based cousin.
+"2024-073-q6":
+  "a": |
+    **Latin Square Design (LSD)** controls **two sources of variation** (rows and columns) while comparing m treatments. The m² experimental units are arranged in m rows and m columns, and each treatment occurs **once in each row and once in each column**.
+
+    **Example (4 × 4):**
+
+    | | C1 | C2 | C3 | C4 |
+    |---|---|---|---|---|
+    | R1 | A | B | C | D |
+    | R2 | B | C | D | A |
+    | R3 | C | D | A | B |
+    | R4 | D | A | B | C |
+
+    **Linear model**
+
+    **y_ijk = μ + αᵢ + βⱼ + τₖ + e_ijk**, i, j, k = 1, ..., m,
+
+    - y_ijk: yield of the unit in row i and column j, which received treatment k (k is fixed once i and j are given, so there are only m² observations);
+    - μ: general mean;
+    - αᵢ: effect of row i; βⱼ: effect of column j; τₖ: effect of treatment k;
+    - Σαᵢ = Σβⱼ = Στₖ = 0;
+    - e_ijk: independent N(0, σ²) errors.
+
+    **Assumptions:** effects are additive; there is **no interaction** between rows, columns and treatments; errors are independent normal with common variance.
+
+    **Hypothesis:** H₀: τ₁ = τ₂ = ... = τₘ = 0 (similarly for rows and columns).
+
+    **Least squares estimates:** μ̂ = ȳ..., α̂ᵢ = ȳᵢ.. − ȳ..., β̂ⱼ = ȳ.ⱼ. − ȳ..., τ̂ₖ = ȳ..ₖ − ȳ....
+
+    **ANOVA**
+
+    | Source | d.f. | Sum of squares | Mean square | F |
+    |---|---|---|---|---|
+    | Rows | m − 1 | SSR = ΣRᵢ²/m − CF | MSR | MSR/MSE |
+    | Columns | m − 1 | SSC = ΣCⱼ²/m − CF | MSC | MSC/MSE |
+    | Treatments | m − 1 | SST = ΣTₖ²/m − CF | MST | MST/MSE |
+    | Error | (m − 1)(m − 2) | by subtraction | MSE | |
+    | Total | m² − 1 | ΣΣy² − CF | | |
+
+    CF = G²/m², where G is the grand total. Reject H₀ if F = MST/MSE exceeds F_α with (m − 1) and (m − 1)(m − 2) degrees of freedom.
+
+    **Merits**
+    - Removes two-way heterogeneity, so the error is smaller than in CRD or RBD.
+    - Analysis is simple, even with one missing value.
+
+    **Demerits**
+    - The number of treatments must equal the number of rows and columns.
+    - No interaction is assumed.
+    - Not suitable for few treatments (a 2 × 2 has 0 error d.f.; 3 × 3 has only 2) or many (above about 10 to 12, the square is unwieldy). Usually 5 to 8 treatments.
+
+    **Uses:** field trials with fertility gradients in two directions; industrial and animal experiments where two blocking factors exist (for example, days and machines).
+  "more":
+  - |
+    **In simple words:** When the experimental field varies in two directions, say fertility changes from north to south and also from east to west, you lay the treatments out in a square so each treatment appears once in every row and once in every column. Then both kinds of variation can be taken out, and what is left shows the true treatment differences more clearly.
+  - |
+    **Hook:** **RBD blocks one way, LSD blocks two ways.** Model: μ + row + column + treatment + error. Error d.f. = **(m − 1)(m − 2)**. Each of the three effects has m − 1.
+"2024-073-q7":
+  "a": |
+    **As read from the paper:** f(x, θ) = (1/√(2π)) exp[−(x − θ)²/2], −∞ < x < ∞, that is N(θ, 1). Test H₀: θ = 0 against H₁: θ = 1, based on a random sample x₁, ..., xₙ.
+
+    **Tool:** the **Neyman–Pearson lemma**. For simple H₀ against simple H₁, the best (most powerful) critical region of size α is
+
+    W = { x : L₁/L₀ ≥ k }, with k chosen so that P(W | H₀) = α.
+
+    **Likelihoods**
+
+    L₀ = (2π)^(−n/2) exp[−½ Σxᵢ²]
+
+    L₁ = (2π)^(−n/2) exp[−½ Σ(xᵢ − 1)²]
+
+    **Ratio**
+
+    L₁/L₀ = exp{ −½ Σ[(xᵢ − 1)² − xᵢ²] } = exp{ −½ Σ(1 − 2xᵢ) } = **exp{ Σxᵢ − n/2 }**.
+
+    **Region**
+
+    L₁/L₀ ≥ k ⟺ Σxᵢ − n/2 ≥ ln k ⟺ Σxᵢ ≥ ln k + n/2 ⟺ **x̄ ≥ c**.
+
+    So the best critical region is of the form **W = { x : x̄ ≥ c }**.
+
+    **Finding c**
+
+    Under H₀, x̄ ~ N(0, 1/n), so √n x̄ ~ N(0, 1).
+
+    α = P(x̄ ≥ c | θ = 0) = P(Z ≥ c√n), so c√n = z_α and
+
+    **c = z_α/√n.**
+
+    **Best critical region: x̄ ≥ z_α/√n.** For α = 0.05, **x̄ ≥ 1.645/√n**. For a single observation (n = 1), x ≥ 1.645.
+
+    **Power**
+
+    Under H₁, x̄ ~ N(1, 1/n).
+
+    Power = P(x̄ ≥ z_α/√n | θ = 1) = P(Z ≥ z_α − √n) = **1 − Φ(z_α − √n)**.
+
+    - n = 1: 1 − Φ(0.645) ≈ 0.26.
+    - n = 4: 1 − Φ(−0.355) ≈ 0.64.
+    - n = 9: 1 − Φ(−1.355) ≈ 0.91.
+
+    **Remark:** the region x̄ ≥ z_α/√n does not depend on the particular value θ₁ = 1, only on θ₁ > 0. So it is also the **uniformly most powerful** region for H₀: θ = 0 against H₁: θ > 0.
+  "steps":
+  - "**Step 1.** Write L₀ and L₁ for N(0,1) and N(1,1)."
+  - "**Step 2.** Form L₁/L₀ = exp{Σxᵢ − n/2}."
+  - "**Step 3.** L₁/L₀ ≥ k is the same as x̄ ≥ c, since the ratio increases with Σxᵢ."
+  - "**Step 4.** Under H₀, √n·x̄ ~ N(0,1). Size α gives c = z_α/√n."
+  - "**Step 5.** Best critical region: x̄ ≥ z_α/√n (1.645/√n at 5%)."
+  - "**Step 6.** Power = 1 − Φ(z_α − √n)."
+  "more":
+  - |
+    **In simple words:** We must choose between "the mean is 0" and "the mean is 1". The Neyman–Pearson lemma says the best test rejects when the data are much more likely under 1 than under 0. Working it out, that simply means: reject when the sample mean is large enough. The cut-off is 1.645 divided by the square root of n for a 5 per cent test.
+  - |
+    **Hook:** **Ratio of likelihoods boils down to x̄.** Reject for large x̄: **x̄ ≥ z_α/√n**. With α = 5%: 1.645/√n.
+"2024-073-q8":
+  "a": |
+    **Set-up**
+    - Population 1 has proportion P₁ of the attribute; population 2 has P₂.
+    - Independent large samples of sizes n₁ and n₂ contain x₁ and x₂ units with the attribute.
+    - Sample proportions: p₁ = x₁/n₁, p₂ = x₂/n₂.
+
+    **Hypotheses:** H₀: P₁ = P₂ against H₁: P₁ ≠ P₂ (or one-sided).
+
+    **Step 1: sampling distribution of each proportion**
+
+    x₁ ~ Binomial(n₁, P₁). So E(p₁) = P₁ and Var(p₁) = P₁Q₁/n₁, with Q₁ = 1 − P₁. For large n₁, by the central limit theorem (De Moivre–Laplace), p₁ is approximately N(P₁, P₁Q₁/n₁). Similarly p₂ ~ N(P₂, P₂Q₂/n₂).
+
+    **Step 2: distribution of the difference**
+
+    The samples are independent, so
+
+    E(p₁ − p₂) = P₁ − P₂, Var(p₁ − p₂) = P₁Q₁/n₁ + P₂Q₂/n₂,
+
+    and p₁ − p₂ is approximately normal. Hence
+
+    Z = [(p₁ − p₂) − (P₁ − P₂)] / √(P₁Q₁/n₁ + P₂Q₂/n₂) ~ N(0, 1).
+
+    **Step 3: under H₀**
+
+    Let P₁ = P₂ = P (common value), Q = 1 − P. Then
+
+    Z = (p₁ − p₂) / √[PQ(1/n₁ + 1/n₂)].
+
+    **Step 4: estimate the unknown P**
+
+    Under H₀ both samples come from populations with the same proportion, so the best estimate is the **pooled proportion**
+
+    **P̂ = (x₁ + x₂)/(n₁ + n₂) = (n₁p₁ + n₂p₂)/(n₁ + n₂)**, Q̂ = 1 − P̂.
+
+    It is unbiased for P and is the maximum likelihood estimate under H₀.
+
+    **Test statistic**
+
+    **Z = (p₁ − p₂) / √[ P̂Q̂ (1/n₁ + 1/n₂) ] ~ N(0, 1) approximately.**
+
+    **Decision**
+    - Two-sided: reject H₀ at 5% if |Z| > 1.96 (at 1% if |Z| > 2.58).
+    - One-sided: reject at 5% if Z > 1.645 (or Z < −1.645).
+
+    **Confidence interval for P₁ − P₂** (no pooling, since H₀ is not assumed):
+
+    (p₁ − p₂) ± z_{α/2} √(p₁q₁/n₁ + p₂q₂/n₂).
+
+    **Conditions:** samples independent and random; n₁P̂, n₁Q̂, n₂P̂, n₂Q̂ all at least about 5.
+
+    **Remark:** Z² equals the chi-square statistic of the 2 × 2 contingency table.
+
+    **Example:** n₁ = 400, x₁ = 200; n₂ = 600, x₂ = 330. p₁ = 0.50, p₂ = 0.55. P̂ = 530/1000 = 0.53, Q̂ = 0.47.
+    SE = √[0.53 × 0.47 × (1/400 + 1/600)] = √(0.2491 × 0.004167) = √0.001038 = 0.0322.
+    Z = −0.05/0.0322 = −1.55. Since |Z| < 1.96, the difference is not significant at 5%.
+  "steps":
+  - "**Step 1.** Each sample proportion is approximately normal: pᵢ ~ N(Pᵢ, PᵢQᵢ/nᵢ)."
+  - "**Step 2.** The difference p₁ − p₂ is normal with mean P₁ − P₂ and variance P₁Q₁/n₁ + P₂Q₂/n₂."
+  - "**Step 3.** Under H₀: P₁ = P₂ = P, the variance is PQ(1/n₁ + 1/n₂)."
+  - "**Step 4.** Estimate P by the pooled proportion P̂ = (x₁ + x₂)/(n₁ + n₂)."
+  - "**Step 5.** Z = (p₁ − p₂)/√[P̂Q̂(1/n₁ + 1/n₂)]."
+  - "**Step 6.** Compare |Z| with 1.96 (5%) or 2.58 (1%)."
+  "more":
+  - |
+    **In simple words:** We want to know whether the share of people with some feature is the same in two populations. Take a big sample from each and compare the sample shares. If the populations are the same, the gap between the shares should be small compared with its standard error. Under "no difference" we combine both samples to get one common share, use it to compute the standard error, and divide.
+  - |
+    **Hook:** **Z = (p₁ − p₂) / √[P̂Q̂(1/n₁ + 1/n₂)], with P̂ pooled.** Pool for the test, do not pool for the confidence interval. Beyond ±1.96: significant.
+"2024-073-q9":
+  "a": |
+    **Answer: estimated total = 1440 colleges; estimated variance ≈ 6368 (standard error ≈ 80).**
+
+    **Given:** N = 2400, n = 200, a = 120 in favour.
+
+    **Sample proportion:** p = a/n = 120/200 = 0.6, q = 0.4.
+
+    **Estimate of the total**
+
+    Â = Np = 2400 × 0.6 = **1440**.
+
+    **Variance of the estimate**
+
+    For simple random sampling without replacement, the unbiased estimate of Var(p) is
+
+    v(p) = [(N − n)/N] · pq/(n − 1).
+
+    So
+
+    v(Â) = N² · [(N − n)/N] · pq/(n − 1) = N(N − n) pq/(n − 1).
+
+    = 2400 × 2200 × 0.24 / 199
+    = 1,267,200 / 199
+    ≈ **6367.8**.
+
+    **Standard error** = √6367.8 ≈ **79.8**.
+
+    **95% confidence limits:** 1440 ± 1.96 × 79.8, about **1284 to 1596**.
+
+    **Notes**
+    - The true variance is V(Â) = N² · [(N − n)/(N − 1)] · PQ/n, which needs the unknown P. The formula above is its unbiased estimate.
+    - If the finite population correction is ignored and n is used for n − 1: N²pq/n = 5,760,000 × 0.24/200 = 6912 (SE ≈ 83). The fpc matters here because the sampling fraction is 200/2400 = 8.3%.
+  "steps":
+  - "**Step 1.** p = 120/200 = 0.6; q = 0.4."
+  - "**Step 2.** Estimated total = Np = 2400 × 0.6 = 1440."
+  - "**Step 3.** Formula: v(Â) = N(N − n)pq/(n − 1)."
+  - "**Step 4.** N(N − n) = 2400 × 2200 = 5,280,000."
+  - "**Step 5.** Multiply by pq = 0.24: 1,267,200."
+  - "**Step 6.** Divide by n − 1 = 199: 6367.8. Standard error = √6367.8 ≈ 79.8."
+  "more":
+  - |
+    **In simple words:** 120 out of 200 sampled colleges, which is 60 per cent, said yes. Apply 60 per cent to all 2400 colleges: 1440. The variance formula tells how much this figure could wobble from sample to sample; its square root, about 80 colleges, is the standard error.
+  - |
+    **Hook:** **Total = N × p. Variance = N(N − n)pq/(n − 1).** 2400 × 0.6 = 1440; 2400 × 2200 × 0.24 ÷ 199 ≈ 6368.
+"2024-073-q10":
+  "a": |
+    **As read from the paper:** X₁ and X₂ are independent, Xᵢ ~ Binomial(nᵢ, 1/2), i = 1, 2. Find the distribution of X₂ − X₁ + n₁.
+
+    **Answer: X₂ − X₁ + n₁ ~ Binomial(n₁ + n₂, 1/2).**
+
+    **Method 1 (symmetry)**
+
+    Let Y = n₁ − X₁, the number of failures in the first set of trials. Since p = q = 1/2,
+
+    P(Y = y) = P(X₁ = n₁ − y) = C(n₁, n₁ − y)(1/2)^{n₁} = C(n₁, y)(1/2)^{n₁}.
+
+    So Y ~ Binomial(n₁, 1/2), and Y is independent of X₂.
+
+    Then X₂ − X₁ + n₁ = X₂ + Y is the sum of independent Binomial(n₂, 1/2) and Binomial(n₁, 1/2) variables. By the additive property of the binomial with the same p,
+
+    **X₂ − X₁ + n₁ ~ Binomial(n₁ + n₂, 1/2).**
+
+    **Method 2 (moment generating function)**
+
+    M_{Xᵢ}(t) = (1/2 + eᵗ/2)^{nᵢ}.
+
+    M_W(t) = E[e^{t(X₂ − X₁ + n₁)}] = e^{n₁t} · M_{X₂}(t) · M_{X₁}(−t)
+    = e^{n₁t} · [(1 + eᵗ)/2]^{n₂} · [(1 + e⁻ᵗ)/2]^{n₁}.
+
+    Now e^{n₁t}[(1 + e⁻ᵗ)/2]^{n₁} = [(eᵗ + 1)/2]^{n₁}. So
+
+    M_W(t) = [(1 + eᵗ)/2]^{n₁ + n₂},
+
+    which is the m.g.f. of Binomial(n₁ + n₂, 1/2). By uniqueness, the result follows.
+
+    **So:** P(W = w) = C(n₁ + n₂, w)(1/2)^{n₁ + n₂}, w = 0, 1, ..., n₁ + n₂. Mean (n₁ + n₂)/2, variance (n₁ + n₂)/4.
+
+    **Remark:** this works only because p = 1/2, which makes successes and failures interchangeable.
+  "steps":
+  - "**Step 1.** Rewrite: X₂ − X₁ + n₁ = X₂ + (n₁ − X₁)."
+  - "**Step 2.** n₁ − X₁ counts failures; with p = 1/2 it is Binomial(n₁, 1/2)."
+  - "**Step 3.** It is independent of X₂ ~ Binomial(n₂, 1/2)."
+  - "**Step 4.** Sum of independent binomials with the same p is binomial with the n's added."
+  - "**Step 5.** Result: Binomial(n₁ + n₂, 1/2)."
+  "more":
+  - |
+    **In simple words:** With a fair coin, counting tails is the same as counting heads. n₁ − X₁ is the number of tails in the first n₁ tosses, and it behaves exactly like a count of heads. So X₂ + (n₁ − X₁) is like the number of heads in n₁ + n₂ fair tosses.
+  - |
+    **Hook:** **n₁ − X₁ = failures, and for p = ½ failures look like successes.** So the answer is just B(n₁ + n₂, ½).
+"2024-073-q11":
+  "a": |
+    **Set-up**
+    - N = nk units. A random start r is chosen from 1 to k, and every k-th unit is taken. There are **k possible systematic samples**, each of size n, each with probability 1/k.
+    - y_ij = j-th unit of the i-th systematic sample (i = 1, ..., k; j = 1, ..., n).
+    - ȳᵢ. = mean of the i-th sample; Ȳ = population mean.
+    - **S² = [1/(N − 1)] Σᵢ Σⱼ (y_ij − Ȳ)²**, the population mean square.
+    - **S²_wsy = [1/(k(n − 1))] Σᵢ Σⱼ (y_ij − ȳᵢ.)²**, the mean square among units **within the same systematic sample**.
+
+    **Variance of the systematic sample mean**
+
+    ȳ_sy takes the value ȳᵢ. with probability 1/k, and E(ȳ_sy) = Ȳ (unbiased). So
+
+    V(ȳ_sy) = (1/k) Σᵢ (ȳᵢ. − Ȳ)².
+
+    **Analysis of variance identity**
+
+    Σᵢ Σⱼ (y_ij − Ȳ)² = Σᵢ Σⱼ (y_ij − ȳᵢ.)² + n Σᵢ (ȳᵢ. − Ȳ)²
+
+    (N − 1)S² = k(n − 1)S²_wsy + nk · V(ȳ_sy).
+
+    Since nk = N,
+
+    **V(ȳ_sy) = [(N − 1)/N] S² − [k(n − 1)/N] S²_wsy.**
+
+    **Variance of the simple random sample mean (without replacement)**
+
+    **V(ȳ_ran) = [(N − n)/(Nn)] S².**
+
+    **Comparison**
+
+    V(ȳ_ran) − V(ȳ_sy) = S² [ (N − n)/(Nn) − (N − 1)/N ] + [k(n − 1)/N] S²_wsy.
+
+    Now (N − n)/(Nn) − (N − 1)/N = [N − n − nN + n]/(Nn) = −(n − 1)/n, and k/N = 1/n. So
+
+    **V(ȳ_ran) − V(ȳ_sy) = [(n − 1)/n] (S²_wsy − S²).**
+
+    **Condition**
+
+    The systematic sample mean is more efficient than the simple random sample mean, V(ȳ_sy) < V(ȳ_ran), **if and only if**
+
+    **S²_wsy > S².**
+
+    **Interpretation**
+    - Systematic sampling is better when the units **within a systematic sample are more heterogeneous** than the population as a whole. Then each sample is a good cross-section, and the sample means differ little.
+    - If S²_wsy = S², the two are equally precise; this is the expected position for a population in random order.
+    - If S²_wsy < S² (units within a sample are alike, as when the interval k matches a period in the data), systematic sampling is worse.
+
+    **In terms of intraclass correlation ρ** between units of the same systematic sample:
+
+    V(ȳ_sy) = [(N − 1)/N] (S²/n) [1 + (n − 1)ρ].
+
+    Systematic sampling is more efficient than SRS when ρ < −1/(N − 1).
+
+    **Other known results:** for a population with a linear trend, V(stratified) ≤ V(systematic) ≤ V(random). For periodic populations, systematic sampling can be very poor.
+  "steps":
+  - "**Step 1.** There are k possible samples; V(ȳ_sy) = (1/k)Σ(ȳᵢ. − Ȳ)²."
+  - "**Step 2.** Split the total sum of squares: (N − 1)S² = k(n − 1)S²_wsy + n·Σ(ȳᵢ. − Ȳ)²."
+  - "**Step 3.** Solve: V(ȳ_sy) = [(N − 1)/N]S² − [k(n − 1)/N]S²_wsy."
+  - "**Step 4.** For SRSWOR: V(ȳ_ran) = [(N − n)/(Nn)]S²."
+  - "**Step 5.** Subtract and simplify using N = nk: V_ran − V_sy = [(n − 1)/n](S²_wsy − S²)."
+  - "**Step 6.** Hence systematic is more efficient exactly when S²_wsy > S²."
+  "more":
+  - |
+    **In simple words:** A systematic sample takes every k-th unit. It beats a simple random sample when the units that land in the same systematic sample are very unlike each other, more unlike than the population in general. Then every possible sample looks like a mini copy of the population, and the sample mean hardly changes from one start to another.
+  - |
+    **Hook:** **Systematic wins when S²_wsy > S².** "Mixed inside, steady outside": the more varied each sample is within, the less the sample means vary. Key line: V_ran − V_sy = [(n − 1)/n](S²_wsy − S²).
+"2024-073-q12":
+  "a": |
+    **As read from the paper:** X and Y are independent N(0, 1) variables; find the distribution of **W = X/|Y|**.
+
+    **Answer: W has the standard Cauchy distribution, f(w) = 1/[π(1 + w²)], −∞ < w < ∞.**
+
+    **Derivation**
+
+    **Step 1: distribution of V = |Y|.**
+    V is half-normal: f_V(v) = (2/√(2π)) e^(−v²/2), v > 0.
+
+    X and V are independent, so the joint density is
+
+    f(x, v) = (1/√(2π)) e^(−x²/2) · (2/√(2π)) e^(−v²/2) = (1/π) e^(−(x² + v²)/2), −∞ < x < ∞, v > 0.
+
+    **Step 2: transformation.**
+    Let W = X/V and V = V. Then x = wv, and the Jacobian is
+
+    |∂(x, v)/∂(w, v)| = v.
+
+    Joint density of (W, V):
+
+    g(w, v) = (1/π) v e^(−v²(1 + w²)/2), −∞ < w < ∞, v > 0.
+
+    **Step 3: integrate out v.**
+
+    f_W(w) = (1/π) ∫₀^∞ v e^(−v²(1 + w²)/2) dv.
+
+    Put u = v²(1 + w²)/2, so du = v(1 + w²) dv:
+
+    f_W(w) = (1/π) · [1/(1 + w²)] ∫₀^∞ e^(−u) du = **1/[π(1 + w²)]**, −∞ < w < ∞.
+
+    This is the **standard Cauchy** density, which is Student's t with 1 degree of freedom.
+
+    **Alternative argument**
+    |Y| = √(Y²) and Y² ~ χ²(1), independent of X. So W = X/√(χ²₁/1), which is the definition of t with 1 degree of freedom, that is the Cauchy.
+
+    **Properties of W**
+    - Symmetric about 0; median and mode 0.
+    - **Mean and variance do not exist.** The m.g.f. does not exist; the characteristic function is e^(−|t|).
+    - X/Y (without the modulus) has the same Cauchy distribution, because the sign of Y is independent of |Y| and X is symmetric.
+  "steps":
+  - "**Step 1.** V = |Y| has density (2/√(2π))e^(−v²/2), v > 0."
+  - "**Step 2.** Joint density of X and V: (1/π)e^(−(x² + v²)/2)."
+  - "**Step 3.** Put w = x/v, keep v. Then x = wv and the Jacobian is v."
+  - "**Step 4.** Joint density of (W, V): (1/π)·v·e^(−v²(1 + w²)/2)."
+  - "**Step 5.** Integrate over v from 0 to ∞ with u = v²(1 + w²)/2 to get 1/(1 + w²)."
+  - "**Step 6.** f(w) = 1/[π(1 + w²)]: standard Cauchy."
+  "more":
+  - |
+    **In simple words:** Divide one standard normal by the size of another independent one. The result has a bell-like curve with very heavy tails, called the Cauchy distribution. Its tails are so heavy that it has no mean and no variance.
+  - |
+    **Hook:** **Normal ÷ |Normal| = Cauchy = t with 1 d.f.** Density 1/[π(1 + w²)]. The famous distribution with no mean.
+"2024-073-q13":
+  "a": |
+    **As read from the paper:** X ~ Nₚ(μ, Σ). Write the characteristic function of X, find the distribution of CX where C is non-singular, and explain how μ is estimated.
+
+    ## Characteristic function
+
+    For t = (t₁, ..., tₚ)′,
+
+    **φ_X(t) = E[exp(i t′X)] = exp( i t′μ − ½ t′Σt ).**
+
+    ## Distribution of Y = CX
+
+    φ_Y(t) = E[exp(i t′CX)] = E[exp(i (C′t)′X)] = φ_X(C′t)
+
+    = exp( i (C′t)′μ − ½ (C′t)′Σ(C′t) )
+
+    = **exp( i t′(Cμ) − ½ t′(CΣC′)t ).**
+
+    This is the characteristic function of a p-variate normal with mean Cμ and covariance CΣC′. By the uniqueness theorem,
+
+    **CX ~ Nₚ(Cμ, CΣC′).**
+
+    Since C is non-singular and Σ is positive definite, CΣC′ is positive definite, so the distribution is non-singular. (For any q × p matrix C of rank q, the same argument gives N_q(Cμ, CΣC′).)
+
+    **Special case:** choosing C with CΣC′ = I (for example C = Σ^(−1/2)) gives independent standard normal components.
+
+    ## Estimating μ
+
+    Let x₁, ..., x_N be a random sample from Nₚ(μ, Σ), N > p.
+
+    **Likelihood**
+
+    L(μ, Σ) = (2π)^(−Np/2) |Σ|^(−N/2) exp{ −½ Σₐ (xₐ − μ)′Σ⁻¹(xₐ − μ) }.
+
+    **Key identity**
+
+    Σₐ (xₐ − μ)′Σ⁻¹(xₐ − μ) = Σₐ (xₐ − x̄)′Σ⁻¹(xₐ − x̄) + N(x̄ − μ)′Σ⁻¹(x̄ − μ),
+
+    where x̄ = (1/N) Σ xₐ is the sample mean vector.
+
+    **Maximising**
+
+    Since Σ⁻¹ is positive definite, N(x̄ − μ)′Σ⁻¹(x̄ − μ) ≥ 0, with equality only when μ = x̄. So for any Σ the likelihood is largest at
+
+    **μ̂ = x̄.**
+
+    (The same follows from ∂ ln L/∂μ = Σ⁻¹ Σₐ(xₐ − μ) = 0.) The MLE of Σ is then Σ̂ = A/N, with A = Σₐ (xₐ − x̄)(xₐ − x̄)′.
+
+    **Properties of μ̂ = x̄**
+    - Unbiased: E(x̄) = μ.
+    - x̄ ~ Nₚ(μ, Σ/N), by the linear transformation result above.
+    - Consistent, sufficient (jointly with A) and efficient; x̄ and A are independent.
+    - Confidence region for μ: N(x̄ − μ)′S⁻¹(x̄ − μ) ≤ [p(N − 1)/(N − p)] F_α(p, N − p), an ellipsoid based on Hotelling's T².
+    - For p ≥ 3, the James–Stein estimator has smaller total mean squared error, which is a famous qualification.
+  "steps":
+  - "**Step 1.** Write φ_X(t) = exp(it′μ − ½t′Σt)."
+  - "**Step 2.** For Y = CX, φ_Y(t) = φ_X(C′t)."
+  - "**Step 3.** Substitute: exp(it′Cμ − ½t′CΣC′t)."
+  - "**Step 4.** Recognise the normal c.f.: Y ~ Nₚ(Cμ, CΣC′)."
+  - "**Step 5.** For estimation, write the likelihood of a sample of size N and split the exponent around x̄."
+  - "**Step 6.** The term N(x̄ − μ)′Σ⁻¹(x̄ − μ) is least at μ = x̄, so μ̂ = x̄."
+  "more":
+  - |
+    **In simple words:** The characteristic function of a multivariate normal has a simple form with the mean vector and covariance matrix in the exponent. Plugging CX into it shows CX is again normal, with mean Cμ and covariance CΣC′. To estimate the mean vector from data, take the sample mean vector; it is the maximum likelihood estimate.
+  - |
+    **Hook:** **Linear in, normal out: CX ~ N(Cμ, CΣC′).** "Sandwich" the covariance between C and C′. And the MLE of μ is simply **x̄**, distributed N(μ, Σ/N).
+"2024-073-q14":
+  "a": |
+    **Set-up:** two independent samples of sizes n₁ and n₂ from Nₚ(μ₁, Σ) and Nₚ(μ₂, Σ), with mean vectors x̄₁, x̄₂ and pooled covariance matrix
+
+    S = [(n₁ − 1)S₁ + (n₂ − 1)S₂]/(n₁ + n₂ − 2).
+
+    ## Hotelling's T² (two-sample)
+
+    **T² = [n₁n₂/(n₁ + n₂)] (x̄₁ − x̄₂)′ S⁻¹ (x̄₁ − x̄₂).**
+
+    - It is a **test statistic** for H₀: μ₁ = μ₂.
+    - Under H₀: **F = [(n₁ + n₂ − p − 1)/(p(n₁ + n₂ − 2))] T² ~ F(p, n₁ + n₂ − p − 1).**
+    - It grows with the sample sizes.
+
+    ## Mahalanobis D²
+
+    **D² = (x̄₁ − x̄₂)′ S⁻¹ (x̄₁ − x̄₂)**, the sample estimate of the population distance Δ² = (μ₁ − μ₂)′Σ⁻¹(μ₁ − μ₂).
+
+    - It is a **measure of distance** (divergence) between two groups, introduced by P. C. Mahalanobis (1936).
+    - It allows for the variances and correlations of the variables and is free of units of measurement.
+    - It does not depend on sample sizes in its definition.
+
+    ## Distinction
+
+    | Point | Hotelling's T² | Mahalanobis D² |
+    |---|---|---|
+    | Nature | Test statistic | Distance measure |
+    | Purpose | Test equality of two mean vectors | Measure how far apart two populations are |
+    | Sample sizes | Appear in the formula | Do not appear |
+    | Generalises | Student's t² | Standardised difference (d/s)² |
+    | Author | Hotelling (1931) | Mahalanobis (1936) |
+
+    ## Interrelationship
+
+    Comparing the two formulas:
+
+    **T² = [n₁n₂/(n₁ + n₂)] D².**
+
+    So the test of H₀: μ₁ = μ₂ (equivalently Δ² = 0) can be made with D²:
+
+    **F = [n₁n₂(n₁ + n₂ − p − 1) / (p(n₁ + n₂)(n₁ + n₂ − 2))] D² ~ F(p, n₁ + n₂ − p − 1).**
+
+    Both are also linked to **Fisher's linear discriminant function**: D² is the difference between the mean discriminant scores of the two groups, that is the maximum of [a′(x̄₁ − x̄₂)]²/(a′Sa) over all a, attained at a = S⁻¹(x̄₁ − x̄₂).
+
+    ## Primary uses
+
+    **Hotelling's T²**
+    - Testing a mean vector (one sample) and equality of two mean vectors.
+    - Paired multivariate comparisons, profile analysis, repeated measures.
+    - Simultaneous confidence regions; multivariate quality control charts.
+
+    **Mahalanobis D²**
+    - Measuring divergence between groups (first used in anthropometry).
+    - **Discriminant analysis and classification:** assign an observation to the group whose mean is nearest in Mahalanobis distance.
+    - Cluster analysis.
+    - Detecting multivariate outliers: (x − x̄)′S⁻¹(x − x̄) is compared with χ²(p).
+  "more":
+  - |
+    **In simple words:** Both use the same core quantity: the gap between two mean vectors, measured after allowing for the spread and correlation of the variables. D² is that gap itself, a distance. T² is the same distance multiplied by a sample-size factor, so that it can be used as a test with the F table.
+  - |
+    **Hook:** **T² = [n₁n₂/(n₁ + n₂)] × D².** D² measures "how far", T² tests "is it real". Mahalanobis for distance and classification; Hotelling for testing.
+"2024-073-q15":
+  "a": |
+    **As read from the paper:** Define a recurrent state. Prove or disprove: a state i is recurrent if and only if Σₙ pᵢᵢ⁽ⁿ⁾ (n = 1 to ∞) is divergent.
+
+    **The statement is true.** Proof below.
+
+    ## Definitions
+
+    - pᵢᵢ⁽ⁿ⁾ = P(Xₙ = i | X₀ = i), the n-step return probability.
+    - fᵢᵢ⁽ⁿ⁾ = P(first return to i occurs at step n | X₀ = i).
+    - **fᵢᵢ = Σₙ fᵢᵢ⁽ⁿ⁾** = probability of ever returning to i.
+
+    State i is **recurrent (persistent)** if **fᵢᵢ = 1**, and **transient** if fᵢᵢ < 1.
+
+    (A recurrent state is positive recurrent if the mean recurrence time μᵢ = Σ n fᵢᵢ⁽ⁿ⁾ is finite, and null recurrent if it is infinite.)
+
+    ## Theorem
+    State i is recurrent ⟺ Σₙ pᵢᵢ⁽ⁿ⁾ = ∞. State i is transient ⟺ Σₙ pᵢᵢ⁽ⁿ⁾ < ∞, and then Σₙ pᵢᵢ⁽ⁿ⁾ = fᵢᵢ/(1 − fᵢᵢ).
+
+    ## Proof 1 (generating functions)
+
+    **First-entrance decomposition:** for n ≥ 1,
+
+    pᵢᵢ⁽ⁿ⁾ = Σ (k = 1 to n) fᵢᵢ⁽ᵏ⁾ pᵢᵢ⁽ⁿ⁻ᵏ⁾, with pᵢᵢ⁽⁰⁾ = 1.
+
+    Define, for |s| < 1,
+
+    P(s) = Σ (n ≥ 0) pᵢᵢ⁽ⁿ⁾ sⁿ and F(s) = Σ (n ≥ 1) fᵢᵢ⁽ⁿ⁾ sⁿ.
+
+    Multiply the decomposition by sⁿ and sum over n ≥ 1. The right side is a convolution:
+
+    P(s) − 1 = F(s) P(s), so **P(s) = 1/[1 − F(s)].**
+
+    Let s ↑ 1. By Abel's theorem (all coefficients are non-negative),
+
+    lim P(s) = Σ pᵢᵢ⁽ⁿ⁾ and lim F(s) = fᵢᵢ.
+
+    - If fᵢᵢ = 1: 1 − F(s) → 0, so P(s) → ∞. Hence Σ pᵢᵢ⁽ⁿ⁾ = ∞.
+    - If fᵢᵢ < 1: P(s) → 1/(1 − fᵢᵢ), finite. Hence Σ (n ≥ 0) pᵢᵢ⁽ⁿ⁾ = 1/(1 − fᵢᵢ), and Σ (n ≥ 1) pᵢᵢ⁽ⁿ⁾ = fᵢᵢ/(1 − fᵢᵢ) < ∞.
+
+    Since the two cases are exhaustive, i is recurrent if and only if the series diverges. ∎
+
+    ## Proof 2 (number of visits)
+
+    Let N = number of returns to i, starting from i. Write N = Σ (n ≥ 1) I(Xₙ = i). Then
+
+    E(N) = Σ (n ≥ 1) pᵢᵢ⁽ⁿ⁾.
+
+    By the strong Markov property, after each return the chain starts afresh, so P(N ≥ m) = fᵢᵢᵐ. Hence
+
+    E(N) = Σ (m ≥ 1) fᵢᵢᵐ = fᵢᵢ/(1 − fᵢᵢ) if fᵢᵢ < 1, and = ∞ if fᵢᵢ = 1.
+
+    So the expected number of returns is infinite exactly when the state is recurrent. ∎
+
+    ## Consequences
+    - A recurrent state is visited infinitely often with probability 1; a transient state only finitely often.
+    - For a transient state j, pᵢⱼ⁽ⁿ⁾ → 0.
+    - Recurrence is a class property: if i ↔ j and i is recurrent, so is j.
+    - In a finite chain not all states can be transient; a finite irreducible chain is recurrent.
+    - **Example:** the simple symmetric random walk in one and two dimensions is recurrent, since p₀₀⁽²ⁿ⁾ behaves like 1/√(πn) and 1/(πn), and the sums diverge. In three dimensions it behaves like n^(−3/2), the sum converges, and the walk is transient (Pólya).
+  "steps":
+  - "**Step 1.** Define fᵢᵢ = probability of ever returning; recurrent means fᵢᵢ = 1."
+  - "**Step 2.** Write the first-entrance relation pᵢᵢ⁽ⁿ⁾ = Σ fᵢᵢ⁽ᵏ⁾pᵢᵢ⁽ⁿ⁻ᵏ⁾."
+  - "**Step 3.** Turn it into generating functions: P(s) = 1/[1 − F(s)]."
+  - "**Step 4.** Let s ↑ 1 (Abel): P(1) = Σpᵢᵢ⁽ⁿ⁾ and F(1) = fᵢᵢ."
+  - "**Step 5.** fᵢᵢ = 1 gives P(1) = ∞; fᵢᵢ < 1 gives P(1) = 1/(1 − fᵢᵢ), finite."
+  - "**Step 6.** Hence recurrent if and only if the series diverges."
+  "more":
+  - |
+    **In simple words:** A state is recurrent if the chain is certain to come back to it. If it is certain to come back once, it will come back again and again, infinitely often, so the expected number of returns is infinite. The expected number of returns is exactly the sum of the n-step return probabilities. So "recurrent" and "the sum diverges" are the same thing.
+  - |
+    **Hook:** **Σ pᵢᵢ⁽ⁿ⁾ = expected number of returns.** Sure to return ⇒ infinite returns ⇒ sum = ∞. Formula behind it: **P(s) = 1/[1 − F(s)]**. Pólya: "a drunk man finds his way home, a drunk bird may not".
+"2024-073-q16":
+  "a": |
+    All three are **continuous-time Markov processes with discrete state space** {0, 1, 2, ...}, used as models for counts and population sizes. They differ in which transitions are allowed and in the rates. Let Pₙ(t) = P(N(t) = n).
+
+    ## 1. Poisson process
+
+    **Postulates:** in a small interval (t, t + h)
+    - P(one event) = λh + o(h),
+    - P(no event) = 1 − λh + o(h),
+    - P(more than one) = o(h),
+    - increments are independent and stationary.
+
+    The rate **λ is constant**: it does not depend on the state n or on t.
+
+    **Equations:** P₀′(t) = −λP₀(t); Pₙ′(t) = −λPₙ(t) + λPₙ₋₁(t).
+
+    **Solution:** **Pₙ(t) = e^(−λt)(λt)ⁿ/n!**. Mean = variance = λt.
+
+    **Properties:** inter-arrival times are i.i.d. exponential(λ); the waiting time to the r-th event is gamma; sums and random splits of Poisson processes are Poisson.
+
+    **Examples:** telephone calls, accidents, radioactive emissions, arrivals at a counter.
+
+    ## 2. Pure birth process
+
+    A generalisation in which the rate depends on the present state: **λₙ**. Only upward jumps n → n + 1 are possible. **No deaths.**
+
+    - P(n → n + 1 in h) = λₙh + o(h).
+
+    **Equations:** P₀′(t) = −λ₀P₀(t); Pₙ′(t) = −λₙPₙ(t) + λₙ₋₁Pₙ₋₁(t).
+
+    **Special cases**
+    - λₙ = λ: the Poisson process.
+    - **Yule–Furry (linear birth) process**, λₙ = nλ: each individual gives birth independently at rate λ. Starting with one individual, Pₙ(t) = e^(−λt)(1 − e^(−λt))^(n−1), a geometric distribution with mean e^(λt). Starting with i individuals it is negative binomial.
+
+    **Properties:** the sojourn time in state n is exponential(λₙ), so the times are independent but **not identically distributed**. Increments are not independent. If Σ 1/λₙ converges, the process can **explode** (reach infinity in finite time).
+
+    **Examples:** growth of a bacterial colony with no deaths, spread of a rumour, cosmic ray showers.
+
+    ## 3. Birth and death process
+
+    Both upward and downward jumps of size one are allowed.
+
+    - n → n + 1 at rate **λₙ** (birth), n → n − 1 at rate **μₙ** (death), with μ₀ = 0.
+    - P(more than one transition in h) = o(h).
+
+    **Equations**
+
+    P₀′(t) = −λ₀P₀(t) + μ₁P₁(t)
+
+    Pₙ′(t) = −(λₙ + μₙ)Pₙ(t) + λₙ₋₁Pₙ₋₁(t) + μₙ₊₁Pₙ₊₁(t), n ≥ 1.
+
+    **Steady state** (if it exists): setting the derivatives to zero,
+
+    **πₙ = π₀ · (λ₀λ₁...λₙ₋₁)/(μ₁μ₂...μₙ)**, with π₀ fixed by Σπₙ = 1.
+
+    A steady state exists when Σ (λ₀...λₙ₋₁)/(μ₁...μₙ) converges.
+
+    **Special cases**
+    - μₙ = 0: pure birth process. λₙ = 0: pure death process.
+    - λₙ = λ, μₙ = μ: the **M/M/1 queue**, with πₙ = (1 − ρ)ρⁿ, ρ = λ/μ < 1.
+    - λₙ = nλ, μₙ = nμ: linear growth (Feller–Arley) process; mean population i·e^((λ−μ)t); extinction is certain if λ ≤ μ.
+    - λₙ = λ, μₙ = nμ: M/M/∞ queue, or immigration–death; steady state Poisson(λ/μ).
+
+    **Examples:** queues, population growth with deaths, epidemics, machine repair.
+
+    ## Comparison
+
+    | Point | Poisson | Pure birth | Birth–death |
+    |---|---|---|---|
+    | Transitions | n → n + 1 | n → n + 1 | n → n + 1 and n → n − 1 |
+    | Rates | λ, constant | λₙ, depends on state | λₙ and μₙ |
+    | Sample path | Non-decreasing | Non-decreasing | Goes up and down |
+    | Increments | Independent, stationary | Not independent | Not independent |
+    | Holding times | i.i.d. exponential(λ) | Exponential(λₙ) | Exponential(λₙ + μₙ) |
+    | Distribution | Poisson(λt) | Geometric/negative binomial for Yule | Depends on rates |
+    | Steady state | None | None | May exist |
+    | Absorption/extinction | No | No | State 0 may be absorbing |
+    | Typical model | Arrivals | Growth without death | Queues, populations |
+
+    ## Hierarchy
+
+    **Poisson ⊂ pure birth ⊂ birth–death.** The Poisson process is a pure birth process with constant rate, and a pure birth process is a birth–death process with all death rates zero.
+  "more":
+  - |
+    **In simple words:** All three count things over time. In a Poisson process events arrive at a steady rate, no matter how many have come already. In a pure birth process the rate depends on how many there are now (more bacteria, more births), but nothing ever leaves. In a birth and death process things can both arrive and leave, like customers in a queue.
+  - |
+    **Hook:** **λ, λₙ, (λₙ, μₙ).** Constant rate, state-dependent rate, two-way rates. Nested like dolls: Poisson inside pure birth inside birth–death. Examples: phone calls, bacteria (Yule), a queue (M/M/1).
+"2024-073-q17":
+  "a": |
+    **Model:** yᵢ = β₀ + β₁xᵢ + εᵢ, i = 1, ..., n, with E(εᵢ) = 0, the xᵢ fixed (non-random), not all equal.
+
+    **Least squares estimators**
+
+    β̂₁ = S_xy/S_xx = Σ(xᵢ − x̄)(yᵢ − ȳ) / Σ(xᵢ − x̄)², **β̂₀ = ȳ − β̂₁x̄**.
+
+    **Step 1: β̂₁ is unbiased.**
+
+    Since Σ(xᵢ − x̄) = 0, we can write β̂₁ = Σ cᵢyᵢ with cᵢ = (xᵢ − x̄)/S_xx. Note
+
+    Σcᵢ = 0 and Σcᵢxᵢ = Σ(xᵢ − x̄)xᵢ/S_xx = 1.
+
+    E(β̂₁) = Σcᵢ E(yᵢ) = Σcᵢ(β₀ + β₁xᵢ) = β₀Σcᵢ + β₁Σcᵢxᵢ = β₁.
+
+    **Step 2: expectation of ȳ.**
+
+    E(ȳ) = (1/n) Σ E(yᵢ) = (1/n) Σ(β₀ + β₁xᵢ) = β₀ + β₁x̄.
+
+    **Step 3: β̂₀ is unbiased.**
+
+    E(β̂₀) = E(ȳ) − x̄ E(β̂₁) = β₀ + β₁x̄ − β₁x̄ = **β₀**.
+
+    Hence β̂₀ is an unbiased estimator of β₀. ∎
+
+    **Direct form:** β̂₀ = Σ dᵢyᵢ with dᵢ = 1/n − x̄cᵢ. Then Σdᵢ = 1 and Σdᵢxᵢ = x̄ − x̄ = 0, so E(β̂₀) = β₀Σdᵢ + β₁Σdᵢxᵢ = β₀.
+
+    **Matrix form:** β̂ = (X′X)⁻¹X′Y, so E(β̂) = (X′X)⁻¹X′Xβ = β.
+
+    **What the proof needs:** only E(εᵢ) = 0 and a correctly specified model with fixed x. It does not need equal variances, uncorrelated errors or normality.
+
+    **Additional result:** if also Var(εᵢ) = σ² and the errors are uncorrelated, Var(β̂₀) = σ²[1/n + x̄²/S_xx], and by the Gauss–Markov theorem β̂₀ is the best linear unbiased estimator (BLUE).
+  "steps":
+  - "**Step 1.** Write β̂₁ = Σcᵢyᵢ with cᵢ = (xᵢ − x̄)/S_xx; note Σcᵢ = 0 and Σcᵢxᵢ = 1."
+  - "**Step 2.** E(β̂₁) = β₀·0 + β₁·1 = β₁."
+  - "**Step 3.** E(ȳ) = β₀ + β₁x̄."
+  - "**Step 4.** β̂₀ = ȳ − β̂₁x̄, so E(β̂₀) = β₀ + β₁x̄ − β₁x̄."
+  - "**Step 5.** E(β̂₀) = β₀. Unbiased."
+  "more":
+  - |
+    **In simple words:** The fitted intercept is "average y minus slope × average x". On average, the fitted slope equals the true slope, and average y equals true intercept + true slope × average x. Put the two together and the slope parts cancel, leaving the true intercept. So the estimate is right on average.
+  - |
+    **Hook:** **β̂₀ = ȳ − β̂₁x̄.** Take expectations: (β₀ + β₁x̄) − β₁x̄ = β₀. The slope cancels itself. Needs only E(error) = 0.
+"2024-073-q18":
+  "a": |
+    **As read from the paper:** A has rows (1, 0, 2), (0, −1, 1), (0, 1, 0). Find A³ using the Cayley–Hamilton theorem.
+
+    **Answer: A³ = 2A − I, with rows (1, 0, 4), (0, −3, 2), (0, 2, −1).**
+
+    **Step 1: characteristic polynomial**
+
+    |A − λI| = determinant with rows (1 − λ, 0, 2), (0, −1 − λ, 1), (0, 1, −λ).
+
+    Expand along the first column (only the first entry is non-zero):
+
+    = (1 − λ)[(−1 − λ)(−λ) − 1]
+    = (1 − λ)(λ² + λ − 1)
+    = λ² + λ − 1 − λ³ − λ² + λ
+    = −λ³ + 2λ − 1.
+
+    Characteristic equation: **λ³ − 2λ + 1 = 0**.
+
+    (Check: sum of eigenvalues = trace = 1 − 1 + 0 = 0, which matches the missing λ² term. Product = determinant = 1·(0 − 1) = −1, which matches −(constant term).)
+
+    **Step 2: Cayley–Hamilton theorem**
+
+    Every square matrix satisfies its own characteristic equation:
+
+    A³ − 2A + I = 0.
+
+    **Step 3: A³**
+
+    **A³ = 2A − I.**
+
+    2A has rows (2, 0, 4), (0, −2, 2), (0, 2, 0). Subtract I:
+
+    | | | |
+    |---|---|---|
+    | 1 | 0 | 4 |
+    | 0 | −3 | 2 |
+    | 0 | 2 | −1 |
+
+    **Verification by direct multiplication**
+
+    A² has rows (1, 2, 2), (0, 2, −1), (0, −1, 1).
+
+    A³ = A²·A has rows (1, 0, 4), (0, −3, 2), (0, 2, −1). It agrees.
+
+    **Extra:** the same equation gives the inverse. Multiply by A⁻¹: A² − 2I + A⁻¹ = 0, so A⁻¹ = 2I − A², with rows (1, −2, −2), (0, 0, 1), (0, 1, 1).
+  "steps":
+  - "**Step 1.** Form A − λI and expand the determinant along the first column: (1 − λ)[(−1 − λ)(−λ) − 1]."
+  - "**Step 2.** Simplify the bracket: λ² + λ − 1."
+  - "**Step 3.** Multiply out: (1 − λ)(λ² + λ − 1) = −λ³ + 2λ − 1. Equation: λ³ − 2λ + 1 = 0."
+  - "**Step 4.** Cayley–Hamilton: A³ − 2A + I = 0, so A³ = 2A − I."
+  - "**Step 5.** 2A = rows (2,0,4), (0,−2,2), (0,2,0). Subtract I from the diagonal."
+  - "**Step 6.** A³ = rows (1,0,4), (0,−3,2), (0,2,−1). Check by multiplying A²·A."
+  "more":
+  - |
+    **In simple words:** Every square matrix obeys its own characteristic equation. Here that equation is λ³ − 2λ + 1 = 0, so the matrix obeys A³ − 2A + I = 0. That means A³ is simply 2A − I, with no need to multiply the matrix three times.
+  - |
+    **Hook:** **Find the equation, swap λ for A.** λ³ − 2λ + 1 = 0 becomes A³ = 2A − I. Double the matrix, subtract 1 from the diagonal.
+"2024-073-q19":
+  "a": |
+    **To prove:** if f ∈ R(α) and g ∈ R(α) on [a, b] (Riemann–Stieltjes integrable with respect to a monotonically increasing α), then fg ∈ R(α) on [a, b].
+
+    **Notation:** for a partition P = {x₀, ..., xₙ}, Δαᵢ = α(xᵢ) − α(xᵢ₋₁) ≥ 0, Mᵢ(f) and mᵢ(f) are the supremum and infimum of f on [xᵢ₋₁, xᵢ], U(P, f, α) = Σ Mᵢ(f)Δαᵢ and L(P, f, α) = Σ mᵢ(f)Δαᵢ.
+
+    **Criterion:** f ∈ R(α) if and only if for every ε > 0 there is a partition P with U(P, f, α) − L(P, f, α) < ε.
+
+    **Known:** if f, g ∈ R(α), then f + g and f − g ∈ R(α), and cf ∈ R(α) for any constant c.
+
+    ## Step 1: f ∈ R(α) implies f² ∈ R(α)
+
+    f is bounded; let |f(x)| ≤ M on [a, b] (M > 0).
+
+    Given ε > 0, choose a partition P with
+
+    U(P, f, α) − L(P, f, α) < ε/(2M).
+
+    For any x, y in [xᵢ₋₁, xᵢ],
+
+    |f²(x) − f²(y)| = |f(x) + f(y)| · |f(x) − f(y)| ≤ 2M [Mᵢ(f) − mᵢ(f)].
+
+    Taking the supremum over x and y,
+
+    Mᵢ(f²) − mᵢ(f²) ≤ 2M [Mᵢ(f) − mᵢ(f)].
+
+    Multiply by Δαᵢ ≥ 0 and sum over i:
+
+    U(P, f², α) − L(P, f², α) ≤ 2M [U(P, f, α) − L(P, f, α)] < 2M · ε/(2M) = ε.
+
+    Hence **f² ∈ R(α)**.
+
+    ## Step 2: the product
+
+    Use the identity
+
+    **fg = ¼ [(f + g)² − (f − g)²].**
+
+    - f + g ∈ R(α) and f − g ∈ R(α) (linearity).
+    - By Step 1, (f + g)² ∈ R(α) and (f − g)² ∈ R(α).
+    - Their difference, times ¼, is in R(α).
+
+    Therefore **fg ∈ R(α) on [a, b]**. ∎
+
+    **Remarks**
+    - Step 1 is a special case of the theorem: if f ∈ R(α), m ≤ f ≤ M and φ is continuous on [m, M], then φ∘f ∈ R(α). Here φ(t) = t².
+    - By the same theorem with φ(t) = |t|: |f| ∈ R(α), and |∫ f dα| ≤ ∫ |f| dα.
+    - The converse is false: fg may be integrable when f and g are not. For example f = g = 1 on rationals and −1 on irrationals; then fg = 1.
+  "steps":
+  - "**Step 1.** f is bounded: |f| ≤ M. Pick a partition P with U − L for f less than ε/(2M)."
+  - "**Step 2.** On each subinterval, |f²(x) − f²(y)| = |f(x)+f(y)|·|f(x)−f(y)| ≤ 2M[Mᵢ(f) − mᵢ(f)]."
+  - "**Step 3.** So Mᵢ(f²) − mᵢ(f²) ≤ 2M[Mᵢ(f) − mᵢ(f)]."
+  - "**Step 4.** Multiply by Δαᵢ and add: U(P,f²,α) − L(P,f²,α) < ε. Hence f² ∈ R(α)."
+  - "**Step 5.** f + g and f − g are in R(α), so their squares are too."
+  - "**Step 6.** fg = ¼[(f+g)² − (f−g)²] is therefore in R(α)."
+  "more":
+  - |
+    **In simple words:** We want to show that the product of two integrable functions is integrable. First show the square of an integrable function is integrable: if f does not wobble much on a small piece, f² does not wobble much either. Then use the trick that a product can be written with squares: fg = ¼[(f + g)² − (f − g)²].
+  - |
+    **Hook:** **Squares first, then polarise.** fg = ¼[(f+g)² − (f−g)²]. And the square step uses a² − b² = (a + b)(a − b) ≤ 2M × (wobble of f).
+"2024-073-q20":
+  "a": |
+    **Note on the statement:** the odds ratio measures the change in the **odds** of success, not in the probability itself. A one-unit increase in the predictor multiplies the odds by e^β. The proof below shows this, and then shows exactly how the probability changes. A good answer states the correction.
+
+    ## The model
+
+    Let Y be binary (1 = success) and p(x) = P(Y = 1 | x). The logistic regression model is
+
+    **p(x) = e^(β₀ + β₁x) / [1 + e^(β₀ + β₁x)].**
+
+    ## Odds and logit
+
+    1 − p(x) = 1/[1 + e^(β₀ + β₁x)].
+
+    **Odds of success:** Ω(x) = p(x)/[1 − p(x)] = **e^(β₀ + β₁x)**.
+
+    **Logit:** ln Ω(x) = ln{p(x)/[1 − p(x)]} = **β₀ + β₁x**, which is linear in x.
+
+    ## Effect of a one-unit change
+
+    At x + 1: Ω(x + 1) = e^(β₀ + β₁(x + 1)) = e^(β₀ + β₁x) · e^(β₁).
+
+    **Odds ratio:**
+
+    **OR = Ω(x + 1)/Ω(x) = e^(β₁).**
+
+    Equivalently, ln Ω(x + 1) − ln Ω(x) = β₁.
+
+    **Hence proved:** in a logistic regression model, a one-unit increase in the predictor **multiplies the odds of success by e^(β₁)**, whatever the starting value of x. β₁ is the change in the log-odds, and e^(β̂₁) is the estimated odds ratio.
+
+    - β₁ > 0: OR > 1, the odds (and so the probability) of success increase.
+    - β₁ = 0: OR = 1, no effect.
+    - β₁ < 0: OR < 1, they decrease.
+    - Percentage change in odds = 100(e^(β₁) − 1)%.
+
+    With several predictors, e^(βⱼ) is the odds ratio for a unit change in xⱼ **holding the other predictors fixed**. For a change of c units, the odds ratio is e^(cβⱼ). For a binary predictor (exposed or not), e^β is the usual odds ratio of the 2 × 2 table, ad/bc.
+
+    ## What happens to the probability
+
+    Since p is an increasing function of the odds, p = Ω/(1 + Ω), an odds ratio above 1 always means a higher probability. But the size of the increase depends on where you start:
+
+    dp/dx = β₁ p(x)[1 − p(x)].
+
+    - The slope is largest at p = 0.5, where it is β₁/4, and small near 0 or 1.
+    - p(x + 1) = OR · Ω(x)/[1 + OR · Ω(x)].
+
+    **Example:** β̂₁ = 0.693, so OR = e^0.693 = 2. The odds double for each unit increase.
+    - If p = 0.10 (odds 1/9): new odds 2/9, p = 0.182. Increase 0.082.
+    - If p = 0.50 (odds 1): new odds 2, p = 0.667. Increase 0.167.
+    - If p = 0.90 (odds 9): new odds 18, p = 0.947. Increase 0.047.
+
+    The odds ratio is the same (2) in all three cases, but the change in probability is different. So the odds ratio is **not** itself the increase in probability.
+
+    **When the two nearly agree:** if the event is rare (p small), odds ≈ p, so the odds ratio is close to the relative risk p(x + 1)/p(x).
+
+    ## Estimation and inference
+    - β₁ is estimated by maximum likelihood (iteratively reweighted least squares).
+    - 95% confidence interval for the odds ratio: exp(β̂₁ ± 1.96 · SE(β̂₁)). If it excludes 1, the predictor is significant.
+    - Tests: Wald test z = β̂₁/SE, or the likelihood ratio test.
+
+    **Conclusion:** e^(β₁) is the factor by which the odds of success change for a one-unit change in the predictor. It shows the direction of the change in probability, while the amount of that change depends on the starting level.
+  "steps":
+  - "**Step 1.** Write p(x) = e^(β₀+β₁x)/[1 + e^(β₀+β₁x)]."
+  - "**Step 2.** Compute 1 − p(x) = 1/[1 + e^(β₀+β₁x)]."
+  - "**Step 3.** Divide: odds Ω(x) = p/(1 − p) = e^(β₀+β₁x)."
+  - "**Step 4.** At x + 1: Ω(x+1) = e^(β₀+β₁x)·e^(β₁)."
+  - "**Step 5.** Ratio: Ω(x+1)/Ω(x) = e^(β₁). This is the odds ratio for a unit change."
+  - "**Step 6.** For probability, convert back: p = Ω/(1+Ω). The increase depends on the starting p (slope β₁p(1−p))."
+  "more":
+  - |
+    **In simple words:** Logistic regression does not model the chance directly. It models the odds, which is chance of success divided by chance of failure. Each extra unit of the predictor multiplies the odds by the same number, e to the power of the coefficient. That multiplier is the odds ratio. The chance itself goes up too, but by different amounts depending on where it starts.
+  - |
+    **Hook:** **Odds = e^(β₀ + β₁x), so one more unit of x multiplies the odds by e^β₁.** Coefficient 0.693 means the odds double. Remember: it doubles the **odds**, not the probability.
