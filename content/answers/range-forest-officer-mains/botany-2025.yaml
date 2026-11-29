@@ -1,0 +1,1044 @@
+2025-051-q8:
+  a: |
+    **Disease cycle:** the chain of events by which a pathogen causes disease in a plant, survives, and reaches a new host. Disease needs the **disease triangle**: a susceptible host, a virulent pathogen and a favourable environment.
+
+    **Major events**
+
+    | Stage | What happens |
+    |---|---|
+    | **1. Inoculation** | The inoculum (spores, bacterial cells, virus particles, sclerotia) lands on the host. **Primary inoculum** starts the first infection of the season; **secondary inoculum** spreads it further. |
+    | **2. Pre-penetration** | Spore germinates, forms a germ tube and often an **appressorium**; the pathogen recognises and attaches to the host. |
+    | **3. Penetration** | Entry by **direct** piercing of cuticle, through **natural openings** (stomata, lenticels, hydathodes) or through **wounds**. Viruses enter by wounds or vectors. |
+    | **4. Infection** | The pathogen makes contact with host cells and starts drawing food (for example through haustoria). Time from infection to first symptoms is the **incubation period**. |
+    | **5. Invasion / colonisation** | The pathogen grows through tissues (intercellular, intracellular or vascular) using enzymes, toxins and growth regulators. |
+    | **6. Reproduction** | Large numbers of spores or cells are produced on or in the host. |
+    | **7. Dissemination** | Spread by wind, water splash, insects, seed, soil, tools and humans. |
+    | **8. Survival (overwintering / oversummering)** | Passing the off-season as resting spores, sclerotia, in crop debris, seed, soil, weeds or alternate hosts. |
+
+    **Types of cycle**
+    - **Monocyclic:** one cycle per season (for example loose smut of wheat, vascular wilts).
+    - **Polycyclic:** many secondary cycles per season, causing epidemics (for example late blight of potato, rusts, rice blast).
+
+    **Importance:** control measures aim at the **weakest link**: seed treatment against primary inoculum, sanitation against survival, fungicides against penetration, vector control against spread.
+  more:
+    - |
+      **In simple words:** a plant disease is like a thief's routine. The thief arrives at the house (inoculation), finds a way in through a door, a window or by breaking the wall (penetration), settles in and starts taking things (infection and colonisation), multiplies his gang (reproduction), sends them to the neighbours (dissemination), and hides somewhere through the off-season to return next year (survival).
+    - |
+      **Memory chain: "I Pen In-Co-Re-Di-Su"** – Inoculation, Penetration, Infection, Colonisation, Reproduction, Dissemination, Survival. **Why it matters:** a monocyclic disease is beaten by removing the primary inoculum (clean seed, crop rotation). A polycyclic disease also needs repeated protection during the season, because each new batch of spores starts another round. Kerala example: quick wilt of pepper (*Phytophthora*) spreads by rain splash in the monsoon.
+
+2025-051-q9:
+  a: |
+    ***Marchantia*** is a thalloid liverwort (Division Bryophyta, Class Hepaticopsida, Order Marchantiales) growing on moist, shady soil, wet rocks and burnt ground.
+
+    **Gametophyte (dominant plant body)**
+    - Flat, green, prostrate, **dorsiventral thallus** with **dichotomous branching** and a distinct midrib; apical notch holds the growing point.
+    - **Dorsal surface:** polygonal areas (areolae), each with a central **barrel-shaped air pore**; also bears **gemma cups**.
+    - **Ventral surface:** unicellular **rhizoids** of two kinds (**smooth-walled and tuberculate**) and multicellular purple **scales** in rows.
+
+    **Internal structure**
+    - **Upper photosynthetic zone:** air chambers with branched chlorophyllous filaments, opening by air pores.
+    - **Lower storage zone:** compact parenchyma with starch, oil bodies and mucilage cells.
+
+    **Reproduction**
+    - **Vegetative:** by **gemmae** (multicellular, green, discoid bodies in gemma cups), fragmentation and adventitious branches.
+    - **Sexual:** **dioecious**. Sex organs are borne on stalked upright branches: **antheridiophore** (disc with 8 lobes, antheridia sunk in chambers) and **archegoniophore** (with 9 drooping rays, archegonia hanging neck-down). Fertilisation needs **water**; sperms are biflagellate.
+
+    **Sporophyte**
+    - Small, dependent on the gametophyte; differentiated into **foot, seta and capsule**.
+    - Capsule contains spores and **elaters** (hygroscopic, spirally thickened cells helping dispersal); no columella.
+    - Protected by calyptra, perigynium and perichaetium.
+
+    **Life cycle:** haplo-diplontic with **heteromorphic alternation of generations**; spores germinate directly into the thallus.
+  more:
+    - |
+      **In simple words:** *Marchantia* looks like a flat green ribbon that keeps forking into two, creeping on damp soil. It has no true roots, stem or leaves. Hair-like rhizoids hold it down. Little cups on top hold tiny green "buttons" (gemmae) that splash out in rain and grow into new plants. The male and female plants are separate, and each raises a tiny umbrella to carry its sex organs.
+    - |
+      **Picture hook: "two umbrellas".** The male umbrella is a flat disc with scalloped edge; the female umbrella has finger-like rays, like the ribs of an umbrella with the cloth torn off. **Why elaters?** They twist when drying and flick the spores out. **Why still tied to water?** The sperm must swim to the egg, which is why bryophytes are called the "amphibians of the plant kingdom".
+
+2025-051-q10:
+  a: |
+    **T.S. of *Selaginella* stem** (a pteridophyte, Lycopsida)
+
+    ```
+              cuticle
+        ___________________________
+       /  epidermis (no stomata)    \
+      |   ......................     |
+      |  : hypodermis            :   |   <- outer cortex: thick-walled
+      |  : (sclerenchyma)        :   |      sclerenchyma
+      |  :   __________________  :   |
+      |  :  | cortex (thin     | :   |   <- inner cortex: parenchyma
+      |  :  | parenchyma)      | :   |
+      |  :  |   ____________   | :   |
+      |  :  |  / air space   \ | :   |   <- air space (lacuna) round stele
+      |  :  | |-+--trabecula--+-|:   |   <- trabeculae (endodermal cells
+      |  :  | |  .pericycle.  | |:   |      with casparian strips)
+      |  :  | |  : phloem  :  | |:   |
+      |  :  | |  : [xylem] :  | |:   |   <- protostele: central xylem
+      |  :  | |  : phloem  :  | |:   |      (exarch) ringed by phloem
+      |  :  | |  .pericycle.  | |:   |
+      |  :  |  \____________/  | :   |
+      |  :  |__________________| :   |
+      |   ......................     |
+       \___________________________/
+    ```
+
+    **Labels and points to write beside the diagram**
+    1. **Epidermis:** single layer, thick cuticle, **no stomata**.
+    2. **Cortex:** outer sclerenchymatous hypodermis (mechanical), inner thin-walled parenchyma.
+    3. **Trabeculae:** radially elongated endodermal cells with **casparian strips**, bridging the air space and **suspending the stele**. This is the diagnostic feature.
+    4. **Air space (lacuna)** around each stele.
+    5. **Stele:** **protostele**; single-layered pericycle, phloem surrounding xylem, xylem **exarch** with protoxylem at the two ends (diarch) and metaxylem in the centre; no pith, no cambium.
+    6. Number of steles varies with species: **monostelic** (*S. spinulosa*), **distelic** (*S. kraussiana*) or **polystelic**.
+  more:
+    - |
+      **In simple words:** cut a *Selaginella* stem across and look under the microscope. You see a skin, then a firm outer packing, then soft packing, and in the middle the "water pipe" bundle (stele). The odd thing is that the bundle does not touch the packing: it hangs in an air gap, held by a few long cells like a hammock held by ropes. Those ropes are the trabeculae.
+    - |
+      **How to draw it in the exam in one minute:** draw a big oval (epidermis), a dotted band inside (sclerenchyma), then a smaller oval of empty space, and a small elongated stele in the middle joined to the cortex by 6–8 short lines (trabeculae). Shade the centre of the stele for xylem. **Hook: "Stele in a swing."** Vessels occur in the xylem of some species of *Selaginella*, which is unusual for pteridophytes.
+
+2025-051-q11:
+  a: |
+    The *Pinus* needle (foliage leaf) shows marked **xerophytic** adaptations. In T.S. its outline depends on the number of needles on the dwarf shoot: semicircular where there are two, roughly triangular where there are three (*P. roxburghii*).
+
+    **1. Epidermis**
+    - Single layer of thick-walled cells with a very **thick cuticle**.
+    - **Sunken stomata** on all sides (amphistomatic), each opening into a substomatal cavity.
+
+    **2. Hypodermis**
+    - One to several layers of **sclerenchyma** beneath the epidermis, interrupted below the stomata; gives rigidity and reduces water loss.
+
+    **3. Mesophyll**
+    - Not differentiated into palisade and spongy tissue.
+    - Cells are thin-walled, chlorophyllous, with **peg-like infoldings** of the wall (arm palisade) that increase the surface for chloroplasts.
+    - **Resin canals** lined by epithelial cells and a sclerenchyma sheath lie in the mesophyll.
+
+    **4. Endodermis**
+    - A conspicuous single layer of barrel-shaped cells with casparian strips, surrounding the central region.
+
+    **5. Pericycle**
+    - Multilayered, containing **transfusion tissue**: albuminous cells (near phloem) and tracheidal cells (near xylem) which conduct sideways between the bundle and the mesophyll.
+    - A T-shaped patch of sclerenchyma may lie between the bundles.
+
+    **6. Vascular bundles**
+    - **Two** bundles in diploxylic species (*P. roxburghii*) and one in haploxylic species (*P. wallichiana*).
+    - Collateral, open (little secondary growth); **xylem towards the flat (adaxial) side, phloem towards the curved (abaxial) side**.
+
+    **Xerophytic features:** needle shape, thick cuticle, sunken stomata, sclerenchymatous hypodermis, transfusion tissue.
+  more:
+    - |
+      **In simple words:** a pine needle is built to save water, because pines grow in cold, dry, windy places where water is locked up as ice. So the leaf is thin like a needle, has a thick waxy coat, hides its breathing pores in pits, and has a hard layer under the skin. Inside, the green cells have folded walls to pack in more chloroplasts, and resin tubes guard against insects.
+    - |
+      **Order to remember, outside to inside: "Every Hungry Monkey Eats Peanut Vada"** – Epidermis, Hypodermis, Mesophyll, Endodermis, Pericycle (transfusion tissue), Vascular bundles. **Why transfusion tissue?** The needle has no side veins, so this tissue carries water and food sideways between the central bundles and the mesophyll. Resin from these canals is the source of turpentine and rosin.
+
+2025-051-q12:
+  a: |
+    **Petrifaction** (petrification) is the type of fossilisation in which the original plant material is **replaced or infiltrated, molecule by molecule, by minerals**, so that the plant is turned into stone while its **cellular and tissue structure is preserved** in three dimensions. It is the most valuable type of fossil for studying internal anatomy.
+
+    **How it is formed**
+    1. **Rapid burial:** the plant part falls into water or is buried quickly under sediment or volcanic ash, cutting off oxygen and slowing decay.
+    2. **Infiltration:** ground water rich in dissolved minerals seeps into the tissues and fills cell cavities and intercellular spaces (**permineralisation**).
+    3. **Replacement:** as the organic matter slowly decays, its molecules are replaced one by one by mineral matter, so even cell walls are copied in stone.
+    4. **Hardening:** the minerals crystallise and the whole mass becomes rock.
+
+    **Common petrifying minerals**
+    - **Silica** (silicification) – petrified wood, Rhynie chert
+    - **Calcium carbonate** (calcification) – coal balls
+    - **Iron pyrite** (pyritisation), and also magnesium carbonate, iron oxides
+
+    **Study:** by thin ground sections or the **cellulose acetate peel technique**.
+
+    **Examples:** Rhynie chert plants (*Rhynia*), coal balls of Carboniferous coal seams, petrified woods of the National Fossil Wood Park, Tiruvakkarai (Tamil Nadu) and the Deccan Intertrappean beds; *Williamsonia* from the Rajmahal Hills.
+
+    **Other types of fossils for contrast:** compression, impression, cast/mould (incrustation), compactions (coal, amber).
+  more:
+    - |
+      **In simple words:** petrifaction means "turning into stone". Imagine a log buried in wet mud full of dissolved minerals. Water soaks into every cell and leaves minerals behind, like scale building up inside a kettle. Over thousands of years each bit of wood is swapped for a bit of stone. The result looks like wood, with rings and cells, but is rock.
+    - |
+      **Compare with the other fossil types:** an **impression** is like a leaf print in wet cement (shape only); a **compression** is a squashed, carbonised film; a **cast** is like a plaster copy of the outside. Only **petrifaction** keeps the inside, cell by cell. **Hook: "Petra = rock; petrifaction = plant becomes rock, cells and all."** Indian palaeobotany was pioneered by Birbal Sahni, who studied petrified *Williamsonia sewardiana*.
+
+2025-051-q13:
+  a: |
+    **(a) Symbols used in a floral formula**
+
+    | Symbol | Meaning |
+    |---|---|
+    | Br / Ebr | bracteate / ebracteate |
+    | Brl | bracteolate |
+    | ⊕ | actinomorphic (regular) |
+    | % or ⚹ | zygomorphic (irregular) |
+    | ♂, ♀, ⚥ | male, female, bisexual |
+    | K | calyx (sepals) |
+    | C | corolla (petals) |
+    | P | perianth (tepals) |
+    | A | androecium (stamens) |
+    | G | gynoecium (carpels) |
+    | G with line **below** | superior ovary |
+    | G with line **above** | inferior ovary |
+    | Number after the letter | number of parts |
+    | ( ) brackets | parts fused (cohesion) |
+    | Arc joining two letters | adhesion (for example epipetalous stamens) |
+    | ∞ | numerous (indefinite) |
+
+    **(b) Floral formula of Solanaceae**
+
+    **Ebr ⊕ ⚥ K₍₅₎ C₍₅₎ A₅ G̲₍₂₎** with an arc joining C and A
+
+    Meaning: ebracteate, actinomorphic, bisexual; 5 fused sepals (persistent); 5 fused petals; 5 stamens attached to the petals (epipetalous); 2 fused carpels, ovary superior, placed obliquely, axile placentation on a swollen placenta.
+  more:
+    - |
+      **In simple words:** a floral formula is a short code that describes a flower, like a phone number for the flower. Each letter is a whorl of the flower from outside to inside: K for the green sepals, C for the coloured petals, A for the male parts, G for the female part. The number tells how many, brackets mean "joined together", and a line under G means the ovary sits above the other parts.
+    - |
+      **Why K and not S for sepals?** K comes from *Kalyx* (calyx) and avoids confusion with stamens. **Hook for Solanaceae: "five, five, five, two"** – think of a brinjal or tomato flower with a star of five petals and a cone of five yellow anthers. The line goes **under** G when the ovary is superior (ovary stands on top of the line, above the other parts).
+
+2025-051-q14:
+  a: |
+    **Rutaceae** (citrus or orange family; Order Rutales / Sapindales) – about 150 genera and 1600 species, mostly tropical and subtropical.
+
+    **Vegetative characters**
+    - **Habit:** mostly aromatic shrubs and trees (*Citrus*, *Aegle*, *Murraya*), rarely herbs (*Ruta*); often **thorny**.
+    - **Leaves:** alternate, exstipulate, simple or pinnately compound; in *Citrus* **unifoliolate with a winged petiole**; **gland-dotted (pellucid dots)** with oil glands giving a strong smell.
+
+    **Floral characters**
+    - **Inflorescence:** cymose, or axillary/terminal clusters; sometimes solitary.
+    - **Flower:** bracteate, actinomorphic, bisexual, hypogynous, pentamerous or tetramerous, usually white and fragrant.
+    - **Calyx:** 4–5 sepals, free or fused at base, imbricate.
+    - **Corolla:** 4–5 free petals, imbricate, gland-dotted.
+    - **Androecium:** stamens 8–10 in two whorls (**obdiplostemonous**), or many and **polyadelphous** in *Citrus*; anthers introrse; inserted around a **nectar-secreting disc**.
+    - **Gynoecium:** 2–5 or many carpels, syncarpous; ovary **superior**, multilocular, **axile placentation**; seated on the disc.
+    - **Fruit:** **hesperidium** (*Citrus*), berry (*Murraya*), capsule (*Ruta*) or hard-shelled amphisarca (*Aegle*, *Limonia*).
+    - **Seed:** non-endospermic; **polyembryony** common in *Citrus*.
+
+    **Floral formula:** Br ⊕ ⚥ K₍₄₋₅₎ C₄₋₅ A₈₋₁₀ or ∞ G̲₍₂₋₅ or ∞₎
+
+    **Economic plants:** orange, lemon, lime, pomelo (*Citrus*), bael (*Aegle marmelos*), curry leaf (*Murraya koenigii*), wood apple (*Limonia acidissima*), rue (*Ruta graveolens*).
+  more:
+    - |
+      **In simple words:** this is the orange and lemon family. You can recognise it with your nose and eyes: crush a leaf and it smells strongly, and hold it to the light and you see tiny clear dots, which are oil glands. The plants are often thorny, the flowers are white and sweet-smelling, and the fruit of *Citrus* is a special juicy berry with a leathery, oily peel.
+    - |
+      **Hesperidium explained:** the peel is the outer wall (oily flavedo and white albedo), the "segments" are the carpels, and the juice we eat is in hairs growing in from the inner wall. **Hook: "Rutaceae = Dots, Disc, Double stamens"** – gland dots, nectar disc under the ovary, stamens twice the petals. The curry leaf on every Kerala kitchen shelf is the easiest example to quote.
+
+2025-051-q15:
+  a: |
+    **Leaf dyes** are natural colouring matters extracted from the leaves of plants and used for textiles, cosmetics and food.
+
+    | Dye | Plant (Family) | Colour and source | Uses |
+    |---|---|---|---|
+    | **Indigo** | *Indigofera tinctoria*, *I. suffruticosa* (Fabaceae) | Blue. Leaves contain the colourless glucoside **indican**; fermentation in water gives indoxyl, which oxidises in air to insoluble blue **indigotin**. | Dyeing cotton and wool (denim), printing inks; a vat dye. |
+    | **Henna** | *Lawsonia inermis* (Lythraceae) | Orange-red. Dried, powdered leaves contain **lawsone** (a naphthoquinone). | Colouring hair, palms, nails; dyeing leather and silk. |
+    | **Woad** | *Isatis tinctoria* (Brassicaceae) | Blue (indigotin), from fermented leaves. | Old European blue dye before indigo. |
+    | **Tea** | *Camellia sinensis* (Theaceae) | Brown, from tannins. | Dyeing cloth in brown and khaki shades. |
+    | **Chlorophyll** | Spinach, nettle, lucerne | Green pigment extracted from leaves. | Food, soap and cosmetic colouring. |
+    | **Malabar nut / Adhatoda** | *Justicia adhatoda* (Acanthaceae) | Yellow dye from leaves. | Local dyeing of cloth. |
+    | **Teak** | *Tectona grandis* (Lamiaceae) | Red-brown from young leaves. | Traditional dyeing of fabrics and mats. |
+
+    **Indigo – key points**
+    - Known as the "king of dyes"; India was its chief source (indigo plantations of Bengal and Bihar; the Champaran movement, 1917).
+    - Synthetic indigo (Baeyer, 1880s) largely replaced it, but natural indigo is returning with the demand for eco-friendly dyes.
+
+    **Advantages of natural leaf dyes:** biodegradable, non-toxic, renewable; drawback: lower fastness, so **mordants** (alum, iron salts) are used.
+  more:
+    - |
+      **In simple words:** some leaves hold colour that can be taken out and fixed on cloth, hair or skin. The two famous ones are indigo, which gives the blue of jeans, and henna (mehndi), which gives the orange-red on hands. The surprise with indigo is that the leaf is green, not blue: the blue appears only after the leaves are soaked, fermented and stirred in air.
+    - |
+      **Indigo chemistry as a story:** indican (colourless, in the leaf) → soak and ferment → indoxyl (yellowish, dissolved) → beat with air → indigotin (blue, settles as a sludge). Cloth dipped in the reduced "vat" comes out yellow-green and turns blue in the air before your eyes. **Hook: "Indigo is born blue only when it breathes."** Henna works differently: lawsone binds directly to the keratin protein of hair and skin.
+
+2025-051-q16:
+  a: |
+    **Scientific name:** ***Eleusine coracana*** (L.) Gaertn. – Family **Poaceae** (Gramineae). Common names: finger millet, ragi, African millet; *panjapullu / muthari* in Malayalam.
+
+    **Economic importance**
+
+    **1. Food**
+    - A staple of southern India (Karnataka is the leading state) and East Africa.
+    - Grain is ground to flour for ragi mudde (balls), roti, dosa, porridge and puttu.
+    - **Malted ragi** is a traditional weaning and invalid food.
+
+    **2. Nutrition**
+    - Richest cereal source of **calcium** (about 344 mg per 100 g, roughly ten times rice).
+    - Good in **iron**, dietary **fibre** and the amino acid **methionine**.
+    - **Gluten-free** and of low glycaemic index: suitable for diabetics and people with coeliac disease.
+
+    **3. Beverages**
+    - Grain is malted and fermented to make beer and local drinks.
+
+    **4. Fodder**
+    - Straw is a nutritious cattle feed and stores well.
+
+    **5. Agricultural value**
+    - Hardy, **drought-tolerant** crop for rainfed, poor and hilly soils; a climate-resilient "nutri-cereal".
+    - Grain stores for many years without insect damage: a **famine reserve** crop.
+    - Suits intercropping and tribal hill farming (for example in Attappady, Wayanad and Idukki).
+
+    **6. Other**
+    - Used in bakery, health mixes and baby foods; straw for thatching.
+    - Promoted in the International Year of Millets 2023 as "Shree Anna".
+  more:
+    - |
+      **In simple words:** ragi is a small reddish-brown grain from a grass whose ear looks like the fingers of a hand, hence "finger millet". It is cheap, grows where rice fails, keeps for years, and is packed with calcium for bones. That is why ragi porridge is given to babies and old people.
+    - |
+      **Number to quote:** calcium 344 mg/100 g in ragi against about 10 mg in polished rice. **Hook: "Ragi: fingers on the plant, calcium in the grain."** In Kerala, the Attappady Millet Village scheme revived ragi farming among tribal communities to fight malnutrition. The genus name *Eleusine* comes from Eleusis, the Greek town of the goddess of cereals.
+
+2025-051-q17:
+  a: |
+    **Biodiversity** is the variety and variability of life on Earth. It is studied at three hierarchical levels.
+
+    **1. Genetic diversity**
+    - Variation in **genes within a species**: among individuals and among populations.
+    - Gives a species the ability to adapt to changing environments and resist diseases.
+    - Examples: over 50,000 strains of rice and 1000 varieties of mango in India; *Rauvolfia vomitoria* varying in reserpine content across Himalayan ranges.
+
+    **2. Species diversity**
+    - Variety of **species within a region**.
+    - Has two components: **species richness** (number of species) and **species evenness** (relative abundance).
+    - Example: the Western Ghats have a greater amphibian species diversity than the Eastern Ghats.
+
+    **3. Ecosystem (ecological) diversity**
+    - Variety of **habitats, communities and ecological processes**.
+    - Example: India has deserts, rain forests, mangroves, coral reefs, wetlands, estuaries and alpine meadows, far more than a country like Norway.
+
+    **Whittaker's measures of diversity**
+    - **Alpha diversity:** within a single community or habitat.
+    - **Beta diversity:** change in species between habitats along a gradient.
+    - **Gamma diversity:** total diversity of a landscape or region.
+
+    **Significance:** all three are linked. Loss of genetic diversity weakens species; loss of species destabilises ecosystems; loss of ecosystems removes habitats. Conservation must therefore act at all three levels (gene banks, species recovery, protected areas).
+  more:
+    - |
+      **In simple words:** think of a library. Genetic diversity is the different editions and copies of one book. Species diversity is the number of different books. Ecosystem diversity is the number of different sections: fiction, science, history. A good library needs all three kinds of variety, and so does nature.
+    - |
+      **Why genetic diversity is life insurance:** the Irish potato famine (1845) happened because nearly all potatoes were of one variety, so one fungus wiped them out. **Hook: "Genes, Species, Ecosystems = G-S-E, small to large."** For alpha, beta, gamma: **alpha = in one place, beta = between places, gamma = the grand total.** The term biodiversity was popularised by E. O. Wilson.
+
+2025-051-q18:
+  a: |
+    **Carbon cycle** – a gaseous biogeochemical cycle; the main reservoir of circulating carbon is atmospheric CO₂ (about 0.04 %) and dissolved CO₂ in the oceans.
+
+    ```
+                        ATMOSPHERIC CO2
+            ^      ^        |  ^        ^          ^
+            |      |        |  |        |          |
+     respiration   |  photosynthesis    |      combustion
+            |      |        |  |        |          |
+            |      |        v  |        |          |
+            |   respiration  GREEN PLANTS       FACTORIES,
+            |      |       (producers)          VEHICLES
+            |      |            |                   ^
+            |      |         feeding                |
+            |      |            v                   |
+            |      +------- ANIMALS                 |
+            |             (consumers)               |
+            |                   |                   |
+            |             death, wastes             |
+            |                   v                   |
+            +----------- DECOMPOSERS                |
+              (decay)   (bacteria, fungi)           |
+                                |                   |
+                       slow burial, millions        |
+                            of years                |
+                                v                   |
+                   FOSSIL FUELS (coal, oil, gas) ---+
+
+      OCEAN:  CO2 (air) <==> dissolved CO2 <==> bicarbonates
+              -> shells / corals -> LIMESTONE -> (weathering,
+                 volcanoes) -> CO2 back to air
+    ```
+
+    **Labels / processes to mark**
+    1. **Photosynthesis** – plants and phytoplankton fix CO₂ into organic matter.
+    2. **Respiration** – plants, animals and microbes return CO₂.
+    3. **Feeding** – carbon passes along the food chain.
+    4. **Decomposition** – bacteria and fungi release CO₂ from dead matter.
+    5. **Fossilisation** – buried organic matter forms coal, petroleum and gas.
+    6. **Combustion** – burning of fossil fuels, wood and forest fires release CO₂.
+    7. **Ocean exchange** – CO₂ dissolves, forms carbonates and limestone; volcanoes and weathering return it.
+
+    **Note:** human activities (fossil fuel burning, deforestation) have upset the balance, raising CO₂ and causing global warming.
+  more:
+    - |
+      **In simple words:** carbon is the building block of every living thing, and nature keeps recycling it. Plants take carbon dioxide from the air to make food. Animals eat the plants. Everything that breathes puts carbon dioxide back. When things die, microbes rot them and release it again. Some dead matter gets buried for millions of years as coal and oil, and burning that sends old carbon back into the air in a rush.
+    - |
+      **Drawing tip:** put "Atmospheric CO₂" in a box at the top, "Plants" on the left, "Animals" in the middle, "Decomposers" below, "Fossil fuels" at the bottom right and "Ocean" at the bottom left. Then you need only **one down arrow (photosynthesis)** and **many up arrows (respiration, decay, combustion)**. **Hook: "One way in, many ways out."** Oceans hold about 50 times more carbon than the atmosphere.
+
+2025-051-q19:
+  a: |
+    **Air pollution** is the presence of substances in the air in concentrations harmful to humans, other organisms, materials or the climate.
+
+    **Major pollutants, sources and impacts**
+
+    | Pollutant | Main sources | Impacts |
+    |---|---|---|
+    | **Particulate matter (PM₁₀, PM₂.₅)** | Vehicles, industries, construction, crop and waste burning | Enters deep into lungs: asthma, bronchitis, heart disease, lung cancer; reduces visibility; coats leaves and lowers photosynthesis |
+    | **Sulphur dioxide (SO₂)** | Burning coal and oil, smelters, thermal power plants | Irritates airways; **acid rain**; chlorosis and necrosis of leaves; corrodes marble (Taj Mahal "stone cancer") |
+    | **Oxides of nitrogen (NOₓ)** | Vehicle exhaust, power plants, fertiliser use | Lung irritation; acid rain; **photochemical smog**; forms ozone |
+    | **Carbon monoxide (CO)** | Incomplete combustion in vehicles, stoves | Binds haemoglobin (carboxyhaemoglobin), reduces oxygen supply: headache, dizziness, death |
+    | **Ground-level ozone (O₃) and PAN** | Secondary pollutants from NOₓ + hydrocarbons in sunlight | Eye irritation, breathing trouble; damages crops and rubber |
+    | **Hydrocarbons / VOCs** | Fuel evaporation, solvents, incomplete combustion | Some are carcinogenic (benzene); smog formation |
+    | **Lead and heavy metals** | Old leaded petrol, smelters, batteries | Damage to nervous system, especially in children |
+    | **CO₂, methane, CFCs** | Fossil fuels, paddy fields, cattle, refrigerants | **Global warming**; CFCs deplete the **ozone layer** |
+
+    **Overall impacts**
+    - **Human health:** respiratory and heart diseases, cancer, premature deaths.
+    - **Plants:** leaf injury, reduced yield; lichens disappear (bio-indicators of SO₂).
+    - **Materials:** corrosion of metals, discolouring of buildings.
+    - **Environment and climate:** acid rain, smog, ozone depletion, greenhouse effect, climate change.
+
+    **Control (brief):** electrostatic precipitators, scrubbers, catalytic converters, cleaner fuels (CNG, BS-VI), afforestation; Air (Prevention and Control of Pollution) Act, 1981; National Clean Air Programme.
+  more:
+    - |
+      **In simple words:** air gets dirty mainly because we burn things: petrol in vehicles, coal in power stations, waste and crop stubble in the open. The smoke carries fine dust and harmful gases. Breathing them hurts our lungs and heart; they also fall back as acid rain, make smog, damage crops and buildings, and warm the planet.
+    - |
+      **Primary and secondary pollutants:** primary ones come straight out of a chimney or exhaust (SO₂, CO, NOₓ, dust). Secondary ones are "cooked" in the air by sunlight (ozone, PAN, smog, acid). **Hook for the main list: "SPONCH" – SO₂, Particulates, Ozone, NOₓ, CO, Hydrocarbons.** PM₂.₅ is the most dangerous for health because particles 30 times thinner than a hair pass from the lungs into the blood.
+
+2025-051-q20:
+  a: |
+    **Background – the red drop**
+    - Emerson and Lewis (1943), working with *Chlorella*, measured the **quantum yield** of photosynthesis at different wavelengths.
+    - They found a sharp fall in quantum yield at wavelengths **beyond 680 nm** (far-red), although chlorophyll *a* still absorbs there. This is the **red drop**.
+
+    **The enhancement experiment (Emerson et al., 1957)**
+    - Far-red light alone (> 680 nm, for example 700–710 nm): low rate of photosynthesis.
+    - Shorter-wavelength red light alone (about 650 nm): moderate rate.
+    - **Both beams given together:** the rate was **greater than the sum** of the two separate rates.
+    - This synergistic increase is the **Emerson enhancement effect**.
+
+    **Analysis – what it implied**
+    1. If only one pigment system existed, the effects of two lights would simply **add**. More-than-additive output means two **different light-driven reactions cooperate**.
+    2. Far-red light can excite only one of them; it is inefficient alone because the other reaction is not driven. Hence the red drop.
+    3. Shorter-wavelength light excites both, but one system is the bottleneck; adding far-red light balances the two.
+    4. Therefore the light reaction must contain **two photochemical systems working in series**.
+
+    **The two photosystems identified**
+
+    | Feature | Photosystem I | Photosystem II |
+    |---|---|---|
+    | Reaction centre | P700 | P680 |
+    | Absorbs | far-red also (> 680 nm) | up to 680 nm only |
+    | Function | reduces NADP⁺ | splits water, releases O₂ |
+
+    **Confirmation:** Hill and Bendall (1960) proposed the **Z-scheme**, in which electrons flow from water → PS II → cytochrome b₆f → PS I → NADP⁺; Duysens showed that far-red light oxidises and red light reduces the cytochromes, proving the series link.
+
+    **Conclusion:** the enhancement effect was the first physiological evidence that photosynthesis is driven by two cooperating photosystems rather than one.
+  more:
+    - |
+      **In simple words:** Emerson shone two different red lights on algae. Each light alone gave only a little photosynthesis. Together they gave much more than the two added up. It is like two workers on an assembly line: one alone cannot finish a product, but together they turn out far more than the sum of what each manages alone. So there must be two "workers" (photosystems) passing work from one to the other.
+    - |
+      **Analogy: a two-stage water pump.** PS II lifts electrons part of the way from water; PS I lifts them the rest of the way to NADP⁺. Far-red light powers only the second pump, so with no supply from the first it runs dry (red drop). Add light for the first pump and the whole line flows. **Hook: "Red drop asked the question; enhancement gave the answer: two photosystems."** Note the numbering: PS I was discovered first, but PS II acts first.
+
+2025-051-q21:
+  a: |
+    **Status of sodium:** Na⁺ is not essential for most plants but is a **beneficial element**; it is an essential micronutrient for many **C₄ and CAM plants** and for halophytes (for example *Atriplex*). Plants need to keep a **high K⁺/Na⁺ ratio** in the cytosol.
+
+    **Sodium deficiency (in plants that need it)**
+    - In C₄ plants Na⁺ is needed for **pyruvate uptake into mesophyll chloroplasts** and so for **regeneration of PEP**; deficiency causes **chlorosis and necrosis**, poor growth and failure to flower.
+    - Loss of a cheap **osmoticum**: Na⁺ can partly replace K⁺ in the vacuole for turgor and cell expansion; without it, K⁺ demand rises.
+    - Reduced stomatal regulation and water-use efficiency in natrophilic crops (sugar beet, spinach, *Amaranthus*).
+    - Effects are mild and limited to certain species.
+
+    **Sodium toxicity (salinity / sodicity)**
+    1. **Osmotic stress:** high Na⁺ in soil lowers water potential, causing "physiological drought", stomatal closure and reduced photosynthesis.
+    2. **Ion toxicity:** Na⁺ competes with K⁺ for transporters and for enzyme binding sites; more than 50 enzymes activated by K⁺ are inhibited; protein synthesis is disturbed.
+    3. **Nutrient imbalance:** reduced uptake of K⁺, Ca²⁺ and NO₃⁻; Na⁺ displaces Ca²⁺ from membranes, making them leaky.
+    4. **Oxidative stress:** build-up of reactive oxygen species damages membranes, proteins and chlorophyll.
+    5. **Symptoms:** leaf tip burn, marginal necrosis, premature senescence, stunted growth, low yield. Sodic soils also lose structure and aeration.
+
+    **Maintaining cellular homeostasis**
+    - **Exclusion:** the **SOS pathway** (SOS3–SOS2 activating the SOS1 Na⁺/H⁺ antiporter) pumps Na⁺ out of the cell.
+    - **Compartmentation:** **NHX** antiporters store Na⁺ in the vacuole, using it as a harmless osmoticum.
+    - **HKT** transporters retrieve Na⁺ from the xylem.
+    - Synthesis of **compatible solutes** (proline, glycine betaine) and antioxidant enzymes.
+    - Halophytes use salt glands and bladders.
+
+    **Critical assessment:** sodium is double-edged. In small amounts it supports osmotic adjustment and C₄ metabolism; in excess it is one of the most damaging agricultural stresses. The outcome depends on the species (glycophyte or halophyte), the K⁺/Na⁺ ratio and the plant's capacity to exclude or compartmentalise Na⁺.
+  more:
+    - |
+      **In simple words:** for plants, sodium is like salt in food. A pinch helps some plants, and a few kinds really need it. But too much is poison. Salty soil first makes it hard for roots to suck up water, as if the plant were in a drought. Then sodium sneaks into cells, pushes out the useful potassium and jams the cell's machinery. Clever plants pump sodium out or lock it away in the vacuole, like putting rubbish in a bin.
+    - |
+      **Why Na⁺ and K⁺ get mixed up:** the two ions are similar in size and charge, so Na⁺ slips through K⁺ channels, but it cannot do K⁺'s job of switching on enzymes. **Hook: "Two phases of salt injury: first thirst, then poison."** **Kerala link:** Pokkali and Kaipad rice varieties tolerate salt water in coastal fields; the *Saltol* gene region from Pokkali is used worldwide to breed salt-tolerant rice.
+
+2025-051-q22:
+  a: |
+    **Site:** in plants, β-oxidation of fatty acids occurs mainly in **peroxisomes**, and in germinating oil seeds in specialised peroxisomes called **glyoxysomes**. (In animals it is chiefly mitochondrial.)
+
+    **Before the cycle:** lipases in oil bodies split stored **triacylglycerols** into glycerol and fatty acids. The fatty acid enters the peroxisome and is **activated to acyl-CoA** (acyl-CoA synthetase; uses ATP).
+
+    **Steps of one β-oxidation cycle**
+
+    | Step | Enzyme | Reaction |
+    |---|---|---|
+    | 1. Oxidation | **Acyl-CoA oxidase** | Acyl-CoA → trans-Δ²-enoyl-CoA; electrons pass directly to O₂ forming **H₂O₂** (destroyed by **catalase**) |
+    | 2. Hydration | Enoyl-CoA hydratase (multifunctional protein) | Adds water → 3-hydroxyacyl-CoA |
+    | 3. Oxidation | 3-hydroxyacyl-CoA dehydrogenase (multifunctional protein) | → 3-ketoacyl-CoA; **NAD⁺ → NADH** |
+    | 4. Thiolysis | **3-ketoacyl-CoA thiolase** | Splits off **acetyl-CoA**, leaving an acyl-CoA shorter by 2 carbons |
+
+    The cycle repeats until the whole chain is converted to acetyl-CoA. A C₁₆ fatty acid gives 8 acetyl-CoA in 7 cycles.
+
+    **Difference from the mitochondrial pathway:** the first step uses an oxidase producing H₂O₂ instead of FADH₂, so no ATP is made at that step.
+
+    **Why it is crucial for seed germination**
+    1. Oil seeds (castor, groundnut, sunflower, coconut, *Arabidopsis*) store energy as **fat**, which cannot be transported.
+    2. Acetyl-CoA from β-oxidation enters the **glyoxylate cycle** (isocitrate lyase, malate synthase) in the glyoxysome, giving **succinate**.
+    3. Succinate → malate/oxaloacetate in mitochondria → **gluconeogenesis** in the cytosol → **sucrose**.
+    4. Sucrose is carried to the growing root and shoot, supplying energy and carbon **until the seedling becomes photosynthetic**.
+    5. Mutants defective in β-oxidation (for example *ped1/kat2* thiolase, *cts/pxa1* transporter, *acx* mutants in *Arabidopsis*) **cannot establish seedlings without added sucrose**, and some fail even to germinate.
+
+    **Other roles:** synthesis of **jasmonic acid** and conversion of IBA to the auxin IAA, membrane lipid turnover and energy supply during senescence and starvation.
+  more:
+    - |
+      **In simple words:** an oil seed is like a traveller carrying savings as a fixed deposit (fat). To spend it, the deposit must be broken into small notes. β-oxidation chops the long fat chain two carbons at a time into small units (acetyl-CoA). The seed then turns these into sugar, the "cash" that can be sent to the baby root and shoot. If the chopping machine is broken, the seedling starves beside a full store.
+    - |
+      **Memory for the four steps: "O-H-O-T"** – Oxidation, Hydration, Oxidation, Thiolysis. **Why peroxisome?** The first step makes hydrogen peroxide (hence the name *peroxi*some), and catalase sits right there to break it down safely. **Key point animals lack:** the glyoxylate cycle lets plants turn fat into sugar; animals cannot make glucose from fatty acids. Watch a coconut or castor seed sprout in the dark: all that growth is fat turned to sugar.
+
+2025-051-q23:
+  a: |
+    **The principle:** the Enzyme Commission (IUB/IUBMB, 1961) classifies enzymes by the **type of reaction catalysed**, giving each a four-part **EC number** and a systematic name.
+
+    **The classes**
+
+    | EC | Class | Reaction |
+    |---|---|---|
+    | 1 | Oxidoreductases | oxidation–reduction |
+    | 2 | Transferases | transfer of a group |
+    | 3 | Hydrolases | bond cleavage with water |
+    | 4 | Lyases | non-hydrolytic addition or removal of groups, forming or breaking double bonds |
+    | 5 | Isomerases | rearrangement within a molecule |
+    | 6 | Ligases | joining two molecules using ATP |
+    | 7 | Translocases (added 2018) | movement of ions or molecules across membranes |
+
+    EC number: class . subclass . sub-subclass . serial number. Example: hexokinase = **EC 2.7.1.1** (transferase; phosphate group; alcohol acceptor; first entry).
+
+    **Rationale – why reaction and not substrate**
+    1. **Catalysis is the defining property.** An enzyme is characterised by the chemical change it brings about; the substrate is only the material acted on.
+    2. **One substrate, many reactions.** Glucose-6-phosphate is acted on by an isomerase, a dehydrogenase, a phosphatase and a mutase. Naming by substrate ("glucose-6-phosphatase-like") could not tell them apart.
+    3. **One enzyme, many substrates.** Hexokinase phosphorylates glucose, fructose and mannose; alcohol dehydrogenase acts on many alcohols. Substrate-based naming would give several names to one enzyme.
+    4. **The number of reaction types is small and fixed, while substrates are countless.** A reaction-based system is finite, logical and able to take in newly discovered enzymes.
+    5. **Removes the confusion of trivial names** (pepsin, trypsin, catalase, "old yellow enzyme") which tell nothing about the action.
+    6. **Independent of source and structure.** Enzymes from different organisms with different sequences get the same number if they catalyse the same reaction.
+
+    **Biochemical significance**
+    - Gives an **unambiguous universal language** for research, databases (BRENDA, KEGG) and genome annotation.
+    - Reveals the **mechanism and cofactor needs** at a glance (class 1 needs NAD⁺/FAD; class 6 needs ATP).
+    - Allows **metabolic pathways** to be mapped and compared across organisms.
+    - Helps in clinical diagnosis, drug design and industrial enzyme selection.
+
+    **Critical note (limitations):** the system classifies reactions, not proteins. So unrelated proteins share one EC number (isoenzymes, convergent evolution), multifunctional enzymes need several numbers, and enzymes with broad specificity or unknown reactions are hard to place. It is therefore supplemented by sequence- and structure-based classifications (Pfam, CATH).
+  more:
+    - |
+      **In simple words:** we name workers by the job they do, not by the material they handle. A "cutter" is a cutter whether cutting cloth, paper or leather. In the same way an enzyme is named by its action: a hydrolase cuts with water, a transferase moves a group, a ligase joins. This gives a small, tidy list of job types that covers every enzyme ever found.
+    - |
+      **Memory for the six classic classes: "OTHLIL" – "Over The Hill Lies Indian Land"**: Oxidoreductase, Transferase, Hydrolase, Lyase, Isomerase, Ligase (and now Translocase as the seventh). **Read an EC number like a postal address:** state, district, town, house number. EC 3.4.21.4 (trypsin) means hydrolase → acts on peptide bonds → serine endopeptidase → entry 4.
+
+2025-051-q24:
+  a: |
+    **Normal control of the cell cycle**
+    - Phases: **G₁ → S → G₂ → M**; non-dividing cells leave G₁ and enter the quiescent **G₀** phase.
+    - Progress is driven by **cyclin–CDK complexes** and guarded by checkpoints:
+
+    | Checkpoint | What is checked |
+    |---|---|
+    | **G₁/S (restriction point)** | cell size, nutrients, growth signals, DNA damage |
+    | G₂/M | complete and accurate DNA replication |
+    | Spindle (metaphase) checkpoint | attachment of all chromosomes to the spindle |
+
+    **Phase most likely deregulated: G₁ – the G₁/S checkpoint (restriction point)**
+    - The decision **to divide or to enter G₀ is taken in G₁**. A cell that never enters G₀ and keeps dividing has lost this control.
+
+    **Molecular basis of the G₁/S control**
+    - Growth factors → cyclin D–CDK4/6 → phosphorylates **Rb protein** → releases **E2F** → genes for S phase (cyclin E, DNA polymerase) are switched on.
+    - Brakes: **Rb**, **p53 → p21**, **p16 (INK4a)**, p27. p53 halts the cycle on DNA damage, allows repair or triggers apoptosis.
+
+    **How disruption leads to a tumour**
+    1. **Loss of tumour suppressors** (mutation of *RB*, *TP53*, *p16*): the brake fails; E2F is permanently active; cells pass the restriction point without growth signals.
+    2. **Activation of proto-oncogenes to oncogenes** (over-expression of cyclin D, CDK4, *Ras*, *Myc*): the accelerator is jammed on.
+    3. **No exit to G₀ and no differentiation:** the population of dividing cells grows without limit.
+    4. **Damaged DNA is replicated** because the p53 checkpoint is lost: mutations accumulate (**genomic instability**), and apoptosis is evaded.
+    5. **Loss of contact inhibition** and of dependence on growth factors: cells pile up forming a mass (**tumour**).
+    6. Further mutations give telomerase activation (immortality), angiogenesis, invasion and **metastasis** (malignancy).
+
+    **Conclusion:** failure of the G₁/S checkpoint converts regulated, signal-dependent division into autonomous proliferation, the basic event in tumour development. *TP53* is mutated in about half of human cancers. (In plants, comparable loss of control occurs in crown gall tumours caused by *Agrobacterium*.)
+  more:
+    - |
+      **In simple words:** a cell deciding whether to divide is like a car at a traffic signal at the G₁ junction. Normally it waits for a green light (growth signal) and can also turn into a parking area (G₀) and rest. In a cancer cell the brakes have failed (lost Rb and p53) and the accelerator is stuck (too much cyclin D). It never parks, jumps every red light, and even drives on with a damaged engine (mutated DNA). The pile-up that results is a tumour.
+    - |
+      **Brake and accelerator picture:** tumour suppressor genes = **brakes** (both copies must fail: "two-hit" hypothesis of Knudson, shown in retinoblastoma). Proto-oncogenes = **accelerators** (one faulty copy is enough). **p53 is called the "guardian of the genome".** **Hook: "G₁ decides; Rb holds E2F; p53 guards; lose them and the cell never rests."** Several modern cancer drugs (palbociclib) block CDK4/6 to restore the G₁ brake.
+
+2025-051-q25:
+  a: |
+    **Nucleosome – the unit of chromatin**
+    - About **147 bp of DNA** wrapped 1.65 turns around a **histone octamer** (two each of H2A, H2B, H3, H4); **H1** seals the linker DNA.
+    - "Beads on a string" (10 nm fibre) folds into the 30 nm fibre, loops and higher-order domains.
+
+    **How nucleosome organisation regulates gene expression**
+
+    1. **Access control.** DNA wound on histones is hidden from transcription factors and RNA polymerase. Open **euchromatin** is active; condensed **heterochromatin** is silent. Active promoters have nucleosome-free regions.
+    2. **Histone tail modifications (the "histone code")**
+       - **Acetylation** (by HATs) neutralises lysine charge, loosens chromatin → activation; **deacetylation** (HDACs) → repression.
+       - **Methylation:** H3K4me3 marks active promoters; H3K9me3 and H3K27me3 mark silent chromatin (bound by HP1 and Polycomb).
+       - Phosphorylation, ubiquitination also act as signals read by "reader" proteins.
+    3. **ATP-dependent chromatin remodelling** (SWI/SNF, ISWI, CHD, INO80): slide, evict or restructure nucleosomes to expose or hide regulatory sequences.
+    4. **Histone variants:** H2A.Z at promoters, H3.3 in active genes, **CENP-A (CenH3)** at centromeres, H2A.X at DNA breaks.
+    5. **Link with DNA methylation:** methylated CpG recruits HDACs → stable, heritable silencing (**epigenetic memory**), for example X-inactivation, imprinting, vernalisation (*FLC* silencing in plants).
+    6. **Nucleosome positioning** on DNA sequences decides which sites are exposed.
+
+    **Dynamic reorganisation during mitosis**
+    - **S phase:** nucleosomes are disassembled ahead of the fork and reassembled behind it (CAF-1); old histones carry marks to both daughter strands.
+    - **Prophase:** **H3 serine-10 phosphorylation** (Aurora B) and H1 phosphorylation; **condensins** and topoisomerase II compact chromatin about 10,000-fold into chromosomes; transcription largely stops.
+    - **Cohesin** holds sister chromatids; removed at anaphase by separase.
+    - **CENP-A nucleosomes** build the kinetochore.
+    - **Telophase:** dephosphorylation, decondensation; "bookmarked" genes are quickly reactivated, so cell identity is retained.
+
+    **During meiosis**
+    - Chromatin is organised as loops on a protein axis; **synaptonemal complex** forms between homologues.
+    - Open chromatin marked by **H3K4me3** defines **recombination hotspots** where SPO11 makes double-strand breaks; **γ-H2A.X** marks the breaks.
+    - Meiosis-specific cohesin (REC8) keeps homologues, then sister centromeres, together through two divisions.
+    - Unpaired regions are silenced (for example sex-chromosome inactivation).
+    - In animal sperm, most histones are replaced by **protamines** for extreme compaction; epigenetic marks are widely reprogrammed in gametes.
+
+    **Conclusion:** the nucleosome is not just packing material; it is a dynamic regulator that decides when genes are read, and that is rebuilt at every division to ensure faithful segregation and inheritance of gene-expression states.
+  more:
+    - |
+      **In simple words:** DNA is a very long thread wound on millions of tiny spools (nucleosomes). A gene on a tightly wound part cannot be read; where the thread is loosened, it can. The cell sticks chemical "tags" on the spools to say "open here" or "keep closed". When the cell divides, it winds everything up tight into chromosomes for safe transport, like packing a house into boxes for moving, and then unpacks in the new home, using the tags to remember which rooms were in use.
+    - |
+      **Why acetylation opens chromatin:** histone tails are positively charged and cling to negatively charged DNA. Adding an acetyl group cancels the positive charge, so the grip loosens. **Hook: "Acetyl = Active; Methyl on K9/K27 = Muted."** The same idea explains how identical DNA makes a leaf cell and a root cell different, and how plants "remember" winter (vernalisation) through histone marks on the *FLC* gene.
+
+2025-051-q26:
+  a: |
+    **RNA interference (RNAi)** is a conserved mechanism of **sequence-specific, post-transcriptional gene silencing** triggered by **double-stranded RNA (dsRNA)**. Discovered in *Caenorhabditis elegans* by **Andrew Fire and Craig Mello (1998; Nobel Prize 2006)**; earlier seen in petunia as "co-suppression".
+
+    **Mechanism**
+    1. **Trigger:** long dsRNA (viral, transposon-derived or introduced) or hairpin precursors appear in the cell.
+    2. **Dicing:** the RNase III enzyme **Dicer** cuts dsRNA into **siRNAs** of 21–23 nucleotides with 2-nucleotide 3′ overhangs. (For **miRNAs**: pri-miRNA is cut by Drosha in the nucleus to pre-miRNA, exported, then cut by Dicer.)
+    3. **RISC loading:** the siRNA duplex is loaded into the **RNA-induced silencing complex (RISC)** containing **Argonaute (Ago2)**.
+    4. **Strand selection:** the passenger strand is discarded; the **guide strand** stays.
+    5. **Targeting:** the guide strand base-pairs with the complementary mRNA.
+    6. **Silencing:** perfect pairing → Ago2 ("slicer") **cleaves the mRNA**, which is degraded. Partial pairing (typical of animal miRNAs) → **translation blocked** and mRNA destabilised.
+    7. **Amplification** (plants, nematodes): RNA-dependent RNA polymerase makes more dsRNA; the signal spreads systemically.
+
+    **Roles in eukaryotic cells**
+    - **Defence** against RNA viruses (very important in plants) and **transposons**: guards genome stability.
+    - **Regulation of development** by miRNAs (timing, leaf and flower patterning, stress responses).
+    - **Transcriptional silencing:** siRNAs guide **heterochromatin formation** and RNA-directed DNA methylation.
+
+    **Applications**
+
+    *Research:* gene knock-down to study gene function (functional genomics).
+
+    *Therapeutic*
+    - **Approved siRNA drugs:** **patisiran** (hereditary transthyretin amyloidosis, 2018), givosiran (acute hepatic porphyria), **inclisiran** (lowers LDL cholesterol by silencing PCSK9), lumasiran.
+    - Under development for **viral infections** (hepatitis B, HIV, RSV), **cancers** (silencing oncogenes), and neurodegenerative and genetic disorders (Huntington's disease).
+    - **Challenges:** delivery to the right tissue (lipid nanoparticles, GalNAc conjugates), stability, off-target effects, immune stimulation.
+
+    *Agriculture:* **Flavr Savr tomato** (delayed ripening), virus-resistant papaya, nematode-resistant tobacco (silencing of nematode genes), low-gossypol cotton seed, non-browning apple and potato, RNAi sprays against pests.
+  more:
+    - |
+      **In simple words:** a gene's message (mRNA) is like a photocopy of a recipe sent to the kitchen. RNAi is the cell's way of shredding a particular photocopy so the dish is never cooked. The cell is given a short matching piece of RNA as a "wanted poster". A protein machine (RISC) carries the poster around, finds any message that matches, and cuts it. The gene itself is untouched; only its message is destroyed.
+    - |
+      **Scissors and search party:** **Dicer dices** the double-stranded RNA into short pieces; **RISC with Argonaute slices** the matching mRNA. **Hook: "Dicer dices, Slicer slices."** **siRNA against miRNA:** siRNA matches perfectly and cuts one target; miRNA is the cell's own, matches loosely and quietens many targets. Why nature built it: viruses of plants often make double-stranded RNA, which a healthy cell never does, so dsRNA is a reliable alarm signal.
+
+2025-051-q27:
+  a: |
+    **Z-DNA – structure in brief**
+    - A **left-handed** double helix (B-DNA is right-handed), discovered by Alexander Rich and co-workers (1979).
+    - Sugar-phosphate backbone runs in a **zig-zag** (hence "Z"); **12 base pairs per turn**; narrow, deep minor groove and an almost flat major groove.
+    - Forms in **alternating purine–pyrimidine tracts**, especially (CG)ₙ and (CA/TG)ₙ; purines take the *syn* conformation.
+    - Higher in energy than B-DNA, so it is **unstable and transient**; stabilised by **negative supercoiling**, high salt, cytosine methylation, polyamines and Z-DNA-binding proteins.
+
+    **Molecular and regulatory roles**
+
+    1. **Relief of torsional stress during transcription.** A moving RNA polymerase leaves negative supercoils behind it; a B → Z flip absorbs this strain. Z-forming sequences are enriched **near transcription start sites**.
+    2. **Regulation of gene expression.** Z-DNA formation at promoters can keep nucleosomes off and hold chromatin open (for example *CSF1*, *c-MYC* promoters), or block factor binding; it acts as a **transcription-dependent switch** that reports gene activity.
+    3. **Chromatin remodelling.** Z-DNA does not readily wrap into nucleosomes, so it helps position nucleosomes and works with remodelling complexes such as SWI/SNF (BAF).
+    4. **Innate immunity and RNA editing.** Proteins with the **Zα domain** specifically recognise Z-DNA and Z-RNA: **ADAR1** (edits A to I in double-stranded RNA, preventing false immune alarms) and **ZBP1/DAI** (senses viral Z-nucleic acids and triggers interferon response and necroptosis). The poxvirus protein **E3L** uses a Zα domain to defeat this defence: evidence of an evolutionary arms race.
+    5. **Recombination and genome evolution.** Z-forming sequences are hotspots for recombination, deletions and translocations; they add to genetic variation (but also to instability in some cancers).
+    6. **Epigenetic links.** Cytosine methylation favours the Z form, connecting it to epigenetic regulation.
+
+    **Why conserved despite instability**
+    - The instability is the **advantage**: a structure that forms only under supercoiling and disappears when stress is relieved is an ideal **reversible, energy-sensing switch**. A permanent structure could not signal.
+    - Conservation of **Z-forming sequences at promoters** across eukaryotes and of the **Zα protein domain** from fish to humans (and in viruses) shows positive selection.
+    - Mutations in the Zα domain of ADAR1 cause human disease (Aicardi–Goutières syndrome), proving a functional role.
+
+    **Conclusion:** Z-DNA is not a laboratory curiosity. Its transient, stress-dependent formation serves transcription, chromatin organisation, immunity and genome evolution, and these benefits outweigh the cost of occasional instability.
+  more:
+    - |
+      **In simple words:** normal DNA is a right-handed spiral staircase. Z-DNA is a short stretch that flips to a left-handed, zig-zag form. It only flips when the DNA is being twisted hard, for example while a gene is being read, and flips back afterwards. Because it appears only at such moments, the cell uses it like a flag saying "this gene is busy". Special proteins look for that flag, including ones that help fight viruses.
+    - |
+      **Twist a telephone cord:** when you over-twist a coiled cord, one stretch suddenly kinks the other way to release the strain. That kink is what Z-DNA does for the helix behind RNA polymerase. **Hook: "Z = Zig-zag, left-handed, 12 per turn, GC repeats."** Compare B-DNA: right-handed, 10.5 base pairs per turn, smooth backbone. A-DNA is right-handed, 11 per turn, seen in dehydrated DNA and DNA–RNA hybrids.
+
+2025-051-q28:
+  a: |
+    ***Agrobacterium tumefaciens*** is a soil bacterium that naturally transfers a piece of its **Ti plasmid** (the **T-DNA**, bounded by 25 bp left and right borders) into the plant nuclear genome with the help of its ***vir* genes**. In disarmed vectors the tumour genes are replaced by the gene of interest.
+
+    **Advantages of *Agrobacterium*-mediated gene transfer**
+    1. **Natural and efficient system:** it is the bacterium's own mechanism, giving a **high frequency of stable transformation**.
+    2. **Low copy number:** usually **one or a few copies** of the transgene are inserted, which reduces **gene silencing** and gives stable expression.
+    3. **Defined, precise transfer:** only the DNA between the T-DNA borders is transferred, with **little rearrangement**; the insert is delivered intact.
+    4. **Large DNA segments** can be transferred (up to 150 kb or more with BIBAC vectors).
+    5. **Stable integration and Mendelian inheritance:** the transgene behaves as a single dominant locus and passes to the progeny.
+    6. **Preferential insertion into transcriptionally active regions**, favouring good expression.
+    7. **Simple and inexpensive:** no costly equipment (unlike the gene gun); needs only bacterial culture and explants.
+    8. **Works with intact tissues:** leaf discs, cotyledons, embryos, calli; **no protoplasts needed**, so regeneration is easier and somaclonal variation less.
+    9. **In planta methods** such as **floral dip** (*Arabidopsis*) avoid tissue culture altogether.
+    10. **Versatile vectors:** binary vector system is easy to manipulate in *E. coli*; suitable for over-expression, RNAi, T-DNA tagging (insertional mutagenesis) and CRISPR delivery.
+    11. **Wide host range:** most dicots, and now many monocots (rice, maize, wheat) using super-virulent strains and **acetosyringone**.
+
+    **Limitation (for balance):** host range and genotype dependence, especially in some monocots and trees; bacteria must be removed with antibiotics after co-cultivation.
+
+    **Examples:** Bt cotton, Golden Rice, Flavr Savr tomato, Bt brinjal.
+  more:
+    - |
+      **In simple words:** *Agrobacterium* is nature's own genetic engineer. In the wild it injects a few of its genes into a plant to make the plant grow a gall and feed it. Scientists removed the harmful genes and put a useful gene in their place. The bacterium still does the delivery, neatly placing one clean copy of the gene into the plant's DNA. It is like using a trained courier instead of throwing parcels over the wall.
+    - |
+      **Courier against shotgun:** the gene gun fires DNA-coated gold particles into cells; it works on any species but often inserts many broken, jumbled copies that get silenced. *Agrobacterium* delivers one tidy copy with known ends. **Hook: "Clean, Cheap, Complete, Copy-few" – the 4 Cs of *Agrobacterium*.** Wounded plant cells release **acetosyringone**, the chemical signal that switches on the bacterium's *vir* genes; adding it in the lab lets even rice be transformed.
+
+2025-051-q29:
+  a: |
+    **Somaclonal variation** is the genetic and epigenetic variation that arises among plants regenerated from cell and tissue culture (Larkin and Scowcroft, 1981). At the DNA level it is assessed with **molecular markers** and sequencing.
+
+    **1. Hybridisation-based**
+    - **RFLP (Restriction Fragment Length Polymorphism):** DNA is cut with restriction enzymes, separated, Southern-blotted and probed. Detects point mutations at restriction sites, insertions, deletions; co-dominant and reliable but slow and needs much DNA.
+
+    **2. PCR-based, arbitrary primers**
+    - **RAPD (Random Amplified Polymorphic DNA):** single short random primers; quick and cheap; presence or absence of bands shows variation; dominant, less reproducible.
+    - **ISSR (Inter-Simple Sequence Repeat):** primers on microsatellite repeats; more reproducible than RAPD; widely used for **clonal fidelity testing** of micropropagated banana, cardamom, bamboo.
+    - **AFLP (Amplified Fragment Length Polymorphism):** restriction digestion + adapter ligation + selective PCR; scans hundreds of loci; highly sensitive.
+
+    **3. PCR-based, sequence-specific**
+    - **SSR / microsatellites:** variation in repeat number; co-dominant, highly polymorphic.
+    - **SCAR, SRAP, SCoT** markers for specific loci or genes.
+
+    **4. Markers for transposon activity**
+    - **IRAP, REMAP, SSAP, transposon display:** detect new insertions of retrotransposons activated by culture stress (for example *Tos17* in rice, *Tnt1* in tobacco).
+
+    **5. Methods for epigenetic change (DNA methylation)**
+    - **MSAP (Methylation-Sensitive Amplified Polymorphism):** uses the isoschizomers *Hpa*II and *Msp*I, which differ in sensitivity to cytosine methylation.
+    - **Bisulfite sequencing**, HPLC estimation of 5-methylcytosine. Example: the "mantled" abnormality of tissue-cultured oil palm is due to hypomethylation of the *Karma* transposon.
+
+    **6. Sequencing and genome-level methods**
+    - **SNP genotyping, whole-genome resequencing, genotyping-by-sequencing:** detect point mutations and indels directly.
+    - **Flow cytometry** (ploidy and DNA content) and array-CGH for copy-number change are used alongside.
+
+    **Use:** to confirm **genetic fidelity** (true-to-type plants) in commercial micropropagation, and to identify useful variants for crop improvement.
+  more:
+    - |
+      **In simple words:** plants grown from tissue culture are supposed to be exact copies, like photocopies. But sometimes the copies come out with small changes in their DNA. We cannot always see these changes in the plant, so we compare the "DNA fingerprints" of the copies with the mother plant. If the band patterns match, the plants are true copies; an extra or missing band means a variant.
+    - |
+      **Choosing a tool:** quick and cheap screening → **RAPD, ISSR**; many loci, high power → **AFLP**; known loci → **SSR**; "is it methylation?" → **MSAP**; "did a jumping gene move?" → **IRAP/REMAP**; the full truth → **sequencing**. **Hook: "Culture stress wakes up jumping genes and changes methylation."** Good practice is to use two different marker systems before certifying clonal fidelity.
+
+2025-051-q30:
+  a: |
+    **Cybrids (cytoplasmic hybrids)** are cells or plants that contain the **nucleus of one parent** but the **cytoplasm (mitochondria and/or chloroplasts) of both parents or of the other parent**. They arise from protoplast fusion when one nucleus is eliminated or absent. (In a true somatic hybrid both nuclei fuse.)
+
+    **Methods of producing cybrids**
+    1. **Fusion of a normal protoplast with an enucleated protoplast (cytoplast).** Cytoplasts are made by high-speed centrifugation through a Percoll gradient with **cytochalasin B**.
+    2. **Donor–recipient method (most common).** The nucleus of the cytoplasm donor is inactivated by **X-rays or gamma rays**; the recipient may be treated with **iodoacetamide** (metabolic inhibitor) so that only fusion products survive.
+    3. **Fusion of a normal protoplast with a microprotoplast / subprotoplast** containing little or no nuclear material.
+    4. **Selective elimination of one nucleus** from the heterokaryon after normal fusion, or elimination of one parent's chromosomes during later divisions.
+    5. **Failure of nuclear fusion** in the heterokaryon followed by segregation of nuclei at cell division, giving cells with one nucleus and mixed cytoplasm.
+    6. **Fusion using protoplasts of haploid/nurse or albino lines** and selection based on organelle markers.
+
+    Fusion itself is induced by **PEG (polyethylene glycol)**, high pH–high Ca²⁺, or **electrofusion**.
+
+    **Applications**
+    - Transfer of **cytoplasmic male sterility (CMS)**, for example from *Raphanus* (Ogura) to *Brassica napus*, and in rice, tobacco, citrus.
+    - Transfer of **herbicide resistance** coded by chloroplast DNA (atrazine resistance in *Brassica*).
+    - Transfer of disease resistance or antibiotic resistance markers (streptomycin).
+    - Creating new **nucleus–cytoplasm combinations** and recombinant mitochondrial genomes in a single step, instead of many generations of back-crossing.
+    - Study of organelle genetics and nucleo-cytoplasmic interaction.
+  more:
+    - |
+      **In simple words:** a cell has a "head office" (nucleus) and small "power stations and kitchens" (mitochondria and chloroplasts) in the cytoplasm, which have a little DNA of their own. A cybrid keeps the head office of plant A but takes in the power stations of plant B. So we can add one useful cytoplasmic trait, such as male sterility for making hybrid seed, without disturbing the plant's main genes.
+    - |
+      **Hybrid against cybrid:** hybrid = nucleus A + nucleus B + both cytoplasms. Cybrid = **one nucleus + mixed or foreign cytoplasm**. **Hook: "Cy-brid = Cytoplasm hybrid."** In ordinary crossing the cytoplasm comes only from the mother, so mixing two cytoplasms is impossible; protoplast fusion is the only route. Transferring CMS by back-crossing takes 6–8 generations; cybridisation does it in one.
+
+2025-051-q31:
+  a: |
+    **RT-PCR (Reverse Transcription Polymerase Chain Reaction)** is a technique to **detect and amplify RNA** by first converting it into complementary DNA (cDNA) and then amplifying the cDNA by PCR.
+
+    **Principle:** *Taq* DNA polymerase cannot copy RNA. So **reverse transcriptase** (an RNA-dependent DNA polymerase from retroviruses, for example AMV or M-MLV) first makes cDNA, which then serves as the PCR template.
+
+    **Steps**
+    1. **RNA isolation:** total RNA or mRNA is extracted (for example with TRIzol), treated with DNase to remove genomic DNA; RNase-free conditions are essential.
+    2. **Reverse transcription (first-strand cDNA synthesis):** RNA + primer + reverse transcriptase + dNTPs at 42–50 °C. Primers may be **oligo(dT)** (binds the poly-A tail of mRNA), **random hexamers**, or **gene-specific primers**.
+    3. **PCR amplification of cDNA:** with gene-specific forward and reverse primers and *Taq* polymerase, through 25–40 cycles of **denaturation (94 °C), annealing (50–60 °C) and extension (72 °C)**.
+    4. **Detection:** agarose gel electrophoresis of the product (end-point RT-PCR), or real-time fluorescence.
+
+    **Formats**
+    - **One-step:** reverse transcription and PCR in the same tube (fast, less contamination; used in diagnostics).
+    - **Two-step:** cDNA made first, then used in separate PCRs (flexible; cDNA can be stored).
+
+    **Quantitative version (RT-qPCR)**
+    - Product is measured in every cycle using **SYBR Green** dye or **TaqMan probes**.
+    - The **Ct (cycle threshold)** value is inversely related to the starting amount of RNA.
+    - Expression is normalised to a reference gene (actin, GAPDH, ubiquitin).
+
+    **Controls:** no-RT control (detects DNA contamination), no-template control, internal reference gene.
+
+    **Applications**
+    - Study of **gene expression** (which genes are on, where and when).
+    - Diagnosis of **RNA viruses**: SARS-CoV-2, HIV, dengue, Nipah; plant viruses and viroids.
+    - **cDNA cloning** and library construction; detection of splice variants.
+    - Confirming transgene expression in transgenic plants.
+    - Cancer diagnosis (fusion transcripts such as BCR-ABL).
+
+    **Note:** "RT" here means reverse transcription; real-time PCR is properly abbreviated qPCR.
+  more:
+    - |
+      **In simple words:** ordinary PCR is a photocopier that works only on DNA. Many things we want to study are RNA: the messages of active genes, and viruses like the corona virus. So we first use a special enzyme to rewrite the RNA as DNA, and then photocopy that DNA millions of times until there is enough to see. If a band appears, the RNA was present.
+    - |
+      **Two enzymes, two jobs:** reverse transcriptase is the **translator** (RNA → DNA, once); *Taq* polymerase is the **photocopier** (DNA → many DNA). **Hook: "RT first, PCR next."** In a COVID test report, a **low Ct value means a lot of virus** (the signal crossed the threshold after few cycles); a high Ct means little virus. Reverse transcriptase was discovered by Temin and Baltimore (1970), overturning the idea that information flows only from DNA to RNA.
+
+2025-051-q32:
+  a: |
+    | Abbreviation | Expansion | Location | Mandate |
+    |---|---|---|---|
+    | **(1) IRRI** | **International Rice Research Institute** | Los Baños, Philippines (1960) | Rice research; released IR8 "miracle rice"; holds the world's largest rice gene bank |
+    | **(2) ICRISAT** | **International Crops Research Institute for the Semi-Arid Tropics** | Patancheru, Hyderabad, India (1972) | Sorghum, pearl millet, finger millet, chickpea, pigeon pea, groundnut |
+    | **(3) IIHR** | **Indian Institute of Horticultural Research** | Hesaraghatta, Bengaluru (1967; ICAR) | Fruits, vegetables, ornamental and medicinal crops |
+    | **(4) IPGRI** | **International Plant Genetic Resources Institute** | Rome, Italy (formerly IBPGR; now Bioversity International) | Conservation and use of plant genetic resources |
+    | **(5) CPCRI** | **Central Plantation Crops Research Institute** | Kasaragod, Kerala (1970; ICAR) | Coconut, arecanut and cocoa |
+  more:
+    - |
+      **In simple words:** these are five famous research centres for crops. IRRI works on rice and gave Asia its high-yielding rice. ICRISAT works on crops of dry lands such as millets and pulses. IIHR works on fruits, vegetables and flowers. IPGRI looks after the world's seed collections. CPCRI, in our own Kasaragod, works on coconut, arecanut and cocoa.
+    - |
+      **Tricky letters to get right:** in ICRISAT the "C" is **Crops** and "SAT" is **Semi-Arid Tropics**; in IPGRI the "PGR" is **Plant Genetic Resources**. **International** ones start with "I" for International (IRRI, ICRISAT, IPGRI: all part of the CGIAR network); **IIHR** starts with "Indian" and **CPCRI** with "Central" (both under ICAR). **Hook for CPCRI: "Coconut People's Centre – Kasaragod."**
+
+2025-051-q33:
+  a: |
+    **Bonsai** is the Japanese art of growing artistically shaped, miniature trees in shallow containers (*bon* = tray, *sai* = planting). Styles are classified mainly by the **form and angle of the trunk**, the number of trunks and the setting.
+
+    **A. Based on the trunk (basic styles)**
+
+    | Style (Japanese name) | Features |
+    |---|---|
+    | **Formal upright (*Chokkan*)** | Straight, vertical, tapering trunk; branches evenly arranged; conical outline |
+    | **Informal upright (*Moyogi*)** | Trunk with gentle curves; apex above the base |
+    | **Slanting (*Shakan*)** | Trunk leans at 60–80° to the ground; roots strong on the opposite side |
+    | **Semi-cascade (*Han-kengai*)** | Trunk bends down to the rim of the pot or just below, not below its base |
+    | **Cascade (*Kengai*)** | Trunk hangs down below the base of the pot, like a tree on a cliff |
+    | **Windswept (*Fukinagashi*)** | Trunk and all branches swept to one side, as if by strong wind |
+    | **Broom (*Hokidachi*)** | Straight trunk with fine branches spreading like an upturned broom |
+    | **Literati (*Bunjin*)** | Tall, slender, twisting trunk with foliage only near the top |
+    | **Driftwood (*Sharimiki*)** | Parts of the trunk bare and bleached (deadwood) |
+
+    **B. Based on the number of trunks**
+    - **Twin trunk (*Sokan*)** – two trunks from one root.
+    - **Clump / multi-trunk (*Kabudachi*)** – several trunks from one root.
+    - **Raft (*Ikadabuki*)** – a fallen trunk with branches growing up as separate trees.
+    - **Forest / group planting (*Yose-ue*)** – many trees in one tray.
+
+    **C. Based on the setting**
+    - **Root-over-rock (*Sekijoju*)** – roots clasp a rock and enter the soil.
+    - **Clinging-to-rock (*Ishizuki*)** – tree grows in a crevice of the rock.
+    - **Exposed root (*Neagari*)**.
+    - **Landscape (*Saikei*)** – a miniature scene.
+
+    **D. Based on size:** mame (up to 15 cm), small (shohin, 15–25 cm), medium (up to 60 cm), large (above 60 cm).
+
+    **Suitable plants:** *Ficus* species (banyan, peepal), *Bougainvillea*, juniper, pine, tamarind, *Murraya*, pomegranate, Chinese elm.
+  more:
+    - |
+      **In simple words:** a bonsai is a real tree kept small in a tray by pruning roots and branches and wiring them into shape. The style simply describes which tree in nature it copies: a tree standing straight in a field, a tree leaning in the wind, a tree hanging off a cliff, or a small forest. The angle of the trunk is the easiest clue to the style.
+    - |
+      **Picture the trunk angle turning like a clock hand:** straight up = formal upright; slightly wavy = informal upright; tilted = slanting; dipping to the pot rim = semi-cascade; hanging below the pot = cascade. **Hook: "Up, Wavy, Lean, Dip, Drop."** Add windswept (all one side) and broom (umbrella) and you have the seven most-asked styles. Bonsai began in China as *penjing* and was refined in Japan.
+
+2025-051-q34:
+  a: |
+    **Definition:** a **synthetic variety** is a variety produced by **crossing in all combinations a number of lines (inbreds, clones or sibbed lines) that have been tested for good general combining ability (GCA)**, and thereafter maintained by **open pollination in isolation**. Proposed by Hayes and Garber (1919). Used in cross-pollinated crops: maize, pearl millet, lucerne, forage grasses, sunflower, cole crops.
+
+    **Methods (steps) of production**
+
+    **1. Evaluation of lines for GCA**
+    - Parental lines may be inbreds, short-term inbreds, clones or open-pollinated selections.
+    - GCA is tested by **top cross** (line × common tester), **polycross** (clones inter-pollinating at random, common in forages) or single-cross evaluation.
+    - Usually **4 to 10 lines** with the best GCA are selected.
+
+    **2. Production of the synthetic**
+    - **(a) Equal seed mixture method:** equal quantities of seed of all selected lines are **mixed and sown in isolation**; open pollination gives random intercrossing. Seed harvested is the **Syn₁** generation.
+    - **(b) All possible crosses method:** all possible single crosses among the lines are made by hand (diallel, n(n−1)/2 crosses); **equal seed from each cross is bulked** to form Syn₁. More uniform representation of the parents.
+
+    **3. Multiplication**
+    - Syn₁ is grown in isolation and open-pollinated to give **Syn₂**, then Syn₃; usually Syn₂ or Syn₃ seed is distributed to farmers.
+    - Performance prediction (Wright's formula): **F₂ = F₁ − (F₁ − P)/n**, where n is the number of parental lines.
+
+    **4. Maintenance:** by open pollination in isolation, or reconstituted from the parental lines every few years.
+
+    **Merits**
+    1. **Farmers can save their own seed** for several years; no need to buy fresh seed each season as with hybrids.
+    2. **Seed is cheaper** and seed production simpler than hybrid seed production.
+    3. Exploits **heterosis** partly (GCA / additive effects) and suits crops where hybrid seed is impractical (forages).
+    4. **Broad genetic base** gives wider adaptability and more stable yield and disease resistance than hybrids.
+    5. Good for regions with weak seed industry and marginal environments.
+    6. Can be further improved by population improvement, and serves as a reservoir of genes.
+
+    **Limitation:** yields less than the best single or double cross hybrids because only GCA is exploited; performance declines somewhat in later generations.
+
+    **Difference from a composite:** a composite is a mixture of lines **not tested for combining ability** and cannot be exactly reconstituted.
+  more:
+    - |
+      **In simple words:** a breeder picks a small team of parent plants that are known to give good children with almost any partner. These are grown together in a separate field and allowed to cross freely by wind or insects. The mixed seed is the synthetic variety. Because it is a well-mixed population, the farmer can keep seed from the crop and sow it again, unlike hybrid seed which must be bought every year.
+    - |
+      **Why the prediction formula makes sense:** with n parents mated at random, a fraction 1/n of the matings is in effect "selfing", which loses hybrid vigour. So more parents means less loss, but adding weaker parents lowers the average: hence the usual 4–10 lines. **Hook: "Synthetic = Selected for GCA + Seed can be Saved."** Composite = same idea but parents **not** tested.
+
+2025-051-q35:
+  a: |
+    **Natural regeneration:** renewal of a forest crop by **self-sown seed, coppice shoots or root suckers** from the existing stand.
+    **Artificial regeneration:** renewal by **sowing, planting or other artificial means** (afforestation on new land, reforestation on old forest land).
+
+    **Comparison**
+
+    | Aspect | Natural regeneration | Artificial regeneration |
+    |---|---|---|
+    | Source | Seed trees, coppice, suckers on site | Nursery seedlings, direct sowing, cuttings, clones |
+    | Species choice | Limited to what is present | Any desired or new species |
+    | Genetic stock | Local, adapted; wide diversity | Selected or improved stock; narrow base |
+    | Composition | Mixed, uneven-aged | Often pure, even-aged |
+    | Cost | Low | High (nursery, planting, tending) |
+    | Time and certainty | Slow, depends on seed years; uncertain | Quick, sure establishment |
+    | Density and spacing | Irregular | Controlled, uniform |
+    | Soil and site | Little disturbance | Site preparation disturbs soil |
+    | Pests and disease | Lower risk | Higher risk in monocultures |
+
+    **Advantages of natural regeneration**
+    - Cheap; preserves native biodiversity, soil, microclimate and local gene pool.
+    - Mixed stands are more resilient and give varied products and wildlife habitat.
+
+    **Challenges**
+    - Irregular seed years, poor seed dispersal and germination, weeds (for example *Lantana*, *Mikania*), grazing, fire.
+    - Slow, patchy stocking; little control over species mix or quality; needs skilled silvicultural systems (shelterwood, selection).
+
+    **Advantages of artificial regeneration**
+    - Rapid restocking of degraded or blank areas; choice of fast-growing or valuable species (teak, eucalyptus, bamboo).
+    - Use of genetically improved planting material; uniform crop, easy management and higher yield.
+
+    **Challenges**
+    - Costly and labour-intensive; monocultures lower biodiversity and are prone to pests and fire.
+    - Site–species mismatch, exotic species problems, soil and water impacts.
+
+    **In sustainable forest management**
+    - **Prefer natural regeneration** in natural forests and protected areas; use **assisted natural regeneration (ANR)**: protection from fire and grazing, weeding, soil working, gap planting.
+    - Use **artificial regeneration** for degraded lands, plantations for industrial wood and where natural regeneration fails, preferably with **mixed native species**.
+    - A judicious combination (enrichment planting within natural stands) balances ecology, economy and community needs.
+  more:
+    - |
+      **In simple words:** a forest can renew itself, as seeds fall and saplings come up under the old trees: that is natural regeneration. Or people can raise seedlings in a nursery and plant them: that is artificial regeneration. Nature's way is cheap and gives a rich, mixed forest, but it is slow and unsure. Planting is quick and tidy, but costly, and a single-species plantation is not a real forest.
+    - |
+      **Kerala examples:** teak plantations at Nilambur (the world's first, 1840s, Conolly's Plot) are artificial regeneration; evergreen forests of Silent Valley renew naturally. **Middle path = ANR**, which is like helping a child who is already learning: remove the obstacles (weeds, fire, cattle) and let nature do the rest. **Hook: "Natural = cheap, diverse, slow; Artificial = costly, uniform, fast."**
+
+2025-051-q36:
+  a: |
+    **Concept**
+    **Joint Forest Management (JFM)** is a partnership between the **State Forest Department and local village communities** for the protection, regeneration and management of forests, in which the community shares **responsibilities and benefits**.
+
+    **Origin and policy basis**
+    - Roots in the **Arabari experiment** (West Bengal, 1972, Dr A. K. Banerjee) and Sukhomajri (Haryana).
+    - **National Forest Policy, 1988** stressed people's participation.
+    - **JFM Circular of 1 June 1990** (Ministry of Environment and Forests); revised guidelines in 2000 and 2002.
+
+    **Main features**
+    - Village-level **JFM Committees (JFMCs)**; in Kerala **Vana Samrakshana Samithis (VSS)** and Eco-Development Committees (EDCs) under **Participatory Forest Management**.
+    - A **micro-plan** is prepared jointly; a memorandum of understanding fixes duties.
+    - Community protects the forest from fire, grazing and illicit felling.
+    - **Benefits:** free or concessional access to NTFPs, fuelwood, fodder, and a **share (often 25–50 %) of the final timber harvest**; wage employment.
+    - Mandatory **representation of women** (at least one-third to half of members).
+    - Later strengthened through **Forest Development Agencies** and the National Afforestation Programme.
+
+    **Role in forest conservation**
+    - Regeneration of large areas of **degraded forest** (over 1 lakh committees managing about 22 million hectares).
+    - Reduced illegal felling, encroachment, grazing and fires through social fencing.
+    - Improved forest cover, biodiversity, soil and water conservation.
+    - Better relations between forest staff and people; livelihood support through NTFPs and ecotourism (for example Periyar Tiger Reserve EDCs, Thenmala).
+    - Empowerment of women and tribal communities.
+
+    **Challenges in implementation**
+    - **Unequal partnership:** Forest Department retains control; committees often lack legal status and real decision-making power.
+    - **Inequitable benefit sharing;** elite capture; delayed or uncertain timber returns.
+    - Weak participation of women, landless and marginal groups in practice.
+    - Dependence on project funds; committees become inactive when funding ends.
+    - Conflicts within and between villages over boundaries and rights; overlap and tension with the **Forest Rights Act, 2006** and Panchayati Raj institutions.
+    - Focus on degraded forests only; inadequate training, monitoring and marketing support for NTFPs.
+
+    **Way forward:** legal backing for committees, secure tenure and fair sharing, convergence with FRA community forest rights and gram sabhas, capacity building and value addition of NTFPs.
+  more:
+    - |
+      **In simple words:** earlier the forest belonged only to the government, and villagers were treated as trespassers. Guards could never watch every tree. JFM changed the deal: "You villagers help protect and regrow this forest, and you get a share of what it produces." When people gain from the forest standing, they become its guards. It works well when the sharing is fair and people have a real say.
+    - |
+      **The Arabari story:** a forest officer in West Bengal found his sal forest trials failing because villagers kept cutting and grazing. He offered 618 families work plus 25 % of the final harvest if they protected it. The degraded forest recovered within years. **Hook: "Care and Share" – people care for the forest, government shares the benefit.** For Kerala answers, always use the terms **VSS** and **EDC**.
+
+2025-051-q37:
+  a: |
+    **Concept of sustained yield**
+    Sustained yield is the **regular, continuous supply of forest produce in more or less equal annual or periodic quantities, in perpetuity, without impairing the productive capacity of the forest**. In short: **harvest only the increment (interest), never the growing stock (capital).**
+
+    **Principles**
+    1. **Removal must not exceed growth:** the annual cut is limited to the annual increment (annual allowable cut).
+    2. **Normal forest as the ideal:** a forest with a **normal series of age gradations (or age classes), normal growing stock and normal increment**, so that an equal area or volume matures each year.
+    3. **Continuity of production (perpetuity):** every area felled must be **regenerated** promptly.
+    4. **Maintenance of site productivity:** soil and water are protected.
+    5. **Regulation of yield:** by area, volume or increment (for example von Mantel's formula: annual yield = 2 × growing stock ÷ rotation).
+    6. **Stability and regularity:** steady supply to industry and steady employment and revenue.
+
+    Forms: annual, periodic (intermittent) and integrated sustained yield; "progressive yield" where the stock is being built up.
+
+    **Limitations**
+    - **Timber-centred:** ignores non-timber products, wildlife, water, carbon, recreation and local needs.
+    - The **normal forest is a theoretical ideal**, rarely found; natural forests are irregular.
+    - **Rigid:** does not respond to changing markets, technology or social demands.
+    - **Long rotations and uncertainty:** fire, cyclones, pests, climate change and encroachment upset calculations.
+    - **Poor data** on growth and stock; increment hard to measure in mixed tropical forests.
+    - Tends to favour **even-aged monocultures**, reducing biodiversity and resilience.
+    - Sustaining volume does not guarantee sustaining **quality, species composition or ecosystem health**.
+
+    **How modern silvicultural practices address these**
+    - **Sustainable Forest Management (SFM)** and **multiple-use / ecosystem-based management**: sustain all goods and services, not just timber; criteria and indicators (Bhopal–India process).
+    - **Continuous cover forestry, selection and irregular shelterwood systems; close-to-nature silviculture**: keep mixed, uneven-aged stands.
+    - **Reduced impact logging**, retention of seed trees, habitat trees and riparian buffers.
+    - **Mixed-species plantations, assisted natural regeneration**, enrichment planting.
+    - **Adaptive management** with remote sensing, GIS, LiDAR and continuous forest inventory for accurate growth data.
+    - **Tree improvement**, high-yield short-rotation plantations and agroforestry outside forests to take pressure off natural forests.
+    - **Forest certification (FSC, PEFC)** and community participation (JFM).
+    - Climate-smart silviculture: carbon management, fire and pest risk planning.
+  more:
+    - |
+      **In simple words:** treat the forest like a fixed deposit in a bank. If you spend only the interest every year, the deposit lasts for ever. If you dip into the deposit, one day there is nothing left. In a forest the deposit is the standing trees and the interest is the new wood they grow each year. Sustained yield means cutting only as much as grows. The modern view adds: the forest gives much more than wood, so sustain water, wildlife and people's needs too.
+    - |
+      **Normal forest pictured:** a teak plantation on a 50-year rotation divided into 50 equal blocks aged 1 to 50 years. Each year the 50-year-old block is felled and replanted, so the yield is the same every year, for ever. **Hook: "Cut the interest, keep the capital."** The idea came from German foresters (von Carlowitz, 1713, who coined *Nachhaltigkeit*: sustainability) and reached India through Dietrich Brandis.
+
+2025-051-q38:
+  a: |
+    **NTFPs (Non-Timber Forest Products)** are all biological products other than timber obtained from forests: bamboo, canes, honey, wax, gums, resins, lac, tendu leaves, medicinal plants, fruits, nuts, oil seeds, spices, fibres, dyes, tannins, mushrooms.
+
+    **Importance in rural livelihoods**
+    - About **275 million people** in India depend on NTFPs; they provide **20–40 % of the annual income** of forest dwellers and far more for some tribal groups.
+    - **Food and nutrition security** in lean seasons (tubers, fruits, mushrooms, honey); primary **health care** from medicinal plants.
+    - **Seasonal employment**, especially for **women** and landless people; materials for housing, tools and crafts.
+    - **Safety net** in times of crop failure.
+    - Kerala: honey, *Garcinia* (kudampuli), wild pepper, cardamom, reeds, canes, *kunthirikkam* (dammar resin), collected by tribal communities and marketed through tribal co-operative societies and Vanasree.
+
+    **Importance in forest conservation**
+    - Gives the **standing forest an economic value**, an incentive to protect rather than convert it.
+    - Harvesting is generally **less destructive than logging**; forest structure and services remain.
+    - Underpins participatory management (JFM, community forest rights under the **Forest Rights Act, 2006**, which gives ownership of minor forest produce to gram sabhas; PESA Act, 1996).
+    - Preserves **traditional ecological knowledge**.
+
+    **Evaluation – the risks**
+    - **Over-harvesting and destructive methods** (lopping whole branches, uprooting, burning for honey or tendu) threaten species such as *Saraca asoca*, *Coscinium fenestratum*, *Rauvolfia*.
+    - Middlemen capture most of the value; prices are low and unstable; poor storage and processing.
+    - Insecure tenure encourages "collect before others do".
+
+    **How sustainable harvesting contributes**
+
+    *To biodiversity conservation*
+    - Harvest within the **regeneration capacity**: quotas, leaving a share of fruits and seeds, **rotational harvesting**, closed seasons, non-destructive techniques (scientific tapping of gum, honey without killing colonies).
+    - Monitoring of populations, resource mapping and participatory micro-plans.
+    - **Cultivation / domestication** of high-demand species (medicinal plants, bamboo) to reduce pressure on wild stock.
+    - Maintains habitat, pollinators, seed dispersers and ecosystem services.
+
+    *To economic development*
+    - **Value addition** at source (grading, processing, packaging), collectives and SHGs: **Van Dhan Vikas Kendras**, TRIFED, LAMPS.
+    - **Minimum Support Price for Minor Forest Produce**; certification (organic, FairWild), geographical indications and eco-labelling for better markets.
+    - Stable, diversified income reduces distress migration and dependence on illegal felling.
+
+    **Conclusion:** NTFPs link livelihood and conservation, but only when harvest is ecologically regulated, tenure is secure and collectors get a fair price. Otherwise commercialisation can itself degrade the forest.
+  more:
+    - |
+      **In simple words:** a forest is worth much more than its wood. People living near it gather honey, fruits, bamboo, medicinal herbs, gums and leaves to eat, use and sell. If they earn a steady income from a living forest, they have every reason to keep it standing. But they must harvest carefully: take some fruit and leave some for seed, take honey without burning the hive, cut a branch and not the tree.
+    - |
+      **The goose and the golden eggs:** timber logging kills the goose; NTFP collection takes the eggs. But taking every egg (all the seeds, all the roots) also ends the line. **Hook: "Take the interest, leave the seed."** Useful scheme names for the exam: **Van Dhan Yojana, TRIFED, MSP for MFP, FRA 2006**. Example of value addition: tribal honey from Kerala's forests branded and sold through Vanasree outlets fetches several times the raw price.
