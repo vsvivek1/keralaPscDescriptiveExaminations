@@ -1,0 +1,521 @@
+"2021-189-q1":
+  "a": |
+    **Claim.** If a field F has characteristic 0, then F is infinite.
+
+    **Proof.**
+    - Define φ : ℤ → F by φ(n) = n·1 (1 added to itself n times, with negatives for n < 0). φ is a ring homomorphism.
+    - Characteristic 0 means n·1 ≠ 0 for every n ≠ 0. So the kernel of φ is {0}, and φ is **one to one**.
+    - Hence F contains a copy of ℤ, namely {…, −1, 0, 1, 2, …}, all distinct.
+    - ℤ is infinite, so F is infinite. ∎
+
+    **Remark.** Since F is a field it even contains the quotients m·1 / n·1, so it contains a copy of ℚ (the prime subfield).
+
+    **Contrapositive view.** A finite field has only finitely many elements, so the list 1, 1+1, 1+1+1, … must repeat. If m·1 = n·1 with m > n then (m − n)·1 = 0, so the characteristic is positive (in fact a prime).
+  "steps":
+  - "**Step 1.** Write down the map n ↦ n·1 from ℤ into F."
+  - "**Step 2.** Use characteristic 0: only n = 0 goes to 0, so the map is injective."
+  - "**Step 3.** An injective image of the infinite set ℤ lies in F, so F is infinite."
+  "more":
+  - |
+    **In simple words:** Keep adding 1 to itself. Characteristic 0 says you never come back to 0, so you never repeat. A list that never repeats needs infinitely many elements.
+  - |
+    **Hook:** **Never back to zero, so never ends.** Char 0 means ℤ (and ℚ) sits inside F.
+"2021-189-q2":
+  "a": |
+    **Answer: Yes.** Every field F has an extension of infinite degree.
+
+    **Construction.** Take **F(x)**, the field of rational functions p(x)/q(x) with p, q in F[x], q ≠ 0.
+    - F(x) is a field containing F (as the constants).
+    - The elements 1, x, x², x³, … are **linearly independent over F**: a finite combination a₀ + a₁x + … + aₙxⁿ = 0 forces every aᵢ = 0, by the definition of a polynomial.
+    - So [F(x) : F] = ∞.
+
+    **Notes**
+    - This extension is **transcendental**, not algebraic.
+    - An *algebraic* infinite extension need not exist: if F is algebraically closed (for example ℂ), its only algebraic extension is F itself. But F(x) still works.
+    - If F is finite, say F = 𝔽_p, the algebraic closure is also an infinite (algebraic) extension, since there is a field of pⁿ elements for every n.
+  "more":
+  - |
+    **In simple words:** Add a brand new symbol x that satisfies no equation at all. Then x, x², x³ and so on are all really new, so the bigger field is infinitely bigger.
+  - |
+    **Hook:** **Just add x.** F(x) always works, for every field.
+"2021-189-q3":
+  "a": |
+    **Integral.** I(p) = ∫₁^∞ t⁻ᵖ dt, p real.
+
+    **Case p ≠ 1.**
+    ∫₁ᴮ t⁻ᵖ dt = (B¹⁻ᵖ − 1)/(1 − p).
+    - If **p > 1**, then 1 − p < 0, so B¹⁻ᵖ → 0 as B → ∞, and I(p) = **1/(p − 1)**.
+    - If **p < 1**, then B¹⁻ᵖ → ∞, so the integral **diverges**.
+
+    **Case p = 1.**
+    ∫₁ᴮ dt/t = ln B → ∞, so it **diverges**.
+
+    **Result.**
+
+    | p | value |
+    |---|---|
+    | p > 1 | 1/(p − 1) |
+    | p ≤ 1 | diverges (+∞) |
+
+    This is the **p-test** for improper integrals, the continuous twin of the p-series Σ 1/nᵖ.
+  "steps":
+  - "**Step 1.** Integrate up to a finite limit B: for p ≠ 1 you get (B¹⁻ᵖ − 1)/(1 − p)."
+  - "**Step 2.** Let B → ∞. If p > 1 the power B¹⁻ᵖ dies, leaving 1/(p − 1)."
+  - "**Step 3.** If p < 1 the power blows up, and if p = 1 you get ln B which also blows up. So the integral diverges for p ≤ 1."
+  "more":
+  - |
+    **In simple words:** The curve 1/tᵖ must fall fast enough for the area under its endless tail to be finite. "Fast enough" means p bigger than 1. At p = 1 it just misses.
+  - |
+    **Hook:** **p > 1 passes, p ≤ 1 fails.** Value is 1/(p − 1).
+"2021-189-q4":
+  "a": |
+    **Setup.** "v is a harmonic conjugate of u" means u + iv is analytic, so the Cauchy-Riemann equations hold:
+
+    uₓ = v_y and u_y = −vₓ  …(1)
+
+    "u is a harmonic conjugate of v" means v + iu is analytic:
+
+    vₓ = u_y and v_y = −uₓ  …(2)
+
+    **Combine.**
+    - From (1) and (2): uₓ = v_y = −uₓ, so **uₓ = 0**.
+    - From (1) and (2): u_y = −vₓ = −u_y, so **u_y = 0**.
+    - Then vₓ = 0 and v_y = 0 as well.
+
+    On a connected domain (here the whole plane), all partial derivatives zero means **u and v are constants**. Conversely any pair of real constants works.
+
+    **So the set is** { f(z) = a + ib : a, b real } , which is in one to one correspondence with ℂ (or ℝ²).
+
+    **Cardinality = c = 2^ℵ₀**, the cardinality of the continuum (uncountable).
+  "more":
+  - |
+    **In simple words:** Rotating a function by 90 degrees and still getting an analytic function both ways is too much to ask. Only the "flat" functions, the constants, survive. There are as many constants as complex numbers.
+  - |
+    **Hook:** **Each is the other's conjugate only if both are constant.** Count of constants = continuum.
+"2021-189-q5":
+  "a": |
+    **Find** the remainder of 6ⁿ⁺² + 7²ⁿ⁺¹ on division by 43.
+
+    **Working (mod 43).**
+    - 6ⁿ⁺² = 36·6ⁿ.
+    - 7²ⁿ⁺¹ = 7·49ⁿ, and 49 ≡ 6 (mod 43), so 7²ⁿ⁺¹ ≡ 7·6ⁿ.
+    - Sum ≡ 36·6ⁿ + 7·6ⁿ = **43·6ⁿ ≡ 0 (mod 43)**.
+
+    **Remainder = 0** for every n ≥ 0.
+
+    **Check.** n = 0: 36 + 7 = 43 ✓. n = 1: 216 + 343 = 559 = 43 × 13 ✓.
+
+    *(Induction also works: assume true for n; then 6ⁿ⁺³ + 7²ⁿ⁺³ = 6(6ⁿ⁺² + 7²ⁿ⁺¹) + 43·7²ⁿ⁺¹.)*
+  "steps":
+  - "**Step 1.** Split the powers: 6ⁿ⁺² = 36·6ⁿ and 7²ⁿ⁺¹ = 7·49ⁿ."
+  - "**Step 2.** Reduce 49 mod 43 to get 6. So the second term is 7·6ⁿ."
+  - "**Step 3.** Add: (36 + 7)·6ⁿ = 43·6ⁿ, which is divisible by 43. Remainder 0."
+  - "**Step 4.** Test with n = 0: 36 + 7 = 43. Correct."
+  "more":
+  - |
+    **In simple words:** The trick is that 49 and 6 leave the same remainder when divided by 43. So 7 squared can be swapped for 6, and then 36 + 7 = 43 pops out.
+  - |
+    **Hook:** **49 is 6 in disguise (mod 43).** 36 + 7 = 43, remainder 0.
+"2021-189-q6":
+  "a": |
+    **Claim.** The centre Z of Mₙ(F) is { λI : λ in F }, and Z ≅ F.
+
+    **Proof.**
+    Let Eᵢⱼ be the matrix with 1 in position (i, j) and 0 elsewhere. Let A = (aₖₗ) be in the centre.
+
+    1. A·Eᵢⱼ has only column j non-zero, and that column is **column i of A**.
+    2. Eᵢⱼ·A has only row i non-zero, and that row is **row j of A**.
+    3. A·Eᵢⱼ = Eᵢⱼ·A. Compare entries:
+       - Entry (i, j): aᵢᵢ = aⱼⱼ. So **all diagonal entries are equal**, say λ.
+       - Entry (k, j) with k ≠ i: left side is aₖᵢ, right side is 0. So **every off-diagonal entry is 0**.
+    4. Hence A = λI. Conversely λI commutes with everything.
+
+    **Isomorphism.** φ : F → Z, φ(λ) = λI.
+    - φ(λ + μ) = φ(λ) + φ(μ), φ(λμ) = φ(λ)φ(μ), φ(1) = I.
+    - One to one (λI = 0 gives λ = 0) and onto by the above.
+
+    So Z(Mₙ(F)) ≅ F. ∎
+  "steps":
+  - "**Step 1.** Take A in the centre and the unit matrices Eᵢⱼ."
+  - "**Step 2.** Compute A·Eᵢⱼ (column i of A moved to column j) and Eᵢⱼ·A (row j of A moved to row i)."
+  - "**Step 3.** Equate: diagonal entries all equal, off-diagonal entries zero. So A = λI."
+  - "**Step 4.** Send λ to λI. This is a ring isomorphism from F onto the centre."
+  "more":
+  - |
+    **In simple words:** Which matrices get along with every other matrix? Only the ones that just stretch everything by the same amount, that is, a number times the identity. So the centre is really just the numbers of F.
+  - |
+    **Hook:** **Centre = scalars.** Test against the "one-spot" matrices Eᵢⱼ and everything else is forced.
+"2021-189-q7":
+  "a": |
+    **Answer: n + 1 similarity classes.**
+
+    **Explanation.**
+    1. A is idempotent: A² = A. So A satisfies x² − x = x(x − 1).
+    2. The minimal polynomial divides x(x − 1), which is a product of **distinct linear factors** over any field (0 ≠ 1). Hence A is **diagonalisable**, with eigenvalues in {0, 1}.
+    3. So A is similar to D_r = diag(1, …, 1, 0, …, 0) with r ones, where **r = rank A**.
+       (Directly: Fⁿ = Im A ⊕ Ker A, since v = Av + (v − Av), and A acts as the identity on Im A and as zero on Ker A.)
+    4. Similar matrices have the same rank, so D_r and D_s are similar only if r = s.
+    5. r can be 0, 1, 2, …, n.
+
+    **Therefore there are exactly n + 1 classes**, one for each rank. The classes of rank 0 and rank n are the single matrices 0 and I.
+  "steps":
+  - "**Step 1.** From A² = A the minimal polynomial divides x(x − 1)."
+  - "**Step 2.** Distinct roots 0 and 1 give diagonalisability: A is similar to diag(I_r, 0)."
+  - "**Step 3.** r is the rank, which similarity preserves."
+  - "**Step 4.** Rank can be 0, 1, …, n, so the count is n + 1."
+  "more":
+  - |
+    **In simple words:** An idempotent matrix is a projection: it keeps some directions and kills the rest. Up to a change of viewpoint, the only thing that matters is how many directions it keeps, anywhere from 0 to n.
+  - |
+    **Hook:** **Projection = "keep r, kill n − r".** r runs 0 to n, so n + 1 classes.
+"2021-189-q8":
+  "a": |
+    **Claim.** S₅ is not solvable.
+
+    **Proof.**
+    1. **A₅ is simple.** The conjugacy classes of A₅ have sizes 1 (identity), 15 (products of two 2-cycles), 20 (3-cycles), 12 and 12 (two classes of 5-cycles). A normal subgroup is a union of classes containing the identity, and its order must divide 60. Checking all sums 1 + (some of 15, 20, 12, 12): 13, 16, 21, 25, 28, 33, 36, 40, 45, 48 do not divide 60. Only 1 and 60 remain. So A₅ has no proper non-trivial normal subgroup.
+    2. **A₅ is not abelian**: (1 2 3)(3 4 5) ≠ (3 4 5)(1 2 3).
+    3. **A₅ is not solvable.** Its commutator subgroup [A₅, A₅] is normal in A₅, and is not trivial because A₅ is non-abelian. By simplicity [A₅, A₅] = A₅. So the derived series A₅ ⊇ A₅ ⊇ A₅ … never reaches {e}.
+    4. **Subgroups of solvable groups are solvable.** If S₅ were solvable, its subgroup A₅ would be solvable, a contradiction.
+
+    Hence S₅ is not solvable. ∎
+
+    **Equivalent view.** The derived series of S₅ is S₅ ⊇ A₅ ⊇ A₅ ⊇ …, which stalls at A₅.
+
+    **Why it matters.** By Galois theory this is the reason the general quintic equation cannot be solved by radicals (Abel-Ruffini).
+  "steps":
+  - "**Step 1.** Show A₅ is simple using class sizes 1, 15, 20, 12, 12 and Lagrange."
+  - "**Step 2.** A₅ is non-abelian, so its commutator subgroup is all of A₅ and the derived series never ends."
+  - "**Step 3.** So A₅ is not solvable."
+  - "**Step 4.** A subgroup of a solvable group is solvable, so S₅ cannot be solvable."
+  "more":
+  - |
+    **In simple words:** A solvable group can be taken apart step by step into simple abelian pieces. Inside S₅ sits A₅, a 60-element block that cannot be split at all and is not abelian. One unbreakable block spoils the whole group.
+  - |
+    **Hook:** **A₅ is a 60-piece rock.** Class sizes 1, 15, 20, 12, 12: no sum with 1 divides 60.
+"2021-189-q9":
+  "a": |
+    **Sequence.** gₙ(x) = 1 / (n(1 + x²)), x in ℝ.
+
+    **Pointwise limit.** For each fixed x, gₙ(x) → 0. So the limit function is g = 0.
+
+    **Uniform test.** Compute Mₙ = sup over ℝ of the distance between gₙ and 0:
+
+    Mₙ = sup 1/(n(1 + x²)) = **1/n** (attained at x = 0, since 1 + x² ≥ 1).
+
+    Mₙ = 1/n → 0 as n → ∞.
+
+    **Conclusion.** gₙ → 0 **uniformly on ℝ**.
+
+    *(In ε language: given ε > 0 choose N > 1/ε. Then for all n ≥ N and all x, 0 < gₙ(x) ≤ 1/n < ε. The same N works for every x.)*
+  "steps":
+  - "**Step 1.** Find the pointwise limit: 0 for every x."
+  - "**Step 2.** Find the largest value of gₙ over all x: it is 1/n at x = 0."
+  - "**Step 3.** Since 1/n → 0, the convergence is uniform on ℝ."
+  "more":
+  - |
+    **In simple words:** Each graph is a little hill with its top at height 1/n. As n grows the whole hill sinks to the floor together, top included. When the highest point goes to zero, everything goes to zero at the same speed.
+  - |
+    **Hook:** **Biggest gap = 1/n → 0.** Sup goes to zero means uniform.
+"2021-189-q10":
+  "a": |
+    **Function.** f(x, y) = √(x² + y²), the distance from the origin.
+
+    **At a point (a, b) ≠ (0, 0).**
+    f is differentiable there, with gradient ∇f = (a, b)/√(a² + b²).
+    For a unit vector u = (u₁, u₂):
+
+    **D_u f(a, b) = (a·u₁ + b·u₂) / √(a² + b²)**.
+
+    So directional derivatives exist in every direction.
+
+    **At the origin.**
+    D_u f(0, 0) = limit as t → 0 of [f(tu) − f(0)]/t = limit of |t|/t.
+    - From the right (t → 0⁺) this is +1.
+    - From the left (t → 0⁻) this is −1.
+
+    The two-sided limit **does not exist**, in any direction u.
+    *(If one-sided directional derivatives are used, the value is 1 in every direction, yet f is still not differentiable at the origin.)*
+
+    **Answer.** The directional derivatives exist at every point of **ℝ² except (0, 0)**, and are given by the formula above.
+  "steps":
+  - "**Step 1.** Away from the origin compute the gradient (a, b)/r with r = √(a² + b²)."
+  - "**Step 2.** Dot it with the unit direction u to get the directional derivative."
+  - "**Step 3.** At the origin use the definition: the quotient is |t|/t."
+  - "**Step 4.** Left and right limits are −1 and +1, so the derivative does not exist there."
+  "more":
+  - |
+    **In simple words:** The graph is an ice cream cone standing on its tip. Everywhere on the side it is smooth, so slopes exist. At the tip it is a sharp point, so no slope can be agreed on.
+  - |
+    **Hook:** **Cone tip = no slope.** Everywhere else: slope = (point · direction)/distance.
+"2021-189-q11":
+  "a": |
+    **Given.** f entire, and for some M, R > 0 and integer n ≥ 1: |f(z)| ≤ M|z|ⁿ whenever |z| > R.
+
+    **To prove.** f is a polynomial of degree ≤ n.
+
+    **Proof.**
+    1. f is entire, so f(z) = Σ aₖ zᵏ for all z, with aₖ = f⁽ᵏ⁾(0)/k!.
+    2. **Cauchy's estimate** on the circle |z| = r: |aₖ| ≤ max of |f| on the circle, divided by rᵏ.
+    3. Take r > R. On the circle |f(z)| ≤ M rⁿ. So
+
+       |aₖ| ≤ M rⁿ / rᵏ = M / rᵏ⁻ⁿ.
+    4. If **k > n**, let r → ∞. The right side → 0. Hence aₖ = 0 for all k > n.
+    5. So f(z) = a₀ + a₁z + … + aₙzⁿ, a polynomial of degree at most n. ∎
+
+    **Remark.** With n = 0 this is exactly **Liouville's theorem** (bounded entire functions are constant). The result is called the generalised Liouville theorem.
+  "steps":
+  - "**Step 1.** Write f as its Taylor series about 0."
+  - "**Step 2.** Bound each coefficient by Cauchy's estimate on a big circle of radius r > R."
+  - "**Step 3.** Insert the growth bound to get |aₖ| ≤ M/rᵏ⁻ⁿ."
+  - "**Step 4.** Let r → ∞: coefficients with k > n vanish. f is a polynomial of degree ≤ n."
+  "more":
+  - |
+    **In simple words:** An entire function is an endless power series. If it grows no faster than zⁿ far away, the higher powers cannot be there, because they would make it grow faster. So the series stops at zⁿ.
+  - |
+    **Hook:** **Grows like zⁿ, so is at most zⁿ.** Cauchy estimate with r → ∞ kills every higher coefficient.
+"2021-189-q12":
+  "a": |
+    **Answer: Yes.** f extends to a (unique) linear functional F on all of X.
+
+    **Construction.** S is the closed unit ball. For x in X choose any t > 0 with tx in S (for example t = 1/‖x‖ when x ≠ 0) and define
+
+    **F(x) = f(tx) / t.**
+
+    **Well defined.** Let 0 < s < t with sx, tx in S. Since sx = (s/t)(tx) + 0·(tx) is in S, the given property gives f(sx) = (s/t) f(tx). So f(sx)/s = f(tx)/t.
+
+    **Extends f.** If x is in S take t = 1: F(x) = f(x).
+
+    **Linear.** Given x, y in X and scalars α, β, choose t > 0 so small that tx, ty and t(αx + βy) all lie in S. Then
+
+    F(αx + βy) = f(α(tx) + β(ty))/t = [α f(tx) + β f(ty)]/t = αF(x) + βF(y).
+
+    **Unique.** Any linear extension G must satisfy G(x) = G(tx)/t = f(tx)/t = F(x).
+
+    **Caution.** F is linear but **need not be continuous**. F is continuous exactly when f is bounded on S, and then ‖F‖ = sup of |f| on S.
+  "more":
+  - |
+    **In simple words:** If you know a straight-line rule on a small ball around the origin, you know it everywhere. To find the value at a far point, shrink the point into the ball, read the value, and scale back up.
+  - |
+    **Hook:** **Shrink, read, stretch back.** F(x) = f(tx)/t.
+"2021-189-q13":
+  "a": |
+    **To show.** If f : X → Y and g : Y → Z are continuous, then g∘f : X → Z is continuous.
+
+    **Proof.**
+    A map is continuous when the inverse image of every open set is open.
+
+    1. Let W be open in Z.
+    2. g is continuous, so g⁻¹(W) is open in Y.
+    3. f is continuous, so f⁻¹(g⁻¹(W)) is open in X.
+    4. But (g∘f)⁻¹(W) = f⁻¹(g⁻¹(W)).
+       (x is in the left side ⇔ g(f(x)) is in W ⇔ f(x) is in g⁻¹(W) ⇔ x is in the right side.)
+    5. So (g∘f)⁻¹(W) is open in X for every open W. Hence g∘f is continuous. ∎
+  "steps":
+  - "**Step 1.** Start with an open set W in Z."
+  - "**Step 2.** Pull back by g: open in Y."
+  - "**Step 3.** Pull back by f: open in X."
+  - "**Step 4.** Recognise the result as (g∘f)⁻¹(W)."
+  "more":
+  - |
+    **In simple words:** Pull an open set back through g and it stays open. Pull that back through f and it stays open again. Two safe steps in a row make one safe step.
+  - |
+    **Hook:** **Pull back twice.** (g∘f)⁻¹(W) = f⁻¹(g⁻¹(W)).
+"2021-189-q14":
+  "a": |
+    **Statement.** A metric space X is connected ⇔ no continuous function f : X → {0, 1} is onto. (Here {0, 1} has the discrete metric.)
+
+    **(⇒) Suppose X is connected.**
+    Let f : X → {0, 1} be continuous. {0} and {1} are open in {0, 1}, so U = f⁻¹(0) and V = f⁻¹(1) are open, disjoint, and U ∪ V = X. If f were onto, both would be non-empty, giving a separation of X. That contradicts connectedness. So f is not onto (f is constant).
+
+    **(⇐) Suppose X is not connected.**
+    Then X = U ∪ V with U, V open, disjoint and non-empty. Define f = 0 on U and f = 1 on V.
+    - f is onto, since U and V are non-empty.
+    - f is continuous: the inverse images of ∅, {0}, {1}, {0, 1} are ∅, U, V, X, all open.
+
+    So a continuous onto map exists. Taking the contrapositive: if no such map exists, X is connected. ∎
+  "steps":
+  - "**Step 1.** Assume connected and a continuous f onto {0, 1}. The two preimages split X into two open pieces. Contradiction."
+  - "**Step 2.** Assume disconnected with pieces U and V. Define f as 0 on U and 1 on V."
+  - "**Step 3.** Check f is continuous and onto."
+  - "**Step 4.** Combine both directions."
+  "more":
+  - |
+    **In simple words:** Try to paint the space with two colours so that nearby points always get the same colour. If the space is in one piece you are forced to use only one colour. If you can truly use both, the space is in two pieces.
+  - |
+    **Hook:** **Two colours need two pieces.** Connected = every continuous two-valued map is constant.
+"2021-189-q15":
+  "a": |
+    **Answer: False (disprove).**
+
+    **Counterexample.** Take X = ℝ with the usual metric.
+    - A = {0}: connected (a single point).
+    - C = [0, 2] (or all of ℝ): connected (an interval).
+    - B = {0, 2}: A ⊆ B ⊆ C.
+
+    B is **not connected**: {0} and {2} are disjoint, non-empty and open in B.
+
+    So A and C connected with A ⊆ B ⊆ C does not force B to be connected.
+
+    **The correct theorem** is: if A is connected and **A ⊆ B ⊆ closure of A**, then B is connected. The squeeze has to be between A and its closure, not between two unrelated connected sets.
+  "more":
+  - |
+    **In simple words:** A dot is in one piece and a line is in one piece. But two separate dots chosen from the line are not in one piece. Being sandwiched between two connected sets is not enough.
+  - |
+    **Hook:** **Dot ⊆ two dots ⊆ line.** True version needs B inside the closure of A.
+"2021-189-q16":
+  "a": |
+    **Question 16. ℝ as an extension of ℚ is not algebraic, not finite, not simple.**
+
+    **1. Not algebraic.**
+    The set of real numbers algebraic over ℚ is **countable** (see Question 17 below), but ℝ is **uncountable**. So ℝ contains transcendental numbers. Concrete examples: e (Hermite) and π (Lindemann).
+
+    **2. Not finite.**
+    - Every finite extension is algebraic. ℝ is not algebraic over ℚ, so [ℝ : ℚ] is infinite.
+    - Directly: 1, π, π², π³, … are linearly independent over ℚ (otherwise π would be a root of a rational polynomial).
+    - Or: the numbers √2, ∛2, ∜2, … give subfields of degree 2, 3, 4, … so the degree cannot be finite.
+
+    **3. Not simple.**
+    Suppose ℝ = ℚ(α) for a single α.
+    - If α is algebraic, then ℚ(α) is a finite extension. Contradiction with 2.
+    - If α is transcendental, then ℚ(α) ≅ ℚ(x), the field of rational functions with rational coefficients, which is **countable**. But ℝ is uncountable. Contradiction.
+
+    So ℝ is not a simple extension of ℚ. (In fact ℝ is not even finitely generated over ℚ, by the same counting.)
+
+    ---
+
+    **Question 17 (this entry also answers Question 17 of the paper, which is missing from the question list). The set 𝔸 of algebraic numbers in ℂ is countable and algebraically closed.**
+
+    **Countable.**
+    - Polynomials of degree ≤ n over ℚ correspond to (n + 1)-tuples of rationals: countably many.
+    - The union over n = 1, 2, 3, … is a countable union of countable sets: countable.
+    - Each non-zero polynomial has finitely many roots in ℂ.
+    - 𝔸 is a countable union of finite sets, so 𝔸 is countable.
+
+    **𝔸 is a field.** If a, b are algebraic then ℚ(a, b) is finite over ℚ (tower law: [ℚ(a, b) : ℚ] = [ℚ(a, b) : ℚ(a)]·[ℚ(a) : ℚ]). Every element of a finite extension is algebraic. So a ± b, ab and a/b (b ≠ 0) are in 𝔸.
+
+    **Algebraically closed.**
+    Let p(x) = aₙxⁿ + … + a₁x + a₀ with all aᵢ in 𝔸, of degree ≥ 1. ℂ is algebraically closed, so p has a root α in ℂ.
+    - K = ℚ(a₀, …, aₙ) is finite over ℚ (each aᵢ is algebraic).
+    - α is algebraic over K, so K(α) is finite over K.
+    - By the tower law K(α) is finite over ℚ. So α is algebraic over ℚ, that is, α is in 𝔸.
+
+    Every non-constant polynomial over 𝔸 has a root in 𝔸. Hence 𝔸 is algebraically closed. ∎
+  "more":
+  - |
+    **In simple words:** The numbers you can catch with a polynomial equation can be listed one after another, so they are countable. The real numbers cannot be listed. So most real numbers escape every equation, and no finite recipe or single generator can build all of ℝ from the fractions.
+  - |
+    **Hook:** **Count, don't compute.** Countable (algebraic, ℚ(x)) can never fill uncountable ℝ. And algebraic over algebraic is algebraic (tower law).
+"2021-189-q18":
+  "a": |
+    **Question 18. f(x) = 1/(x − a) on (a, b].**
+
+    **Continuity.** x − a is continuous and never zero on (a, b]. A quotient of continuous functions with non-zero denominator is continuous. So f is **continuous** on (a, b].
+
+    **Uniform continuity.** f is **not** uniformly continuous.
+    Take xₙ = a + 1/n and yₙ = a + 1/(2n) (inside (a, b] for large n).
+    - The distance between xₙ and yₙ is 1/(2n) → 0.
+    - f(xₙ) = n and f(yₙ) = 2n, so the distance between the values is n ≥ 1.
+
+    So for ε = 1 no δ works. (Another way: a uniformly continuous function on a bounded interval is bounded, but f → ∞ as x → a⁺.)
+
+    *The steps button below walks through this question. This entry also answers Questions 19 to 24 of the paper, which are missing from the question list.*
+
+    ---
+
+    **Question 19. f(x, y) = x² + y² − 1. Solve f(x, y) = 0.**
+
+    The solution set is the **unit circle** x² + y² = 1, that is, {(cos θ, sin θ) : 0 ≤ θ < 2π}.
+
+    Solving for one variable (implicit function theorem):
+    - f_y = 2y. Where y ≠ 0, the equation defines y as a smooth function of x locally: **y = √(1 − x²)** on the upper half and **y = −√(1 − x²)** on the lower half, for −1 < x < 1, with dy/dx = −x/y.
+    - At (1, 0) and (−1, 0), f_y = 0, and y is not a function of x near these points. But fₓ = 2x ≠ 0 there, so x = ±√(1 − y²).
+    - The gradient (2x, 2y) is never zero on the circle, so the solution set is a smooth curve, but it is not the graph of one single function.
+
+    ---
+
+    **Question 20. I = ∫₀^∞ cos(αx) / (x² + β²)² dx, α, β > 0.**
+
+    **Method (differentiate a known integral).**
+    Known result (by residues): J(β) = ∫₀^∞ cos(αx)/(x² + β²) dx = (π / 2β) e^(−αβ).
+
+    Differentiate both sides with respect to β:
+    - Left: −2β · I.
+    - Right: (π/2) · d/dβ [e^(−αβ)/β] = −(π/2) e^(−αβ) (αβ + 1)/β².
+
+    So **I = π (1 + αβ) e^(−αβ) / (4β³)**.
+
+    **Residue check.** g(z) = e^(iαz)/(z² + β²)² has a double pole at z = iβ in the upper half plane, with residue −i(1 + αβ)e^(−αβ)/(4β³). Then the integral over the whole line is 2πi × residue = π(1 + αβ)e^(−αβ)/(2β³), and I is half of that.
+
+    **Sanity check.** α → 0 gives π/(4β³), the standard value of ∫₀^∞ dx/(x² + β²)².
+
+    ---
+
+    **Question 21. T bounded on a Hilbert space H. Unique self-adjoint P, Q with T = P + iQ.**
+
+    Write T† for the adjoint of T.
+
+    **Existence.** Put **P = (T + T†)/2** and **Q = (T − T†)/(2i)**.
+    - P† = (T† + T)/2 = P.
+    - Q† = (T† − T)/(−2i) = (T − T†)/(2i) = Q. (The adjoint conjugates scalars.)
+    - P + iQ = (T + T†)/2 + (T − T†)/2 = T.
+
+    **Uniqueness.** If T = P + iQ with P, Q self-adjoint, then T† = P − iQ. Adding and subtracting gives P = (T + T†)/2 and Q = (T − T†)/(2i). So P and Q are forced. ∎
+
+    (This is the operator version of z = x + iy. P and Q are the "real and imaginary parts" of T.)
+
+    ---
+
+    **Question 22. Three salesmen.**
+
+    Let x = number of days from today until all three are in the city together.
+    - A comes every 10 days and was last there 8 days ago: next in 2 days. **x ≡ 2 (mod 10)**.
+    - B comes every 7 days and was there yesterday: next in 6 days. **x ≡ 6 (mod 7)**.
+    - C comes every 3 days and is there today. **x ≡ 0 (mod 3)**.
+
+    10, 7, 3 are pairwise coprime, so the Chinese Remainder Theorem gives one answer modulo 210.
+    - x = 2 + 10k. Then 2 + 10k ≡ 6 (mod 7) gives 3k ≡ 4, so k ≡ 6 (mod 7). x ≡ 62 (mod 70).
+    - x = 62 + 70m. Mod 3: 2 + m ≡ 0, so m ≡ 1. **x = 132**.
+
+    **They all meet 132 days from today**, and then every 210 days.
+    Check: 132 = 13×10 + 2 ✓, 132 = 18×7 + 6 ✓, 132 = 44×3 ✓.
+    (This reads "after every 10 days" as "once in 10 days".)
+
+    ---
+
+    **Question 23. Infinitely many primes of the form 6n + 5.**
+
+    Suppose there are only finitely many: p₁ = 5, p₂, …, pₖ. Let
+
+    **N = 6·p₁p₂…pₖ − 1.**
+
+    - N ≡ 5 (mod 6), and N > 1.
+    - N is odd and not divisible by 3, so every prime factor of N is ≡ 1 or 5 (mod 6).
+    - A product of numbers ≡ 1 (mod 6) is ≡ 1 (mod 6). Since N ≡ 5, **some prime factor q of N is ≡ 5 (mod 6)**.
+    - q is not any pᵢ, because pᵢ divides N + 1, and a prime cannot divide both N and N + 1.
+
+    So q is a new prime of the form 6n + 5. Contradiction. Hence there are infinitely many. ∎
+
+    ---
+
+    **Question 24. x″ + 6x′ + 25x = 0, x(0) = 0, x′(0) = −12 (leftward).**
+
+    - Auxiliary equation: r² + 6r + 25 = 0, r = −3 ± 4i.
+    - General solution: x = e^(−3t)(A cos 4t + B sin 4t).
+    - x(0) = 0 gives A = 0.
+    - x′ = B e^(−3t)(4 cos 4t − 3 sin 4t), so x′(0) = 4B = −12, B = −3.
+
+    **x(t) = −3 e^(−3t) sin 4t** (feet).
+
+    This is **damped oscillation**: the particle swings about the origin with shrinking amplitude 3e^(−3t).
+  "steps":
+  - "**Step 1.** Continuity: x − a is continuous and non-zero on (a, b], so 1/(x − a) is continuous."
+  - "**Step 2.** Pick two sequences sliding to a: xₙ = a + 1/n and yₙ = a + 1/(2n)."
+  - "**Step 3.** Their distance 1/(2n) goes to 0."
+  - "**Step 4.** But the function values n and 2n differ by n, which does not go to 0."
+  - "**Step 5.** So no δ works for ε = 1. f is not uniformly continuous on (a, b]."
+  "more":
+  - |
+    **In simple words:** Near x = a the graph of 1/(x − a) shoots straight up like a wall. It has no breaks, so it is continuous. But on the wall, a hair's width sideways means a huge jump in height, so no single "closeness rule" works everywhere. The other six questions here are each one clean tool: circle, differentiate under the integral, real and imaginary parts of an operator, Chinese remainders, Euclid's prime trick, and a damped spring.
+  - |
+    **Hook:** **Wall at a: continuous yes, uniform no.** Then: Q19 circle, Q20 π(1 + αβ)e^(−αβ)/(4β³), Q21 P and Q like x and y, Q22 132 days, Q23 N = 6·(product) − 1, Q24 −3e^(−3t) sin 4t.
