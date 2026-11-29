@@ -1,0 +1,1090 @@
+2025-047-q8:
+  a: |
+    **Strain gauge** = a sensor whose **electrical resistance changes in proportion to the strain** of the surface it is bonded to. The common type is the **bonded metal-foil gauge**: a thin grid of constantan or nichrome foil on a plastic backing, glued to the part.
+
+    **Principle:** R = ρL/A. When the part stretches, the grid gets longer and thinner, so R rises.
+
+    **Gauge factor:** **GF = (ΔR/R)/ε** ≈ **2** for metal foil (100–150 for semiconductor gauges).
+
+    **Measurement:** ΔR is tiny, so the gauge is put in a **Wheatstone bridge**.
+    - Quarter bridge (1 active gauge), half bridge (2), full bridge (4): output grows and temperature effects cancel.
+    - A **dummy gauge** on unstrained material gives temperature compensation.
+    - Stress is then found from Hooke's law: σ = Eε (uniaxial).
+
+    **Types:** wire, foil, semiconductor (piezoresistive), also mechanical, optical and vibrating-wire gauges.
+
+    **Strain rosette** = **two or three gauges set at fixed angles at one point**. A single gauge reads strain only along its own axis. In a general plane-stress state there are **three unknowns (ε₁, ε₂ and the direction θ, or εx, εy, γxy)**, so three readings are needed.
+
+    | Rosette | Gauge angles | Use |
+    |---|---|---|
+    | **Tee** | 0°, 90° | Principal directions already known |
+    | **Rectangular** | 0°, 45°, 90° | General case, most common |
+    | **Delta (equiangular)** | 0°, 60°, 120° | General case, better accuracy |
+
+    **Rectangular rosette results** (readings εa, εb, εc):
+    - ε₁,₂ = (εa + εc)/2 ± (1/√2) √[(εa − εb)² + (εb − εc)²]
+    - tan 2θ = (2εb − εa − εc)/(εa − εc)
+    - σ₁ = E(ε₁ + νε₂)/(1 − ν²), σ₂ = E(ε₂ + νε₁)/(1 − ν²)
+
+    **Applications:** experimental stress analysis of machine parts, bridges, aircraft, pressure vessels; load cells, torque and pressure transducers; residual stress by hole drilling.
+  more:
+    - |
+      **In simple words:** a strain gauge is a tiny zig-zag wire sticker. When the part stretches, the wire stretches too and its electrical resistance goes up a little. Measure the resistance and you know the stretch. One sticker tells the stretch in one direction only; a rosette is three stickers at different angles so that the complete stretch picture at that spot can be worked out.
+    - |
+      **Why three gauges?** Mohr's circle of strain needs three numbers to be drawn (centre, radius, starting angle). **Hook:** "GF = 2, bridge = Wheatstone, rosette = 3 gauges, 45° or 60°". Quick number: ε = 500 microstrain on a 120 Ω gauge gives ΔR = 2 × 500 × 10⁻⁶ × 120 = 0.12 Ω, which is why a bridge is needed.
+
+2025-047-q9:
+  a: |
+    **Given:** T_A = 36, T_B = 45, arm speed N_arm = **+200 rpm** (anticlockwise taken as positive). A and B are in mesh, so they turn in opposite directions relative to the arm.
+
+    **Relative velocity equation:**
+    **(N_B − N_arm)/(N_A − N_arm) = −T_A/T_B = −36/45 = −0.8**
+
+    **(i) Gear A fixed (N_A = 0):**
+    N_B − 200 = −0.8(0 − 200) = +160, so **N_B = 360 rpm, anticlockwise**.
+
+    **(ii) Gear A at 200 rpm clockwise (N_A = −200):**
+    N_B − 200 = −0.8(−200 − 200) = +320, so **N_B = 520 rpm, anticlockwise**.
+  steps:
+    - "**Step 1. Sign convention.** Take anticlockwise as positive. Arm = +200 rpm."
+    - "**Step 2. Lock the arm (table row 1).** Give A one turn (+1). B meshes with A, so B turns −T_A/T_B = −36/45 = −0.8 turn."
+    - "**Step 3. Multiply by x (row 2).** A = +x, B = −0.8x, arm = 0."
+    - "**Step 4. Add y to all (row 3).** Arm = y, A = x + y, B = y − 0.8x."
+    - "**Step 5. Case (i).** Arm: y = 200. A fixed: x + y = 0, so x = −200. B = 200 − 0.8(−200) = 200 + 160 = **360 rpm anticlockwise**."
+    - "**Step 6. Case (ii).** y = 200. A = −200: x + 200 = −200, so x = −400. B = 200 − 0.8(−400) = 200 + 320 = **520 rpm anticlockwise**."
+    - "**Step 7. Sense check.** In case (i), B rolls round fixed A, so it turns faster than the arm: 200 × (1 + 36/45) = 360. ✓"
+  more:
+    - |
+      **In simple words:** gear B does two things at once. It is carried round by the arm (200 rpm), and it also spins on its own pin because it rolls on gear A. The table method just adds these two motions. If A also turns backwards, B has to roll even faster.
+    - |
+      **Shortcut formula for a wheel rolling on a fixed wheel:** N_B = N_arm (1 + T_A/T_B). Coin trick to feel it: roll one coin round an equal fixed coin; it makes **two** turns in one trip, exactly (1 + 1).
+
+2025-047-q10:
+  a: |
+    **Given:** v = 360 km/h = **100 m/s**, R = 100 m, m = 400 kg, k = 0.2 m, N = 3000 rpm.
+
+    - Moment of inertia: I = mk² = 400 × 0.2² = **16 kg·m²**
+    - Spin speed: ω = 2π × 3000/60 = **314.16 rad/s**
+    - Precession speed: ω_p = v/R = 100/100 = **1 rad/s**
+
+    **Gyroscopic couple: C = I ω ω_p = 16 × 314.16 × 1 = 5026.5 N·m ≈ 5.03 kN·m**
+
+    **Effect:** engine rotates **clockwise when viewed from the rear** and the aircraft turns **left**, so the reactive gyroscopic couple **raises the nose and dips the tail**.
+
+    (For a right turn, or for an anticlockwise engine, the effect reverses: nose dips, tail rises.)
+  steps:
+    - "**Step 1. Convert speed.** 360 km/h = 360 × 1000/3600 = 100 m/s."
+    - "**Step 2. Moment of inertia.** I = m k² = 400 × (0.2)² = 16 kg·m²."
+    - "**Step 3. Spin angular velocity.** ω = 2πN/60 = 2π × 3000/60 = 314.16 rad/s."
+    - "**Step 4. Precession angular velocity.** The whole aircraft turns about a vertical axis: ω_p = v/R = 100/100 = 1 rad/s."
+    - "**Step 5. Couple.** C = I ω ω_p = 16 × 314.16 × 1 = 5026.5 N·m, about 5.03 kN·m."
+    - "**Step 6. Direction.** Spin vector (clockwise from rear) points forward along the flight path. In a left turn this vector swings to the left. The active couple needed is about the transverse axis; the reactive couple on the airframe lifts the nose and lowers the tail."
+  more:
+    - |
+      **In simple words:** the spinning engine and propeller behave like a heavy spinning top. A top resists having its axis turned. When the pilot swings the plane to the left, the "top" pushes back, not sideways, but by tilting the plane nose-up. The pilot must correct with the elevator.
+    - |
+      **Memory rule for aircraft (engine clockwise from rear): "Left turn Lifts the nose; Right turn Reduces (dips) it."** Half circle or full circle makes no difference; only v/R matters. The same formula C = Iωω_p is used for ships (steering, pitching) and for two- and four-wheelers on a curve.
+
+2025-047-q11:
+  a: |
+    **Reading used:** rod AB, mass m, length l, pivoted at P with **AP = l/3** and **PB = 2l/3**; a vertical spring of stiffness k at each end. Small rotation θ about P, measured from the equilibrium position (gravity is balanced by the static spring forces, so it drops out).
+
+    **Moment of inertia about P** (centre of mass is l/2 − l/3 = l/6 from P):
+    I_P = ml²/12 + m(l/6)² = ml²/12 + ml²/36 = **ml²/9**
+
+    **Restoring torque:** end A moves (l/3)θ and end B moves (2l/3)θ:
+    T = k(l/3)²θ + k(2l/3)²θ = **(5kl²/9) θ**
+
+    **Equation of motion:** (ml²/9) θ̈ + (5kl²/9) θ = 0
+
+    **ω_n = √(5k/m) rad/s, f_n = (1/2π) √(5k/m) Hz**
+  steps:
+    - "**Step 1. Picture the motion.** The rod can only rotate about the hinge P. Let it turn by a small angle θ."
+    - "**Step 2. Find the centre of mass distance.** G is at l/2 from A; P is at l/3 from A. So PG = l/2 − l/3 = l/6."
+    - "**Step 3. Inertia about P (parallel axis).** I_P = m l²/12 + m (l/6)² = (3 m l² + m l²)/36 = m l²/9."
+    - "**Step 4. Spring at A.** Deflection = (l/3)θ, force = k(l/3)θ, moment arm = l/3. Torque = k l² θ/9."
+    - "**Step 5. Spring at B.** Deflection = (2l/3)θ, force = k(2l/3)θ, arm = 2l/3. Torque = 4 k l² θ/9."
+    - "**Step 6. Total restoring torque.** 5 k l² θ/9. Both springs oppose the rotation."
+    - "**Step 7. Newton's law for rotation.** (m l²/9) θ̈ = −(5 k l²/9) θ, so θ̈ + (5k/m) θ = 0."
+    - "**Step 8. Read off.** ω_n = √(5k/m) rad/s; f_n = (1/2π)√(5k/m) Hz. The length l cancels."
+  more:
+    - |
+      **In simple words:** it is a see-saw with an off-centre pivot and a spring under each end. Push one end down and both springs try to bring it back. The stiffer the springs or the lighter the rod, the faster it rocks.
+    - |
+      **Energy check:** maximum kinetic energy ½(ml²/9)θ̇² must equal maximum spring energy ½k(l/3)²θ² + ½k(2l/3)²θ². This gives the same ω_n² = 5k/m. Why gravity is ignored: at equilibrium the springs already carry the weight moment; vibration is measured from that position.
+
+2025-047-q12:
+  a: |
+    **Given:** m = 100 kg, N = 360 rpm, transmissibility TR = 12.5 % = 0.125, four equal springs in parallel, no damping.
+
+    - Forcing frequency: ω = 2π × 360/60 = **37.70 rad/s**
+    - For isolation (ω/ω_n > √2) with no damping: **TR = 1/(r² − 1)**, r = ω/ω_n
+    - 0.125 = 1/(r² − 1) → r² − 1 = 8 → **r = 3**
+    - ω_n = 37.70/3 = **12.57 rad/s**
+    - Total stiffness: k_eq = mω_n² = 100 × 12.57² = **15,791 N/m**
+    - **Each spring: k = 15,791/4 ≈ 3,948 N/m ≈ 3.95 N/mm**
+  steps:
+    - "**Step 1. Forcing frequency.** ω = 2πN/60 = 2π × 360/60 = 37.70 rad/s."
+    - "**Step 2. Transmissibility formula.** With springs only, TR = 1/|1 − r²|. Since only 12.5 % is transmitted, we are in the isolation zone (r > √2), so TR = 1/(r² − 1)."
+    - "**Step 3. Solve for r.** r² − 1 = 1/0.125 = 8, so r² = 9 and r = 3."
+    - "**Step 4. Natural frequency.** ω_n = ω/r = 37.70/3 = 12.57 rad/s."
+    - "**Step 5. Total stiffness.** k_eq = m ω_n² = 100 × (12.57)² = 100 × 157.9 = 15,791 N/m."
+    - "**Step 6. Per spring.** Parallel springs add, so k = 15,791/4 = 3,948 N/m, about 3.95 N/mm."
+    - "**Step 7. Check.** Static deflection = mg/k_eq = 981/15,791 = 62 mm; soft mounts, as expected for good isolation."
+  more:
+    - |
+      **In simple words:** to stop a fridge shaking the floor, put it on soft springs. "Soft" means its own natural bounce is much slower than the motor's shaking. Here the motor shakes 3 times faster than the natural bounce, and only one-eighth of the force gets through.
+    - |
+      **Rule to remember:** no isolation at all unless **ω/ω_n > √2 = 1.414**. Quick table: r = 2 → TR = 1/3; **r = 3 → 1/8**; r = 4 → 1/15. Softer springs (bigger r) isolate better but sag more.
+
+2025-047-q13:
+  a: |
+    **Reading used:** the bar carries a steady 60 kN **plus** a load varying from −10 kN to +90 kN.
+
+    - Total maximum = 60 + 90 = **150 kN**; total minimum = 60 − 10 = **50 kN**
+    - Mean load P_m = (150 + 50)/2 = **100 kN**
+    - Alternating load P_a = (150 − 50)/2 = **50 kN**
+
+    **Goodman's criterion:** σ_a/S_e + σ_m/S_ut = 1/n
+
+    With area A (mm²): (50,000/A)/200 + (100,000/A)/500 = 1/2
+
+    250/A + 200/A = 0.5 → **A = 900 mm²**
+
+    **Side of the square = √900 = 30 mm** (cross-section 30 mm × 30 mm)
+
+    Check: σ_m = 111.1 MPa, σ_a = 55.6 MPa; 55.6/200 + 111.1/500 = 0.278 + 0.222 = 0.5 ✓
+  steps:
+    - "**Step 1. Combine the loads.** Maximum = 60 + 90 = 150 kN. Minimum = 60 + (−10) = 50 kN."
+    - "**Step 2. Mean and amplitude.** P_m = (150 + 50)/2 = 100 kN. P_a = (150 − 50)/2 = 50 kN."
+    - "**Step 3. Stresses in terms of area A (mm²).** σ_m = 100,000/A MPa; σ_a = 50,000/A MPa."
+    - "**Step 4. Goodman line with factor of safety.** σ_a/S_e + σ_m/S_ut = 1/n, with S_e = 200, S_ut = 500, n = 2."
+    - "**Step 5. Substitute.** 50,000/(200A) + 100,000/(500A) = 0.5, i.e. 250/A + 200/A = 0.5."
+    - "**Step 6. Solve.** 450/A = 0.5, so A = 900 mm²."
+    - "**Step 7. Dimension.** Side = √900 = **30 mm**."
+  more:
+    - |
+      **In simple words:** a load that keeps changing tires the metal (fatigue), and a steady pull on top makes it tire sooner. Goodman's line is a simple "budget": the share of the fatigue limit used by the changing part plus the share of the ultimate strength used by the steady part must not exceed 1 (or 1/n with a safety factor).
+    - |
+      **Compare the three lines:** **Goodman** uses S_ut (most used, safe), **Soderberg** uses S_yt (most conservative), **Gerber** is a parabola (least conservative, fits test data best). With Soderberg the bar would come out larger. The endurance limit given is already "corrected", so no extra surface or size factors are applied.
+
+2025-047-q14:
+  a: |
+    **Given:** D = 50 mm (r = 25 mm), L = 50 mm, W = 2 kN, N = 1200 rpm, S = 0.125, c = 0.05 mm.
+
+    - Speed n = 1200/60 = **20 rev/s**
+    - Bearing pressure p = W/(L × D) = 2000/(50 × 50) = **0.8 MPa = 0.8 × 10⁶ Pa**
+    - r/c = 25/0.05 = **500**
+
+    **Sommerfeld number:** S = (r/c)² (μn/p)
+
+    0.125 = (500)² × μ × 20 / (0.8 × 10⁶) → **μ = 0.02 Pa·s (20 cP)**
+
+    **Power loss in terms of the coefficient of friction f′:**
+    - Rubbing speed V = πDn = π × 0.05 × 20 = 3.1416 m/s
+    - Friction force = f′W = 2000 f′ N
+    - **Power loss = f′ W V = 2000 × 3.1416 × f′ ≈ 6283 f′ watts ≈ 6.28 f′ kW**
+
+    *Estimate:* Petroff's (lightly loaded) relation gives f′ = 2π²(μn/p)(r/c) ≈ 0.0049, i.e. about 31 W; the Raimondi–Boyd chart for S ≈ 0.125, L/D = 1 gives (r/c)f′ ≈ 3.2, f′ ≈ 0.0064, i.e. about **40 W**.
+  steps:
+    - "**Step 1. Convert speed.** n = 1200/60 = 20 revolutions per second (Sommerfeld number uses rev/s)."
+    - "**Step 2. Bearing pressure.** p = load / projected area = 2000 N / (0.05 m × 0.05 m) = 800,000 Pa."
+    - "**Step 3. Clearance ratio.** r/c = 25 mm / 0.05 mm = 500, so (r/c)² = 250,000."
+    - "**Step 4. Sommerfeld equation.** S = (r/c)² μ n / p. So μ = S p / [(r/c)² n] = 0.125 × 800,000 / (250,000 × 20)."
+    - "**Step 5. Viscosity.** μ = 100,000 / 5,000,000 = 0.02 Pa·s = 20 centipoise."
+    - "**Step 6. Surface speed.** V = π D n = π × 0.05 × 20 = 3.1416 m/s."
+    - "**Step 7. Power loss.** P = friction force × speed = f′ W V = f′ × 2000 × 3.1416 = 6283 f′ W."
+    - "**Step 8. Put in a typical f′.** With f′ about 0.005 to 0.0065, the loss is about 31 to 40 W."
+  more:
+    - |
+      **In simple words:** in a journal bearing the shaft floats on a thin oil film. The Sommerfeld number is one "magic number" that packs together oil thickness (viscosity), speed, load and clearance. Two bearings with the same Sommerfeld number behave alike. Fix the number, and the needed oil viscosity follows.
+    - |
+      **Watch the units:** speed in **rev/s**, pressure in **Pa**, viscosity in **Pa·s**; r/c is a pure ratio. **Hook: "S = (r/c)² × μn/p"**. Power lost becomes heat in the oil, which is why the answer is kept as 6283 f′ W: the heat to be carried away is proportional to the friction coefficient.
+
+2025-047-q15:
+  a: |
+    **S_y = 700 MPa.** Arrange principal stresses as σ₁ ≥ σ₂ ≥ σ₃.
+
+    **Formulas**
+    - Maximum principal stress theory (Rankine): n = S_y/σ₁
+    - Maximum shear stress theory (Tresca): n = S_y/(σ₁ − σ₃)
+    - Distortion energy theory (von Mises): n = S_y/σ_v, where σ_v = √{½[(σ₁ − σ₂)² + (σ₂ − σ₃)² + (σ₃ − σ₁)²]}
+
+    **(i) σ₁ = 400, σ₂ = 400, σ₃ = 0**
+    - Rankine: 700/400 = **1.75**
+    - Tresca: 700/(400 − 0) = **1.75**
+    - von Mises: σ_v = √{½[0 + 400² + 400²]} = 400 → **1.75**
+
+    **(ii) σ₁ = 450, σ₂ = 0, σ₃ = −50**
+    - Rankine: 700/450 = **1.56**
+    - Tresca: 700/(450 + 50) = **1.40**
+    - von Mises: σ_v = √{½[450² + 50² + 500²]} = √227,500 = 477 → **1.47**
+
+    | Case | Rankine | Tresca | von Mises |
+    |---|---|---|---|
+    | (i) | 1.75 | 1.75 | 1.75 |
+    | (ii) | 1.56 | 1.40 | 1.47 |
+
+    **Comment:** Tresca is the most conservative; when principal stresses have opposite signs, Rankine overestimates safety, so it is not used for ductile materials.
+  steps:
+    - "**Step 1. Read the principal stresses.** Case (i): 400, 400, 0. Case (ii): 450, 0, −50 (already in order σ₁ ≥ σ₂ ≥ σ₃)."
+    - "**Step 2. Case (i), Rankine.** n = 700/400 = 1.75."
+    - "**Step 3. Case (i), Tresca.** Largest difference = 400 − 0 = 400. n = 700/400 = 1.75."
+    - "**Step 4. Case (i), von Mises.** σ_v² = ½[(400−400)² + (400−0)² + (0−400)²] = ½ × 320,000 = 160,000. σ_v = 400. n = 1.75."
+    - "**Step 5. Case (ii), Rankine.** n = 700/450 = 1.556."
+    - "**Step 6. Case (ii), Tresca.** Largest difference = 450 − (−50) = 500. n = 700/500 = 1.40."
+    - "**Step 7. Case (ii), von Mises.** σ_v² = ½[(450)² + (50)² + (−500)²] = ½[202,500 + 2,500 + 250,000] = 227,500. σ_v = 477 MPa. n = 700/477 = 1.47."
+    - "**Step 8. Compare.** Tresca ≤ von Mises ≤ Rankine in case (ii); all equal in case (i)."
+  more:
+    - |
+      **In simple words:** three "judges" decide when a ductile metal yields. Rankine looks only at the biggest pull. Tresca looks at the biggest shear (the biggest *difference* between pulls). Von Mises looks at the total shape-changing energy. When one stress is a push and another a pull, the difference is large, so Tresca and von Mises become stricter than Rankine.
+    - |
+      **Why all three agree in case (i):** equal biaxial tension with zero third stress behaves like a simple tension test of 400 MPa for every theory. **Hook:** for ductile materials **"von Mises for accuracy, Tresca for safety"**; Rankine is for brittle materials.
+
+2025-047-q16:
+  a: |
+    **Given:** dW/dT = 1/40 kJ/°C, dQ/dT = 1/10 kJ/°C, T₁ = 125 °C, T₂ = 245 °C. ΔT = **120 °C**.
+
+    - Heat transfer: Q = ∫(dQ/dT) dT = (1/10) × 120 = **12 kJ**
+    - Work transfer: W = ∫(dW/dT) dT = (1/40) × 120 = **3 kJ**
+
+    **First law for a closed system:** Q = ΔU + W
+
+    **ΔU = Q − W = 12 − 3 = 9 kJ** (increase)
+  steps:
+    - "**Step 1. Temperature change.** ΔT = 245 − 125 = 120 °C."
+    - "**Step 2. Heat added.** dQ/dT is constant, so Q = (1/10) × 120 = 12 kJ."
+    - "**Step 3. Work done.** W = (1/40) × 120 = 3 kJ."
+    - "**Step 4. First law.** For a closed system, Q − W = ΔU (heat to the system and work by the system taken positive)."
+    - "**Step 5. Answer.** ΔU = 12 − 3 = **9 kJ**. Equivalently dU/dT = 1/10 − 1/40 = 3/40 kJ/°C, and 3/40 × 120 = 9 kJ."
+  more:
+    - |
+      **In simple words:** energy is like money in a bank account. Heat in is a deposit (12 kJ). Work done by the system is a withdrawal (3 kJ). The balance (internal energy) rises by the difference, 9 kJ.
+    - |
+      **Sign convention to state:** heat supplied **to** the system positive, work done **by** the system positive. If the examiner intended work done *on* the system, ΔU would be 12 + 3 = 15 kJ, so always write your convention in the first line.
+
+2025-047-q17:
+  a: |
+    **Set-up:** source and sink are **finite bodies** of equal heat capacity C. Source starts at T₁, sink at T₂. An engine runs in a series of tiny reversible (Carnot) cycles between them until both reach a common temperature T_f.
+
+    **Final temperature (reversible, so total entropy change = 0):**
+    C ln(T_f/T₁) + C ln(T_f/T₂) = 0 → T_f² = T₁T₂ → **T_f = √(T₁T₂)**
+
+    **Heat and work**
+    - Heat taken from source: Q₁ = C(T₁ − T_f)
+    - Heat given to sink: Q₂ = C(T_f − T₂)
+    - Work: W = Q₁ − Q₂ = C(T₁ + T₂ − 2√(T₁T₂)) = **C(√T₁ − √T₂)²**
+
+    **Overall efficiency**
+    η = W/Q₁ = (√T₁ − √T₂)² / [√T₁(√T₁ − √T₂)] = **1 − √(T₂/T₁)**
+
+    **Compare with Carnot:** η_C = 1 − T₂/T₁.
+
+    Since T₂/T₁ < 1, **√(T₂/T₁) > T₂/T₁**, so
+
+    **1 − √(T₂/T₁) < 1 − T₂/T₁, i.e. η < η_Carnot.**
+
+    **Reason:** each tiny cycle is a Carnot cycle, but between the *current* temperatures, and the gap keeps shrinking: the source cools and the sink warms. Later cycles work across a smaller ratio and are less efficient; the last ones have almost zero efficiency. The overall figure is the average, which lies below the first cycle's value. Nothing is irreversible; the heat is simply supplied at an average temperature lower than T₁ and rejected at one higher than T₂.
+  steps:
+    - "**Step 1. One tiny cycle.** When source is at T and sink at T′, the engine takes dQ₁ = −C dT from the source and gives dQ₂ = C dT′ to the sink. Reversible means dQ₁/T = dQ₂/T′."
+    - "**Step 2. Integrate the entropy balance.** −C ∫ dT/T (T₁ to T_f) = C ∫ dT′/T′ (T₂ to T_f), giving ln(T₁/T_f) = ln(T_f/T₂)."
+    - "**Step 3. Final temperature.** T_f² = T₁T₂, so T_f = √(T₁T₂), the geometric mean."
+    - "**Step 4. Heat supplied.** Q₁ = C(T₁ − √(T₁T₂)) = C√T₁(√T₁ − √T₂)."
+    - "**Step 5. Work.** W = Q₁ − Q₂ = C(T₁ − T_f) − C(T_f − T₂) = C(T₁ + T₂ − 2√(T₁T₂)) = C(√T₁ − √T₂)²."
+    - "**Step 6. Efficiency.** η = W/Q₁ = (√T₁ − √T₂)/√T₁ = 1 − √(T₂/T₁)."
+    - "**Step 7. Compare.** For any number x between 0 and 1, √x > x. With x = T₂/T₁: η = 1 − √x is less than η_C = 1 − x. Proved."
+    - "**Step 8. Numbers.** T₁ = 900 K, T₂ = 400 K: Carnot = 1 − 400/900 = 55.6 %; this engine = 1 − 20/30 = 33.3 %."
+  more:
+    - |
+      **In simple words:** a Carnot engine assumes a hot tank that never cools and a cold tank that never warms. Here both tanks are small. As the engine runs, the hot one cools and the cold one warms, so the "height of the waterfall" keeps shrinking and finally vanishes. Every small step is perfect, but the average waterfall is lower than the first one.
+    - |
+      **Key results worth memorising:** final temperature = **geometric mean √(T₁T₂)** (if the bodies were simply touched together without an engine it would be the arithmetic mean, (T₁+T₂)/2, which is higher; the difference in energy is exactly the work obtained). Maximum work = **C(√T₁ − √T₂)²**.
+
+2025-047-q18:
+  a: |
+    **Ideal (air-standard) Diesel cycle**: four reversible processes with air as an ideal gas.
+
+    | Process | Name | What happens | On P–V | On T–s |
+    |---|---|---|---|---|
+    | **1 → 2** | **Isentropic compression** | Air compressed from V₁ to V₂ (compression ratio r = V₁/V₂); P and T rise | Steep curve rising to the **left** (PVᵞ = C) | **Vertical line upward** (s constant) |
+    | **2 → 3** | **Constant-pressure heat addition** | Fuel burns as piston moves; volume grows to V₃ (cut-off ratio ρ = V₃/V₂) | **Horizontal line to the right** at P₂ = P₃ | Curve rising to the **right** (constant-pressure line) |
+    | **3 → 4** | **Isentropic expansion** | Power stroke; P and T fall | Curve falling to the **right** down to V₄ = V₁ | **Vertical line downward** |
+    | **4 → 1** | **Constant-volume heat rejection** | Exhaust blow-down | **Vertical line downward** at V₁ | Curve falling to the **left** (constant-volume line, steeper than the constant-pressure line) |
+
+    **How to draw**
+    - **P–V:** mark point 1 at bottom right. Go up-left on a curve to 2 (top left). Go flat to the right to 3. Come down on a curve to 4, directly above 1. Drop vertically to 1. Arrows run **clockwise**. Area enclosed = net work.
+    - **T–s:** mark point 1 at bottom left. Go straight up to 2. Rise along a gentle curve to the right to 3 (highest temperature). Drop straight down to 4. Return along a steeper curve down-left to 1. Arrows run **clockwise**. Area under 2–3 = heat supplied; area under 4–1 = heat rejected; enclosed area = net work.
+
+    **Relations**
+    - Heat supplied Q_in = c_p(T₃ − T₂); heat rejected Q_out = c_v(T₄ − T₁)
+    - **η = 1 − (1/r^(γ−1)) × [(ρ^γ − 1)/(γ(ρ − 1))]**
+    - For the same compression ratio, η_Otto > η_Diesel; but diesel engines use higher r (16–22), so they are more efficient in practice.
+  more:
+    - |
+      **In simple words:** squeeze air hard until it is very hot (1–2), spray fuel so that it burns while the piston is already moving, keeping pressure steady (2–3), let the hot gas push the piston (3–4), then let the exhaust out (4–1). The only difference from the petrol (Otto) cycle is that heat is added at constant *pressure*, not constant volume.
+    - |
+      **Drawing hooks:** on P–V the Diesel cycle has **one flat top and one vertical side**; the Otto has two vertical sides. On T–s both isentropic lines are vertical, and **the constant-volume curve (4–1) is steeper than the constant-pressure curve (2–3)**. Always put arrows and label "Q in" on 2–3 and "Q out" on 4–1.
+
+2025-047-q19:
+  a: |
+    **Heat balance sheet** = an **account of the heat energy supplied by the fuel and how it is used or lost** in an engine in a given time (per minute, per hour or per kg of fuel). It shows the engine's performance and where losses can be reduced.
+
+    **Heat supplied (input)**
+    **Q_s = ṁ_f × CV** (ṁ_f = mass of fuel per unit time, CV = lower calorific value)
+
+    **Heat distribution (output)**
+
+    | Item | Expression | Measurements needed |
+    |---|---|---|
+    | **(a) Heat equivalent of brake power** | Q_bp = BP = 2πNT/60 (W), with T = W × R | Speed N, brake load W, brake drum arm R |
+    | **(b) Heat carried away by cooling water** | Q_w = ṁ_w c_pw (T_wo − T_wi) | Water flow rate, inlet and outlet temperatures; c_pw = 4.187 kJ/kg·K |
+    | **(c) Heat carried away by exhaust gases** | Q_g = ṁ_g c_pg (T_g − T_a), ṁ_g = ṁ_a + ṁ_f | Air flow rate (orifice meter and air box), exhaust temperature T_g, room temperature T_a; c_pg ≈ 1.0–1.1 kJ/kg·K (or by exhaust-gas calorimeter) |
+    | **(d) Unaccounted losses** (radiation, friction, incomplete combustion, lubricating oil) | Q_un = Q_s − (Q_bp + Q_w + Q_g) | By difference |
+
+    If indicated power is known, (a) can be split into **BP** and **friction power (IP − BP)**.
+
+    **Each item as a percentage:** (item/Q_s) × 100.
+
+    **Typical balance (diesel engine):** brake power 30–35 %, cooling water 25–30 %, exhaust 25–30 %, unaccounted 5–10 %.
+
+    **Values required (summary):** fuel consumption and calorific value; speed and torque; cooling water flow and its temperature rise; air consumption, exhaust and ambient temperatures, specific heats.
+  more:
+    - |
+      **In simple words:** it is the engine's monthly budget. Income is the heat in the fuel. Spending goes under four heads: useful work at the shaft, heat taken by cooling water, heat going out with the exhaust, and "miscellaneous" that cannot be measured. Income must equal total spending.
+    - |
+      **Hook: "Fuel = Brake + Water + Gas + Unknown".** Only about one-third of the fuel's heat becomes useful work; the other two-thirds leave through the radiator and the exhaust pipe. That is why turbochargers and waste-heat recovery aim at the exhaust column.
+
+2025-047-q20:
+  a: |
+    **Rankine cycle** = the ideal cycle for steam power plants. Four components: **boiler, turbine, condenser, feed pump**.
+
+    | Process | Device | Description | P–V | T–s |
+    |---|---|---|---|---|
+    | **1 → 2** | Turbine | **Isentropic expansion** of steam from boiler pressure to condenser pressure | Curve falling to the right | **Vertical line down** into the wet region |
+    | **2 → 3** | Condenser | **Constant-pressure heat rejection**; wet steam becomes saturated liquid | Horizontal line to the left at low pressure | Horizontal line to the left at T_sat (inside the dome) |
+    | **3 → 4** | Pump | **Isentropic compression** of water to boiler pressure | Almost vertical line up (water is nearly incompressible) | Very short vertical line up |
+    | **4 → 1** | Boiler | **Constant-pressure heat addition**: sensible heating, evaporation (and superheating) | Horizontal line to the right at high pressure | Rises along the liquid line, flat across the dome, then rises again if superheated |
+
+    **How to draw**
+    - **P–V:** a tall, nearly rectangular loop: left side vertical (pump 3–4), top horizontal (boiler 4–1), right side a falling curve (turbine 1–2), bottom horizontal (condenser 2–3). Clockwise.
+    - **T–s:** draw the bell-shaped saturation dome. Point 3 on the saturated-liquid line at condenser temperature; 4 just above it; follow the liquid line up to boiler temperature, go flat across the dome to the saturated-vapour line (point 1, or continue upward for superheat); drop vertically to 2; return flat to 3. Clockwise.
+
+    **Rankine efficiency** = ratio of **net work output to heat supplied in the boiler**.
+
+    - Turbine work W_T = h₁ − h₂
+    - Pump work W_P = h₄ − h₃ = v_f3 (P₁ − P₂)
+    - Heat supplied Q_s = h₁ − h₄
+    - Heat rejected Q_r = h₂ − h₃
+
+    **η_Rankine = [(h₁ − h₂) − (h₄ − h₃)] / (h₁ − h₄)**
+
+    Neglecting the small pump work: **η ≈ (h₁ − h₂)/(h₁ − h₃)**
+
+    **How it is estimated:** h₁ and s₁ from steam tables (or Mollier chart) at boiler pressure and temperature; since s₂ = s₁, find dryness fraction x₂ = (s₁ − s_f)/s_fg at condenser pressure, then h₂ = h_f + x₂h_fg; h₃ = h_f at condenser pressure; h₄ = h₃ + v_f(P₁ − P₂).
+
+    Related terms: specific steam consumption = 3600/W_net kg/kWh; work ratio = W_net/W_T.
+  more:
+    - |
+      **In simple words:** water goes round a loop. The pump pushes it into the boiler, the boiler turns it into high-pressure steam, the steam spins the turbine, and the condenser turns the used steam back into water. Efficiency = (what the turbine gives − what the pump takes) ÷ (heat the boiler puts in).
+    - |
+      **Hook: "PBTC"** = Pump, Boiler, Turbine, Condenser. Enthalpy differences give everything: **turbine h₁ − h₂, condenser h₂ − h₃, pump h₄ − h₃, boiler h₁ − h₄.** Efficiency is raised by higher boiler pressure, superheating, lower condenser pressure, reheating and regeneration.
+
+2025-047-q21:
+  a: |
+    **Newton's law of viscosity:** the **shear stress between adjacent fluid layers is directly proportional to the rate of shear strain (velocity gradient)**.
+
+    **τ = μ (du/dy)**
+
+    - τ = shear stress (N/m²)
+    - du/dy = velocity gradient normal to the flow (s⁻¹)
+    - μ = **dynamic viscosity** (Pa·s or N·s/m²; 1 poise = 0.1 Pa·s)
+    - Kinematic viscosity ν = μ/ρ (m²/s; 1 stoke = 10⁻⁴ m²/s)
+
+    Fluids obeying this law with constant μ are **Newtonian** (water, air, kerosene, thin oils). Others are **non-Newtonian** (blood, paint, toothpaste, polymer solutions).
+
+    **Effect of temperature**
+
+    | | **Water (liquids)** | **Air (gases)** |
+    |---|---|---|
+    | Cause of viscosity | **Cohesion** between closely packed molecules | **Momentum exchange** by randomly moving molecules |
+    | When temperature rises | Molecules move apart, cohesion weakens | Molecules move faster, more momentum transfer between layers |
+    | Result | **Viscosity decreases** | **Viscosity increases** |
+    | Values | 1.79 mPa·s at 0 °C, **1.00 at 20 °C**, 0.28 at 100 °C | 1.71 × 10⁻⁵ Pa·s at 0 °C, **1.81 × 10⁻⁵ at 20 °C**, 2.18 × 10⁻⁵ at 100 °C |
+    | Relation | μ = μ₀/(1 + αt + βt²) (Poiseuille) or μ = A e^(B/T) | μ = μ₀ + αt − βt²; Sutherland's law, roughly μ ∝ T^0.7 |
+
+    Pressure has little effect on the viscosity of either at ordinary pressures.
+  more:
+    - |
+      **In simple words:** viscosity is a fluid's "stickiness" or resistance to sliding. Honey and oil get thin when warmed because their molecules loosen their grip on each other. Air does the opposite: hot air molecules fly about faster and bump between layers more, so hot air is slightly *more* viscous.
+    - |
+      **Hook: "Liquids Lose, Gases Gain"** viscosity on heating. Picture: liquid = people holding hands in a crowd (warming makes them let go); gas = people throwing balls between two moving trains (faster throws mean more drag between the trains).
+
+2025-047-q22:
+  a: |
+    **Boundary layer** = the thin layer of fluid next to a solid surface in which velocity rises from zero at the wall (no-slip) to the free-stream value.
+
+    **Boundary layer separation** = the **detachment of the boundary layer from the surface**. Fluid near the wall, already slowed by viscosity, is brought to rest and then pushed backwards; the main flow leaves the surface, and a region of **reverse flow, eddies and a wide wake** forms behind the separation point.
+
+    **Condition at the wall**
+
+    | (∂u/∂y) at y = 0 | State |
+    |---|---|
+    | Positive | Flow attached |
+    | **Zero** | **Point of separation** (wall shear stress = 0) |
+    | Negative | Separated, reverse flow |
+
+    **Effect of pressure gradient**
+    - **Favourable (negative) gradient, dp/dx < 0** (flow accelerating, as in a nozzle or over the front of a body): pressure force pushes the fluid forward and helps the slow layers. The boundary layer stays thin and **does not separate**.
+    - **Zero gradient, dp/dx = 0** (flat plate): the layer grows steadily; no separation.
+    - **Adverse (positive) gradient, dp/dx > 0** (flow decelerating, as in a diffuser or over the rear of a cylinder or aerofoil): pressure rises in the flow direction and opposes the motion. Fluid near the wall has little kinetic energy, so it **stops and reverses: separation occurs**. The stronger the adverse gradient, the earlier the separation.
+
+    So **an adverse pressure gradient is a necessary condition for separation**. A **turbulent** boundary layer has more energy near the wall and resists separation longer than a laminar one.
+
+    **Effects of separation:** large **pressure (form) drag**, loss of lift and **stall** of aerofoils, energy loss in diffusers, vibration from vortex shedding.
+
+    **Methods of control:** streamlining the body; suction of the slow layer; blowing or injecting high-energy fluid; slots and slats on wings; vortex generators and surface roughness (dimples on a golf ball) to make the layer turbulent; rotating the surface; gentle diffuser angles (below about 7°).
+  more:
+    - |
+      **In simple words:** fluid near a wall is like a tired cyclist. Going downhill (pressure falling) is easy. On an uphill slope (pressure rising) the tired cyclist stops and rolls back. That stopping and rolling back is separation, and the swirling mess behind it is the wake that causes drag.
+    - |
+      **Hook: "Adverse gradient + slow wall fluid = separation; (∂u/∂y)₀ = 0 marks the spot."** Everyday proof: a dimpled golf ball flies farther than a smooth one because its turbulent boundary layer clings longer, making the wake narrower.
+
+2025-047-q23:
+  a: |
+    | Point | **Pelton turbine** | **Francis turbine** |
+    |---|---|---|
+    | Type | **Impulse** | **Reaction** |
+    | Energy at runner inlet | **All kinetic** (jet from a nozzle) | Part pressure, part kinetic |
+    | Head | **High** (above about 250 m) | **Medium** (about 40–600 m) |
+    | Discharge | Low | Medium |
+    | Specific speed (SI) | **Low: 10–35** (single jet), up to 60 (multi-jet) | **Medium: 60–300** |
+    | Flow direction | **Tangential** | **Radially inward** (mixed flow in modern designs: radial in, axial out) |
+    | Pressure in runner | **Atmospheric throughout**; relative velocity constant | **Falls** from inlet to outlet; relative velocity increases |
+    | Runner | Wheel with **double-cup buckets** and a splitter | Runner with **curved vanes (16–24)** between crown and band |
+    | Water admission | Over a **few buckets** only (partial) | **All round** the runner (full admission); runner runs full |
+    | Casing | Only to prevent splashing; no hydraulic role | **Airtight spiral (scroll) casing** essential |
+    | Guide mechanism | **Nozzle with spear (needle)** and deflector | **Guide vanes (wicket gates)** |
+    | Draft tube | **Not needed** | **Essential** to recover kinetic head |
+    | Position | Must be **above tail race** | May be below or above tail race (within suction limit) |
+    | Cavitation | No problem | Possible at runner outlet |
+    | Efficiency at part load | Good, flat curve | Falls at part load |
+    | Maintenance | Easy; parts accessible | More difficult |
+    | Shaft | Usually horizontal | Usually vertical |
+    | Example | Sharavathi; in Kerala **Idukki, Sabarigiri** | Bhakra; in Kerala **Idamalayar** |
+  more:
+    - |
+      **In simple words:** a Pelton wheel is like a water wheel hit by a fast jet from a hose: the water's push (impulse) turns it in open air. A Francis turbine is a closed, water-filled wheel: water squeezes through curved passages, and both its pressure and its speed turn the runner, like a lawn sprinkler run in reverse.
+    - |
+      **Hook: "High head, low flow = Pelton; medium head, medium flow = Francis; low head, high flow = Kaplan."** Three quick identifiers for Pelton: **nozzle, buckets, no draft tube**. For Francis: **scroll casing, guide vanes, draft tube**.
+
+2025-047-q24:
+  a: |
+    In a **reaction turbine** (Francis, Kaplan) water enters the runner all round its circumference under pressure. The scroll casing and guide vanes prepare the flow for the runner.
+
+    **Scroll (spiral / volute) casing**
+    - A closed, spiral-shaped passage round the runner whose **cross-sectional area decreases gradually** along the flow.
+    - **Purposes:**
+      1. **Distributes water uniformly** around the whole circumference of the guide ring.
+      2. The decreasing area keeps the **velocity of flow constant** as water is drawn off, so every guide passage gets water at the same velocity and pressure (otherwise the runner would be loaded unevenly).
+      3. Gives the water a **whirl (free-vortex) motion** before it reaches the guide vanes.
+      4. **Avoids eddies and loss of head**; converts little of the pressure head so most arrives at the runner.
+      5. Keeps the runner **full of water under pressure** and airtight; carries the stay vanes that take the structural load.
+    - Made of cast steel, welded plate steel or concrete (low heads).
+
+    **Guide vanes (wicket gates)**
+    - A ring of **aerofoil-shaped vanes, pivoted** on spindles, between the casing and the runner.
+    - **Purposes:**
+      1. **Direct the water onto the runner blades at the correct angle** so that it enters without shock.
+      2. Act as nozzles: **convert part of the pressure energy into kinetic energy** and add tangential (whirl) velocity.
+      3. **Regulate the quantity of water** according to load: the governor turns all vanes together through a regulating ring and servo-motor, changing the passage area.
+      4. Help keep the **speed constant** under varying load.
+      5. Can **shut off the flow completely** when the turbine is stopped.
+
+    **Together:** scroll casing = even supply; guide vanes = right direction and right quantity. This gives high efficiency and smooth, vibration-free running.
+  more:
+    - |
+      **In simple words:** the scroll casing is like a snail-shaped ring road that feeds traffic evenly to every gate of a stadium. The road gets narrower as cars turn off, so the traffic speed stays the same all round. The guide vanes are the gates themselves: they point everyone the right way and can open wide or narrow to control how many get in.
+    - |
+      **Hook: "Casing = Constant velocity, even distribution; Guide vanes = Guide and Govern."** Why the area must reduce: discharge falls along the spiral as water leaves, and Q = A × V, so A must fall in step to keep V constant.
+
+2025-047-q25:
+  a: |
+    **Refrigerant** = the **working fluid of a refrigeration system that absorbs heat from the low-temperature space (usually by evaporating) and rejects it to the surroundings at a higher temperature (usually by condensing)**.
+
+    - **Primary refrigerants** work in the cycle itself: R-134a, R-22, R-717 (ammonia), R-744 (CO₂), R-600a (isobutane), R-290 (propane), R-32, R-1234yf.
+    - **Secondary refrigerants** only carry the cold: brine, chilled water, glycol.
+
+    **Desirable properties**
+
+    | Group | Property |
+    |---|---|
+    | **Thermodynamic** | **Low boiling point** and low freezing point |
+    | | **High critical temperature and pressure** (well above condenser temperature) |
+    | | **High latent heat of vaporisation** (less mass flow) |
+    | | Evaporator pressure **slightly above atmospheric** (no air leaking in); **moderate condenser pressure** (light construction) |
+    | | **Low specific volume of vapour** (small compressor) |
+    | | Low specific heat of liquid, high specific heat of vapour |
+    | | **High COP**, low power per ton |
+    | **Physical / transport** | **High thermal conductivity**, **low viscosity** |
+    | | Good miscibility with lubricating oil; high dielectric strength (for hermetic units) |
+    | | Easy leak detection |
+    | **Chemical** | **Chemically stable and inert**; non-corrosive to metals |
+    | **Safety** | **Non-toxic, non-flammable, non-explosive**; harmless to food |
+    | **Environmental** | **Zero ozone depletion potential (ODP)** and **low global warming potential (GWP)** |
+    | **Economic** | **Cheap and easily available** |
+
+    No refrigerant is ideal: ammonia is excellent thermodynamically but toxic; hydrocarbons are flammable; CFCs harmed the ozone layer (phased out under the **Montreal Protocol**); HFCs have high GWP (being phased down under the **Kigali Amendment**).
+  more:
+    - |
+      **In simple words:** a refrigerant is a "heat courier". It picks up heat inside the fridge by boiling at a very low temperature, travels to the back, and drops that heat outside by turning back into liquid. A good courier boils easily, carries a lot of heat per kilogram, and is safe, cheap and kind to the atmosphere.
+    - |
+      **Naming code (R-xyz):** x = carbon atoms − 1, y = hydrogen atoms + 1, z = fluorine atoms. So **R-134a** = 2 carbon, 2 hydrogen, 4 fluorine (C₂H₂F₄). Inorganic refrigerants are 700 + molecular mass: **ammonia = R-717**, **CO₂ = R-744**, water = R-718.
+
+2025-047-q26:
+  a: |
+    | Point | **Vapour compression system (VCRS)** | **Vapour absorption system (VARS)** |
+    |---|---|---|
+    | Energy input | **High-grade: mechanical work** (electric motor) | **Low-grade: heat** (steam, waste heat, solar, gas flame) |
+    | How the vapour is pressurised | **Compressor** | **Absorber + pump + generator** ("thermal compressor") |
+    | Main parts | Compressor, condenser, expansion valve, evaporator | Absorber, pump, generator, condenser, expansion valve, evaporator (plus rectifier, analyser, heat exchanger) |
+    | Working fluid | Single refrigerant: R-134a, R-22, R-600a, NH₃ | **Refrigerant–absorbent pair**: NH₃–H₂O, H₂O–LiBr |
+    | Moving parts | Many (compressor) | **Only a small pump** (none in the Electrolux type) |
+    | Noise, vibration, wear | More | **Quiet**, little wear |
+    | COP | **High: 3–5** | **Low: 0.5–1.2** |
+    | Part-load performance | COP falls | **Almost unchanged** |
+    | Effect of low evaporator pressure | Capacity falls sharply | Little effect |
+    | Liquid in suction line | Harmful to compressor | No harm |
+    | Size and weight | Compact | **Bulky** for the same capacity |
+    | Capacity range | Small to large; best below 1000 TR | **Suited to large capacities** (above 1000 TR possible) |
+    | Operating cost | Higher (electricity) | **Low where waste heat or cheap fuel is available** |
+    | Initial cost | Lower | Higher |
+    | Leakage | More likely (high pressure, shaft seals) | Less |
+    | Charging and maintenance | Simple | More complex (crystallisation, corrosion, vacuum in LiBr units) |
+    | Uses | Domestic fridges, air-conditioners, cold stores | Industrial plants with waste steam, solar cooling, large central AC, places without reliable power |
+
+    **Common points:** both have a condenser, an expansion device and an evaporator, and both produce cooling by evaporating a refrigerant at low pressure.
+  more:
+    - |
+      **In simple words:** both fridges need to "pump" refrigerant vapour from low to high pressure. The compression fridge does it with muscle (a motor-driven compressor). The absorption fridge does it with chemistry and heat: the vapour is soaked up in a liquid, the liquid is pumped (which is easy), and then heat boils the vapour out again at high pressure.
+    - |
+      **Hook: "Compression = Work in, high COP, compact. Absorption = Heat in, low COP, quiet."** The COPs are not directly comparable, because one counts costly electricity and the other counts cheap heat. Pairs to remember: **ammonia is the refrigerant in NH₃–water; water is the refrigerant in LiBr–water** (so LiBr units cannot go below 0 °C).
+
+2025-047-q27:
+  a: |
+    **Thermal conductivity (k)** = the **rate of heat flow through a unit area of a material, of unit thickness, when the temperature difference across it is one degree**. It measures a material's ability to conduct heat.
+
+    From **Fourier's law**: Q = −kA (dT/dx), so **k = −(Q/A)/(dT/dx)**, unit **W/m·K**.
+
+    Typical values (W/m·K): silver 410, copper 385, aluminium 205, steel 45, glass 0.8, water 0.6, wood 0.15, air 0.026.
+
+    Over moderate ranges: **k = k₀(1 + βT)**, where β may be positive or negative.
+
+    **Variation with temperature**
+
+    | Material | Mechanism of conduction | Effect of rising temperature |
+    |---|---|---|
+    | **Pure metals** | Mainly **free electrons**, plus lattice vibrations | **k decreases**: stronger lattice vibrations scatter the electrons (copper, aluminium, iron). Exception: slight rise for some, such as uranium |
+    | **Alloys** | Electrons hindered by impurity atoms | k is lower than pure metals and **generally increases** with temperature (stainless steel, brass) |
+    | **Non-metallic solids / insulators** | **Lattice vibrations (phonons)**; in porous insulators also air in pores and radiation | Amorphous solids and insulating materials: **k increases** (brick, glass wool, asbestos). Crystalline non-metals (quartz, diamond): k decreases at higher temperature |
+    | **Liquids** | Molecular collisions and lattice-like vibration in a less ordered structure | **k decreases** for most liquids, as density falls (oils, alcohols). **Exceptions: water and glycerine**; water's k rises to about 130 °C and then falls. Liquid metals have high k |
+    | **Gases** | **Random molecular motion and collisions** (kinetic theory: k ∝ c_v × mean speed) | **k increases** with temperature (roughly ∝ √T or more); light gases (H₂, He) conduct best |
+
+    Pressure has little effect except for gases at very low or very high pressure.
+
+    **General order:** k (metals) > k (non-metal solids) > k (liquids) > k (gases).
+  more:
+    - |
+      **In simple words:** thermal conductivity tells how easily heat walks through a material. In metals, heat is carried by free electrons, and heating shakes the atoms so much that the electrons keep bumping into them, so conduction drops. In gases, heat is carried by flying molecules, and hot molecules fly faster, so conduction improves.
+    - |
+      **Hook: "Metals Minus, Gases Gain, Liquids Lose (except water), Insulators Increase."** Link to electricity: good electrical conductors are good heat conductors (**Wiedemann–Franz law**, k/σT = constant), because the same free electrons carry both.
+
+2025-047-q28:
+  a: |
+    Both are **dimensionless numbers used in transient (unsteady) heat conduction**.
+
+    **Biot number (Bi)**
+
+    **Bi = hL_c/k**
+
+    - h = convective heat transfer coefficient at the surface; k = thermal conductivity **of the solid**; L_c = characteristic length = volume/surface area (L for a plate of thickness 2L, r/2 for a long cylinder, r/3 for a sphere).
+    - **Meaning:** ratio of **internal conduction resistance (L_c/k) to external convection resistance (1/h)**.
+
+    **Significance**
+    - **Bi < 0.1:** temperature inside the body is nearly uniform, so **lumped heat capacity analysis** is valid (error below about 5 %).
+    - **Bi large:** big temperature gradients inside; use Heisler charts or analytical solutions.
+    - Looks like the Nusselt number, but Nu uses the *fluid's* k.
+
+    **Fourier number (Fo)**
+
+    **Fo = αt/L_c²**
+
+    - α = thermal diffusivity = k/(ρc_p); t = time.
+    - **Meaning:** ratio of the **rate of heat conduction to the rate of heat storage**; a **dimensionless time**.
+
+    **Significance**
+    - Shows **how far heat has penetrated** in time t: large Fo means the body has nearly reached the new steady temperature.
+    - For **Fo > 0.2** the one-term series solution (Heisler charts) is accurate.
+    - Used as the stability criterion in numerical methods (Fo ≤ ½ for 1-D explicit).
+
+    **Together (lumped system):**
+    **(T − T∞)/(T₀ − T∞) = exp(−Bi × Fo) = exp(−hA t/ρVc_p)**
+
+    The time constant is τ = ρVc_p/(hA).
+  more:
+    - |
+      **In simple words:** drop a hot object into cool water. **Biot number** asks: "is it harder for heat to travel *inside* the object or to *leave its surface*?" A small copper ball (small Bi) stays the same temperature throughout; a large potato (large Bi) is cool outside and hot inside. **Fourier number** asks: "how much time has passed, measured on the object's own heat clock?"
+    - |
+      **Hooks:** **"Bi = body inside vs outside; Fo = flow of time."** Magic numbers: **Bi < 0.1 → lumped**, **Fo > 0.2 → one-term chart solution**. Example: a thermocouple bead is designed with very small Bi and small time constant so that it follows temperature changes quickly.
+
+2025-047-q29:
+  a: |
+    The dividing line is the **recrystallisation temperature** (about 0.3–0.5 of the melting point in kelvin: steel about 450–700 °C, lead and tin below room temperature).
+
+    | Point | **Hot working** | **Cold working** |
+    |---|---|---|
+    | Temperature | **Above** recrystallisation temperature | **Below** it (usually room temperature) |
+    | Strain hardening | None: new grains form as fast as old ones deform | **Strain (work) hardening** occurs |
+    | Force and power | **Low**; large deformation possible | **High**; limited deformation per pass |
+    | Strength and hardness | Not increased | **Increased** |
+    | Ductility | Maintained or improved | **Reduced** |
+    | Surface finish | **Poor**: scale and oxidation | **Good**, bright |
+    | Dimensional accuracy | **Poor** (shrinkage on cooling) | **Close tolerances** |
+    | Grain structure | **Refined, equiaxed**; blow-holes and porosity welded up | Grains **elongated and distorted** |
+    | Residual stress | None | **Present**; may need stress relief |
+    | Annealing | Not needed | **Intermediate annealing** needed for large reductions |
+    | Directional properties | Less | More (anisotropy) |
+    | Tool and handling | Heat-resistant tools; handling hot metal is difficult; heating cost | Stronger tools and heavier machines; easy handling |
+    | Materials | Almost all, including less ductile ones | Only ductile metals |
+    | Examples | **Hot rolling** of blooms, billets, rails, I-sections; **hot forging** of crankshafts and connecting rods; **hot extrusion** of aluminium sections; hot piercing of seamless tubes | **Cold rolling** of sheets and foil; **wire drawing**; **deep drawing** of cups and utensils; cold heading of bolts and rivets; coining; bending; cold extrusion of collapsible tubes |
+
+    **Warm working** (between the two) combines lower forces with fair accuracy.
+  more:
+    - |
+      **In simple words:** shaping hot metal is like shaping warm wax: easy, and it never gets harder, but the surface is rough. Shaping cold metal is like bending a paper clip: it needs more force and gets harder and more brittle each time, but the surface stays smooth and the size exact.
+    - |
+      **Hook: "Hot = easy but rough; Cold = hard but fine."** Note that "hot" depends on the metal: **lead worked at room temperature is hot working** (it recrystallises below 0 °C), while **tungsten at 1000 °C is still cold working**.
+
+2025-047-q30:
+  a: |
+    **Riser (feeder head)** = a **reservoir of molten metal attached to the casting that feeds liquid metal into the mould cavity as the casting shrinks during solidification**.
+
+    **Functions**
+    1. **Compensates liquid and solidification shrinkage**, preventing **shrinkage cavities and porosity** in the casting.
+    2. Promotes **directional solidification** (from the farthest thin sections towards the riser).
+    3. Lets **air, gases and steam escape** (open riser acts as a vent).
+    4. Shows that the mould is **full** (metal rises in the open riser).
+    5. Collects slag, dross and cold metal.
+    6. Adds metallostatic pressure to help fill the cavity sharply.
+
+    **Design considerations**
+    - **The riser must solidify last.** By **Chvorinov's rule**, solidification time **t = B(V/A)²**, so the riser's **modulus (V/A) must exceed the casting's**, usually by 10–20 %: M_riser ≈ 1.2 M_casting.
+    - **Volume** must be enough to supply the shrinkage (for example about 3–7 % for steel).
+    - **Shape:** a **cylinder** is the practical best (a sphere has the least surface area but is hard to mould); usual height = 1 to 1.5 × diameter.
+    - **Location:** on or next to the **thickest (last-freezing) sections**; within the **feeding distance**; more than one riser for long castings.
+    - **Riser neck** should be short and not freeze before the casting, yet easy to cut off.
+    - **Methods of sizing:** Caine's method, modulus method, naval research laboratory (shape factor) method.
+    - **Riser aids:** **chills** on the casting, **insulating or exothermic sleeves and toppings**, padding; these improve feeding efficiency and **casting yield**.
+
+    **Types of risers**
+
+    | Basis | Type | Description |
+    |---|---|---|
+    | Position | **Top riser** | Sits on top of the casting; feeds by gravity, short feeding path |
+    | | **Side riser** | Beside the casting, fed through the gate; easy to remove |
+    | Exposure | **Open riser** | Top open to atmosphere; easy to mould; loses heat faster |
+    | | **Blind riser** | Fully enclosed in the mould; loses heat slowly, smaller size, can be placed anywhere; needs a vent or atmospheric core |
+    | Connection | **Live (hot) riser** | Metal enters the casting through the riser; receives the hottest metal last |
+    | | **Dead (cold) riser** | Filled by metal that has already passed through the casting |
+  more:
+    - |
+      **In simple words:** molten metal shrinks as it freezes, just as ice-cream sinks in the middle of a mould. A riser is an extra "top-up tank" of liquid metal kept on the casting. It must stay liquid longer than the casting, so that the shrinkage hole forms in the riser (which is cut off and remelted), not in the part.
+    - |
+      **Hook: "A riser must be the last to freeze: bigger V/A."** Quick check with Chvorinov: a 100 mm cube has V/A = 100/6 = 16.7 mm; a riser cylinder with D = H = 120 mm has V/A = D/6 = 20 mm, which is 20 % more, so it will freeze later. ✓
+
+2025-047-q31:
+  a: |
+    Both are **bulk deformation (metal forming) processes** using compressive force, done hot or cold.
+
+    | Aspect | **Forging** | **Extrusion** |
+    |---|---|---|
+    | **Principle** | Metal is **squeezed or hammered between dies** to the required shape | A billet in a container is **pushed by a ram through a die opening** |
+    | **Deformation** | Compressive; metal flows **sideways and into die cavities**; often repeated blows, incremental | **Triaxial compression**; metal flows **through the die orifice**; continuous, very large reduction in one stroke (extrusion ratio 10 : 1 to 100 : 1) |
+    | Stress state and friction | Friction at die faces causes barrelling | High friction at the container wall (direct extrusion); less in indirect and hydrostatic extrusion |
+    | **Tooling** | **Open dies** (flat) or **closed impression dies** in two halves with flash gutter; hammers and presses | **Container, ram, dummy block and die** (and mandrel for tubes); hydraulic presses |
+    | Tool cost | Impression dies are costly and shape-specific | Die is relatively **cheap**, easily changed for new sections |
+    | Operation | Usually several steps: fullering, edging, blocking, finishing, trimming | Single stroke per billet |
+    | **Product shape** | **Discrete 3-D parts**, varying cross-section | **Long products of constant cross-section** (solid, hollow, complex profiles) |
+    | **Product characteristics** | **Grain flow follows the part contour**; excellent strength, toughness and fatigue resistance | Grain elongated along the length; good strength and surface; **close tolerances** |
+    | Surface finish | Fair (hot), scale; needs machining | Good to excellent |
+    | Material waste | **Flash** must be trimmed | Only butt end and discard; little waste |
+    | Materials | Steels, alloy steels, titanium, aluminium, brass | Mostly **aluminium, copper, brass, magnesium, lead**; steel with glass lubricant |
+    | Production rate | Moderate | High for long lengths |
+    | **Examples** | Crankshafts, connecting rods, spanners, gears, axles, turbine discs, bolts heads | Window and door frames, tubes, rods, heat-sink sections, cables sheathing, collapsible tubes (impact extrusion) |
+
+    **Similarities:** both refine grain structure, close internal voids, improve mechanical properties and need high forces.
+  more:
+    - |
+      **In simple words:** forging is like a blacksmith shaping hot iron with a hammer, or pressing dough into a mould: you get separate, strong, chunky parts. Extrusion is like squeezing toothpaste or making *idiyappam*: whatever the shape of the hole, you get a long strip of that same shape.
+    - |
+      **Hook: "Forging = shape between dies, parts; Extrusion = shape through a die, lengths."** Key quality phrase for forging: **"continuous grain flow"**, which is why crankshafts and spanners are forged, not machined from bar.
+
+2025-047-q32:
+  a: |
+    All four are **permanent joining processes**; they differ in what melts and how the bond forms.
+
+    | Point | **Welding** | **Brazing** | **Soldering** | **Adhesive bonding** |
+    |---|---|---|---|---|
+    | **Principle** | **Base metals are melted (fusion) or pressed** together; they mix and solidify as one (coalescence) | Base metal does **not** melt; a **filler metal melting above 450 °C** flows into the joint by **capillary action** | Same as brazing, but the **filler melts below 450 °C** | A **non-metallic adhesive** (polymer) wets the surfaces and **cures**, holding them by adhesion and cohesion |
+    | Filler | Same composition as base metal, or none | Copper–zinc (**spelter**), silver alloys, copper–phosphorus | **Tin–lead** or lead-free tin–silver–copper alloys | Epoxy, cyanoacrylate, acrylic, polyurethane, phenolic |
+    | Temperature | Highest: above the base metal's melting point | 450 °C up to below base melting point | About 180–250 °C | Room temperature to about 200 °C |
+    | Flux | Coating, or shielding gas | **Borax** | **Rosin, zinc chloride** | Not needed; surface cleaning and primer |
+    | Joint strength | **Highest**, equal to base metal | Medium, stronger than solder | Low | Low to medium; good in shear, poor in peel |
+    | Heat-affected zone and distortion | **Large**; residual stress | Small | Negligible | None |
+    | Dissimilar materials | Difficult | Easy for dissimilar metals | Easy | **Any combination**: metal, plastic, glass, wood, composite |
+    | Joint gap | None critical | **0.05–0.2 mm** essential for capillarity | Small | Thin, uniform film; large overlap area |
+    | Service temperature | High | Moderate | Low | Low (below about 150–200 °C) |
+    | Skill and equipment | High; arc, gas, resistance, laser sets | Torch, furnace, induction | Soldering iron | Dispenser, clamps, curing oven |
+    | Uses | Structures, pressure vessels, ships, pipelines, car bodies | Carbide tool tips, bicycle frames, heat exchangers, refrigeration tubing | **Electronics**, electrical joints, radiators, plumbing | Aircraft panels, car windscreens and brake linings, laminates, sandwich structures |
+
+    **Basic differences in one line**
+    - **Welding** melts the parent metal; **brazing and soldering** melt only the filler (split at **450 °C**); **adhesive bonding** uses no molten metal at all.
+    - Strength falls and ease of joining unlike materials rises in the order: welding → brazing → soldering → adhesive.
+  more:
+    - |
+      **In simple words:** welding melts the two pieces into one, like two ice cubes freezing together. Brazing and soldering are "metal glue": only the glue metal melts and creeps into the gap, hotter for brazing, cooler for soldering. Adhesive bonding uses real glue.
+    - |
+      **Hook: "450 °C is the border: above it Brazing, below it Soldering."** Fluxes: **Borax for Brazing**, **rosin for soldering**. Strength ladder: **Weld > Braze > Solder**; adhesives win when the materials are different or very thin.
+
+2025-047-q33:
+  a: |
+    **Tool life** = the cutting time for which a tool works satisfactorily between two regrinds (commonly until flank wear reaches about 0.3 mm).
+
+    **Taylor's tool life equation (F. W. Taylor, 1907):**
+
+    **V Tⁿ = C**
+
+    - V = cutting speed (m/min)
+    - T = tool life (min)
+    - n = **tool life exponent**, depends mainly on the **tool material** (slope of the log V–log T line)
+    - C = **Taylor's constant** = the cutting speed that gives a tool life of 1 minute; depends on tool, work material and cutting conditions
+
+    | Tool material | n |
+    |---|---|
+    | High speed steel | 0.08–0.2 (about 0.125) |
+    | Cemented carbide | 0.2–0.4 (about 0.25) |
+    | Ceramics | 0.4–0.6 |
+
+    On **log–log paper** the relation is a straight line: log V = log C − n log T.
+
+    **Extended form:** V Tⁿ fˣ dʸ = C (feed f, depth of cut d). The order of influence on tool life is **speed > feed > depth of cut**.
+
+    **Industrial significance**
+    - **Predicts tool life** at any cutting speed, so tool changes can be planned and unexpected breakage avoided.
+    - Basis for selecting **economic cutting speed**:
+      - Minimum cost: T_opt = (1/n − 1)(T_c + C_t/C_m)
+      - Maximum production: T_opt = (1/n − 1) T_c
+      (T_c = tool changing time, C_t = tool cost per edge, C_m = machine cost per minute)
+    - **Compares tool materials, work materials (machinability rating) and cutting fluids.**
+    - Used in **process planning, costing, CNC tool-life management** and inventory of tools.
+    - Shows the **high sensitivity of tool life to speed**, guiding the shop to change feed or depth before speed.
+  steps:
+    - "**Step 1. Example data.** A carbide tool has n = 0.25. At V₁ = 100 m/min its life is T₁ = 60 min. What is the life at 200 m/min?"
+    - "**Step 2. Find C.** C = V₁ T₁ⁿ = 100 × 60^0.25 = 100 × 2.783 = 278.3."
+    - "**Step 3. Use V₁T₁ⁿ = V₂T₂ⁿ.** T₂ = T₁ × (V₁/V₂)^(1/n) = 60 × (100/200)⁴."
+    - "**Step 4. Calculate.** (0.5)⁴ = 1/16. T₂ = 60/16 = 3.75 min."
+    - "**Step 5. Lesson.** Doubling the speed cut the tool life to one-sixteenth. For HSS (n = 0.125) it would fall to 1/256. Speed is the most damaging variable."
+  more:
+    - |
+      **In simple words:** the faster you cut, the sooner the tool wears out, and not gently but dramatically. Taylor turned this into a simple rule that lets a factory answer: "If I run at this speed, after how many minutes must I change the tool?" and "What speed gives the cheapest part?"
+    - |
+      **Hook: "V Tⁿ = C; small n means a touchy tool."** HSS (n ≈ 0.1) loses life very quickly with speed; ceramics (n ≈ 0.5) tolerate speed. C is simply "the speed for a one-minute life".
+
+2025-047-q34:
+  a: |
+    **Electrical Discharge Machining (EDM, spark erosion)** is a **non-traditional, thermal machining process** for electrically conductive materials.
+
+    **Principle**
+    - The **tool (electrode)** and the **workpiece** are connected to a **pulsed DC supply** and separated by a small **spark gap (0.01–0.5 mm)** filled with a **dielectric fluid**.
+    - When the voltage across the gap is high enough, the dielectric **breaks down (ionises)** and a **spark** jumps at the closest point.
+    - The spark channel reaches **8,000–12,000 °C**; a tiny volume of the work **melts and vaporises**.
+    - When the pulse ends, the channel collapses and the dielectric **flushes the debris away** and de-ionises.
+    - Thousands of sparks per second erode a cavity that is the **mirror image of the tool**. There is **no contact and no cutting force**.
+    - Usually the **workpiece is the anode (+) and the tool the cathode (−)**, so that more material is removed from the work.
+
+    **Process requirements**
+
+    | Element | Requirement |
+    |---|---|
+    | **Workpiece** | Must be **electrically conductive**; hardness does not matter |
+    | **Tool electrode** | Conductive, high melting point, easy to shape, low wear: **copper, graphite, brass, copper–tungsten** |
+    | **Dielectric** | **Kerosene, EDM oil, deionised water** (wire EDM); high dielectric strength, low viscosity, quick de-ionisation, good flushing and cooling |
+    | **Power supply** | **Pulse generator** (relaxation R–C circuit or transistor-controlled); 40–300 V, current 0.5–400 A, pulse on-time in microseconds |
+    | **Servo control** | Keeps the **gap constant** as erosion proceeds |
+    | **Flushing and filtration** | Pressure, suction or side flushing; filter to remove debris |
+
+    **Process parameters:** discharge current, voltage, pulse on and off time, duty cycle, polarity, gap, flushing. MRR rises with current; finish improves with low energy and high frequency.
+
+    **Characteristics:** MRR about 0.1–400 mm³/min (low); accuracy ±0.01–0.05 mm; finish 0.2–12 µm Ra; overcut and taper; **recast (white) layer and heat-affected zone**; tool wear.
+
+    **Applications**
+    - **Dies and moulds**: forging, extrusion, die-casting, plastic injection, wire-drawing dies.
+    - **Hard materials**: hardened tool steel, carbides, titanium and nickel superalloys (aerospace).
+    - **Small, deep or odd-shaped holes**: fuel-injector nozzles, turbine-blade cooling holes.
+    - **Wire EDM**: punches, press-tool dies, gears and intricate profiles.
+    - Removing broken taps and drills; delicate thin-walled parts; micro-EDM.
+
+    **Limits:** only conductive work, slow, electrode wear, thermal surface damage.
+  more:
+    - |
+      **In simple words:** EDM cuts metal with thousands of tiny lightning strikes. Each spark melts a speck of metal, and the oil washes it away. The tool never touches the work, so even the hardest steel can be shaped as easily as soft metal, and fragile parts do not bend.
+    - |
+      **Hook: "Spark, Melt, Flush, Repeat."** Four needs: **Conductive work, Electrode, Dielectric, Pulsed DC with servo gap**. Compare: **ECM dissolves metal by electrolysis (no heat damage, no tool wear); EDM erodes by sparks (heat-affected layer, tool wears).**
+
+2025-047-q35:
+  a: |
+    **Interferometry** = the technique of making measurements using the **interference of light waves**. The wavelength of light (about 0.5 µm) becomes the unit of length, so measurements are possible to fractions of a micrometre.
+
+    **Principle**
+    - A beam of **monochromatic, coherent light** is split into two; the two parts travel different paths and are recombined.
+    - If the **path difference is a whole number of wavelengths (nλ)**, the waves reinforce: **bright fringe**.
+    - If it is an **odd number of half wavelengths ((2n + 1)λ/2)**, they cancel: **dark fringe**.
+    - Each fringe therefore marks a **change of λ/2 in the air gap** (light crosses the gap twice).
+
+    **How it is used for precision measurement**
+
+    **1. Optical flat**
+    - A very flat glass or quartz disc is laid on the surface at a slight angle under monochromatic light (sodium, λ = 0.5893 µm).
+    - **Straight, parallel, equally spaced fringes** = flat surface. **Curved fringes** = convex or concave surface; rings = spherical.
+    - Error in flatness = (fringe bend ÷ fringe spacing) × λ/2.
+    - Height difference between two gauges: **Δh = n λ/2**, where n fringes are counted.
+
+    **2. NPL flatness interferometer**: checks flatness and parallelism of slip-gauge faces using a mercury or cadmium lamp and an optical flat.
+
+    **3. Gauge-length (Pitter–NPL) interferometer**: measures the **absolute length of slip gauges** directly in wavelengths (method of exact fractions).
+
+    **4. Michelson interferometer**: beam splitter and two mirrors; moving one mirror by λ/2 shifts one fringe; used to define the metre in wavelengths and for small displacements.
+
+    **5. Laser interferometer** (He–Ne laser, λ = 0.6328 µm): counts fringes electronically over long distances; used to **calibrate CNC machines and CMMs** (positioning, straightness, squareness, angle) with resolution of nanometres.
+
+    **6. Surface-texture and form**: interference microscopes and white-light interferometers measure roughness and step heights.
+
+    **Advantages:** very high accuracy, non-contact, traceable to the standard of length. **Needs:** clean, reflective surfaces, vibration-free and temperature-controlled (20 °C) conditions.
+  steps:
+    - "**Step 1. Example.** Two slip gauges stand on a base plate 25 mm apart. An optical flat rests across their tops. With sodium light (λ = 0.5893 µm), 8 fringes are seen across one gauge of width 10 mm."
+    - "**Step 2. Each fringe = λ/2 change in gap.** λ/2 = 0.2946 µm."
+    - "**Step 3. Tilt over 10 mm.** 8 fringes × 0.2946 = 2.357 µm rise in 10 mm."
+    - "**Step 4. Scale to the 25 mm spacing.** Height difference = 2.357 × 25/10 = 5.89 µm."
+    - "**Step 5. Conclusion.** One gauge is about 5.9 µm taller than the other, found using nothing but light and counting."
+  more:
+    - |
+      **In simple words:** when two light waves meet, they can add up (bright) or cancel (dark). A hair-thin air wedge between a glass flat and a surface produces bright and dark stripes, like contour lines on a map. Each stripe means the gap has changed by half a wavelength, about 0.3 micrometre. Counting stripes is measuring.
+    - |
+      **Hook: "One fringe = λ/2 ≈ 0.3 µm."** Reading fringes: **straight and parallel = flat; curved = not flat; closer fringes = steeper tilt.** Soap-bubble and oil-film colours are the same interference effect seen with white light.
+
+2025-047-q36:
+  a: |
+    Both are **time-series forecasting methods that smooth out random variation**.
+
+    **Simple moving average (MA)**
+    - Forecast = **average of the latest n actual demands**: F_(t+1) = (D_t + D_(t−1) + … + D_(t−n+1))/n
+    - Each new period, the oldest value is dropped and the newest added.
+
+    **Exponential smoothing (ES)**
+    - Forecast = previous forecast corrected by a fraction of its error:
+      **F_(t+1) = F_t + α(D_t − F_t) = αD_t + (1 − α)F_t**
+    - α = **smoothing constant** (0 to 1; usually 0.1–0.3).
+
+    | Point | Moving average | Exponential smoothing |
+    |---|---|---|
+    | Data used | Only the **last n periods** | **All past data**, built into the last forecast |
+    | Weights | **Equal** (1/n) for the n periods, zero for older ones | **Exponentially decreasing**: α, α(1−α), α(1−α)², … |
+    | Data storage | Must keep n values | Needs only **last forecast and last demand** |
+    | Parameter | n (number of periods) | α |
+    | Response to change | Slow for large n; quick for small n | Quick for high α; smooth for low α |
+    | Start-up | Needs n periods of data | Needs an initial forecast |
+    | Computation | More | Very simple; easy to update |
+    | Relation | — | α ≈ 2/(n + 1) gives similar smoothing |
+
+    Both lag behind a trend and do not handle seasonality unless modified (weighted MA, double and triple exponential smoothing).
+
+    **Example.** Demand for five months: 100, 110, 120, 130, 140.
+    - **3-month MA forecast for month 6** = (120 + 130 + 140)/3 = **130**.
+    - **ES with α = 0.2**, forecast for month 5 was 115, actual 140: F₆ = 115 + 0.2(140 − 115) = **120**.
+  steps:
+    - "**Step 1. Data.** Monthly demand: 100, 110, 120, 130, 140 units."
+    - "**Step 2. Three-month moving average for month 4.** (100 + 110 + 120)/3 = 110."
+    - "**Step 3. For month 5.** Drop 100, add 130: (110 + 120 + 130)/3 = 120."
+    - "**Step 4. For month 6.** (120 + 130 + 140)/3 = 130."
+    - "**Step 5. Exponential smoothing, α = 0.2, start with F₁ = 100.** F₂ = 100 + 0.2(100 − 100) = 100."
+    - "**Step 6. Continue.** F₃ = 100 + 0.2(110 − 100) = 102. F₄ = 102 + 0.2(120 − 102) = 105.6. F₅ = 105.6 + 0.2(130 − 105.6) = 110.5."
+    - "**Step 7. Month 6.** F₆ = 110.5 + 0.2(140 − 110.5) = 116.4."
+    - "**Step 8. Compare.** Both lag the rising trend (true next value would be about 150). A higher α or a smaller n follows the trend faster but reacts more to random ups and downs."
+  more:
+    - |
+      **In simple words:** moving average says "next month will be like the average of the last few months", treating each of them equally and forgetting everything older. Exponential smoothing says "take my last guess and nudge it a little towards what actually happened". It never fully forgets the past, but older months count less and less.
+    - |
+      **Hook: "MA = equal weights, fixed window. ES = fading weights, endless memory, one number α."** With α = 0.2 the weights run 0.2, 0.16, 0.128, 0.102 … Small α = calm and slow; large α = nervous and fast.
+
+2025-047-q37:
+  a: |
+    **Economic Order Quantity (EOQ)** = the order size that **minimises the total annual inventory cost**.
+
+    **Cost components**
+
+    | Cost | Meaning | In the basic model |
+    |---|---|---|
+    | **Purchase (item) cost** | Price paid: D × C | Constant (no discounts), so it does not affect EOQ |
+    | **Ordering (procurement / set-up) cost, C_o** | Cost of placing one order: paperwork, follow-up, transport, inspection, receiving | Annual = (D/Q) × C_o; **falls** as Q rises |
+    | **Carrying (holding) cost, C_h** | Cost of keeping one unit for a year: interest on capital, storage, insurance, handling, spoilage, obsolescence; often C_h = i × C | Annual = (Q/2) × C_h; **rises** as Q rises |
+    | **Shortage (stock-out) cost** | Lost sales, idle production | Not allowed in the basic model |
+
+    **Assumptions:** demand D known and constant; instant replenishment (lead time zero or constant); no shortages; fixed unit price; C_o and C_h constant.
+
+    **Derivation**
+    - Number of orders per year = D/Q; average inventory = Q/2.
+    - **Total variable cost: TC(Q) = (D/Q)C_o + (Q/2)C_h**
+    - For a minimum: dTC/dQ = −DC_o/Q² + C_h/2 = 0
+    - **Q\* = √(2DC_o/C_h)**
+    - d²TC/dQ² = 2DC_o/Q³ > 0, so it is a minimum.
+
+    **At EOQ:** annual ordering cost = annual carrying cost; **TC\* = √(2DC_oC_h)**; number of orders = D/Q\*; time between orders = Q\*/D.
+
+    **Graph**
+    - x-axis: order quantity Q; y-axis: annual cost.
+    - **Carrying cost**: straight line rising from the origin, slope C_h/2.
+    - **Ordering cost**: falling curve (rectangular hyperbola).
+    - **Total cost**: U-shaped curve, the sum of the two. Its **lowest point lies directly above the intersection of the two cost curves**; that Q is the EOQ.
+    - Inventory–time graph: **saw-tooth** pattern, rising instantly to Q and falling steadily to zero.
+  steps:
+    - "**Step 1. Write the two costs.** Ordering cost per year = (number of orders) × (cost per order) = (D/Q) C_o. Carrying cost per year = (average stock) × (cost per unit per year) = (Q/2) C_h."
+    - "**Step 2. Total cost.** TC = (D/Q) C_o + (Q/2) C_h."
+    - "**Step 3. Differentiate and set to zero.** dTC/dQ = −D C_o/Q² + C_h/2 = 0."
+    - "**Step 4. Solve.** Q² = 2 D C_o/C_h, so Q* = √(2 D C_o/C_h)."
+    - "**Step 5. Example.** D = 1,200 units a year, C_o = Rs 100 per order, C_h = Rs 6 per unit per year."
+    - "**Step 6. EOQ.** Q* = √(2 × 1,200 × 100/6) = √40,000 = 200 units."
+    - "**Step 7. Check the balance.** Orders per year = 1,200/200 = 6; ordering cost = 6 × 100 = Rs 600. Carrying cost = (200/2) × 6 = Rs 600. Equal, as expected. Total = Rs 1,200 = √(2 × 1,200 × 100 × 6)."
+  more:
+    - |
+      **In simple words:** buy in big lots and you order rarely (low ordering cost) but your store is always full (high holding cost). Buy in small lots and it is the other way round. EOQ is the sweet spot where the two costs are equal and their total is lowest.
+    - |
+      **Hook: "Two D C_o by C_h, under the root."** The total-cost curve is flat near the bottom, so ordering 10–20 % more or less than the EOQ raises cost only slightly, which is why EOQ is useful even with rough data.
+
+2025-047-q38:
+  a: |
+    **Work measurement** finds the time a **qualified worker** needs to do a defined job at a **defined level of performance**. The result is the **standard time**.
+
+    **Techniques:** **time study (stopwatch)**, work sampling, predetermined motion time systems (MTM, MOST), standard data, analytical estimating.
+
+    **Steps to find standard time by time study**
+    1. Select the job and a qualified, trained worker; record the method and conditions.
+    2. **Break the job into elements** (short, distinct parts).
+    3. **Time each element** over several cycles with a stopwatch and find the average: **observed time (OT)**.
+    4. **Rate the worker's pace** against normal (100): performance rating.
+    5. **Normal (basic) time = Observed time × (Rating/100)**.
+    6. Add **allowances**.
+    7. **Standard time = Normal time + Allowances = Normal time × (1 + allowance fraction)**
+       (if allowances are given as a percentage of the working day: ST = NT/(1 − allowance fraction)).
+
+    **Allowances (any three)**
+
+    | Allowance | Meaning | Typical value |
+    |---|---|---|
+    | **Relaxation allowance** | To recover from the effort of work. Two parts: **personal needs** (drinking water, washroom) and **fatigue** (physical and mental strain, posture, heat, noise) | Personal about 5 %; fatigue 4 % upward |
+    | **Contingency allowance** | For small, irregular but necessary work or delays that are not worth timing separately: tool adjustment, consulting the supervisor, minor machine stoppages | Up to about 5 % |
+    | **Process (unavoidable delay) allowance** | For enforced idleness due to the process: waiting for a machine to finish its automatic cycle, power failure, waiting for material | As measured |
+    | **Interference allowance** | When one worker tends several machines and one machine waits while the worker attends another | From tables or study |
+    | **Special allowance** | For activities outside the normal cycle: start-up, shut-down, cleaning, tool change, set-up, learning | As needed |
+    | **Policy allowance** | An extra added at management's discretion to match agreed wage levels; not truly part of time study | By agreement |
+
+    **Uses of standard time:** production planning and scheduling, manpower and machine requirement, costing, incentive wages, line balancing, delivery promises.
+  steps:
+    - "**Step 1. Example data.** Average observed time for a job = 2.0 min. Worker's rating = 120 %. Total allowances = 15 % of normal time."
+    - "**Step 2. Normal time.** NT = OT × rating = 2.0 × 120/100 = 2.4 min. (The worker was faster than normal, so a normal worker needs more time.)"
+    - "**Step 3. Allowance.** 15 % of 2.4 = 0.36 min."
+    - "**Step 4. Standard time.** ST = 2.4 + 0.36 = **2.76 min per piece**."
+    - "**Step 5. Use it.** Standard output in an 8-hour shift = 480/2.76 = 174 pieces."
+  more:
+    - |
+      **In simple words:** time a worker with a stopwatch. If they were rushing, add a bit; if they were slow, subtract a bit; that gives the time for a "normal" pace. Then add fair extras, because nobody can work every second: time for water and the washroom, for getting tired, and for small unavoidable hold-ups.
+    - |
+      **Hook: "Observe, Rate, Allow"**: OT × rating = NT; NT + allowances = ST. Allowance hook: **"Really Careful People Include Special Policies"** = Relaxation, Contingency, Process, Interference, Special, Policy.
+
+2025-047-q39:
+  a: |
+    **North-West Corner Method (NWCM)** = a simple way of finding an **initial basic feasible solution** to a transportation problem. Allocation starts at the **top-left (north-west) cell** of the table and moves step by step to the bottom-right; **costs are ignored**.
+
+    **Steps**
+    1. Check that the problem is **balanced** (total supply = total demand); if not, add a dummy row or column.
+    2. Start at the north-west cell (1,1). Allocate **as much as possible = min(supply, demand)**.
+    3. Reduce that row's supply and that column's demand.
+    4. If the **supply is used up, move down**; if the **demand is met, move right**; if both, move diagonally.
+    5. Repeat until all supplies and demands are satisfied.
+    6. The number of allocations should be **m + n − 1** (otherwise the solution is degenerate).
+
+    **Example**
+
+    | | D1 | D2 | D3 | Supply |
+    |---|---|---|---|---|
+    | **S1** | 2 | 3 | 1 | 30 |
+    | **S2** | 5 | 4 | 8 | 50 |
+    | **S3** | 5 | 6 | 8 | 20 |
+    | **Demand** | 20 | 40 | 40 | 100 |
+
+    **Allocations**
+
+    | | D1 | D2 | D3 | Supply |
+    |---|---|---|---|---|
+    | **S1** | **20** (2) | **10** (3) | | 30 |
+    | **S2** | | **30** (4) | **20** (8) | 50 |
+    | **S3** | | | **20** (8) | 20 |
+    | **Demand** | 20 | 40 | 40 | |
+
+    **Total cost** = 20×2 + 10×3 + 30×4 + 20×8 + 20×8 = 40 + 30 + 120 + 160 + 160 = **Rs 510**
+
+    Allocations = 5 = m + n − 1 = 3 + 3 − 1, so the solution is **non-degenerate**.
+
+    **Merits:** quick and easy. **Demerit:** ignores cost, so the solution is usually far from optimal; it is then improved by the **MODI (u–v) or stepping-stone method**. Least-cost and Vogel's approximation methods give better starting solutions.
+  steps:
+    - "**Step 1. Check balance.** Supply = 30 + 50 + 20 = 100. Demand = 20 + 40 + 40 = 100. Balanced."
+    - "**Step 2. Cell (S1, D1).** min(30, 20) = 20. D1 is satisfied. S1 has 10 left. Move right."
+    - "**Step 3. Cell (S1, D2).** min(10, 40) = 10. S1 is exhausted. D2 still needs 30. Move down."
+    - "**Step 4. Cell (S2, D2).** min(50, 30) = 30. D2 is satisfied. S2 has 20 left. Move right."
+    - "**Step 5. Cell (S2, D3).** min(20, 40) = 20. S2 is exhausted. D3 still needs 20. Move down."
+    - "**Step 6. Cell (S3, D3).** min(20, 20) = 20. Everything is satisfied."
+    - "**Step 7. Cost.** 20×2 + 10×3 + 30×4 + 20×8 + 20×8 = Rs 510."
+    - "**Step 8. Count allocations.** 5 = m + n − 1. Ready for the optimality test (MODI)."
+  more:
+    - |
+      **In simple words:** imagine filling orders by walking down a staircase from the top-left corner of the table. At each step give as much as you can; when a supplier is empty step down, when a customer is full step right. You never look at the price, so the plan works but is rarely the cheapest.
+    - |
+      **Hook: "Start North-West, finish South-East; supply over, go down; demand over, go right."** The allocations always form a **staircase**. For comparison, the least-cost method on the same table would begin with the cheapest cell (S1, D3 at cost 1) and gives a lower starting cost.
+
+2025-047-q40:
+  a: |
+    **Value analysis (VA)** = a **systematic, organised study of the functions of an existing product or service to achieve the required function at the lowest total cost, without reducing quality, reliability or performance**. It was developed by **Lawrence D. Miles at General Electric (1947)**. When applied at the design stage of a new product it is called **value engineering (VE)**.
+
+    **Value = Function (worth) / Cost**
+
+    Value is improved by cutting unnecessary cost, by improving function, or both.
+
+    **Unnecessary costs arise from:** over-design, tight tolerances, costly materials, non-standard parts, habits and outdated specifications.
+
+    **Steps (job plan):** orientation → **information** → **function analysis** (verb + noun; basic and secondary functions) → **creative** phase (brainstorming) → **evaluation** → development and recommendation → implementation and follow-up. (Darsiri method: Data collection, Analysis, Record, Speculation, Investigation, Recommendation, Implementation.)
+
+    **Types of value (any three)**
+
+    | Type | Meaning | Example |
+    |---|---|---|
+    | **Use value (functional value)** | The properties that make the product **do its job** | A pen's ability to write; a watch showing time. Primary use value = basic function; secondary = convenience features |
+    | **Esteem value** | The qualities that make people **want to own it**: looks, prestige, brand | A gold-plated pen, a luxury watch, the finish on a car |
+    | **Cost value** | The **sum of all costs** incurred to produce it: material, labour, overheads | Factory cost of the pen |
+    | **Exchange value** | The qualities that let it be **traded for something else**; its market worth | Resale price of a used car or gold ornament |
+
+    VA aims to **keep use value, provide the esteem value the customer wants, and reduce cost value**.
+
+    **Benefits:** lower cost (often 10–30 %), better design, standardisation, substitution of cheaper materials, fewer parts, higher profit and competitiveness.
+  more:
+    - |
+      **In simple words:** value analysis asks of every part: "What does it do? What does it cost? What else could do the same job for less?" Any cost that adds neither usefulness nor appeal is waste and is removed. The customer gets the same product; the company spends less.
+    - |
+      **Hook: "Value = Function ÷ Cost"** and the four values **"U-E-C-E"** = Use, Esteem, Cost, Exchange. One pen shows all four: it writes (use), it looks classy (esteem), it took Rs 20 to make (cost), and it can be sold for Rs 50 (exchange). Classic VA success: replacing a machined brass part with a moulded plastic part that performs the same function.
