@@ -1,0 +1,973 @@
+2021-163-q1:
+  a: |
+    Assumptions in **Euler's column theory**:
+
+    1. The column is **initially perfectly straight** and the load is applied **exactly along its axis**.
+    2. The cross-section is **uniform** throughout its length.
+    3. The material is **perfectly elastic, homogeneous and isotropic** and obeys Hooke's law.
+    4. The column is **long compared with its cross-section**, so it fails by **buckling alone** (direct compressive stress is neglected).
+    5. The self-weight of the column is neglected.
+    6. The shortening due to direct compression is neglected, and deflections are small.
+
+    Result: P_cr = π²EI / L_e².
+  more:
+    - |
+      **In simple words:** Euler imagined a perfect, straight, slender stick pressed exactly along its centre line. Under those ideal conditions it stays straight until one critical load, then suddenly bows sideways.
+    - |
+      **Hook:** "**S**traight, **U**niform, **E**lastic, **L**ong, **A**xial load" (SUELA). Effective length: both ends hinged L, both fixed L/2, one fixed one free 2L, one fixed one hinged L/√2.
+2021-163-q2:
+  a: |
+    **Grashof's law:** for a planar four-bar chain, the **sum of the lengths of the shortest and longest links must not be greater than the sum of the other two links**, if at least one link is to make a **complete revolution** relative to the others.
+
+    **s + l ≤ p + q**
+
+    (s = shortest, l = longest, p and q = the other two links.)
+
+    When the law is satisfied:
+    - Shortest link fixed: **double crank** (drag link).
+    - Link adjacent to the shortest fixed: **crank–rocker**.
+    - Link opposite the shortest fixed: **double rocker**.
+
+    If s + l > p + q, only double-rocker mechanisms are possible.
+  more:
+    - |
+      **In simple words:** for one bar of a four-bar frame to swing all the way round, the shortest and longest bars together must not be longer than the other two together.
+    - |
+      **Hook:** "**S + L ≤ P + Q** for full rotation". Fix the shortest for two cranks, fix its neighbour for crank and rocker, fix its opposite for two rockers.
+2021-163-q3:
+  a: |
+    - **Fin effectiveness (ε):** ratio of the heat transfer rate **with the fin** to the heat transfer rate **without the fin** from the same base area.
+      **ε = Q_fin / (h A_b (T_b − T∞))**
+      A fin is justified only if ε is well above 1 (usually > 2).
+
+    - **Fin efficiency (η):** ratio of the **actual heat transferred** by the fin to the **maximum possible heat transfer** if the whole fin were at the base temperature.
+      **η = Q_actual / (h A_fin (T_b − T∞))**
+      It is always less than 1. For a long fin, η = 1/(mL); for an insulated tip, η = tanh(mL)/(mL), where m = √(hP/kA).
+
+    Relation: ε = η × (A_fin / A_b).
+  more:
+    - |
+      **In simple words:** effectiveness asks "is adding the fin worth it compared with a bare surface?". Efficiency asks "how well does the fin perform compared with a perfect fin that is hot all along its length?".
+    - |
+      **Hook:** effectiveness compares with **no fin** (can be much more than 1); efficiency compares with an **ideal fin** (always below 1). Fins work best with high k, thin sections and low h (gas side).
+2021-163-q4:
+  a: |
+    A substance that **expands on freezing** (water, also bismuth and antimony) has a **fusion (melting) line with a negative slope**: it leans to the left.
+
+    ```
+    P │
+      │   ＼  fusion line          • Critical point
+      │    ＼ (negative slope)   ／
+      │ SOLID ＼    LIQUID    ／
+      │        ＼          ／  vaporisation line
+      │         ＼      ／
+      │          ＼  ／
+      │           •  Triple point      VAPOUR
+      │        ／
+      │     ／  sublimation line
+      │  ／
+      └────────────────────────────────── T
+    ```
+
+    - **Triple point:** the point where the sublimation, fusion and vaporisation lines meet; solid, liquid and vapour coexist in equilibrium. For water: 0.01 °C (273.16 K) and 0.6113 kPa.
+    - **Critical point:** the end of the vaporisation line, beyond which liquid and vapour cannot be distinguished. For water: 374 °C (647.1 K) and 22.09 MPa.
+    - Reason for the negative slope (Clapeyron equation dP/dT = h_fg / (T v_fg), applied to fusion): the volume increases on freezing, so (v_liquid − v_solid) is negative.
+  more:
+    - |
+      **In simple words:** ice takes up more room than water. Squeezing ice therefore pushes it towards the more compact form, water, so higher pressure lowers the melting point and the melting line tilts backwards.
+    - |
+      **Hook:** this is why ice floats and why a skate blade glides. For normal substances (which shrink on freezing) the fusion line leans to the right.
+2021-163-q5:
+  a: |
+    Basic components of a robot:
+
+    1. **Manipulator (mechanical arm):** the body, with **links and joints**, giving the required degrees of freedom.
+    2. **End effector:** the gripper or tool (welding torch, spray gun) fixed to the wrist.
+    3. **Actuators (drive system):** electric, hydraulic or pneumatic drives that move the joints.
+    4. **Sensors:** internal (position, velocity) and external (vision, touch, proximity, force) for feedback.
+    5. **Controller:** the "brain"; a computer that stores the program and coordinates the motions.
+    6. **Power supply**, and the programming/teach pendant (user interface).
+  more:
+    - |
+      **In simple words:** a robot has an arm (manipulator), a hand (end effector), muscles (actuators), senses (sensors), a brain (controller) and food (power supply).
+    - |
+      **Mnemonic:** "**M**y **E**lephant **A**lways **S**leeps **C**almly **P**eacefully" for Manipulator, End effector, Actuators, Sensors, Controller, Power.
+2021-163-q6:
+  a: |
+    **Given:** refrigerating capacity Q_L = 120 W; T_L = −23 °C = 250 K; T_H = 27 °C = 300 K; W = 20 W.
+
+    **Claimed COP** = Q_L / W = 120 / 20 = **6**
+
+    **Maximum possible (Carnot) COP** = T_L / (T_H − T_L) = 250 / (300 − 250) = **5**
+
+    Since the claimed COP (6) is **greater than the Carnot COP (5)**, the machine would violate the second law of thermodynamics.
+
+    **The claim is not valid.** (The minimum power needed for 120 W of cooling is 120/5 = 24 W.)
+  steps:
+    - "**Step 1. Convert to kelvin.** −23 °C = 250 K, 27 °C = 300 K."
+    - "**Step 2. Claimed COP.** 120 W ÷ 20 W = 6."
+    - "**Step 3. Carnot COP.** 250 ÷ (300 − 250) = 5."
+    - "**Step 4. Compare.** 6 is more than 5, which no real refrigerator can achieve."
+    - "**Step 5. Conclude.** The claim is false. At least 24 W would be needed."
+  more:
+    - |
+      **In simple words:** the Carnot refrigerator is the best any refrigerator can ever be between two temperatures. Anyone claiming to beat it is claiming the impossible.
+    - |
+      **Hook:** always use **kelvin**. Refrigerator COP = T_L/(T_H − T_L); heat pump COP = T_H/(T_H − T_L) = refrigerator COP + 1.
+2021-163-q7:
+  a: |
+    **First law for a closed system undergoing a cycle:** when a closed system goes through a thermodynamic cycle, the **net heat transfer is equal to the net work transfer**.
+
+    **∮ δQ = ∮ δW** (in SI units; with J as Joule's equivalent in older units, ∮ δW = J ∮ δQ)
+
+    It is the law of conservation of energy: energy can be neither created nor destroyed, only converted from one form to another. For a process it leads to Q − W = ΔE, where E (energy) is a property.
+
+    **PMM1 (perpetual motion machine of the first kind):** an imaginary machine that would **produce work continuously without any energy input** (or give out more energy than it takes in).
+
+    **Why it is impossible:** it would create energy from nothing, which **violates the first law**. For a cycle, if ∮ δQ = 0 then ∮ δW must also be 0. No such machine has ever worked. (The converse, a machine that consumes work continuously without giving out any energy, is also impossible.)
+  more:
+    - |
+      **In simple words:** after a full cycle the system is back where it started, so it cannot have stored anything. Whatever heat went in must have come out as work. A machine that gives work with no heat in would be making energy out of nothing.
+    - |
+      **Hook:** first law = "**you cannot win**" (no free energy, so no PMM1). Second law = "you cannot even break even" (no 100 % efficient engine, so no PMM2).
+2021-163-q8:
+  a: |
+    Let w = specific weight (weight per unit volume), A = cross-sectional area (πD²/4), L = length, E = Young's modulus.
+
+    Consider a small element of length **dx** at a distance **x from the free (lower) end**.
+
+    - Weight of the bar below the section = w A x. This is the load on the element.
+    - Stress on the element = wAx / A = **w x**
+    - Strain = w x / E
+    - Elongation of the element = (w x / E) dx
+
+    **Total elongation:**
+
+    δL = ∫₀ᴸ (w x / E) dx = **w L² / (2E)**
+
+    In terms of total weight W = wAL: **δL = W L / (2AE)**
+
+    So the elongation due to self-weight is **half** of what the same weight W would cause if applied at the lower end. It does not depend on the diameter D.
+  steps:
+    - "**Step 1. Take a thin slice dx at height x above the free end.**"
+    - "**Step 2. Load on the slice.** Weight of the bar below it = w A x."
+    - "**Step 3. Stress.** w A x / A = w x."
+    - "**Step 4. Stretch of the slice.** (w x / E) dx."
+    - "**Step 5. Integrate from 0 to L.** Total = w L² / (2E)."
+    - "**Step 6. In terms of total weight W = w A L.** Elongation = W L / (2 A E)."
+  more:
+    - |
+      **In simple words:** the bottom of the bar carries nothing and the top carries the whole weight, so the average pull is half the weight. That is why the stretch is half of what an end load W would give.
+    - |
+      **Hook:** self-weight: **wL²/2E** for a uniform bar, **wL²/6E** for a conical bar (one third of it).
+2021-163-q9:
+  a: |
+    *The stream function is unclear in the scan. It is read as **ψ = xy**; the case ψ = x²y is discussed at the end.*
+
+    **Relations (one common sign convention):** u = ∂ψ/∂y, v = −∂ψ/∂x; and u = ∂φ/∂x, v = ∂φ/∂y.
+
+    **Velocities:** u = ∂(xy)/∂y = **x**; v = −∂(xy)/∂x = **−y**
+
+    **Check that a potential exists (irrotational flow):** ∂v/∂x − ∂u/∂y = 0 − 0 = 0. The flow is irrotational, so φ exists. (Equivalently ∇²ψ = 0.)
+
+    **Find φ:**
+    - ∂φ/∂x = u = x, so φ = x²/2 + f(y)
+    - ∂φ/∂y = f′(y) = v = −y, so f(y) = −y²/2 + C
+
+    **φ = (x² − y²)/2 + C**
+
+    (With the other convention u = −∂φ/∂x, φ = (y² − x²)/2.)
+
+    The streamlines xy = constant and the potential lines x² − y² = constant are two families of rectangular hyperbolas that cut at right angles. This is flow in a corner (stagnation-point flow).
+
+    **If ψ = x²y:** u = x², v = −2xy. Then ∂v/∂x − ∂u/∂y = −2y, which is not zero. The flow is **rotational, so no velocity potential exists**.
+  steps:
+    - "**Step 1. Find velocities from ψ = xy.** u = dψ/dy = x, v = −dψ/dx = −y."
+    - "**Step 2. Check rotation.** dv/dx − du/dy = 0, so a potential exists."
+    - "**Step 3. Integrate u.** dφ/dx = x gives φ = x²/2 + f(y)."
+    - "**Step 4. Use v.** dφ/dy = f'(y) = −y gives f(y) = −y²/2."
+    - "**Step 5. Answer.** φ = (x² − y²)/2 + constant."
+  more:
+    - |
+      **In simple words:** the stream function gives the paths the fluid follows; the potential gives lines of "equal push" that cross those paths at right angles. First get the velocities from one, then integrate to get the other. If the fluid is spinning, no potential exists at all.
+    - |
+      **Hook:** φ exists only for **irrotational** flow; ψ exists for any 2-D incompressible flow. Test: ∇²ψ = 0.
+2021-163-q10:
+  a: |
+    | Basis | Motion study (method study) | Time study (work measurement) |
+    |---|---|---|
+    | **Meaning** | Systematic study of the **way a job is done**, to find the best method | Finding the **time** a qualified worker needs to do a job by a set method, at a defined level of performance |
+    | **Purpose** | To eliminate unnecessary motions, reduce fatigue and simplify the work; improve the method, layout and tools | To fix the **standard time**; used for wage incentives, planning, scheduling, costing and manpower estimates |
+    | **Scope** | Wider: covers materials flow, layout, tools, working conditions and the sequence of operations | Narrower: deals with timing a job whose method is already fixed |
+    | **Procedure** | **SREDIM**: Select, Record (process charts, flow diagrams, SIMO charts), Examine critically, Develop the new method, Install, Maintain | Select the job; break it into **elements**; time each element with a **stopwatch** over several cycles; apply **performance rating** to get normal time; add **allowances** to get standard time |
+    | **Tools** | Process charts, micromotion study, therbligs, cameras | Stopwatch, time study board, work sampling, PMTS |
+    | **Pioneers** | Frank and Lillian Gilbreth | F. W. Taylor |
+    | **Order** | Done **first** | Done **after** the method is standardised |
+
+    Together they form **work study**, aimed at higher productivity.
+  more:
+    - |
+      **In simple words:** motion study asks "what is the best way to do this job?". Time study asks "how long should that best way take?". You fix the method first, then time it.
+    - |
+      **Hook:** **M**otion = **M**ethod (Gilbreth). **T**ime = s**T**opwatch (Taylor). Standard time = observed time × rating + allowances.
+2021-163-q11:
+  a: |
+    **Fundamental law of gearing:** for a pair of gears to transmit motion with a **constant velocity ratio**, the **common normal at the point of contact** between the two teeth must always pass through a **fixed point on the line of centres**, called the **pitch point**.
+
+    The pitch point divides the line of centres in the inverse ratio of the angular velocities: ω₁/ω₂ = O₂P/O₁P.
+
+    **Tooth profiles that satisfy the law (conjugate profiles):**
+    1. **Involute** profile (most widely used)
+    2. **Cycloidal** profile (epicycloid above the pitch circle, hypocycloid below it)
+
+    **Pressure angle (φ), or angle of obliquity:** the angle between the **common normal at the point of contact (line of action)** and the **common tangent to the pitch circles** at the pitch point.
+
+    - It decides the direction of the force between the teeth: tangential component F cos φ (useful), radial component F sin φ (separates the gears).
+    - Standard values: **14.5° and 20°** (20° is most common). It is constant for involute gears and varies for cycloidal gears.
+  more:
+    - |
+      **In simple words:** for one gear to turn the other at a perfectly steady speed, the line along which the teeth push each other must always pass through one fixed point between the gear centres. The pressure angle is how far that push is tilted away from the ideal tangent direction.
+    - |
+      **Hook:** "common normal through the **pitch point**". Involute gears win in practice because their pressure angle stays constant even if the centre distance changes slightly.
+2021-163-q12:
+  a: |
+    - **Dry bulb temperature (DBT):** the temperature of air measured by an **ordinary thermometer** with a dry bulb, shielded from radiation. It indicates sensible heat.
+    - **Wet bulb temperature (WBT):** the temperature measured by a thermometer whose **bulb is covered with a wet wick** and exposed to moving air. Evaporation cools the bulb, so WBT ≤ DBT.
+    - **Dew point temperature (DPT):** the temperature at which the water vapour in the air **begins to condense** when the air is cooled at constant pressure. It is the saturation temperature at the partial pressure of the vapour.
+    - **Relative humidity (RH, φ):** the ratio of the **actual mass (or partial pressure) of water vapour** in a given volume of air to the **mass (or pressure) when saturated** at the same temperature.
+      **φ = p_v / p_s** (usually as a percentage)
+
+    **Wet bulb depression = DBT − WBT.**
+
+    **What it indicates:** the **dryness (degree of saturation) of the air**.
+    - A **large** depression means dry air: low relative humidity and a high rate of evaporation.
+    - A **zero** depression means the air is saturated (RH 100 %): DBT = WBT = DPT.
+
+    (For unsaturated air: DBT > WBT > DPT.) Similarly, dew point depression = DBT − DPT.
+  more:
+    - |
+      **In simple words:** a wet cloth feels cool because water evaporates from it. In dry air it evaporates fast and cools a lot; in humid air it hardly cools. The gap between the dry and wet thermometer readings therefore tells how humid the air is.
+    - |
+      **Hook:** order to remember: **D**ry > **W**et > **D**ew, and all three are equal at 100 % humidity. Desert coolers work well exactly when the wet bulb depression is large.
+2021-163-q13:
+  a: |
+    **Assumptions of air standard cycle analysis**
+    1. The working fluid is **air**, behaving as a **perfect gas** (pv = RT) throughout.
+    2. The **mass of air is fixed**: a closed cycle, with no intake or exhaust.
+    3. Air has **constant specific heats** (c_p = 1.005, c_v = 0.718 kJ/kg K, γ = 1.4).
+    4. **Compression and expansion are reversible adiabatic** (isentropic): no friction, no heat loss.
+    5. **Combustion is replaced by heat addition** from an external source, and exhaust by heat rejection to an external sink.
+    6. No chemical reaction occurs; kinetic and potential energy changes are neglected.
+
+    **Thermal efficiency**
+
+    1. **Carnot cycle:** **η = 1 − T_L/T_H = (T_H − T_L)/T_H**
+    2. **Stirling cycle with perfect regeneration:** **η = 1 − T_L/T_H**, the same as Carnot.
+
+    **Reason:** the Stirling cycle has two isothermal and two constant-volume processes. With a perfect regenerator, the heat rejected in one constant-volume process is stored and returned in the other. So external heat is supplied only at T_H and rejected only at T_L, exactly as in the Carnot cycle. (The same is true of the Ericsson cycle.)
+  more:
+    - |
+      **In simple words:** to keep the maths simple we pretend the engine holds a fixed charge of ideal air that is heated and cooled from outside, with no friction and no leaks. Any cycle that takes in heat only at the top temperature and gives it out only at the bottom temperature reaches the Carnot efficiency.
+    - |
+      **Hook:** **C**arnot, **S**tirling, **E**ricsson all give 1 − T_L/T_H ("the **CSE** trio"). Example: 1200 K and 300 K gives 75 %.
+2021-163-q14:
+  a: |
+    **Modes of failure of a material / machine part**
+    1. **Yielding (excessive plastic deformation):** stress exceeds the yield strength; typical of ductile materials.
+    2. **Fracture:** the part breaks into pieces; **brittle fracture** (sudden, little deformation) or **ductile fracture** (after necking).
+    3. **Fatigue:** failure under repeated or fluctuating loads at a stress well below the yield strength.
+    4. **Creep:** slow, continuous deformation under constant load at high temperature.
+    5. **Buckling (elastic instability):** sudden sideways failure of slender members in compression.
+    6. **Excessive elastic deflection:** the part becomes too flexible to function.
+    7. Others: wear, corrosion, impact and thermal shock.
+
+    **Factor of safety (FOS):** the ratio of the **failure (maximum) stress** of the material to the **allowable (working) stress**.
+
+    **FOS = yield stress / working stress** (ductile materials); **= ultimate stress / working stress** (brittle materials). It is always greater than 1.
+
+    **Why it is necessary**
+    1. **Uncertainty in loads:** actual loads (overloads, shocks, impact) may exceed the design loads.
+    2. **Uncertainty in material properties:** strength varies between batches; there may be hidden flaws.
+    3. Approximations in the design calculations and stress concentration that is not accounted for.
+    4. Imperfections in manufacture and assembly; wear and corrosion during service.
+    5. The seriousness of the consequences of failure (danger to life and property).
+  more:
+    - |
+      **In simple words:** a part can fail by bending permanently, snapping, tiring out, slowly sagging in heat, or bowing sideways. Since we never know the loads or the material exactly, we design it to be several times stronger than the sums say it needs to be.
+    - |
+      **Hook:** FOS = **strength ÷ stress**. A lift rope may have an FOS of 10; an aircraft part about 1.5, because weight matters and its loads and materials are known very precisely.
+2021-163-q15:
+  a: |
+    | Point | Internal combustion (IC) engine | External combustion (EC) engine |
+    |---|---|---|
+    | **Place of combustion** | Fuel burns **inside** the engine cylinder | Fuel burns **outside**, in a boiler or furnace |
+    | **Working fluid** | The products of combustion themselves | A separate fluid (steam, air) heated by the combustion |
+    | **Fuel** | Needs high-grade liquid or gaseous fuel (petrol, diesel, gas) | Can use any cheap fuel: coal, wood, oil, nuclear, solar |
+    | **Thermal efficiency** | Higher (30–45 %) | Lower (15–35 %) |
+    | **Size and weight** | Compact and light; high power-to-weight ratio | Bulky and heavy (boiler, condenser) |
+    | **Starting** | Starts quickly | Needs time to raise steam |
+    | **Working pressure and temperature** | Very high inside the cylinder | Lower in the cylinder |
+    | **Cost** | Lower initial cost for small powers | Higher initial cost |
+    | **Water requirement** | Little | Large |
+    | **Examples** | Petrol and diesel engines, gas turbines | Steam engines, steam turbines, Stirling engines |
+    | **Use** | Road vehicles, aircraft, small generators | Power stations, old locomotives and ships |
+  more:
+    - |
+      **In simple words:** in an IC engine the fire is inside the cylinder and the hot gases push the piston directly. In an EC engine the fire is outside; it boils water, and the steam does the pushing.
+    - |
+      **Hook:** car engine = **I**nside; steam engine = **E**xternal. IC is compact and quick to start; EC can burn almost anything.
+2021-163-q16:
+  a: |
+    | Alloy | Components and approximate composition | Typical use |
+    |---|---|---|
+    | **1. Muntz metal** | **Copper 60 %, Zinc 40 %** (a brass) | Condenser tubes, marine fittings, sheathing |
+    | **2. Constantan** | **Copper 55–60 %, Nickel 40–45 %** | Thermocouples, strain gauges, resistance wire |
+    | **3. Inconel** | **Nickel about 72–76 %, Chromium 15–16 %, Iron about 8 %** (small Mn, Si, C) | Gas turbine parts, furnace and chemical plant, high-temperature service |
+    | **4. Tin babbitt** | **Tin 88–90 %, Antimony 7–8 %, Copper 3–4 %** | Bearing linings (white metal) |
+    | **5. Commercial bronze** | **Copper 90 %, Zinc 10 %** (actually a brass) | Forgings, screws, jewellery, weather strips |
+  more:
+    - |
+      **In simple words:** each alloy is a recipe. Muntz metal and commercial bronze are copper with zinc, constantan is copper with nickel, Inconel is mostly nickel with chromium, and babbitt is mostly tin for soft bearings.
+    - |
+      **Hook:** **M**untz **60–40**, **C**ommercial bronze **90–10** (both Cu–Zn). **Con**stantan has a **con**stant resistance with temperature. Bab**bitt** is for **b**earings.
+2021-163-q17:
+  a: |
+    | Refrigerant | Chemical formula | Name |
+    |---|---|---|
+    | **R-22** | **CHClF₂** | Chlorodifluoromethane (HCFC) |
+    | **R-134a** | **CH₂F–CF₃** (C₂H₂F₄) | 1,1,1,2-Tetrafluoroethane (HFC) |
+    | **R-290** | **C₃H₈** (CH₃CH₂CH₃) | Propane (hydrocarbon) |
+    | **R-410A** | Mixture of **50 % R-32 (CH₂F₂) and 50 % R-125 (CHF₂–CF₃)** by mass | Near-azeotropic HFC blend |
+    | **R-717** | **NH₃** | Ammonia (inorganic) |
+
+    **How the numbers work**
+    - For R-xyz: x = (carbon atoms − 1), y = (hydrogen atoms + 1), z = fluorine atoms; the remaining bonds are chlorine.
+      - R-22 = R-022: C = 1, H = 1, F = 2, Cl = 1, giving CHClF₂.
+      - R-134a: C = 2, H = 2, F = 4; "a" marks the isomer.
+      - R-290: C = 3, H = 8, F = 0.
+    - **400 series:** zeotropic blends. **500 series:** azeotropes.
+    - **700 series:** inorganic refrigerants, 700 + molecular mass. NH₃ = 17, so R-717; water R-718; CO₂ R-744.
+  more:
+    - |
+      **In simple words:** the R-number is a code for the molecule: the digits count carbon, hydrogen and fluorine atoms. Inorganic refrigerants simply use 700 plus their molecular weight.
+    - |
+      **Hook:** "**C minus 1, H plus 1, F as it is**". Or add 90 to the number: R-22 + 90 = 112, read as C = 1, H = 1, F = 2.
+2021-163-q18:
+  a: |
+    **Specification of a lathe**
+    1. **Swing over the bed:** the largest diameter of work that can rotate over the bed ways (twice the height of centres).
+    2. **Distance between centres:** the maximum length of job that can be held between the headstock and tailstock centres.
+    3. **Height of centres** above the bed.
+    4. **Swing over the cross slide (carriage):** the largest diameter that can rotate over the saddle.
+    5. **Length of the bed.**
+    6. Spindle bore diameter, range of spindle speeds, number of feeds, pitch of the lead screw, motor power and floor space.
+
+    **Components of a lathe**
+    - **Bed:** the rigid base with guideways.
+    - **Headstock:** holds the spindle and the speed gear box (or cone pulley), and drives the work.
+    - **Tailstock:** supports the free end of the work; holds drills and reamers.
+    - **Carriage:** saddle, cross slide, compound rest, tool post and apron.
+    - **Feed mechanism:** feed gear box, **lead screw** (for thread cutting) and **feed rod**.
+    - Work-holding devices: chuck (three-jaw, four-jaw), face plate, centres, mandrel, steady rest.
+    - Legs, chip pan, coolant system.
+
+    **Operations performed on a lathe**
+    1. Plain (straight) turning
+    2. Facing
+    3. Taper turning
+    4. Thread cutting
+    5. Knurling
+    6. Drilling
+    7. Boring
+    8. Reaming
+    9. Parting off and grooving
+    10. Chamfering
+    11. Form turning
+    12. Eccentric turning, spinning, tapping (with attachments: milling and grinding)
+  more:
+    - |
+      **In simple words:** a lathe is described by how fat and how long a job it can hold. It has a bed (the backbone), a headstock that spins the job, a tailstock that props the other end, and a carriage that carries the cutting tool along and across.
+    - |
+      **Hook:** the lathe is the "**mother of machine tools**". Parts: "**B**ig **H**eads **T**ake **C**are **F**irst" for Bed, Headstock, Tailstock, Carriage, Feed mechanism.
+2021-163-q19:
+  a: |
+    **Simply supported beam AB, span L, uniformly distributed load w per unit length over the whole span.**
+
+    **Reactions:** total load = wL, and by symmetry **R_A = R_B = wL/2**.
+
+    **At a section X, distance x from A:**
+    - **Shear force:** F_x = R_A − w x = **wL/2 − w x** (a straight line)
+      - At A (x = 0): +wL/2
+      - At mid-span (x = L/2): 0
+      - At B (x = L): −wL/2
+    - **Bending moment:** M_x = R_A x − w x · (x/2) = **(wL/2) x − w x²/2** (a parabola)
+      - At A and B: 0
+      - At mid-span: M_max = (wL/2)(L/2) − (w/2)(L/2)² = **wL²/8**
+
+    The bending moment is maximum where the shear force is zero (dM/dx = F).
+
+    ```
+    Loading:      w per unit length
+              ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓
+            A ━━━━━━━━━━━━━━━━━━━━━ B
+              ▲         L          ▲
+            wL/2                  wL/2
+
+    SFD:   +wL/2
+              │＼
+              │  ＼
+            ──┼────＼────────────
+              │      ＼      │
+                       ＼    │
+                         ＼  │ −wL/2
+
+    BMD:           wL²/8
+                  ,-'''-.
+               ,-'       '-.
+             ／             ＼
+            A ─────────────── B     (parabola, sagging)
+    ```
+  steps:
+    - "**Step 1. Reactions.** Total load wL shared equally: each support carries wL/2."
+    - "**Step 2. Shear force at x.** F = wL/2 − w x. It falls in a straight line from +wL/2 to −wL/2."
+    - "**Step 3. Zero shear.** F = 0 at x = L/2."
+    - "**Step 4. Bending moment at x.** M = (wL/2) x − w x²/2. It is a parabola, zero at both ends."
+    - "**Step 5. Maximum moment.** At x = L/2, M = wL²/8."
+  more:
+    - |
+      **In simple words:** each support takes half the load. Moving in from the left, the load eats away the shear steadily until it is zero at the centre, and that is exactly where the beam is bent the most.
+    - |
+      **Hook:** UDL: SFD is a **sloping line**, BMD is a **parabola**. Point load: SFD is a **step**, BMD is a **triangle** (WL/4 at centre). "Shear zero, moment hero."
+2021-163-q20:
+  a: |
+    **Given:** annual demand D = 3200 units; unit cost C = Rs. 6; holding charge i = 25 % per year; ordering cost C_o = Rs. 150 per order.
+
+    Holding cost per unit per year, C_h = i × C = 0.25 × 6 = **Rs. 1.50**
+
+    **(a) Economic order quantity**
+
+    EOQ = √(2 D C_o / C_h) = √(2 × 3200 × 150 / 1.5) = √640 000 = **800 units**
+
+    **(b) Number of orders per year** = D / EOQ = 3200 / 800 = **4 orders**
+
+    **(c) Time between two consecutive orders** = 1/4 year = **3 months** (about 91 days)
+
+    **(d) Optimum inventory system cost**
+    - Ordering cost = 4 × 150 = Rs. 600
+    - Holding cost = (EOQ/2) × C_h = 400 × 1.5 = Rs. 600
+    - **Total variable (inventory) cost = Rs. 1200 per year** (check: √(2 D C_o C_h) = √1 440 000 = 1200)
+    - Cost of material = 3200 × 6 = Rs. 19 200
+    - **Total system cost including material = Rs. 20 400 per year**
+  steps:
+    - "**Step 1. Holding cost per unit.** 25 % of Rs. 6 = Rs. 1.50 per year."
+    - "**Step 2. EOQ.** Square root of (2 × 3200 × 150 ÷ 1.5) = square root of 640000 = 800 units."
+    - "**Step 3. Orders per year.** 3200 ÷ 800 = 4."
+    - "**Step 4. Time between orders.** 12 months ÷ 4 = 3 months."
+    - "**Step 5. Ordering cost.** 4 × 150 = Rs. 600."
+    - "**Step 6. Holding cost.** Average stock 400 × 1.50 = Rs. 600."
+    - "**Step 7. Total.** Rs. 1200 per year; with material cost Rs. 19200, Rs. 20400."
+  more:
+    - |
+      **In simple words:** ordering often costs a lot in paperwork; ordering in bulk costs a lot in storage. The EOQ is the order size where these two costs are equal, which is where their total is smallest.
+    - |
+      **Hook:** at EOQ, **ordering cost = holding cost** (here 600 = 600). That equality is a quick check on any EOQ answer.
+2021-163-q21:
+  a: |
+    **Basic steps in powder metallurgy**
+    1. **Production of metal powder:** by atomisation (most common), reduction of oxides, electrolysis, or mechanical crushing and milling.
+    2. **Blending (mixing):** powders of the required sizes and compositions are mixed with **lubricants** (zinc stearate) and binders to get a uniform mixture.
+    3. **Compacting (briquetting):** the mixture is pressed in a die at high pressure (100–1000 MPa) to form a **green compact** of the required shape.
+    4. **Sintering:** the green compact is heated in a controlled atmosphere furnace to **below the melting point** (about 70–90 % of it). The particles bond by diffusion, giving strength.
+
+    (Optional secondary operations: sizing or coining, infiltration, oil impregnation, heat treatment, machining.)
+
+    **Limitations**
+    1. **High cost of dies and equipment**, so it is economical only for large production runs.
+    2. **Metal powders are expensive** and difficult to store (oxidation, fire risk with fine powders).
+    3. **Size of parts is limited** by the capacity of the press.
+    4. Parts are **porous**, with lower strength, ductility and impact toughness than wrought parts.
+    5. Complex shapes (undercuts, cross holes, threads) are difficult, because powder does not flow like liquid; density is not uniform.
+
+    **Applications**
+    1. **Self-lubricating (porous) bearings** and filters.
+    2. **Cemented carbide cutting tools** (tungsten carbide tips).
+    3. Also: tungsten lamp filaments, gears, cams and sprockets for automobiles, brake linings and clutch facings, electrical contacts, permanent magnets, diamond-impregnated tools.
+  more:
+    - |
+      **In simple words:** make metal dust, mix it, squeeze it into shape in a die, and bake it until the grains stick together, without ever melting it. It is like making a sand castle and then firing it into a brick.
+    - |
+      **Mnemonic:** "**P**owder, **B**lend, **C**ompact, **S**inter" (**P**lease **B**ake **C**ookies **S**lowly). It is the only practical way to shape metals with very high melting points, such as tungsten.
+2021-163-q22:
+  a: |
+    **Ideal vapour compression cycle (P–h diagram)**
+
+    ```
+    P │        3 ◄──────── condensation ──────── 2
+      │        │   ╭───────────────────────╮    ／
+      │        │  ╱                         ╲  ／  compression
+      │ throttling                           ╲／   (isentropic)
+      │        │╱                            ／╲
+      │        4 ───────── evaporation ────► 1  ╲
+      │       ╱                                  ╲
+      └────────────────────────────────────────────── h
+    ```
+
+    1. **1–2 Isentropic compression** (compressor): dry saturated vapour is compressed to the condenser pressure; work input = h₂ − h₁.
+    2. **2–3 Constant-pressure heat rejection** (condenser): the vapour is desuperheated and condensed to saturated liquid; heat rejected = h₂ − h₃.
+    3. **3–4 Throttling** (expansion valve): constant enthalpy, h₃ = h₄; pressure and temperature fall.
+    4. **4–1 Constant-pressure heat absorption** (evaporator): the liquid evaporates; refrigerating effect = h₁ − h₄.
+
+    **COP = (h₁ − h₄)/(h₂ − h₁)**
+
+    **How the actual cycle differs**
+
+    ```
+    P │      3' 3 ◄──────────────────────── 2  2'
+      │   subcooling  ╭────────────────╮   ／ ／  (pressure drops slope the lines;
+      │       │      ╱                  ╲ ／ ／    compression is not isentropic)
+      │       │     ╱                    ／ ／
+      │       4' ──────────────────► 1  1'
+      │                              superheating
+      └────────────────────────────────────────────── h
+    ```
+
+    1. **Superheating of the suction vapour (1–1′):** the vapour leaves the evaporator slightly superheated, to make sure no liquid enters the compressor. It increases the refrigerating effect a little but also the compressor work.
+    2. **Subcooling of the liquid (3–3′):** the liquid is cooled below the saturation temperature in the condenser. It increases the refrigerating effect and reduces flash gas.
+    3. **Pressure drops** in the evaporator, condenser, pipes and compressor valves, due to friction. The evaporation and condensation lines are not horizontal, and the compressor must work over a larger pressure ratio.
+    4. **Compression is not isentropic:** friction and heat exchange with the cylinder walls make it polytropic and irreversible, with entropy increasing. Actual work is higher (isentropic efficiency below 1).
+    5. **Heat gains and losses** in the suction and discharge lines, and in the expansion device.
+
+    **Net effect:** more compressor work and usually a lower COP than the ideal cycle, though subcooling helps.
+  more:
+    - |
+      **In simple words:** the ideal cycle is a neat four-sided loop: squeeze the vapour, condense it, let it expand through a valve, evaporate it. A real machine has friction, pressure losses and heat leaks, and it deliberately adds a little superheat for safety and a little subcooling for extra cooling.
+    - |
+      **Hook:** four parts, "**C**ompressor, **C**ondenser, **E**xpansion valve, **E**vaporator" (CCEE). On P–h the ideal cycle is a trapezium with one vertical side, the throttling line.
+2021-163-q23:
+  a: |
+    The **Brayton (Joule) cycle** is the ideal cycle for **gas turbines**. It has two isentropic and two constant-pressure processes.
+
+    ```
+    P │  2 ────────── 3            T │              3
+      │  │  (heat in) ＼             │            ／│
+      │  │             ＼            │   p=c   ／   │ isentropic
+      │  │ isentropic   ＼           │      ／      │ expansion
+      │  │               ＼          │   2          4
+      │  1 ────────────── 4          │   │       ／
+      │      (heat out)              │   1  ── p=c
+      └──────────────────── v        └──────────────── s
+    ```
+
+    1. **1–2 Isentropic compression** in the compressor.
+    2. **2–3 Constant-pressure heat addition** in the combustion chamber.
+    3. **3–4 Isentropic expansion** in the turbine.
+    4. **4–1 Constant-pressure heat rejection** (exhaust).
+
+    **Derivation of efficiency** (per kg of air)
+
+    - Heat supplied: Q_s = c_p (T₃ − T₂)
+    - Heat rejected: Q_r = c_p (T₄ − T₁)
+
+    η = 1 − Q_r/Q_s = 1 − (T₄ − T₁)/(T₃ − T₂)
+
+    Let the pressure ratio be **r_p = P₂/P₁ = P₃/P₄**.
+
+    For the isentropic processes:
+
+    T₂/T₁ = (P₂/P₁)^((γ−1)/γ) = r_p^((γ−1)/γ) and T₃/T₄ = (P₃/P₄)^((γ−1)/γ) = r_p^((γ−1)/γ)
+
+    So T₂/T₁ = T₃/T₄, which gives T₄/T₁ = T₃/T₂.
+
+    η = 1 − T₁(T₄/T₁ − 1) / [T₂(T₃/T₂ − 1)] = 1 − T₁/T₂
+
+    **η = 1 − 1 / r_p^((γ−1)/γ)**
+
+    **Conclusions**
+    - The efficiency depends **only on the pressure ratio** and γ; it rises with r_p.
+    - Example: r_p = 6, γ = 1.4: η = 1 − 1/6^0.286 = 1 − 0.599 = **40.1 %**.
+    - Net work is maximum at r_p = (T₃/T₁)^(γ/(2(γ−1))), when T₂ = T₄ = √(T₁T₃).
+    - Back-work ratio (compressor work/turbine work) is high, 40–80 %.
+    - The actual cycle is improved by regeneration, intercooling and reheating.
+  steps:
+    - "**Step 1. Heat supplied at constant pressure.** Qs = cp (T3 − T2)."
+    - "**Step 2. Heat rejected at constant pressure.** Qr = cp (T4 − T1)."
+    - "**Step 3. Efficiency.** η = 1 − (T4 − T1)/(T3 − T2)."
+    - "**Step 4. Isentropic relations.** T2/T1 = T3/T4 = rp raised to (γ − 1)/γ."
+    - "**Step 5. Simplify.** Since T4/T1 = T3/T2, η = 1 − T1/T2."
+    - "**Step 6. Result.** η = 1 − 1 / rp^((γ − 1)/γ)."
+  more:
+    - |
+      **In simple words:** air is squeezed, heated at constant pressure by burning fuel, expanded through a turbine, and exhausted. The more you squeeze the air before heating it, the bigger the share of the heat that turns into work.
+    - |
+      **Hook:** Brayton is "**Otto with pressure instead of volume**": Otto η = 1 − 1/r^(γ−1) with compression ratio; Brayton η = 1 − 1/r_p^((γ−1)/γ) with pressure ratio. Jet engines run on it.
+2021-163-q24:
+  a: |
+    The **iron–carbon (Fe–Fe₃C) equilibrium diagram** shows the phases present in iron–carbon alloys at different temperatures and carbon contents (up to 6.67 % C, the composition of cementite).
+
+    ```
+    Temp (°C)
+    1538 ┤A   δ
+    1493 ┤──•── peritectic (0.18 % C)
+         │ ＼        LIQUID
+    1394 ┤   ＼                      ／
+         │     ＼  L + γ          ／  L + Fe3C
+         │  γ    ＼            ／
+    1147 ┤ (austenite)•───────•──────────────── eutectic (4.3 % C)
+         │          ／ 2.11 %     γ + Fe3C
+     912 ┤＼      ／            (ledeburite region)
+         │α+γ＼ ／ γ + Fe3C
+     727 ┤───•────────────────────────────────── eutectoid (0.77 % C)
+         │α   α + pearlite | pearlite + Fe3C |   α + Fe3C
+         │(ferrite)
+         └──┬──────┬───────────┬───────────────┬──── % C
+           0.022  0.77  2.11   4.3             6.67
+              |←── steels ──→|←─── cast irons ───→|
+    ```
+
+    **Phases**
+    - **α-Ferrite:** solid solution of carbon in BCC iron; maximum solubility 0.022 % C at 727 °C. Soft, ductile, magnetic.
+    - **γ-Austenite:** solid solution of carbon in FCC iron; maximum 2.11 % C at 1147 °C. Tough, non-magnetic, stable only above 727 °C in plain carbon steels.
+    - **δ-Ferrite:** BCC, stable between 1394 and 1538 °C; maximum 0.09 % C.
+    - **Cementite (Fe₃C):** iron carbide, 6.67 % C; very hard and brittle.
+    - **Liquid.**
+
+    **Structures (mixtures)**
+    - **Pearlite:** lamellar mixture of ferrite and cementite formed from austenite of 0.77 % C at 727 °C.
+    - **Ledeburite:** eutectic mixture of austenite and cementite at 4.3 % C, 1147 °C.
+
+    **Invariant reactions**
+
+    | Reaction | Temperature | Carbon | Equation |
+    |---|---|---|---|
+    | **Peritectic** | 1493 °C | 0.18 % | δ + Liquid → γ |
+    | **Eutectic** | 1147 °C | 4.3 % | Liquid → γ + Fe₃C (ledeburite) |
+    | **Eutectoid** | 727 °C | 0.77 % | γ → α + Fe₃C (pearlite) |
+
+    **Critical lines:** A₁ (727 °C, lower critical), A₃ (ferrite/austenite boundary, 912 °C falling to 727 °C), A_cm (austenite/cementite boundary), A₂ (768 °C, Curie temperature).
+
+    **Classification by carbon content**
+    - **Steels: up to 2.11 % C.** Hypo-eutectoid (< 0.77 %): ferrite + pearlite. Eutectoid (0.77 %): all pearlite. Hyper-eutectoid (0.77–2.11 %): pearlite + cementite.
+    - **Cast irons: 2.11–6.67 % C.** Hypo-eutectic (< 4.3 %), eutectic (4.3 %), hyper-eutectic (> 4.3 %).
+
+    *(Slightly different values, such as 0.8 %, 2.0 %, 723 °C and 1130 °C, appear in older textbooks and are accepted.)*
+  more:
+    - |
+      **In simple words:** the diagram is a map. Pick a carbon percentage and a temperature and it tells you what the metal is made of at that point: soft ferrite, tough austenite, hard cementite, or mixtures such as pearlite. All heat treatment of steel is planned on this map.
+    - |
+      **Hook:** three key points, "**P**eritectic 0.18 at 1493, **E**utectic 4.3 at 1147, **E**utectoid 0.77 at 727". "Eutect**ic**" has liqu**i**d; "eutect**oid**" is all s**o**l**id**. The 2.11 % line separates steel from cast iron.
+2021-163-q25:
+  a: |
+    **Fully developed laminar flow in a circular pipe (Hagen–Poiseuille flow)**
+
+    Consider a horizontal pipe of radius R with steady, incompressible, fully developed laminar flow. Take a **cylindrical fluid element** of radius r and length dx, coaxial with the pipe.
+
+    **Forces on the element in the flow direction**
+    - Pressure force on the left face: p πr²
+    - Pressure force on the right face: (p + (∂p/∂x) dx) πr²
+    - Shear force on the curved surface: τ (2πr dx)
+
+    The flow is fully developed, so there is no acceleration and the forces balance:
+
+    p πr² − (p + (∂p/∂x) dx) πr² − τ (2πr dx) = 0
+
+    **τ = −(∂p/∂x) (r/2)**
+
+    So shear stress varies **linearly** with r: zero at the centre, maximum at the wall.
+
+    **Newton's law of viscosity:** measured from the wall, y = R − r, so dy = −dr and
+
+    τ = μ du/dy = −μ du/dr
+
+    Equating: −μ du/dr = −(∂p/∂x)(r/2), so
+
+    du/dr = (1/2μ)(∂p/∂x) r
+
+    **Integrating:** u = (1/4μ)(∂p/∂x) r² + C
+
+    **Boundary condition (no slip):** u = 0 at r = R, so C = −(1/4μ)(∂p/∂x) R².
+
+    **u = −(1/4μ)(∂p/∂x)(R² − r²)**
+
+    Since ∂p/∂x is negative (pressure falls in the flow direction), u is positive.
+
+    - Maximum velocity at the centre (r = 0): **u_max = −(1/4μ)(∂p/∂x) R²**
+    - **u = u_max [1 − (r/R)²]**
+
+    This is the equation of a **parabola** in r. Because the flow is symmetric about the axis, the velocity surface in three dimensions is obtained by rotating this parabola about the pipe axis: a **paraboloid of revolution**.
+
+    **Further results**
+    - Discharge: Q = ∫₀ᴿ u (2πr) dr = (πR⁴/8μ)(−∂p/∂x)
+    - Average velocity: **ū = Q/πR² = u_max/2**
+    - Pressure drop over length L: **Δp = 32 μ ū L / D²** (Hagen–Poiseuille equation)
+    - Friction factor: f = 64/Re
+  steps:
+    - "**Step 1. Take a cylindrical element of radius r and length dx.**"
+    - "**Step 2. Balance pressure and shear forces.** −(dp/dx) dx π r² = τ 2π r dx, so τ = −(dp/dx) r/2."
+    - "**Step 3. Use Newton's law.** τ = −μ du/dr."
+    - "**Step 4. Combine.** du/dr = (1/2μ)(dp/dx) r."
+    - "**Step 5. Integrate.** u = (1/4μ)(dp/dx) r² + C."
+    - "**Step 6. Apply no slip at the wall.** u = 0 at r = R gives u = −(1/4μ)(dp/dx)(R² − r²)."
+    - "**Step 7. Interpret.** u = umax (1 − r²/R²): a parabola, which rotated about the axis is a paraboloid. Average velocity = umax/2."
+  more:
+    - |
+      **In simple words:** the fluid touching the wall is stuck to it, and each layer further in slides a little faster over its neighbour. Balancing the push of pressure against the drag of viscosity shows that the speed rises with the square of the distance from the wall, peaking at the centre, like a bullet-nosed shape.
+    - |
+      **Hook:** laminar pipe flow: **parabolic profile, u_avg = u_max/2, f = 64/Re**, valid for Re below about 2000.
+2021-163-q26:
+  a: |
+    | Aspect | Four-stroke engine | Two-stroke engine |
+    |---|---|---|
+    | **1. Cycle** | Completed in **four strokes** of the piston, **two revolutions** of the crankshaft | Completed in **two strokes**, **one revolution** |
+    | **2. Power strokes** | One in every two revolutions | One in every revolution |
+    | **3. Power output** | Less for the same size and speed | Theoretically twice; in practice about 1.3 to 1.8 times |
+    | **4. Flywheel** | Heavier, as the turning moment is less uniform | Lighter, as the turning moment is more uniform |
+    | **5. Valves** | Has inlet and exhaust **valves** with a valve gear (cam, push rod, rocker) | Has **ports** opened and closed by the piston; no valve gear |
+    | **6. Construction and cost** | Complicated, heavier, costlier | Simple, light, compact, cheaper |
+    | **7. Thermal efficiency** | Higher | Lower: some fresh charge escapes with the exhaust (short-circuiting) |
+    | **8. Volumetric efficiency** | Higher, with a separate suction stroke | Lower; scavenging is incomplete and the fresh charge is diluted |
+    | **9. Fuel and oil consumption** | Lower | Higher; oil is mixed with the fuel (petrol engines) |
+    | **10. Lubrication** | Separate sump; effective | Petroil mixing; less effective |
+    | **11. Cooling and wear** | Runs cooler; less wear | Runs hotter; more wear, needs more cooling |
+    | **12. Pollution and noise** | Less | More smoke, unburnt hydrocarbons and noise |
+    | **13. Direction of rotation** | Fixed | Can run in either direction |
+    | **14. Uses** | Cars, buses, trucks, tractors, generators | Mopeds, scooters, chain saws, outboard motors, large marine diesels |
+  more:
+    - |
+      **In simple words:** a four-stroke engine takes four piston moves to breathe in, squeeze, burn and breathe out, each as a separate job. A two-stroke engine crams all of that into two moves, so it fires twice as often and is simpler, but it wastes some fuel and pollutes more.
+    - |
+      **Hook:** four-stroke = "**suck, squeeze, bang, blow**" over two turns. Two-stroke: power every turn, **ports instead of valves**, light but thirsty and smoky.
+2021-163-q27:
+  a: |
+    | Aspect | Soldering | Brazing | Welding |
+    |---|---|---|---|
+    | **1. Temperature** | Below **450 °C** | Above **450 °C** but below the melting point of the base metal | At or above the **melting point** of the base metal (fusion welding) |
+    | **2. Base metal** | Does **not** melt | Does **not** melt | **Melts** and fuses |
+    | **3. Filler metal** | **Solder**: tin–lead (or lead-free tin alloys) | **Spelter**: copper–zinc (brass) or silver alloys | Same or similar composition as the base metal; sometimes none |
+    | **4. How the joint forms** | The filler wets the surfaces and is drawn in by **capillary action**; adhesion and a thin alloy layer | Capillary action, with diffusion into the surfaces | **Fusion** and solidification of the base metals |
+    | **5. Joint strength** | Weakest | Medium; stronger than soldering | Strongest; can equal the base metal |
+    | **6. Flux** | Zinc chloride, rosin, ammonium chloride | Borax, boric acid | Electrode coating, borax, or a shielding gas |
+    | **7. Heat source** | Soldering iron, small torch | Torch, furnace, induction | Electric arc, gas flame, resistance, laser |
+    | **8. Effect on the base metal** | None | Very little | Heat-affected zone; distortion and residual stress |
+    | **9. Dissimilar metals** | Easily joined | Easily joined | Difficult |
+    | **10. Service temperature** | Low | Moderate | High |
+    | **11. Skill and cost** | Low | Moderate | High |
+    | **12. Finish** | Neat | Neat; little finishing | Often needs grinding |
+    | **13. Applications** | Electronic circuits, wiring, radiators, plumbing joints | Carbide tool tips, pipe fittings, bicycle frames, heat exchangers | Structures, pressure vessels, ships, pipelines, automobile bodies |
+  more:
+    - |
+      **In simple words:** soldering and brazing are "gluing with metal": only the filler melts and creeps into the gap, with brazing using a hotter, stronger filler. Welding melts the edges of the parts themselves so they become one piece.
+    - |
+      **Hook:** the dividing line is **450 °C**. Strength and temperature both rise in the order **S → B → W**; ease of joining unlike metals falls in the same order.
+2021-163-q28:
+  a: |
+    **Theories of failure** predict when a part under **combined (complex) stresses** will fail, using the strength measured in a simple tension test. Let σ₁ > σ₂ > σ₃ be the principal stresses and σ_y the yield stress in simple tension.
+
+    **1. Maximum principal stress theory (Rankine)**
+    - Failure occurs when the **greatest principal stress** reaches the yield (or ultimate) stress in simple tension.
+    - **σ₁ = σ_y** (design: σ₁ ≤ σ_y / FOS)
+    - Good for **brittle materials** (cast iron). Unsafe for ductile materials, because it ignores shear; it wrongly predicts no failure under hydrostatic-like states and gives pure shear strength equal to σ_y.
+
+    **2. Maximum shear stress theory (Guest and Tresca)**
+    - Failure occurs when the **maximum shear stress** reaches the maximum shear stress at yield in simple tension, σ_y/2.
+    - τ_max = (σ₁ − σ₃)/2 = σ_y/2, that is **σ₁ − σ₃ = σ_y**
+    - Good and safe (slightly conservative) for **ductile materials**. Widely used for shafts.
+
+    **3. Maximum principal strain theory (St. Venant)**
+    - Failure occurs when the **maximum principal strain** reaches the strain at yield in simple tension.
+    - **σ₁ − μ(σ₂ + σ₃) = σ_y**
+    - It allows for the other stresses through Poisson's ratio μ. Results do not agree well with experiments; of historical interest (used for thick cylinders).
+
+    **4. Maximum strain energy theory (Haigh)**
+    - Failure occurs when the **total strain energy per unit volume** reaches the strain energy at yield in simple tension.
+    - **σ₁² + σ₂² + σ₃² − 2μ(σ₁σ₂ + σ₂σ₃ + σ₃σ₁) = σ_y²**
+    - Fairly good for ductile materials, but it fails for hydrostatic stress.
+
+    **5. Maximum shear strain energy (distortion energy) theory (von Mises and Hencky)**
+    - Failure occurs when the **distortion energy per unit volume** reaches its value at yield in simple tension.
+    - **(σ₁ − σ₂)² + (σ₂ − σ₃)² + (σ₃ − σ₁)² = 2σ_y²**
+    - For two dimensions: σ₁² − σ₁σ₂ + σ₂² = σ_y²
+    - **Agrees best with experiments for ductile materials.** It predicts shear yield strength = 0.577 σ_y (Tresca gives 0.5 σ_y).
+
+    **Graphical comparison (two-dimensional stress):** Rankine is a square, Tresca a hexagon, von Mises an ellipse that surrounds the Tresca hexagon, and St. Venant a rhombus.
+
+    **Summary:** brittle materials: Rankine. Ductile materials: Tresca (safe, simple) or von Mises (most accurate).
+  more:
+    - |
+      **In simple words:** we test steel by pulling it in one direction, but real parts are pulled, squeezed and twisted all at once. Each theory picks one quantity, such as the biggest pull, the biggest shear, the biggest stretch or the stored energy, and says "failure happens when this reaches the value it had in the simple test".
+    - |
+      **Mnemonic:** "**R**am **G**oes **S**outh **H**aving **V**isa" for Rankine (stress), Guest–Tresca (shear), St. Venant (strain), Haigh (energy), von Mises (distortion energy). Brittle = Rankine, ductile = Tresca or von Mises.
+2021-163-q29:
+  a: |
+    **Kelvin–Planck statement:** it is impossible to construct an engine that, operating in a cycle, produces net work while exchanging heat with **only one reservoir**. (No heat engine can be 100 % efficient; no PMM2.)
+
+    **Clausius statement:** it is impossible to construct a device that, operating in a cycle, transfers heat from a **colder body to a hotter body without any external work**.
+
+    **Equivalence:** the two are equivalent if the **violation of one leads to the violation of the other**.
+
+    **(a) Violation of Clausius leads to violation of Kelvin–Planck**
+
+    ```
+          Hot reservoir T1
+            ↑ Q2        ↓ Q1
+        [ Heat pump ]  [ Engine E ] → W = Q1 − Q2
+        (no work in)
+            ↑ Q2        ↓ Q2
+          Cold reservoir T2
+    ```
+    1. Suppose a heat pump violates Clausius: it carries heat Q₂ from the cold reservoir to the hot one with **no work input**.
+    2. Let a normal heat engine take Q₁ from the hot reservoir, reject the same Q₂ to the cold reservoir and deliver W = Q₁ − Q₂.
+    3. Combine the two. The cold reservoir receives Q₂ and gives Q₂: no net change, so it can be removed.
+    4. The combined device takes net heat (Q₁ − Q₂) from the **hot reservoir alone** and converts all of it to work.
+    5. This **violates the Kelvin–Planck statement**.
+
+    **(b) Violation of Kelvin–Planck leads to violation of Clausius**
+
+    ```
+          Hot reservoir T1
+            ↓ Q1               ↑ Q1 + Q2
+        [ Engine (100 %) ] ─W = Q1→ [ Heat pump ]
+                                     ↑ Q2
+          Cold reservoir T2
+    ```
+    1. Suppose an engine violates Kelvin–Planck: it takes Q₁ from the hot reservoir and converts it **completely** into work, W = Q₁.
+    2. Use this work to drive a normal heat pump, which takes Q₂ from the cold reservoir and delivers Q₂ + W = Q₁ + Q₂ to the hot reservoir.
+    3. Combine the two. The net heat received by the hot reservoir is (Q₁ + Q₂) − Q₁ = Q₂.
+    4. The combined device transfers Q₂ **from cold to hot with no external work**.
+    5. This **violates the Clausius statement**.
+
+    **Conclusion:** a violation of either statement implies a violation of the other. Hence the Kelvin–Planck and Clausius statements are **equivalent**; they are two ways of stating the same second law.
+  more:
+    - |
+      **In simple words:** one statement says "you cannot turn heat fully into work"; the other says "heat will not flow uphill by itself". If you had a machine that broke either rule, you could couple it to an ordinary engine or heat pump and build a machine that breaks the other rule. So the two rules stand or fall together.
+    - |
+      **Hook:** **K**elvin–Planck is about **engines** (no 100 % efficiency). **C**lausius is about **refrigerators** (no free cooling). The proof trick: "combine the impossible machine with a normal one and cancel a reservoir".
+2021-163-q30:
+  a: |
+    **CNC (Computer Numerical Control)** machines are machine tools whose motions are controlled by a dedicated computer following a stored part program.
+
+    **Advantages**
+    1. **High accuracy and repeatability:** every part is identical; human error is removed.
+    2. **Higher productivity:** less non-cutting time, optimised speeds and feeds, continuous (even unattended) operation.
+    3. **Complex shapes:** contours and 3-D surfaces that are difficult or impossible manually are machined easily (multi-axis interpolation).
+    4. **Flexibility:** a design change needs only a change in the program; quick changeover between jobs; programs can be stored and reused.
+    5. **Less scrap and rework**, so material cost and inspection time are lower.
+    6. **Simpler and fewer jigs and fixtures**; lower tooling cost and shorter lead time.
+    7. **Lower skill needed from the operator**; one operator can look after several machines.
+    8. Program editing and simulation at the machine; easy link with CAD/CAM, and good production planning data.
+    9. Improved safety, since the operator is away from the cutting zone.
+
+    **Disadvantages**
+    1. **High initial cost** of the machine and its control system.
+    2. **Skilled programmers and maintenance staff** are needed; training costs are high.
+    3. **High maintenance cost**; electronic faults need specialists and costly spare parts.
+    4. **Not economical for very small quantities** or very simple parts.
+    5. Needs a **controlled environment**: clean, air-conditioned, stable power supply.
+    6. Costly cutting tools and tool-holding systems.
+    7. A breakdown stops production; machine utilisation must be kept high to recover the investment.
+    8. May reduce jobs for conventional machinists.
+    9. Programming errors can cause costly crashes.
+  more:
+    - |
+      **In simple words:** a CNC machine follows a written program instead of a worker's hands. It makes the same part perfectly again and again and can cut complicated shapes, but it costs a lot to buy, program and maintain.
+    - |
+      **Hook:** advantages "**A**ccurate, **F**ast, **F**lexible, **C**omplex shapes, **L**ess scrap"; disadvantages "**C**ostly machine, **C**ostly people, **C**ostly upkeep".
+2021-163-q31:
+  a: |
+    **(a) Radial heat conduction through a hollow cylinder**
+
+    Consider a hollow cylinder of inner radius r₁, outer radius r₂, length L, thermal conductivity k, with inner and outer surface temperatures T₁ and T₂ (T₁ > T₂). Assume steady, one-dimensional (radial) conduction with no heat generation.
+
+    Take a thin cylindrical shell of radius r and thickness dr. Area normal to heat flow: **A = 2πrL**.
+
+    **Fourier's law:** Q = −k A dT/dr = −k (2πrL) dT/dr
+
+    In steady state Q is the same at every radius. Separating the variables:
+
+    Q dr/r = −2πkL dT
+
+    Integrating from r₁ (T₁) to r₂ (T₂):
+
+    Q ln(r₂/r₁) = 2πkL (T₁ − T₂)
+
+    **Q = 2πkL (T₁ − T₂) / ln(r₂/r₁)**
+
+    - Thermal resistance: **R = ln(r₂/r₁) / (2πkL)**
+    - The temperature varies **logarithmically** with radius.
+
+    **(b) Critical radius of insulation**
+
+    When insulation is added to a small pipe or wire, two things happen: conduction resistance **increases**, but the outer surface area increases, so convection resistance **decreases**. Up to a certain outer radius the total resistance falls and the **heat loss actually increases**. The outer radius at which the heat loss is **maximum** is the **critical radius of insulation**.
+
+    **Derivation**
+
+    Pipe of outer radius r₁ at temperature T₁, covered by insulation (conductivity k) up to radius r; surroundings at T∞ with heat transfer coefficient h.
+
+    Q = (T₁ − T∞) / [ ln(r/r₁)/(2πkL) + 1/(2πrLh) ]
+
+    Q is maximum when the total resistance R is minimum:
+
+    dR/dr = (1/2πkL)(1/r) − (1/2πLh)(1/r²) = 0
+
+    1/(kr) = 1/(hr²)
+
+    **r_c = k/h**
+
+    (d²R/dr² is positive at r = k/h, so R is a minimum and Q a maximum.) For a sphere, r_c = 2k/h.
+
+    **Significance**
+    - If r₁ < r_c: adding insulation **increases** heat loss until r = r_c. This is useful for **electric cables**, where good heat dissipation is wanted.
+    - If r₁ > r_c: any insulation **reduces** heat loss. This is the case for **steam pipes**, where insulation should save heat.
+    - Example: k = 0.2 W/m K and h = 10 W/m² K give r_c = 0.02 m = 20 mm.
+  steps:
+    - "**Step 1. Fourier's law for a cylinder.** Q = −k (2π r L) dT/dr."
+    - "**Step 2. Separate and integrate from r1 to r2.** Q ln(r2/r1) = 2π k L (T1 − T2)."
+    - "**Step 3. Result.** Q = 2π k L (T1 − T2) / ln(r2/r1)."
+    - "**Step 4. Add convection for an insulated pipe.** Total resistance R = ln(r/r1)/(2π k L) + 1/(2π r L h)."
+    - "**Step 5. Minimise R.** dR/dr = 0 gives 1/(k r) = 1/(h r²)."
+    - "**Step 6. Critical radius.** rc = k/h."
+  more:
+    - |
+      **In simple words:** wrapping a thin wire with insulation makes it fatter, and a fatter surface loses heat to the air more easily. For thin wires this effect wins at first, so a little insulation actually helps the wire cool. Only beyond the critical radius does insulation start to do its normal job.
+    - |
+      **Hook:** **r_c = k/h** for a cylinder, **2k/h** for a sphere. Cables want r near r_c (cool the wire); steam pipes are already bigger than r_c (save the heat).
+2021-163-q32:
+  a: |
+    **Plant layout** is the physical arrangement of machines, equipment, materials, workers and services in a factory so that material flows smoothly at the lowest cost with the least handling.
+
+    **Types of plant layout**
+
+    **1. Product (line) layout**
+    - Machines are arranged in a line, **in the sequence of operations** for one product. Raw material enters at one end and the finished product leaves at the other.
+    - **Features:** suited to **mass production** of standardised products (cars, bottling, cement). Smooth, continuous flow; minimum material handling and work in progress; short production time; simple production control; less skilled labour.
+    - **Drawbacks:** not flexible; high initial investment in special-purpose machines; a breakdown of one machine stops the whole line; monotonous work.
+
+    **2. Process (functional) layout**
+    - **Similar machines are grouped together** in departments: all lathes in one shop, all drilling machines in another.
+    - **Features:** suited to **job and batch production** with wide variety and low volume. Very flexible; general-purpose machines, so lower investment and better utilisation; a breakdown does not stop production; specialised supervision.
+    - **Drawbacks:** much material handling and backtracking; more work in progress and floor space; longer production time; complex production planning and control; skilled labour required.
+
+    **3. Fixed position (static) layout**
+    - The **product stays in one place**; workers, tools, machines and materials are brought to it.
+    - **Features:** used for very large, heavy products such as **ships, aircraft, locomotives, bridges and dams**. Minimum movement of the product; flexible to design changes; high job responsibility for the crew.
+    - **Drawbacks:** costly movement of equipment and workers; low equipment utilisation; needs careful scheduling and skilled workers.
+
+    **4. Combination (hybrid or mixed) layout**
+    - A mixture of the above: for example, parts are **manufactured in a process layout and assembled on a product line**.
+    - **Features:** combines the advantages of both; the most common arrangement in practice (refrigerators, files, soap).
+
+    **5. Group technology (cellular) layout**
+    - Parts with similar shapes or processes are grouped into **families**, and the different machines needed to make a family are placed together in a **cell**.
+    - **Features:** suited to medium variety and medium volume. Short travel distances and set-up times; low work in progress; better team working and quality; flexibility close to a process layout with flow close to a product layout.
+    - **Drawbacks:** needs careful grouping and balanced cells; some duplication of machines.
+
+    | Layout | Volume | Variety | Example |
+    |---|---|---|---|
+    | Product | High | Low | Car assembly |
+    | Process | Low | High | Machine shop, hospital |
+    | Fixed position | Very low | Very high | Shipbuilding |
+    | Cellular | Medium | Medium | Gear and shaft cells |
+  more:
+    - |
+      **In simple words:** in a product layout the machines stand in the order the job needs them, like a cafeteria line. In a process layout similar machines sit together, like departments in a hospital. In a fixed layout the job stays put and everything comes to it, like building a ship. Cells are small mini-lines for families of similar parts.
+    - |
+      **Hook:** "**Pro**duct = **pro**cession (line), **Proc**ess = de**p**artments, **Fix**ed = product is **fix**ed, **Cell** = family". Choose by volume and variety: high volume, line; high variety, process.
