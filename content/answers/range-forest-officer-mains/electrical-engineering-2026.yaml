@@ -1,0 +1,1742 @@
+2026-020-q1:
+  a: |
+    **Definition of T-parameters (transmission or ABCD parameters)**
+
+    They express the **sending-end** voltage and current in terms of the **receiving-end** voltage and current:
+
+    - V1 = A·V2 − B·I2
+    - I1 = C·V2 − D·I2
+
+    (I2 is taken as entering port 2, so −I2 is the current delivered to the load.)
+
+    | Parameter | Found by | Meaning | Unit |
+    |---|---|---|---|
+    | A = V1/V2 | output open (I2 = 0) | reverse voltage ratio | none |
+    | B = −V1/I2 | output shorted (V2 = 0) | transfer impedance | ohm |
+    | C = I1/V2 | output open (I2 = 0) | transfer admittance | siemens |
+    | D = −I1/I2 | output shorted (V2 = 0) | reverse current ratio | none |
+
+    - Reciprocal network: **AD − BC = 1**. Symmetrical network: **A = D**.
+    - Main use: networks in **cascade** multiply their T-matrices.
+
+    **Half T-network (L-section)**
+
+    The figure is not in the scanned paper. A half-T network is a **series arm Z1 followed by a shunt arm Z2** (admittance Y = 1/Z2).
+
+    | Parameter | Result |
+    |---|---|
+    | A | 1 + Z1/Z2 |
+    | B | Z1 |
+    | C | 1/Z2 |
+    | D | 1 |
+
+    Check: AD − BC = 1 + Z1/Z2 − Z1/Z2 = 1, so it is reciprocal. A ≠ D, so it is **not symmetrical**.
+  steps:
+    - |
+      **Step 1. Open the output (I2 = 0).**
+      The same current I1 flows through Z1 and Z2. So V2 = I1·Z2 and V1 = I1·(Z1 + Z2).
+      - A = V1/V2 = (Z1 + Z2)/Z2 = **1 + Z1/Z2**
+      - C = I1/V2 = **1/Z2**
+    - |
+      **Step 2. Short the output (V2 = 0).**
+      The short removes Z2 from the picture, so all of I1 flows through Z1 into the short: −I2 = I1 and V1 = I1·Z1.
+      - B = V1/(−I2) = **Z1**
+      - D = I1/(−I2) = **1**
+    - |
+      **Step 3. Cross-check with cascade matrices.**
+      Series arm matrix [1, Z1; 0, 1] times shunt arm matrix [1, 0; 1/Z2, 1] gives [1 + Z1/Z2, Z1; 1/Z2, 1]. Same answer.
+    - |
+      **Step 4. Put in the numbers from the figure.**
+      Example: if Z1 = 10 Ω and Z2 = 5 Ω, then A = 3, B = 10 Ω, C = 0.2 S, D = 1, and AD − BC = 3 − 2 = 1. Correct.
+  more:
+    - |
+      **In simple words:** T-parameters answer the question "to get this voltage and current at the far end, what must I feed in at the near end?" That is exactly what a transmission line engineer wants, which is why they are also called transmission parameters.
+    - |
+      **Memory hook:** "Open gives A and C, short gives B and D." If the half-T is turned around (shunt arm first, then series arm), A and D swap places: A = 1, D = 1 + Z1/Z2. Always look at which element touches the input.
+
+2026-020-q2:
+  a: |
+    The figure is not in the scanned paper. This is the standard **source-free (natural) response** question: the switch sits at A long enough for the storage element to reach steady state, then moves to B, which removes the source and leaves the element to discharge through the resistor.
+
+    **Case 1: RC circuit (capacitor charged to V0 at A, discharges through R at B)**
+
+    - At A for a long time: capacitor is fully charged, v_C(0) = V0, and it acts as an open circuit.
+    - At B: KVL gives R·i + v_C = 0 with i = C·dv_C/dt, so dv_C/dt + v_C/(RC) = 0.
+    - Solution: **v_C(t) = V0·e^(−t/RC)**
+    - Current through the resistor: **i(t) = (V0/R)·e^(−t/RC)**, time constant **τ = RC**.
+
+    **Case 2: RL circuit (inductor carrying I0 = V/R_A at A, decays through R at B)**
+
+    - At A for a long time: inductor acts as a short circuit and carries I0.
+    - At B: L·di/dt + R·i = 0.
+    - Solution: **i(t) = I0·e^(−Rt/L)**, time constant **τ = L/R**.
+
+    **Sketch (same shape in both cases)**
+
+    | Time | Current |
+    |---|---|
+    | t = 0+ | I0 (100 %) |
+    | t = τ | 0.368·I0 |
+    | t = 2τ | 0.135·I0 |
+    | t = 3τ | 0.050·I0 |
+    | t = 5τ | 0.007·I0, practically zero |
+
+    Draw a curve starting at I0 on the vertical axis and falling exponentially towards the time axis. The tangent at t = 0 cuts the time axis at t = τ. In the RC case the resistor current jumps suddenly from 0 to V0/R at t = 0 (current in a resistor can jump); in the RL case the current is continuous through t = 0.
+  steps:
+    - |
+      **Step 1. Find the initial condition (switch at A, t < 0).**
+      DC steady state: a capacitor is an open circuit and holds the voltage across it; an inductor is a short circuit and carries the loop current. Write down v_C(0−) or i_L(0−) from the figure.
+    - |
+      **Step 2. Use continuity.**
+      Capacitor voltage and inductor current cannot change instantly: v_C(0+) = v_C(0−), i_L(0+) = i_L(0−).
+    - |
+      **Step 3. Redraw the circuit for t > 0 (switch at B).**
+      Write KVL around the single loop. You get a first-order equation dx/dt + x/τ = 0.
+    - |
+      **Step 4. Solve.**
+      x(t) = x(0)·e^(−t/τ), with τ = R_eq·C or L/R_eq, where R_eq is the resistance seen by the storage element after switching.
+    - |
+      **Step 5. If position B also has a source.**
+      Use the general formula x(t) = x(∞) + [x(0) − x(∞)]·e^(−t/τ). Find x(∞) by treating C as open or L as short again.
+    - |
+      **Step 6. Sketch.**
+      Mark the start value, the final value, and the 36.8 % point at t = τ. Say that the transient is over in about 5τ.
+  more:
+    - |
+      **In simple words:** A charged capacitor is like a full water tank with a narrow pipe at the bottom. When you open the tap, water rushes out fast at first because the pressure is high, then slower and slower as the tank empties. The time constant tells you how quickly it drains.
+    - |
+      **Memory hook:** "One formula for all first-order circuits": final + (initial − final)·e^(−t/τ). The energy that was stored (½CV² or ½LI²) is all turned into heat in the resistor: integrate i²R from 0 to ∞ and you get exactly the stored energy.
+
+2026-020-q3:
+  a: |
+    **Why capacitor voltage exceeds the source voltage at resonance**
+
+    - In a series RLC circuit at resonance, **X_L = X_C**, so the reactances cancel and the impedance is just **Z = R** (minimum).
+    - The current is therefore maximum: **I = V/R**.
+    - This large current flows through the capacitor reactance, giving **V_C = I·X_C = (V/R)·(1/ω0C) = Q·V**.
+    - Quality factor **Q = ω0L/R = 1/(ω0CR) = (1/R)·√(L/C)**. If R is small, Q is much more than 1 (often 10 to 100), so **V_C = Q·V is many times the supply voltage**. This is called **voltage magnification**.
+    - V_L is equal and opposite (180° apart), so the two large voltages cancel around the loop and KVL is still satisfied: the source only has to supply I·R.
+    - Physically, energy swings back and forth between L and C every quarter cycle; the source only makes up the loss in R.
+
+    **Frequency at which V_C is maximum**
+
+    - V_C(ω) = V / √[(1 − ω²LC)² + (ωRC)²]
+    - Maximum occurs at **ω_C = √(1/LC − R²/2L²) = ω0·√(1 − 1/2Q²)**
+    - This is **slightly below** the resonant frequency ω0 = 1/√(LC).
+    - (For comparison, V_L is maximum slightly above: ω_L = ω0/√(1 − 1/2Q²). Note ω_C·ω_L = ω0².)
+    - For high Q, both coincide with ω0. A peak exists only if Q > 1/√2.
+  steps:
+    - |
+      **Step 1. Write V_C as a function of frequency.**
+      I = V/√[R² + (ωL − 1/ωC)²] and V_C = I/(ωC). Multiply out: V_C = V/√[(ωRC)² + (ω²LC − 1)²].
+    - |
+      **Step 2. Maximise V_C by minimising the quantity under the root.**
+      Let D = (ωRC)² + (ω²LC − 1)². Put x = ω². Then D = xR²C² + (xLC − 1)².
+    - |
+      **Step 3. Differentiate with respect to x and set to zero.**
+      dD/dx = R²C² + 2LC(xLC − 1) = 0, so x = 1/LC − R²/(2L²).
+    - |
+      **Step 4. Take the square root.**
+      ω_C = √(1/LC − R²/2L²). Dividing inside by ω0² = 1/LC and using Q = ω0L/R gives ω_C = ω0·√(1 − 1/2Q²).
+    - |
+      **Step 5. Check with numbers.**
+      R = 10 Ω, L = 0.1 H, C = 10 μF: ω0 = 1000 rad/s, Q = 10. V_C at resonance = 10 × V. ω_C = 1000 × √(1 − 0.005) = 997.5 rad/s, just below ω0.
+  more:
+    - |
+      **In simple words:** Pushing a child on a swing with small pushes at just the right rhythm makes the swing go very high. The small push is the source voltage; the big swing is the capacitor voltage. Less friction (smaller R) means a bigger swing.
+    - |
+      **Why it matters:** This voltage magnification is useful in radio tuning (picking out one station) but dangerous in power systems, where an accidental series resonance can put several times the rated voltage across a capacitor bank and break its insulation.
+
+2026-020-q4:
+  a: |
+    The figure is not in the scanned paper, so the method is given with a worked illustration. Use the same steps with the values in the figure.
+
+    **Superposition principle**
+
+    In a **linear** network with several independent sources, the current through (or voltage across) any element is the **algebraic sum** of the values produced by each source acting alone, with all other independent sources replaced by their internal impedances:
+    - ideal **voltage source → short circuit**
+    - ideal **current source → open circuit**
+
+    **Very important:** superposition works for **current and voltage, not for power**, because power depends on I² (non-linear). First add the currents, **then** compute P = I²R.
+
+    **Worked illustration**
+
+    Circuit assumed: a 10 V source in series with a 3 Ω resistor feeds a node; the 2 Ω resistor goes from that node to ground; a 5 A current source also pushes current into the same node.
+
+    | Source acting | Other source | Current in 2 Ω |
+    |---|---|---|
+    | 10 V alone | current source opened | I′ = 10/(3 + 2) = 2 A |
+    | 5 A alone | voltage source shorted | I″ = 5 × 3/(3 + 2) = 3 A |
+    | Both | | **I = 2 + 3 = 5 A** |
+
+    **Power in 2 Ω = I²R = 5² × 2 = 50 W**
+
+    (Wrong method: 2²×2 + 3²×2 = 8 + 18 = 26 W. The difference, 2·I′·I″·R = 24 W, is the cross term that power superposition misses.)
+  steps:
+    - |
+      **Step 1. Mark a reference direction for the current in the 2 Ω resistor.**
+      Every partial current must be given a sign with respect to this arrow.
+    - |
+      **Step 2. Keep only the voltage source.**
+      Open-circuit the current source. Solve the simple series or parallel circuit for I′ in the 2 Ω resistor.
+    - |
+      **Step 3. Keep only the current source.**
+      Short-circuit the voltage source. Use the current-divider rule to find I″ in the 2 Ω resistor.
+    - |
+      **Step 4. Add algebraically.**
+      I = I′ + I″ (subtract if the directions are opposite).
+    - |
+      **Step 5. Only now compute power.**
+      P = I²·R = I² × 2 watts.
+    - |
+      **Step 6. Verify.**
+      Check by node analysis: (V − 10)/3 + V/2 = 5 gives V = 10 V, so I = 10/2 = 5 A. Matches.
+  more:
+    - |
+      **In simple words:** If two people push a cart, the cart's speed is the sum of what each push would give. But the energy is not the sum of the two separate energies, because energy goes as speed squared. Add the pushes first, then square.
+    - |
+      **Exam trap:** Dependent (controlled) sources are **never** switched off in superposition; they stay in the circuit in every step. And "ideal source" in the question is the hint that the voltage source becomes a perfect short and the current source a perfect open.
+
+2026-020-q5:
+  a: |
+    **Given:** q = 10 μC = 10 × 10⁻⁶ C, V_P = 600 V, V at infinity = 0, charge moved with zero acceleration (no change in kinetic energy).
+
+    | Part | Formula | Answer |
+    |---|---|---|
+    | (a) Work by external agent | W_ext = q(V_P − V_∞) = 10 × 10⁻⁶ × 600 | **6 × 10⁻³ J = 6 mJ** |
+    | (b) Work by electric field | W_field = −q(V_P − V_∞) | **−6 mJ** |
+    | (c) External work when KE rises by 5 mJ | W_ext = ΔKE + qV = 5 + 6 | **11 mJ** |
+    | (d) KE of 25 μC far away | KE = q′V_P = 25 × 10⁻⁶ × 600 | **15 mJ** |
+
+    - In (a) and (b) the two works are equal and opposite because the net work is zero (no change in kinetic energy).
+    - In (d) the charge is released from rest, the field does positive work q′V and all of the potential energy becomes kinetic energy at infinity.
+  steps:
+    - |
+      **Step 1. Use the work-energy theorem.**
+      W_ext + W_field = ΔKE. Also W_field = −ΔU = −q·ΔV.
+    - |
+      **Step 2. Part (a).**
+      Zero acceleration means ΔKE = 0. So W_ext = −W_field = q·ΔV = 10 × 10⁻⁶ × (600 − 0) = 6 × 10⁻³ J.
+    - |
+      **Step 3. Part (b).**
+      W_field = −q·ΔV = −6 × 10⁻³ J. Negative because a positive charge is pushed against the field towards higher potential.
+    - |
+      **Step 4. Part (c).**
+      Now ΔKE = +5 mJ. W_ext = ΔKE − W_field = 5 − (−6) = 11 mJ.
+    - |
+      **Step 5. Part (d).**
+      Energy conservation: KE_∞ + 0 = 0 + q′V_P. KE = 25 × 10⁻⁶ × 600 = 15 × 10⁻³ J = 15 mJ.
+    - |
+      **Step 6. Sanity check on units.**
+      Coulomb × volt = joule. μC × V = μJ; 6000 μJ = 6 mJ. Correct.
+  more:
+    - |
+      **In simple words:** Potential is like height on a hill. Carrying a ball slowly up a 600 m hill costs you energy (your work is positive, gravity's work is negative). If you also throw it so it arrives moving, you spend extra. If you let a ball go at the top, it rolls away and gains all that energy as speed.
+    - |
+      **Memory hook:** "External work = change in KE + change in PE." Potential at a point is defined as work done by an external agent per unit positive charge in bringing it from infinity **without acceleration**; part (a) is this definition used directly.
+
+2026-020-q6:
+  a: |
+    **Key idea:** the capacitor is **disconnected** before the dielectric goes in, so the charge has nowhere to go. **Q stays constant.** Everything else follows from that.
+
+    Initial values with air: C0 = ε0A/d, Q0 = C0V, E0 = V/d, U0 = ½C0V².
+
+    | Quantity | After inserting dielectric | Change | Reason |
+    |---|---|---|---|
+    | (a) Capacitance | C = εrε0A/d = **εr·C0** | increases εr times | dielectric polarises and lets plates hold more charge per volt |
+    | (b) Charge | **Q = Q0** | unchanged | plates are isolated |
+    | (c) Electric field | E = E0/εr = **V/(εr·d)** | decreases εr times | induced bound charges on the dielectric surfaces set up an opposing field |
+    | (d) Potential difference | V′ = Q/C = **V/εr** | decreases εr times | V′ = E·d and E has fallen |
+    | (e) Energy stored | U = Q²/2C = **U0/εr** | decreases εr times | the field does work pulling the slab in |
+
+    - The lost energy, U0(1 − 1/εr), goes into mechanical work: the fringing field **pulls the dielectric into the gap**, and that energy ends up as kinetic energy or heat, or work on whoever holds the slab.
+    - Flux density D = Q/A is unchanged because the free charge is unchanged.
+
+    **Contrast (battery kept connected):** V constant, C up εr times, Q up εr times, E unchanged, energy up εr times.
+  steps:
+    - |
+      **Step 1. Decide what is fixed.**
+      Disconnected → Q fixed. Connected → V fixed. Here Q = Q0 = ε0AV/d.
+    - |
+      **Step 2. Capacitance.**
+      C depends only on geometry and material: C = εrε0A/d = εrC0.
+    - |
+      **Step 3. Voltage.**
+      V′ = Q/C = Q0/(εrC0) = V/εr.
+    - |
+      **Step 4. Field.**
+      E = V′/d = V/(εr·d) = E0/εr. Or by Gauss: E = σ/(ε0εr) with σ unchanged.
+    - |
+      **Step 5. Energy.**
+      U = Q²/(2C) = Q0²/(2εrC0) = U0/εr.
+    - |
+      **Step 6. Example.**
+      εr = 4, V = 100 V: capacitance ×4, charge same, field ÷4, voltage 25 V, energy ¼ of the original.
+  more:
+    - |
+      **In simple words:** The dielectric's molecules turn to face the plates and partly cancel the field. With a weaker field between the same charges, the voltage drops. Same charge at lower voltage means the capacitor has become "bigger".
+    - |
+      **Memory hook:** "Isolated: Q same, the rest divided by εr, except C multiplied." A common mistake is to say energy increases because C increases; that is only true when the battery stays connected and can supply more charge.
+
+2026-020-q7:
+  a: |
+    **Field of a long straight conductor from the Biot-Savart law**
+
+    Biot-Savart law: dB = (μ0/4π)·I·dl·sinθ / R²
+
+    For an infinite straight wire and a point at perpendicular distance ρ:
+
+    **B = μ0·I / (2πρ)**
+
+    - Direction: tangent to circles centred on the wire (right-hand grip rule), that is the φ direction.
+    - Magnitude falls as **1/ρ**.
+
+    **Variation across the loop**
+
+    The loop of radius r has its centre at distance d from the wire. Points on the loop area lie at distances between **d − r** and **d + r** from the wire.
+
+    | Point | Distance from wire | Field |
+    |---|---|---|
+    | Nearest edge | d − r | B_max = μ0I / 2π(d − r) |
+    | Centre | d | μ0I / 2πd |
+    | Farthest edge | d + r | B_min = μ0I / 2π(d + r) |
+
+    Ratio B_max/B_min = (d + r)/(d − r).
+
+    **Is the field uniform?**
+
+    - **No, it is non-uniform.** Its magnitude changes as 1/ρ across the loop, and its direction also changes from point to point because it is always tangent to circles around the wire.
+    - It can be treated as **approximately uniform only when r ≪ d**; then B ≈ μ0I/2πd everywhere on the loop, with a fractional variation of about 2r/d.
+
+    **Note on flux:** with the loop's plane **perpendicular to the wire**, the field lines (circles round the wire) lie **in the plane of the loop**, so B is perpendicular to the loop's area vector and the **flux through the loop is zero**. No emf would be induced even if I changed. If the loop lay in a plane containing the wire, the flux would be found by integrating B over the area: for a rectangular strip, Φ = (μ0I·l/2π)·ln(ρ2/ρ1).
+  steps:
+    - |
+      **Step 1. Set up.**
+      Wire along the x-axis, current I. Field point P at perpendicular distance ρ. Take an element dx at position x. Distance to P: R = √(x² + ρ²). sinθ = ρ/R.
+    - |
+      **Step 2. Write dB.**
+      dB = (μ0I/4π)·dx·ρ / (x² + ρ²)^(3/2). All elements give dB in the same direction (into or out of the plane containing wire and P), so add them directly.
+    - |
+      **Step 3. Integrate from −∞ to +∞.**
+      Put x = ρ·tanα, dx = ρ·sec²α·dα. The integral becomes (μ0I/4πρ)·∫cosα dα from −π/2 to π/2 = (μ0I/4πρ) × 2.
+    - |
+      **Step 4. Result.**
+      B = μ0I/(2πρ).
+    - |
+      **Step 5. Apply across the loop.**
+      ρ ranges from d − r to d + r. So B ranges from μ0I/2π(d + r) to μ0I/2π(d − r). It is not constant, hence non-uniform.
+    - |
+      **Step 6. Number check.**
+      I = 10 A, d = 10 cm, r = 2 cm: B at near edge = 2×10⁻⁷×10/0.08 = 25 μT; at far edge = 2×10⁻⁷×10/0.12 = 16.7 μT. A 50 % difference, clearly non-uniform.
+  more:
+    - |
+      **In simple words:** The magnetic field of a wire is like the warmth of a long tube light: strong close to it, weaker as you step away. A loop placed nearby has one side closer and one side farther, so the two sides feel different field strengths.
+    - |
+      **Memory hook:** "Straight wire: 1/ρ. Loop centre: μ0I/2r. Solenoid: μ0nI (uniform)." Only an ideal long solenoid or a pair of Helmholtz coils gives a really uniform field; a single wire never does.
+
+2026-020-q8:
+  a: |
+    **Transformer-coupled class A power amplifier**
+
+    The load R_L is not put directly in the collector. It is connected to the **secondary** of an output transformer whose **primary** is in the collector circuit.
+
+    **Benefits**
+
+    | Benefit | Explanation |
+    |---|---|
+    | **Higher efficiency** | Primary winding has almost zero DC resistance, so no DC power is wasted in a collector resistor. Maximum theoretical efficiency rises from **25 % (series-fed) to 50 %** |
+    | **Impedance matching** | A low-resistance load (4 Ω or 8 Ω loudspeaker) is made to look like the high resistance the transistor needs for maximum power transfer |
+    | **No DC through the load** | Only AC is transferred; the quiescent current does not flow in the loudspeaker, so no cone offset or heating |
+    | **Larger voltage swing** | Collector voltage can swing from about 0 to 2V_CC (because of the inductive primary), doubling the swing available |
+    | **DC isolation** | Load is electrically isolated from the supply |
+
+    **Limitations:** transformer is bulky, heavy and costly; poor low-frequency response; core may saturate due to DC collector current; hum pickup.
+
+    **Effective resistance seen from the primary**
+
+    **R′_L = (N1/N2)²·R_L = n²·R_L**, where n = N1/N2 is the turns ratio (primary to secondary).
+
+    **Efficiency:** AC load line has slope −1/R′_L; with the Q-point at V_CEQ = V_CC, maximum P_ac = V_CC·I_CQ/2 and P_dc = V_CC·I_CQ, so η_max = 50 %.
+  steps:
+    - |
+      **Step 1. Ideal transformer relations.**
+      V1/V2 = N1/N2 = n and I1/I2 = N2/N1 = 1/n.
+    - |
+      **Step 2. Load on the secondary.**
+      R_L = V2/I2.
+    - |
+      **Step 3. Resistance seen at the primary.**
+      R′_L = V1/I1 = (n·V2)/(I2/n) = n²·(V2/I2).
+    - |
+      **Step 4. Result.**
+      R′_L = (N1/N2)²·R_L.
+    - |
+      **Step 5. Example.**
+      An 8 Ω speaker with a 15 : 1 transformer looks like 15² × 8 = 1800 Ω to the transistor. To make 8 Ω look like 5 kΩ you need n = √(5000/8) = 25.
+  more:
+    - |
+      **In simple words:** A transformer is like the gears of a bicycle. The transistor is a rider who is comfortable pedalling against a "high resistance"; the speaker is a wheel that needs low resistance. The gear ratio (turns ratio) lets both work at their best.
+    - |
+      **Memory hook:** "Impedance goes as turns ratio squared", because voltage is multiplied by n and current divided by n. Class A efficiencies to remember: series-fed 25 %, transformer-coupled 50 %, class B 78.5 %.
+
+2026-020-q9:
+  a: |
+    **Will it oscillate when the bridge is exactly balanced?**
+
+    **No.** In a Wien bridge oscillator the op-amp's differential input is the bridge's output (the difference between the frequency-selective arm and the resistive arm). At exact balance this difference is **zero**, so the amplifier has nothing to amplify; the loop gain is exactly 1 only with infinite amplifier gain. In practice:
+
+    - For oscillations to **start**, loop gain must be **slightly more than 1**, so the bridge is kept **slightly unbalanced**: amplifier gain A = 1 + R_f/R_1 is made a little **greater than 3**.
+    - To **sustain** a clean sine wave, an amplitude-control element (lamp, thermistor, diodes or FET) then brings the gain back to **exactly 3** (Barkhausen: |Aβ| = 1, loop phase = 0°).
+
+    **Frequency of oscillation**
+
+    Feedback network: series arm R, C from output to the non-inverting input; parallel arm R, C from the non-inverting input to ground.
+
+    - Feedback factor: **β = 1 / [3 + j(ωRC − 1/ωRC)]**
+    - Phase is zero when ωRC = 1/ωRC, giving
+
+    **f0 = 1 / (2πRC)**
+
+    - At f0, **β = 1/3**, so the required gain is **A = 3**, that is **R_f = 2R_1**.
+    - General case (unequal parts): f0 = 1/[2π√(R1R2C1C2)] and required gain A = 1 + R1/R2 + C2/C1.
+  steps:
+    - |
+      **Step 1. Impedances.**
+      Series arm Z1 = R + 1/(jωC). Parallel arm Z2 = R/(1 + jωRC).
+    - |
+      **Step 2. Feedback factor.**
+      β = V_f/V_o = Z2/(Z1 + Z2).
+    - |
+      **Step 3. Simplify.**
+      1/β = 1 + Z1/Z2 = 1 + [R + 1/(jωC)]·(1 + jωRC)/R = 1 + (1 + jωRC) + 1/(jωRC) + 1 = 3 + j(ωRC − 1/ωRC).
+    - |
+      **Step 4. Phase condition.**
+      The amplifier is non-inverting (0°), so β must be real: ωRC − 1/(ωRC) = 0, so ω0 = 1/RC and f0 = 1/(2πRC).
+    - |
+      **Step 5. Magnitude condition.**
+      At ω0, β = 1/3. Aβ = 1 needs A = 3 = 1 + R_f/R_1, so R_f = 2R_1.
+    - |
+      **Step 6. Example.**
+      R = 10 kΩ, C = 0.01 μF: f0 = 1/(2π × 10⁴ × 10⁻⁸) = 1592 Hz.
+  more:
+    - |
+      **In simple words:** A microphone held near its own loudspeaker howls only if the sound coming back is at least as loud as what went out. The Wien network sends back exactly one-third at one special frequency, so the amplifier must multiply by three. Exactly balanced means "exactly one-third against exactly one-third": nothing left over to keep the howl going.
+    - |
+      **Memory hook:** "Wien: gain 3, beta 1/3, f = 1/2πRC." Compare the RC phase-shift oscillator: gain 29, f = 1/(2πRC√6). The Wien bridge is the standard low-distortion audio-frequency oscillator.
+
+2026-020-q10:
+  a: |
+    **Why a 0.01 μF capacitor on the control pin (pin 5)?**
+
+    - Pin 5 gives access to the internal voltage divider point at **⅔V_CC**, the reference of the upper (threshold) comparator. The lower (trigger) comparator's reference, ⅓V_CC, is derived from it.
+    - If pin 5 is left floating, **noise or ripple** from the supply or stray pickup can shift these reference levels, which changes the timing and can cause **false triggering or jitter**.
+    - A **0.01 μF capacitor from pin 5 to ground** bypasses this noise (it is a short for high-frequency disturbances) and keeps the reference steady, so the pulse width stays accurate.
+    - When pin 5 is deliberately used (for pulse-width or frequency modulation), the capacitor is omitted and the modulating signal is applied there.
+
+    **555 as a divide-by-4 network**
+
+    - The 555 is connected as a **monostable**, triggered by the input pulse train of period T.
+    - Once triggered, the output stays high for **t_p = 1.1RC** and **ignores** any triggers that arrive during that time.
+    - For divide-by-4, the monostable must respond to the 1st trigger, ignore the 2nd, 3rd and 4th, and be ready for the 5th:
+
+    **3T < t_p < 4T** (t_p slightly greater than 3T is the usual statement)
+
+    - Output frequency = f_in/4. General rule for divide-by-N: **(N − 1)T < t_p < N·T**.
+  steps:
+    - |
+      **Step 1. Draw the trigger train.**
+      Negative-going trigger pulses at t = 0, T, 2T, 3T, 4T, ...
+    - |
+      **Step 2. First trigger at t = 0 starts the output pulse.**
+      Output goes high and stays high for t_p.
+    - |
+      **Step 3. Triggers at T, 2T and 3T must be ignored.**
+      So the output must still be high at 3T: t_p > 3T.
+    - |
+      **Step 4. Trigger at 4T must start a new pulse.**
+      So the output must have ended before 4T: t_p < 4T.
+    - |
+      **Step 5. Result and example.**
+      3T < t_p < 4T. For a 4 kHz input (T = 0.25 ms), choose t_p ≈ 0.85 ms, for example R = 7.7 kΩ and C = 0.1 μF (1.1RC = 0.85 ms). Output = 1 kHz.
+  more:
+    - |
+      **In simple words:** The bypass capacitor is like a shock absorber on the reference voltage: small bumps on the supply do not reach the comparator. For division, the 555 behaves like a door that, once opened, stays busy for a fixed time and does not hear the next three knocks.
+    - |
+      **Memory hook:** "Pin 5: 10 nF to ground unless you modulate." And "divide-by-N: stay busy for just over N − 1 periods". For divide-by-2 this gives the familiar "t_p slightly larger than T".
+
+2026-020-q11:
+  a: |
+    **Circuit required: op-amp differentiator**
+
+    Output proportional to the rate of change of input.
+
+    **Basic (ideal) differentiator**
+    - Capacitor **C1** from the input to the inverting terminal; resistor **R_f** from output back to the inverting terminal; non-inverting terminal grounded.
+    - Current through C1: i = C1·dV_in/dt. The same current flows through R_f (virtual ground, no current into the op-amp).
+    - **V_o = −R_f·C1·dV_in/dt**
+    - Gain magnitude = ωR_fC1, rising at **+20 dB per decade**.
+
+    **Problems with the basic circuit**
+    1. **Instability:** the rising gain meets the op-amp's falling open-loop gain with a closing slope of 40 dB/decade, so the phase margin is very small and the circuit rings or oscillates.
+    2. **High-frequency noise:** gain keeps rising with frequency, so noise (which is mostly high frequency) is amplified heavily and can swamp the signal.
+    3. Input impedance (1/ωC1) falls with frequency and loads the source.
+
+    **Practical (compensated) differentiator**
+    - Add a small resistor **R1 in series with C1** and a small capacitor **C_f in parallel with R_f**.
+    - Choose **R1·C1 = R_f·C_f**.
+
+    | Frequency | Relation | Behaviour |
+    |---|---|---|
+    | f_a = 1/(2πR_fC1) | gain = 1 (0 dB) | |
+    | below f_b = 1/(2πR1C1) | gain rises 20 dB/decade | **true differentiator** |
+    | above f_b | gain falls 20 dB/decade | acts as integrator, noise is cut |
+
+    - R1 limits the high-frequency gain to R_f/R1; C_f rolls it off further. The gain curve now stays below the op-amp's open-loop curve, so the circuit is stable.
+    - Add R_comp ≈ R_f at the non-inverting input for bias-current compensation.
+
+    **Design rule:** choose f_a equal to the highest signal frequency, f_b ≈ 10 to 20 × f_a, and make sure R_fC1 is much smaller than the signal period T.
+  steps:
+    - |
+      **Step 1. Specification (example).**
+      Differentiate signals up to f_a = 1 kHz.
+    - |
+      **Step 2. Choose C1 and find R_f.**
+      Take C1 = 0.1 μF. R_f = 1/(2π·f_a·C1) = 1/(2π × 1000 × 0.1 × 10⁻⁶) ≈ 1.59 kΩ (use 1.5 kΩ).
+    - |
+      **Step 3. Choose f_b and find R1.**
+      f_b = 20 kHz. R1 = 1/(2π·f_b·C1) = 1/(2π × 20000 × 0.1 × 10⁻⁶) ≈ 80 Ω (use 82 Ω).
+    - |
+      **Step 4. Find C_f from R1C1 = R_fC_f.**
+      C_f = R1C1/R_f = 82 × 0.1 μF / 1500 ≈ 0.0055 μF (use 0.005 μF).
+    - |
+      **Step 5. Check the output.**
+      For a 1 V peak, 1 kHz sine wave: V_o peak = R_fC1·ω·V = 1500 × 10⁻⁷ × 6283 × 1 ≈ 0.94 V, a cosine wave inverted. A triangular wave in gives a square wave out.
+  more:
+    - |
+      **In simple words:** A differentiator is a "speedometer" for voltage: it reports how fast the input is changing. Noise is tiny but changes extremely fast, so a pure differentiator shouts about noise. The extra R1 and C_f tell it to stop listening above a chosen frequency.
+    - |
+      **Memory hook:** "Differentiator: C in front, R in feedback. Integrator: R in front, C in feedback." The practical fix mirrors itself: the differentiator gets a series resistor and a feedback capacitor, the integrator gets a parallel feedback resistor.
+
+2026-020-q12:
+  a: |
+    **Comparison of logic families** (typical textbook values for the basic gate)
+
+    | Family | Basic gate | Propagation delay (speed) | Power per gate | Noise immunity (margin) | Fan-out |
+    |---|---|---|---|---|---|
+    | **RTL** (resistor-transistor) | NOR | ~12 ns, slow to medium | ~12 mW | **Poor** (~0.2 V) | 5 |
+    | **TTL** (standard 74) | NAND | ~10 ns, fast (Schottky 3 ns) | ~10 mW | **Good** (0.4 V) | 10 |
+    | **ECL** (emitter-coupled) | OR/NOR | **~1 ns, fastest** | **25 to 60 mW, highest** | **Poor** (~0.15 to 0.25 V) | 25 |
+    | **NMOS** | NAND/NOR | ~50 ns and more, slow | ~0.1 to 1 mW | Moderate (~1 V) | ~20 |
+    | **CMOS** | NAND/NOR | ~25 to 70 ns (4000 series); ~8 ns (HC) | **Lowest: ~10 nW static**, rises with frequency | **Best** (~30 to 45 % of V_DD) | >50 |
+
+    **Ranking**
+    - **Speed (fastest first):** ECL > TTL (Schottky) > standard TTL ≈ RTL > CMOS (old series) > NMOS.
+    - **Power (lowest first):** CMOS < NMOS < TTL ≈ RTL < ECL.
+    - **Noise immunity (best first):** CMOS > NMOS > TTL > RTL ≈ ECL.
+
+    **Why**
+    - **ECL** is fastest because its transistors never saturate (no storage-time delay) and the logic swing is small (~0.8 V); the price is constant current drain and a small noise margin.
+    - **TTL** transistors saturate, so there is storage delay; Schottky clamping reduces it.
+    - **CMOS** draws current only while switching (one of the complementary pair is always off), so static power is almost nil; its output swings rail to rail, giving the widest noise margin.
+    - **NMOS** has a simple, dense structure (good for LSI memory) but the load device draws current when output is low, and high resistances with capacitance make it slow.
+    - **RTL** is the oldest: simple, but low noise margin and poor fan-out; now obsolete.
+  more:
+    - |
+      **In simple words:** ECL is a sports car: very fast but drinks fuel and is easily upset. CMOS is an electric scooter: sips energy only when it moves and is hard to disturb. TTL is the reliable family car in between.
+    - |
+      **Memory hook:** "Every Tall Runner Chases Nobody" for speed order: **E**CL, **T**TL, **R**TL, **C**MOS, **N**MOS. Figure of merit = speed-power product (delay × power, in picojoules); the smaller the better, and CMOS wins at low frequency.
+
+2026-020-q13:
+  a: |
+    **Truth tables (two inputs A, B)**
+
+    | A | B | OR (A+B) | AND (A·B) | NAND | NOR |
+    |---|---|---|---|---|---|
+    | 0 | 0 | 0 | 0 | 1 | 1 |
+    | 0 | 1 | 1 | 0 | 1 | 0 |
+    | 1 | 0 | 1 | 0 | 1 | 0 |
+    | 1 | 1 | 1 | 1 | 0 | 0 |
+
+    - OR: output 1 if **any** input is 1.
+    - AND: output 1 only if **all** inputs are 1.
+    - NAND: complement of AND; output 0 only when all inputs are 1.
+    - NOR: complement of OR; output 1 only when all inputs are 0.
+
+    **Universal gates: NAND and NOR**
+
+    They are called universal because **any Boolean function (and so any digital circuit) can be built using only NAND gates, or only NOR gates**. Each one alone can produce the three basic operations NOT, AND and OR.
+
+    | Function | Using only NAND | Using only NOR |
+    |---|---|---|
+    | NOT A | NAND with both inputs tied to A | NOR with both inputs tied to A |
+    | A·B | NAND followed by a NAND inverter (2 gates) | invert A and B, then NOR (3 gates) |
+    | A+B | invert A and B, then NAND (3 gates) | NOR followed by a NOR inverter (2 gates) |
+
+    - Proof rests on De Morgan's theorems: (A·B)′ = A′ + B′ and (A + B)′ = A′·B′.
+    - Practical advantage: a single gate type simplifies fabrication and stocking; NAND is the natural, cheapest gate in TTL and CMOS.
+  more:
+    - |
+      **In simple words:** NAND and NOR are like a single Lego brick shape from which you can build any model. AND or OR alone cannot do it, because neither can ever produce an inversion (NOT).
+    - |
+      **Memory hook:** "NAND: any zero gives one. NOR: any one gives zero." A sum-of-products expression converts directly into a two-level NAND-NAND circuit; a product-of-sums expression into NOR-NOR.
+
+2026-020-q14:
+  a: |
+    **Successive approximation register (SAR) A/D converter**
+
+    It finds the digital code by a **binary search**: it tries each bit in turn from MSB to LSB, keeping the bit if the trial value is not more than the input.
+
+    **Main elements and their functions**
+
+    | Element | Function |
+    |---|---|
+    | **Sample-and-hold circuit** | Captures the analog input and holds it constant during the conversion |
+    | **Comparator** | Compares the held input V_in with the DAC output V_DAC and tells the logic whether the trial is too high or not |
+    | **D/A converter** | Converts the present trial code in the register into an analog voltage for comparison |
+    | **Successive approximation register** | Holds the trial code; sets one bit at a time, starting with the MSB, and keeps or resets it according to the comparator output |
+    | **Control logic and clock** | Sequences the steps; accepts the start-of-conversion signal and issues end-of-conversion |
+    | **Voltage reference** | Sets the full-scale range of the DAC |
+    | **Output latch/buffer** | Presents the final n-bit result |
+
+    **Working:** set MSB = 1 (trial = half scale). If V_DAC ≤ V_in keep the bit, otherwise reset it. Repeat for the next bit, down to the LSB. An n-bit conversion needs **n clock periods**.
+
+    **Advantages**
+    - **Fast and fixed conversion time** (n clocks), independent of the input value; a counter type needs up to 2ⁿ clocks.
+    - Good **resolution** (8 to 18 bits) at medium to high speed.
+    - **Low power** and small chip area; moderate cost.
+    - Easy to multiplex many input channels; serial output is available bit by bit.
+    - No pipeline delay (latency): each sample is converted at once.
+
+    **Limitations:** needs a sample-and-hold; accuracy depends on the internal DAC and comparator; slower than flash converters.
+  steps:
+    - |
+      **Step 1. Example: 4-bit SAR, V_ref = 16 V (1 V per LSB), V_in = 10.6 V.**
+    - |
+      **Step 2. Try bit 3 (MSB): code 1000 = 8 V.**
+      8 ≤ 10.6, keep. Code so far: 1 _ _ _
+    - |
+      **Step 3. Try bit 2: code 1100 = 12 V.**
+      12 > 10.6, reset. Code so far: 1 0 _ _
+    - |
+      **Step 4. Try bit 1: code 1010 = 10 V.**
+      10 ≤ 10.6, keep. Code so far: 1 0 1 _
+    - |
+      **Step 5. Try bit 0 (LSB): code 1011 = 11 V.**
+      11 > 10.6, reset. Final code: **1010** (= 10 V). Four clocks for four bits.
+  more:
+    - |
+      **In simple words:** It is the "guess my number" game. "Is it more than half? Yes. More than three-quarters? No. More than five-eighths? ..." Each question halves the range, so 10 questions pin down one value out of 1024.
+    - |
+      **Memory hook:** "SAR = balance scale with binary weights": put the biggest weight on first, keep it if the pan does not tip, then the next. Speed order of converters: flash > SAR > dual slope; accuracy and noise rejection are best in dual slope.
+
+2026-020-q15:
+  a: |
+    **Given:** half-controlled bridge, resistive load, V = 240 V rms, α = 0°, average load current I_o = 12 A, each switch carries half the load current on average.
+
+    Average current in each controlled switch = 12/2 = **6 A** (each device conducts for half a cycle).
+
+    Average conduction loss in a device with constant on-state drop = V_on × I_avg.
+
+    | Part | Device drop | Loss per device | Total for two devices |
+    |---|---|---|---|
+    | (a) Thyristors | 1.2 V | 1.2 × 6 = 7.2 W | **14.4 W** |
+    | (b) IGBTs | 2.4 V | 2.4 × 6 = 14.4 W | **28.8 W** |
+
+    - Replacing the thyristors with IGBTs **doubles** the conduction loss in the controlled devices, because the saturation voltage is twice the thyristor drop.
+    - (The two diodes also have their own conduction loss, but it is not asked.)
+  steps:
+    - |
+      **Step 1. Find the average current in each controlled switch.**
+      In a bridge, each device conducts in alternate half cycles. I_avg(device) = I_o/2 = 12/2 = 6 A.
+    - |
+      **Step 2. Why average current, not rms?**
+      The on-state drop is given as a constant voltage. Instantaneous loss = V_on × i. Averaging gives P = V_on × I_avg.
+    - |
+      **Step 3. Part (a).**
+      P per thyristor = 1.2 × 6 = 7.2 W. Two thyristors: 2 × 7.2 = 14.4 W.
+    - |
+      **Step 4. Part (b).**
+      P per IGBT = 2.4 × 6 = 14.4 W. Two IGBTs: 2 × 14.4 = 28.8 W.
+    - |
+      **Step 5. Quick check.**
+      Total loss in the pair = V_on × I_o, since one of the two is always carrying the load current: 1.2 × 12 = 14.4 W and 2.4 × 12 = 28.8 W. Same.
+    - |
+      **Step 6. Consistency of the data.**
+      At α = 0, V_o = 2V_m/π = 0.9 × 240 = 216 V, so R = 216/12 = 18 Ω. Losses are small compared with the 2.6 kW load power.
+  more:
+    - |
+      **In simple words:** A conducting switch is like a slightly leaky tap that always wastes a fixed "pressure drop". The waste is that drop times the average flow. Double the drop and you double the waste.
+    - |
+      **Memory hook:** "Constant drop: use average current. Resistive drop (r_on): use rms current squared." Thyristors have low conduction loss and suit line-frequency converters; IGBTs lose more when on but can be turned off at will and switch fast, so they suit PWM converters.
+
+2026-020-q16:
+  a: |
+    **Given:** inverting buck-boost converter, V_in = 24 V, V_o = 48 V (magnitude, polarity reversed), L = 100 μH, f = 100 kHz, R = 10 Ω.
+
+    **(a) Duty cycle in CCM**
+
+    V_o/V_in = D/(1 − D) = 48/24 = 2, so **D = 2/3 ≈ 0.667**
+
+    **(b) CCM or DCM?**
+
+    | Quantity | Formula | Value |
+    |---|---|---|
+    | Output current | I_o = V_o/R | 4.8 A |
+    | Average inductor current | I_L = I_o/(1 − D) | 14.4 A |
+    | Inductor ripple (peak to peak) | Δi_L = V_in·D/(L·f) | 1.6 A |
+    | Minimum inductor current | I_L − Δi_L/2 | 13.6 A (> 0) |
+    | Critical inductance | L_min = (1 − D)²·R/(2f) | 5.56 μH |
+
+    Since **L = 100 μH is much greater than L_min = 5.56 μH** (equivalently, the minimum inductor current 13.6 A is positive), the converter operates in **continuous conduction mode**, and D = 0.667 is valid.
+  steps:
+    - |
+      **Step 1. Volt-second balance on the inductor.**
+      Switch on (time DT): v_L = V_in. Switch off (time (1 − D)T): v_L = −V_o. Average must be zero: V_in·D = V_o·(1 − D).
+    - |
+      **Step 2. Solve for D.**
+      D = V_o/(V_in + V_o) = 48/(24 + 48) = 0.667.
+    - |
+      **Step 3. Average inductor current.**
+      The inductor feeds the output only during the off time, so I_o = I_L·(1 − D). I_L = 4.8/0.333 = 14.4 A.
+    - |
+      **Step 4. Ripple.**
+      Δi_L = V_in·D·T/L = 24 × 0.667 × 10 × 10⁻⁶ / (100 × 10⁻⁶) = 1.6 A.
+    - |
+      **Step 5. Test.**
+      CCM needs I_L > Δi_L/2: 14.4 A > 0.8 A. Yes, by a wide margin.
+    - |
+      **Step 6. Critical inductance form.**
+      Setting I_L = Δi_L/2 gives L_min = (1 − D)²R/(2f) = (0.111 × 10)/(2 × 10⁵) = 5.56 μH. 100 μH > 5.56 μH, so CCM.
+  more:
+    - |
+      **In simple words:** The inductor is a bucket that is filled from the source and then emptied into the load each cycle. Continuous conduction means the bucket never becomes completely empty. Here it only swings between 13.6 A and 15.2 A, far from empty.
+    - |
+      **Memory hook:** Gain formulas: buck D; boost 1/(1 − D); buck-boost D/(1 − D), inverted. D = 0.5 gives unity gain in a buck-boost; above 0.5 it boosts, below it bucks.
+
+2026-020-q17:
+  a: |
+    **Given:** three-phase VSI, star-connected resistive load, R = 10 Ω per phase, V_dc = 600 V.
+
+    **(a) 180° square-wave (six-step) mode**
+
+    | Quantity | Formula | Value |
+    |---|---|---|
+    | RMS phase voltage | V_ph = (√2/3)·V_dc = 0.4714 × 600 | 282.8 V |
+    | RMS line voltage | V_L = √(2/3)·V_dc = 0.8165 × 600 | 489.9 V |
+    | **RMS phase current** | I_ph = V_ph/R | **28.28 A** |
+    | **Total power** | P = 3·I_ph²·R = 3 × 800 × 10 | **24 000 W = 24 kW** |
+
+    **(b) Sinusoidal PWM, m_a = 0.6**
+
+    | Quantity | Formula | Value |
+    |---|---|---|
+    | Peak fundamental phase voltage | m_a·V_dc/2 = 0.6 × 300 | 180 V |
+    | **RMS fundamental phase voltage** | 180/√2 = 180/1.414 | **≈ 127.3 V** |
+    | (RMS fundamental line voltage) | √3 × 127.3 | ≈ 220.5 V |
+  steps:
+    - |
+      **Step 1. Phase voltage waveform in 180° mode.**
+      At any instant three switches are on, so the load is one phase in series with two in parallel. Each phase voltage is a six-step wave with levels ±V_dc/3 (four of the six intervals) and ±2V_dc/3 (two of the six intervals).
+    - |
+      **Step 2. RMS of the six-step wave.**
+      V_ph² = (1/6)[4·(V_dc/3)² + 2·(2V_dc/3)²] = (1/6)(12/9)·V_dc² = (2/9)·V_dc². So V_ph = (√2/3)·V_dc = 282.8 V.
+    - |
+      **Step 3. Phase current.**
+      Resistive load, so the current has the same shape: I_ph = 282.8/10 = 28.28 A.
+    - |
+      **Step 4. Power.**
+      P = 3·V_ph²/R = 3 × 80 000/10 = 24 000 W. Check from the DC side: the load seen by the source is always R + R/2 = 15 Ω, so P = 600²/15 = 24 000 W. Correct.
+    - |
+      **Step 5. SPWM fundamental.**
+      In the linear range (m_a ≤ 1) the peak of the fundamental phase (pole) voltage is m_a·V_dc/2 = 0.6 × 300 = 180 V.
+    - |
+      **Step 6. Convert to rms.**
+      180/1.414 = 127.3 V.
+  more:
+    - |
+      **In simple words:** In square-wave mode the switches are fully used, so the output is as large as it can be but stepped and rich in harmonics. In sinusoidal PWM the switches chop the DC so that its average follows a sine wave, and the modulation index is the "volume knob" on that sine wave.
+    - |
+      **Memory hook:** 180° mode: V_ph = 0.471·V_dc, V_L = 0.816·V_dc. 120° mode: V_ph = 0.408·V_dc, V_L = 0.707·V_dc. SPWM: phase rms = m_a·V_dc/(2√2), line rms = 0.612·m_a·V_dc.
+
+2026-020-q18:
+  a: |
+    **Given:** single-phase full-wave diode bridge, V_s = 230 V rms, 50 Hz, ideal diodes.
+
+    **(a) Resistive load, R = 20 Ω**
+
+    - The bridge simply connects the load to the source in each half cycle, so the **source current is a pure sine wave** in phase with the voltage.
+    - **I_s = V_s/R = 230/20 = 11.5 A**
+    - Because it is purely sinusoidal, the fundamental is the whole current: **I_1 = 11.5 A** (THD = 0, power factor = 1).
+
+    **(b) Highly inductive load, constant output current I_o**
+
+    The source current is a **square wave of amplitude ±I_o**.
+
+    | Quantity | Formula | Result |
+    |---|---|---|
+    | (i) RMS input current | I_s = I_o | **I_o** |
+    | (ii) RMS fundamental | I_1 = (4I_o/π)/√2 = 2√2·I_o/π | **0.9·I_o** |
+    | (iii) THD | √[(I_s/I_1)² − 1] = √(π²/8 − 1) = √(π² − 8)/(2√2) = 1.367/2.828 | **0.4834 = 48.34 %** |
+
+    - Displacement factor = 1 (fundamental in phase with voltage), distortion factor = I_1/I_s = 0.9, so input power factor = 0.9.
+  steps:
+    - |
+      **Step 1. Part (a): shape of the input current.**
+      For a resistive load i_s = v_s/R at every instant (the diodes only steer the direction in the load). So i_s is sinusoidal.
+    - |
+      **Step 2. Part (a): values.**
+      I_s = 230/20 = 11.5 A. A sine wave has no harmonics, so I_1 = I_s = 11.5 A.
+    - |
+      **Step 3. Part (b): shape of the input current.**
+      Load current is constant at I_o. In the positive half cycle i_s = +I_o, in the negative half cycle i_s = −I_o: a square wave.
+    - |
+      **Step 4. RMS of a square wave.**
+      I_s = √(I_o²) = I_o.
+    - |
+      **Step 5. Fundamental by Fourier series.**
+      A square wave of height I_o has harmonics (4I_o/nπ) for odd n. Peak fundamental = 4I_o/π. RMS = 4I_o/(π√2) = 0.9003·I_o.
+    - |
+      **Step 6. THD.**
+      THD = √(I_s² − I_1²)/I_1 = √(1 − 8/π²)/(2√2/π) = √(π² − 8)/(2√2) = 1.367/2.828 = 0.4834, that is 48.34 %.
+  more:
+    - |
+      **In simple words:** With a plain resistor the mains "sees" a resistor and delivers a clean sine wave current. With a big inductor the load insists on a steady current, so the mains current is forced to flip between +I_o and −I_o like a square wave, and a square wave is a sine wave plus a lot of unwanted harmonics (3rd, 5th, 7th, ...).
+    - |
+      **Memory hook:** "Square wave: fundamental 0.9, THD 48 %, power factor 0.9." Each harmonic is 1/n of the fundamental: 3rd is 33 %, 5th is 20 %, 7th is 14 %.
+
+2026-020-q19:
+  a: |
+    **Given:** x(t) = (t − 1)[u(t − 1) − u(t − 3)], y(t) = x(2 − t).
+
+    **Signal x(t)**
+    - The window u(t − 1) − u(t − 3) is 1 for 1 < t < 3 and 0 elsewhere.
+    - So x(t) = t − 1 for 1 < t < 3: a **ramp rising from 0 at t = 1 to 2 at t = 3**, then dropping to zero.
+
+    **Signal y(t) = x(2 − t)**
+    - Replace t by (2 − t): y(t) = (2 − t − 1)[u(2 − t − 1) − u(2 − t − 3)] = (1 − t)[u(1 − t) − u(−1 − t)]
+    - The window is 1 when −1 < t < 1.
+
+    **y(t) = (1 − t)[u(t + 1) − u(t − 1)]**, that is y(t) = 1 − t for −1 < t < 1, and 0 elsewhere.
+
+    | t | −1 | −0.5 | 0 | 0.5 | 1 |
+    |---|---|---|---|---|---|
+    | y(t) | 2 | 1.5 | 1 | 0.5 | 0 |
+
+    **Sketches**
+    - **x(t):** zero up to t = 1; straight line from (1, 0) up to (3, 2); vertical drop to zero at t = 3.
+    - **y(t):** zero up to t = −1; vertical jump to 2 at t = −1; straight line falling from (−1, 2) to (1, 0); zero afterwards.
+    - y(t) is the **mirror image** of x(t) about the line t = 1 (time-reversed and shifted by 2).
+  steps:
+    - |
+      **Step 1. Understand x(t).**
+      Non-zero only for 1 < t < 3, where x = t − 1. Key points: x(1) = 0, x(2) = 1, x(3⁻) = 2.
+    - |
+      **Step 2. Write the operation as shift then reverse.**
+      x(2 − t) = x(−(t − 2)). Method: first form x(t + 2) (shift **left** by 2), then replace t by −t (flip about the vertical axis).
+    - |
+      **Step 3. Shift left by 2.**
+      x(t + 2) is non-zero for −1 < t < 1, a ramp rising from 0 at t = −1 to 2 at t = 1.
+    - |
+      **Step 4. Flip.**
+      x(−t + 2) is non-zero for −1 < t < 1, a ramp **falling** from 2 at t = −1 to 0 at t = 1.
+    - |
+      **Step 5. Check with points.**
+      y(−1) = x(3) = 2. y(0) = x(2) = 1. y(1) = x(1) = 0. All agree with y = 1 − t.
+    - |
+      **Step 6. Final expression.**
+      y(t) = (1 − t)[u(t + 1) − u(t − 1)].
+  more:
+    - |
+      **In simple words:** Flipping a signal in time is like playing a video backwards; shifting is like starting it earlier or later. Here the rising ramp, played backwards, becomes a falling ramp, and it is moved so that it sits between −1 and 1.
+    - |
+      **Safe trick:** Do not trust memory for the order of shift and flip. Just map the end points: solve 2 − t = 1 (gives t = 1) and 2 − t = 3 (gives t = −1). The old end points 1 and 3 land at 1 and −1, carrying their values 0 and 2 with them.
+
+2026-020-q20:
+  a: |
+    **Given:** y[n] − 0.4·y[n − 1] = x[n] (causal system).
+
+    | Part | Result |
+    |---|---|
+    | (a) Transfer function | **H(z) = Y(z)/X(z) = 1/(1 − 0.4z⁻¹) = z/(z − 0.4)**, ROC |z| > 0.4 |
+    | (b) Impulse response | **h[n] = (0.4)ⁿ·u[n]** = 1, 0.4, 0.16, 0.064, ... |
+    | (c) Stability | **Stable (BIBO)**: the pole z = 0.4 lies **inside the unit circle**; also Σ|h[n]| = 1/(1 − 0.4) = 1.667, which is finite |
+
+    - Frequency response: H(e^jω) = 1/(1 − 0.4e^(−jω)); gain 1.667 at ω = 0 and 0.714 at ω = π, so it is a first-order **low-pass** IIR filter.
+  steps:
+    - |
+      **Step 1. Take the z-transform.**
+      Using y[n − 1] ↔ z⁻¹Y(z) with zero initial conditions: Y(z) − 0.4z⁻¹Y(z) = X(z).
+    - |
+      **Step 2. Transfer function.**
+      H(z) = 1/(1 − 0.4z⁻¹) = z/(z − 0.4). Zero at z = 0, pole at z = 0.4.
+    - |
+      **Step 3. Impulse response by inverse transform.**
+      Standard pair: aⁿu[n] ↔ 1/(1 − az⁻¹), |z| > |a|. With a = 0.4: h[n] = (0.4)ⁿu[n].
+    - |
+      **Step 4. Check by direct recursion.**
+      Put x[n] = δ[n]: h[0] = 1; h[1] = 0.4 × 1 = 0.4; h[2] = 0.4 × 0.4 = 0.16. Matches.
+    - |
+      **Step 5. Stability.**
+      Causal system: stable if all poles are inside |z| = 1. Pole 0.4 < 1, so stable. Sum of |h[n]| = 1 + 0.4 + 0.16 + ... = 1/0.6 = 1.667 < ∞.
+  more:
+    - |
+      **In simple words:** Each output is the new input plus 40 % of the previous output. A single kick dies away as 1, 0.4, 0.16, ... because only 40 % is carried forward each time. If the carry-forward were more than 100 %, the output would grow forever (unstable).
+    - |
+      **Memory hook:** "Discrete: poles inside the unit circle. Continuous: poles in the left half plane." A geometric impulse response aⁿ is stable only when |a| < 1.
+
+2026-020-q21:
+  a: |
+    **Given:** x(t) = 2 + t for −2 < t < 2, periodic with T = 4 (a sawtooth riding on a DC level of 2).
+
+    **(a) Fundamental frequency**
+    - f0 = 1/T = **0.25 Hz**, ω0 = 2π/T = **π/2 rad/s**
+
+    **(b) Complex Fourier coefficients** c_k = (1/T)∫x(t)e^(−jkω0t)dt over one period
+
+    - **c_0 = 2** (the average value; the ramp t averages to zero)
+    - **c_k = j·2(−1)^k/(kπ)** for k ≠ 0
+
+    | k | ±1 | ±2 | ±3 |
+    |---|---|---|---|
+    | c_k | ∓j(2/π) | ±j(1/π) | ∓j(2/3π) |
+    | |c_k| | 0.637 | 0.318 | 0.212 |
+
+    - The coefficients are purely imaginary and odd in k (c_−k = c_k*), because the AC part t is real and odd.
+    - Trigonometric form: x(t) = 2 + Σ (4/kπ)(−1)^(k+1)·sin(kπt/2).
+
+    **(c) Average power**
+    - P = (1/T)∫|x(t)|²dt = (1/4)∫ from −2 to 2 of (2 + t)²dt = (1/4)(64/3) = **16/3 ≈ 5.33 W** (into 1 Ω)
+    - Split: DC power 4 W + AC power 4/3 W.
+  steps:
+    - |
+      **Step 1. Fundamental frequency.**
+      T = 4 s, so f0 = 0.25 Hz and ω0 = 2π/4 = π/2 rad/s.
+    - |
+      **Step 2. DC coefficient.**
+      c_0 = (1/4)∫(2 + t)dt from −2 to 2 = (1/4)(8 + 0) = 2.
+    - |
+      **Step 3. Set up c_k for k ≠ 0.**
+      The constant 2 gives zero over a full period. So c_k = (1/4)∫ t·e^(−jat)dt from −2 to 2, with a = kπ/2.
+    - |
+      **Step 4. Integrate by parts.**
+      ∫t·e^(−jat)dt = [t·e^(−jat)/(−ja)] + [e^(−jat)/a²], evaluated from −2 to 2. With 2a = kπ: first bracket = 4cos(kπ)/(−ja) = j4(−1)^k/a; second bracket = −2j·sin(kπ)/a² = 0.
+    - |
+      **Step 5. Simplify.**
+      c_k = (1/4)·j4(−1)^k/(kπ/2) = j·2(−1)^k/(kπ).
+    - |
+      **Step 6. Power and Parseval check.**
+      (1/4)[(2 + t)³/3] from −2 to 2 = (1/4)(64/3) = 16/3. Parseval: |c_0|² + 2Σ4/(k²π²) = 4 + (8/π²)(π²/6) = 4 + 4/3 = 16/3. Agrees.
+  more:
+    - |
+      **In simple words:** Any repeating wave can be built from a steady level plus sine waves at the base frequency and its multiples. Here the steady level is 2, and the sawtooth part needs sine waves whose strengths fall off slowly as 1/k, because the wave has a sudden jump every period.
+    - |
+      **Memory hook:** "Jump in the signal: coefficients fall as 1/k. Corner only (triangle wave): 1/k²." Odd real signal gives purely imaginary c_k; even real signal gives purely real c_k.
+
+2026-020-q22:
+  a: |
+    **Given:** x(t) = 4cos(40πt) + 3sin(80πt)
+
+    Frequencies present: 40π rad/s = **20 Hz** and 80π rad/s = **40 Hz**.
+
+    | Part | Working | Answer |
+    |---|---|---|
+    | (a) Nyquist rate | 2 × highest frequency = 2 × 40 Hz | **80 Hz** (160π rad/s); sample faster than this |
+    | (b) RMS value | √(4²/2 + 3²/2) = √12.5 | **3.54** |
+    | (c) Laplace transform | 4·s/(s² + (40π)²) + 3·80π/(s² + (80π)²) | **X(s) = 4s/(s² + 1600π²) + 240π/(s² + 6400π²)**, Re(s) > 0 |
+
+    - Nyquist interval = 1/80 s = 12.5 ms.
+    - Average power = 12.5 W into 1 Ω.
+    - The Laplace transform is taken for t ≥ 0 (signal multiplied by u(t)).
+  steps:
+    - |
+      **Step 1. Find the frequencies.**
+      ω1 = 40π, so f1 = 40π/2π = 20 Hz. ω2 = 80π, so f2 = 40 Hz. Highest frequency f_max = 40 Hz.
+    - |
+      **Step 2. Nyquist rate.**
+      f_N = 2·f_max = 80 Hz. (Sampling at exactly 80 Hz can miss the 40 Hz sine, so in practice f_s > 80 Hz.)
+    - |
+      **Step 3. RMS of a sum of sinusoids of different frequencies.**
+      They are orthogonal, so the mean squares add: X_rms² = (4/√2)² + (3/√2)² = 8 + 4.5 = 12.5.
+    - |
+      **Step 4. Take the root.**
+      X_rms = √12.5 = 3.536.
+    - |
+      **Step 5. Laplace transform, term by term.**
+      cos(ωt)u(t) ↔ s/(s² + ω²); sin(ωt)u(t) ↔ ω/(s² + ω²).
+    - |
+      **Step 6. Substitute.**
+      X(s) = 4s/(s² + 1600π²) + 240π/(s² + 6400π²). Poles at s = ±j40π and ±j80π, on the imaginary axis as expected for sinusoids that never decay.
+  more:
+    - |
+      **In simple words:** To capture a wave, you must take at least two snapshots per cycle of its fastest wiggle, otherwise the fast wiggle disguises itself as a slower one (aliasing). The fastest part here wiggles 40 times a second, so more than 80 snapshots a second are needed.
+    - |
+      **Memory hook:** "RMS of mixed sinusoids: square, halve, add, root." Do not add the amplitudes (4 + 3 = 7) and divide by √2; that would only be right if both had the same frequency and phase.
+
+2026-020-q23:
+  a: |
+    **Reading of the garbled question:** forward path **G(s) = 10(s + 2)/[s(s + 1)(s + 4)]**, feedback path **H(s) = 1 + 2/s = (s + 2)/s**, negative feedback.
+
+    **Closed-loop transfer function by block diagram reduction**
+
+    Rule for a single negative-feedback loop: **T(s) = G/(1 + GH)**
+
+    - GH = 10(s + 2)² / [s²(s + 1)(s + 4)]
+
+    **T(s) = C(s)/R(s) = 10s(s + 2) / [s⁴ + 5s³ + 14s² + 40s + 40]**
+
+    **Stability check (Routh):** first column 1, 5, 6, 6.67, 40, all positive, so the closed loop is stable and the final value theorem can be used.
+
+    **Steady-state error for a unit step**
+
+    - Final value of output: c(∞) = lim s·T(s)·(1/s) = T(0) = **0**. The integrator in the feedback path forces the feedback signal, not the output, to match the input; the numerator factor s drives the DC output to zero.
+    - Error defined as **e = r − c**: **e_ss = 1 − 0 = 1**.
+    - Error defined as the **actuating signal** (r − feedback signal): E_a = R/(1 + GH); GH has two poles at the origin (type 2), so K_p = ∞ and **actuating error = 0**.
+
+    State the definition you use. With the usual textbook definition for non-unity feedback, e = r − c, the answer is **e_ss = 1**.
+  steps:
+    - |
+      **Step 1. Combine the feedback path.**
+      H(s) = 1 + 2/s is two parallel blocks (1 and 2/s) added: H = (s + 2)/s.
+    - |
+      **Step 2. Loop gain.**
+      GH = [10(s + 2)/(s(s + 1)(s + 4))]·[(s + 2)/s] = 10(s + 2)²/[s²(s + 1)(s + 4)].
+    - |
+      **Step 3. Apply the feedback formula.**
+      T = G/(1 + GH). Multiply numerator and denominator by s²(s + 1)(s + 4): T = 10s(s + 2)/[s²(s + 1)(s + 4) + 10(s + 2)²].
+    - |
+      **Step 4. Expand the denominator.**
+      s²(s² + 5s + 4) = s⁴ + 5s³ + 4s². 10(s² + 4s + 4) = 10s² + 40s + 40. Sum: s⁴ + 5s³ + 14s² + 40s + 40.
+    - |
+      **Step 5. Routh check.**
+      Rows: s⁴: 1, 14, 40. s³: 5, 40. s²: (5×14 − 40)/5 = 6, 40. s¹: (6×40 − 5×40)/6 = 6.67. s⁰: 40. No sign change: stable.
+    - |
+      **Step 6. Steady-state error.**
+      c(∞) = T(0) = 0/40 = 0. e_ss = r − c = 1. (Actuating signal: lim s·(1/s)/(1 + GH) = 1/(1 + ∞) = 0.)
+  more:
+    - |
+      **In simple words:** The feedback path contains an integrator, which keeps accumulating whatever the output is. The loop can only settle when the thing being integrated, the output itself, becomes zero. So for a step command the output finally returns to zero, and the difference between command and output is the full 1.
+    - |
+      **Exam tip:** If your paper's printed G(s) or H(s) differs from this reading, the method is the same: T = G/(1 + GH), then e_ss = 1 − T(0) for a unit step. Always confirm stability first; the final value theorem is meaningless for an unstable system.
+
+2026-020-q24:
+  a: |
+    **Given:** unity feedback, G(s) = K/[s(s + 3)(s² + 4s + 5)].
+
+    **Characteristic equation:** 1 + G(s) = 0
+
+    **s⁴ + 7s³ + 17s² + 15s + K = 0**
+
+    **Routh array**
+
+    | Row | Column 1 | Column 2 | Column 3 |
+    |---|---|---|---|
+    | s⁴ | 1 | 17 | K |
+    | s³ | 7 | 15 | |
+    | s² | 104/7 = 14.86 | K | |
+    | s¹ | (1560 − 49K)/104 | | |
+    | s⁰ | K | | |
+
+    **(a) Range of K for stability**
+    - s¹ row positive: 1560 − 49K > 0, so K < 1560/49 = 31.84
+    - s⁰ row positive: K > 0
+
+    **0 < K < 31.84**
+
+    At K = 31.84 the system is marginally stable; auxiliary equation 14.86s² + 31.84 = 0 gives oscillation at ω = √(15/7) = **1.46 rad/s**.
+
+    **(b) K = 12**
+    - 12 lies inside the stable range. First column: 1, 7, 14.86, 9.35, 12, all positive, **no sign change**.
+    - **Number of roots in the right half of the s-plane = 0.** The closed-loop system is stable.
+  steps:
+    - |
+      **Step 1. Form the characteristic polynomial.**
+      s(s + 3) = s² + 3s. Multiply by (s² + 4s + 5): s⁴ + 4s³ + 5s² + 3s³ + 12s² + 15s = s⁴ + 7s³ + 17s² + 15s. Add K.
+    - |
+      **Step 2. First two rows.**
+      s⁴: 1, 17, K. s³: 7, 15, 0.
+    - |
+      **Step 3. s² row.**
+      First element = (7×17 − 1×15)/7 = 104/7 = 14.857. Second element = (7×K − 0)/7 = K.
+    - |
+      **Step 4. s¹ row.**
+      (14.857×15 − 7K)/14.857 = 15 − 0.471K. Positive when K < 31.84.
+    - |
+      **Step 5. s⁰ row.**
+      K. Positive when K > 0. So 0 < K < 31.84.
+    - |
+      **Step 6. Part (b).**
+      K = 12: s¹ element = 15 − 0.471×12 = 9.35 > 0. First column all positive, so zero sign changes and zero right-half-plane roots.
+  more:
+    - |
+      **In simple words:** The gain K is like the volume in a public-address system. Up to a limit the system behaves; beyond it, it howls. Routh's table finds that limit (here about 31.8) without solving the fourth-degree equation.
+    - |
+      **Memory hook:** "Number of sign changes in the first column = number of right-half-plane roots." A whole row of zeros means roots symmetric about the origin (often a pair on the jω axis); use the auxiliary equation from the row above.
+
+2026-020-q25:
+  a: |
+    **Reading of the garbled question:** G(s)H(s) = **K/[s(s + 2)]** (the stray "K" printed at the end belongs in the numerator).
+
+    Bode form: G(s)H(s) = (K/2) / [s(1 + s/2)]
+
+    | Part | Answer | Reason |
+    |---|---|---|
+    | (a) System type | **Type 1** | one pole at the origin (one integrator) |
+    | (b) Low-frequency slope | **−20 dB/decade** | each pole at the origin gives −20 dB/decade |
+    | (c) Corner frequency | **ω_c = 2 rad/s** | from the factor (s + 2), time constant 0.5 s |
+    | (d) High-frequency slope | **−40 dB/decade** | the simple pole adds another −20 dB/decade above the corner |
+    | (e) Phase | **−90° at very low frequency, −180° at very high frequency** | integrator gives −90°; the pole adds 0° to −90° |
+
+    - Phase at the corner frequency (ω = 2): −90° − 45° = −135°.
+    - Low-frequency asymptote crosses 0 dB at ω = K/2 (velocity error constant K_v = K/2).
+    - Phase never crosses −180° at a finite frequency, so the gain margin is infinite and the closed loop is stable for all K > 0.
+  steps:
+    - |
+      **Step 1. Put in time-constant form.**
+      s + 2 = 2(1 + s/2). So GH = (K/2)/[s(1 + s/2)].
+    - |
+      **Step 2. Count poles at the origin.**
+      One factor of s in the denominator: type 1.
+    - |
+      **Step 3. Low-frequency behaviour.**
+      For ω ≪ 2, GH ≈ (K/2)/(jω): magnitude falls at −20 dB/decade, phase −90°.
+    - |
+      **Step 4. Corner frequency.**
+      1 + jω/2 has its break where ω/2 = 1, so ω = 2 rad/s.
+    - |
+      **Step 5. High-frequency behaviour.**
+      For ω ≫ 2, GH ≈ K/(jω)²: slope −40 dB/decade, phase −180°.
+    - |
+      **Step 6. Phase formula for checking.**
+      φ(ω) = −90° − tan⁻¹(ω/2). At ω = 0.02: −90.6°. At ω = 200: −179.4°.
+  more:
+    - |
+      **In simple words:** A Bode plot is drawn with straight-line pieces. Start with the slope set by the integrators, then at every "corner" bend the line: down by 20 dB/decade for a pole, up by 20 dB/decade for a zero. Phase moves by 90° for each such bend.
+    - |
+      **Memory hook:** "Each pole: −20 dB/decade and −90°. Each zero: +20 dB/decade and +90°." Type number = number of poles at the origin = starting slope divided by −20.
+
+2026-020-q26:
+  a: |
+    **Given:** unity feedback, G(s) = K/[s(s + 2)]; lead compensator G_c(s) = K_c(s + z)/(s + p), p > z; desired dominant poles s_d = −1 ± j1 (ζ = 0.707, ω_n = 1.414 rad/s).
+
+    **Key observation: angle deficiency is zero**
+
+    - Angle of G at s_d = −1 + j: −∠(s_d) − ∠(s_d + 2) = −135° − 45° = **−180°**.
+    - So the point −1 ± j **already lies on the uncompensated root locus**. With plain gain K = |s_d|·|s_d + 2| = √2 × √2 = **2**, the characteristic equation s² + 2s + 2 = 0 has roots exactly −1 ± j.
+    - That is why the question says only a **small practical lead** is needed: the compensator should add only a few degrees, so its zero and pole must be **close together and well to the left** of the desired poles.
+
+    **A suitable small-lead design**
+
+    | Item | Value |
+    |---|---|
+    | Compensator zero | **z ≈ 4** |
+    | Compensator pole | **p ≈ 5** |
+    | Phase lead added at s_d | tan⁻¹(1/3) − tan⁻¹(1/4) = 18.4° − 14.0° ≈ **4.4°** |
+    | Loop gain K·K_c (magnitude condition) | ≈ **2.6** |
+    | Resulting dominant poles | approximately −1.06 ± j1.02, close to −1 ± j (the third pole is near s = −4.9, almost cancelled by the zero at −4) |
+
+    G_c(s) ≈ K_c(s + 4)/(s + 5), with K·K_c ≈ 2.6.
+
+    **Note:** this is a design question, so other close pairs are acceptable (for example z = 3, p = 4 gives about 8° lead). The exact-cancellation choice z = 2 would need p = 2 to keep the poles at −1 ± j, which is no compensation at all; this confirms that only a token lead is required. The small lead slightly raises the damping margin and bandwidth.
+  steps:
+    - |
+      **Step 1. Translate the pole location into specifications.**
+      s_d = −1 ± j: ω_n = √2 = 1.414 rad/s, ζ = cos45° = 0.707, settling time ≈ 4/1 = 4 s.
+    - |
+      **Step 2. Angle of the plant at s_d.**
+      Vector from pole 0 to s_d: angle 135°. Vector from pole −2 to s_d: (1 + j), angle 45°. ∠G = −180°.
+    - |
+      **Step 3. Angle deficiency.**
+      φ = −180° − (−180°) = 0°. No lead is strictly required; the gain alone (K = 2) places the poles.
+    - |
+      **Step 4. Choose a small lead.**
+      Put the zero and pole close together on the far left: z = 4, p = 5. Lead at s_d = ∠(3 + j) − ∠(4 + j) = 18.43° − 14.04° = 4.4°.
+    - |
+      **Step 5. Gain from the magnitude condition at s_d.**
+      K·K_c = |s|·|s + 2|·|s + 5|/|s + 4| = √2·√2·√17/√10 = 2 × 1.304 ≈ 2.6.
+    - |
+      **Step 6. Verify.**
+      Characteristic equation: s(s + 2)(s + 5) + 2.6(s + 4) = s³ + 7s² + 12.6s + 10.4 = 0. One root near s = −4.9; dividing it out leaves about s² + 2.1s + 2.1, with roots ≈ −1.06 ± j1.0. Close to the target, as required.
+  more:
+    - |
+      **In simple words:** A lead compensator "pulls" the root locus to the left, towards faster, better-damped behaviour. Here the system's path already passes through the wanted point, so only a gentle nudge is needed: a zero and a pole placed near each other nearly cancel and change very little.
+    - |
+      **General recipe (when deficiency is not zero):** compute φ = −180° − ∠G(s_d); place the zero under or just left of the desired pole; find the pole position so that ∠(s_d + z) − ∠(s_d + p) = φ; then set the gain from |G_c·G| = 1 at s_d.
+
+2026-020-q27:
+  a: |
+    **Given:** R1 = 5 Ω ± 5 %, R2 = 10 Ω ± 5 %, R3 = 50 Ω ± 5 %, connected in series.
+
+    | Resistor | Nominal | Limiting error (Ω) |
+    |---|---|---|
+    | R1 | 5 Ω | ±0.25 Ω |
+    | R2 | 10 Ω | ±0.50 Ω |
+    | R3 | 50 Ω | ±2.50 Ω |
+    | **Series total** | **65 Ω** | **±3.25 Ω** |
+
+    - **Magnitude of resistance = 65 Ω**
+    - **Limiting error = ±3.25 Ω**
+    - **Percentage limiting error = 3.25/65 × 100 = ±5 %**
+    - Result: **R = 65 ± 3.25 Ω (65 Ω ± 5 %)**; the true value lies between 61.75 Ω and 68.25 Ω.
+
+    When quantities are **added**, their **absolute** limiting errors add. Since every resistor has the same percentage error, the sum also has that percentage error.
+  steps:
+    - |
+      **Step 1. Nominal value.**
+      R = 5 + 10 + 50 = 65 Ω.
+    - |
+      **Step 2. Absolute error of each.**
+      δR1 = 5 % of 5 = 0.25 Ω. δR2 = 5 % of 10 = 0.5 Ω. δR3 = 5 % of 50 = 2.5 Ω.
+    - |
+      **Step 3. Worst case for a sum.**
+      All errors in the same direction: δR = 0.25 + 0.5 + 2.5 = 3.25 Ω.
+    - |
+      **Step 4. Percentage.**
+      3.25/65 × 100 = 5 %.
+    - |
+      **Step 5. Check with the weighted formula.**
+      δR/R = (R1/R)(δR1/R1) + (R2/R)(δR2/R2) + (R3/R)(δR3/R3) = (5 + 10 + 50)/65 × 5 % = 5 %.
+  more:
+    - |
+      **In simple words:** Limiting error is the guarantee on the label: "at worst this far off". If three parts are each at worst 5 % off and you join them end to end, the worst that can happen is that all three are off the same way, which is still 5 % of the total.
+    - |
+      **Memory hook:** "Add or subtract: add absolute errors. Multiply or divide: add percentage errors. Power n: multiply the percentage error by n." Beware of differences: (100 ± 2) − (90 ± 2) = 10 ± 4, which is a 40 % error.
+
+2026-020-q28:
+  a: |
+    **Potential transformer (PT)**
+
+    An instrument transformer that steps a high voltage down to a standard low voltage (usually 110 V) for voltmeters, wattmeter pressure coils and relays. The primary is across the line; the secondary works practically on open circuit because the burden has high impedance.
+
+    **Equivalent circuit (referred to the primary)**
+
+    Draw from left to right:
+    1. Primary terminal voltage **V_p**.
+    2. Series branch: primary winding resistance **r_p** and leakage reactance **x_p**.
+    3. Shunt (exciting) branch across the induced voltage E_p: **R_0** (core loss, carries I_e) in parallel with **X_m** (magnetising, carries I_m). Their sum is the no-load current **I_0**.
+    4. Series branch: secondary resistance and reactance referred to primary, **n²r_s** and **n²x_s**.
+    5. Burden impedance referred to primary, **n²Z_b**, with voltage **nV_s** across it and current **I_s/n** through it.
+
+    (n = turns ratio N_p/N_s.)
+
+    **Phasor diagram (how to draw it)**
+
+    1. Draw flux **Φ** horizontally as reference.
+    2. Induced voltages **E_p and E_s** lag Φ by 90°; draw **−E_p** (the component of applied voltage balancing E_p) leading Φ by 90°.
+    3. **I_0** leads Φ by a small angle; its components are **I_m** along Φ and **I_e** along −E_p.
+    4. Secondary current **I_s** lags E_s by an angle set by the burden. **V_s = E_s − I_s(r_s + jx_s)**: subtract I_s·r_s (parallel to I_s) and I_s·x_s (perpendicular to I_s) from E_s. The angle between V_s and I_s is the burden power-factor angle Δ.
+    5. Reverse I_s and divide by n to get **I_s/n**; add I_0 to it to get the primary current **I_p**.
+    6. **V_p = −E_p + I_p(r_p + jx_p)**: add I_p·r_p (parallel to I_p) and I_p·x_p (perpendicular to I_p).
+    7. The small angle **θ** between **V_p and V_s reversed** is the **phase angle error**.
+
+    **Results from the diagram**
+    - Actual ratio: **R = V_p/V_s ≈ n + [I_s(R_s cosΔ + X_s sinΔ) + I_e·r_p + I_m·x_p]/V_s**, where R_s and X_s are the total equivalent resistance and reactance referred to the secondary.
+    - Phase angle: **θ ≈ [I_s(X_s cosΔ − R_s sinΔ) + I_e·x_p − I_m·r_p]/(n·V_s)** radians.
+    - Ratio error = (nominal ratio − actual ratio)/actual ratio × 100 %.
+
+    **Points to note:** the secondary of a PT may be left open but must **never be short-circuited**; errors are reduced by low winding resistance and leakage reactance, a good core, and turns compensation.
+  more:
+    - |
+      **In simple words:** A PT is an ordinary small power transformer built very carefully, so that the low-voltage side is an accurate miniature copy of the high voltage. The small voltage drops in its windings make the copy slightly too small (ratio error) and slightly shifted in time (phase angle error).
+    - |
+      **Memory hook:** "PT: parallel connection, open secondary is fine, short is fatal. CT: series connection, short is fine, open is fatal." The phasor diagram is the ordinary transformer-on-load diagram, drawn with the drops exaggerated so the errors can be seen.
+
+2026-020-q29:
+  a: |
+    **(a) Basic slide-wire potentiometer circuit**
+
+    Draw two loops sharing the slide wire:
+    - **Working circuit:** a battery B, a rheostat R_h and the uniform slide wire AC (usually 100 cm or more, with a scale) all in series. This sets up a steady working current and so a **uniform voltage drop per centimetre** along the wire.
+    - **Measuring circuit:** the unknown emf (or the standard cell) has its positive terminal joined to end A (the end connected to battery positive); its other terminal goes through a **galvanometer G** and a key to the **sliding contact** on the wire. A changeover switch selects the standard cell or the unknown.
+    - At balance (null deflection) no current is drawn from the unknown, so its true emf equals the drop across the balanced length: **E = k × l**.
+
+    **(b) Numerical**
+
+    | Step | Calculation | Result |
+    |---|---|---|
+    | Standardisation | 1.5 V balances at 10 cm | k = 1.5/10 = **0.15 V/cm** |
+    | Drop across standard resistor | V = k × 20 cm = 0.15 × 20 | **3.0 V** |
+    | Current | I = V/R = 3.0/0.1 | **I = 30 A** |
+  steps:
+    - |
+      **Step 1. Calibrate the wire.**
+      The standard cell (1.5 V) balances at 10 cm. Voltage per cm: k = 1.5/10 = 0.15 V/cm.
+    - |
+      **Step 2. Read the unknown voltage.**
+      The drop across the 0.1 Ω resistor balances at 20 cm: V = 0.15 × 20 = 3 V.
+    - |
+      **Step 3. Shortcut by ratio.**
+      V/E = l/l_s, so V = 1.5 × 20/10 = 3 V. Same.
+    - |
+      **Step 4. Find the current.**
+      I = V/R_std = 3/0.1 = 30 A.
+    - |
+      **Step 5. Sanity check.**
+      Twice the length means twice the voltage of the cell: 3 V. A 0.1 Ω shunt dropping 3 V must carry 30 A. Consistent.
+  more:
+    - |
+      **In simple words:** The slide wire is a ruler for voltage: every centimetre is worth the same number of volts. First find how many volts one centimetre is worth using a cell you trust, then measure the unknown in centimetres. Current is found by passing it through a known small resistor and measuring the voltage it produces.
+    - |
+      **Why a potentiometer is so accurate:** at balance it takes **no current** from the source, so there is no drop in the source's internal resistance, and it behaves like a voltmeter of infinite resistance. That is why it is used to calibrate voltmeters and ammeters.
+
+2026-020-q30:
+  a: |
+    **Wien bridge for measuring frequency**
+
+    **Circuit**
+    - Arm AB: **R1 in series with C1**
+    - Arm AD: **R2 in parallel with C2**
+    - Arm BC: pure resistance **R3**
+    - Arm DC: pure resistance **R4**
+    - The AC source of unknown frequency f is connected across A and C; the detector (headphones or tuned detector) across B and D.
+
+    **Balance equations**
+    - Magnitude condition: **R3/R4 = R1/R2 + C2/C1**
+    - Frequency condition: **ω² = 1/(R1R2C1C2)**
+
+    **f = 1 / [2π√(R1R2C1C2)]**
+
+    **Practical arrangement**
+    - Make **R1 = R2 = R** and **C1 = C2 = C**. Then **f = 1/(2πRC)** and R3/R4 = 2 (so R3 = 2R4, fixed once).
+    - R1 and R2 are **ganged** (on one shaft) so that they stay equal. The dial is turned until the detector shows null, and the dial is calibrated **directly in hertz**. Capacitors are switched in decades to change range.
+
+    **Because balance depends on frequency:**
+    - the bridge measures frequency in the audio range (about 100 Hz to 100 kHz) with 0.1 to 0.5 % accuracy;
+    - the supply must be a pure sine wave, since harmonics are not balanced and blur the null (a filter or tuned detector is used);
+    - the same network serves as a notch filter in harmonic distortion analysers and as the frequency-setting element of the Wien bridge oscillator.
+  steps:
+    - |
+      **Step 1. Arm impedances.**
+      Z1 = R1 − j/(ωC1). Admittance of arm 2: Y2 = 1/R2 + jωC2. Z3 = R3, Z4 = R4.
+    - |
+      **Step 2. Balance condition.**
+      Z1·Z4 = Z2·Z3, that is Z1·Y2 = R3/R4.
+    - |
+      **Step 3. Multiply out.**
+      (R1 − j/ωC1)(1/R2 + jωC2) = R1/R2 + C2/C1 + j(ωC2R1 − 1/(ωC1R2)).
+    - |
+      **Step 4. Equate real parts.**
+      R3/R4 = R1/R2 + C2/C1.
+    - |
+      **Step 5. Equate imaginary parts to zero.**
+      ωC2R1 = 1/(ωC1R2), so ω² = 1/(R1R2C1C2) and f = 1/[2π√(R1R2C1C2)].
+    - |
+      **Step 6. Example.**
+      Null found with R = 1.59 kΩ and C = 0.1 μF: f = 1/(2π × 1590 × 10⁻⁷) ≈ 1000 Hz.
+  more:
+    - |
+      **In simple words:** Most bridges balance at any frequency. This one balances at only **one** frequency, decided by its R and C. So you turn the resistance knob until the hum in the headphones disappears, and read the frequency off the knob, like tuning a radio to a station.
+    - |
+      **Memory hook:** "Wien: series RC against parallel RC, ratio arms 2 : 1, f = 1/2πRC." The same formula as the Wien bridge oscillator, because the oscillator is this bridge with an amplifier in place of the detector.
+
+2026-020-q31:
+  a: |
+    **Nominal T model of a medium transmission line**
+
+    - Total series impedance **Z = R + jX** is split into two halves, **Z/2** at each end.
+    - Total shunt admittance **Y = jωC** is lumped at the **middle**.
+    - Sending end: V_S, I_S. Receiving end: V_R, I_R. Voltage at the middle node (across Y): V_C.
+
+    **Result**
+
+    - **V_S = (1 + YZ/2)·V_R + Z(1 + YZ/4)·I_R**
+    - **I_S = Y·V_R + (1 + YZ/2)·I_R**
+
+    | Constant | Value | Unit |
+    |---|---|---|
+    | **A** | 1 + YZ/2 | none |
+    | **B** | Z(1 + YZ/4) | ohm |
+    | **C** | Y | siemens |
+    | **D** | 1 + YZ/2 | none |
+
+    - **A = D** (symmetrical network) and **AD − BC = 1** (reciprocal network).
+    - Compare nominal π: A = D = 1 + YZ/2, B = Z, C = Y(1 + YZ/4).
+  steps:
+    - |
+      **Step 1. Voltage at the middle node.**
+      V_C = V_R + I_R·(Z/2).
+    - |
+      **Step 2. Current in the shunt branch.**
+      I_C = Y·V_C = Y·V_R + (YZ/2)·I_R.
+    - |
+      **Step 3. Sending-end current (KCL).**
+      I_S = I_R + I_C = Y·V_R + (1 + YZ/2)·I_R. So C = Y and D = 1 + YZ/2.
+    - |
+      **Step 4. Sending-end voltage (KVL).**
+      V_S = V_C + I_S·(Z/2) = V_R + I_R·Z/2 + (Z/2)[Y·V_R + (1 + YZ/2)·I_R].
+    - |
+      **Step 5. Collect terms.**
+      V_S = (1 + YZ/2)·V_R + [Z/2 + Z/2 + YZ²/4]·I_R = (1 + YZ/2)·V_R + Z(1 + YZ/4)·I_R. So A = 1 + YZ/2 and B = Z(1 + YZ/4).
+    - |
+      **Step 6. Verify AD − BC = 1.**
+      (1 + YZ/2)² − YZ(1 + YZ/4) = 1 + YZ + Y²Z²/4 − YZ − Y²Z²/4 = 1. Correct.
+  more:
+    - |
+      **In simple words:** A real line has its capacitance spread all along its length. For lines of medium length (about 80 to 250 km) it is accurate enough to pretend all of it is one capacitor in the middle, with half the wire's impedance on either side. The picture looks like the letter T.
+    - |
+      **Memory hook:** "T: capacitor in the middle, so C = Y is simple and B is complicated. π: impedance in the middle, so B = Z is simple and C is complicated. A = D = 1 + YZ/2 in both." Short line: A = D = 1, B = Z, C = 0.
+
+2026-020-q32:
+  a: |
+    **To show:** the per-unit equivalent impedance of a two-winding transformer is the same on the HV side and on the LV side.
+
+    **Set-up**
+    - Rated voltages V_H (HV) and V_L (LV); turns ratio a = V_H/V_L. Rated power S is the same on both sides.
+    - Choose base values equal to the ratings: S_base = S on both sides; V_base = V_H on the HV side and V_L on the LV side.
+    - Base impedances: **Z_base,H = V_H²/S**, **Z_base,L = V_L²/S**.
+
+    **Proof**
+    - Let the equivalent impedance referred to the LV side be Z_L (ohms). Referred to the HV side it is **Z_H = a²·Z_L = (V_H/V_L)²·Z_L**.
+    - Per unit on the LV side: Z_pu,L = Z_L/Z_base,L = Z_L·S/V_L².
+    - Per unit on the HV side: Z_pu,H = Z_H/Z_base,H = (V_H/V_L)²·Z_L·S/V_H² = Z_L·S/V_L².
+
+    **Therefore Z_pu,H = Z_pu,L.**
+
+    Both the ohmic impedance and the base impedance scale as (voltage)², so the ratio is unchanged. In a per-unit diagram the ideal transformer disappears, which is the chief advantage of the per-unit system.
+
+    **Numerical illustration:** 100 kVA, 2000/200 V, Z referred to HV = 2 Ω.
+    - HV: Z_base = 2000²/100 000 = 40 Ω, Z_pu = 2/40 = **0.05**.
+    - LV: Z = 2/10² = 0.02 Ω, Z_base = 200²/100 000 = 0.4 Ω, Z_pu = 0.02/0.4 = **0.05**.
+  steps:
+    - |
+      **Step 1. Write the base impedance for each side.**
+      Z_base = V_base²/S_base. HV: V_H²/S. LV: V_L²/S.
+    - |
+      **Step 2. Relate ohmic values on the two sides.**
+      Z_H = a²·Z_L with a = V_H/V_L.
+    - |
+      **Step 3. Per unit on the LV side.**
+      Z_pu,L = Z_L·S/V_L².
+    - |
+      **Step 4. Per unit on the HV side.**
+      Z_pu,H = a²·Z_L·S/V_H² = (V_H²/V_L²)·Z_L·S/V_H² = Z_L·S/V_L².
+    - |
+      **Step 5. Compare.**
+      The two expressions are identical, so the per-unit impedance does not depend on the side.
+    - |
+      **Step 6. Another view.**
+      Z_pu = I_rated·Z/V_rated = fraction of rated voltage dropped at full load. From HV to LV, I is multiplied by a, Z divided by a², V divided by a: the fraction is unchanged.
+  more:
+    - |
+      **In simple words:** Per unit means "as a fraction of normal". Saying "the transformer drops 5 % of its voltage at full load" is true whichever side you stand on, even though the ohms are very different on the two sides.
+    - |
+      **Why it matters:** In a power system with many voltage levels, per-unit values let you draw one simple circuit with no transformers in it. Per-unit impedance also equals the per-unit short-circuit voltage (percentage impedance) printed on the nameplate.
+
+2026-020-q33:
+  a: |
+    **Series compensation:** capacitors connected **in series** with a transmission line to cancel part of its inductive reactance. Net reactance X = X_L − X_C; degree of compensation k = X_C/X_L (usually 25 to 70 %).
+
+    **Advantages**
+
+    | Advantage | Explanation |
+    |---|---|
+    | **Higher power transfer capability** | P_max = V_S·V_R/(X_L − X_C); reducing X raises the steady-state limit |
+    | **Better system stability** | larger synchronising power; improved transient stability margin (smaller load angle δ for the same power) |
+    | **Better voltage regulation** | series reactive drop I·X is reduced; the capacitor generates reactive power I²X_C that rises automatically with load (self-regulating) |
+    | **Better load sharing between parallel lines** | adjusting the reactance of one path controls how power divides |
+    | **Lower losses and deferred investment** | more power over existing lines; cheaper than building a new line |
+    | **Controllability** (with TCSC) | fast control of power flow and damping of power swings |
+
+    **Problems associated with series capacitors** (any two)
+
+    1. **Subsynchronous resonance (SSR):** the series capacitor and line inductance resonate at a frequency below 50 Hz, f_e = f0·√(X_C/X_L). This can interact with the torsional natural frequencies of turbine-generator shafts and cause shaft damage.
+    2. **Overvoltage across the capacitor during faults:** fault current through the capacitor produces very high voltage, so protective gear (spark gaps, metal-oxide varistors, bypass breakers) is necessary and costly.
+    3. **Ferroresonance** with transformers and reactors when energising, giving sustained overvoltages and distorted waveforms.
+    4. **Maloperation of distance protection:** the capacitor reduces or reverses the apparent impedance (voltage or current inversion), making relays over-reach.
+    5. **Hunting of synchronous motors** and self-excitation of induction motors at light load; higher fault levels.
+  more:
+    - |
+      **In simple words:** A long line behaves like a long, springy pipe that resists changes in flow (inductance). A series capacitor cancels part of that resistance to flow, making the line behave as if it were electrically shorter, so more power can be pushed through it.
+    - |
+      **Series versus shunt:** series capacitors mainly raise **power transfer and stability** on long EHV lines; shunt capacitors mainly correct **power factor and voltage** at the load end. Formula hook for SSR: f_e = f0·√k, so 50 % compensation on a 50 Hz system resonates at about 35 Hz.
+
+2026-020-q34:
+  a: |
+    **Reading of the garbled data:** C1 = 100 + 2P1 + **0.05P1²** ₹/h, C2 = 150 + 1.5P2 + 0.04P2² ₹/h, total load 200 MW, no losses.
+
+    **Condition for economic dispatch:** equal incremental costs, dC1/dP1 = dC2/dP2 = λ, with P1 + P2 = 200.
+
+    | Quantity | Value |
+    |---|---|
+    | Incremental cost of unit 1 | 2 + 0.10·P1 |
+    | Incremental cost of unit 2 | 1.5 + 0.08·P2 |
+    | **P1** | **86.11 MW** |
+    | **P2** | **113.89 MW** |
+    | λ (system incremental cost) | 10.61 ₹/MWh |
+    | Total cost | ≈ 1482.6 ₹/h |
+
+    - Limits: 0 ≤ 86.11 ≤ 100 and 0 ≤ 113.89 ≤ 150, both satisfied, so this is the optimum.
+    - Unit 2 takes more load because its incremental cost rises more slowly.
+  steps:
+    - |
+      **Step 1. Differentiate the cost curves.**
+      dC1/dP1 = 2 + 0.1P1. dC2/dP2 = 1.5 + 0.08P2.
+    - |
+      **Step 2. Equate incremental costs.**
+      2 + 0.1P1 = 1.5 + 0.08P2.
+    - |
+      **Step 3. Use the load balance.**
+      P2 = 200 − P1. So 2 + 0.1P1 = 1.5 + 16 − 0.08P1.
+    - |
+      **Step 4. Solve.**
+      0.18P1 = 15.5, so P1 = 86.11 MW and P2 = 113.89 MW.
+    - |
+      **Step 5. Check limits and λ.**
+      λ = 2 + 0.1 × 86.11 = 10.61; also 1.5 + 0.08 × 113.89 = 10.61. Both units are within limits.
+    - |
+      **Step 6. Total cost.**
+      C1 = 100 + 172.2 + 0.05 × 7415 = 643.0. C2 = 150 + 170.8 + 0.04 × 12 971 = 839.7. Total ≈ 1482.6 ₹/h. (An equal 100/100 split would cost 1500 ₹/h, which is more.)
+  more:
+    - |
+      **In simple words:** Two workers are paid more for each extra hour as they get tired. To get a job done at least cost, share the work so that the **next** hour costs the same from either worker. If one were cheaper at the margin, you would shift work to that one.
+    - |
+      **If a limit is hit:** fix that unit at its limit and let the other carry the rest; equal-λ then applies only among the units still free. With transmission losses, use penalty factors: L_i·(dC_i/dP_i) = λ, with L_i = 1/(1 − ∂P_L/∂P_i).
+
+2026-020-q35:
+  a: |
+    **Equal area criterion (EAC)**
+
+    A graphical method to judge the **transient stability** of a one-machine or two-machine system on the power-angle (P versus δ) curve, without solving the swing equation.
+
+    **Basis**
+    - Swing equation: **M·d²δ/dt² = P_m − P_e = P_a** (accelerating power), with P_e = P_max·sinδ.
+    - Multiply by 2(dδ/dt) and integrate: (dδ/dt)² = (2/M)·∫(P_m − P_e)dδ from δ0 to δ.
+    - For stability the rotor must stop swinging away at some maximum angle δ_m, that is dδ/dt = 0 there. So
+
+    **∫ from δ0 to δ_m of (P_m − P_e)dδ = 0**
+
+    **Statement:** the system is stable if the **accelerating area A1** (where P_m > P_e) equals the **decelerating area A2** (where P_e > P_m) on the power-angle diagram: **A1 = A2**.
+
+    **Application to a fault**
+    1. Before the fault: operate at δ0 where P_m = P_max1·sinδ0.
+    2. During the fault: P_e drops (curve P_max2·sinδ); the rotor accelerates from δ0 to the clearing angle δ_c. Area between P_m and the fault curve = **A1**.
+    3. After clearing: P_e follows the post-fault curve P_max3·sinδ, now above P_m; the rotor decelerates. Area between this curve and P_m from δ_c up to δ_m = **A2**.
+    4. Stable if A2 can equal A1 before δ reaches δ_max = 180° − sin⁻¹(P_m/P_max3). The limiting case gives the **critical clearing angle δ_cr** and from it the critical clearing time.
+
+    **Use for a two-machine system**
+
+    Two finite machines with swing equations M1·d²δ1/dt² = P_m1 − P_e1 and M2·d²δ2/dt² = P_m2 − P_e2. Subtract after dividing by the inertias and write δ = δ1 − δ2:
+
+    - **M_eq·d²δ/dt² = P_m,eq − P_e,eq**
+    - **M_eq = M1M2/(M1 + M2)**
+    - **P_m,eq = (M2·P_m1 − M1·P_m2)/(M1 + M2)**, **P_e,eq = (M2·P_e1 − M1·P_e2)/(M1 + M2)**
+
+    This has exactly the form of a **single machine connected to an infinite bus**, with δ the **relative angle** between the two rotors. So the equal area criterion is applied to the P versus δ curve of the equivalent machine. (For a lossless system with machine 1 generating and machine 2 motoring, P_e,eq = (E1E2/X)·sinδ.) If one machine is very large (M2 → ∞), M_eq → M1: the infinite-bus case.
+
+    **Limitations:** valid only for one or two machines (or two coherent groups), assumes constant mechanical input, constant voltage behind transient reactance and no damping; it gives stability and critical angle, not the time response.
+  steps:
+    - |
+      **Step 1. Draw the three power-angle curves.**
+      Pre-fault (highest), during fault (lowest), post-fault (in between). Draw the horizontal line P_m.
+    - |
+      **Step 2. Mark δ0.**
+      Intersection of P_m with the pre-fault curve: δ0 = sin⁻¹(P_m/P_max1).
+    - |
+      **Step 3. Shade A1.**
+      From δ0 to δ_c, between P_m and the fault curve. A1 = ∫(P_m − P_max2·sinδ)dδ.
+    - |
+      **Step 4. Shade A2.**
+      From δ_c to δ_m, between the post-fault curve and P_m. A2 = ∫(P_max3·sinδ − P_m)dδ.
+    - |
+      **Step 5. Apply the criterion.**
+      Stable if A1 = A2 with δ_m ≤ δ_max. For the critical case put δ_m = δ_max and solve: cosδ_cr = [P_m(δ_max − δ0) − P_max2·cosδ0 + P_max3·cosδ_max]/(P_max3 − P_max2).
+    - |
+      **Step 6. Simple case (three-phase fault at the machine terminals, P_e = 0 during the fault, same line after clearing).**
+      cosδ_cr = (π − 2δ0)·sinδ0 − cosδ0. Example: δ0 = 30° gives cosδ_cr = (2.094)(0.5) − 0.866 = 0.181, so δ_cr ≈ 79.6°.
+  more:
+    - |
+      **In simple words:** Think of a ball rolling in a bowl. A fault gives the ball a push (area A1 = energy gained). After the fault is cleared the bowl's slope slows it down (area A2 = energy the bowl can take back). If the bowl can absorb all the energy before the ball reaches the rim, the ball rolls back and the system is stable; otherwise it flies out (loss of synchronism).
+    - |
+      **Memory hook:** "Area gained must equal area returned." Faster fault clearing means smaller A1 and more room for A2, which is why high-speed breakers and auto-reclosing improve transient stability.
+
+2026-020-q36:
+  a: |
+    **Given:** 40 kVA, 3300/250 V, R1 = 10 Ω, R2 = 0.02 Ω, leakage reactance referred to primary X01 = 30 Ω, full load at 0.8 power factor lagging.
+
+    | Quantity | Calculation | Value |
+    |---|---|---|
+    | Turns ratio | a = 3300/250 | 13.2 |
+    | R2 referred to primary | a²·R2 = 174.24 × 0.02 | 3.485 Ω |
+    | Equivalent resistance | R01 = 10 + 3.485 | 13.485 Ω |
+    | Equivalent reactance | X01 (given) | 30 Ω |
+    | Full-load primary current | I1 = 40 000/3300 | 12.12 A |
+    | Voltage drop | I1(R01·cosφ + X01·sinφ) = 12.12 × (10.79 + 18) | 348.9 V |
+    | **Voltage regulation** | 348.9/3300 × 100 | **≈ 10.57 %** |
+
+    - Per-unit check: %R = 12.12 × 13.485/3300 = 4.95 %, %X = 12.12 × 30/3300 = 11.02 %; regulation = 4.95 × 0.8 + 11.02 × 0.6 = 3.96 + 6.61 = 10.57 %.
+    - (With the small second-order term (%X·cosφ − %R·sinφ)²/200 = 0.17 %, the more exact value is about 10.7 %.)
+  steps:
+    - |
+      **Step 1. Refer everything to one side (primary).**
+      a = 3300/250 = 13.2, a² = 174.24. R2′ = 174.24 × 0.02 = 3.485 Ω.
+    - |
+      **Step 2. Equivalent resistance and reactance.**
+      R01 = R1 + R2′ = 13.485 Ω. X01 = 30 Ω.
+    - |
+      **Step 3. Full-load current on the primary side.**
+      I1 = 40 000/3300 = 12.12 A.
+    - |
+      **Step 4. Power factor terms.**
+      cosφ = 0.8, sinφ = 0.6 (lagging, so the reactive term is added).
+    - |
+      **Step 5. Approximate voltage drop.**
+      I1(R01·cosφ + X01·sinφ) = 12.12 × (13.485 × 0.8 + 30 × 0.6) = 12.12 × 28.79 = 348.9 V.
+    - |
+      **Step 6. Regulation.**
+      348.9/3300 × 100 = 10.57 %. So the secondary voltage falls from 250 V at no load to about 223.6 V at full load if the primary is held at 3300 V.
+  more:
+    - |
+      **In simple words:** Regulation tells how much the output voltage sags when the transformer is fully loaded, as a percentage. The sag comes from current flowing through the winding resistance and leakage reactance, like water pressure falling at the end of a long, narrow pipe when all the taps are open.
+    - |
+      **Memory hook:** "Lagging: plus. Leading: minus." Regulation = %R·cosφ ± %X·sinφ. At a leading power factor the regulation can become zero or negative (voltage rises on load); zero regulation occurs at leading power factor angle tan⁻¹(R/X).
+
+2026-020-q37:
+  a: |
+    **Given:** DC shunt generator, load current I_L = 98 A, V = 200 V, R_a = 0.1 Ω, R_sh = 100 Ω, iron and friction losses = 2800 W.
+
+    | Quantity | Calculation | Value |
+    |---|---|---|
+    | Shunt field current | I_sh = 200/100 | 2 A |
+    | Armature current | I_a = 98 + 2 | 100 A |
+    | **(a) Generated emf** | E_g = V + I_a·R_a = 200 + 100 × 0.1 | **210 V** |
+    | Armature copper loss | I_a²·R_a = 100² × 0.1 | 1000 W |
+    | Shunt field copper loss | V·I_sh = 200 × 2 | 400 W |
+    | **(b) Total copper losses** | 1000 + 400 | **1400 W** |
+    | Output | V·I_L = 200 × 98 | 19 600 W |
+    | Total losses | 1400 + 2800 | 4200 W |
+    | Input (mechanical) | 19 600 + 4200 | 23 800 W |
+    | **(c) Commercial (overall) efficiency** | 19 600/23 800 × 100 | **≈ 82.35 %** |
+
+    Other efficiencies for reference: electrical efficiency = 19 600/(210 × 100) = 93.3 %; mechanical efficiency = 21 000/23 800 = 88.2 %; their product is 82.35 %.
+  steps:
+    - |
+      **Step 1. Field current.**
+      The shunt field is across the terminals: I_sh = V/R_sh = 200/100 = 2 A.
+    - |
+      **Step 2. Armature current.**
+      In a generator the armature supplies both the load and the field: I_a = I_L + I_sh = 100 A.
+    - |
+      **Step 3. Generated emf.**
+      E_g = V + I_a·R_a = 200 + 10 = 210 V.
+    - |
+      **Step 4. Copper losses.**
+      Armature: 100² × 0.1 = 1000 W. Field: 2² × 100 = 400 W. Total 1400 W.
+    - |
+      **Step 5. Input.**
+      Output + all losses = 19 600 + 1400 + 2800 = 23 800 W.
+    - |
+      **Step 6. Efficiency.**
+      19 600/23 800 = 0.8235 = 82.35 %. Check: power developed in the armature E_g·I_a = 21 000 W = 23 800 − 2800. Consistent.
+  more:
+    - |
+      **In simple words:** The engine gives mechanical power to the generator. Some is lost in friction and in heating the iron; the rest becomes electrical power in the armature. Some of that is lost heating the copper windings; what remains reaches the load. Commercial efficiency compares what finally comes out with what the engine put in.
+    - |
+      **Memory hook:** "Generator: I_a = I_L + I_sh and E = V + I_a·R_a. Motor: I_a = I_L − I_sh and E = V − I_a·R_a." Maximum efficiency occurs when variable loss (armature copper) equals constant loss (iron + friction + field).
+
+2026-020-q38:
+  a: |
+    **Given:** DC series motor, total resistance R = 1 Ω; fan load with torque ∝ (speed)²; at V1 = 230 V: N1 = 320 rpm, I1 = 28 A; required N2 = 480 rpm; field unsaturated.
+
+    **Key relations**
+    - Unsaturated series motor: flux φ ∝ I, so **torque T ∝ φ·I ∝ I²**.
+    - Fan load: **T ∝ N²**.
+    - Therefore **I ∝ N**.
+    - Back emf **E ∝ φ·N ∝ I·N**.
+
+    | Quantity | Calculation | Value |
+    |---|---|---|
+    | **New current** | I2 = I1·(N2/N1) = 28 × 480/320 | **42 A** |
+    | Initial back emf | E1 = 230 − 28 × 1 | 202 V |
+    | New back emf | E2 = E1·(I2/I1)·(N2/N1) = 202 × 1.5 × 1.5 | 454.5 V |
+    | **New voltage** | V2 = E2 + I2·R = 454.5 + 42 | **496.5 V** |
+  steps:
+    - |
+      **Step 1. Relate current to speed.**
+      Motor torque ∝ I² (unsaturated series field). Load torque ∝ N². In steady state they are equal, so I² ∝ N², that is I ∝ N.
+    - |
+      **Step 2. New current.**
+      I2 = 28 × (480/320) = 28 × 1.5 = 42 A.
+    - |
+      **Step 3. Back emf at the first condition.**
+      E1 = V1 − I1·R = 230 − 28 = 202 V.
+    - |
+      **Step 4. Scale the back emf.**
+      E ∝ φN ∝ I·N. E2/E1 = (42/28)(480/320) = 2.25. E2 = 202 × 2.25 = 454.5 V.
+    - |
+      **Step 5. Required supply voltage.**
+      V2 = E2 + I2·R = 454.5 + 42 × 1 = 496.5 V.
+    - |
+      **Step 6. Check.**
+      Torque ratio: (42/28)² = 2.25; speed ratio squared: (1.5)² = 2.25. The motor torque matches the fan's demand.
+  more:
+    - |
+      **In simple words:** A fan gets much harder to turn as it speeds up: 1.5 times the speed needs 2.25 times the twist. A series motor makes twist in proportion to current squared, so it needs 1.5 times the current. More current also means stronger field, so the back voltage rises by 1.5 × 1.5; the supply must rise to cover that plus the resistance drop.
+    - |
+      **Memory hook:** "Series motor + fan load: current follows speed, back emf follows speed squared." If the field were saturated (flux constant), T ∝ I and I would have to rise as N² instead.
+
+2026-020-q39:
+  a: |
+    **Given:** T_max/T_fl = 2.5, R2 = 0.1 Ω/phase, X2 = 1 Ω/phase (standstill), direct-on-line starting.
+
+    | Quantity | Formula | Value |
+    |---|---|---|
+    | Slip at maximum torque | s_m = R2/X2 | 0.1 |
+    | Starting torque relative to maximum | T_st/T_max = 2s_m/(1 + s_m²) = 0.2/1.01 | 0.198 |
+    | **Starting torque relative to full load** | T_st/T_fl = 0.198 × 2.5 | **≈ 0.495** |
+
+    **T_st ≈ 0.5 × T_fl**: with direct-on-line starting, the motor develops only about half its full-load torque at start.
+
+    Extra: the full-load slip follows from T_fl/T_max = 2·s_m·s_f/(s_m² + s_f²) = 0.4, giving s_f ≈ 0.0209 (about 2.1 %).
+  steps:
+    - |
+      **Step 1. Torque-slip relation.**
+      T ∝ s·R2·E2²/(R2² + s²X2²). Dividing by its maximum value: T/T_max = 2·s·s_m/(s² + s_m²), where s_m = R2/X2.
+    - |
+      **Step 2. Slip for maximum torque.**
+      s_m = 0.1/1 = 0.1.
+    - |
+      **Step 3. Starting condition.**
+      At start s = 1: T_st/T_max = 2s_m/(1 + s_m²) = 0.2/1.01 = 0.198.
+    - |
+      **Step 4. Combine with the given ratio.**
+      T_st/T_fl = (T_st/T_max) × (T_max/T_fl) = 0.198 × 2.5 = 0.495.
+    - |
+      **Step 5. Full-load slip (cross-check).**
+      2 × 0.1 × s_f/(0.01 + s_f²) = 0.4, so s_f² − 0.5s_f + 0.01 = 0, s_f = (0.5 − √0.21)/2 = 0.0209. A reasonable full-load slip, so the data are consistent.
+    - |
+      **Step 6. Direct formula check.**
+      T_st/T_fl = (s_m² + s_f²)/[s_f(1 + s_m²)] = (0.01 + 0.000436)/(0.0209 × 1.01) = 0.495. Same.
+  more:
+    - |
+      **In simple words:** A squirrel cage motor is strong when running but weak at the instant of starting, because at standstill the rotor reactance (1 Ω) is ten times its resistance (0.1 Ω), so the rotor current is large but badly out of step with the field. This motor gets only half its normal twist at start.
+    - |
+      **Memory hook:** "T/T_max = 2/(s/s_m + s_m/s)." Maximum torque at start needs R2 = X2, which is why slip-ring motors add rotor resistance for starting, and why deep-bar and double-cage rotors are used in cage motors.
+
+2026-020-q40:
+  a: |
+    **(a) Advantages of parallel operation of alternators** (any four)
+
+    1. **Continuity and reliability of supply:** if one machine fails, the others keep supplying the load.
+    2. **Efficiency:** the number of running machines is matched to the load, so each runs near full load, where its efficiency is highest.
+    3. **Easy maintenance:** one unit can be shut down for repair or overhaul without interrupting supply.
+    4. **Future expansion:** new units are added as load grows; initial investment is lower.
+    5. **Larger total capacity:** one machine cannot be built for very large station loads; several in parallel meet any demand.
+    6. **Smaller spare (standby) capacity** and lower operating cost per unit; economic sharing of load among stations.
+
+    **(b) Conditions for paralleling an alternator with infinite busbars (synchronising)**
+
+    | No. | Condition | If not satisfied |
+    |---|---|---|
+    | 1 | **Terminal voltage** of the incoming alternator equal to the busbar voltage | circulating reactive current |
+    | 2 | **Frequency** equal to the busbar frequency (in practice very slightly higher) | large pulsating currents and oscillating torque |
+    | 3 | Voltages **in phase** with the busbar voltages (zero phase difference across the switch at the instant of closing) | heavy current surge and mechanical shock to the shaft |
+    | 4 | **Same phase sequence** (three-phase machines) | effectively a short circuit; severe damage |
+    | 5 | Same **waveform** (ensured by design) | harmonic circulating currents |
+
+    **How they are checked:** voltmeter for 1; synchroscope or the three-lamp method (two bright, one dark) for 2 and 3; phase-sequence indicator for 4. The switch is closed when the synchroscope pointer moves slowly in the "fast" direction and passes the 12 o'clock position.
+
+    **After synchronising:** the busbar fixes the voltage and frequency. Increasing the **prime-mover input** makes the machine take real power (kW); changing the **excitation** changes only its reactive power (kVAR) and power factor.
+  more:
+    - |
+      **In simple words:** Joining an alternator to the grid is like stepping onto a moving merry-go-round. You must run at the same speed (frequency), be at the right spot (phase), face the same way round (phase sequence) and be at the same height (voltage). Otherwise you get a violent jerk.
+    - |
+      **Memory hook:** "V F P S": **V**oltage, **F**requency, **P**hase angle, phase **S**equence. Dark-lamp method closes when the lamps are dark; the bright-lamp or two-bright-one-dark method is preferred because the instant of maximum brightness is easier to judge and it shows whether the machine is fast or slow.
