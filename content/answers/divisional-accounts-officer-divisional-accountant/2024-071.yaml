@@ -1,0 +1,739 @@
+"2024-071-q1":
+  "a": |
+    **Trial balance** is a statement prepared on a given date listing the debit and credit balances (or totals) of all ledger accounts, to test the arithmetical accuracy of the books. If the double entry has been completed correctly, the debit column equals the credit column.
+
+    **Purposes:** checks arithmetical accuracy, helps locate errors, gives a summary of the ledger, and is the base for preparing final accounts.
+
+    **Types (methods):**
+    - **Totals (gross) trial balance** - the total of the debit side and the total of the credit side of every account are shown.
+    - **Balances (net) trial balance** - only the closing balance of each account is shown. This is the one normally used.
+    - **Totals-cum-balances (compound) trial balance** - both totals and balances in four amount columns.
+
+    By stage of work it can also be an **unadjusted**, **adjusted** or **post-closing** trial balance.
+  "more":
+  - |
+    **In simple words:** It is a two-column list of every account's balance. Left total must equal right total. If they do not match, there is a mistake somewhere in posting or adding.
+  - |
+    **Hook:** Remember **T-B-C**: Totals, Balances, Compound. And the limit: a trial balance that agrees proves arithmetic only. Errors of omission, principle and compensation still hide inside it.
+"2024-071-q2":
+  "a": |
+    **Adjusted purchases** = Purchases + Opening stock - Closing stock = 2,30,000 + 70,000 - 60,000 = **Rs. 2,40,000**.
+
+    **Journal entries**
+
+    | Particulars | Dr (Rs.) | Cr (Rs.) |
+    |---|---|---|
+    | Purchases A/c Dr | 70,000 | |
+    | To Opening Stock A/c | | 70,000 |
+    | *(Opening stock transferred to purchases)* | | |
+    | Closing Stock A/c Dr | 60,000 | |
+    | To Purchases A/c | | 60,000 |
+    | *(Closing stock brought into the books)* | | |
+
+    After these entries the Purchases account shows Rs. 2,40,000, which is the cost of goods consumed. In the trial balance the closing stock now appears as an asset, and in the trading account only "adjusted purchases" appears (no separate opening or closing stock).
+  "steps":
+  - "**Step 1.** Write the formula: adjusted purchases = purchases + opening stock - closing stock."
+  - "**Step 2.** Put the figures: 2,30,000 + 70,000 - 60,000 = **2,40,000**."
+  - "**Step 3.** Entry 1: Purchases A/c Dr 70,000 To Opening Stock A/c 70,000. This closes the opening stock account."
+  - "**Step 4.** Entry 2: Closing Stock A/c Dr 60,000 To Purchases A/c 60,000. This creates the closing stock asset."
+  - "**Step 5.** Check: Purchases account = 2,30,000 + 70,000 - 60,000 = 2,40,000. Matches."
+  "more":
+  - |
+    **In simple words:** Goods you could sell this year = what was lying from last year plus what you bought. Take away what is still unsold. That is adjusted purchases. So old stock is added into purchases and leftover stock is taken out of it.
+  - |
+    **Hook:** **O in, C out.** Opening stock goes INTO purchases (debit purchases). Closing stock comes OUT of purchases (credit purchases). 230 + 70 - 60 = 240.
+"2024-071-q3":
+  "a": |
+    Under the diminishing balance method at 10 %, each year the book value becomes 90 % of the earlier value.
+
+    Let the original cost be C.
+    - Value after year 1 = 0.9 C
+    - Value after year 2 = 0.9 x 0.9 C = 0.81 C
+
+    0.81 C = 2,43,000, so C = 2,43,000 / 0.81 = **Rs. 3,00,000**.
+
+    **Check:** Year 1 depreciation = 30,000, balance 2,70,000. Year 2 depreciation = 27,000, balance 2,43,000. Correct.
+  "steps":
+  - "**Step 1.** Rate is 10 % on reducing balance, so each year the value is multiplied by 0.9."
+  - "**Step 2.** After 2 years: value = cost x 0.9 x 0.9 = cost x 0.81."
+  - "**Step 3.** Set up: cost x 0.81 = 2,43,000."
+  - "**Step 4.** Cost = 2,43,000 / 0.81 = **3,00,000**."
+  - "**Step 5.** Verify: 3,00,000 - 30,000 = 2,70,000; 2,70,000 - 27,000 = 2,43,000."
+  "more":
+  - |
+    **In simple words:** Every year the machine keeps 90 paise of each rupee of its value. After two years it keeps 81 paise. If 81 paise per rupee is 2,43,000, each full rupee means the cost was 3,00,000.
+  - |
+    **Hook:** For written down value problems, work with the **keep factor**, not the cut. 10 % cut means keep 0.9. Two years means 0.9 squared = 0.81. Cost = balance / 0.81.
+"2024-071-q4":
+  "a": |
+    **In the books of the drawer**
+
+    **(a) When the bill is discounted with the bank**
+
+    | Particulars | Dr | Cr |
+    |---|---|---|
+    | Bank A/c Dr (net amount received) | xxx | |
+    | Discount A/c Dr (bank's charge) | xxx | |
+    | To Bills Receivable A/c (face value) | | xxx |
+
+    **(b) When the discounted bill is dishonoured on maturity**
+
+    | Particulars | Dr | Cr |
+    |---|---|---|
+    | Drawee's (Acceptor's) Personal A/c Dr (face value + noting charges) | xxx | |
+    | To Bank A/c | | xxx |
+
+    The bank debits the drawer's account with the bill amount and any noting charges it paid, so the drawer credits Bank. The acceptor again becomes a debtor for the full amount. Note that Bills Receivable is **not** credited at dishonour because it was already closed when the bill was discounted.
+  "more":
+  - |
+    **In simple words:** Discounting means selling the bill to the bank for a little less than its face value. If the acceptor does not pay on the due date, the bank takes the money back from you. So you credit Bank and put the customer back as a debtor.
+  - |
+    **Hook:** **Discounted and dishonoured: Debtor Dr, Bank Cr.** Compare the three cases: bill kept by drawer - credit Bills Receivable; endorsed - credit the endorsee; discounted - credit Bank.
+"2024-071-q5":
+  "a": |
+    A **voyage account** is a revenue account prepared by a shipping company for each voyage (or each round trip) of a ship, to find the profit or loss made on that voyage. It is like a profit and loss account for one journey.
+
+    **Debit side (expenses of the voyage):** coal, fuel and stores consumed, port charges and harbour dues, wages and salaries of crew, captain's expenses, stevedoring (loading and unloading), insurance of ship and freight, depreciation of the ship for the voyage period, address commission, brokerage, primage paid to the captain, and passenger expenses.
+
+    **Credit side (earnings):** freight earned on cargo, primage (extra charge on freight), passage money from passengers, and closing stock of coal and stores.
+
+    The balance is the **profit or loss on the voyage**. If the voyage is incomplete on the closing date, a proportion of the expenses and incomes is carried forward as **voyage in progress**.
+  "more":
+  - |
+    **In simple words:** Each trip of a ship is treated as a small business. All money spent on that trip goes on the left, all money earned from it goes on the right. The difference shows whether that trip made money.
+  - |
+    **Hook:** Voyage account = **P&L of one trip**. Income trio to remember: **F-P-P** - Freight, Primage, Passage money.
+"2024-071-q6":
+  "a": |
+    **Deferred revenue expenditure** is expenditure that is revenue in nature, but is so heavy and its benefit lasts for more than one accounting year, that it is not charged fully to the profit and loss account of the year in which it is incurred. It is spread (written off) over the years that benefit from it.
+
+    **Features**
+    - Revenue in nature; it does not create a tangible asset.
+    - Benefit extends over two or more years.
+    - The portion written off goes to the profit and loss account each year; the unwritten portion is shown on the assets side of the balance sheet (as a fictitious asset or under miscellaneous expenditure) until fully written off.
+
+    **Examples:** heavy advertisement campaign to launch a new product, preliminary expenses, discount on issue of debentures, major repairs after a breakdown, research and development cost, and abnormal losses such as loss by earthquake spread over some years.
+
+    Example: Rs. 3,00,000 spent on advertising with benefit for 3 years. Rs. 1,00,000 is charged each year; Rs. 2,00,000 is carried in the first balance sheet.
+  "more":
+  - |
+    **In simple words:** It is a big running expense whose good effect lasts for years. Charging all of it in one year would unfairly kill that year's profit. So it is cut into slices and one slice is charged each year.
+  - |
+    **Hook:** **Revenue by nature, capital by treatment (for a while).** Think of a big ad campaign paid today and enjoyed for three years: pay once, charge in instalments.
+"2024-071-q7":
+  "a": |
+    **Prime cost** is the total of all direct costs of production. It is also called direct cost, first cost or flat cost.
+
+    **Prime cost = Direct materials + Direct labour (wages) + Direct (chargeable) expenses**
+
+    - **Direct materials:** materials that become part of the product, for example wood in furniture. Direct material consumed = opening stock + purchases + carriage inward - closing stock.
+    - **Direct labour:** wages of workers who actually make the product.
+    - **Direct expenses:** expenses identifiable with a particular product or job, such as royalty, hire of special machinery, and cost of special designs or patterns.
+
+    Prime cost is the first step in the cost sheet. Adding factory overheads gives works cost, adding office overheads gives cost of production, and adding selling and distribution overheads gives total cost.
+
+    Example: materials 50,000, wages 30,000, direct expenses 5,000. Prime cost = Rs. 85,000.
+  "more":
+  - |
+    **In simple words:** Prime cost is the cost you can directly point to in each unit: the stuff it is made of, the pay of the people who made it, and any special expense only for it. No rent, no office cost, no selling cost.
+  - |
+    **Hook:** **Prime = M + L + E, all direct.** Cost ladder: Prime, Works, Production, Total - "**P**lease **W**ork **P**roperly **T**oday".
+"2024-071-q8":
+  "a": |
+    **FIFO = First In First Out.**
+
+    It is a method of pricing the issue of materials (and valuing inventory) which assumes that the materials received first are issued first. Issues are priced at the cost of the oldest lot in stock until that lot is exhausted, and then at the price of the next lot.
+
+    **Result:** closing stock is valued at the latest (most recent) purchase prices, while production is charged at the oldest prices.
+
+    **Example:** Received 100 units at Rs. 10, then 100 units at Rs. 12. Issued 150 units. Issue value = 100 x 10 + 50 x 12 = Rs. 1,600. Closing stock = 50 x 12 = Rs. 600.
+
+    **Advantages:** simple and logical, follows the physical flow of goods, closing stock is near current market price, no unrealised profit or loss, and it is accepted by accounting standards.
+
+    **Disadvantages:** when prices are rising, cost of production is understated and profit overstated (more tax); calculations become clumsy when prices change often; similar jobs may be charged at different prices.
+  "more":
+  - |
+    **In simple words:** Like a queue at a ration shop: the bag that came first goes out first. So the cost charged to production is the old price, and what remains on the shelf carries the new price.
+  - |
+    **Hook:** **FIFO: old price out, new price stays.** In rising prices FIFO shows higher profit and higher stock value. Opposite of LIFO.
+"2024-071-q9":
+  "a": |
+    The **double account system** is a method of presenting the final accounts of public utility undertakings such as railways, electricity, gas and water supply companies, which are set up under special Acts and need huge fixed capital. It is not a different system of book-keeping; books are still kept on double entry. Only the **presentation of the balance sheet** differs: it is split into two parts.
+
+    1. **Receipts and Expenditure on Capital Account** - shows capital raised (shares, debentures, loans) and how it was spent on fixed assets, with columns for "up to previous year", "during the year" and "total".
+    2. **General Balance Sheet** - shows the balance of the capital account, current assets, current liabilities, reserves and the revenue balance.
+
+    The revenue side has a **Revenue Account** and a **Net Revenue Account** (in place of the profit and loss account and its appropriation).
+
+    **Special features:** fixed assets are shown at original cost; depreciation is not deducted from assets but credited to a depreciation fund shown as a liability; renewals and replacements are charged to revenue to the extent of the old cost adjusted for current prices.
+  "more":
+  - |
+    **In simple words:** Big public services want to show the public one clear thing: how much long-term money was collected and where it was sunk into fixed assets. So that part is shown in a separate statement, and everything else goes in a second, general balance sheet.
+  - |
+    **Hook:** **Double account = balance sheet in two halves** (Capital Account + General Balance Sheet). Do not confuse it with double entry, which is about debit and credit.
+"2024-071-q10":
+  "a": |
+    A **ledger** is the principal book of accounts in which all transactions recorded in the journal or subsidiary books are classified and posted under separate accounts. It is called the **book of final entry**. Each account has a debit side and a credit side, and its balance shows the net position of that person, asset, expense or income.
+
+    **Uses:** gives all information about an account at one place, supplies balances for the trial balance, and is the basis of final accounts.
+
+    **Classification of ledgers**
+
+    1. **Debtors' ledger (sales ledger)** - personal accounts of credit customers.
+    2. **Creditors' ledger (purchases or bought ledger)** - personal accounts of suppliers.
+    3. **General ledger (nominal or impersonal ledger)** - all real and nominal accounts: assets, expenses, incomes, capital and so on. It is sometimes divided into:
+       - **Nominal ledger** - expenses, incomes, gains and losses.
+       - **Private ledger** - confidential accounts such as capital, drawings, loans and profit and loss, kept by the owner or a senior officer.
+
+    Ledgers may also be classified by form as **bound ledgers** and **loose-leaf or computerised ledgers**. In a self-balancing system each ledger carries an adjustment account so that it can be balanced on its own.
+  "more":
+  - |
+    **In simple words:** The journal is a diary written date by date. The ledger is a set of files, one for each person or item. Posting means copying each diary entry into the right file. Large firms keep one file-book for customers, one for suppliers and one for everything else.
+  - |
+    **Hook:** **D-C-G**: Debtors' ledger, Creditors' ledger, General ledger. Journal = book of original entry; Ledger = book of final entry.
+"2024-071-q11":
+  "a": |
+    **Q11. GST entries** (SGST 3 % and CGST 3 %)
+
+    | Particulars | Dr (Rs.) | Cr (Rs.) |
+    |---|---|---|
+    | Purchases A/c Dr | 1,00,000 | |
+    | Input SGST A/c Dr | 3,000 | |
+    | Input CGST A/c Dr | 3,000 | |
+    | To Cash A/c | | 1,06,000 |
+    | *(Goods purchased for cash with GST)* | | |
+    | Cash A/c Dr | 1,59,000 | |
+    | To Sales A/c | | 1,50,000 |
+    | To Output SGST A/c | | 4,500 |
+    | To Output CGST A/c | | 4,500 |
+    | *(Goods sold for cash and GST collected)* | | |
+
+    Net GST payable to government = output 9,000 - input 6,000 = Rs. 3,000 (SGST 1,500 and CGST 1,500).
+
+    ---
+
+    The scan dropped the next two questions from the question list, so they are answered here.
+
+    **Q12. Managers' commission** (notional profit Rs. 2,20,000 before all commissions)
+
+    - General Manager: 10 % of 2,20,000 = **Rs. 22,000**.
+    - Balance = 2,20,000 - 22,000 = 1,98,000.
+    - Works Manager (6 %) and Finance Manager (4 %) get 10 % together on the profit left **after** their own commission. So 1,98,000 = 110 % of final net profit. Final net profit = 1,98,000 x 100 / 110 = 1,80,000.
+    - Works Manager = 6 % of 1,80,000 = **Rs. 10,800**.
+    - Finance Manager = 4 % of 1,80,000 = **Rs. 7,200**.
+    - Check: 2,20,000 - 22,000 - 10,800 - 7,200 = 1,80,000.
+
+    **Q13. Provision for doubtful debts, JKL company**
+
+    - Debtors as per trial balance: 1,18,000.
+    - Rahim & Co. (debtor) and Rahim & Sons (creditor) are different parties, so no set-off.
+    - Rent Rs. 3,000 wrongly debited to the landlord is not a debt due; it is an expense. Remove it from debtors (taking the landlord's account as included in debtors): 1,18,000 - 3,000 = 1,15,000.
+    - Vimal: 50 % of 10,000 is lost = further bad debt Rs. 5,000. Debtors = 1,15,000 - 5,000 = 1,10,000.
+    - **New provision** = 5 % of 1,10,000 = **Rs. 5,500**.
+    - **Bad debts to be debited to P&L** = 10,400 + 5,000 = **Rs. 15,400** (the new provision of 5,500 is charged in addition, as no old provision is given).
+  "steps":
+  - "**Step 1.** Purchase: tax = 3 % of 1,00,000 = 3,000 SGST and 3,000 CGST. Debit Purchases 1,00,000, Input SGST 3,000, Input CGST 3,000; credit Cash 1,06,000."
+  - "**Step 2.** Sale: tax = 3 % of 1,50,000 = 4,500 each. Debit Cash 1,59,000; credit Sales 1,50,000, Output SGST 4,500, Output CGST 4,500."
+  - "**Step 3.** Net tax payable = 9,000 - 6,000 = 3,000."
+  - "**Step 4.** Q12: General Manager = 10 % of 2,20,000 = 22,000. Balance = 1,98,000."
+  - "**Step 5.** Q12: Works and Finance Managers together = 1,98,000 x 10/110 = 18,000. Split 6 : 4 gives 10,800 and 7,200."
+  - "**Step 6.** Q13: Correct the debtors: 1,18,000 - 3,000 (rent wrongly debited) - 5,000 (Vimal's loss) = 1,10,000."
+  - "**Step 7.** Q13: Provision = 5 % of 1,10,000 = 5,500. Bad debts in P&L = 10,400 + 5,000 = 15,400."
+  "more":
+  - |
+    **In simple words:** GST paid on buying is money you can claim back, so it is kept as an asset (input). GST collected on selling belongs to the government, so it is a liability (output). You pay only the difference. For the commission sum, a commission "after charging itself" is found by dividing by 110 instead of 100.
+  - |
+    **Hook:** **Input GST - debit; Output GST - credit.** Commission after charging itself: rate / (100 + rate). Here 10/110 of 1,98,000 = 18,000, split 6 : 4.
+"2024-071-q14":
+  "a": |
+    Cost of machinery = 92,000 + 8,000 (erection is capitalised) = **Rs. 1,00,000**.
+    Depreciation = 20 % of 1,00,000 = **Rs. 20,000 a year** (straight line). Life = 100 / 20 = **5 years** (1.4.2013 to 31.3.2018). Scrap is taken as Rs. 1,200 (printed as "12,00").
+
+    **Machinery Account**
+
+    | Date | Particulars | Rs. | Date | Particulars | Rs. |
+    |---|---|---|---|---|---|
+    | 1.4.2013 | To Bank (cost) | 92,000 | 31.3.2014 | By Depreciation | 20,000 |
+    | 1.4.2013 | To Bank (erection) | 8,000 | 31.3.2014 | By Balance c/d | 80,000 |
+    | | | **1,00,000** | | | **1,00,000** |
+    | 1.4.2014 | To Balance b/d | 80,000 | 31.3.2015 | By Depreciation | 20,000 |
+    | | | | 31.3.2015 | By Balance c/d | 60,000 |
+    | | | **80,000** | | | **80,000** |
+    | 1.4.2015 | To Balance b/d | 60,000 | 31.3.2016 | By Depreciation | 20,000 |
+    | | | | 31.3.2016 | By Balance c/d | 40,000 |
+    | | | **60,000** | | | **60,000** |
+    | 1.4.2016 | To Balance b/d | 40,000 | 31.3.2017 | By Depreciation | 20,000 |
+    | | | | 31.3.2017 | By Balance c/d | 20,000 |
+    | | | **40,000** | | | **40,000** |
+    | 1.4.2017 | To Balance b/d | 20,000 | 31.3.2018 | By Depreciation | 20,000 |
+    | 31.3.2018 | To Profit and Loss A/c (profit on sale) | 1,200 | 31.3.2018 | By Bank (scrap sold) | 1,200 |
+    | | | **21,200** | | | **21,200** |
+
+    Since the whole cost is written off in 5 years, the book value is nil at the end, and the entire scrap value of Rs. 1,200 is a **profit on sale** transferred to the profit and loss account.
+  "steps":
+  - "**Step 1.** Cost = purchase price 92,000 + erection 8,000 = 1,00,000."
+  - "**Step 2.** Annual depreciation = 20 % x 1,00,000 = 20,000. Life = 5 years."
+  - "**Step 3.** Year-end balances: 80,000, 60,000, 40,000, 20,000, nil."
+  - "**Step 4.** In the fifth year, after depreciation of 20,000 the book value is nil."
+  - "**Step 5.** Scrap sold for 1,200. Profit on sale = 1,200 - 0 = 1,200, credited to profit and loss account (shown on the debit side of the machinery account)."
+  "more":
+  - |
+    **In simple words:** The machine really cost 1,00,000 because fixing it in place is part of its cost. Each year 20,000 is knocked off. After five years nothing is left in the books, so whatever the scrap dealer pays is pure gain.
+  - |
+    **Hook:** **Erection is added to cost.** Straight line at 20 % means life = 5 years, same amount every year. Book value nil, so sale price = profit.
+"2024-071-q15":
+  "a": |
+    A **reserve** is an amount set aside out of profits or other surpluses to strengthen the financial position of the business and to meet future needs or unknown contingencies. It is an **appropriation of profit**, not a charge against profit, and it belongs to the owners. It is shown on the liabilities side under "Reserves and Surplus".
+
+    **Types of reserves**
+
+    1. **Revenue reserves** - created out of revenue profits (normal trading profit). They are available for dividend.
+       - **General reserve** - not for any specific purpose; strengthens the business and can meet any future loss or expansion.
+       - **Specific reserve** - for a definite purpose, for example dividend equalisation reserve, debenture redemption reserve, investment fluctuation reserve, workmen's compensation fund.
+    2. **Capital reserves** - created out of capital profits, not available for dividend. Sources: profit on sale of fixed assets, profit on revaluation of assets, premium on issue of shares or debentures, profit on forfeited shares reissued, profit prior to incorporation, capital redemption reserve.
+    3. **Secret reserve** - a reserve that exists but is not shown in the balance sheet. It is created by undervaluing assets, overvaluing liabilities, charging excess depreciation or excess provisions. Banks and insurance companies traditionally kept them.
+
+    A reserve invested outside the business in securities is called a **reserve fund**.
+
+    **Reserve vs provision:** a provision is a charge against profit for a known liability or loss of uncertain amount (for example provision for doubtful debts); a reserve is made only when there is profit.
+  "more":
+  - |
+    **In simple words:** A reserve is the business's savings pot. Out of this year's profit, a part is kept back instead of being handed to the owners, so that tomorrow's shocks or growth can be paid for.
+  - |
+    **Hook:** **R-C-S**: Revenue (general and specific), Capital, Secret. Provision is made "above the line" even in a loss; reserve is made "below the line" only from profit.
+"2024-071-q16":
+  "a": |
+    **Journal of Anil (drawer)**
+
+    | Date | Particulars | Dr (Rs.) | Cr (Rs.) |
+    |---|---|---|---|
+    | 1.4.2021 | Bills Receivable A/c Dr | 10,000 | |
+    | | To Binil A/c | | 10,000 |
+    | | *(Bill drawn on Binil for 2 months accepted)* | | |
+    | 2.4.2021 | Bank A/c Dr | 9,850 | |
+    | | Discount A/c Dr | 150 | |
+    | | To Bills Receivable A/c | | 10,000 |
+    | | *(Bill discounted with bank)* | | |
+    | 4.6.2021 | **No entry** | | |
+    | | *(Bill met by Binil on due date; the bank collects it)* | | |
+
+    Due date = 1 June 2021 + 3 days of grace = 4 June 2021. When a discounted bill is honoured, Anil has nothing to record because the bill is no longer with him and his liability on it simply ends. The discount of Rs. 150 is an expense transferred to the profit and loss account.
+
+    (It is assumed that Binil already owed Anil Rs. 10,000 for goods sold earlier.)
+  "steps":
+  - "**Step 1.** On acceptance: Bills Receivable Dr 10,000, To Binil 10,000."
+  - "**Step 2.** Discount = 10,000 - 9,850 = 150."
+  - "**Step 3.** On discounting: Bank Dr 9,850, Discount Dr 150, To Bills Receivable 10,000."
+  - "**Step 4.** On maturity the bill is paid by Binil to the bank. In Anil's books: no entry."
+  "more":
+  - |
+    **In simple words:** Anil got a written promise from Binil, sold that promise to the bank for 9,850 and lost 150 as the bank's fee. When Binil paid the bank on the due date, the story ended for Anil, so he writes nothing.
+  - |
+    **Hook:** **Discounted + honoured = no entry for the drawer.** Only two entries: receive the bill, discount the bill. Do not forget the 3 days of grace when asked for the due date.
+"2024-071-q17":
+  "a": |
+    A shipping company treats each voyage as a separate unit and prepares a **Voyage Account** for it. Profit is found in these steps:
+
+    1. **Credit the earnings of the voyage:** freight on cargo carried (outward and return), primage (a percentage added to freight), and passage money from passengers.
+    2. **Debit the direct expenses of the voyage:** port charges and harbour dues, stevedoring, coal, diesel and stores consumed (opening stock + purchases - closing stock), wages and salaries of crew, captain's expenses, and passenger expenses such as food.
+    3. **Debit commissions:** address commission and brokerage (usually a percentage of freight including primage), and manager's commission on profit.
+    4. **Debit time-based charges in proportion to the length of the voyage:** insurance of the ship (annual premium x voyage days / 365), insurance of freight, depreciation of the ship, and a share of overheads.
+    5. **Balance:** excess of credit over debit is **profit on voyage**, transferred to the general profit and loss account; the reverse is a loss.
+    6. **Incomplete voyage:** if the voyage is not finished at the closing date, incomes received and expenses incurred are apportioned and carried forward as **voyage in progress**, or a reserve is created for the unfinished part.
+
+    **Specimen**
+
+    | Dr | Rs. | Cr | Rs. |
+    |---|---|---|---|
+    | To Port charges | 20,000 | By Freight | 4,00,000 |
+    | To Coal and stores consumed | 80,000 | By Primage (10 %) | 40,000 |
+    | To Wages and salaries | 60,000 | By Passage money | 60,000 |
+    | To Insurance (proportionate) | 15,000 | | |
+    | To Depreciation (proportionate) | 25,000 | | |
+    | To Address commission and brokerage | 22,000 | | |
+    | To Profit on voyage | 2,78,000 | | |
+    | | **5,00,000** | | **5,00,000** |
+  "more":
+  - |
+    **In simple words:** For every trip the company lists what the trip earned and what the trip cost. Yearly costs like insurance and wear of the ship are charged only for the days the trip took. What is left is the trip's profit.
+  - |
+    **Hook:** **Earn - Spend - Share of time costs = Voyage profit.** Yearly items are always multiplied by voyage period / 12 months. Examiners love that step.
+"2024-071-q18":
+  "a": |
+    **(a) Address commission**
+
+    Address commission is a commission paid by the shipowner to the **charterer** (the person who hires the ship or space in it), or to his agent, for the work of arranging and loading the cargo. It is in effect a rebate on the freight. It is calculated as a percentage of the freight, normally on **freight including primage**, and is debited to the voyage account as an expense. It is different from **brokerage**, which is paid to the ship broker who brings the cargo business.
+
+    Example: freight 4,00,000, primage 10 %, address commission 5 %. Commission = 5 % of 4,40,000 = Rs. 22,000.
+
+    **(b) Passage money**
+
+    Passage money is the fare collected by a shipping company from **passengers** for carrying them on a voyage. It is an income of the voyage and is credited to the voyage account along with freight. Expenses on passengers such as food and service are debited to the voyage account. If passage money has been received for a part of the journey not yet completed at the closing date, the proportionate amount is carried forward as income received in advance.
+  "more":
+  - |
+    **In simple words:** Address commission is the discount the ship owner gives back to the party who hired the ship. Passage money is simply the ticket money from passengers.
+  - |
+    **Hook:** **Address = commission to the charterer (expense, debit). Passage = ticket fare (income, credit).** Cargo pays freight; people pay passage.
+"2024-071-q19":
+  "a": |
+    A **self-balancing ledger** system is one in which each ledger (debtors, creditors and general) contains an adjustment (control) account so that a separate trial balance can be prepared for each ledger.
+
+    **Advantages**
+
+    1. **Easy location of errors** - an error is confined to the ledger whose trial balance does not agree, so only that ledger needs checking. This saves time and labour.
+    2. **Independent balancing** - each ledger can be balanced on its own without waiting for the others.
+    3. **Division of work and fixing responsibility** - different clerks keep different ledgers and each is answerable for his own ledger.
+    4. **Internal check and prevention of fraud** - the adjustment accounts are written by a person other than the ledger-keeper, which works as a check on mistakes and manipulation.
+    5. **Quick information** - total debtors and total creditors are available at once from the adjustment accounts without listing individual balances.
+    6. **Speedy final accounts** - interim and final accounts can be prepared quickly from the general ledger alone.
+    7. **Useful for large concerns** - makes handling of thousands of personal accounts manageable and helps the auditor through test checking.
+  "more":
+  - |
+    **In simple words:** Instead of one giant set of books that must agree as a whole, each book is made to agree by itself. If one book is wrong you search only that book, and each clerk owns his own book's mistakes.
+  - |
+    **Hook:** **L-I-D-F-Q**: Locate errors, Independent balancing, Division of work, Fraud check, Quick totals. Self-balancing has adjustment accounts in every ledger; sectional balancing has control accounts only in the general ledger.
+"2024-071-q20":
+  "a": |
+    **Subscription to be credited to Income and Expenditure Account**
+
+    | Particulars | Rs. |
+    |---|---|
+    | Subscription received during the year | 1,19,000 |
+    | Less: received for the previous year (arrears) | (9,000) |
+    | Less: received for the succeeding year (advance) | (10,000) |
+    | Received for the current year | 1,00,000 |
+    | Add: subscription due (outstanding) for the current year | 8,000 |
+    | **Income from subscription for the year ending 31.03.2021** | **1,08,000** |
+
+    The Income and Expenditure Account is on accrual basis, so only the subscription that belongs to the current year is taken, whether received or not. In the balance sheet, Rs. 8,000 outstanding is an asset and Rs. 10,000 received in advance is a liability.
+  "steps":
+  - "**Step 1.** Start with cash received: 1,19,000."
+  - "**Step 2.** Remove what belongs to the previous year: 1,19,000 - 9,000 = 1,10,000."
+  - "**Step 3.** Remove what belongs to next year (advance): 1,10,000 - 10,000 = 1,00,000."
+  - "**Step 4.** Add current-year subscription still due: 1,00,000 + 8,000 = **1,08,000**."
+  - "**Step 5.** Balance sheet: outstanding 8,000 on assets side, advance 10,000 on liabilities side."
+  "more":
+  - |
+    **In simple words:** Count only this year's subscription. Throw out money that came in for last year and for next year. Add money that members still owe for this year.
+  - |
+    **Hook:** **Cash received - last year's - next year's + this year's dues.** 119 - 9 - 10 + 8 = 108.
+"2024-071-q21":
+  "a": |
+    **Cost Sheet of ABC Ltd. for the month of March (Output: 1,000 units)** - figures imaginary
+
+    | Particulars | Total (Rs.) | Per unit (Rs.) |
+    |---|---|---|
+    | Opening stock of raw materials | 20,000 | |
+    | Add: Purchases | 1,00,000 | |
+    | Add: Carriage inward | 5,000 | |
+    | Less: Closing stock of raw materials | (25,000) | |
+    | **Direct materials consumed** | 1,00,000 | 100 |
+    | Direct wages | 60,000 | 60 |
+    | Direct expenses | 10,000 | 10 |
+    | **PRIME COST** | **1,70,000** | **170** |
+    | Add: Factory overheads (power, factory rent, depreciation of plant, indirect wages) | 40,000 | 40 |
+    | Add: Opening work in progress | 10,000 | |
+    | Less: Closing work in progress | (10,000) | |
+    | **WORKS (FACTORY) COST** | **2,10,000** | **210** |
+    | Add: Office and administration overheads | 30,000 | 30 |
+    | **COST OF PRODUCTION** | **2,40,000** | **240** |
+    | Add: Opening stock of finished goods | 24,000 | |
+    | Less: Closing stock of finished goods | (24,000) | |
+    | **COST OF GOODS SOLD** | **2,40,000** | **240** |
+    | Add: Selling and distribution overheads | 20,000 | 20 |
+    | **COST OF SALES (TOTAL COST)** | **2,60,000** | **260** |
+    | Add: Profit (25 % on cost) | 65,000 | 65 |
+    | **SALES** | **3,25,000** | **325** |
+
+    A cost sheet is a statement that shows the total cost and cost per unit of output for a period, built up stage by stage.
+  "more":
+  - |
+    **In simple words:** A cost sheet is a staircase. Start with the direct costs, then add factory costs, then office costs, then selling costs. The top step is total cost. Add profit and you get the selling price.
+  - |
+    **Hook:** **P-W-C-T-S**: Prime cost, Works cost, Cost of production, Total cost, Sales. Stock adjustments: raw material before prime cost, work in progress before works cost, finished goods after cost of production.
+"2024-071-q22":
+  "a": |
+    | Basis | Manufacturing Account | Trading Account |
+    |---|---|---|
+    | Purpose | To find the **cost of goods manufactured** | To find the **gross profit or gross loss** |
+    | Who prepares | Only manufacturing concerns | Both trading and manufacturing concerns |
+    | Stocks dealt with | Raw materials and work in progress | Finished goods |
+    | Items debited | Raw materials consumed, direct wages, factory expenses such as power, fuel, factory rent, depreciation of plant | Opening stock of finished goods, cost of production (or purchases), carriage inward on finished goods |
+    | Items credited | Sale of scrap, closing work in progress | Sales and closing stock of finished goods |
+    | Sales | Not shown | Shown |
+    | Balance | Cost of production, transferred to trading account | Gross profit or loss, transferred to profit and loss account |
+    | Order | Prepared first | Prepared after the manufacturing account |
+    | Relation | It is a part of, and feeds, the trading account | It depends on the manufacturing account for cost of goods produced |
+
+    In short, the manufacturing account covers the factory stage (making), and the trading account covers the selling stage (buying or making versus selling).
+  "more":
+  - |
+    **In simple words:** The manufacturing account answers "what did it cost to make the goods?". The trading account answers "what did we gain by selling the goods?". The first one hands its answer to the second.
+  - |
+    **Hook:** **Manufacturing = cost of making. Trading = gross profit on selling.** Raw material and work in progress live in manufacturing; finished goods live in trading.
+"2024-071-q23":
+  "a": |
+    **Waste** (in cost accounting) is the portion of raw material that is lost in the course of processing, storage or handling and which has **no recoverable or sale value**. Examples: evaporation, shrinkage, smoke, dust, gases and chemical loss. It differs from **scrap**, which has a small sale value, and **spoilage**, which is damaged output.
+
+    **Types of waste**
+
+    1. **Normal waste** - unavoidable loss that is inherent in the process and expected even under efficient working, for example evaporation of liquid. It is estimated in advance as a percentage of input.
+    2. **Abnormal waste** - loss in excess of the normal limit, caused by carelessness, defective material, bad plant, accident, fire or theft. It is avoidable and controllable.
+
+    Waste may also be **visible** (dust, residue, sawdust thrown away) or **invisible** (evaporation, shrinkage, loss of weight).
+
+    **Accounting treatment**
+
+    - **Normal waste:** its cost is absorbed by the good units. No separate value is given to waste units; total cost is divided by the good output, so cost per good unit rises. In process accounts, the units are shown on the credit side with nil value (if any waste is saleable, the realisable value is credited to the process).
+    - **Abnormal waste:** valued at the same rate as good units (normal cost / normal output), credited to the process account, debited to an **Abnormal Loss (Waste) Account**, and finally written off to the **Costing Profit and Loss Account**. It is not allowed to inflate the cost of good production.
+
+    **Control:** set standards for waste, report actual waste regularly and investigate variances.
+  "more":
+  - |
+    **In simple words:** Waste is material that just disappears or is useless, with no resale value. A little loss is natural and is simply spread over the good pieces. A loss bigger than natural is somebody's fault, so it is shown separately as a loss and not hidden inside product cost.
+  - |
+    **Hook:** **Normal waste - good units bear it. Abnormal waste - Costing P&L bears it.** Waste has no value; scrap has some value.
+"2024-071-q24":
+  "a": |
+    **Clear profit** is a term used in the accounts of **electricity supply companies** under the Sixth Schedule of the Electricity (Supply) Act, 1948. It is the difference between the **total income** and the **total expenditure plus specific appropriations** of the undertaking for a year.
+
+    **Clear profit = Income - (Expenditure + Special appropriations)**
+
+    It is compared with the **reasonable return** allowed by law. If clear profit exceeds the reasonable return, the surplus (limited to a percentage of the reasonable return) is disposed of in three equal parts: one-third to the company, one-third to a tariffs and dividends control reserve, and one-third to consumers as rebate or lower rates.
+
+    **Incomes considered**
+
+    1. Gross receipts from sale of energy, less discounts allowed.
+    2. Rental of meters and other apparatus hired to consumers.
+    3. Sale and repair of lamps and apparatus.
+    4. Rents, less outgoings not otherwise provided for.
+    5. Transfer fees.
+    6. Interest on investments, fixed and call deposits and bank balances.
+    7. Other general receipts taxable under income tax and arising from the business of electricity supply.
+
+    **Expenditure deducted** includes cost of generation and purchase of energy, distribution and sale expenses, rents, rates and taxes, interest on loans and on security deposits, legal charges, bad debts, auditor's fees, management expenses, depreciation, and contributions to provident fund and bonus.
+
+    **Special appropriations** include previous losses, taxes on income and profits, instalments of intangible assets written down, contribution to contingencies reserve and development reserve.
+  "more":
+  - |
+    **In simple words:** For an electricity company the law does not let it keep whatever it earns. So the law defines a special profit figure, called clear profit, and compares it with a fair return. Anything too far above the fair return must be shared with consumers.
+  - |
+    **Hook:** **Clear profit = Income - Expenditure - Special appropriations** (electricity companies only). Compare with "reasonable return"; the excess is split in thirds.
+"2024-071-q25":
+  "a": |
+    Only **credit purchases of goods meant for resale** go into the purchase day book, at the net amount after trade discount.
+
+    - 15 March, RAK Ltd.: a **cash** purchase, so it goes to the cash book, not here.
+    - 28 March, Anil: Anil bought from XYZ Ltd. on credit, which is a **credit sale** for XYZ and goes to the sales day book.
+    - The date "March 15" is printed one line too early in the question; the 20 % trade discount belongs to the ABC Ltd. invoice.
+
+    **Purchase Day Book of XYZ Ltd. for March 2021**
+
+    | Date | Particulars | Details (Rs.) | Amount (Rs.) |
+    |---|---|---|---|
+    | Mar 4 | **ABC Ltd.** | | |
+    | | 20 Washing machines @ Rs. 10,000 | 2,00,000 | |
+    | | 10 Microwave ovens @ Rs. 8,000 | 80,000 | |
+    | | | 2,80,000 | |
+    | | Less: Trade discount 20 % | (56,000) | 2,24,000 |
+    | Mar 22 | **MN Ltd.** | | |
+    | | 20 Television sets @ Rs. 30,000 | 6,00,000 | |
+    | | 10 Washing machines @ Rs. 10,000 | 1,00,000 | |
+    | | | 7,00,000 | |
+    | | Less: Trade discount 20 % | (1,40,000) | 5,60,000 |
+    | Mar 31 | **Purchases A/c Dr (total)** | | **7,84,000** |
+
+    Posting: ABC Ltd. is credited with 2,24,000 and MN Ltd. with 5,60,000; the total 7,84,000 is debited to Purchases Account.
+
+    (If the examiner intended Anil's entry as a credit purchase by the firm, add 55,000 less 10 % = 49,500 and the total becomes 8,33,500.)
+  "steps":
+  - "**Step 1.** Filter the transactions: keep only credit purchases of goods. ABC (4 March) and MN (22 March) qualify. RAK is cash; Anil is a sale."
+  - "**Step 2.** ABC: 20 x 10,000 = 2,00,000; 10 x 8,000 = 80,000; gross 2,80,000."
+  - "**Step 3.** ABC trade discount 20 % = 56,000. Net = 2,24,000."
+  - "**Step 4.** MN: 20 x 30,000 = 6,00,000; 10 x 10,000 = 1,00,000; gross 7,00,000."
+  - "**Step 5.** MN trade discount 20 % = 1,40,000. Net = 5,60,000."
+  - "**Step 6.** Total of purchase day book = 2,24,000 + 5,60,000 = **7,84,000**, debited to Purchases A/c."
+  "more":
+  - |
+    **In simple words:** The purchase day book is a list of goods bought on credit to sell again. Paid by cash? Not here. Sold to someone? Not here. Write the list price, cut the trade discount, and enter only the net figure.
+  - |
+    **Hook:** **Purchase book = Credit + Goods + Net of trade discount.** The cash trap (RAK) and the sale trap (Anil) are put there on purpose.
+"2024-071-q26":
+  "a": |
+    Day books record only **credit** transactions, so total purchases and total sales must first be found.
+
+    - Credit purchases 4,00,000 = 80 % of total. Total purchases = 4,00,000 / 0.80 = **5,00,000** (cash purchases 1,00,000).
+    - Credit sales 4,00,000 = 50 % of total. Total sales = 4,00,000 / 0.50 = **8,00,000** (cash sales 4,00,000).
+
+    **Trading and Profit and Loss Account of PQR Ltd. for the year ending 31.03.2020**
+
+    | Dr | Rs. | Cr | Rs. |
+    |---|---|---|---|
+    | To Opening stock | 45,000 | By Sales (credit 4,00,000 + cash 4,00,000) | 8,00,000 |
+    | To Purchases (credit 4,00,000 + cash 1,00,000) | 5,00,000 | By Closing stock | 50,000 |
+    | To Carriage on purchases | 5,000 | | |
+    | To **Gross profit c/d** | 3,00,000 | | |
+    | | **8,50,000** | | **8,50,000** |
+    | To Carriage on sales | 3,000 | By Gross profit b/d | 3,00,000 |
+    | To Salary and wages | 20,000 | | |
+    | To **Net profit** | 2,77,000 | | |
+    | | **3,00,000** | | **3,00,000** |
+
+    **Gross profit = Rs. 3,00,000; Net profit = Rs. 2,77,000.**
+
+    Notes: "Salary and wages" is treated as an indirect expense and taken to the profit and loss account (when the wording is "wages and salaries" it goes to trading account). Carriage on purchases is a direct expense; carriage on sales is a selling expense.
+
+    (If the day book totals were taken as total purchases and sales without grossing up, gross profit would be nil and there would be a net loss of 23,000, but that ignores the 80 % and 50 % information.)
+  "steps":
+  - "**Step 1.** Total purchases = 4,00,000 / 80 % = 5,00,000."
+  - "**Step 2.** Total sales = 4,00,000 / 50 % = 8,00,000."
+  - "**Step 3.** Trading debit: 45,000 + 5,00,000 + 5,000 = 5,50,000."
+  - "**Step 4.** Trading credit: 8,00,000 + 50,000 = 8,50,000."
+  - "**Step 5.** Gross profit = 8,50,000 - 5,50,000 = **3,00,000**."
+  - "**Step 6.** Profit and loss: 3,00,000 - 3,000 (carriage on sales) - 20,000 (salary and wages) = **2,77,000** net profit."
+  "more":
+  - |
+    **In simple words:** The day book figures show only the credit part. The question tells you what share the credit part is, so first blow each figure up to the full amount. Then put buying costs against sales to get gross profit, and take away running expenses to get net profit.
+  - |
+    **Hook:** **Day book = credit only.** Divide by the credit share: 4,00,000 / 0.8 and 4,00,000 / 0.5. And "Salary first - P&L; Wages first - Trading".
+"2024-071-q27":
+  "a": |
+    Each draws a bill of Rs. 10,000 on the other for mutual accommodation, each discounts the bill he holds and keeps the money, and on the due date (4 July 2021 with days of grace) each pays his own acceptance. Discount on each bill = 10,000 - 9,800 = Rs. 200.
+
+    **Journal of Suresh**
+
+    | Date | Particulars | Dr (Rs.) | Cr (Rs.) |
+    |---|---|---|---|
+    | 1.4.2021 | Bills Receivable A/c Dr | 10,000 | |
+    | | To Ramesh A/c | | 10,000 |
+    | | *(Ramesh's acceptance received)* | | |
+    | 1.4.2021 | Ramesh A/c Dr | 10,000 | |
+    | | To Bills Payable A/c | | 10,000 |
+    | | *(Ramesh's bill accepted)* | | |
+    | 2.4.2021 | Bank A/c Dr | 9,800 | |
+    | | Discount A/c Dr | 200 | |
+    | | To Bills Receivable A/c | | 10,000 |
+    | | *(Bill discounted with bank)* | | |
+    | 4.7.2021 | Bills Payable A/c Dr | 10,000 | |
+    | | To Bank A/c | | 10,000 |
+    | | *(Own acceptance met on maturity)* | | |
+
+    **Journal of Ramesh**
+
+    | Date | Particulars | Dr (Rs.) | Cr (Rs.) |
+    |---|---|---|---|
+    | 1.4.2021 | Bills Receivable A/c Dr | 10,000 | |
+    | | To Suresh A/c | | 10,000 |
+    | | *(Suresh's acceptance received)* | | |
+    | 1.4.2021 | Suresh A/c Dr | 10,000 | |
+    | | To Bills Payable A/c | | 10,000 |
+    | | *(Suresh's bill accepted)* | | |
+    | 2.4.2021 | Bank A/c Dr | 9,800 | |
+    | | Discount A/c Dr | 200 | |
+    | | To Bills Receivable A/c | | 10,000 |
+    | | *(Bill discounted with bank)* | | |
+    | 4.7.2021 | Bills Payable A/c Dr | 10,000 | |
+    | | To Bank A/c | | 10,000 |
+    | | *(Own acceptance met on maturity)* | | |
+
+    The personal accounts cancel out (debit 10,000 and credit 10,000), so nothing is due between them. Each bears his own discount of Rs. 200, which is the cost of using Rs. 9,800 for three months. No entry is needed for the bill each one discounted, because it was honoured.
+  "steps":
+  - "**Step 1.** Each receives the other's acceptance: Bills Receivable Dr 10,000, To the other party."
+  - "**Step 2.** Each accepts the other's bill: the other party Dr 10,000, To Bills Payable."
+  - "**Step 3.** Each discounts: Bank Dr 9,800, Discount Dr 200, To Bills Receivable 10,000."
+  - "**Step 4.** On maturity each pays his own acceptance: Bills Payable Dr 10,000, To Bank 10,000."
+  - "**Step 5.** Check: personal accounts are nil in both books; each has lost 200 as discount."
+  "more":
+  - |
+    **In simple words:** Two friends both need cash. Each signs a promise to pay the other, each sells the other's promise to his bank and gets 9,800. Three months later each pays his own promise of 10,000. In effect each borrowed 9,800 from a bank and paid 200 as interest.
+  - |
+    **Hook:** **Accommodation bill = bill for loan, not for goods.** Mutual case: four entries each and the books are mirror images. Each bears his own discount.
+"2024-071-q28":
+  "a": |
+    | Basis | Receipts and Payments Account | Income and Expenditure Account |
+    |---|---|---|
+    | Nature | A **real account**; a summary of the cash book | A **nominal account**; like a profit and loss account |
+    | Basis of accounting | Cash basis | Accrual basis |
+    | Sides | Debit = receipts, Credit = payments | Debit = expenditure, Credit = income |
+    | Capital and revenue | Records **both** capital and revenue items | Records **only revenue** items |
+    | Period | Includes amounts of previous, current and future years actually received or paid | Includes only items relating to the **current year**, received or not, paid or not |
+    | Opening balance | Starts with opening cash and bank balance | No opening balance |
+    | Closing balance | Closing cash and bank balance, carried forward to next year | Surplus or deficit, transferred to capital fund |
+    | Adjustments | Outstanding and prepaid items are ignored | Outstanding, prepaid, accrued and advance items are adjusted |
+    | Non-cash items | Depreciation, bad debts and similar items are not shown | Depreciation and other non-cash expenses are shown |
+    | Balance sheet | Need not be accompanied by a balance sheet | Always accompanied by a balance sheet |
+    | Double entry | Not part of the double entry system; only a summary | Prepared under the double entry system |
+    | Purpose | To show cash position and summary of cash transactions | To show the surplus or deficit from the year's activities |
+
+    **Example:** subscription received 1,19,000 (including 9,000 for last year and 10,000 for next year) appears in full in the Receipts and Payments Account, but only 1,00,000 plus current dues appears as income in the Income and Expenditure Account.
+
+    Both are prepared by **not-for-profit organisations** such as clubs, societies and hospitals.
+  "more":
+  - |
+    **In simple words:** The first account is a cash diary: every rupee that came in or went out, whatever it was for. The second is the club's profit and loss statement: only this year's incomes and expenses, to see whether the club ran a surplus or a deficit.
+  - |
+    **Hook:** **R&P = Real, cash, all items, ends in cash balance. I&E = Nominal, accrual, revenue only, ends in surplus or deficit.**
+"2024-071-q29":
+  "a": |
+    **Reconciliation Statement** (or Memorandum Reconciliation Account) agrees the profit shown by cost accounts with the profit shown by financial accounts.
+
+    **Proforma (starting with profit as per cost accounts)**
+
+    | Particulars | Rs. | Rs. |
+    |---|---|---|
+    | **Profit as per cost accounts** | | xxx |
+    | **Add:** | | |
+    | 1. Over-absorption of overheads in cost accounts (factory, office, selling) | xx | |
+    | 2. Incomes shown only in financial accounts: interest and dividend received, rent received, transfer fees, profit on sale of assets or investments | xx | |
+    | 3. Over-valuation of opening stock in cost accounts | xx | |
+    | 4. Under-valuation of closing stock in cost accounts | xx | |
+    | 5. Notional charges in cost accounts only (interest on capital, rent of own premises) | xx | |
+    | 6. Excess depreciation charged in cost accounts | xx | xxx |
+    | | | xxx |
+    | **Less:** | | |
+    | 1. Under-absorption of overheads in cost accounts | xx | |
+    | 2. Expenses shown only in financial accounts: loss on sale of assets, interest on loans, fines and penalties, donations, goodwill and preliminary expenses written off, income tax, dividend paid, transfer to reserves | xx | |
+    | 3. Under-valuation of opening stock in cost accounts | xx | |
+    | 4. Over-valuation of closing stock in cost accounts | xx | |
+    | 5. Depreciation under-charged in cost accounts | xx | (xxx) |
+    | **Profit as per financial accounts** | | **xxx** |
+
+    **Rule:** start with one profit; **add** every item that has made the starting profit **lower** than the other profit, and **deduct** every item that has made it **higher**. If the start is profit as per financial accounts, all additions and deductions are reversed. If the start is a loss, treat it as a negative figure.
+
+    **Need:** it checks the arithmetical accuracy of both sets of books, explains the reasons for the difference, and helps management control.
+  "more":
+  - |
+    **In simple words:** Two sets of books give two different profits for the same year. The statement is a bridge: begin with one profit, add what that book undercounted, subtract what it overcounted, and you land on the other profit.
+  - |
+    **Hook:** Starting from cost profit: **Over-absorbed - add; Under-absorbed - less.** Stock: opening over-valued - add; closing over-valued - less. "Whatever made cost profit smaller comes back".
+"2024-071-q30":
+  "a": |
+    **XYZ Electricity Supply Co. Ltd.**
+    **Receipts and Expenditure on Capital Account for the year ended 31.03.2021** (model with imaginary figures)
+
+    | Expenditure | Up to 31.3.2020 (Rs.) | During the year (Rs.) | Total (Rs.) | Receipts | Up to 31.3.2020 (Rs.) | During the year (Rs.) | Total (Rs.) |
+    |---|---|---|---|---|---|---|---|
+    | To Land | 5,00,000 | - | 5,00,000 | By Equity share capital | 30,00,000 | 7,50,000 | 37,50,000 |
+    | To Buildings | 8,00,000 | 1,00,000 | 9,00,000 | By Preference share capital | 10,00,000 | - | 10,00,000 |
+    | To Plant and machinery | 20,00,000 | 4,00,000 | 24,00,000 | By Debentures | 8,00,000 | 2,00,000 | 10,00,000 |
+    | To Mains and distribution lines | 12,00,000 | 3,00,000 | 15,00,000 | By Loans (capital) | 2,00,000 | - | 2,00,000 |
+    | To Transformers and meters | 3,00,000 | 1,00,000 | 4,00,000 | By Consumers' contributions for service lines | - | 50,000 | 50,000 |
+    | To Electrical instruments | 1,00,000 | 50,000 | 1,50,000 | | | | |
+    | To Preliminary and legal expenses | 50,000 | - | 50,000 | | | | |
+    | **Total expenditure** | **49,50,000** | **9,50,000** | **59,00,000** | | | | |
+    | To Balance of capital account carried to General Balance Sheet | | | 1,00,000 | | | | |
+    | | | | **60,00,000** | **Total receipts** | **50,00,000** | **10,00,000** | **60,00,000** |
+
+    Receipts to date (Rs. 60,00,000) are more than capital expenditure to date (Rs. 59,00,000), so the **credit balance of Rs. 1,00,000** is carried to the General Balance Sheet. If expenditure were more, the debit balance would appear on the receipts side instead.
+
+    **Points to note**
+    - It is the first part of the balance sheet under the **double account system**.
+    - The expenditure side shows fixed assets at **original cost**; depreciation is not deducted here but kept in a depreciation fund in the general balance sheet.
+    - The receipts side shows all long-term funds raised: shares, debentures and capital loans.
+    - Three columns on each side show the position up to the previous year, the changes in the year, and the total to date.
+    - The balance (receipts more than expenditure = credit balance; expenditure more = debit balance) is carried to the **General Balance Sheet**, which also shows current assets, current liabilities, reserves and the net revenue account balance.
+  "more":
+  - |
+    **In simple words:** It is a two-sided table. Right side: all long-term money the company collected. Left side: all the fixed things it built or bought with that money. Each side shows "till last year", "this year" and "total". The gap between the two sides goes to the second, general balance sheet.
+  - |
+    **Hook:** **Capital account = capital raised vs capital sunk, in 3 columns** (Up to last year, During the year, Total). Assets at cost, never net of depreciation.
