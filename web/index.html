@@ -4,17 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PSC Mains Prep</title>
-<meta name="description" content="Kerala PSC descriptive (mains) exam courses built from past question papers: ranked topics, notes, mind maps, mnemonics, model answers, spaced-repetition flashcards and timed answer practice.">
+<meta name="description" content="Kerala PSC descriptive (mains) exam prep as a game: ranked topics, mind maps, memory tricks, quiz rounds, flashcards and timed answer practice, built from real past papers.">
+<meta name="theme-color" content="#6c4cf1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Baloo+Chettan+2:wght@500;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
 </head>
 <body>
 <header class="top">
-  <a href="#/" class="brand">PSC Mains Prep</a>
-  <nav><a href="#/">Courses</a><a href="#/method">Method</a></nav>
+  <a href="#/" class="brand"><span class="logo">🎯</span> PSC Mains Prep</a>
+  <nav>
+    <span class="pill fire" id="hud-streak" title="Days in a row">🔥 0</span>
+    <span class="pill xp" id="hud-xp" title="Your points">⭐ 0</span>
+    <a href="#/method" class="pill link">How it works</a>
+  </nav>
 </header>
 <main id="app"><p class="muted">Loading…</p></main>
-<footer class="foot">Built from Kerala PSC's published descriptive question papers. Not affiliated with Kerala PSC. OCR text may contain errors; check the source PDF.</footer>
+<footer class="foot">Built from Kerala PSC's published descriptive question papers. Not affiliated with Kerala PSC. Scanned text may contain errors; check the source PDF.</footer>
+<div id="toast"></div>
+<canvas id="confetti"></canvas>
 <script src="/app.js"></script>
 </body>
 </html>
