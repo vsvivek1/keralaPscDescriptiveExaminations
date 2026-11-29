@@ -131,7 +131,7 @@ async function course(slug, tab) {
   const done = store.get("done:" + slug, {}), nd = full.topics.filter(t => done[t.name]).length;
   $app.innerHTML = `<a class="back" href="#/">← All exams</a>
     <div class="chead" style="--hue:${PASTEL[hueOf(slug)]}"><div class="ic">${icon(c.name)}</div><div><h1>${esc(c.name)}</h1></div></div>
-    <div class="stats"><span class="stat">📄 ${c.papers} papers (${c.years.join(", ")})</span><span class="stat">❓ ${full.topics.reduce((a, t) => a + t.questions, 0)} questions</span><span class="stat">✅ ${nd}/${full.topics.length} topics done</span>
+    <div class="stats"><span class="stat">📄 ${c.papers} papers (${c.years.join(", ")})</span><span class="stat">❓ ${full.topics.reduce((a, t) => a + t.questions, 0)} questions</span><span class="stat">✅ ${nd}/${full.topics.length} topics done</span>${(na => na ? `<span class="stat">🏅 ${na} answers</span>` : "")(full.topics.reduce((a, t) => a + t.past.filter(q => q.a).length, 0))}
     ${c.syllabus.map((u, i) => `<a class="stat" href="${esc(u)}" target="_blank" rel="noopener">📑 Official syllabus${c.syllabus.length > 1 ? " " + (i + 1) : ""}</a>`).join("")}</div>
     ${c.exam_pattern ? `<p class="muted">${esc(c.exam_pattern)}</p>` : ""}
     ${subSel}
@@ -147,7 +147,8 @@ function mindmap(name, mm) {
   if (!br.length) return "";
   return `<h3>🗺️ Mind map</h3><div class="mm"><div class="root">${esc(name)}</div><div class="stem"></div><div class="br">${br.map(([b, ls], i) => `<div class="b" style="background:${PASTEL[i % 6]}"><b>${esc(b)}</b>${(ls || []).map(l => `<span>• ${esc(l)}</span>`).join("")}</div>`).join("")}</div></div>`;
 }
-const qli = q => `<li><span class="y">${esc(q.y)}</span>${q.m ? `<span class="y t">${q.m} marks</span>` : ""} ${esc(q.t)}</li>`;
+const ansBox = q => q.a ? `<details class="qa"><summary>👀 Show answer</summary><div class="ans">${md(q.a)}</div></details>` : "";
+const qli = q => `<li><span class="y">${esc(q.y)}</span>${q.m ? `<span class="y t">${q.m} marks</span>` : ""} ${esc(q.t)}${ansBox(q)}</li>`;
 
 function tTopics(el, c, maxM) {
   const key = "done:" + c.slug, done = store.get(key, {});
@@ -177,7 +178,7 @@ function tQuestions(el, c) {
   all.forEach(q => (byP[q.p] ||= []).push(q));
   el.innerHTML = `<p class="muted">Every question from the real papers, newest first.</p>` + Object.entries(byP).sort((a, b) => b[0].localeCompare(a[0])).map(([p, qs]) => `
     <h3>📄 ${esc(p.replace(/^(\d{4})-\d{3}-/, "$1 · ").replace(/-/g, " "))}</h3>
-    <ul class="qlist">${qs.map(q => `<li>${q.m ? `<span class="y">${q.m} marks</span>` : ""}<span class="y t">${esc(q.topic)}</span> ${esc(q.t)}</li>`).join("")}</ul>`).join("");
+    <ul class="qlist">${qs.map(q => `<li>${q.m ? `<span class="y">${q.m} marks</span>` : ""}<span class="y t">${esc(q.topic)}</span> ${esc(q.t)}${ansBox(q)}</li>`).join("")}</ul>`).join("");
 }
 
 /* ---------- quiz game (retrieval practice with instant feedback) ---------- */
@@ -259,6 +260,7 @@ function tPractice(el, c) {
       clearInterval(timer);
       const t = q.topic;
       g$("key").innerHTML = `
+        ${q.a ? `<h3>🏅 Model answer</h3><div class="ans">${md(q.a)}</div>` : ""}
         ${t.points.length ? `<h3>⚡ Points a good answer covers</h3><ul class="pts">${t.points.map(p => `<li>${mdi(p)}</li>`).join("")}</ul>` : `<p class="muted">No notes yet for this topic: check your answer against your textbook.</p>`}
         ${t.mnemonic ? `<h3></h3><div class="mn">${esc(t.mnemonic)}</div>` : ""}
         ${t.model_answers.map(a => `<details><summary>🏅 Model answer: ${esc(a.q)}</summary><div class="ans">${md(a.a)}</div></details>`).join("")}

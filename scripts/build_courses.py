@@ -228,6 +228,8 @@ def build_course(name, meta):
     (COURSES / s / "STUDY_GUIDE.md").write_text("\n".join(md) + "\n", encoding="utf-8")
 
     # ---------- site json ----------
+    af = ROOT / "content" / "answers" / f"{s}.yaml"
+    answers = (yaml.safe_load(af.read_text(encoding="utf-8")) or {}) if af.exists() else {}
     data = {
         "name": name, "slug": s, "group": group_of(name),
         "exam_pattern": content.get("exam_pattern", ""),
@@ -241,7 +243,7 @@ def build_course(name, meta):
             "mnemonic": tmap.get(t, {}).get("mnemonic", ""),
             "mindmap": tmap.get(t, {}).get("mindmap", {}),
             "model_answers": tmap.get(t, {}).get("model_answers", []),
-            "past": [{"y": q.get("year"), "m": q["marks"], "t": q["text"], "p": q["paper"]} for q in by_topic.get(t, [])],
+            "past": [dict({"y": q.get("year"), "m": q["marks"], "t": q["text"], "p": q["paper"]}, **({"a": answers[q["id"]].strip()} if q.get("id") in answers else {})) for q in by_topic.get(t, [])],
         } for t in ranked],
         "schedule": sched,
     }
