@@ -108,7 +108,7 @@
     **Part 2: n ∉ O(log n)** (proof by contradiction)
 
     - Suppose n ∈ O(log n). Then there are constants c, n0 with n ≤ c·log n for all n ≥ n0, that is **n/log n ≤ c** for all large n.
-    - But lim (n → ∞) of n/log n = lim of 1/(1/(n·ln 2))·... by L'Hôpital's rule = lim of n·ln 2 = **∞**.
+    - But by L'Hôpital's rule, lim (n → ∞) of n/log₂n = lim of 1 ÷ [1/(n·ln 2)] = lim of n·ln 2 = **∞**.
     - So n/log n grows beyond every constant c: a contradiction. Hence **n ∉ O(log n)**.
 
     **Conclusion:** log n grows strictly slower than n: log n ∈ o(n). Big-O is not symmetric.
