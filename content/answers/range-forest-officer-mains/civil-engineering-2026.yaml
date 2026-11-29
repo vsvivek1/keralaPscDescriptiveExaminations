@@ -15,7 +15,7 @@
     | (b) **Any individual** test result | ≥ fck − 4 N/mm² | **≥ 26 N/mm²** |
 
     - The standard deviation is taken from at least 30 test results; until then the **assumed value for M30 is 5.0 N/mm²** (Table 8).
-    - Later amendments to IS 456 tightened the limits to "fck + 3" and "fck − 3" (mean ≥ 34.1 or 33, individual ≥ 27 N/mm²). State which version you use.
+    - Later amendments to IS 456 tightened the limits to "fck + 3" and "fck − 3" (mean ≥ the greater of 30 + 0.825 s and 33 N/mm²; individual ≥ 27 N/mm²). State which version you use.
     - If the concrete fails these checks, the engineer may order **core tests** (acceptable if average core strength ≥ 85% of fck and no core below 75%) or a **load test**.
 
     **Flexural strength**, when specified, has its own compliance rule (mean of 4 ≥ fck + 0.3 N/mm², each ≥ fck − 0.3 N/mm²).
@@ -785,7 +785,7 @@
 
     **The true collapse load is the smallest W** given by these mechanisms (upper bound theorem).
 
-    **Common textbook case: H = W, V = W, h = L/2 ... or h = L.** For example with **H = W, V = 2W, span L = 2h:**
+    **Worked example of a common textbook case: H = W, V = 2W, span L = 2h.**
     - Beam: 2W × h = 4Mp, so W = 2Mp/h
     - Sway: W h = 4Mp, so W = 4Mp/h
     - Combined: W h + 2W h = 6Mp, so W = 2Mp/h
