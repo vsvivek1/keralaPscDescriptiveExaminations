@@ -1,0 +1,1809 @@
+2026-008-q1:
+  a: |
+    **Characteristic strength (fck):** the 28-day cube strength below which **not more than 5%** of test results are expected to fall. For **M30**, fck = **30 N/mm²**.
+
+    **How a "test result" is obtained (Cl. 15, IS 456:2000)**
+    - Each sample gives **three 150 mm cubes**, tested at 28 days.
+    - Test result = **average of the three**; the individual values must lie within **±15% of the average**, otherwise the result is invalid.
+    - Number of samples depends on the quantity of concrete (1 sample for 1 to 5 m³, 2 for 6 to 15 m³, 3 for 16 to 30 m³, 4 for 31 to 50 m³, and 4 plus one for every extra 50 m³).
+
+    **Compressive strength compliance (Cl. 16.1 and Table 11)** for M20 and above. Both conditions must be met:
+
+    | Condition | Requirement | For M30 |
+    |---|---|---|
+    | (a) Mean of a group of **4 non-overlapping consecutive** test results | ≥ fck + 0.825 × established standard deviation (rounded to nearest 0.5 N/mm²), **or** fck + 4 N/mm², **whichever is greater** | 30 + 0.825 × 5 = 34.1, rounded to 34; and 30 + 4 = 34. So **mean ≥ 34 N/mm²** |
+    | (b) **Any individual** test result | ≥ fck − 4 N/mm² | **≥ 26 N/mm²** |
+
+    - The standard deviation is taken from at least 30 test results; until then the **assumed value for M30 is 5.0 N/mm²** (Table 8).
+    - Later amendments to IS 456 tightened the limits to "fck + 3" and "fck − 3" (mean ≥ 34.1 or 33, individual ≥ 27 N/mm²). State which version you use.
+    - If the concrete fails these checks, the engineer may order **core tests** (acceptable if average core strength ≥ 85% of fck and no core below 75%) or a **load test**.
+
+    **Flexural strength**, when specified, has its own compliance rule (mean of 4 ≥ fck + 0.3 N/mm², each ≥ fck − 0.3 N/mm²).
+  more:
+    - |
+      **In simple words:** M30 does not mean "every cube must be 30". Because cube results scatter, the code checks two things: the **average of four results** must be comfortably above 30 (about 34), and **no single result** may be far below 30 (not under 26).
+    - |
+      **Why the average must be above 30:** if the mean were exactly 30, half the concrete would be weaker than 30. To keep only 5% below, the target mean in mix design is fck + 1.65 s = 30 + 1.65 × 5 = **38.25 N/mm²**. The site acceptance rule (fck + 0.825 s for four results) is the same idea applied to a small group.
+
+      **Memory hook:** "four results, plus four, minus four".
+
+2026-008-q2:
+  a: |
+    **Abrams' water-cement ratio law (Duff Abrams, 1918)**
+
+    For **fully compacted** concrete made with sound aggregates, at a given age and curing, the **strength depends only on the water-cement ratio**: the lower the ratio, the higher the strength.
+
+    **S = A / Bˣ**
+
+    - S = compressive strength, x = water-cement ratio (originally by volume; now by mass)
+    - A, B = empirical constants depending on cement, age, curing and test conditions (Abrams gave A ≈ 96 N/mm², B ≈ 7 for 28 days).
+
+    **Diagram (how to draw it)**
+    - X-axis: water-cement ratio (0.3 to 0.9). Y-axis: compressive strength.
+    - Draw a smooth curve falling from top left to bottom right (a hyperbola-like curve) labelled **"fully compacted concrete"**.
+    - At low w/c (below about 0.35 to 0.4) show two branches leaving the main curve and bending **downwards**: one labelled "hand compaction" and one further left labelled "vibration". They show that very dry mixes cannot be compacted fully, so strength drops.
+    - Mark the dotted continuation of the ideal curve as "insufficiently compacted concrete departs from the law".
+
+    **Why strength falls with more water**
+    - Cement needs only about 0.23 of its mass of water for hydration (about 0.38 with gel water). Extra water leaves **capillary pores** on drying.
+    - Strength is controlled by porosity: each 1% of voids lowers strength by about 5%.
+
+    **Limitations**
+    - Valid only for workable, fully compacted mixes.
+    - Ignores cement type, aggregate-cement ratio, aggregate grading, shape and maximum size, admixtures and degree of hydration.
+
+    **Related ideas**
+    - **Feret's law:** S = K [c / (c + w + a)]², which includes air voids.
+    - **Powers' gel-space ratio:** S = 240 x³ N/mm², which also accounts for degree of hydration and is more general.
+    - IS 456 uses the law by fixing a **maximum w/c ratio** for each exposure (for example 0.45 for severe exposure in RCC).
+  more:
+    - |
+      **In simple words:** water makes concrete easy to place, but every extra drop that the cement does not use leaves a tiny hole when it dries. More holes mean weaker concrete. So strength goes down as the water-cement ratio goes up.
+    - |
+      **Feel the numbers:** going from w/c 0.4 to 0.6 roughly halves the 28-day strength.
+
+      **Why the curve bends down on the left:** a very dry mix is like damp sand; you cannot squeeze the air out, and trapped air weakens it more than the low water helps. That is why the law says "fully compacted".
+
+2026-008-q3:
+  a: |
+    **Reading of the table:** the given columns are Duration, Earliest Start (ES) and Latest Finish (LF). The blanks are Earliest Finish (EF), Latest Start (LS) and Total Float (TF).
+
+    **Formulas:** EF = ES + duration; LS = LF − duration; TF = LS − ES (= LF − EF).
+
+    | Activity | Duration | ES | **EF** | **LS** | LF | **Total float** |
+    |---|---|---|---|---|---|---|
+    | A | 3 | 0 | **3** | **0** | 3 | **0** |
+    | B | 5 | 0 | **5** | **8** | 13 | **8** |
+    | C | 8 | 0 | **8** | **9** | 17 | **9** |
+    | D | 1 | 3 | **4** | **9** | 10 | **6** |
+    | E | 4 | 3 | **7** | **4** | 8 | **1** |
+
+    Activity **A has zero total float**, so it is a **critical activity**.
+  steps:
+    - |
+      **Step 1. Write the three formulas.**
+
+      - Earliest finish EF = ES + duration
+      - Latest start LS = LF − duration
+      - Total float TF = LS − ES (the same as LF − EF)
+    - |
+      **Step 2. Earliest finish times.**
+
+      A: 0 + 3 = 3. B: 0 + 5 = 5. C: 0 + 8 = 8. D: 3 + 1 = 4. E: 3 + 4 = 7.
+    - |
+      **Step 3. Latest start times.**
+
+      A: 3 − 3 = 0. B: 13 − 5 = 8. C: 17 − 8 = 9. D: 10 − 1 = 9. E: 8 − 4 = 4.
+    - |
+      **Step 4. Total floats.**
+
+      A: 0 − 0 = 0. B: 8 − 0 = 8. C: 9 − 0 = 9. D: 9 − 3 = 6. E: 4 − 3 = 1.
+    - |
+      **Step 5. Check.**
+
+      TF must also equal LF − EF: A 3 − 3 = 0, B 13 − 5 = 8, C 17 − 8 = 9, D 10 − 4 = 6, E 8 − 7 = 1. All agree. A is critical because its float is zero.
+  more:
+    - |
+      **In simple words:** "earliest" times say how soon a job can happen; "latest" times say how late it can happen without delaying the project. The gap between them is the float, the spare time of that job.
+    - |
+      **Everyday picture:** your class starts at 9:00 and you can reach by 8:20 at the earliest. You have 40 minutes of float. A job with zero float is like arriving exactly at the bell: any delay makes the whole project late. Such jobs form the **critical path**.
+
+2026-008-q4:
+  a: |
+    **Cubical content method:** cost = volume of building × rate per m³, then add the percentage provisions.
+
+    - Volume = plinth area × number of floors × storey height = 1000 × 4 × 3.6 = **14,400 m³** (G+3 means 4 floors)
+    - Building cost = 14,400 × 2000 = Rs. 2,88,00,000 = **Rs. 2.88 crore**
+
+    | Item | % of building cost | Amount (Rs. crore) |
+    |---|---|---|
+    | Building cost | | 2.880 |
+    | Water supply and sanitary | 10% | 0.288 |
+    | Electrification | 5% | 0.144 |
+    | Fluctuation of rates | 5% | 0.144 |
+    | Contractor's profit | 10% | 0.288 |
+    | Petty supervision and contingencies | 2.5% | 0.072 |
+    | **Total** | 32.5% | **3.816** |
+
+    **Rough estimate ≈ Rs. 3.82 crore** (all percentages taken on the basic building cost).
+
+    *Note:* if profit and contingencies are instead applied on the sub-total after services and fluctuation (2.88 × 1.20 = 3.456), the total is 3.456 × 1.125 = Rs. 3.89 crore. State your assumption in the exam.
+  steps:
+    - |
+      **Step 1. Count floors and find the volume.**
+
+      G+3 = ground + 3 upper floors = 4 floors. Total height = 4 × 3.6 = 14.4 m.
+
+      Volume = 1000 m² × 14.4 m = 14,400 m³.
+    - |
+      **Step 2. Basic building cost.**
+
+      14,400 m³ × Rs. 2000 per m³ = Rs. 2,88,00,000 = Rs. 2.88 crore.
+    - |
+      **Step 3. Add the percentage provisions.**
+
+      Total percentage = 10 + 5 + 5 + 10 + 2.5 = 32.5%.
+
+      Extra = 0.325 × 2.88 = Rs. 0.936 crore.
+    - |
+      **Step 4. Total and check.**
+
+      Total = 2.88 + 0.936 = **Rs. 3.816 crore ≈ Rs. 3.82 crore**.
+
+      Check: 2.88 × 1.325 = 3.816. Correct.
+  more:
+    - |
+      **In simple words:** find how many cubic metres of "building box" there are, multiply by the cost of one cubic metre, then add a bit extra for pipes, wiring, price rise, the contractor's profit and small unforeseen items.
+    - |
+      **Why cubic content and not plinth area:** two buildings with the same floor area but different storey heights cost differently. The cubic method captures height, so it is a little more accurate than the plinth-area method for a rough (approximate) estimate.
+
+      **Unit trap:** 1 crore = 10⁷ rupees. 2,88,00,000 ÷ 10⁷ = 2.88.
+
+2026-008-q5:
+  a: |
+    **Straight-line method:** the same amount is written off every year.
+
+    - Annual depreciation D = (Cost − Scrap value) / Life = (1,00,000 − 10,000) / 10 = **Rs. 9,000 per year**
+    - The onset of the 5th year means **4 full years** have passed.
+    - Book value = 1,00,000 − 4 × 9,000 = **Rs. 64,000**
+  steps:
+    - |
+      **Step 1. Depreciable amount.**
+
+      Cost − scrap = 1,00,000 − 10,000 = Rs. 90,000.
+    - |
+      **Step 2. Annual depreciation.**
+
+      90,000 ÷ 10 years = Rs. 9,000 each year.
+    - |
+      **Step 3. Decide how many years have passed.**
+
+      "Onset of the 5th operational year" = end of year 4, so 4 years of depreciation.
+    - |
+      **Step 4. Book value.**
+
+      1,00,000 − (4 × 9,000) = 1,00,000 − 36,000 = **Rs. 64,000**.
+    - |
+      **Step 5. Check.**
+
+      After 10 years: 1,00,000 − 90,000 = 10,000 = scrap value. Correct.
+  more:
+    - |
+      **In simple words:** the instrument loses Rs. 90,000 of value over 10 years, so Rs. 9,000 every year. Just before year 5 starts, four such chunks are gone.
+    - |
+      **The trap in the wording:** the "onset of the 5th year" is not the end of the 5th year. At the end of the 5th year the value would be Rs. 55,000.
+
+      **Compare:** in the declining-balance method the loss is a fixed percentage of the remaining value, so it is big at first and small later; straight-line is a straight sloping line on a graph.
+
+2026-008-q6:
+  a: |
+    **Simpson's one-third rule** (needs an odd number of offsets; here 7 offsets, 6 intervals):
+
+    **Area = (d/3) × [(first + last) + 4 × (sum of even offsets) + 2 × (sum of remaining odd offsets)]**
+
+    - d = 10 m
+    - First + last = 0 + 0 = 0
+    - Even offsets (2nd, 4th, 6th) = 4.0 + 8.1 + 4.9 = 17.0
+    - Odd offsets (3rd, 5th) = 5.2 + 7.8 = 13.0
+
+    Area = (10/3) × [0 + 4 × 17.0 + 2 × 13.0] = (10/3) × 94 = **313.33 m²**
+  steps:
+    - |
+      **Step 1. Check that Simpson's rule applies.**
+
+      Offsets: 0, 4.0, 5.2, 8.1, 7.8, 4.9, 0. That is 7 offsets (odd), so 6 equal intervals (even). The rule applies directly.
+    - |
+      **Step 2. Group the offsets.**
+
+      - End offsets: 0 and 0, sum 0
+      - Even-numbered (2nd, 4th, 6th): 4.0 + 8.1 + 4.9 = 17.0
+      - Odd-numbered in between (3rd, 5th): 5.2 + 7.8 = 13.0
+    - |
+      **Step 3. Apply the rule.**
+
+      Area = (10/3) × [0 + 4(17.0) + 2(13.0)] = (10/3) × [68 + 26] = (10/3) × 94.
+    - |
+      **Step 4. Result.**
+
+      Area = 940 / 3 = **313.33 m²**.
+    - |
+      **Step 5. Rough check with the trapezoidal rule.**
+
+      Area = 10 × [0/2 + 4.0 + 5.2 + 8.1 + 7.8 + 4.9 + 0/2] = 10 × 30 = 300 m². Simpson's value is a little higher, as expected for a boundary that bulges outward.
+  more:
+    - |
+      **In simple words:** the trapezoidal rule joins the tops of the offsets with straight lines. Simpson's rule joins them with gentle curves (parabolas), which fits a curved canal bed better. The pattern of multipliers is 1, 4, 2, 4, 2, 4, 1.
+    - |
+      **Memory hook:** "ends once, evens four times, odds twice, all times d over 3".
+
+      **If the number of offsets is even:** use Simpson's rule up to the last-but-one offset and add the last strip by the trapezoidal rule.
+
+2026-008-q7:
+  a: |
+    **Assumption:** side slope 1 : 1.5 means 1 vertical to 1.5 horizontal.
+
+    - Bottom width = 8 + 2 × (1.5 × 5) = 23 m
+    - Cross-section area = ½ × (8 + 23) × 5 = 77.5 m²
+    - **Volume of fill** = 77.5 × 1000 = **77,500 m³**
+    - Dry density required in fill = 90% of 1.7 = **1.53 g/cc**
+    - Dry density of soil in borrow pit = G ρw / (1 + e) = 2.61 × 1 / 1.705 = **1.531 g/cc**
+    - Mass of solids is conserved: V(borrow) × 1.531 = 77,500 × 1.53
+
+    **Volume of borrow material = 77,500 × 1.53 / 1.531 ≈ 77,460 m³** (practically equal to the fill volume, about 77,500 m³).
+  steps:
+    - |
+      **Step 1. Geometry of the fill.**
+
+      Each side spreads 1.5 × 5 = 7.5 m. Bottom width = 8 + 7.5 + 7.5 = 23 m.
+
+      Area of trapezium = ½ × (8 + 23) × 5 = 77.5 m². Length = 1 km = 1000 m.
+
+      Fill volume = 77.5 × 1000 = 77,500 m³.
+    - |
+      **Step 2. Dry density needed in the fill.**
+
+      90% of Proctor maximum = 0.90 × 1.7 = 1.53 g/cc = 1.53 t/m³.
+    - |
+      **Step 3. Mass of dry soil needed.**
+
+      77,500 m³ × 1.53 t/m³ = 1,18,575 tonnes of soil solids.
+    - |
+      **Step 4. Dry density of soil in the borrow pit (natural state).**
+
+      ρd = G ρw / (1 + e) = 2.61 / (1 + 0.705) = 2.61 / 1.705 = 1.5308 t/m³.
+    - |
+      **Step 5. Borrow volume.**
+
+      V = mass / natural dry density = 1,18,575 / 1.5308 ≈ **77,460 m³**.
+    - |
+      **Step 6. Check.**
+
+      The natural dry density (1.531) is almost the same as the required one (1.53), so borrow volume ≈ fill volume. The answer is sensible.
+  more:
+    - |
+      **In simple words:** digging and compacting change the amount of air in the soil but not the amount of solid grains. So equate the dry mass in the pit with the dry mass in the road bank. Here the pit soil happens to be exactly as dense as the bank needs, so one cubic metre dug gives one cubic metre of bank.
+    - |
+      **Key idea:** always carry **dry mass of solids** from borrow pit to fill. Volume changes, water content changes, solids do not.
+
+      **Practical note:** in the truck the loose soil "bulks" and occupies more volume, so the number of truck loads is found with the loose density, not this in-pit volume.
+
+2026-008-q8:
+  a: |
+    For the same degree of consolidation the time factor Tv is the same, so **t ∝ d²** (d = drainage path; cv same).
+
+    - Laboratory: 10 mm thick, double drainage, so d₁ = 5 mm; t₁ = 30 s
+    - Field: 10 m thick, single drainage, so d₂ = 10 m = 10,000 mm
+
+    t₂ = t₁ × (d₂/d₁)² = 30 × (10,000 / 5)² = 30 × 4 × 10⁶ = **1.2 × 10⁸ s**
+
+    In years: 1.2 × 10⁸ / (365 × 24 × 3600) = **about 3.8 years**
+  steps:
+    - |
+      **Step 1. State the principle.**
+
+      Tv = cv t / d². For the same soil (same cv) and the same U = 60%, Tv is equal in lab and field, so t₁ / d₁² = t₂ / d₂².
+    - |
+      **Step 2. Find the drainage paths.**
+
+      Lab sample drains at top and bottom: d₁ = 10 / 2 = 5 mm.
+
+      Field layer drains on one side only: d₂ = full thickness = 10 m = 10,000 mm.
+    - |
+      **Step 3. Scale the time.**
+
+      Ratio of paths = 10,000 / 5 = 2000. Square = 4,000,000.
+
+      t₂ = 30 s × 4,000,000 = 1.2 × 10⁸ s.
+    - |
+      **Step 4. Convert to years.**
+
+      One year = 365 × 24 × 3600 = 3.1536 × 10⁷ s.
+
+      t₂ = 1.2 × 10⁸ / 3.1536 × 10⁷ = **3.8 years**.
+    - |
+      **Step 5. Sense check.**
+
+      If the field layer had double drainage, d₂ would be 5 m and the time would be one quarter, about 0.95 year. Single drainage takes four times longer, as expected.
+  more:
+    - |
+      **In simple words:** squeezing water out of clay is like emptying a crowded hall through its doors. The time depends on how far the farthest person must walk, and it grows with the **square** of that distance. A sample with doors on both sides empties four times faster than one with a door on only one side.
+    - |
+      **The usual mistake:** using the full thickness for the lab sample. Always ask "how far must a drop of water travel to escape?" That distance is d.
+
+      **Bonus:** for U = 60%, Tv = 0.287 (from Tv = 1.781 − 0.933 log₁₀(100 − U)), giving cv = 0.287 × 5² / 30 = 0.239 mm²/s, if the examiner asks for it.
+
+2026-008-q9:
+  a: |
+    For a pile in clay, **skin friction** Qf = α × cu × (surface area of shaft).
+
+    - cu = qu / 2 = 90 / 2 = **45 kN/m²**
+    - Surface area = π d L = π × 0.45 × 6 = 8.482 m²
+    - Ultimate frictional resistance = 0.7 × 45 × 8.482 = **267.2 kN**
+    - **Safe frictional resistance** = 267.2 / 3 = **about 89 kN**
+  steps:
+    - |
+      **Step 1. Undrained cohesion from unconfined strength.**
+
+      cu = qu / 2 = 90 / 2 = 45 kN/m².
+    - |
+      **Step 2. Shaft surface area.**
+
+      As = π × d × L = 3.1416 × 0.45 × 6 = 8.482 m².
+    - |
+      **Step 3. Ultimate skin friction.**
+
+      Qf = α cu As = 0.7 × 45 × 8.482 = 31.5 × 8.482 = 267.2 kN.
+    - |
+      **Step 4. Apply the factor of safety.**
+
+      Safe Qf = 267.2 / 3 = **89.1 kN**.
+    - |
+      **Step 5. Note on end bearing.**
+
+      The question asks only for frictional resistance. (End bearing would be 9 cu × base area = 9 × 45 × 0.159 = 64.4 kN ultimate, if asked.)
+  more:
+    - |
+      **In simple words:** the clay grips the side of the pile like a hand holding a stick. The grip per square metre is a fraction (α) of the clay's strength, and the total grip is that times the area of the pile's side.
+    - |
+      **Why α is less than 1:** driving the pile disturbs and remoulds the clay next to it, so it sticks with only part of its original strength. Soft clays have α near 1; stiff clays have α about 0.4 to 0.5.
+
+      **Do not forget:** unconfined compressive strength is **twice** the cohesion.
+
+2026-008-q10:
+  a: |
+    **Boussinesq's equation** for vertical stress under a point load Q:
+
+    **σz = (3Q / 2πz²) × 1 / [1 + (r/z)²]^(5/2)**
+
+    Q = 22.5 kN, z = 15 m.
+
+    **(a) Directly below the load (r = 0)**
+
+    σz = 3 × 22.5 / (2π × 15²) = 0.4775 × 22.5 / 225 = **0.0477 kN/m²**
+
+    **(b) At r = 7.5 m (r/z = 0.5)**
+
+    [1 + 0.25]^(5/2) = 1.7469
+
+    σz = 0.0477 / 1.7469 = **0.0273 kN/m²**
+  steps:
+    - |
+      **Step 1. Write the formula with the influence factor.**
+
+      σz = I_B × Q / z², where I_B = (3 / 2π) / [1 + (r/z)²]^(5/2) and 3/2π = 0.4775.
+    - |
+      **Step 2. Common term.**
+
+      Q / z² = 22.5 / 15² = 22.5 / 225 = 0.1 kN/m².
+    - |
+      **Step 3. Case (a): r = 0.**
+
+      I_B = 0.4775. σz = 0.4775 × 0.1 = **0.04775 kN/m²**.
+    - |
+      **Step 4. Case (b): r = 7.5 m.**
+
+      r/z = 7.5 / 15 = 0.5; 1 + 0.5² = 1.25; 1.25^2.5 = 1.25² × √1.25 = 1.5625 × 1.1180 = 1.7469.
+
+      I_B = 0.4775 / 1.7469 = 0.2733. σz = 0.2733 × 0.1 = **0.0273 kN/m²**.
+    - |
+      **Step 5. Check.**
+
+      The stress away from the axis (0.0273) is smaller than directly below (0.0477), about 57% of it. Reasonable.
+  more:
+    - |
+      **In simple words:** a load on the ground spreads out as it goes down, like light from a torch. Right under the load the pressure is highest; to the side it is less; and deeper down everything becomes very small because the same load is shared by a much bigger area.
+    - |
+      **Two numbers to memorise:** I_B = **0.4775** under the load and **0.2733** at r/z = 0.5. They appear in almost every exam problem.
+
+      **Assumptions of Boussinesq:** soil is elastic, homogeneous, isotropic, semi-infinite and weightless, and the load is a point on the surface.
+
+2026-008-q11:
+  a: |
+    **Three-phase diagram (draw a block of soil split into three layers)**
+
+    | Phase | Volume | Weight |
+    |---|---|---|
+    | Air (top) | Va | 0 |
+    | Water (middle) | Vw | Ww = Vw γw |
+    | Solids (bottom) | Vs | Ws = G γw Vs |
+
+    Volume of voids Vv = Va + Vw.
+
+    **Definitions**
+    - Void ratio e = Vv / Vs
+    - Degree of saturation S = Vw / Vv
+    - Water content w = Ww / Ws
+    - Specific gravity G = Ws / (Vs γw)
+
+    **Derivation**
+
+    w = Ww / Ws = (Vw γw) / (G γw Vs) = Vw / (G Vs)
+
+    But Vw = S Vv = S e Vs. Therefore
+
+    w = S e Vs / (G Vs) = S e / G
+
+    **e = w G / S** (that is, **S e = w G**)
+
+    **For a fully saturated soil,** S = 1 (100%), so the relation becomes **e = w G** (with w = saturated water content).
+  steps:
+    - |
+      **Step 1. Draw the phase diagram and take Vs = 1.**
+
+      With volume of solids = 1, volume of voids = e, and total volume = 1 + e.
+    - |
+      **Step 2. Volume of water.**
+
+      S = Vw / Vv, so Vw = S × e.
+    - |
+      **Step 3. Weights.**
+
+      Weight of solids Ws = G γw × 1 = G γw. Weight of water Ww = Vw γw = S e γw.
+    - |
+      **Step 4. Use the definition of water content.**
+
+      w = Ww / Ws = S e γw / (G γw) = S e / G.
+    - |
+      **Step 5. Rearrange.**
+
+      **e = w G / S.**
+    - |
+      **Step 6. Saturated case and check.**
+
+      Put S = 1: **e = w G**. Check with numbers: G = 2.7, w = 30%, saturated: e = 0.3 × 2.7 = 0.81, a typical clay value.
+  more:
+    - |
+      **In simple words:** soil is grains, water and air. If you fix the grain volume as 1, the gaps are "e", and the water fills a fraction S of those gaps. Comparing the weight of that water with the weight of the grains gives the famous link S e = w G.
+    - |
+      **Memory hook:** "**Se = wG**", read as "**Se**e **w**hat **G**ives". Every other weight-volume relation (dry density, saturated density) is built from it:
+      γd = G γw / (1 + e) and γsat = (G + e) γw / (1 + e).
+
+      **Dry soil:** S = 0 and w = 0, so the relation gives no information about e; use density instead.
+
+2026-008-q12:
+  a: |
+    **Standard Penetration Test (SPT), IS 2131:1981**
+
+    **Equipment:** split-spoon sampler (50.8 mm outer diameter, 35 mm inner diameter, about 650 mm long), drill rods, a **63.5 kg hammer** falling freely through **750 mm**, guide and driving head.
+
+    **Procedure**
+    1. Advance a borehole (55 to 150 mm diameter) to the test depth and **clean the bottom**; use casing or drilling mud if the sides cave, and keep the water level in the hole at or above ground water level.
+    2. Lower the split spoon on drill rods to rest on the bottom.
+    3. Drive it with the 63.5 kg hammer dropping 750 mm, at about 30 blows per minute.
+    4. Drive a total of **450 mm**, counting blows for each **150 mm**.
+    5. The first 150 mm is the **seating drive** and is ignored. The blows for the **next 300 mm** give the **N-value** (standard penetration resistance).
+    6. **Refusal:** stop if 50 blows are needed for 150 mm, 100 blows for 300 mm, or 10 successive blows give no advance.
+    7. Withdraw the sampler, open it, and keep the (disturbed) sample for identification and classification tests.
+    8. Repeat at every change of stratum or at **1.5 m intervals** (closer where needed).
+
+    **Corrections to the observed N (for cohesionless soils)**
+
+    1. **Overburden pressure correction:** N in sand depends on confining pressure, so it is normalised.
+
+       N' = C_N × N, with **C_N = 0.77 log₁₀(2000 / σ'₀)** (Peck, Hanson and Thornburn; σ'₀ = effective overburden pressure in kN/m²). IS 2131 gives this as a chart. It is applied first.
+
+    2. **Dilatancy correction** (Terzaghi and Peck): in **saturated fine sands and silts below the water table**, when N' is more than 15, negative pore pressure during driving gives too high a value.
+
+       **N'' = 15 + ½ (N' − 15)**
+
+    Modern practice also corrects for hammer energy, rod length, borehole diameter and sampler liner (N₆₀).
+
+    **Uses of N:** relative density and friction angle of sands, consistency of clays, bearing capacity and settlement of footings, pile capacity and liquefaction potential.
+  more:
+    - |
+      **In simple words:** hammer a standard tube into the soil at the bottom of a borehole with a standard weight from a standard height, and count the blows for 30 cm. Many blows mean dense, strong soil; few blows mean loose, weak soil.
+    - |
+      **Numbers to remember: 63.5 kg, 750 mm, 150 + 300 mm.** N below 4 is very loose sand; 10 to 30 medium; above 50 very dense.
+
+      **Why two corrections:** deep sand looks stronger just because it is squeezed by the soil above (overburden correction). Dense wet fine sand tries to expand when struck and sucks water, resisting the spoon falsely (dilatancy correction). Order: overburden first, then dilatancy.
+
+2026-008-q13:
+  a: |
+    **Maximum bending moment at midspan**
+
+    M = wL²/8 + PL/4 = (4 × 4²)/8 + (2 × 4)/4 = 8 + 2 = **10 kN·m**
+
+    **Section properties** (b = 60 mm, d = 100 mm)
+
+    - I = bd³/12 = 60 × 100³ / 12 = 5 × 10⁶ mm⁴
+    - Z = bd²/6 = 60 × 100² / 6 = 1 × 10⁵ mm³
+
+    **Maximum bending stress**
+
+    σ = M / Z = 10 × 10⁶ / 1 × 10⁵ = **100 N/mm²**
+
+    **Bending stress distribution (how to draw)**
+    - Draw the rectangle 60 × 100 mm. Beside it draw a vertical line for the depth.
+    - Stress varies **linearly** with distance from the neutral axis: σ = M y / I.
+    - **Top fibre:** 100 N/mm² **compression**. **Neutral axis** (50 mm from top): **zero**. **Bottom fibre:** 100 N/mm² **tension**.
+    - The diagram is two equal triangles meeting at the neutral axis (a "bow-tie"). At 25 mm from the neutral axis the stress is 50 N/mm².
+  steps:
+    - |
+      **Step 1. Reactions.**
+
+      Total load = 4 × 4 + 2 = 18 kN, symmetric. Each reaction = 9 kN.
+    - |
+      **Step 2. Bending moment at midspan.**
+
+      M = 9 × 2 − 4 × 2 × 1 = 18 − 8 = 10 kN·m. (Same as wL²/8 + PL/4 = 8 + 2.)
+    - |
+      **Step 3. Section modulus.**
+
+      Z = b d² / 6 = 60 × 100² / 6 = 1,00,000 mm³.
+    - |
+      **Step 4. Extreme fibre stress.**
+
+      σ = M / Z = 10 × 10⁶ N·mm / 10⁵ mm³ = 100 N/mm².
+    - |
+      **Step 5. Draw the distribution.**
+
+      A straight line from −100 N/mm² (compression) at the top, through zero at mid-depth, to +100 N/mm² (tension) at the bottom, because the beam sags.
+    - |
+      **Step 6. Check by the flexure formula.**
+
+      σ = M y / I = 10 × 10⁶ × 50 / (5 × 10⁶) = 100 N/mm². Correct.
+  more:
+    - |
+      **In simple words:** when a beam sags, its top is squeezed and its bottom is stretched. Somewhere in the middle nothing happens; that is the neutral axis. The stress grows steadily from zero there to the largest value at the top and bottom faces.
+    - |
+      **Flexure formula:** M / I = σ / y = E / R. Think "**M**y **I**ce **S**tick **Y**ields **E**asily when **R**ound".
+
+      **Unit care:** convert kN·m to N·mm by multiplying by 10⁶ before dividing by mm³.
+
+2026-008-q14:
+  a: |
+    **Given:** P = 100 kN, A = 1250 mm², gauge length L = 200 mm, δL = 0.08 mm, d = 40 mm, δd = 0.004 mm.
+
+    - Stress σ = P / A = 100,000 / 1250 = **80 N/mm²**
+    - Longitudinal strain = δL / L = 0.08 / 200 = **4 × 10⁻⁴**
+    - **Young's modulus E** = 80 / (4 × 10⁻⁴) = **2 × 10⁵ N/mm²**
+    - Lateral strain = δd / d = 0.004 / 40 = **1 × 10⁻⁴**
+    - **Poisson's ratio μ** = lateral strain / longitudinal strain = 1 × 10⁻⁴ / 4 × 10⁻⁴ = **0.25**
+    - **Rigidity modulus G** = E / [2(1 + μ)] = 2 × 10⁵ / 2.5 = **0.8 × 10⁵ N/mm²**
+    - **Bulk modulus K** = E / [3(1 − 2μ)] = 2 × 10⁵ / 1.5 = **1.33 × 10⁵ N/mm²**
+  steps:
+    - |
+      **Step 1. Stress.**
+
+      σ = P / A = 100 × 10³ N / 1250 mm² = 80 N/mm².
+    - |
+      **Step 2. Longitudinal strain and E.**
+
+      Strain = 0.08 / 200 = 0.0004. E = stress / strain = 80 / 0.0004 = 2,00,000 N/mm² = 200 GPa.
+    - |
+      **Step 3. Lateral strain and Poisson's ratio.**
+
+      Lateral strain = 0.004 / 40 = 0.0001. μ = 0.0001 / 0.0004 = 0.25.
+    - |
+      **Step 4. Rigidity modulus.**
+
+      G = E / [2(1 + μ)] = 2,00,000 / (2 × 1.25) = 80,000 N/mm² = 80 GPa.
+    - |
+      **Step 5. Bulk modulus.**
+
+      K = E / [3(1 − 2μ)] = 2,00,000 / (3 × 0.5) = 1,33,333 N/mm² = 133.3 GPa.
+    - |
+      **Step 6. Check with the linking relation.**
+
+      E = 9KG / (3K + G) = 9 × 133.33 × 80 / (400 + 80) = 96,000 / 480 = 200 GPa. Correct.
+  more:
+    - |
+      **In simple words:** pull a bar and it gets longer and slightly thinner. How hard it resists stretching is E. How much it thins compared with how much it lengthens is Poisson's ratio. From those two, the resistance to twisting (G) and to squeezing from all sides (K) follow by formula.
+    - |
+      **Only two constants are independent.** Remember: E = 2G(1 + μ) = 3K(1 − 2μ).
+
+      **Reality check:** E = 200 GPa and μ about 0.25 to 0.3 are the values for **steel**, so the answer makes physical sense.
+
+2026-008-q15:
+  a: |
+    **Note:** the figure (dimensions and loading) is not available in the question text, so the full method is shown with a standard case: a **portal frame ABCD, fixed at A and D, columns AB and CD of height L, beam BC of span L carrying a uniformly distributed load w per metre, EI constant.** Put your own figure's numbers into the same steps.
+
+    **Slope-deflection equation for a member ij**
+
+    M_ij = M_Fij + (2EI/L) (2θi + θj − 3Δ/L)
+
+    **Result for the standard case** (symmetric, so no sway and θC = −θB):
+
+    | Moment | Value |
+    |---|---|
+    | M_AB = M_DC (at fixed bases) | wL²/36 |
+    | M_BA = M_CD (column tops) | wL²/18 |
+    | M_BC = M_CB (beam ends, hogging) | wL²/18 |
+    | Sagging moment at mid-span of beam | wL²/8 − wL²/18 = 5wL²/72 |
+
+    **Bending moment diagram:** on the beam, a parabola (simply supported moment wL²/8) hung from the hogging end moments wL²/18, giving 5wL²/72 sagging at the centre; on each column, a straight line from wL²/18 at the top to wL²/36 of opposite sign at the base (the column bends in double curvature with a point of contraflexure at one-third height from the base).
+
+    **If the frame or loading is unsymmetrical,** add the sway Δ as a third unknown and use the **shear equation** H_A + H_D + (horizontal loads) = 0, where H_A = (M_AB + M_BA)/h.
+  steps:
+    - |
+      **Step 1. Fixed-end moments.**
+
+      Only BC is loaded: M_FBC = −wL²/12, M_FCB = +wL²/12. Columns have no load, so their fixed-end moments are zero.
+    - |
+      **Step 2. Unknowns.**
+
+      θA = θD = 0 (fixed). By symmetry θC = −θB and sway Δ = 0. Only one unknown: θB.
+    - |
+      **Step 3. Slope-deflection equations.**
+
+      - M_AB = (2EI/L)(θB)
+      - M_BA = (2EI/L)(2θB) = 4EIθB/L
+      - M_BC = −wL²/12 + (2EI/L)(2θB + θC) = −wL²/12 + 2EIθB/L
+    - |
+      **Step 4. Joint equilibrium at B.**
+
+      M_BA + M_BC = 0: 4EIθB/L + 2EIθB/L = wL²/12, so EIθB = wL³/72.
+    - |
+      **Step 5. Final moments.**
+
+      - M_AB = 2 × (wL³/72)/L = wL²/36
+      - M_BA = 4 × (wL³/72)/L = wL²/18
+      - M_BC = −wL²/12 + wL²/36 = −wL²/18
+
+      Check: M_BA + M_BC = 0. Correct.
+    - |
+      **Step 6. Draw the bending moment diagram.**
+
+      Beam: end hogging wL²/18, centre sagging wL²/8 − wL²/18 = 5wL²/72. Columns: straight line from wL²/18 at the top to wL²/36 at the base on the opposite face. Draw on the tension side.
+  more:
+    - |
+      **In simple words:** the slope-deflection method asks "how much does each rigid joint rotate?" Every member end moment is written as its fixed-end moment plus extra moment caused by those rotations. Then you say "the moments meeting at a joint must cancel" and solve for the rotations.
+    - |
+      **Checklist for any frame:** (1) fixed-end moments, (2) unknown rotations and sway, (3) slope-deflection equations, (4) joint equations and shear equation, (5) solve, (6) back-substitute, (7) draw the diagram.
+
+      **Handy fact:** the far-end moment of an unloaded column with a fixed base is half the near-end moment (carry-over factor ½). Here wL²/36 is half of wL²/18.
+
+2026-008-q16:
+  a: |
+    **Given:** b = 250 mm, D = 500 mm, effective cover 50 mm so **d = 450 mm**, Ast = 792 mm², fck = 20 N/mm², fy = 250 N/mm².
+
+    **Actual depth of neutral axis** (equating compression and tension, IS 456 Annex G):
+
+    xu = 0.87 fy Ast / (0.36 fck b) = 0.87 × 250 × 792 / (0.36 × 20 × 250) = 172,260 / 1800 = **95.7 mm**
+
+    **Limiting depth of neutral axis** for Fe 250: xu,max = 0.53 d = 0.53 × 450 = **238.5 mm**
+
+    Since **xu (95.7 mm) < xu,max (238.5 mm)**, the beam is **under-reinforced**: steel yields before concrete crushes, giving a ductile failure.
+
+    **Moment of resistance (bonus):** Mu = 0.87 fy Ast (d − 0.42 xu) = 172,260 × (450 − 40.2) = **70.6 kN·m**
+  steps:
+    - |
+      **Step 1. Effective depth.**
+
+      d = D − effective cover = 500 − 50 = 450 mm.
+    - |
+      **Step 2. Force balance.**
+
+      Compression in concrete C = 0.36 fck b xu. Tension in steel T = 0.87 fy Ast. Set C = T.
+    - |
+      **Step 3. Actual neutral axis depth.**
+
+      T = 0.87 × 250 × 792 = 172,260 N. 0.36 × 20 × 250 = 1800 N/mm.
+
+      xu = 172,260 / 1800 = 95.7 mm.
+    - |
+      **Step 4. Limiting neutral axis depth.**
+
+      IS 456: xu,max/d = 0.53 for Fe 250 (0.48 for Fe 415, 0.46 for Fe 500). xu,max = 0.53 × 450 = 238.5 mm.
+    - |
+      **Step 5. Compare and conclude.**
+
+      95.7 < 238.5, so the section is **under-reinforced**.
+    - |
+      **Step 6. Check by steel percentage.**
+
+      pt = 100 × 792 / (250 × 450) = 0.70%. Limiting pt for M20 with Fe 250 is about 1.76%. Since 0.70% is less, the same conclusion holds.
+  more:
+    - |
+      **In simple words:** in a beam, concrete on top is squeezed and steel at the bottom is pulled. If there is little steel, the steel stretches and gives warning (cracks, sagging) before the concrete crushes: that is under-reinforced and safe. Too much steel makes the concrete crush suddenly: over-reinforced and dangerous.
+    - |
+      **Rule:** xu < xu,max means under-reinforced; xu = xu,max balanced; xu > xu,max over-reinforced (not allowed by the code; redesign).
+
+      **Memory hook for xu,max/d:** **0.53, 0.48, 0.46** for Fe **250, 415, 500**: stronger steel, smaller limit.
+
+2026-008-q17:
+  a: |
+    **Assumption (figure not available):** two bolt holes lie in the critical cross-section of the plate. Hole diameter for a 16 mm bolt = 16 + 2 = **18 mm**. For Fe 410: fy = 250 N/mm², fu = 410 N/mm².
+
+    **(i) Gross section yielding (IS 800:2007, Cl. 6.2)**
+
+    Tdg = Ag fy / γm0 = (160 × 8) × 250 / 1.10 = 1280 × 250 / 1.10 = **290.9 kN**
+
+    **(ii) Net section rupture (Cl. 6.3.1)**
+
+    An = (b − n dh) t = (160 − 2 × 18) × 8 = 992 mm²
+
+    Tdn = 0.9 An fu / γm1 = 0.9 × 992 × 410 / 1.25 = **292.8 kN**
+
+    **Design tensile strength = smaller value = 290.9 kN** (gross section yielding governs).
+
+    **If the figure shows a different number of holes in a line:** one hole gives An = 1136 mm², Tdn = 335.3 kN (strength 290.9 kN); three holes give An = 848 mm², Tdn = 250.3 kN (strength 250.3 kN). For staggered holes use An = [b − n dh + Σ p²/(4g)] t.
+  steps:
+    - |
+      **Step 1. Material and hole size.**
+
+      Fe 410: fy = 250, fu = 410 N/mm². Bolt 16 mm, so standard hole = 18 mm. γm0 = 1.10, γm1 = 1.25.
+    - |
+      **Step 2. Gross section yielding.**
+
+      Ag = 160 × 8 = 1280 mm². Tdg = 1280 × 250 / 1.10 = 290,909 N = 290.9 kN.
+    - |
+      **Step 3. Net area at the critical section.**
+
+      With two holes in line: An = (160 − 2 × 18) × 8 = 124 × 8 = 992 mm².
+    - |
+      **Step 4. Net section rupture.**
+
+      Tdn = 0.9 × 992 × 410 / 1.25 = 366,048 / 1.25 = 292,838 N = 292.8 kN.
+    - |
+      **Step 5. Design strength.**
+
+      Take the lower of 290.9 and 292.8: **290.9 kN**.
+    - |
+      **Step 6. Sense check.**
+
+      The two values are close, which is typical of well-proportioned connections. Block shear would also be checked in a full design, but the question excludes it.
+  more:
+    - |
+      **In simple words:** a steel plate in tension can fail in two ways. The whole plate can stretch like toffee (yielding of the full section), or it can tear across the line of bolt holes where there is less metal (rupture of the net section). The design strength is the smaller of the two.
+    - |
+      **Why different safety factors:** yielding is gradual, so γm0 = 1.10. Rupture is sudden, so γm1 = 1.25 and an extra 0.9 factor are used.
+
+      **Hole rule:** hole = bolt + 1 mm (12, 14 mm bolts), + 2 mm (16 to 24 mm), + 3 mm (above 24 mm).
+
+2026-008-q18:
+  a: |
+    **Note:** the figure is not available in the question text. The standard problem is a **rectangular portal frame ABCD of span L and height h, fixed at A and D, with a horizontal load at B and a vertical load at the centre of beam BC**, all members having plastic moment Mp. The method and general results are given; put in the figure's values.
+
+    Let the horizontal load be H and the vertical central load be V. Number of possible hinges N = 5 (A, B, mid-beam E, C, D); redundancy r = 3; independent mechanisms = N − r = **2** (beam and sway), plus their combination.
+
+    | Mechanism | Hinges | Work equation | Collapse load |
+    |---|---|---|---|
+    | **Beam** | B, E, C | V (L/2) θ = Mp (θ + 2θ + θ) | V = **8Mp / L** |
+    | **Sway** | A, B, C, D | H h θ = 4 Mp θ | H = **4Mp / h** |
+    | **Combined** | A, E, C, D | H h θ + V (L/2) θ = Mp (θ + 2θ + 2θ + θ) | H h + V L/2 = **6Mp** |
+
+    **The true collapse load is the smallest W** given by these mechanisms (upper bound theorem).
+
+    **Common textbook case: H = W, V = W, h = L/2 ... or h = L.** For example with **H = W, V = 2W, span L = 2h:**
+    - Beam: 2W × h = 4Mp, so W = 2Mp/h
+    - Sway: W h = 4Mp, so W = 4Mp/h
+    - Combined: W h + 2W h = 6Mp, so W = 2Mp/h
+
+    **Collapse load W = 2Mp/h** (beam and combined mechanisms occur together).
+
+    Finally check that the bending moment nowhere exceeds Mp (static check), which confirms the true collapse load.
+  steps:
+    - |
+      **Step 1. Locate possible plastic hinges.**
+
+      At fixed supports A and D, at rigid joints B and C, and under each point load. Count them (N) and the degree of redundancy (r = 3 for a fixed portal). Independent mechanisms = N − r.
+    - |
+      **Step 2. Beam mechanism.**
+
+      Hinges at B, under the load, and at C. If the beam ends rotate θ, the central hinge rotates 2θ and the load moves down (L/2)θ.
+
+      External work = V (L/2) θ. Internal work = Mp (θ + 2θ + θ) = 4Mp θ. So V = 8Mp/L.
+    - |
+      **Step 3. Sway mechanism.**
+
+      Hinges at A, B, C, D; columns rotate θ; the beam moves sideways hθ.
+
+      H h θ = 4Mp θ, so H = 4Mp/h.
+    - |
+      **Step 4. Combined mechanism.**
+
+      Add the two; the hinge at B closes (its rotations cancel). Hinges at A, E, C, D.
+
+      H h θ + V (L/2) θ = Mp (θ + 2θ + 2θ + θ) = 6Mp θ.
+    - |
+      **Step 5. Pick the least load.**
+
+      Express H and V in terms of W from the figure and compute W for each mechanism. The **lowest** is the collapse load.
+    - |
+      **Step 6. Verify.**
+
+      Draw the bending moment diagram for that mechanism; if no moment exceeds Mp, the answer is exact (uniqueness theorem).
+  more:
+    - |
+      **In simple words:** a steel frame does not fall when one point yields. It forms "plastic hinges", points that rotate like rusty door hinges while still carrying Mp. Collapse happens only when enough hinges form to turn the frame into a moving mechanism. We try each possible mechanism and the one needing the smallest load is the real one.
+    - |
+      **Virtual work in one line:** load × distance moved = sum of (Mp × hinge rotation).
+
+      **Hinge count for the combined mechanism:** rotations are θ at A, 2θ under the load, 2θ at C and θ at D, total 6θ. Remembering "4, 4, 6" (beam, sway, combined) lets you write the three equations in a minute.
+
+2026-008-q19:
+  a: |
+    **Reading of the data:** vertical angle to P is taken as **−5°12′** (depression) and to Q as **+27°35′** (elevation); the stated error of the vertical angle is taken as ±1.5′. k = 100, c = 0. Staff intercept s = upper − lower reading.
+
+    **Formulas:** V = k s (sin 2θ) / 2; H = k s cos²θ; Elevation of staff point = elevation of A + instrument height ± V − middle reading.
+
+    | Point | s (m) | V (m) | H (m) | Elevation (m) |
+    |---|---|---|---|---|
+    | P | 1.388 − 0.610 = 0.778 | 100 × 0.778 × sin 10°24′ / 2 = **7.022** | 77.16 | 75.500 + 1.55 − 7.022 − 0.978 = **69.050** |
+    | Q | 1.604 − 0.997 = 0.607 | 100 × 0.607 × sin 55°10′ / 2 = **24.912** | 47.69 | 75.500 + 1.55 + 24.912 − 1.286 = **100.676** |
+
+    **Standard errors of the elevations**
+
+    Error in s: σs = 1.6 × √2 = 2.26 mm. Error in angle: σθ = 1.5′ = 4.36 × 10⁻⁴ rad.
+
+    σV² = [(k sin 2θ / 2) σs]² + [(k s cos 2θ) σθ]², and the middle reading adds 1.6 mm.
+
+    - **P:** (9.03 × 0.00226)² + (76.52 × 0.000436)² gives σ = **±0.039 m**
+    - **Q:** (41.04 × 0.00226)² + (34.67 × 0.000436)² gives σ = **±0.094 m**
+
+    **Elevation of P = 69.050 ± 0.039 m; elevation of Q = 100.676 ± 0.094 m.**
+  steps:
+    - |
+      **Step 1. Staff intercepts.**
+
+      P: s = 1.388 − 0.610 = 0.778 m. Q: s = 1.604 − 0.997 = 0.607 m.
+    - |
+      **Step 2. Vertical components.**
+
+      V = (k s sin 2θ)/2.
+
+      P: 2θ = 10°24′, sin = 0.18052. V = 100 × 0.778 × 0.18052 / 2 = 7.022 m.
+
+      Q: 2θ = 55°10′, sin = 0.82082. V = 100 × 0.607 × 0.82082 / 2 = 24.912 m.
+    - |
+      **Step 3. Elevations.**
+
+      Line of sight level at A = 75.500 + 1.55 = 77.050 m.
+
+      P (depression): 77.050 − 7.022 − 0.978 = 69.050 m.
+
+      Q (elevation): 77.050 + 24.912 − 1.286 = 100.676 m.
+    - |
+      **Step 4. Error in V from the staff intercept.**
+
+      σs = √(1.6² + 1.6²) = 2.26 mm. ∂V/∂s = (k sin 2θ)/2: P 9.03, Q 41.04.
+
+      Contribution: P 0.0204 m, Q 0.0929 m.
+    - |
+      **Step 5. Error in V from the vertical angle.**
+
+      ∂V/∂θ = k s cos 2θ: P 76.52, Q 34.67. σθ = 1.5′ = 0.000436 rad.
+
+      Contribution: P 0.0334 m, Q 0.0151 m.
+    - |
+      **Step 6. Combine.**
+
+      P: √(0.0204² + 0.0334² + 0.0016²) = 0.039 m. Q: √(0.0929² + 0.0151² + 0.0016²) = 0.094 m.
+
+      Check: for the steep sight to Q the staff-reading error dominates; for the flat sight to P the angle error dominates. This is as expected.
+  more:
+    - |
+      **In simple words:** a tacheometer measures distance without a tape. The more staff you see between the two stadia hairs, the farther the staff is. With an inclined sight, a little trigonometry splits that distance into a horizontal part and a vertical part, and the vertical part gives the height difference.
+    - |
+      **Remember the pair:** H = k s cos²θ + c cos θ and V = (k s sin 2θ)/2 + c sin θ.
+
+      **Sign rule:** rise (+V) for an angle of elevation, fall (−V) for depression; always subtract the middle hair reading because the staff foot is below the point sighted. The printed staff readings are used as given, although the middle readings are not exactly the mean of the outer ones.
+
+2026-008-q20:
+  a: |
+    **Subtense bar formula:** D = (b/2) cot(θ/2), with b = 2 m, so **D = cot(θ/2)**.
+
+    **(i) Length AB**
+
+    θ = 4°02′26.4″, θ/2 = 2°01′13.2″ = 2.02033°. tan(θ/2) = 0.035276.
+
+    **AB = 1 / 0.035276 = 28.348 m**
+
+    **(ii) Fractional error for ±1.5″ in the angle**
+
+    For small angles D ≈ b/θ, so dD/D = dθ/θ.
+
+    θ = 4°02′26.4″ = 14,546.4″. dD/D = 1.5 / 14,546.4 = **1 in 9,700** (about 1.03 × 10⁻⁴).
+
+    Error in AB = 28.348 / 9,698 = **±0.0029 m (about 3 mm)**
+
+    **(iii) Bar out of normal by 1°**
+
+    The bar's effective length becomes b cos 1°. The measured angle is smaller, so the computed distance is too long by
+
+    dD = D (1 − cos 1°) = 28.348 × 0.0001523 = **0.0043 m (about 4 mm)**, a fractional error of about 1 in 6,570.
+  steps:
+    - |
+      **Step 1. Formula.**
+
+      The bar of length b is perpendicular to the line and bisected by it, so tan(θ/2) = (b/2)/D. With b = 2 m, D = 1/tan(θ/2).
+    - |
+      **Step 2. Half angle.**
+
+      θ = 4° + 2/60 + 26.4/3600 = 4.04067°. θ/2 = 2.02033° = 0.035262 rad.
+    - |
+      **Step 3. Distance.**
+
+      tan(0.035262) = 0.035262 + 0.035262³/3 = 0.035276. D = 1/0.035276 = 28.348 m.
+    - |
+      **Step 4. Effect of angle error.**
+
+      dD/D = dθ/θ = 1.5″ / 14,546.4″ = 1/9,698. dD = 28.348/9,698 = 0.0029 m.
+    - |
+      **Step 5. Effect of bar misalignment.**
+
+      Projected bar length = 2 cos 1° = 1.99970 m. True distance for the observed angle would be D cos 1°; error = D(1 − cos 1°) = 28.348 × 0.0001523 = 0.0043 m.
+    - |
+      **Step 6. Check.**
+
+      Quick estimate D ≈ b/θ = 2 / 0.070523 rad = 28.36 m, close to 28.348 m. Correct.
+  more:
+    - |
+      **In simple words:** hold a 2 m bar crosswise at the far point and measure how wide it looks (the angle) from the near point. A far bar looks narrow, a near bar looks wide. From that angle the distance follows. No tape is needed, which is handy across rivers or rough ground.
+    - |
+      **Why accuracy drops with distance:** the absolute error is dD = D² dθ / b, which grows with the **square** of the distance. Doubling the distance makes the error four times. So subtense bars are used for short lines (under about 150 m).
+
+      **Good news on misalignment:** 1° off normal changes the result by only 4 mm, because cos 1° is very close to 1.
+
+2026-008-q21:
+  a: |
+    **Reading of the data:** vertical angle at A = +3°40′15″ (elevation), at B = −3°51′32″ (depression); Earth's mean radius R = 6370 **km**.
+
+    **Idea:** the mean of the two reciprocal vertical angles removes curvature and refraction.
+
+    - Mean angle θ = (3°40′15″ + 3°51′32″)/2 = **3°45′53.5″**
+    - Angle at Earth's centre γ ≈ L cos θ / R = 32,015.65 × 0.99784 / 6,370,000 = 0.005015 rad = **17′14.4″**; γ/2 = 8′37.2″
+    - In triangle A B B′ (B′ vertically below B at A's level): angle at A = θ, angle at B′ = 90° + γ/2.
+
+    **Chord AB′ at A's level** = L cos(θ + γ/2) / cos(γ/2) = 32,015.65 × cos(3°54′30.7″) / cos(8′37.2″) = **31,941.29 m**
+
+    **Reduce to sea level:** × R/(R + hA) = 31,941.29 × 6,370,000 / 6,370,410.22 = **31,939.23 m** (chord at sea level)
+
+    **Chord to arc:** add c³/(24R²) = 0.03 m
+
+    **Sea level distance AB ≈ 31,939.26 m**
+  steps:
+    - |
+      **Step 1. Mean vertical angle.**
+
+      θ = ½ (3°40′15″ + 3°51′32″) = ½ (7°31′47″) = 3°45′53.5″ = 3.76486°.
+    - |
+      **Step 2. Angle subtended at the Earth's centre.**
+
+      Approximate horizontal distance = L cos θ = 32,015.65 × 0.997842 = 31,946.6 m.
+
+      γ = 31,946.6 / 6,370,000 = 0.0050152 rad. γ/2 = 0.0025076 rad.
+    - |
+      **Step 3. Solve the triangle A B B′.**
+
+      Sine rule: AB′ = L sin(90° − θ − γ/2) / sin(90° + γ/2) = L cos(θ + γ/2)/cos(γ/2).
+
+      θ + γ/2 = 0.065709 + 0.002508 = 0.068217 rad; cos = 0.997674. cos(γ/2) = 0.999997.
+
+      AB′ = 32,015.65 × 0.997677 = 31,941.29 m.
+    - |
+      **Step 4. Reduce from A's level to mean sea level.**
+
+      Reduction = AB′ × hA / (R + hA) = 31,941.29 × 410.22 / 6,370,410 = 2.06 m.
+
+      Sea level chord = 31,941.29 − 2.06 = 31,939.23 m.
+    - |
+      **Step 5. Chord-to-arc correction.**
+
+      c³ / (24 R²) = (31,939)³ / (24 × 6,370,000²) = 0.033 m.
+
+      Sea level distance = 31,939.23 + 0.03 = **31,939.26 m**.
+    - |
+      **Step 6. Sense check.**
+
+      The slope distance (32,015.65 m) is reduced by about 74 m for slope and 2 m for height above sea level. For a 3.8° slope, L(1 − cos θ) ≈ 69 m, of the same order. Reasonable.
+  more:
+    - |
+      **In simple words:** the instrument measured a slanting line between two hill stations. Maps need the distance along the curved sea-level surface underneath. So we (1) flatten the slope, taking care that "horizontal" at A and at B point in slightly different directions on a round Earth, (2) shrink the line down to sea level, and (3) bend the straight chord into an arc.
+    - |
+      **Why average the two angles:** from A the line looks a bit less steep and from B a bit steeper, because the Earth curves away. Refraction bends the ray too. Averaging the reciprocal angles cancels both effects without needing to know the refraction coefficient.
+
+      **Sea-level factor:** R/(R + h). At 410 m it shortens the line by about 64 mm per kilometre.
+
+2026-008-q22:
+  a: |
+    **Duties of a surveyor**
+
+    | Stage | Duties |
+    |---|---|
+    | **Planning and decision making** | Study the purpose and required accuracy; reconnoitre the site; choose the method, instruments, stations and party; estimate time and cost |
+    | **Field work** | Check and adjust instruments; fix stations and benchmarks; measure distances, angles and levels; set out works (buildings, roads, curves); record observations neatly in the field book with sketches and checks |
+    | **Care of instruments** | Handle, carry, protect and store instruments properly; test for permanent adjustments |
+    | **Office work** | Reduce and compute data; apply corrections and adjust errors; plot plans, maps, sections and contours; compute areas and volumes |
+    | **Reporting and legal role** | Prepare reports; locate and certify property boundaries; keep records; act honestly and impartially; ensure safety of the survey party and the public |
+
+    **Types of errors in surveying**
+
+    **By source**
+    - **Instrumental errors:** imperfect or wrongly adjusted instruments (a tape too long, line of collimation not horizontal).
+    - **Personal errors:** limits of human sight and touch (wrong bisection, reading or centring).
+    - **Natural errors:** temperature, wind, refraction, curvature, magnetic declination, humidity.
+
+    **By nature**
+
+    | Type | Meaning | Example | Treatment |
+    |---|---|---|---|
+    | **Mistakes (blunders)** | Due to carelessness, inexperience or confusion; follow no law | Reading 6 as 9, miscounting tape lengths, wrong booking | Detected by checks and repetition; observations rejected and repeated |
+    | **Systematic (cumulative) errors** | Same sign and size under the same conditions; follow a known law, so they **add up** | Tape 5 cm too long, sag, slope, temperature | Removed by computing and applying corrections, or by observing procedure (face left and face right) |
+    | **Accidental (random, compensating) errors** | Remain after mistakes and systematic errors are removed; equally likely to be plus or minus; follow the laws of probability | Small errors of estimation in reading a staff | Tend to cancel; reduced by repeated observations; adjusted by least squares. They grow as √n |
+
+    **Related terms:** *accuracy* is closeness to the true value; *precision* is closeness of repeated readings to each other; *discrepancy* is the difference between two measurements of the same quantity; *true error* = measured value − true value.
+  more:
+    - |
+      **In simple words:** a surveyor plans, measures, records, computes, draws and certifies. Errors are of three kinds: a **mistake** is a slip (you wrote the wrong number), a **systematic** error is a steady bias (your tape is too long, so every length is wrong the same way), and an **accidental** error is the small unavoidable jitter that is sometimes plus and sometimes minus.
+    - |
+      **Key contrast:** systematic errors grow in proportion to the number of measurements (∝ n); accidental errors grow only as √n because they partly cancel.
+
+      **Memory hook:** sources are "**I P N**" (Instrumental, Personal, Natural); kinds are "**M S A**" (Mistakes, Systematic, Accidental).
+
+2026-008-q23:
+  a: |
+    **Reading of the garbled expression:** u = 2x² + 2xy and w = z³ − 4xz − 2yz.
+
+    **Continuity equation** for steady incompressible three-dimensional flow:
+
+    ∂u/∂x + ∂v/∂y + ∂w/∂z = 0
+
+    - ∂u/∂x = 4x + 2y
+    - ∂w/∂z = 3z² − 4x − 2y
+
+    So ∂v/∂y = −(4x + 2y) − (3z² − 4x − 2y) = **−3z²**
+
+    Integrating with respect to y:
+
+    **v = −3z² y + f(x, z)**
+
+    where f(x, z) is an arbitrary function of x and z (it may be zero, giving v = −3yz²).
+  steps:
+    - |
+      **Step 1. Write the continuity equation.**
+
+      ∂u/∂x + ∂v/∂y + ∂w/∂z = 0 (mass conservation for incompressible flow).
+    - |
+      **Step 2. Differentiate u with respect to x.**
+
+      u = 2x² + 2xy, so ∂u/∂x = 4x + 2y.
+    - |
+      **Step 3. Differentiate w with respect to z.**
+
+      w = z³ − 4xz − 2yz, so ∂w/∂z = 3z² − 4x − 2y.
+    - |
+      **Step 4. Solve for ∂v/∂y.**
+
+      ∂v/∂y = −(4x + 2y + 3z² − 4x − 2y) = −3z². The x and y terms cancel.
+    - |
+      **Step 5. Integrate.**
+
+      v = −3z² y + f(x, z).
+    - |
+      **Step 6. Check.**
+
+      (4x + 2y) + (−3z²) + (3z² − 4x − 2y) = 0. Continuity is satisfied.
+  more:
+    - |
+      **In simple words:** water cannot be created or squeezed. If more fluid leaves a tiny box in the x and z directions than enters, exactly that much must enter in the y direction. The continuity equation is this bookkeeping, and it lets us find the missing velocity component.
+    - |
+      **Why the "+ f(x, z)":** differentiating with respect to y kills anything that does not contain y. So when we go backwards (integrate) we must add an unknown function of the other variables, like the "+ C" of ordinary integration.
+
+2026-008-q24:
+  a: |
+    **Kinetic energy correction factor**
+
+    α = (1/A) ∫ (v/V)³ dA, where V is the mean velocity.
+
+    **Given:** v = Vmax (1 − r²/R²).
+
+    **Mean velocity:** V = Vmax / 2.
+
+    **Result:** **α = 2** for laminar flow in a circular pipe.
+  steps:
+    - |
+      **Step 1. Elemental area.**
+
+      Take a ring of radius r and thickness dr: dA = 2πr dr. A = πR².
+    - |
+      **Step 2. Mean velocity.**
+
+      Q = ∫₀ᴿ Vmax (1 − r²/R²) 2πr dr = 2π Vmax [R²/2 − R²/4] = π R² Vmax / 2.
+
+      V = Q/A = Vmax/2.
+    - |
+      **Step 3. Set up α.**
+
+      α = (1/A V³) ∫ v³ dA = (1/(πR² × Vmax³/8)) ∫₀ᴿ Vmax³ (1 − r²/R²)³ 2πr dr.
+    - |
+      **Step 4. Evaluate the integral.**
+
+      Put t = 1 − r²/R², so r dr = −(R²/2) dt; limits t = 1 to 0.
+
+      ∫₀ᴿ (1 − r²/R²)³ 2πr dr = πR² ∫₀¹ t³ dt = πR²/4.
+    - |
+      **Step 5. Result.**
+
+      α = (8 / (πR² Vmax³)) × Vmax³ × πR²/4 = **2**.
+    - |
+      **Step 6. Check with the companion factor.**
+
+      The momentum correction factor by the same method is β = 4/3, the standard laminar value; α = 2 is the matching standard result. (For turbulent flow α ≈ 1.03 to 1.06.)
+  more:
+    - |
+      **In simple words:** in a pipe, water at the centre moves fast and water near the wall hardly moves. If you compute kinetic energy with the average speed you get too little, because energy depends on speed **cubed** and the fast centre counts much more. The factor α tells you how many times bigger the true energy is. For laminar flow it is exactly 2.
+    - |
+      **Pair to remember:** laminar pipe flow has **α = 2** and **β = 4/3**; turbulent flow has both close to 1 because the velocity profile is much flatter.
+
+      **Where it is used:** in Bernoulli's equation as α V²/2g when the velocity is not uniform.
+
+2026-008-q25:
+  a: |
+    **To prove:** for alternate depths y₁ and y₂ in a rectangular channel, **2 y₁² y₂² / (y₁ + y₂) = yc³**.
+
+    **Alternate depths** are the two depths (one subcritical, one supercritical) that have the **same specific energy** for the same discharge.
+
+    Specific energy in a rectangular channel with discharge per unit width q:
+
+    E = y + q² / (2g y²)
+
+    Equal specific energy:
+
+    y₁ + q²/(2g y₁²) = y₂ + q²/(2g y₂²)
+
+    y₁ − y₂ = (q²/2g) [1/y₂² − 1/y₁²] = (q²/2g) (y₁² − y₂²) / (y₁² y₂²)
+
+    Since y₁² − y₂² = (y₁ − y₂)(y₁ + y₂), divide both sides by (y₁ − y₂):
+
+    1 = (q²/2g) (y₁ + y₂) / (y₁² y₂²)
+
+    q²/g = 2 y₁² y₂² / (y₁ + y₂)
+
+    For a rectangular channel, critical depth **yc = (q²/g)^(1/3)**, so q²/g = yc³. Hence
+
+    **yc³ = 2 y₁² y₂² / (y₁ + y₂)**. Proved.
+  steps:
+    - |
+      **Step 1. Write the specific energy.**
+
+      E = y + V²/2g, and V = q/y, so E = y + q²/(2g y²).
+    - |
+      **Step 2. Equate E at the two alternate depths.**
+
+      y₁ + q²/(2g y₁²) = y₂ + q²/(2g y₂²).
+    - |
+      **Step 3. Collect terms.**
+
+      y₁ − y₂ = (q²/2g)(y₁² − y₂²)/(y₁² y₂²).
+    - |
+      **Step 4. Factorise and cancel (y₁ − y₂).**
+
+      1 = (q²/2g)(y₁ + y₂)/(y₁² y₂²), so q²/g = 2y₁²y₂²/(y₁ + y₂).
+    - |
+      **Step 5. Bring in the critical depth.**
+
+      At critical flow dE/dy = 0: 1 − q²/(g y³) = 0, so yc³ = q²/g.
+    - |
+      **Step 6. Conclude and check.**
+
+      yc³ = 2y₁²y₂²/(y₁ + y₂). Check: if y₁ = y₂ = yc, the right side = 2yc⁴/(2yc) = yc³. Correct.
+  more:
+    - |
+      **In simple words:** the same amount of water with the same energy can flow in two ways: deep and slow, or shallow and fast. These two depths are "alternate depths". Between them lies the critical depth, where the flow uses the least energy. The formula ties all three together.
+    - |
+      **Do not confuse:** *alternate* depths have the same **specific energy** (across a sluice gate without loss). *Conjugate (sequent)* depths have the same **specific force** (before and after a hydraulic jump), with y₁ y₂ (y₁ + y₂) = 2yc³.
+
+      Hook: **A**lternate = s**A**me energy.
+
+2026-008-q26:
+  a: |
+    **To show:** R = ρ D² V² φ(μ / ρ D V).
+
+    **Rayleigh's method:** assume R = K Dᵃ Vᵇ ρᶜ μᵈ and equate dimensions.
+
+    | Quantity | Dimensions |
+    |---|---|
+    | R (force) | M L T⁻² |
+    | D | L |
+    | V | L T⁻¹ |
+    | ρ | M L⁻³ |
+    | μ | M L⁻¹ T⁻¹ |
+
+    M L T⁻² = Lᵃ (L T⁻¹)ᵇ (M L⁻³)ᶜ (M L⁻¹ T⁻¹)ᵈ
+
+    - M: 1 = c + d
+    - L: 1 = a + b − 3c − d
+    - T: −2 = −b − d
+
+    Three equations, four unknowns: express in terms of d (the power of μ).
+
+    c = 1 − d; b = 2 − d; a = 1 − b + 3c + d = 2 − d
+
+    R = K D^(2−d) V^(2−d) ρ^(1−d) μᵈ = K ρ D² V² (μ / ρ D V)ᵈ
+
+    Since K and d are unknown constants, in general
+
+    **R = ρ D² V² φ(μ / ρ D V)**
+
+    Here μ/ρDV = 1/Re, the reciprocal of the **Reynolds number**.
+  steps:
+    - |
+      **Step 1. Assume a power law.**
+
+      R = K Dᵃ Vᵇ ρᶜ μᵈ, K being a pure number.
+    - |
+      **Step 2. Substitute dimensions.**
+
+      M L T⁻² = Lᵃ × (L T⁻¹)ᵇ × (M L⁻³)ᶜ × (M L⁻¹ T⁻¹)ᵈ.
+    - |
+      **Step 3. Equate powers of M, L, T.**
+
+      M: c + d = 1. L: a + b − 3c − d = 1. T: −b − d = −2.
+    - |
+      **Step 4. Solve in terms of d.**
+
+      c = 1 − d. b = 2 − d. a = 1 − (2 − d) + 3(1 − d) + d = 2 − d.
+    - |
+      **Step 5. Substitute back and group.**
+
+      R = K D² V² ρ × (μ / (ρ D V))ᵈ = ρ D² V² φ(μ/ρDV).
+    - |
+      **Step 6. Check dimensions.**
+
+      ρ D² V² = (M L⁻³)(L²)(L² T⁻²) = M L T⁻², a force. μ/ρDV is dimensionless. Correct.
+  more:
+    - |
+      **In simple words:** even without solving the fluid equations, the units alone tell us a lot. A force must be built from the given quantities so that the units come out as a force. Doing this bookkeeping shows the drag must equal ρD²V² times some function of the Reynolds number.
+    - |
+      **Why keep μ's power unknown:** there are 4 unknown powers but only 3 dimensions (M, L, T), so one power cannot be found. We choose the one on viscosity so that the leftover group is the famous Reynolds number.
+
+      **Link to practice:** this is the drag equation F = C_D × ½ρV² × A, with C_D depending on Re. For very slow flow it gives Stokes' law, R = 3πμDV.
+
+2026-008-q27:
+  a: |
+    **Given:** rainfall intensities in successive 20-minute periods: 22, 22, 95, 72, 12.5, 12.5 and 50 mm/h; φ-index = 31 mm/h. Each period = 20/60 = **1/3 hour**.
+
+    **Total rainfall**
+
+    P = (22 + 22 + 95 + 72 + 12.5 + 12.5 + 50) × (1/3) = 286 / 3 = **95.33 mm**
+
+    **Net runoff (rainfall excess):** only intensities above φ contribute.
+
+    | Intensity (mm/h) | Excess over 31 mm/h |
+    |---|---|
+    | 22, 22, 12.5, 12.5 | 0 (below φ) |
+    | 95 | 64 |
+    | 72 | 41 |
+    | 50 | 19 |
+
+    Runoff = (64 + 41 + 19) × (1/3) = 124 / 3 = **41.33 mm**
+
+    (Total loss by infiltration = 95.33 − 41.33 = 54 mm.)
+  steps:
+    - |
+      **Step 1. Convert intensity to depth.**
+
+      Depth in each 20 min = intensity × 1/3 h.
+    - |
+      **Step 2. Total rainfall.**
+
+      Sum of intensities = 286 mm/h. Total depth = 286 / 3 = 95.33 mm.
+    - |
+      **Step 3. Identify the periods with intensity above φ = 31 mm/h.**
+
+      Only 95, 72 and 50 mm/h exceed 31. The others give no runoff.
+    - |
+      **Step 4. Rainfall excess in those periods.**
+
+      (95 − 31) + (72 − 31) + (50 − 31) = 64 + 41 + 19 = 124 mm/h.
+    - |
+      **Step 5. Net runoff.**
+
+      124 × 1/3 = **41.33 mm**.
+    - |
+      **Step 6. Check through losses.**
+
+      Losses: four low periods lose all their rain = (22 + 22 + 12.5 + 12.5)/3 = 23 mm; three high periods lose 31/3 each = 31 mm. Total 54 mm. 95.33 − 54 = 41.33 mm. Correct.
+  more:
+    - |
+      **In simple words:** the ground can soak up rain at a certain average rate, here 31 mm every hour. Rain falling slower than that all soaks in. Rain falling faster overflows, and only the part above 31 runs off to the stream.
+    - |
+      **Definition:** the φ-index is the average rate of loss such that the volume of rainfall above it equals the volume of direct runoff.
+
+      **Common slip:** forgetting to multiply by the time interval (1/3 hour). Intensities are in mm per hour, but each lasted only 20 minutes.
+
+2026-008-q28:
+  a: |
+    A **cross drainage (CD) work** is a structure built where a **canal crosses a natural drain or river**, to pass one over, under or through the other safely. They are classified by the **relative bed levels** and discharges.
+
+    **Type 1: Canal carried over the drainage** (canal bed well above the drain's high flood level)
+
+    | Work | Feature |
+    |---|---|
+    | **Aqueduct** | Canal passes over the drain in a trough; the **high flood level (HFL) of the drain is below the canal trough bottom**, so the drain flows freely under gravity (open channel flow) |
+    | **Syphon aqueduct** | HFL of the drain is **above the canal bed/trough bottom**; the drain bed is depressed and the drain water flows **under pressure** (inverted syphon action) through barrels below the canal |
+
+    Aqueducts and syphon aqueducts are further divided by how the canal section is carried:
+    - **Type I:** canal earthen banks continued over the work with full section (long barrels; for small drains)
+    - **Type II:** canal banks retained by walls (outer slopes cut off)
+    - **Type III:** earthen section replaced by a masonry or concrete **trough/flume** (for large rivers)
+
+    **Type 2: Drainage carried over the canal** (drain bed above canal full supply level)
+
+    | Work | Feature |
+    |---|---|
+    | **Super passage** | Drain passes over the canal in a trough; **canal full supply level (FSL) is below the drain trough**, so the canal flows freely. It is the reverse of an aqueduct |
+    | **Canal syphon (syphon super passage)** | Canal FSL is **above the drain bed**; the canal bed is depressed and the canal water flows under pressure below the drain. It is the reverse of a syphon aqueduct |
+
+    **Type 3: Canal and drainage at about the same level**
+
+    | Work | Feature |
+    |---|---|
+    | **Level crossing** | Canal and drain waters are allowed to **mix**. A weir across the drain upstream and regulators on the canal and drain downstream control the flows. Used when a large canal meets a large drain at the same level |
+    | **Inlet and outlet** | A small drain is simply let into the canal through an **inlet**; if the extra water is significant, it is let out some distance downstream through an **outlet (escape)** |
+
+    **Selection depends on** relative bed and water levels, discharges of canal and drain, foundation conditions, cost, head loss allowable in the canal, and silt load of the drain. An aqueduct is preferred where possible because the canal remains under the engineer's observation.
+  more:
+    - |
+      **In simple words:** when a canal meets a stream, there are only three choices: take the canal **over** the stream (like a water bridge), take the stream **over** the canal, or let them **meet** at the same level. If there is not enough height difference, one of them is dipped down and flows through closed barrels under pressure: that is the "syphon" version.
+    - |
+      **Memory hook:** "**A S**, **S C**, **L I**" = **A**queduct and **S**yphon aqueduct (canal on top); **S**uper passage and **C**anal syphon (drain on top); **L**evel crossing and **I**nlet-outlet (same level).
+
+      **Mirror pairs:** aqueduct ↔ super passage; syphon aqueduct ↔ canal syphon.
+
+2026-008-q29:
+  a: |
+    **Design speed** is the highest continuous speed at which a vehicle can travel safely on a highway under favourable conditions. It is chosen from the **class of road and terrain** (IRC: for example 100 km/h ruling for National Highways in plain terrain). Almost every geometric element is calculated from it, so it is the **controlling factor**.
+
+    **1. Influence on horizontal alignment**
+
+    | Element | Relation with design speed V (km/h) |
+    |---|---|
+    | **Superelevation and friction** | e + f = V² / (127 R); IRC designs e for 75% of V: e = V² / (225 R), maximum 7% (plain) |
+    | **Minimum radius of curve** | R(min) = V² / [127 (e + f)]; with e = 0.07 and f = 0.15, R = 360 m at 100 km/h but only 90 m at 50 km/h |
+    | **Transition curve length** | By rate of change of centrifugal acceleration: Ls = 0.0215 V³ / (C R), with C = 80 / (75 + V); also Ls = 2.7 V² / R in plain terrain |
+    | **Extra widening** | Psychological widening = V / (9.5 √R) |
+    | **Set-back distance** on curves | Depends on sight distance, which depends on V |
+
+    **2. Influence on vertical alignment**
+
+    - **Gradients:** flatter ruling gradients are needed on high-speed roads so that speed can be maintained.
+    - **Summit (crest) curves:** length is fixed by sight distance: L = N S² / 4.4 for stopping sight distance when L > S (N = change of grade). Since S grows quickly with V, the curve length rises steeply with speed.
+    - **Valley (sag) curves:** length is fixed by headlight sight distance and by comfort: L = 0.38 (N V³)^(1/2), directly a function of V.
+
+    **3. Influence on sight distance**
+
+    - **Stopping sight distance:** SSD = 0.278 V t + V² / (254 f), with reaction time t = 2.5 s. For 50 km/h it is about 60 m; for 100 km/h about 180 m.
+    - **Overtaking sight distance:** OSD = d₁ + d₂ + d₃ = 0.278 V_b t + (0.278 V_b T + 2s) + 0.278 V T; about 235 m at 50 km/h and 640 m at 100 km/h.
+    - **Intermediate sight distance** (2 × SSD) and intersection sight distance follow from these.
+
+    **4. Other elements:** lane and shoulder width, camber, lateral clearance, pavement surface friction and the length of acceleration lanes also depend on V.
+
+    **Justification:** since radius, superelevation, transition, widening, gradient, vertical curve length and all sight distances are functions of V (many of V² or V³), a small change in design speed changes the whole geometry and cost. Hence design speed is fixed first and all other elements are made **consistent** with it.
+  more:
+    - |
+      **In simple words:** a road is designed like a garment cut to fit one "size": the speed. A faster road needs gentler bends, more banking, longer humps and dips, and a longer clear view ahead. So engineers pick the speed first and everything else follows from it.
+    - |
+      **Three formulas that prove the point:** e + f = V²/127R (horizontal), SSD = 0.278Vt + V²/254f (sight distance), L = NS²/4.4 (summit curve).
+
+      **Notice the powers:** stopping distance grows roughly with V². Double the speed and you need about three times the sight distance. This is why high-speed roads are so much costlier in hills.
+
+2026-008-q30:
+  a: |
+    **A. Desirable properties of road aggregates**
+
+    Aggregates form the main body of the pavement and carry the wheel loads.
+
+    | Property | Why it is needed | Test (typical limit) |
+    |---|---|---|
+    | **Strength** | To resist crushing under wheel loads | Aggregate crushing value (below 30% for surface courses) |
+    | **Hardness** | To resist abrasion (rubbing) by traffic | Los Angeles abrasion value (below 30 to 35% for bituminous surfacing) |
+    | **Toughness** | To resist impact of moving loads | Aggregate impact value (below 30% for wearing course) |
+    | **Durability (soundness)** | To resist weathering, wetting-drying and freezing | Soundness test with sodium or magnesium sulphate (loss below 12% or 18%) |
+    | **Good shape** | Cubical angular particles interlock well; flaky and elongated ones break | Flakiness and elongation indices (combined below about 30 to 35%) |
+    | **Adhesion with bitumen** | Bitumen coating should not strip off in the presence of water | Stripping value (below 5%) |
+    | **Low porosity, suitable specific gravity** | Low water absorption shows a dense strong stone | Specific gravity 2.6 to 2.9; water absorption below 2% |
+    | **Resistance to polishing** | To keep skid resistance | Polished stone value |
+    | **Cleanliness and grading** | Free from dust, clay and organic matter; well graded for density | Sieve analysis |
+
+    **B. Desirable properties of bitumen**
+
+    Bitumen is the binder that holds the aggregates together and waterproofs the pavement.
+
+    | Property | Why it is needed | Test |
+    |---|---|---|
+    | **Adequate viscosity (consistency)** | Fluid enough at mixing and laying temperature to coat aggregates and be compacted; stiff enough in service to resist rutting | Viscosity test (VG grades), penetration test |
+    | **Low temperature susceptibility** | Should not become too soft in summer (bleeding) or too brittle in winter (cracking) | Softening point (ring and ball), penetration index |
+    | **Ductility** | Should stretch into thin films without breaking, to bind and accommodate movement | Ductility test (minimum 40 to 75 cm depending on grade) |
+    | **Adhesion and water resistance** | Must stick firmly to aggregates even when wet | Stripping test |
+    | **Durability** | Should resist hardening by oxidation, heat and ageing | Thin film oven test, loss on heating |
+    | **Purity** | Free from mineral matter and water | Solubility in trichloroethylene (99% minimum), water content |
+    | **Safety in heating** | Should not catch fire at working temperatures | Flash and fire point (minimum about 220 °C) |
+    | **Specific gravity** | For mix design by volume | About 0.97 to 1.02 |
+  more:
+    - |
+      **In simple words:** aggregates are the "bones" of a road and bitumen is the "glue". The bones must be strong, hard, tough, well-shaped and weather-proof. The glue must be runny when hot for mixing, firm when cool, stretchy, sticky even in rain, and long-lasting.
+    - |
+      **Match property to test:** strength = crushing, hardness = Los Angeles abrasion, toughness = impact, durability = soundness, shape = flakiness, adhesion = stripping. For bitumen: consistency = penetration or viscosity, stretch = ductility, softening = ring and ball, safety = flash point.
+
+      **Hook:** "**S H T D S A**" for aggregates = Strength, Hardness, Toughness, Durability, Shape, Adhesion.
+
+2026-008-q31:
+  a: |
+    A **rigid (cement concrete) pavement** expands, contracts and warps with changes of temperature and moisture. **Joints** are provided to let these movements happen without random cracking.
+
+    | Joint | Where and how | Function |
+    |---|---|---|
+    | **Expansion joint** | Transverse; a full-depth gap of about 20 to 25 mm filled with compressible **filler board** and sealed at top; **dowel bars** (smooth, one end free with a cap) transfer load. Spaced at long intervals (about 50 to 140 m), and at bridges and intersections | Gives room for the slab to **expand** in hot weather, preventing buckling ("blow-up"); also relieves some contraction and warping |
+    | **Contraction joint** | Transverse; usually a **dummy groove** sawn or formed to about one-quarter to one-third of slab depth, so that the crack forms below it; spaced about **4.5 m** in plain concrete; dowel bars on heavy-traffic roads, otherwise load transfer by aggregate interlock | Lets the slab **shrink** on cooling and drying, and controls the position of cracks |
+    | **Warping (hinged) joint** | A joint (often longitudinal, or a dummy joint with tie bars) that allows slight rotation | Relieves **warping stresses** caused by the temperature difference between top and bottom of the slab |
+    | **Longitudinal joint** | Along the centre line or between lanes when width exceeds about 4.5 m; butt or tongue-and-groove type with **tie bars** (deformed bars, bonded both sides) | Prevents irregular longitudinal cracking, relieves transverse warping, and allows lane-by-lane construction; tie bars hold the lanes together and at the same level |
+    | **Construction joint** | Where work stops at the end of a day or through a breakdown; full depth, butt type with dowels; placed where a contraction or expansion joint was due | Provides a proper bond line and load transfer between old and new concrete |
+
+    **Load transfer devices**
+    - **Dowel bars:** smooth round bars (25 to 38 mm diameter, about 500 mm long, at 300 mm spacing) across transverse joints; transfer wheel load and keep slabs level while allowing horizontal movement.
+    - **Tie bars:** deformed bars across longitudinal joints; they do not transfer load but **tie** the slabs.
+
+    **Importance of joints**
+    - Prevent uncontrolled cracking, buckling and faulting (stepping) of slabs.
+    - Reduce temperature, shrinkage and warping stresses, so thinner slabs can be used.
+    - Keep riding quality and extend pavement life.
+    - **Sealing** of joints keeps out water and grit; ingress of water causes **pumping** and loss of subgrade support, so joints are also the weakest points and need maintenance.
+  more:
+    - |
+      **In simple words:** a concrete road is a row of big stiff slabs. Like bridge decks or railway rails, they grow in the heat and shrink in the cold. Joints are deliberate, neat "cracks" placed where we want them, so the slab does not make ugly cracks where it wants.
+    - |
+      **Dowel versus tie bar:** dowel = **smooth**, crosses **transverse** joints, **carries load**, lets the slab slide. Tie bar = **ribbed**, crosses **longitudinal** joints, **holds lanes together**, carries no load.
+
+      **Memory hook:** "**E C W L C**" = Expansion, Contraction, Warping, Longitudinal, Construction.
+
+2026-008-q32:
+  a: |
+    **Rail fastenings** hold the rails to the sleepers at the correct gauge and position (spikes, keys, bolts, clips, bearing plates, pads).
+
+    **Requirements of an ideal fastening system**
+    1. Hold the rail firmly and **maintain the gauge**, level and alignment.
+    2. Provide enough **toe load** (clamping force) and keep it for a long time, to resist **creep** and longitudinal forces.
+    3. Offer adequate resistance to **lateral forces** and to rail overturning.
+    4. Be **elastic**: absorb shocks and vibrations and return to position without working loose.
+    5. Have **few and simple parts**; be easy and quick to fix, adjust and remove, preferably by machines and without skilled labour.
+    6. Need **little maintenance** and no frequent retightening ("fit and forget").
+    7. Be **durable**, resistant to corrosion and fatigue, and tamper-proof against theft or sabotage.
+    8. Provide **electrical insulation** between rail and sleeper for track circuiting (needed on steel and concrete sleepers).
+    9. Suit different sleepers and rail sections, and long welded rails.
+    10. Be **economical** in first cost and over its life.
+
+    **Why elastic fastenings are preferred over rigid fastenings**
+
+    | Rigid fastenings (dog spikes, screw spikes, keys, bolts) | Elastic fastenings (Pandrol or elastic rail clip, IRN 202 clip, spring steel clips, with rubber pads and liners) |
+    |---|---|
+    | High-frequency vibrations (800 to 1000 cycles per second) from fast heavy trains **loosen** them; grip is lost | A spring element keeps a **constant toe load** (about 700 to 1000 kg per clip) even under vibration and small wear |
+    | Rail and sleeper hammer each other; sleepers and seats wear quickly | Rubber pads and the spring **absorb shocks and damp vibration**, protecting concrete sleepers from cracking |
+    | Poor creep resistance; rail creep needs anchors | High toe load gives good **creep and longitudinal resistance**, essential for **long welded rails** |
+    | Gauge widens; frequent attention and retightening needed | Gauge and alignment hold well; **very little maintenance** |
+    | Not suited to concrete sleepers and high speeds | Suited to **concrete sleepers, high speeds and heavy axle loads**; insulating liners allow track circuiting |
+
+    Hence modern track (concrete sleepers with long welded rails) uses elastic fastenings almost everywhere.
+  more:
+    - |
+      **In simple words:** a rigid fastening is like a nail: strong at first, but shaking slowly works it loose. An elastic fastening is like a strong spring clip: it keeps pressing down on the rail foot even while everything vibrates, and it cushions the blows.
+    - |
+      **Key term: toe load** = the downward clamping force of the clip on the rail foot. Rigid fastenings lose it; elastic ones keep it.
+
+      **Example to name:** the **Pandrol clip** (elastic rail clip, ERC) with a grooved rubber pad and insulating liner on prestressed concrete sleepers is the standard on Indian Railways.
+
+2026-008-q33:
+  a: |
+    These terms come from the **fundamental relation of traffic flow: q = k × v** (flow = density × speed).
+
+    **Definitions**
+
+    | Term | Definition |
+    |---|---|
+    | **Free-flow speed (v_f)** | The speed at which a driver travels when the road is nearly empty and there is no interference from other vehicles; it is the speed when **density tends to zero** (and flow is near zero) |
+    | **Jam density (k_j)** | The **maximum density**, when vehicles are stopped bumper to bumper; **speed is zero and flow is zero**. Typically about 115 to 150 vehicles per km per lane |
+    | **Critical density (k_c or k₀)** | The density at which **flow is maximum (capacity)**; the corresponding speed is the critical or optimum speed. Below it flow is stable; above it flow is congested and unstable |
+
+    **Greenshields' linear model**
+
+    v = v_f (1 − k/k_j)
+
+    q = k v = v_f (k − k²/k_j)
+
+    Setting dq/dk = 0 gives **k_c = k_j / 2**, critical speed = v_f / 2 and
+
+    **q_max = v_f × k_j / 4**
+
+    **Diagrams:** speed-density is a straight line from v_f (at k = 0) down to zero (at k_j); flow-density is a parabola rising from zero to q_max at k_c and falling back to zero at k_j; speed-flow is a parabola lying on its side.
+
+    **Significance in traffic engineering**
+    - **Free-flow speed:** measures the quality of the road itself (geometry, surface, speed limit); the base for fixing design speed, **level of service** and travel-time or delay studies.
+    - **Jam density:** gives the storage capacity of a road; used to estimate **queue lengths** at signals, bottlenecks and incidents, and spacing of stopped vehicles.
+    - **Critical density:** marks the boundary between free and congested flow; the road works at **capacity** here. Traffic control (ramp metering, signal coordination, variable speed limits) aims to keep density at or below this value so that flow does not break down.
+    - Together they give the **capacity** q_max = v_f k_j / 4, used in planning the number of lanes, and the basis for shock-wave and queue analysis.
+  more:
+    - |
+      **In simple words:** on an empty road you drive as fast as you like: free-flow speed. In a total jam, cars are nose to tail and nobody moves: jam density. Somewhere in between is the "sweet spot" where the road passes the most vehicles per hour: critical density.
+    - |
+      **Worked example:** v_f = 80 km/h, k_j = 120 veh/km. Then k_c = 60 veh/km, speed at capacity = 40 km/h, and capacity = 80 × 120 / 4 = 2400 vehicles per hour.
+
+      **Lesson:** maximum flow happens at **half** the free speed and **half** the jam density, not at high speed.
+
+2026-008-q34:
+  a: |
+    **Concept:** intersections are points of conflict between crossing, merging and diverging streams. The **intersection control hierarchy** arranges the types of control in ascending order of **restriction, cost and capacity**. The principle is to use the **lowest (least restrictive) level that gives safe and efficient operation** for the traffic volume, and to move up a level only when it is warranted.
+
+    | Level | Control | Description | Used when |
+    |---|---|---|---|
+    | **1. Passive control (no device or basic rules)** | **No control** | Drivers follow rules of the road (priority to the right, courtesy); needs clear **sight triangles** | Very low volume local streets |
+    | | **Traffic signs and markings** | Guide and warning signs, lane markings | Low volume |
+    | | **Yield / Give Way control** | Minor road traffic slows and gives way to the major road | Low to moderate volume, good visibility |
+    | | **Stop control** | Two-way stop (minor road must stop) or all-way stop | Higher volume, poor sight distance, accident record |
+    | **2. Semi control** | **Channelization** | Islands and markings guide vehicles into definite paths, separate conflicts and provide refuge | Large or complex junctions, heavy turning movements |
+    | | **Rotary / roundabout** | Crossing conflicts converted into merging and diverging (weaving) around a central island; no vehicle is stopped fully | Moderate, fairly balanced flows from all arms (roughly 500 to 3000 vehicles per hour in total), ample space |
+    | **3. Active control** | **Traffic signals** | Right of way is given to streams in turn by time separation: fixed-time, vehicle-actuated, coordinated or area-wide adaptive signals | High volumes, heavy pedestrian flow, signal warrants satisfied |
+    | **4. Grade separation** | **Flyover, underpass, interchange** (diamond, cloverleaf, trumpet) | Conflicting streams separated in space (level); no stopping for through traffic | Very high volumes, expressways and highways, where signals cannot cope |
+
+    **How the level is chosen:** traffic volume on major and minor roads (warrants), turning movements, speed, sight distance, accident history, pedestrians, space and cost.
+
+    **Importance of the concept**
+    - Avoids over-control (unnecessary signals cause delay, fuel waste and disobedience) and under-control (accidents and jams).
+    - Provides a rational, step-by-step basis for upgrading an intersection as traffic grows.
+  more:
+    - |
+      **In simple words:** think of a ladder. Bottom rung: a quiet lane crossing where drivers just look and go. Next: a Give Way or Stop sign. Then islands and roundabouts. Then traffic lights. Top rung: a flyover. You climb only as high as the traffic forces you to.
+    - |
+      **Memory hook:** "**N**o control → **Y**ield → **S**top → **C**hannelise → **R**otary → **S**ignal → **G**rade separation."
+
+      **Idea behind each step:** signs share the junction by **rule**, roundabouts by **path**, signals by **time**, and flyovers by **space**.
+
+2026-008-q35:
+  a: |
+    **Definition**
+
+    **Biochemical (Biological) Oxygen Demand (BOD)** is the amount of **dissolved oxygen required by micro-organisms (mainly bacteria) to decompose the biodegradable organic matter** in water or wastewater **under aerobic conditions**, at a specified temperature and time.
+
+    - Standard test: **5 days at 20 °C** (BOD₅); in India also **3 days at 27 °C** (IS 3025).
+    - Expressed in **mg/L**.
+    - BOD = (initial DO − final DO of the diluted sample) × dilution factor.
+
+    **Kinetics (first order)**
+
+    BOD exerted in time t: **y_t = L₀ (1 − e^(−kt))**, or L₀ (1 − 10^(−K t))
+
+    - L₀ = ultimate (first-stage, carbonaceous) BOD; K ≈ 0.1 per day (base 10) at 20 °C for sewage.
+    - BOD₅ is about **two-thirds (68%)** of the ultimate BOD.
+    - Temperature correction: K_T = K₂₀ × 1.047^(T − 20).
+
+    **Typical values**
+
+    | Water | BOD₅ (mg/L) |
+    |---|---|
+    | Clean river | below 2 |
+    | Raw domestic sewage | 100 to 400 (typically about 200 to 300) |
+    | Treated effluent allowed into inland surface water | 30 (stricter norms of 10 for new plants) |
+    | Effluent allowed on land for irrigation | 100 |
+
+    **Significance in assessing wastewater quality**
+    1. **Measure of organic pollution strength:** higher BOD means more biodegradable organic matter.
+    2. **Effect on the receiving water:** predicts how much dissolved oxygen will be used up in a river (oxygen sag analysis); high BOD causes oxygen depletion, fish kills, septic conditions and bad smell.
+    3. **Design of treatment plants:** sizing of biological units (activated sludge, trickling filters, ponds) is based on BOD load; **population equivalent** of industrial waste is computed from it.
+    4. **Efficiency of treatment:** percentage BOD removal is the main performance measure of a plant.
+    5. **Compliance:** discharge standards are stated in BOD.
+    6. **Treatability:** the **BOD/COD ratio** shows biodegradability (above about 0.5, easily treated biologically; below 0.3, poorly biodegradable or toxic).
+
+    **Limitations:** takes 5 days; measures only biodegradable matter; affected by toxic substances and needs seeded bacteria; nitrification may interfere.
+  more:
+    - |
+      **In simple words:** dirty water is full of "food" for bacteria. As bacteria eat this food they breathe the oxygen dissolved in the water. BOD tells how much oxygen they will use up. Big BOD = very dirty water = little oxygen left for fish.
+    - |
+      **Everyday picture:** BOD is like the "appetite" of the waste for oxygen. A river has only about 8 to 9 mg/L of dissolved oxygen, while raw sewage has an appetite of 200 mg/L or more, which is why untreated sewage quickly suffocates a river.
+
+      **BOD versus COD:** COD uses a strong chemical to oxidise almost everything, so COD is always higher than BOD and takes only about 3 hours.
+
+2026-008-q36:
+  a: |
+    **Dissolved Oxygen (DO)** is the amount of **gaseous oxygen (O₂) dissolved in water**, expressed in **mg/L** (or as percentage saturation). It is not the oxygen of the H₂O molecule.
+
+    **Sources:** absorption from the atmosphere (re-aeration, more in turbulent streams) and **photosynthesis** of algae and aquatic plants.
+
+    **Sinks:** respiration of aquatic life, **decomposition of organic matter by bacteria (BOD)**, oxidation of chemicals and bottom sludge.
+
+    **Factors affecting solubility**
+    - **Temperature:** solubility falls as temperature rises. Saturation DO in fresh water is about **14.6 mg/L at 0 °C, 9.1 mg/L at 20 °C and 7.6 mg/L at 30 °C**.
+    - **Pressure/altitude:** lower at high altitude.
+    - **Salinity:** sea water holds about 20% less.
+    - Pollution load and turbulence.
+
+    **Measurement:** **Winkler's (iodometric) method** with azide modification, or membrane electrode and optical DO meters.
+
+    **Importance in water quality**
+    1. **Indicator of purity:** clean water is near saturation; low DO shows organic pollution.
+    2. **Self-purification of streams:** the **oxygen sag curve** (Streeter-Phelps) follows the DO deficit downstream of a sewage outfall to judge how much waste a river can accept.
+    3. **Avoiding nuisance:** if DO falls to zero, **anaerobic** conditions set in, producing hydrogen sulphide, methane, black colour and foul smell.
+    4. **Wastewater treatment:** aerobic processes (activated sludge) need 1 to 2 mg/L DO in the aeration tank; DO is also the basis of the BOD test.
+    5. **Drinking water:** DO gives a fresh taste; but in boilers and pipes it promotes **corrosion**, so it is removed from boiler feed water.
+    6. **Standards:** Indian classification of surface waters requires DO of at least **6 mg/L** for drinking sources without treatment (Class A), **5 mg/L** for bathing (Class B) and **4 mg/L** for drinking with treatment and for fisheries and wildlife (Classes C and D).
+
+    **Importance to aquatic life**
+    - Fish and other aquatic animals **breathe dissolved oxygen** through gills. Most fish need at least **4 to 5 mg/L**; cold-water fish such as trout need 6 mg/L or more. Below about 2 to 3 mg/L fish become stressed and die (**fish kill**).
+    - Low DO changes the community: sensitive insects (mayfly, stonefly) disappear and pollution-tolerant sludge worms and midge larvae take over.
+    - **Eutrophication:** algal blooms give very high DO by day, but respiration at night and the decay of dead algae cause severe depletion.
+    - **Thermal pollution** lowers DO just when the higher temperature raises the oxygen need of fish.
+  more:
+    - |
+      **In simple words:** water holds a small amount of invisible dissolved air, and fish "breathe" the oxygen part of it. Clean cool water has plenty. Sewage, heat and rotting algae use it up, and when it runs out, fish die and the water stinks.
+    - |
+      **Numbers to carry:** about **9 mg/L at 20 °C** when saturated; **4 mg/L** is the usual minimum for fish.
+
+      **Compare with air:** air is 21% oxygen, but water at best holds only about 9 parts per million. That tiny reserve is why even a little pollution matters so much.
+
+2026-008-q37:
+  a: |
+    **Given:** population = 10,000; water supply = 200 litres per capita per day (lpcd); 80% becomes wastewater.
+
+    - Total water supplied = 10,000 × 200 = 20,00,000 L/day = **2 MLD**
+    - **Domestic wastewater = 0.80 × 20,00,000 = 16,00,000 L/day**
+
+    **= 1.6 MLD = 1600 m³/day ≈ 18.5 L/s** (average flow)
+
+    (For design of sewers, a peak factor of about 3 for this population would give a peak flow of about 55.6 L/s.)
+  steps:
+    - |
+      **Step 1. Total water supplied per day.**
+
+      10,000 persons × 200 L = 20,00,000 litres per day = 2 million litres per day (MLD).
+    - |
+      **Step 2. Fraction reaching the sewer.**
+
+      80% of supply: 0.80 × 20,00,000 = 16,00,000 L/day.
+    - |
+      **Step 3. Convert units.**
+
+      16,00,000 L/day = 1.6 MLD = 1600 m³/day (1 m³ = 1000 L).
+    - |
+      **Step 4. Flow rate in litres per second.**
+
+      16,00,000 / (24 × 3600) = 16,00,000 / 86,400 = 18.52 L/s.
+    - |
+      **Step 5. Check per person.**
+
+      1600,000 / 10,000 = 160 L per person per day = 80% of 200. Correct.
+  more:
+    - |
+      **In simple words:** not all the water supplied to homes goes down the drain. Some is drunk, used in cooking, sprinkled on gardens or lost by evaporation and leakage. About 80% comes back as sewage. So multiply people × water per person × 0.8.
+    - |
+      **Why engineers care:** this average flow (called dry weather flow) fixes the size of the sewage treatment plant, and the peak flow (average × peak factor) fixes the sewer diameters.
+
+      **Unit hook:** 1 MLD = 1000 m³/day = 11.57 L/s.
+
+2026-008-q38:
+  a: |
+    **Major emissions from automobiles**
+
+    | Pollutant | Source and effect |
+    |---|---|
+    | **Carbon monoxide (CO)** | Incomplete combustion, mainly petrol engines at idling; combines with haemoglobin and reduces oxygen supply |
+    | **Unburnt hydrocarbons (HC) / volatile organic compounds** | Unburnt and evaporated fuel (exhaust, crankcase blow-by, fuel tank); form smog; benzene is a carcinogen |
+    | **Oxides of nitrogen (NOx)** | Formed at high combustion temperature, mainly diesel and lean-burn engines; cause smog, ozone, acid rain and lung irritation |
+    | **Particulate matter (PM₁₀, PM₂.₅, soot, smoke)** | Mainly diesel engines; also tyre, brake and road dust; penetrate deep into lungs |
+    | **Sulphur dioxide (SO₂)** | From sulphur in fuel, mainly diesel |
+    | **Lead** | From leaded petrol (now phased out in India since 2000) |
+    | **Carbon dioxide (CO₂)** and other greenhouse gases | Product of complete combustion; global warming |
+    | **Secondary pollutants** | Ground-level **ozone** and **PAN** formed from NOx and HC in sunlight (photochemical smog); aldehydes |
+
+    **Three sources on a vehicle:** exhaust (tail pipe), crankcase blow-by, and evaporation from the fuel system.
+
+    **Technological measures for control**
+
+    **1. Engine and combustion improvements**
+    - Electronic **fuel injection** with engine management (ECU) and oxygen (lambda) sensors in place of carburettors; multi-point and direct injection.
+    - Lean-burn and four-valve designs, turbocharging, common-rail diesel injection, improved combustion chambers.
+    - **Exhaust gas recirculation (EGR)** lowers flame temperature and so reduces NOx.
+    - Replacement of two-stroke engines with four-stroke engines.
+
+    **2. Exhaust after-treatment**
+    - **Catalytic converter:** the **three-way converter** (platinum, palladium, rhodium) oxidises CO and HC to CO₂ and water and reduces NOx to nitrogen; needs unleaded petrol.
+    - **Diesel oxidation catalyst** and **diesel particulate filter (DPF)** to trap soot.
+    - **Selective catalytic reduction (SCR)** with urea solution (AdBlue) and lean NOx traps for diesel NOx.
+
+    **3. Control of non-exhaust emissions**
+    - **Positive crankcase ventilation (PCV)** returns blow-by gases to the intake.
+    - **Charcoal canister** (evaporative emission control) traps fuel vapour; vapour recovery at fuel stations.
+
+    **4. Cleaner fuels**
+    - Unleaded petrol, **low-sulphur fuel (10 ppm in BS-VI)**, reduced benzene, oxygenates and **ethanol blending**.
+    - **CNG, LPG**, biodiesel, hydrogen.
+
+    **5. New vehicle technology and regulation**
+    - **Electric, hybrid and fuel-cell vehicles.**
+    - Mass emission standards (**Bharat Stage VI** since April 2020), on-board diagnostics, real driving emission tests, and periodic **Pollution Under Control (PUC)** checks with inspection and maintenance.
+  more:
+    - |
+      **In simple words:** an engine burns fuel imperfectly. Half-burnt fuel gives carbon monoxide and hydrocarbons, the great heat welds nitrogen and oxygen into NOx, and diesel adds soot. Control works at three places: burn better inside the engine, clean the exhaust with a catalyst or filter, and use cleaner fuel or no fuel at all (electric).
+    - |
+      **Pair each pollutant with its fix:** CO and HC → catalytic converter; NOx → EGR and SCR (urea); soot → diesel particulate filter; fuel vapour → charcoal canister; blow-by → PCV; SO₂ and lead → clean fuel.
+
+      **"Three-way" means three jobs:** it treats CO, HC and NOx together.
+
+2026-008-q39:
+  a: |
+    **Air Quality Index (AQI)** is a single **number (and colour) that converts the measured concentrations of several air pollutants into one simple scale**, to tell the public how clean or polluted the air is and what the likely health effects are. Its motto in India is "One number, one colour, one description".
+
+    **National AQI of India** (launched in 2014 by the Ministry of Environment, Forest and Climate Change with CPCB and IIT Kanpur)
+
+    **Pollutants considered (eight)**
+
+    | Pollutant | Averaging time |
+    |---|---|
+    | **PM₁₀** (particulate matter below 10 µm) | 24 hours |
+    | **PM₂.₅** (particulate matter below 2.5 µm) | 24 hours |
+    | **Nitrogen dioxide (NO₂)** | 24 hours |
+    | **Sulphur dioxide (SO₂)** | 24 hours |
+    | **Carbon monoxide (CO)** | 8 hours |
+    | **Ozone (O₃)** | 8 hours |
+    | **Ammonia (NH₃)** | 24 hours |
+    | **Lead (Pb)** | 24 hours |
+
+    **How it is calculated**
+    - For each pollutant a **sub-index** is found by linear interpolation between breakpoint concentrations:
+      I = I_lo + (I_hi − I_lo) × (C − B_lo) / (B_hi − B_lo)
+    - The **overall AQI is the highest (worst) sub-index**; that pollutant is reported as the "prominent pollutant".
+    - Data for at least **three pollutants**, including at least one of PM₁₀ or PM₂.₅, are needed.
+
+    **AQI categories**
+
+    | AQI | Category (colour) | Likely health impact |
+    |---|---|---|
+    | 0 to 50 | **Good** (dark green) | Minimal impact |
+    | 51 to 100 | **Satisfactory** (light green) | Minor breathing discomfort to sensitive people |
+    | 101 to 200 | **Moderate** (yellow) | Discomfort to people with lung or heart disease, children and the elderly |
+    | 201 to 300 | **Poor** (orange) | Breathing discomfort to most people on prolonged exposure |
+    | 301 to 400 | **Very poor** (red) | Respiratory illness on prolonged exposure |
+    | 401 to 500 | **Severe** (maroon) | Affects healthy people and seriously affects those with existing disease |
+
+    **Uses:** public information and health advisories, comparing cities and seasons, triggering action plans (such as the Graded Response Action Plan in Delhi), and judging the effect of control measures.
+  more:
+    - |
+      **In simple words:** the AQI is like a "fever thermometer" for the air. Instead of telling people eight confusing numbers in micrograms, it gives one score from 0 to 500 with a colour. Low and green is healthy; high and maroon is dangerous.
+    - |
+      **Worked example:** if PM₂.₅ is 90 µg/m³ (24-hour average), it lies in the 61 to 90 band, which maps to sub-index 101 to 200. The value at the top of the band gives a sub-index of 200, so the AQI is 200 (Moderate) if PM₂.₅ is the worst pollutant.
+
+      **Memory hook for the eight:** "2 PMs, 2 oxides (NO₂, SO₂), CO, O₃, NH₃, Pb".
+
+2026-008-q40:
+  a: |
+    **Open dumping** is the uncontrolled disposal of municipal solid waste on low-lying or vacant land without lining, compaction, daily soil cover, or collection of leachate and gas. Its impacts are:
+
+    | Impact | Explanation |
+    |---|---|
+    | **Groundwater and soil pollution** | Rain percolating through the waste forms **leachate**, a strong liquid with high BOD and COD, ammonia, chlorides and **heavy metals**; it seeps into soil and aquifers and makes wells unfit for use |
+    | **Surface water pollution** | Runoff and leachate carry organic matter, nutrients and pathogens into streams, ponds and wetlands, causing oxygen depletion and eutrophication; dumps often block natural drains and cause flooding |
+    | **Air pollution and odour** | Decomposition gives foul smells (hydrogen sulphide, mercaptans, ammonia); **open burning and dump fires** release smoke, particulates, carbon monoxide and toxic **dioxins and furans** |
+    | **Greenhouse gas emission** | Anaerobic decay produces **landfill gas (about 50 to 60% methane, rest carbon dioxide)**; methane is a powerful greenhouse gas and can cause **fires and explosions** |
+    | **Public health hazards** | Breeding of **flies, mosquitoes, rats and stray dogs** spreads diseases such as cholera, typhoid, dysentery, dengue, malaria, plague and leptospirosis; rag pickers and nearby residents suffer skin, eye and respiratory illness and injuries from sharp and biomedical waste |
+    | **Harm to animals and ecology** | Cattle and wildlife eat plastic and die; birds attracted to dumps create **bird-hit risk for aircraft** near airports; loss of wetlands and habitat; microplastics enter food chains |
+    | **Land degradation and aesthetics** | Large areas of land are spoiled; ugly sight, litter blown by wind, loss of property value and tourism |
+    | **Instability** | Huge unengineered heaps can **slide or collapse**, as has happened at large city dump sites; uneven settlement makes later use of the land difficult |
+    | **Social impact** | Conflicts with nearby communities; unsafe livelihood for waste pickers, including children |
+
+    **Remedy in brief:** segregation at source, reduction and recycling, composting and biomethanation of wet waste, waste-to-energy for suitable fractions, and disposal of only the residue in **engineered sanitary landfills** with liner, leachate treatment and gas recovery, as required by the Solid Waste Management Rules, 2016; old dumps to be cleared by **biomining**.
+  more:
+    - |
+      **In simple words:** an open dump is a rotting heap left in the open. Rain washes its poisons into the ground and streams, the rotting gives off smelly and climate-warming gas, it catches fire, and it feeds flies, rats and stray animals that carry disease to people.
+    - |
+      **Three words to use:** **leachate** (the dirty liquid going down), **landfill gas** (the methane going up) and **vectors** (the disease carriers going around).
+
+      **Contrast for the last line of the answer:** a **sanitary landfill** has a liner below, soil cover daily, pipes for leachate and gas, and monitoring; an open dump has none of these.
