@@ -13,7 +13,7 @@ const store = {
 async function getJSON(p) { if (!cache[p]) cache[p] = fetch(p).then(r => r.json()); return cache[p]; }
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const HUES = ["var(--c0)", "var(--c1)", "var(--c2)", "var(--c3)", "var(--c4)", "var(--c5)"];
-const PASTEL = ["#d9ceff", "#ffd0de", "#c4f3df", "#c9e8ff", "#ffe0c7", "#f1d0ff"];
+const PASTEL = HUES;
 
 /* ---------- icons ---------- */
 const ICONS = [[/kas|administ/i, "🏛️"], [/forest/i, "🌳"], [/account/i, "🧮"], [/planning/i, "📊"], [/translat|heritage/i, "🔤"], [/information|public relation/i, "📰"], [/agronom/i, "🌾"], [/clerk/i, "🗂️"],
@@ -56,6 +56,9 @@ function confetti() {
   })();
 }
 
+function setLook(l) { if (l === "arcade") delete document.documentElement.dataset.look; else document.documentElement.dataset.look = l; store.set("look", l); document.querySelectorAll("#looks button").forEach(b => b.classList.toggle("on", b.dataset.l === l)); }
+document.querySelectorAll("#looks button").forEach(b => b.onclick = () => setLook(b.dataset.l));
+setLook(store.get("look", "arcade"));
 window.addEventListener("hashchange", route);
 hud(); route();
 
@@ -74,10 +77,10 @@ async function home() {
   const groups = [...new Set(idx.map(c => c.group))];
   const totQ = idx.reduce((a, c) => a + c.questions, 0), totP = idx.reduce((a, c) => a + c.papers, 0);
   const lv = level(game.xp), recent = store.get("recent", []).map(s => idx.find(c => c.slug === s)).filter(Boolean);
-  const greet = game.xp ? `Welcome back, champ!` : `Crack the PSC mains, one level at a time`;
+  const greet = game.xp ? `Welcome back. <span>Next level</span> is waiting.` : `Crack the PSC mains, <span>one level at a time</span>`;
   $app.innerHTML = `
   <section class="hero">
-    <div class="float">🚀</div>
+    
     <h1>${greet}</h1>
     <p>Pick your exam. Learn the topics PSC asks most, play quiz rounds, flip cards and write timed answers. Every step earns ⭐ points.</p>
     <div class="stats"><span class="stat"><b>${idx.length}</b> exams</span><span class="stat"><b>${totP}</b> real papers</span><span class="stat"><b>${totQ.toLocaleString()}</b> past questions</span></div>
@@ -145,15 +148,22 @@ async function course(slug, tab) {
 function mindmap(name, mm) {
   const br = Object.entries(mm || {});
   if (!br.length) return "";
-  return `<h3>🗺️ Mind map</h3><div class="mm"><div class="root">${esc(name)}</div><div class="stem"></div><div class="br">${br.map(([b, ls], i) => `<div class="b" style="background:${PASTEL[i % 6]}"><b>${esc(b)}</b>${(ls || []).map(l => `<span>• ${esc(l)}</span>`).join("")}</div>`).join("")}</div></div>`;
+  return `<h3>🗺️ Mind map</h3><div class="mm"><div class="root">${esc(name)}</div><div class="stem"></div><div class="br">${br.map(([b, ls], i) => `<div class="b" style="--bh:${HUES[i % 6]}"><b>${esc(b)}</b>${(ls || []).map(l => `<span>• ${esc(l)}</span>`).join("")}</div>`).join("")}</div></div>`;
 }
 const ansBox = q => q.a ? `<details class="qa"><summary>👀 Show answer</summary><div class="ans">${md(q.a)}</div></details>` : "";
 const qli = q => `<li><span class="y">${esc(q.y)}</span>${q.m ? `<span class="y t">${q.m} marks</span>` : ""} ${esc(q.t)}${ansBox(q)}</li>`;
 
 function tTopics(el, c, maxM) {
   const key = "done:" + c.slug, done = store.get(key, {});
-  el.innerHTML = `<p class="muted">Topics are in order of how many marks PSC has asked from them. Start at 1. Tap <b>I learned this</b> to earn ⭐ 15.</p>` + c.topics.map((t, i) => `
-  <details class="topic ${done[t.name] ? "done" : ""}" style="--hue:${HUES[i % 6]}" ${i === 0 ? "open" : ""}>
+  const n = c.topics.length, H = 96, nextI = c.topics.findIndex(t => !done[t.name]);
+  const pos = c.topics.map((t, i) => ({ x: 50 + 27 * Math.sin(i * 1.15), y: 60 + i * H }));
+  const d = (upto) => pos.slice(0, upto).map((p, i) => i ? `S ${p.x * 5.6} ${p.y - H / 2} ${p.x * 5.6} ${p.y}` : `M ${p.x * 5.6} ${p.y}`).join(" ");
+  const nd = c.topics.filter(t => done[t.name]).length;
+  const map = `<div class="map" style="height:${n * H + 30}px"><svg viewBox="0 0 560 ${n * H + 30}" preserveAspectRatio="none"><path d="${d(n)}"/>${nd > 1 ? `<path class="go" d="${d(Math.max(nd, 1))}"/>` : ""}</svg>
+    ${c.topics.map((t, i) => `<button class="node ${done[t.name] ? "done" : i === nextI ? "next" : ""}" data-n="${i}" style="left:${pos[i].x}%;top:${pos[i].y}px;--hue:${HUES[i % 6]}" aria-label="${esc(t.name)}">${done[t.name] ? "✓" : i + 1}</button>
+      <div class="nlab ${pos[i].x > 50 ? "l" : ""}" style="top:${pos[i].y}px;${pos[i].x > 50 ? `right:${100 - pos[i].x + 9}%` : `left:${pos[i].x + 9}%`}">${esc(t.name)}<small>${t.marks} marks asked</small></div>`).join("")}</div>`;
+  el.innerHTML = `<p class="muted">Your level map. Level 1 is the topic PSC asks most. Tap a level to open it, then tap <b>I learned this</b> to earn ⭐ 15.</p>${map}<h2>All levels</h2>` + c.topics.map((t, i) => `
+  <details class="topic ${done[t.name] ? "done" : ""}" style="--hue:${HUES[i % 6]};scroll-margin-top:70px">
     <summary><span class="num">${done[t.name] ? "✓" : i + 1}</span><span class="tt"><b>${esc(t.name)}</b>
       <span class="r">${t.questions} past questions · ${t.marks} marks</span><div class="bar"><i style="width:${(100 * t.marks / maxM).toFixed(0)}%"></i></div></span></summary>
     <div class="in">
@@ -165,6 +175,7 @@ function tTopics(el, c, maxM) {
       <button class="btn ${done[t.name] ? "o" : "g"}" data-t="${esc(t.name)}">${done[t.name] ? "✓ Learned (tap to undo)" : "I learned this ⭐ +15"}</button>
     </div>
   </details>`).join("");
+  el.querySelectorAll("[data-n]").forEach(b => b.onclick = () => { const dts = el.querySelectorAll("details.topic"); dts.forEach((x, i) => x.open = i === +b.dataset.n); dts[+b.dataset.n].scrollIntoView({ behavior: "smooth", block: "start" }); });
   el.querySelectorAll("[data-t]").forEach(b => b.onclick = () => {
     const n = b.dataset.t;
     if (done[n]) delete done[n]; else { done[n] = 1; addXP(15, "topic learned"); if (c.topics.every(t => done[t.name])) confetti(); }

@@ -1,32 +1,45 @@
+/* Three looks, switched by html[data-look]. Layout: sticky HUD, hero, level map, cards. */
 :root{
-  --bg:#fff8ec;--bg2:#ffeede;--card:#ffffff;--ink:#231942;--muted:#6b6485;--line:#231942;
-  --p:#6c4cf1;--p2:#ff5d8f;--y:#ffc93c;--g:#22c58b;--b:#2ea8ff;--o:#ff8a3d;
-  --soft:#f1ecff;--shadow:#231942;--ok:#22c58b;--bad:#ff5d6c;
-  --c0:#6c4cf1;--c1:#ff5d8f;--c2:#22c58b;--c3:#2ea8ff;--c4:#ff8a3d;--c5:#c44cf1;
+  --fd:"Chakra Petch","Baloo Chettan 2",system-ui,sans-serif;--fb:"Outfit","Baloo Chettan 2",system-ui,sans-serif;
+  --bg:#070b1d;--bg2:#0e1533;--card:#111a3d;--ink:#eaf2ff;--muted:#8fa3d1;--line:#263a7a;--soft:#18245a;
+  --p:#00e5ff;--p2:#ff3df2;--y:#ffe14d;--g:#3dffa2;--b:#4d8dff;--o:#ff9d3d;--bad:#ff4d6d;--onacc:#06102b;
+  --c0:#00e5ff;--c1:#ff3df2;--c2:#3dffa2;--c3:#ffe14d;--c4:#ff9d3d;--c5:#9d7bff;
+  --bw:1.5px;--sh1:0 0 0 1px rgba(0,229,255,.08),0 6px 18px rgba(0,0,0,.45);--sh2:0 0 0 1px rgba(0,229,255,.12),0 10px 30px rgba(0,0,0,.55),0 0 24px rgba(0,229,255,.08);--shadow:#000;
+  --hero:radial-gradient(120% 140% at 0% 0%,#1b2a7a 0%,#0b1030 55%),linear-gradient(#0b1030,#0b1030);--heroink:#fff;--herots:0 0 18px rgba(0,229,255,.7);
+  --bgimg:linear-gradient(rgba(38,58,122,.25) 1px,transparent 1px),linear-gradient(90deg,rgba(38,58,122,.25) 1px,transparent 1px);
+  --pastel-a:.22;color-scheme:dark;
 }
-@media (prefers-color-scheme:dark){:root{
-  --bg:#17132b;--bg2:#1f1a3a;--card:#2b2452;--ink:#f4f0ff;--muted:#b3abd6;--line:#7f72c9;
-  --soft:#30285c;--shadow:#0c0a18;
-}}
+html[data-look="kerala"]{
+  --fd:"Fraunces","Baloo Chettan 2",Georgia,serif;--fb:"Nunito Sans","Baloo Chettan 2",system-ui,sans-serif;
+  --bg:#f3f7ee;--bg2:#e4eed9;--card:#fffdf6;--ink:#12301f;--muted:#587060;--line:#cfdcc2;--soft:#e8f1dc;
+  --p:#0b7a4b;--p2:#e4572e;--y:#f5b82e;--g:#2fa866;--b:#1c7fa8;--o:#ef8a3a;--bad:#d64545;--onacc:#12301f;
+  --c0:#0b7a4b;--c1:#e4572e;--c2:#1c7fa8;--c3:#c98a10;--c4:#8a5a2b;--c5:#6a4c93;
+  --bw:1px;--sh1:0 2px 0 rgba(18,48,31,.08),0 6px 14px rgba(18,48,31,.06);--sh2:0 3px 0 rgba(18,48,31,.1),0 14px 30px rgba(18,48,31,.1);--shadow:#12301f;
+  --hero:linear-gradient(160deg,#0b7a4b 0%,#0a5c3a 60%,#083d28 100%);--heroink:#fffbe9;--herots:none;
+  --bgimg:radial-gradient(circle at 100% 0,rgba(245,184,46,.18) 0 260px,transparent 261px);--pastel-a:1;color-scheme:light;
+}
+html[data-look="clean"]{
+  --fd:"Space Grotesk","Baloo Chettan 2",system-ui,sans-serif;--fb:"Inter","Baloo Chettan 2",system-ui,sans-serif;
+  --bg:#f6f7f9;--bg2:#eceef2;--card:#ffffff;--ink:#0d1321;--muted:#5b6474;--line:#dfe3ea;--soft:#eef2ff;
+  --p:#2347f5;--p2:#f5234a;--y:#ffd43b;--g:#12b76a;--b:#2347f5;--o:#f79009;--bad:#e5484d;--onacc:#0d1321;
+  --c0:#2347f5;--c1:#0d1321;--c2:#12b76a;--c3:#f79009;--c4:#7a5af8;--c5:#0ba5ec;
+  --bw:1px;--sh1:0 1px 2px rgba(13,19,33,.06);--sh2:0 1px 2px rgba(13,19,33,.06),0 8px 24px rgba(13,19,33,.06);--shadow:#0d1321;
+  --hero:linear-gradient(#0d1321,#0d1321);--heroink:#fff;--herots:none;--bgimg:none;--pastel-a:1;color-scheme:light;
+}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;color:var(--ink);font:17px/1.55 Nunito,"Baloo Chettan 2",system-ui,sans-serif;
-  background:var(--bg);
-  background-image:radial-gradient(circle at 12% 8%,color-mix(in srgb,var(--y) 28%,transparent) 0 120px,transparent 121px),
-    radial-gradient(circle at 92% 20%,color-mix(in srgb,var(--p2) 20%,transparent) 0 160px,transparent 161px),
-    radial-gradient(circle at 80% 95%,color-mix(in srgb,var(--b) 20%,transparent) 0 200px,transparent 201px);
-  background-attachment:fixed;min-height:100vh}
-h1,h2,h3,.brand,.btn,.pill,.tabs button,.big{font-family:"Baloo 2","Baloo Chettan 2",Nunito,sans-serif}
+body{margin:0;color:var(--ink);font:17px/1.55 var(--fb);background:var(--bg);background-image:var(--bgimg);background-attachment:fixed;min-height:100vh}
+h1,h2,h3,.brand,.btn,.pill,.tabs button,.big,.chip,.stat b,.badge-lvl{font-family:var(--fd)}
 a{color:var(--p)}
 .muted{color:var(--muted)}
 .top{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 16px;position:sticky;top:0;z-index:20;
-  background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:3px solid var(--line)}
+  background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:var(--bw) solid var(--line)}
 .brand{font-weight:800;text-decoration:none;color:var(--ink);font-size:20px;white-space:nowrap}
 .logo{display:inline-block;animation:wob 3s ease-in-out infinite}
 @keyframes wob{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg) scale(1.1)}}
 .top nav{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
-.pill{display:inline-flex;align-items:center;gap:4px;padding:3px 11px;border-radius:99px;border:2.5px solid var(--line);font-weight:700;font-size:15px;background:var(--card);color:var(--ink);text-decoration:none;box-shadow:2px 2px 0 var(--shadow)}
-.pill.fire{background:var(--o);color:#231942}.pill.xp{background:var(--y);color:#231942}
+.pill{display:inline-flex;align-items:center;gap:4px;padding:3px 11px;border-radius:99px;border:var(--bw) solid var(--line);font-weight:700;font-size:15px;background:var(--card);color:var(--ink);text-decoration:none;box-shadow:var(--sh1)}
+.pill.fire{background:var(--o);color:var(--onacc)}.pill.xp{background:var(--y);color:var(--onacc)}
 .pill.bump{animation:bump .5s}
 @keyframes bump{40%{transform:scale(1.25) rotate(-4deg)}}
 main{max-width:1040px;margin:0 auto;padding:16px}
@@ -36,50 +49,50 @@ h2{font-size:24px;margin:28px 0 10px;font-weight:800}
 h3{font-size:18px;margin:18px 0 6px;font-weight:700}
 
 /* blocks */
-.box{background:var(--card);border:3px solid var(--line);border-radius:22px;box-shadow:5px 5px 0 var(--shadow);padding:18px}
-.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(135deg,#6c4cf1,#c44cf1 55%,#ff5d8f);border:3px solid var(--line);border-radius:26px;box-shadow:6px 6px 0 var(--shadow);padding:24px 20px 20px;margin-bottom:18px}
-.hero h1{font-size:40px;text-shadow:3px 3px 0 rgba(35,25,66,.45)}
+.box{background:var(--card);border:var(--bw) solid var(--line);border-radius:22px;box-shadow:var(--sh2);padding:18px}
+.hero{position:relative;overflow:hidden;color:var(--heroink);background:var(--hero);border:var(--bw) solid var(--line);border-radius:26px;box-shadow:var(--sh2);padding:24px 20px 20px;margin-bottom:18px}
+.hero h1{font-size:40px;text-shadow:var(--herots)}
 .hero p{max-width:620px;margin:0 0 12px;font-weight:600}
 .hero .float{position:absolute;right:14px;top:8px;font-size:84px;opacity:.95;animation:bob 4s ease-in-out infinite;pointer-events:none}
 @keyframes bob{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-10px) rotate(6deg)}}
 .stats{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
-.stat{background:var(--card);color:var(--ink);border:2.5px solid var(--line);border-radius:14px;padding:5px 12px;font-size:15px;font-weight:700;text-decoration:none;box-shadow:3px 3px 0 var(--shadow)}
-.stat b{font-family:"Baloo 2";font-size:19px}
+.stat{background:var(--card);color:var(--ink);border:var(--bw) solid var(--line);border-radius:14px;padding:5px 12px;font-size:15px;font-weight:700;text-decoration:none;box-shadow:var(--sh1)}
+.stat b{font-family:var(--fd);font-size:19px}
 .lvl{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
-.lvl .badge-lvl{font-family:"Baloo 2";font-weight:800;font-size:20px;background:var(--y);color:#231942;border:3px solid var(--line);border-radius:16px;padding:4px 14px;box-shadow:3px 3px 0 var(--shadow)}
-.meter{flex:1;min-width:160px;height:18px;border:3px solid var(--line);border-radius:99px;background:var(--card);overflow:hidden}
+.lvl .badge-lvl{font-family:var(--fd);font-weight:800;font-size:20px;background:var(--y);color:var(--onacc);border:var(--bw) solid var(--line);border-radius:16px;padding:4px 14px;box-shadow:var(--sh1)}
+.meter{flex:1;min-width:160px;height:18px;border:var(--bw) solid var(--line);border-radius:99px;background:var(--card);overflow:hidden}
 .meter i{display:block;height:100%;background:repeating-linear-gradient(45deg,var(--g) 0 12px,#55e0aa 12px 24px);transition:width .6s}
-input.search{width:100%;padding:13px 16px;border:3px solid var(--line);border-radius:18px;background:var(--card);color:var(--ink);font:inherit;font-weight:700;box-shadow:4px 4px 0 var(--shadow);outline:none}
+input.search{width:100%;padding:13px 16px;border:var(--bw) solid var(--line);border-radius:18px;background:var(--card);color:var(--ink);font:inherit;font-weight:700;box-shadow:var(--sh2);outline:none}
 input.search:focus{border-color:var(--p)}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 4px}
-.chip{cursor:pointer;border:2.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:5px 14px;font:700 15px "Baloo 2";box-shadow:2px 2px 0 var(--shadow)}
+.chip{cursor:pointer;border:var(--bw) solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:5px 14px;font:700 15px var(--fd);box-shadow:var(--sh1)}
 .chip.on{background:var(--ink);color:var(--bg)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
-.card{position:relative;background:var(--card);border:3px solid var(--line);border-radius:20px;padding:14px;text-decoration:none;color:var(--ink);display:block;box-shadow:5px 5px 0 var(--shadow);transition:transform .12s,box-shadow .12s;overflow:hidden}
-.card:hover{transform:translate(-2px,-3px) rotate(-.6deg);box-shadow:8px 9px 0 var(--shadow)}
-.card:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--shadow)}
-.card .ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:28px;border:2.5px solid var(--line);background:var(--hue,var(--p));margin-bottom:8px}
-.card .t{font:800 18px/1.2 "Baloo 2","Baloo Chettan 2"}
+.card{position:relative;background:var(--card);border:var(--bw) solid var(--line);border-radius:20px;padding:14px;text-decoration:none;color:var(--ink);display:block;box-shadow:var(--sh2);transition:transform .12s,box-shadow .12s;overflow:hidden}
+.card:hover{transform:translate(-2px,-3px) rotate(-.6deg);box-shadow:var(--sh2)}
+.card:active{transform:translate(3px,3px);box-shadow:var(--sh1)}
+.card .ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:28px;border:var(--bw) solid var(--line);background:var(--hue,var(--p));margin-bottom:8px}
+.card .t{font:800 18px/1.2 var(--fd)}
 .card .s{font-size:13.5px;color:var(--muted);font-weight:600;margin-top:2px}
 .card .prog{height:9px;border:2px solid var(--line);border-radius:99px;margin-top:10px;overflow:hidden;background:var(--bg2)}
 .card .prog i{display:block;height:100%;background:var(--hue,var(--p))}
-.card .tag{position:absolute;top:10px;right:10px;font:700 12px "Baloo 2";background:var(--y);color:#231942;border:2px solid var(--line);border-radius:99px;padding:0 8px}
+.card .tag{position:absolute;top:10px;right:10px;font:700 12px var(--fd);background:var(--y);color:var(--onacc);border:2px solid var(--line);border-radius:99px;padding:0 8px}
 
 /* course */
 .back{font-weight:800;text-decoration:none}
 .chead{display:flex;gap:14px;align-items:center;margin:8px 0}
-.chead .ic{width:70px;height:70px;font-size:38px;border-radius:22px;display:grid;place-items:center;border:3px solid var(--line);background:var(--hue,var(--p));box-shadow:4px 4px 0 var(--shadow);flex:none}
+.chead .ic{width:70px;height:70px;font-size:38px;border-radius:22px;display:grid;place-items:center;border:var(--bw) solid var(--line);background:var(--hue,var(--p));box-shadow:var(--sh2);flex:none}
 .tabs{display:flex;gap:8px;overflow-x:auto;margin:16px -16px 14px;padding:4px 16px 8px;scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
-.tabs button{flex:none;border:3px solid var(--line);background:var(--card);padding:7px 14px;font-size:16px;font-weight:700;color:var(--ink);cursor:pointer;border-radius:16px;box-shadow:3px 3px 0 var(--shadow)}
+.tabs button{flex:none;border:var(--bw) solid var(--line);background:var(--card);padding:7px 14px;font-size:16px;font-weight:700;color:var(--ink);cursor:pointer;border-radius:16px;box-shadow:var(--sh1)}
 .tabs button.on{background:var(--p);color:#fff;transform:translateY(-2px)}
-.topic{background:var(--card);border:3px solid var(--line);border-radius:20px;margin:14px 0;box-shadow:5px 5px 0 var(--shadow);overflow:hidden}
+.topic{background:var(--card);border:var(--bw) solid var(--line);border-radius:20px;margin:14px 0;box-shadow:var(--sh2);overflow:hidden}
 .topic summary{list-style:none;padding:12px 14px;cursor:pointer;display:flex;gap:12px;align-items:center}
 .topic summary::-webkit-details-marker{display:none}
-.topic .num{flex:none;width:44px;height:44px;border-radius:14px;border:2.5px solid var(--line);display:grid;place-items:center;font:800 20px "Baloo 2";color:#fff;background:var(--hue)}
+.topic .num{flex:none;width:44px;height:44px;border-radius:14px;border:var(--bw) solid var(--line);display:grid;place-items:center;font:800 20px var(--fd);color:#fff;background:var(--hue)}
 .topic.done .num{background:var(--g)}
 .topic .tt{flex:1;min-width:0}
-.topic .tt b{font:800 18px/1.2 "Baloo 2","Baloo Chettan 2";display:block}
+.topic .tt b{font:800 18px/1.2 var(--fd);display:block}
 .topic .r{font-size:13px;color:var(--muted);font-weight:700}
 .bar{height:10px;background:var(--bg2);border:2px solid var(--line);border-radius:99px;overflow:hidden;margin-top:5px;max-width:260px}
 .bar i{display:block;height:100%;background:var(--hue)}
@@ -87,53 +100,92 @@ input.search:focus{border-color:var(--p)}
 .pts{list-style:none;padding:0;margin:0;display:grid;gap:8px}
 .pts li{background:var(--soft);border-radius:14px;padding:9px 12px 9px 40px;position:relative}
 .pts li::before{content:"💡";position:absolute;left:11px;top:8px}
-.mn{background:var(--y);color:#231942;border:3px solid var(--line);padding:10px 14px;border-radius:16px;font-weight:700;box-shadow:3px 3px 0 var(--shadow);transform:rotate(-.5deg)}
-.mn::before{content:"🧠 Memory trick: ";font-family:"Baloo 2"}
+.mn{background:var(--y);color:var(--onacc);border:var(--bw) solid var(--line);padding:10px 14px;border-radius:16px;font-weight:700;box-shadow:var(--sh1);transform:rotate(-.5deg)}
+.mn::before{content:"🧠 Memory trick: ";font-family:var(--fd)}
 .mm{display:flex;flex-direction:column;align-items:center;gap:0}
-.mm .root{background:var(--ink);color:var(--bg);padding:7px 18px;border-radius:99px;font:800 17px "Baloo 2","Baloo Chettan 2";text-align:center}
+.mm .root{background:var(--ink);color:var(--bg);padding:7px 18px;border-radius:99px;font:800 17px var(--fd);text-align:center}
 .mm .stem{width:4px;height:16px;background:var(--ink)}
 .mm .br{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;border-top:4px solid var(--ink);padding-top:12px;width:100%}
-.mm .b{border:2.5px solid var(--line);border-radius:16px;padding:8px 12px;min-width:150px;flex:1;max-width:260px;color:#231942;position:relative}
+.mm .b{border:var(--bw) solid var(--line);border-radius:16px;padding:8px 12px;min-width:150px;flex:1;max-width:260px;color:var(--onacc);position:relative}
 .mm .b::before{content:"";position:absolute;top:-16px;left:50%;width:4px;height:13px;background:var(--ink)}
-.mm .b b{display:block;font:800 16px "Baloo 2","Baloo Chettan 2"}
+.mm .b b{display:block;font:800 16px var(--fd)}
 .mm .b span{display:block;font-size:14px;font-weight:600}
-.ans{background:var(--bg2);border:2.5px solid var(--line);border-radius:14px;padding:10px 14px}
+.ans{background:var(--bg2);border:var(--bw) solid var(--line);border-radius:14px;padding:10px 14px}
 .qlist{padding-left:0;list-style:none;display:grid;gap:8px}
-.qlist li{background:var(--card);border:2.5px solid var(--line);border-radius:14px;padding:9px 12px}
-.y{display:inline-block;font:700 12px "Baloo 2";color:#231942;background:var(--y);border:2px solid var(--line);border-radius:99px;padding:0 8px;margin-right:4px}
+.qlist li{background:var(--card);border:var(--bw) solid var(--line);border-radius:14px;padding:9px 12px}
+.y{display:inline-block;font:700 12px var(--fd);color:var(--onacc);background:var(--y);border:2px solid var(--line);border-radius:99px;padding:0 8px;margin-right:4px}
 .y.t{background:var(--soft);color:var(--ink)}
-.btn{display:inline-block;border:3px solid var(--line);background:var(--p);color:#fff;padding:8px 18px;border-radius:16px;font-size:17px;font-weight:700;cursor:pointer;margin:6px 8px 6px 0;box-shadow:4px 4px 0 var(--shadow);transition:transform .08s,box-shadow .08s}
-.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--shadow)}
-.btn.o{background:var(--card);color:var(--ink)}.btn.g{background:var(--g);color:#231942}.btn.r{background:var(--bad)}.btn.yl{background:var(--y);color:#231942}
-.fc{background:var(--card);border:3px solid var(--line);border-radius:24px;padding:22px;min-height:200px;box-shadow:6px 6px 0 var(--shadow);animation:pop .25s}
+.btn{display:inline-block;border:var(--bw) solid var(--line);background:var(--p);color:#fff;padding:8px 18px;border-radius:16px;font-size:17px;font-weight:700;cursor:pointer;margin:6px 8px 6px 0;box-shadow:var(--sh2);transition:transform .08s,box-shadow .08s}
+.btn:active{transform:translate(3px,3px);box-shadow:var(--sh1)}
+.btn.o{background:var(--card);color:var(--ink)}.btn.g{background:var(--g);color:var(--onacc)}.btn.r{background:var(--bad)}.btn.yl{background:var(--y);color:var(--onacc)}
+.fc{background:var(--card);border:var(--bw) solid var(--line);border-radius:24px;padding:22px;min-height:200px;box-shadow:var(--sh2);animation:pop .25s}
 @keyframes pop{from{transform:scale(.96) rotate(-1deg);opacity:.3}}
-.fc .q{font:800 22px/1.25 "Baloo 2","Baloo Chettan 2"}
-textarea{width:100%;min-height:180px;padding:12px;border-radius:16px;border:3px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}
-.timer{display:inline-block;font:800 24px "Baloo 2";font-variant-numeric:tabular-nums;background:var(--ink);color:var(--y);padding:2px 14px;border-radius:12px}
-.day{background:var(--card);border:3px solid var(--line);border-radius:16px;padding:10px 12px;margin:8px 0;display:flex;gap:10px;align-items:flex-start;box-shadow:3px 3px 0 var(--shadow)}
+.fc .q{font:800 22px/1.25 var(--fd)}
+textarea{width:100%;min-height:180px;padding:12px;border-radius:16px;border:var(--bw) solid var(--line);background:var(--bg);color:var(--ink);font:inherit}
+.timer{display:inline-block;font:800 24px var(--fd);font-variant-numeric:tabular-nums;background:var(--ink);color:var(--y);padding:2px 14px;border-radius:12px}
+.day{background:var(--card);border:var(--bw) solid var(--line);border-radius:16px;padding:10px 12px;margin:8px 0;display:flex;gap:10px;align-items:flex-start;box-shadow:var(--sh1)}
 .day.done{opacity:.6;background:color-mix(in srgb,var(--g) 25%,var(--card))}
 .day.now{border-color:var(--p2);box-shadow:5px 5px 0 var(--p2)}
-.day .d{font:800 16px "Baloo 2";min-width:64px}
+.day .d{font:800 16px var(--fd);min-width:64px}
 .day input{width:22px;height:22px;accent-color:var(--g)}
 table{border-collapse:collapse;width:100%}td,th{border:2px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
-.md{background:var(--card);border:3px solid var(--line);border-radius:22px;padding:6px 20px 16px;box-shadow:5px 5px 0 var(--shadow)}
+.md{background:var(--card);border:var(--bw) solid var(--line);border-radius:22px;padding:6px 20px 16px;box-shadow:var(--sh2)}
 .md table{font-size:14px}
-select{font:700 16px Nunito;padding:7px 10px;border-radius:12px;border:3px solid var(--line);background:var(--card);color:var(--ink);max-width:100%}
+select{font:700 16px var(--fb);padding:7px 10px;border-radius:12px;border:var(--bw) solid var(--line);background:var(--card);color:var(--ink);max-width:100%}
 
 /* quiz */
-.quiz-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;font:800 18px "Baloo 2"}
+.quiz-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;font:800 18px var(--fd)}
 .opts{display:grid;gap:10px;margin-top:14px}
-.opt{text-align:left;border:3px solid var(--line);background:var(--card);color:var(--ink);border-radius:16px;padding:11px 14px;font:700 16.5px Nunito,"Baloo Chettan 2";cursor:pointer;box-shadow:4px 4px 0 var(--shadow)}
+.opt{text-align:left;border:var(--bw) solid var(--line);background:var(--card);color:var(--ink);border-radius:16px;padding:11px 14px;font:700 16.5px var(--fb);cursor:pointer;box-shadow:var(--sh2)}
 .opt:hover{background:var(--soft)}
-.opt.ok{background:var(--g);color:#231942;animation:bump .4s}
+.opt.ok{background:var(--g);color:var(--onacc);animation:bump .4s}
 .opt.no{background:var(--bad);color:#fff;animation:shake .35s}
 @keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
 .stars{font-size:54px;letter-spacing:6px}
 .center{text-align:center}
 
-#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,80px);background:var(--ink);color:var(--y);font:800 18px "Baloo 2";padding:8px 20px;border-radius:99px;transition:transform .3s;z-index:50;pointer-events:none;white-space:nowrap}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,80px);background:var(--ink);color:var(--y);font:800 18px var(--fd);padding:8px 20px;border-radius:99px;transition:transform .3s;z-index:50;pointer-events:none;white-space:nowrap}
 #toast.on{transform:translate(-50%,0)}
 #confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40}
 @media (max-width:600px){h1{font-size:27px}.hero h1{font-size:30px}.hero .float{font-size:54px;opacity:.5}.brand{font-size:17px}.pill.link{display:none}.grid{grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:10px}.card .t{font-size:16px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-.qa{margin-top:6px}.qa summary{cursor:pointer;font:700 15px "Baloo 2";color:var(--p);list-style:none}.qa summary::-webkit-details-marker{display:none}.qa[open] summary{margin-bottom:6px}.ans p{margin:6px 0}.ans ul,.ans ol{margin:6px 0;padding-left:20px}
+.qa{margin-top:6px}.qa summary{cursor:pointer;font:700 15px var(--fd);color:var(--p);list-style:none}.qa summary::-webkit-details-marker{display:none}.qa[open] summary{margin-bottom:6px}.ans p{margin:6px 0}.ans ul,.ans ol{margin:6px 0;padding-left:20px}
+
+body{background-size:auto}
+html:not([data-look]) body{background-size:44px 44px}
+html:not([data-look]) .card:hover,html:not([data-look]) .topic[open]{border-color:var(--p);box-shadow:var(--sh2),0 0 22px rgba(0,229,255,.25)}
+html:not([data-look]) .tabs button.on,html:not([data-look]) .btn{color:var(--onacc)}
+html:not([data-look]) .btn.o{color:var(--ink)}
+html:not([data-look]) .hero{border-color:var(--p)}
+html:not([data-look]) .hero h1 span{color:var(--p)}
+html[data-look="kerala"] .hero h1 span{color:var(--y)}
+html[data-look="clean"] .hero h1 span{color:#8ea2ff}
+html[data-look="clean"] .card,html[data-look="clean"] .topic,html[data-look="clean"] .fc,html[data-look="clean"] .hero,html[data-look="clean"] .md{border-radius:12px}
+html[data-look="clean"] .btn,html[data-look="clean"] .tabs button,html[data-look="clean"] input.search{border-radius:10px}
+html[data-look="clean"] .mn{transform:none}
+html[data-look="kerala"] .card,html[data-look="kerala"] .topic,html[data-look="kerala"] .fc{border-radius:18px 18px 18px 4px}
+.card:hover{transform:translateY(-3px)}
+.mn{color:var(--onacc)}
+.pill.fire,.pill.xp,.btn.g,.btn.yl,.badge-lvl,.y,.card .tag,.opt.ok{color:#10131f}
+.card .ic,.chead .ic{background:color-mix(in srgb,var(--hue) calc(var(--pastel-a)*100%),var(--card))}
+.mm .b{color:var(--ink);background:color-mix(in srgb,var(--bh) 22%,var(--card))!important;border-color:var(--bh)}
+.looks{display:inline-flex;gap:5px;align-items:center}
+.looks button{width:22px;height:22px;border-radius:50%;border:2px solid var(--line);cursor:pointer;padding:0}
+.looks button.on{outline:2px solid var(--ink);outline-offset:2px}
+/* level map */
+.map{position:relative;max-width:560px;margin:8px auto 26px}
+.map svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.map path{fill:none;stroke:var(--line);stroke-width:10;stroke-linecap:round;stroke-dasharray:2 18}
+.map path.go{stroke:var(--g);stroke-dasharray:none;stroke-width:6;opacity:.85}
+.node{position:absolute;transform:translate(-50%,-50%);width:66px;height:66px;border-radius:50%;border:3px solid var(--card);background:var(--hue);color:#10131f;font:800 24px var(--fd);cursor:pointer;box-shadow:0 6px 0 color-mix(in srgb,var(--hue) 55%,#000),0 10px 18px rgba(0,0,0,.25);transition:transform .12s}
+.node:hover{transform:translate(-50%,-54%) scale(1.06)}
+.node:active{transform:translate(-50%,-46%);box-shadow:0 2px 0 color-mix(in srgb,var(--hue) 55%,#000)}
+.node.done{background:var(--g)}
+.node.next{animation:pulse 1.6s infinite}
+.node.lock{filter:saturate(.35) brightness(.8)}
+@keyframes pulse{0%{box-shadow:0 6px 0 color-mix(in srgb,var(--hue) 55%,#000),0 0 0 0 color-mix(in srgb,var(--hue) 70%,transparent)}100%{box-shadow:0 6px 0 color-mix(in srgb,var(--hue) 55%,#000),0 0 0 22px transparent}}
+.nlab{position:absolute;transform:translateY(-50%);width:40%;font:700 14.5px/1.2 var(--fd);color:var(--ink)}
+.nlab small{display:block;font:600 12px var(--fb);color:var(--muted)}
+.nlab.l{text-align:right}
+.start-flag{position:absolute;transform:translate(-50%,-50%);font-size:30px}
+@media (max-width:600px){.node{width:56px;height:56px;font-size:20px}.nlab{font-size:13px}}
