@@ -1,0 +1,1301 @@
+2021-165-q1:
+  a: |
+    **Cloud computing** is the delivery of computing services (servers, storage, databases, software) over the internet, on demand and on a pay-as-you-use basis.
+
+    **Benefits**
+    1. **Lower cost:** no need to buy and maintain hardware; pay only for what is used.
+    2. **Scalability and elasticity:** resources can be increased or reduced instantly as demand changes.
+    3. **Access from anywhere:** data and applications are available on any device with an internet connection.
+    4. **Reliability:** automatic backup, disaster recovery and high uptime.
+    5. **Automatic updates and maintenance** by the provider; faster deployment.
+    6. Easy **collaboration** and sharing; good security managed by experts.
+  more:
+    - |
+      **In simple words:** instead of buying your own generator, you take electricity from the grid and pay by the meter. Cloud computing does the same for computers and storage.
+    - |
+      **Hook:** "**C**heap, **S**calable, **A**nywhere, **R**eliable" (CSAR). Examples: Google Drive, AWS, Microsoft Azure. Models: IaaS, PaaS, SaaS.
+2021-165-q2:
+  a: |
+    A **logic gate** is a basic **electronic circuit with one or more inputs and one output**, in which the output is a logical (Boolean) function of the inputs. Inputs and output take only two values: **0 (low, false)** and **1 (high, true)**. Gates are the building blocks of digital circuits.
+
+    - **Basic gates:** AND (Y = A·B), OR (Y = A + B), NOT (Y = A′).
+    - **Universal gates:** NAND and NOR; any circuit can be built using only one of them.
+    - **Special gates:** XOR and XNOR.
+
+    The behaviour of a gate is shown by its **truth table**.
+  more:
+    - |
+      **In simple words:** a logic gate is a tiny decision-maker. It looks at its inputs, which are either on or off, and switches its single output on or off by a fixed rule, such as "on only if both are on" (AND).
+    - |
+      **Hook:** AND = switches in **series**, OR = switches in **parallel**, NOT = an inverter. NAND and NOR are "universal".
+2021-165-q3:
+  a: |
+    A **wireless LAN (WLAN, Wi-Fi, IEEE 802.11)** connects devices in a limited area by radio waves, without cables.
+
+    **Applications**
+    1. **Homes and offices:** internet access for laptops, phones, printers and smart TVs without wiring.
+    2. **Educational campuses:** connectivity in classrooms, libraries and hostels.
+    3. **Public hotspots:** airports, railway stations, hotels, cafés and malls.
+    4. **Hospitals:** doctors and nurses access patient records at the bedside; wireless medical devices.
+    5. **Warehouses, retail and factories:** handheld barcode scanners, inventory tracking, point-of-sale terminals.
+    6. **Temporary or hard-to-wire sites:** exhibitions, conferences, disaster relief, heritage buildings.
+    7. **LAN extension and building-to-building links**; ad hoc networks; smart home and IoT devices.
+  more:
+    - |
+      **In simple words:** anywhere people need a network but cables are costly, ugly or impossible to lay, a wireless LAN does the job.
+    - |
+      **Hook:** "**H**omes, **H**ospitals, **H**otspots, **H**alls of learning and ware**H**ouses".
+2021-165-q4:
+  a: |
+    **Cache memory** is a **small, very fast memory placed between the CPU and the main memory (RAM)**. It stores copies of the data and instructions that the CPU uses most often.
+
+    - When the CPU needs data, it looks first in the cache. If found, it is a **cache hit** and access is very fast; if not, it is a **cache miss** and the data is fetched from RAM and copied to the cache.
+    - It works on the **principle of locality of reference**.
+    - It is made of **static RAM (SRAM)**: faster but costlier than main memory, so its size is small.
+    - **Levels:** L1 (inside the CPU core, fastest, smallest), L2 and L3 (larger, slower).
+    - It reduces the average memory access time and so **increases the speed** of the computer.
+  more:
+    - |
+      **In simple words:** it is the CPU's pocket. Things used again and again are kept in the pocket, so the CPU need not walk to the cupboard (RAM) every time.
+    - |
+      **Hook:** speed order: **register > cache > RAM > disk**. Hit = found in cache, miss = go to RAM.
+2021-165-q5:
+  a: |
+    **Aspect ratio** is the **ratio of the width to the height** of an image, a display screen or a pixel.
+
+    **Aspect ratio = width : height**
+
+    - Examples: **4 : 3** (old television and monitors, 1024 × 768), **16 : 9** (HD and widescreen, 1920 × 1080), 21 : 9 (ultra-wide).
+    - In computer graphics it is also defined as the ratio of the number of vertical points to horizontal points needed to produce lines of equal length in both directions.
+    - Keeping the aspect ratio the same when resizing avoids stretching or distorting the picture.
+  more:
+    - |
+      **In simple words:** it tells the shape of a screen or picture: how wide it is compared with how tall.
+    - |
+      **Check:** 1920 ÷ 1080 = 1.78 = 16 ÷ 9. A circle looks like an oval if the aspect ratio is changed carelessly.
+2021-165-q6:
+  a: |
+    A **computer virus** is a **malicious program that attaches itself to other programs or files, replicates itself, and spreads** from one computer to another, **without the knowledge or permission of the user**. It needs a host file and some user action (opening the file) to become active.
+
+    **What it can do:** delete or corrupt files, slow down the system, use up memory and disk space, display unwanted messages, steal data, or make the computer unusable.
+
+    **How it spreads:** infected email attachments, pen drives, downloads from untrusted websites, pirated software and networks.
+
+    **Types and examples**
+    - **Boot sector virus:** infects the boot record (Brain, Michelangelo, Stoned).
+    - **File (program) infector:** attaches to executable files (Jerusalem, Cascade, CIH/Chernobyl).
+    - **Macro virus:** infects documents with macros (Melissa, Concept).
+    - **Email virus:** ILOVEYOU (2000) spread as an attachment "LOVE-LETTER-FOR-YOU" and mailed itself to everyone in the address book.
+    - Polymorphic and stealth viruses change their code or hide to avoid detection.
+
+    (Related malware: **worms** spread on their own through networks; **Trojan horses** pretend to be useful programs; ransomware such as WannaCry encrypts files.)
+
+    **Prevention:** install and update antivirus software, scan removable media, avoid unknown attachments and links, keep the operating system updated, use a firewall and take regular backups.
+  more:
+    - |
+      **In simple words:** like a biological virus, it cannot live alone. It hides inside a normal file, makes copies of itself when that file is opened, and passes to other computers when files are shared.
+    - |
+      **Hook:** **V**irus needs a host and a click; **W**orm travels alone; **T**rojan is a disguise. VIRUS is jokingly expanded as "Vital Information Resources Under Siege".
+2021-165-q7:
+  a: |
+    **(i) Sequential access**
+    - Data is read or written **in a fixed order, one record after another**, from the beginning.
+    - To reach the 50th record, the first 49 must be passed over.
+    - Access time **depends on the position** of the data; it is slow for a single record but efficient when all records are processed in order (payroll, billing).
+    - Devices and examples: **magnetic tape**, sequential files, audio cassette.
+    - Cheap and simple; updating needs the whole file to be rewritten.
+
+    **(ii) Random (direct) access**
+    - Any record can be reached **directly**, in any order, using its address, index or key.
+    - Access time is **almost the same** for every location.
+    - Fast for individual records; suited to online and interactive systems (railway reservation, banking).
+    - Devices and examples: **RAM, hard disk, SSD, CD/DVD, pen drive**; arrays; direct and indexed files.
+    - Costlier, but records can be updated in place.
+
+    | | Sequential | Random |
+    |---|---|---|
+    | Order | One after another | Any order |
+    | Access time | Depends on position | Nearly constant |
+    | Example | Magnetic tape | Hard disk, RAM |
+  more:
+    - |
+      **In simple words:** sequential access is a cassette tape: to hear song 5 you must wind past songs 1 to 4. Random access is a CD or playlist: jump straight to song 5.
+    - |
+      **Hook:** **tape = sequential, disk = direct**. In data structures: linked list is sequential, array is random.
+2021-165-q8:
+  a: |
+    | Point | HTML | XML |
+    |---|---|---|
+    | **Full form** | HyperText Markup Language | eXtensible Markup Language |
+    | **Main purpose** | To **display** data: describes how a page looks | To **store and transport** data: describes what the data is |
+    | **Tags** | **Predefined** (fixed set: `<p>`, `<h1>`, `<table>`) | **User-defined**; you create your own tags |
+    | **Case sensitivity** | Not case sensitive | Case sensitive |
+    | **Closing tags** | Some may be omitted (`<br>`) | Every tag **must** be closed |
+    | **Errors** | Browsers ignore small errors | Must be **well formed**; errors are not tolerated |
+    | **Nature** | Static; a presentation language | Dynamic; a data-description (meta) language |
+    | **White space** | Not preserved | Preserved |
+    | **Attribute values** | Quotes optional | Must be in quotes |
+
+    **Example**
+
+    ```html
+    <!-- HTML: how to show it -->
+    <h1>Student</h1>
+    <p><b>Anu</b>, 21</p>
+    ```
+
+    ```xml
+    <!-- XML: what it is -->
+    <student>
+      <name>Anu</name>
+      <age>21</age>
+    </student>
+    ```
+
+    **Main difference in one line:** HTML is about **presentation** with fixed tags; XML is about **data** with tags you define yourself.
+  more:
+    - |
+      **In simple words:** HTML tells the browser "make this bold, put that in a table". XML says nothing about looks; it just labels the data, "this is a name, this is an age", so that any program can read it.
+    - |
+      **Hook:** **H**TML = **H**ow it looks. **X**ML = e**X**change of data.
+2021-165-q9:
+  a: |
+    **Artificial intelligence (AI)** is the branch of computer science concerned with making machines that can perform tasks that normally need **human intelligence**, such as learning, reasoning, problem solving, understanding language and recognising images. The term was coined by **John McCarthy (1956)**, who called it "the science and engineering of making intelligent machines".
+
+    **Advantages**
+    1. **Fewer human errors and higher accuracy:** decisions are based on data and well-tested algorithms.
+    2. **Available 24 × 7:** machines do not get tired, bored or need breaks.
+    3. **Handles repetitive and dull work**, freeing people for creative tasks.
+    4. **Fast decisions** and the ability to analyse very large amounts of data.
+    5. **Works in risky places:** mining, space and deep-sea exploration, bomb disposal.
+    6. **Digital assistance:** chatbots, voice assistants, recommendation systems.
+    7. Useful in **medical diagnosis**, weather forecasting, fraud detection, self-driving vehicles and language translation.
+
+    (Limitations: high cost, loss of some jobs, lack of creativity and emotions, dependence on good data.)
+  more:
+    - |
+      **In simple words:** AI is teaching a computer to do things we would call "smart" if a person did them, such as recognising a face, answering a question or driving a car.
+    - |
+      **Hook:** advantages "**A**ccurate, **A**lways on, **A**utomates, **A**nalyses, **A**dventurous (risky jobs)". McCarthy 1956; the Turing test checks for machine intelligence.
+2021-165-q10:
+  a: |
+    **Divide and conquer** is an algorithm design method in which a problem is solved in three steps:
+
+    1. **Divide:** break the problem into smaller sub-problems of the same type.
+    2. **Conquer:** solve the sub-problems **recursively**; if a sub-problem is small enough, solve it directly.
+    3. **Combine:** join the solutions of the sub-problems to get the solution of the original problem.
+
+    **Example: merge sort** for 38, 27, 43, 3
+
+    ```
+    Divide:    [38 27 43 3]
+               [38 27]   [43 3]
+               [38] [27] [43] [3]
+    Conquer    [27 38]   [3 43]         (merge pairs)
+    Combine:   [3 27 38 43]
+    ```
+
+    - Recurrence: T(n) = 2T(n/2) + n, giving **O(n log n)**.
+
+    **Another example: binary search.** Compare the key with the middle element; search only the left or the right half. T(n) = T(n/2) + 1 = O(log n).
+
+    Other examples: quick sort, Strassen's matrix multiplication, finding maximum and minimum, closest pair of points.
+
+    **Advantages:** efficient algorithms, suited to parallel processing. **Disadvantage:** recursion overhead and stack space.
+  more:
+    - |
+      **In simple words:** a big job is cut into smaller copies of itself until each piece is trivial; then the small answers are stitched back together.
+    - |
+      **Hook:** "**D**ivide, **C**onquer, **C**ombine". Merge sort does the hard work while combining; quick sort does it while dividing.
+2021-165-q11:
+  a: |
+    **Peer-to-peer (P2P) technology** is a network model in which all computers (**peers or nodes**) have **equal status**. Each peer acts as **both a client and a server**: it can request resources from others and also supply resources to them. There is **no central dedicated server**.
+
+    **Features**
+    - Resources such as files, storage, processing power and bandwidth are **shared directly** between the peers.
+    - **Decentralised:** no single point of control or failure.
+    - **Scalable:** each new peer adds capacity as well as demand.
+    - Cheap and easy to set up, since no server or administrator is needed.
+
+    **Types**
+    - **Pure (unstructured) P2P:** no central element at all (Gnutella).
+    - **Hybrid P2P:** a central server keeps an index of peers and files, but the transfer is direct (Napster).
+    - **Structured P2P:** uses distributed hash tables (Chord, Kademlia).
+
+    **Applications:** file sharing (**BitTorrent**), internet telephony (early Skype), **blockchain and cryptocurrencies** (Bitcoin), distributed computing (SETI@home), content delivery and small office networks (workgroups).
+
+    **Disadvantages:** weak security (malware spreads easily), no central backup or management, performance depends on the peers, and it is often misused for copyright piracy.
+
+    | Client–server | Peer-to-peer |
+    |---|---|
+    | Dedicated server serves clients | Every node is both client and server |
+    | Centralised | Decentralised |
+    | Costly, secure | Cheap, less secure |
+  more:
+    - |
+      **In simple words:** in a client–server network one shop serves all the customers. In a peer-to-peer network everybody is both a shopkeeper and a customer, swapping things directly with each other.
+    - |
+      **Hook:** "**no boss, everyone shares**". Think BitTorrent and Bitcoin.
+2021-165-q12:
+  a: |
+    **Data mining** is the process of **discovering useful, previously unknown patterns, relationships and knowledge from large amounts of data**, using methods from statistics, machine learning and database systems. It is the central step of **Knowledge Discovery in Databases (KDD)**.
+
+    **Steps of KDD**
+    1. **Data cleaning:** remove noise and inconsistent data.
+    2. **Data integration:** combine data from several sources.
+    3. **Data selection:** pick the data relevant to the task.
+    4. **Data transformation:** convert it into a form suitable for mining.
+    5. **Data mining:** apply algorithms to extract patterns.
+    6. **Pattern evaluation:** identify the truly interesting patterns.
+    7. **Knowledge presentation:** show the results with reports and visualisation.
+
+    **Techniques (tasks)**
+    - **Classification:** assign items to known classes (is a loan applicant safe or risky?): decision trees, naive Bayes, neural networks.
+    - **Clustering:** group similar items without predefined classes (customer segments): k-means.
+    - **Association rule mining:** find items that occur together (market basket analysis: people who buy bread also buy butter): Apriori algorithm.
+    - **Regression and prediction:** forecast a numerical value (sales next month).
+    - **Outlier (anomaly) detection:** find unusual records (credit card fraud).
+
+    **Applications:** marketing and retail, banking and fraud detection, healthcare and diagnosis, telecommunication, education, bioinformatics, web and social media analysis.
+
+    **Issues:** privacy, data quality, scalability and interpretation of results.
+  more:
+    - |
+      **In simple words:** a company's stored data is like a mountain of ore. Data mining digs through it to find the nuggets: hidden patterns such as which products sell together or which customers are about to leave.
+    - |
+      **Hook:** "data rich, information poor" is the problem; data mining is the cure. Four main tasks: **C**lassify, **C**luster, **A**ssociate, **P**redict.
+2021-165-q13:
+  a: |
+    **URL** stands for **Uniform Resource Locator**. It is the **unique address of a resource** (web page, image, file) on the internet. It tells the browser **where** the resource is and **how** to get it.
+
+    **Example:** `https://www.keralapsc.gov.in:443/notifications/index.html?year=2021#top`
+
+    | Part | In the example | Meaning |
+    |---|---|---|
+    | **Protocol (scheme)** | `https://` | The method used to access the resource (http, https, ftp, mailto) |
+    | **Sub-domain** | `www` | Part of the host name |
+    | **Domain name (host)** | `keralapsc.gov.in` | The name of the server that holds the resource; `.in` is the top-level domain |
+    | **Port** (optional) | `:443` | The door on the server; default 80 for http and 443 for https |
+    | **Path** | `/notifications/index.html` | The folder and file on the server |
+    | **Query string** (optional) | `?year=2021` | Extra data passed to the page |
+    | **Fragment** (optional) | `#top` | A particular section within the page |
+
+    **Points**
+    - The domain name is converted into an **IP address** by the **DNS**.
+    - **Absolute URL:** the complete address. **Relative URL:** only the path, relative to the current page (`images/logo.png`).
+    - URLs do not contain spaces; special characters are encoded (a space becomes `%20`).
+    - A URL is one kind of URI (Uniform Resource Identifier).
+  more:
+    - |
+      **In simple words:** a URL is the postal address of a web page. It says which language to speak (protocol), which building to go to (domain) and which room in the building (path).
+    - |
+      **Hook:** "**P**rotocol : // **D**omain / **P**ath" – **PDP**. `https` means the connection is encrypted.
+2021-165-q14:
+  a: |
+    Both are types of **symmetric key ciphers** (the same key encrypts and decrypts).
+
+    **Stream cipher**
+    - Encrypts the plaintext **one bit or one byte at a time**.
+    - A **keystream** (a pseudo-random sequence generated from the key) is combined with the plaintext, usually by **XOR**: C = P ⊕ K. Decryption is P = C ⊕ K.
+    - Fast, simple, needs little memory, and an error in one bit does not spread. Suited to real-time data (voice, video, wireless links).
+    - The keystream must never be reused.
+    - **Examples:** RC4, A5/1 (GSM), ChaCha20, the one-time pad (Vernam cipher).
+    - **Illustration:** plaintext 1011 0010, keystream 0110 1001, ciphertext 1101 1011.
+
+    **Block cipher**
+    - Divides the plaintext into **fixed-size blocks** (64 or 128 bits) and encrypts **each block as a whole** with the key. Padding is added if the last block is short.
+    - Uses several rounds of substitution and permutation (confusion and diffusion), so it is more complex and stronger.
+    - Works in **modes of operation**: ECB, CBC, CFB, OFB, CTR.
+    - **Examples:** **DES** (64-bit block, 56-bit key), 3DES, **AES** (128-bit block; 128, 192 or 256-bit key), Blowfish.
+    - **Illustration:** the message "HELLOWORLD123456" (16 bytes) is encrypted by AES as one 128-bit block.
+
+    | Point | Stream cipher | Block cipher |
+    |---|---|---|
+    | Unit | 1 bit or byte | Block of 64 or 128 bits |
+    | Principle | Confusion only | Confusion and diffusion |
+    | Speed | Faster | Slower |
+    | Complexity | Simple | Complex |
+    | Error | Affects one bit | Affects the whole block |
+    | Example | RC4 | DES, AES |
+  more:
+    - |
+      **In simple words:** a stream cipher scrambles a message letter by letter as it flows past, like translating a speech word by word. A block cipher waits for a whole chunk and scrambles the chunk together, like translating a paragraph at a time.
+    - |
+      **Hook:** **S**tream = **S**ingle bits, XOR with a keystream (RC4). **B**lock = **B**unches of 64 or 128 bits (DES, AES).
+2021-165-q15:
+  a: |
+    A **class diagram** is a **static structure diagram of UML** (Unified Modeling Language). It shows the **classes** of a system, their **attributes** and **operations (methods)**, and the **relationships** among them (association, aggregation, composition, inheritance, dependency). Each class is drawn as a box with three parts: name, attributes and operations.
+
+    **Where class diagrams are used**
+    1. **Object-oriented analysis:** to build the **conceptual (domain) model**, showing the real-world things in the problem and how they are related.
+    2. **Object-oriented design:** to describe the **detailed static structure** of the software, the classes to be coded, with their data and methods.
+    3. **Forward engineering (code generation):** classes map directly to code in Java, C++ or C#; tools can generate skeleton code from the diagram.
+    4. **Reverse engineering:** to document and understand existing code.
+    5. **Database design:** as a data model, similar to an entity–relationship diagram, from which tables are derived.
+    6. **Communication and documentation:** a common picture for developers, designers and clients.
+    7. As the **base for other UML diagrams** (object, component and deployment diagrams) and to describe the vocabulary and responsibilities of a system.
+
+    **Example**
+
+    ```
+    ┌──────────────┐          ┌──────────────┐
+    │   Student    │ *      1 │   Course     │
+    ├──────────────┤──────────├──────────────┤
+    │ - rollNo     │ enrolls  │ - code       │
+    │ - name       │          │ - title      │
+    ├──────────────┤          ├──────────────┤
+    │ + register() │          │ + addStudent()│
+    └──────────────┘          └──────────────┘
+    ```
+
+    **Not used for:** showing behaviour over time; sequence, activity and state diagrams do that.
+  more:
+    - |
+      **In simple words:** a class diagram is the blueprint of a program's building blocks: what kinds of objects exist, what each one knows and can do, and how they are connected. It is used whenever you need to plan, explain or document that structure.
+    - |
+      **Hook:** class diagram = **static** view ("what exists"). Sequence diagram = **dynamic** view ("what happens"). It is the most widely used UML diagram.
+2021-165-q16:
+  a: |
+    The **root account** is the **superuser (administrator) account** in Linux. It has **user ID (UID) 0** and **complete, unrestricted control** over the system: it can read, change or delete any file, install software, manage users and change system settings. Its home directory is `/root`, and its prompt ends with `#`.
+
+    **Root account configuration** means setting up and controlling how this powerful account is used.
+
+    1. **Setting the root password**
+       - During installation, or later with `sudo passwd root` (or `passwd` when logged in as root).
+       - Passwords are stored in encrypted form in `/etc/shadow`; account details are in `/etc/passwd`.
+    2. **Becoming root**
+       - `su -` : switch user to root (needs the root password).
+       - `sudo command` : run a single command with root privileges (needs your own password). `sudo -i` opens a root shell.
+    3. **Configuring sudo**
+       - The file **`/etc/sudoers`**, edited only with the `visudo` command, decides which users may use sudo and for which commands.
+       - Users are usually given rights by adding them to the `sudo` or `wheel` group: `usermod -aG sudo username`.
+    4. **Enabling or disabling the root login**
+       - Lock the account: `sudo passwd -l root`. Unlock: `sudo passwd -u root`.
+       - Ubuntu keeps root locked by default and uses sudo.
+    5. **Restricting remote root login**
+       - In `/etc/ssh/sshd_config`, set `PermitRootLogin no`, so root cannot log in directly over SSH.
+       - `/etc/securetty` lists the terminals from which root may log in.
+
+    **Good practices**
+    - Do daily work as a normal user; use root only when needed.
+    - Use a strong root password, and prefer `sudo`, which logs every command.
+    - Be careful: a wrong command as root (for example `rm -rf /`) can destroy the system.
+  more:
+    - |
+      **In simple words:** root is the master key to a Linux system. Configuring it means deciding its password, who is allowed to borrow the key (sudo), and whether the key can be used from outside (SSH).
+    - |
+      **Hook:** root = **UID 0**, prompt **#**. `su` = **s**witch **u**ser, `sudo` = **su**peruser **do**. Edit sudoers only with `visudo`.
+2021-165-q17:
+  a: |
+    Both are **transport layer** protocols of the TCP/IP suite.
+
+    | Point | TCP | UDP |
+    |---|---|---|
+    | **Full form** | Transmission Control Protocol | User Datagram Protocol |
+    | **Connection** | **Connection-oriented**: a connection is set up by a three-way handshake (SYN, SYN-ACK, ACK) | **Connectionless**: data is sent without any set-up |
+    | **Reliability** | **Reliable**: acknowledgements, retransmission of lost data | **Unreliable**: no acknowledgement, no retransmission |
+    | **Ordering** | Data arrives **in order** (sequence numbers) | No ordering; packets may arrive out of order |
+    | **Flow and congestion control** | Yes (sliding window) | No |
+    | **Error checking** | Checksum, with error recovery | Checksum only; faulty packets are discarded |
+    | **Speed** | Slower, more overhead | **Faster**, little overhead |
+    | **Header size** | 20–60 bytes | **8 bytes** |
+    | **Data unit** | Segment (byte stream) | Datagram (message) |
+    | **Broadcasting** | Not supported | Supports broadcast and multicast |
+    | **Uses** | Web (HTTP/HTTPS), email (SMTP), file transfer (FTP), remote login (SSH, Telnet) | DNS, DHCP, video and audio streaming, VoIP, online games, SNMP |
+
+    **Summary:** use **TCP when accuracy matters** and **UDP when speed matters**.
+  more:
+    - |
+      **In simple words:** TCP is a registered letter: it is tracked, signed for, and sent again if lost. UDP is shouting across a room: fast and simple, but no one checks whether every word was heard.
+    - |
+      **Hook:** **T**CP = **T**rustworthy, three-way handshake, 20-byte header. **U**DP = **U**nreliable but **U**ltra-fast, 8-byte header.
+2021-165-q18:
+  a: |
+    Both are special types of **linear programming problems**; the assignment problem is a special case of the transportation problem.
+
+    | Point | Transportation problem | Assignment problem |
+    |---|---|---|
+    | **Aim** | To transport goods from several **sources** to several **destinations** at minimum total cost | To assign **jobs to persons (or machines)** one-to-one at minimum total cost or time |
+    | **Supply and demand** | Any positive quantities (aᵢ and bⱼ) | **Each is exactly 1** |
+    | **Cost matrix** | Need not be square (m × n) | **Must be square** (n × n); dummy rows or columns are added if not |
+    | **Decision variable** | xᵢⱼ = quantity sent; any non-negative value | xᵢⱼ = **0 or 1** |
+    | **Allocations** | Several cells in a row or column may be used | **Only one** allocation in each row and each column |
+    | **Number of basic allocations** | m + n − 1 | n (so the solution is always **degenerate** as a transportation problem) |
+    | **Balanced when** | Total supply = total demand | Number of rows = number of columns |
+    | **Method of solution** | Initial solution by north-west corner, least cost or **Vogel's approximation method**; optimality by **MODI (u–v) method** | **Hungarian method** |
+
+    **Example of a transportation problem**
+
+    | | D1 | D2 | D3 | Supply |
+    |---|---|---|---|---|
+    | Factory F1 | 2 | 3 | 1 | 50 |
+    | Factory F2 | 5 | 4 | 8 | 70 |
+    | **Demand** | 30 | 40 | 50 | 120 |
+
+    How many units should each factory send to each depot so that the transport cost is least?
+
+    **Example of an assignment problem** (time in hours)
+
+    | | Job 1 | Job 2 | Job 3 |
+    |---|---|---|---|
+    | Worker A | 9 | 2 | 7 |
+    | Worker B | 6 | 4 | 3 |
+    | Worker C | 5 | 8 | 1 |
+
+    Each worker gets one job and each job goes to one worker. Best: A–Job 2, B–Job 1, C–Job 3, total 2 + 6 + 1 = **9 hours**.
+  more:
+    - |
+      **In simple words:** the transportation problem asks "how much to send from where to where?". The assignment problem asks "who does which job?", with exactly one job per person. The second is just the first with every supply and demand equal to one.
+    - |
+      **Hook:** transportation = **VAM + MODI**, rectangle, quantities. Assignment = **Hungarian**, square, 0 or 1.
+2021-165-q19:
+  a: |
+    | Point | Analog signal | Digital signal |
+    |---|---|---|
+    | **Nature** | **Continuous** in time and amplitude | **Discrete**: takes only definite values, usually two (0 and 1) |
+    | **Values** | Infinite number of values within a range | Finite number of values |
+    | **Waveform** | Smooth curve, typically a **sine wave** | **Square wave** (pulses) |
+    | **Described by** | Amplitude, frequency and phase | Bit rate and bit interval |
+    | **Effect of noise** | Easily affected; noise adds up and cannot be removed completely | Much less affected; the signal can be **regenerated** exactly |
+    | **Bandwidth** | Needs less bandwidth | Needs more bandwidth |
+    | **Accuracy** | Lower; distortion during transmission and copying | Higher; error detection and correction are possible |
+    | **Storage and processing** | Difficult to store and process; quality falls with each copy | Easy to store, process, compress and encrypt; perfect copies |
+    | **Hardware** | Not flexible | Flexible; handled by computers |
+    | **Power** | Uses more power | Uses less power |
+    | **Examples** | Human voice, sound in air, old landline telephone, AM/FM radio, mercury thermometer, clock with hands | Computer data, digital watch, CD/DVD, mobile data, digital TV |
+
+    ```
+    Analog:    ╭─╮     ╭─╮          Digital:  ┌──┐  ┌──┐     ┌──┐
+              ╱   ╲   ╱   ╲                   │  │  │  │     │  │
+          ───╯     ╲_╱     ╲──          ──────┘  └──┘  └─────┘  └──
+                                               1  0  1   0 0   1
+    ```
+
+    **Conversion**
+    - Analog to digital: **ADC** (sampling, quantisation, encoding), as in pulse code modulation.
+    - Digital to analog: **DAC**.
+    - A **modem** converts digital data to analog signals for a telephone line and back.
+
+    **Why digital is preferred today:** noise immunity, easy storage and processing, security and the ability to combine voice, video and data.
+  more:
+    - |
+      **In simple words:** an analog signal is a ramp: it can be at any height. A digital signal is a staircase with only two steps: on or off. A slightly bumped ramp is spoiled, but a slightly bumped step is still clearly up or down, which is why digital survives noise.
+    - |
+      **Hook:** **A**nalog = **A**ll values, sine wave, voice. **D**igital = **D**iscrete, square wave, data. Dimmer knob versus on/off switch.
+2021-165-q20:
+  a: |
+    **Software testing** is the process of executing a program to find errors and to check that it meets its requirements. It is carried out at four levels, from the smallest piece to the whole product.
+
+    **1. Unit testing**
+    - Tests **individual units or modules** (a function, method or class) in isolation.
+    - Done by the **developers**, mostly with **white-box** techniques.
+    - Checks interfaces, local data, boundary conditions, independent paths and error handling.
+    - **Stubs and drivers** stand in for missing modules. Tools: JUnit, NUnit.
+
+    **2. Integration testing**
+    - Tests the **interfaces and interaction between modules** when they are combined.
+    - Finds errors in data passing and communication between units.
+    - Approaches:
+      - **Top-down** (uses stubs)
+      - **Bottom-up** (uses drivers)
+      - **Sandwich (hybrid)**
+      - **Big bang** (all at once)
+    - **Regression testing** is repeated to make sure new changes have not broken what worked.
+
+    **3. System testing**
+    - Tests the **complete, integrated system** against the specified requirements, in an environment close to the real one.
+    - Done by an independent **testing team**, by **black-box** methods.
+    - Includes **functional** testing and **non-functional** testing: performance, load, stress, security, recovery, usability and compatibility.
+
+    **4. Acceptance testing**
+    - Done by the **customer or end users** to decide whether to accept the software.
+    - **Alpha testing:** by users at the **developer's site**, in a controlled setting.
+    - **Beta testing:** by real users at **their own sites**; problems are reported back to the developer.
+    - Also user acceptance testing (UAT), contract and regulatory acceptance.
+
+    ```
+    Requirements   ←→  Acceptance testing
+    System design  ←→  System testing
+    Architecture   ←→  Integration testing
+    Module design  ←→  Unit testing
+            Coding (bottom of the V)
+    ```
+
+    (This matching is the **V-model**.)
+  more:
+    - |
+      **In simple words:** building a car, you first test each part (unit), then check that the parts work together (integration), then test-drive the whole car (system), and finally the customer takes it for a spin before paying (acceptance).
+    - |
+      **Mnemonic:** "**U**ncle **I**s **S**till **A**wake" for Unit, Integration, System, Acceptance. Alpha at the developer's place, beta at the user's place.
+2021-165-q21:
+  a: |
+    **Polymorphism** means "**many forms**" (poly = many, morph = form). In object-oriented programming it is the ability of the **same name (function, operator or message) to behave differently** depending on the object or the arguments involved. It gives **one interface, many implementations**.
+
+    ## 1. Compile-time (static) polymorphism
+    The call is resolved by the compiler (**early binding**).
+
+    **(a) Function (method) overloading:** several functions have the **same name but different parameter lists** (number, type or order of arguments).
+
+    ```cpp
+    int    add(int a, int b)          { return a + b; }
+    double add(double a, double b)    { return a + b; }
+    int    add(int a, int b, int c)   { return a + b + c; }
+
+    add(2, 3);        // calls the first
+    add(2.5, 3.1);    // calls the second
+    add(1, 2, 3);     // calls the third
+    ```
+
+    **(b) Operator overloading:** an operator is given a new meaning for user-defined types. For example `+` adds numbers, joins strings, and can be defined to add two complex-number objects (C++; not allowed for users in Java).
+
+    ## 2. Run-time (dynamic) polymorphism
+    The call is resolved while the program runs (**late or dynamic binding**).
+
+    **Function (method) overriding:** a derived class gives its own version of a function defined in the base class, with the **same name and signature**. A **base class reference or pointer** calls the version that belongs to the **actual object**. In C++ this needs **virtual functions**; in Java all non-static methods behave this way.
+
+    ```java
+    class Shape {
+        void draw() { System.out.println("Drawing a shape"); }
+    }
+    class Circle extends Shape {
+        void draw() { System.out.println("Drawing a circle"); }
+    }
+    class Square extends Shape {
+        void draw() { System.out.println("Drawing a square"); }
+    }
+    public class Test {
+        public static void main(String[] args) {
+            Shape s;
+            s = new Circle();  s.draw();   // Drawing a circle
+            s = new Square();  s.draw();   // Drawing a square
+        }
+    }
+    ```
+
+    The same statement `s.draw()` produces different results.
+
+    | Point | Compile-time | Run-time |
+    |---|---|---|
+    | Achieved by | Overloading | Overriding (virtual functions) |
+    | Binding | Early (static) | Late (dynamic) |
+    | Inheritance | Not required | Required |
+    | Speed | Faster | Slightly slower |
+    | Flexibility | Less | More |
+
+    **Advantages**
+    - **Code reuse and less code:** one name for related actions.
+    - **Flexibility and extensibility:** new classes can be added without changing existing code.
+    - Simpler, more readable programs and easier maintenance.
+  more:
+    - |
+      **In simple words:** the word "open" means different actions for a door, a book and a bank account, yet we use the same word. In the same way one function name, such as draw(), does the right thing for each kind of object.
+    - |
+      **Hook:** over**load**ing = same name, **different parameters**, decided at **compile time**. Over**rid**ing = same name and parameters, **different class**, decided at **run time**.
+2021-165-q22:
+  a: |
+    An **argument** (parameter) is a **value or variable passed to a function** when it is called, so that the function can work on it. Arguments are the means of communication between the calling function and the called function.
+
+    **Actual arguments**
+    - The arguments that appear in the **function call**.
+    - They hold the real values to be sent, and may be constants, variables or expressions.
+
+    **Formal arguments**
+    - The variables declared in the **function definition (header)**.
+    - They **receive** the values of the actual arguments, and are **local** to the function: they are created when the function is called and destroyed when it returns.
+
+    **Example**
+
+    ```c
+    #include <stdio.h>
+
+    int add(int x, int y)        /* x and y are FORMAL arguments */
+    {
+        return x + y;
+    }
+
+    int main()
+    {
+        int a = 10, b = 20, sum;
+        sum = add(a, b);         /* a and b are ACTUAL arguments */
+        printf("Sum = %d", sum); /* Sum = 30 */
+        return 0;
+    }
+    ```
+
+    **Relationship between formal and actual arguments**
+    1. **Number:** they must be equal in number.
+    2. **Order:** they correspond **one to one, in order**: the first actual argument goes to the first formal argument, and so on.
+    3. **Type:** corresponding arguments must be of the same or compatible data types.
+    4. **Names:** they may have the same or different names; they are **different variables** stored in different memory locations.
+    5. **Direction of transfer depends on the method of passing:**
+       - **Call by value:** the **value** of the actual argument is **copied** to the formal argument. Changes made to the formal argument **do not affect** the actual argument.
+       - **Call by reference (address):** the **address** of the actual argument is passed. The formal argument (a pointer or reference) refers to the same memory, so changes **do affect** the actual argument.
+
+    ```c
+    void swapv(int x, int y)   { int t = x;  x = y;  y = t;  }   /* by value: no effect on a, b */
+    void swapr(int *x, int *y) { int t = *x; *x = *y; *y = t; }  /* by reference: a, b are swapped */
+
+    swapv(a, b);      /* a = 10, b = 20 afterwards */
+    swapr(&a, &b);    /* a = 20, b = 10 afterwards */
+    ```
+
+    | Actual argument | Formal argument |
+    |---|---|
+    | In the function call | In the function definition |
+    | Sends the value | Receives the value |
+    | Can be a constant, variable or expression | Must be a variable |
+    | Exists in the calling function | Local to the called function |
+  more:
+    - |
+      **In simple words:** a function is a recipe that says "take x and y". The x and y in the recipe are formal arguments, just placeholders. When you actually cook with 10 and 20, those are the actual arguments. Normally the recipe works on photocopies of your values; with call by reference it works on the originals.
+    - |
+      **Hook:** **A**ctual = at the c**A**ll. **F**ormal = in the **F**unction definition. Value = copy, reference = original.
+2021-165-q23:
+  a: |
+    A **storage class** of a variable in C decides four things:
+    1. **Where it is stored** (memory or CPU register),
+    2. its **default initial value**,
+    3. its **scope** (the part of the program where it can be used), and
+    4. its **lifetime** (how long it exists).
+
+    C has four storage classes: **auto, register, static and extern**.
+
+    | Storage class | Storage | Default value | Scope | Lifetime |
+    |---|---|---|---|---|
+    | **auto** | Memory (stack) | Garbage | Local to the block | Until the block ends |
+    | **register** | CPU register | Garbage | Local to the block | Until the block ends |
+    | **static** | Memory (data segment) | Zero | Local to the block (or file) | Whole program run; value is retained between calls |
+    | **extern** | Memory (data segment) | Zero | Global: all functions and files | Whole program run |
+
+    ### 1. Automatic (auto)
+    - The **default** for all local variables; the keyword is optional.
+    - Created when the block is entered and destroyed when it is left.
+
+    ```c
+    void show()
+    {
+        auto int x = 1;     /* same as: int x = 1; */
+        printf("%d ", x);
+        x++;
+    }
+    /* calling show() three times prints: 1 1 1 */
+    ```
+
+    ### 2. Static
+    - Initialised **only once**, and it **keeps its value between function calls**.
+    - It is still visible only inside its own function. (A static global variable is visible only within its own file.)
+
+    ```c
+    void count()
+    {
+        static int c = 1;
+        printf("%d ", c);
+        c++;
+    }
+    /* calling count() three times prints: 1 2 3 */
+    ```
+
+    ### 3. Register
+    - Asks the compiler to keep the variable in a **CPU register** for **fast access**; used for heavily used variables such as loop counters.
+    - The compiler may ignore the request if no register is free.
+    - Its address cannot be taken with `&`.
+
+    ```c
+    register int i;
+    for (i = 0; i < 1000; i++)
+        sum = sum + i;
+    ```
+
+    ### 4. External (extern)
+    - Refers to a **global variable** that is defined outside all functions, possibly in **another file**. `extern` only declares it; no new memory is allocated.
+
+    ```c
+    /* file1.c */
+    int total = 100;            /* definition */
+
+    /* file2.c */
+    extern int total;           /* declaration */
+    void show() { printf("%d", total); }   /* prints 100 */
+    ```
+
+    **Summary:** auto for ordinary locals, static to remember a value, register for speed, extern to share across files.
+  more:
+    - |
+      **In simple words:** the storage class is a variable's "terms of stay": where it lives, who can see it, and how long it survives. An auto variable is a hotel guest who leaves when the function ends; a static variable is a resident whose belongings stay in the room between visits; an extern variable is public property.
+    - |
+      **Hook:** "**A**uto forgets, **S**tatic remembers, **R**egister runs fast, **E**xtern is everywhere". The 1 1 1 versus 1 2 3 example is the classic way to show auto against static.
+2021-165-q24:
+  a: |
+    The **Intel 8086** (1978) is a **16-bit microprocessor** with a **16-bit data bus** and a **20-bit address bus**, so it can address **2²⁰ = 1 MB** of memory. It has 40 pins and about 29,000 transistors.
+
+    Its internal structure is divided into two units, which work at the same time (**pipelining**).
+
+    ```
+    ┌─────────────────────────────────────────────────────────┐
+    │  BUS INTERFACE UNIT (BIU)                               │
+    │   Segment registers: CS  DS  SS  ES                     │
+    │   Instruction Pointer (IP)                              │
+    │   Address adder (Σ) → 20-bit physical address           │
+    │   6-byte instruction queue (FIFO)                       │
+    │   Bus control logic  ←→  system bus                     │
+    ├─────────────────────────────────────────────────────────┤
+    │  EXECUTION UNIT (EU)                                    │
+    │   General registers: AX(AH,AL) BX(BH,BL) CX(CH,CL) DX(DH,DL) │
+    │   Pointer and index registers: SP  BP  SI  DI           │
+    │   ALU (16 bit)        Flag register                     │
+    │   Instruction decoder and control unit                  │
+    └─────────────────────────────────────────────────────────┘
+    ```
+
+    ## 1. Bus Interface Unit (BIU)
+    It handles all communication with the outside: it **fetches instructions**, reads and writes data, and calculates addresses.
+
+    - **Segment registers (16 bit):** hold the starting addresses of the four memory segments (each up to 64 KB).
+      - **CS** – code segment (program)
+      - **DS** – data segment
+      - **SS** – stack segment
+      - **ES** – extra segment (string operations)
+    - **Instruction Pointer (IP):** holds the offset of the next instruction within the code segment.
+    - **Address adder:** forms the 20-bit **physical address = segment register × 10H + offset**. Example: CS = 2000H, IP = 1234H gives 20000H + 1234H = **21234H**.
+    - **Instruction queue:** a **6-byte first-in, first-out** register. While the EU is executing an instruction, the BIU **pre-fetches** the next bytes. This overlap of fetch and execute is **pipelining**, and it increases speed.
+
+    ## 2. Execution Unit (EU)
+    It **decodes and executes** the instructions.
+
+    - **General-purpose registers (16 bit, each usable as two 8-bit halves):**
+      - **AX** – accumulator (arithmetic, I/O)
+      - **BX** – base register (memory addressing)
+      - **CX** – count register (loops, shifts)
+      - **DX** – data register (I/O port address, multiply and divide)
+    - **Pointer registers:** **SP** (stack pointer) and **BP** (base pointer), used with SS.
+    - **Index registers:** **SI** (source index) and **DI** (destination index), used in string operations.
+    - **ALU:** performs 8-bit and 16-bit arithmetic and logic operations.
+    - **Flag register (16 bit, 9 active flags):**
+      - 6 **status flags**: carry (CF), parity (PF), auxiliary carry (AF), zero (ZF), sign (SF), overflow (OF).
+      - 3 **control flags**: trap (TF), interrupt (IF), direction (DF).
+    - **Control unit and instruction decoder:** produce the timing and control signals.
+
+    ## Other features
+    - **Two modes:** **minimum mode** (single processor; MN/MX pin high) and **maximum mode** (multiprocessor, with the 8288 bus controller and 8087 coprocessor).
+    - **Multiplexed address/data bus** (AD0–AD15), separated with the ALE signal.
+    - Clock speeds of 5, 8 and 10 MHz; 256 interrupt types; **segmented memory**.
+    - The **8088** is the same inside but has an 8-bit external data bus and a 4-byte queue.
+  more:
+    - |
+      **In simple words:** the 8086 has two teams working side by side. The front office (BIU) keeps fetching the next instructions from memory and lining them up in a queue; the workshop (EU) takes them from the queue and carries them out. Because fetching and executing overlap, the processor wastes less time.
+    - |
+      **Hook:** "**BIU fetches, EU executes**". Numbers: **16-bit data, 20-bit address, 1 MB, 6-byte queue, 4 segments (CS, DS, SS, ES), 9 flags**. Physical address = segment × 16 + offset.
+2021-165-q25:
+  a: |
+    **Disk scheduling** is the method used by the operating system to decide the **order in which pending disk I/O requests are served**. Several processes may ask for blocks on different cylinders at the same time; the order chosen affects how far the read/write head must move.
+
+    **Aims:** reduce **seek time** (time to move the head to the required cylinder), increase throughput, reduce average response time and be fair to all requests.
+
+    (Disk access time = seek time + rotational latency + transfer time.)
+
+    **Algorithms:** FCFS, SSTF, SCAN, C-SCAN, LOOK and C-LOOK.
+
+    **Example used below:** request queue 98, 183, 37, 122, 14, 124, 65, 67; head starts at cylinder **53**; cylinders 0–199.
+
+    ## 1. First Come First Served (FCFS)
+    Requests are served **in the order they arrive**.
+
+    Head path: 53 → 98 → 183 → 37 → 122 → 14 → 124 → 65 → 67
+
+    Movement: 45 + 85 + 146 + 85 + 108 + 110 + 59 + 2 = **640 cylinders**
+
+    - **Advantages:** simple and fair; no starvation.
+    - **Disadvantages:** the head swings wildly back and forth, so total seek time is high.
+
+    ## 2. Shortest Seek Time First (SSTF)
+    The request **closest to the current head position** is served next.
+
+    Head path: 53 → 65 → 67 → 37 → 14 → 98 → 122 → 124 → 183
+
+    Movement: 12 + 2 + 30 + 23 + 84 + 24 + 2 + 59 = **236 cylinders**
+
+    - **Advantages:** much less head movement than FCFS; better throughput.
+    - **Disadvantages:** requests far from the head may wait very long (**starvation**); not optimal; overhead of finding the nearest request.
+
+    ## 3. SCAN (elevator algorithm), for comparison
+    The head moves in one direction, serving requests on the way, goes to the end of the disk, then reverses.
+
+    Moving towards 0 first: 53 → 37 → 14 → 0 → 65 → 67 → 98 → 122 → 124 → 183
+
+    Movement: 53 + 183 = **236 cylinders**
+
+    - **C-SCAN** serves in one direction only and jumps back to the start, giving more uniform waiting time.
+    - **LOOK and C-LOOK** go only as far as the last request in each direction, not to the end of the disk.
+
+    | Algorithm | Head movement in this example | Starvation |
+    |---|---|---|
+    | FCFS | 640 | No |
+    | SSTF | 236 | Possible |
+    | SCAN | 236 | No |
+  steps:
+    - "**Step 1. FCFS: follow the queue as given.** 53 to 98 to 183 to 37 to 122 to 14 to 124 to 65 to 67."
+    - "**Step 2. Add the jumps.** 45 + 85 + 146 + 85 + 108 + 110 + 59 + 2 = 640 cylinders."
+    - "**Step 3. SSTF: always pick the nearest.** From 53 the nearest is 65, then 67, then 37, 14, 98, 122, 124, 183."
+    - "**Step 4. Add the jumps.** 12 + 2 + 30 + 23 + 84 + 24 + 2 + 59 = 236 cylinders."
+    - "**Step 5. Compare.** SSTF moves the head far less than FCFS, but distant requests can starve."
+  more:
+    - |
+      **In simple words:** the disk head is like a lift serving several floors. FCFS visits floors in the order the buttons were pressed, wasting trips. SSTF always goes to the nearest waiting floor, which saves movement but can ignore someone on a far floor for a long time. SCAN sweeps up and down like a real lift.
+    - |
+      **Hook:** **F**CFS = **F**air but slow. **S**STF = **S**hort moves but **S**tarvation. SCAN = elevator. The 53-start example with 640 and 236 is the standard textbook one.
+2021-165-q26:
+  a: |
+    **DDA (Digital Differential Analyser)** is an **incremental scan-conversion algorithm** for drawing a line between two points (x₁, y₁) and (x₂, y₂). It is based on the equation of a line, **y = mx + c**, with slope **m = Δy/Δx**. It samples the line at unit intervals along one coordinate and computes the nearest integer value of the other.
+
+    **Idea**
+    - If **|m| ≤ 1**: increase x by 1 each step and y by m: x_{k+1} = x_k + 1, y_{k+1} = y_k + m.
+    - If **|m| > 1**: increase y by 1 each step and x by 1/m: y_{k+1} = y_k + 1, x_{k+1} = x_k + 1/m.
+
+    Both cases are covered by taking **steps = max(|Δx|, |Δy|)**.
+
+    **Algorithm**
+    1. Read the end points (x₁, y₁) and (x₂, y₂).
+    2. Compute **dx = x₂ − x₁** and **dy = y₂ − y₁**.
+    3. If |dx| > |dy| then **steps = |dx|**, else **steps = |dy|**.
+    4. Compute the increments: **x_inc = dx / steps**, **y_inc = dy / steps**.
+    5. Set x = x₁, y = y₁. Plot the pixel (round(x), round(y)).
+    6. Repeat **steps** times:
+       - x = x + x_inc
+       - y = y + y_inc
+       - plot (round(x), round(y))
+    7. Stop.
+
+    ```c
+    void dda(int x1, int y1, int x2, int y2)
+    {
+        int dx = x2 - x1, dy = y2 - y1, steps, k;
+        float xinc, yinc, x = x1, y = y1;
+
+        steps = (abs(dx) > abs(dy)) ? abs(dx) : abs(dy);
+        xinc = dx / (float) steps;
+        yinc = dy / (float) steps;
+
+        putpixel(round(x), round(y), WHITE);
+        for (k = 0; k < steps; k++)
+        {
+            x = x + xinc;
+            y = y + yinc;
+            putpixel(round(x), round(y), WHITE);
+        }
+    }
+    ```
+
+    **Worked example:** line from **(2, 3) to (8, 7)**
+
+    dx = 6, dy = 4, steps = 6, x_inc = 1, y_inc = 4/6 = 0.667
+
+    | Step | x | y | Pixel plotted |
+    |---|---|---|---|
+    | 0 | 2 | 3.00 | (2, 3) |
+    | 1 | 3 | 3.67 | (3, 4) |
+    | 2 | 4 | 4.33 | (4, 4) |
+    | 3 | 5 | 5.00 | (5, 5) |
+    | 4 | 6 | 5.67 | (6, 6) |
+    | 5 | 7 | 6.33 | (7, 6) |
+    | 6 | 8 | 7.00 | (8, 7) |
+
+    **Advantages**
+    - Simple and easy to implement.
+    - Faster than using y = mx + c directly, because it **avoids multiplication** and uses only addition in the loop.
+
+    **Disadvantages**
+    - Uses **floating-point arithmetic and rounding**, which are slow.
+    - Round-off errors **accumulate** along long lines, so pixels may drift from the true line.
+    - Less efficient than **Bresenham's algorithm**, which uses only integer arithmetic.
+  steps:
+    - "**Step 1. Find dx and dy.** For (2, 3) to (8, 7): dx = 6, dy = 4."
+    - "**Step 2. Number of steps.** The larger of 6 and 4, so steps = 6."
+    - "**Step 3. Increments.** x increment = 6/6 = 1. y increment = 4/6 = 0.667."
+    - "**Step 4. Start.** Plot (2, 3)."
+    - "**Step 5. Keep adding.** (3, 3.67) plots (3, 4). (4, 4.33) plots (4, 4). (5, 5.00) plots (5, 5)."
+    - "**Step 6. Continue.** (6, 5.67) plots (6, 6). (7, 6.33) plots (7, 6). (8, 7.00) plots (8, 7)."
+    - "**Step 7. Stop after 6 steps.** Seven pixels form the line."
+  more:
+    - |
+      **In simple words:** walk from one end of the line to the other one pixel at a time along the longer direction. At each step add a fixed small amount to the other coordinate and light the nearest pixel.
+    - |
+      **Hook:** "**steps = the bigger of dx and dy; add the two increments; round and plot**". DDA uses floats; Bresenham uses integers and is faster.
+2021-165-q27:
+  a: |
+    The **Diffie–Hellman (DH) key exchange** was published by **Whitfield Diffie and Martin Hellman in 1976**. It lets two parties who have never met agree on a **shared secret key over an insecure public channel**. The key is then used for symmetric encryption. It was the first practical public-key method; it is used only for key exchange, not for encrypting messages.
+
+    **Basis of security:** the **discrete logarithm problem**. It is easy to compute g^x mod p, but, for a large prime p, practically impossible to find x from the result.
+
+    **Algorithm** (Alice and Bob)
+
+    1. **Public parameters:** both agree on a large **prime number p** and a **primitive root (generator) g** of p. These need not be secret.
+    2. **Private keys:**
+       - Alice chooses a secret number **a** (a < p).
+       - Bob chooses a secret number **b** (b < p).
+    3. **Public keys:**
+       - Alice computes **A = g^a mod p** and sends A to Bob.
+       - Bob computes **B = g^b mod p** and sends B to Alice.
+    4. **Shared secret key:**
+       - Alice computes **K = B^a mod p**.
+       - Bob computes **K = A^b mod p**.
+    5. Both values are equal, since **B^a = (g^b)^a = g^(ab) = (g^a)^b = A^b (mod p)**.
+
+    ```
+    Alice                         public channel                        Bob
+    secret a                                                         secret b
+    A = g^a mod p   ───────────────── A ─────────────────▶
+                    ◀──────────────── B ─────────────────   B = g^b mod p
+    K = B^a mod p                                           K = A^b mod p
+                         both now hold K = g^(ab) mod p
+    ```
+
+    **Example**
+    - p = 23, g = 5
+    - Alice: a = 6, A = 5⁶ mod 23 = 15625 mod 23 = **8**
+    - Bob: b = 15, B = 5¹⁵ mod 23 = **19**
+    - Alice: K = 19⁶ mod 23 = **2**
+    - Bob: K = 8¹⁵ mod 23 = **2**
+
+    The shared secret key is **2**. An eavesdropper sees p, g, A = 8 and B = 19, but cannot easily find a or b.
+
+    **Advantages**
+    - The secret key itself is **never transmitted**.
+    - The two parties need no earlier shared secret.
+    - Using fresh keys for each session gives **forward secrecy**.
+
+    **Limitations**
+    - **No authentication:** it is open to a **man-in-the-middle attack**. An attacker can set up one key with Alice and another with Bob and read everything. The remedy is to authenticate the public values with **digital signatures or certificates** (as in TLS, the station-to-station protocol).
+    - It cannot be used directly to encrypt or sign messages.
+    - Heavy computation; needs large numbers (p of 2048 bits or more).
+
+    **Uses:** TLS/SSL (HTTPS), SSH, IPsec VPNs, and messaging apps; elliptic-curve Diffie–Hellman (ECDH) is the modern variant.
+  steps:
+    - "**Step 1. Agree publicly.** Prime p = 23, generator g = 5."
+    - "**Step 2. Alice's private and public values.** a = 6, A = 5⁶ mod 23 = 8."
+    - "**Step 3. Bob's private and public values.** b = 15, B = 5¹⁵ mod 23 = 19."
+    - "**Step 4. Exchange A and B openly.**"
+    - "**Step 5. Alice computes the key.** 19⁶ mod 23 = 2."
+    - "**Step 6. Bob computes the key.** 8¹⁵ mod 23 = 2."
+    - "**Step 7. Both have the same secret, 2,** and it never travelled on the channel."
+  more:
+    - |
+      **In simple words:** imagine mixing paint. Alice and Bob agree on a common colour in public. Each adds a secret colour of their own and sends the mixture across. Each then adds their own secret colour to the mixture received. Both end with the same final colour, but a spy who saw only the two mixtures cannot un-mix them to get it.
+    - |
+      **Hook:** "**public p and g, private a and b, swap A and B, key = g^(ab) mod p**". Weakness: **man in the middle**, because nobody proves who they are.
+2021-165-q28:
+  a: |
+    **Inheritance** is the mechanism by which one class (the **subclass**, child or derived class) acquires the **fields and methods** of another class (the **superclass**, parent or base class). In Java it is done with the keyword **`extends`** (and `implements` for interfaces). It gives **code reusability** and represents the "is-a" relationship.
+
+    ## 1. Single inheritance
+    One subclass inherits from one superclass. (A → B)
+
+    ```java
+    class Animal {
+        void eat() { System.out.println("eating"); }
+    }
+    class Dog extends Animal {
+        void bark() { System.out.println("barking"); }
+    }
+    // Dog d = new Dog();  d.eat();  d.bark();
+    ```
+
+    ## 2. Multilevel inheritance
+    A class is derived from a class that is itself derived from another. (A → B → C)
+
+    ```java
+    class Animal { void eat()  { System.out.println("eating"); } }
+    class Dog extends Animal   { void bark() { System.out.println("barking"); } }
+    class Puppy extends Dog    { void weep() { System.out.println("weeping"); } }
+    // Puppy p = new Puppy();  p.eat();  p.bark();  p.weep();
+    ```
+
+    ## 3. Hierarchical inheritance
+    Several subclasses inherit from the same superclass. (A → B, A → C)
+
+    ```java
+    class Animal { void eat() { System.out.println("eating"); } }
+    class Dog extends Animal { void bark() { System.out.println("barking"); } }
+    class Cat extends Animal { void meow() { System.out.println("meowing"); } }
+    ```
+
+    ## 4. Multiple inheritance (through interfaces only)
+    One class inheriting from **more than one parent**. Java **does not allow this with classes**, to avoid ambiguity (the **diamond problem**): if two parents have a method with the same name, the compiler cannot tell which one the child should inherit. It is achieved with **interfaces**.
+
+    ```java
+    interface Printable { void print(); }
+    interface Showable  { void show();  }
+
+    class Document implements Printable, Showable {
+        public void print() { System.out.println("printing"); }
+        public void show()  { System.out.println("showing");  }
+    }
+    ```
+
+    ## 5. Hybrid inheritance
+    A **combination of two or more** of the above types, for example hierarchical and multiple together. In Java it is also possible only through interfaces.
+
+    ```java
+    class A { }
+    class B extends A { }                 // single
+    interface I { }
+    class C extends A implements I { }    // hierarchical + interface
+    ```
+
+    ```
+    Single     Multilevel    Hierarchical     Multiple (interfaces)
+      A            A              A                I1    I2
+      │            │            ／ ＼                ＼  ／
+      B            B           B     C                C
+                   │
+                   C
+    ```
+
+    **Points to add**
+    - Every class in Java implicitly extends **`Object`**.
+    - **`super`** refers to the parent class: `super()` calls its constructor, `super.method()` calls its method.
+    - Private members are not accessible in the subclass; constructors are not inherited.
+    - A **`final`** class cannot be extended.
+    - A subclass can **override** parent methods, which gives run-time polymorphism.
+
+    **Advantages:** reuse of code, easier maintenance and extension, method overriding and a clear class hierarchy.
+  more:
+    - |
+      **In simple words:** inheritance is a child class getting its parent's abilities for free and adding its own. One parent and one child is single; a grandparent chain is multilevel; one parent with many children is hierarchical; many parents for one child is multiple, which Java permits only through interfaces.
+    - |
+      **Hook:** "**S**ingle, **M**ultilevel, **H**ierarchical work with classes; **M**ultiple and **H**ybrid need interfaces". `extends` for a class, `implements` for an interface.
+2021-165-q29:
+  a: |
+    **Software** is the set of programs that makes the hardware work. It is of two main kinds.
+
+    **System software** is the collection of programs that **control and manage the hardware** and provide a **platform** on which other software runs. Examples: operating systems (Windows, Linux, Android), device drivers, language translators (compiler, interpreter, assembler), utilities (antivirus, disk defragmenter, backup), linkers, loaders and firmware (BIOS).
+
+    **Application software** is the set of programs written to perform **specific tasks for the user**. Examples: MS Word, Excel, web browsers, media players, Tally, Photoshop, railway reservation and payroll systems, games. It may be **general-purpose** (word processor, spreadsheet) or **special-purpose / customised** (hospital management, banking software).
+
+    | Point | System software | Application software |
+    |---|---|---|
+    | **Purpose** | Runs and manages the computer itself | Does a particular job for the user |
+    | **Works for** | The hardware and other software | The end user |
+    | **Interaction with the user** | Mostly indirect; runs in the background | Direct |
+    | **Interaction with hardware** | Direct | Through the system software |
+    | **Dependence** | Can run on its own | **Cannot run without** system software |
+    | **Need** | **Essential**; the computer cannot work without it | Optional; installed as required |
+    | **Installation** | With the operating system, when the computer is set up | Later, according to the user's needs |
+    | **Running time** | From switch-on to switch-off | Only when the user starts it |
+    | **Language** | Low-level and system languages (assembly, C) | High-level languages (Java, Python, C#, VB) |
+    | **Machine dependence** | Machine dependent | Mostly machine independent |
+    | **Complexity** | Complex; needs knowledge of the hardware | Comparatively simpler to write |
+    | **Speed** | Fast | Slower |
+    | **Scope** | General purpose | Specific purpose |
+    | **Examples** | Operating system, compiler, device driver, utility | Word processor, browser, accounting package, game |
+
+    ```
+    USER
+     ↕
+    Application software
+     ↕
+    System software (operating system)
+     ↕
+    Hardware
+    ```
+
+    **Relationship:** system software forms the layer between hardware and applications; application software sits on top and serves the user. For example, MS Word (application) needs Windows (system) to use the printer through a driver (system).
+  more:
+    - |
+      **In simple words:** system software is the stage crew: lights, sound and curtains, working behind the scenes so that the show can happen. Application software is the performance the audience has actually come to see.
+    - |
+      **Hook:** **S**ystem = **S**erves the machine (OS, drivers, compilers). **A**pplication = **A**ssists the user (Word, browser, games). No system software, no applications.
+2021-165-q30:
+  a: |
+    A **stack** is a **linear data structure** in which insertion and deletion take place **only at one end**, called the **top**. It works on the principle **LIFO (Last In, First Out)**: the element added last is removed first.
+
+    **Operations**
+    - **PUSH:** add an element at the top (overflow if the stack is full).
+    - **POP:** remove the top element (underflow if the stack is empty).
+    - **PEEK (top):** look at the top element without removing it.
+    - isEmpty and isFull.
+
+    It can be implemented with an **array** or a **linked list**; push and pop take O(1) time.
+
+    **Applications:** function calls and recursion, expression conversion and evaluation, undo in editors, checking balanced brackets, backtracking, depth-first search.
+
+    ### Infix to postfix conversion
+    - **Infix:** operator between operands, A + B. **Postfix (reverse Polish):** operator after operands, A B +.
+    - Postfix needs no brackets or precedence rules and is easy for a computer to evaluate.
+    - **Precedence:** ^ (highest) > * and / > + and −. The ^ operator is right associative; the others are left associative.
+
+    **Algorithm** (Q = infix expression, P = postfix expression)
+
+    ```
+    1. Push '(' onto the stack and add ')' to the end of Q.
+    2. Scan Q from left to right; repeat steps 3 to 6 for each symbol until the stack is empty.
+    3. If the symbol is an OPERAND, add it to P.
+    4. If the symbol is '(', push it onto the stack.
+    5. If the symbol is an OPERATOR ⊗:
+         a. Repeatedly pop from the stack, and add to P, each operator
+            that has the same or higher precedence than ⊗
+            (for the right-associative ^, only higher precedence).
+         b. Push ⊗ onto the stack.
+    6. If the symbol is ')':
+         a. Repeatedly pop from the stack and add to P until '(' is found.
+         b. Remove the '(' (do not add it to P).
+    7. Exit. P is the postfix expression.
+    ```
+
+    **Example:** A + B * (C − D) / E
+
+    | Symbol | Stack | Postfix P |
+    |---|---|---|
+    | A | ( | A |
+    | + | ( + | A |
+    | B | ( + | A B |
+    | \* | ( + \* | A B |
+    | ( | ( + \* ( | A B |
+    | C | ( + \* ( | A B C |
+    | − | ( + \* ( − | A B C |
+    | D | ( + \* ( − | A B C D |
+    | ) | ( + \* | A B C D − |
+    | / | ( + / | A B C D − \* |
+    | E | ( + / | A B C D − \* E |
+    | ) | empty | A B C D − \* E / + |
+
+    **Result: A B C D − \* E / +**
+
+    **Complexity:** each symbol is pushed and popped at most once, so the time is **O(n)**, with O(n) stack space.
+  steps:
+    - "**Step 1. Read A.** Operand, so output A."
+    - "**Step 2. Read +.** Push it."
+    - "**Step 3. Read B, then *.** Output B. The * has higher precedence than +, so push it."
+    - "**Step 4. Read (, C, −, D.** Push the bracket, output C, push −, output D."
+    - "**Step 5. Read ).** Pop until the opening bracket: output −."
+    - "**Step 6. Read /.** The * on the stack has equal precedence, so pop and output it, then push /."
+    - "**Step 7. Read E and finish.** Output E, then pop everything: / and +. Result A B C D − * E / +."
+  more:
+    - |
+      **In simple words:** a stack is a pile of plates: you add and remove only at the top. To convert an expression, letters go straight to the answer, while operators wait on the stack until an operator of lower rank arrives or a closing bracket releases them.
+    - |
+      **Hook:** "**operands out, operators wait, brackets flush**". A waiting operator leaves when the newcomer is not stronger than it. Check: the letters keep their original order in the answer.
+2021-165-q31:
+  a: |
+    **Linear regression** is a statistical and machine-learning method that models the **relationship between a dependent (response) variable Y and one or more independent (predictor) variables X** by fitting a **straight line** (or plane) to the data. It is used to **predict** a continuous value and to measure how strongly the variables are related. It is a **supervised learning** technique.
+
+    ## Simple linear regression
+    One independent variable.
+
+    **Y = β₀ + β₁X + ε**
+
+    - β₀ = intercept (value of Y when X = 0)
+    - β₁ = slope (change in Y for a unit change in X)
+    - ε = random error
+
+    **Estimation by the method of least squares:** choose the line that makes the **sum of squared errors Σ(y − ŷ)² as small as possible**.
+
+    - **b₁ = Σ(x − x̄)(y − ȳ) / Σ(x − x̄)²** = [nΣxy − ΣxΣy] / [nΣx² − (Σx)²]
+    - **b₀ = ȳ − b₁x̄**
+
+    **Example:** hours studied (x) and marks (y)
+
+    | x | 1 | 2 | 3 | 4 | 5 |
+    |---|---|---|---|---|---|
+    | y | 2 | 4 | 5 | 4 | 5 |
+
+    x̄ = 3, ȳ = 4; Σ(x − x̄)(y − ȳ) = 6; Σ(x − x̄)² = 10
+
+    b₁ = 6/10 = **0.6**; b₀ = 4 − 0.6 × 3 = **2.2**
+
+    **Fitted line: ŷ = 2.2 + 0.6x.** For x = 6 hours, predicted marks = 2.2 + 3.6 = 5.8.
+
+    ## Multiple linear regression
+    Two or more independent variables.
+
+    **Y = β₀ + β₁X₁ + β₂X₂ + ... + β_kX_k + ε**
+
+    - Each β_i is the change in Y for a unit change in X_i, **keeping the other variables constant**.
+    - In matrix form, the least-squares estimate is **b = (XᵀX)⁻¹XᵀY**.
+    - Example: predicting house price from area, number of rooms and age of the house.
+
+    ## Differences
+
+    | Point | Simple linear regression | Multiple linear regression |
+    |---|---|---|
+    | **Number of independent variables** | One | Two or more |
+    | **Equation** | Y = β₀ + β₁X | Y = β₀ + β₁X₁ + ... + β_kX_k |
+    | **Geometry** | A straight line in two dimensions | A plane or hyperplane |
+    | **Computation** | Simple formulas | Matrix methods or software |
+    | **Interpretation of a coefficient** | Total effect of X on Y | Partial effect, with other variables held constant |
+    | **Multicollinearity** | Does not arise | A problem when predictors are correlated with each other |
+    | **Goodness of fit** | R² | Adjusted R² (corrects for the number of predictors) |
+    | **Testing** | t-test for the slope | F-test for the whole model, t-tests for each coefficient |
+    | **Accuracy** | Limited: one factor rarely explains everything | Usually better, as more factors are considered |
+    | **Risk** | Under-fitting | Over-fitting if too many variables are used |
+
+    **Assumptions (both):** a linear relationship; independent errors; constant error variance (homoscedasticity); normally distributed errors; and, for multiple regression, no strong multicollinearity.
+
+    **Measures of fit:** coefficient of determination **R²** (the share of variation in Y explained by the model), standard error of the estimate, and mean squared error.
+
+    **Uses:** forecasting sales, estimating crop yield, studying the effect of advertising, risk assessment, and trend analysis.
+  steps:
+    - "**Step 1. Find the means.** Mean of x = 3, mean of y = 4."
+    - "**Step 2. Deviations.** x − 3 gives −2, −1, 0, 1, 2. y − 4 gives −2, 0, 1, 0, 1."
+    - "**Step 3. Sum of products.** 4 + 0 + 0 + 0 + 2 = 6."
+    - "**Step 4. Sum of squares of x deviations.** 4 + 1 + 0 + 1 + 4 = 10."
+    - "**Step 5. Slope.** b1 = 6/10 = 0.6."
+    - "**Step 6. Intercept.** b0 = 4 − 0.6 × 3 = 2.2."
+    - "**Step 7. Line and prediction.** y = 2.2 + 0.6x; for x = 6, y = 5.8."
+  more:
+    - |
+      **In simple words:** plot the points and draw the straight line that passes as close as possible to all of them. That line lets you guess Y for any new X. Simple regression uses one cause (study hours); multiple regression uses several causes together (study hours, sleep, attendance) to make a better guess.
+    - |
+      **Hook:** simple = **one X, a line**. Multiple = **many Xs, a plane**. Slope = "co-movement of x and y divided by spread of x". Watch for **multicollinearity** only in multiple regression.
+2021-165-q32:
+  a: |
+    The **Internet of Things (IoT)** is a network of physical devices (sensors, actuators, appliances, vehicles) that collect and exchange data over the internet. A **fault** is a defect in hardware, software, the network or the data that can cause a device or the whole system to **fail**. Because IoT systems are large, spread out, battery-powered and often run unattended in harsh places, faults are common.
+
+    **Types of faults in IoT**
+    - **Hardware faults:** sensor damage, battery exhaustion, ageing parts.
+    - **Software faults:** bugs, memory leaks, failed firmware updates.
+    - **Network (communication) faults:** link failure, congestion, packet loss, interference.
+    - **Data faults:** noisy, stuck, drifting or missing readings; outliers.
+    - **Security-related faults:** attacks such as denial of service, jamming and tampering.
+    - By duration: **transient**, **intermittent** and **permanent** faults.
+
+    **Fault prevention** means taking steps **in advance so that faults do not occur or do not lead to failure**. It is the first line of fault management, ahead of fault detection, fault tolerance and fault recovery.
+
+    **Techniques of fault prevention**
+
+    1. **Good design and quality components**
+       - Use reliable, tested and certified sensors and boards, rated for the environment (heat, dust, moisture); protective casing and proper placement of nodes.
+       - Careful requirement analysis, modular design and adherence to standards.
+    2. **Rigorous testing and verification**
+       - Unit, integration, system and stress testing; simulation and formal verification before deployment.
+    3. **Redundancy**
+       - **Hardware redundancy:** spare sensors, nodes, gateways and power sources.
+       - **Path redundancy:** multipath routing and mesh networks, so that a failed link does not break communication.
+       - **Data redundancy:** replication and backup in edge and cloud storage.
+    4. **Energy management**
+       - Since battery failure is the commonest cause of node death: duty cycling (sleep and wake scheduling), energy-efficient protocols, load balancing among nodes and energy harvesting (solar).
+    5. **Continuous monitoring and predictive maintenance**
+       - Heartbeat messages and watchdog timers; monitoring of battery level, signal strength and temperature.
+       - **Machine learning** on device data predicts failures before they happen, so that parts are replaced in time (prognostics, digital twins).
+    6. **Software reliability measures**
+       - Secure and tested **over-the-air (OTA) updates** with rollback; regular patching; exception handling; self-checks and self-healing routines; rejuvenation (planned restarts).
+    7. **Reliable communication**
+       - Robust protocols (MQTT with quality-of-service levels, CoAP), acknowledgements and retransmission, error-detecting and error-correcting codes, congestion control and interference avoidance.
+    8. **Data validation**
+       - Calibration of sensors, filtering of noise, outlier detection and cross-checking with neighbouring sensors.
+    9. **Security measures**
+       - Authentication, encryption, secure boot, access control and intrusion detection, since many faults are caused by attacks.
+    10. **Environmental and operational care**
+        - Surge protection, stable power supply, routine inspection, and clear maintenance procedures.
+
+    **Related stages of fault management**
+    - **Fault detection:** noticing that something is wrong.
+    - **Fault diagnosis (isolation):** finding where and why.
+    - **Fault tolerance:** continuing to work despite the fault.
+    - **Fault recovery:** returning to the normal state.
+
+    **Benefits:** higher reliability and availability, safety in critical uses (healthcare, industry, smart grids), longer network life, lower maintenance cost and greater user trust.
+  more:
+    - |
+      **In simple words:** an IoT system is thousands of small gadgets left alone in the field. Fault prevention is everything you do beforehand so they do not break down: buy good parts, test well, keep spares and alternative routes, save battery, watch their health, update software safely and lock out attackers.
+    - |
+      **Hook:** "**prevention is better than cure**": Design well, **R**edundancy, **E**nergy saving, **M**onitoring, **U**pdates, **S**ecurity. The four stages after prevention: detect, diagnose, tolerate, recover.
