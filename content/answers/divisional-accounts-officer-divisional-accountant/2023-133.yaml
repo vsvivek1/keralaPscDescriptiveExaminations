@@ -1,0 +1,515 @@
+"2023-133-q1":
+  "a": |
+    **I agree.** Traditionally accounting meant *recording, classifying and summarising* transactions (book-keeping). Today its main job is to **provide information for decisions**.
+
+    **Accounting as an information system**
+    - **Input:** business transactions and events measured in money.
+    - **Process:** recording in journals, posting to ledgers, summarising in trial balance and final accounts.
+    - **Output:** financial statements and reports **communicated to users**.
+
+    **Users and the information they need**
+    - **Owners and investors:** profitability and safety of investment.
+    - **Management:** data for planning, control and decisions (cost and management accounting).
+    - **Creditors and banks:** solvency and liquidity.
+    - **Government and tax authorities:** tax assessment and regulation.
+    - **Employees and the public:** stability, bonus, social contribution.
+
+    The American Accounting Association defines accounting as "the process of identifying, measuring and **communicating economic information to permit informed judgements and decisions** by users". Recording is therefore only the first step; analysis, interpretation and communication make accounting an information system, now supported by computers and ERP.
+  "more":
+  - |
+    **In simple words:** Writing down transactions is only the beginning. The real purpose of accounts is to tell owners, managers, lenders and the government what they need to know in order to decide things.
+  - |
+    **Hook:** "**Input (transactions) → Process (record, classify, summarise) → Output (reports to users)**". AAA definition key words: **identifying, measuring, communicating**.
+"2023-133-q2":
+  "a": |
+    **I agree.** Financial statements give a true and fair view, not an exact one, because of their built-in limitations.
+
+    1. **Recorded facts at historical cost:** assets are shown at cost, not current value, and price-level changes are ignored.
+    2. **Accounting conventions:** conservatism, consistency and materiality shape the figures (e.g. stock at cost or market price, whichever is lower).
+    3. **Personal judgement and estimates:** depreciation method and useful life, provision for doubtful debts, valuation of stock all depend on estimates.
+    4. **Interim nature:** the exact result of a business is known only when it is wound up; yearly accounts cut a continuing business into arbitrary periods.
+    5. **Only monetary items:** quality of management, staff morale and reputation are left out.
+    6. **Alternative policies:** different acceptable methods (FIFO or weighted average, straight line or written down value) give different profits.
+    7. **Window dressing** is possible.
+
+    The statement is from the American Institute of Certified Public Accountants: financial statements reflect "a combination of recorded facts, accounting conventions and personal judgements".
+  "more":
+  - |
+    **In simple words:** A balance sheet looks precise, but many of its numbers are estimates or old costs. Two honest accountants could prepare slightly different accounts for the same business, so the picture is fair, never perfect.
+  - |
+    **Hook:** AICPA: financial statements = "**recorded facts + accounting conventions + personal judgements**". Limits: historical cost, estimates, interim reports, money items only.
+"2023-133-q3":
+  "a": |
+    **Objectives of providing depreciation**
+
+    1. **To find the true profit:** depreciation is the cost of using an asset; without charging it, profit is overstated.
+    2. **To show the true financial position:** assets should appear at their unexpired cost in the balance sheet, not at an inflated figure.
+    3. **To provide funds for replacement:** profit kept back as depreciation is retained in the business and helps replace the asset.
+    4. **To find the correct cost of production.**
+    5. **To prevent distribution of capital as dividend:** dividends from overstated profit would really be paid out of capital.
+    6. **To comply with law:** the Companies Act requires depreciation before declaring dividend; tax law allows it as a deduction.
+    7. **To follow the matching principle:** cost of the asset is spread over the periods that benefit.
+  "more":
+  - |
+    **In simple words:** A machine wears out a little every year. Charging depreciation spreads its cost over the years it is used, so that each year's profit is honest and money is kept back to buy a new one.
+  - |
+    **Hook:** "**True profit, True position, Replacement funds, Legal need, No dividend out of capital**". Causes: wear and tear, passage of time, obsolescence, depletion.
+"2023-133-q4":
+  "a": |
+    **Section 5 of the Negotiable Instruments Act, 1881:** "A bill of exchange is an **instrument in writing** containing an **unconditional order**, **signed by the maker**, directing a **certain person** to pay a **certain sum of money only** to, or to the order of, a certain person or to the bearer of the instrument."
+
+    **Essentials**
+    - In writing, signed by the drawer.
+    - An order (not a request), unconditional.
+    - Three parties: **drawer** (maker), **drawee** (who is to pay; becomes acceptor) and **payee**.
+    - The sum and the parties must be certain; payable in money only.
+    - Must be accepted by the drawee and properly stamped; payable on demand or after a fixed period.
+  "more":
+  - |
+    **In simple words:** A bill of exchange is a written order from a seller telling the buyer to pay a fixed amount on a fixed date. Once the buyer signs "accepted" on it, it becomes a document that can be sold to a bank or passed to someone else.
+  - |
+    **Hook:** "**Bill = order, 3 parties, needs acceptance (Section 5). Promissory note = promise, 2 parties, no acceptance (Section 4). Cheque = bill on a banker payable on demand (Section 6)**".
+"2023-133-q5":
+  "a": |
+    **Address commission** is the commission paid by the shipowner to the **charterer or his agent** for providing cargo (freight) for the ship.
+
+    **Calculation**
+    - It is a fixed percentage on the **freight earned**; unless stated otherwise it is calculated on **freight plus primage**.
+    - Example: freight Rs. 2,00,000, primage 10 % = Rs. 20,000. Address commission at 5 % = 5 % of 2,20,000 = **Rs. 11,000**.
+
+    **Treatment**
+    - It is an expense of the voyage and is **debited to the Voyage Account**.
+    - For an **incomplete voyage** it is charged only on the freight credited for that voyage (the part earned).
+
+    (Brokerage, paid to the ship broker for arranging the charter, is treated the same way.)
+  "steps":
+  - "**Step 1. Freight.** Quantity × rate, e.g. Rs. 2,00,000."
+  - "**Step 2. Add primage.** 10 % of freight = 20,000; total 2,20,000."
+  - "**Step 3. Apply the commission rate.** 5 % of 2,20,000 = 11,000."
+  - "**Step 4. Record.** Debit the Voyage Account with Rs. 11,000."
+  "more":
+  - |
+    **In simple words:** The ship earns freight because someone arranged the cargo. Address commission is the reward paid to the charterer's side for that business, worked out as a percentage of the freight bill, and it is one of the voyage's expenses.
+  - |
+    **Hook:** "**Freight + Primage = base; commission % on it; debit Voyage A/c**". Primage is income (credit); address commission and brokerage are expenses (debit).
+"2023-133-q6":
+  "a": |
+    Such items are heavy **revenue losses of an exceptional (non-recurring) nature**. They bring no asset or future benefit, so strictly they are revenue; but being too large to charge to one year, they are treated as **deferred revenue expenditure**.
+
+    **Treatment**
+    - The loss is **spread over a few years** (say three to five); the part written off each year is debited to the **Profit and Loss Account** and shown separately as an **exceptional (extraordinary) item**.
+    - The **unwritten-off balance** is carried forward and shown on the **assets side of the balance sheet** as a fictitious asset (under "Miscellaneous expenditure").
+
+    **Examples:** property confiscated in a foreign country, heavy uninsured loss by fire or earthquake, heavy advertising for a new product.
+
+    Under present standards (AS 26 and Ind AS) such losses are **charged fully in the year they occur** and disclosed as exceptional items; they are not carried forward.
+  "more":
+  - |
+    **In simple words:** These are big one-time losses. They are not capital spending because nothing is gained, but writing them off in a single year would wipe out that year's profit, so the older practice was to write them off in instalments.
+  - |
+    **Hook:** Three kinds of spending: "**Capital (asset created), Revenue (benefit used up this year), Deferred revenue (revenue in nature, written off over years)**". Exceptional losses belong to the third.
+"2023-133-q7":
+  "a": |
+    **Prime cost** is the total of all **direct costs**.
+
+    **Prime Cost = Direct Materials consumed + Direct Labour (wages) + Direct Expenses**
+
+    Direct expenses are those traceable to a job or product, such as royalty, hire of special machinery, cost of special drawings and designs.
+
+    **Direct material cost (materials consumed)**
+
+    | | Rs. |
+    |---|---|
+    | Opening stock of raw materials | xxx |
+    | Add: purchases of raw materials | xxx |
+    | Add: carriage inwards, freight, octroi, import duty | xxx |
+    | | xxx |
+    | Less: closing stock of raw materials | (xxx) |
+    | Less: sale of scrap of raw materials, returns | (xxx) |
+    | **Cost of materials consumed** | **xxx** |
+
+    **Example:** opening stock 10,000 + purchases 60,000 + carriage inwards 2,000 − closing stock 12,000 = materials consumed **60,000**. With direct wages 25,000 and direct expenses 5,000, prime cost = **Rs. 90,000**.
+  "steps":
+  - "**Step 1. Materials available.** Opening stock + purchases + carriage inwards: 10,000 + 60,000 + 2,000 = 72,000."
+  - "**Step 2. Materials consumed.** Less closing stock 12,000 = 60,000."
+  - "**Step 3. Add direct wages.** 60,000 + 25,000 = 85,000."
+  - "**Step 4. Add direct expenses.** 85,000 + 5,000 = prime cost 90,000."
+  "more":
+  - |
+    **In simple words:** Prime cost is what goes straight into the product: the material it is made of, the wages of the workers who make it, and any expense paid specially for it. For materials, count what was actually used, not what was bought.
+  - |
+    **Hook:** "**Prime = DM + DL + DE**"; "**Material consumed = Opening + Purchases + Inward expenses − Closing**". Next: + factory overhead = works cost.
+"2023-133-q8":
+  "a": |
+    **Methods of payment of wages**
+
+    1. **Time rate system:** wages = hours (or days) worked × rate. Variants: flat time rate, high day rate, graduated time rate.
+    2. **Piece rate system:** wages = units produced × rate per unit. Variants: straight piece rate, piece rate with guaranteed time rate, **differential piece rates** (Taylor: 80 % and 120 % of piece rate; Merrick: three rates).
+    3. **Premium bonus (incentive) plans:** time wages plus a bonus for time saved.
+       - **Halsey plan:** bonus = 50 % of time saved × time rate.
+       - **Rowan plan:** bonus = (time saved ÷ time allowed) × time taken × time rate.
+       - Others: Emerson efficiency plan, Gantt task and bonus, Bedaux point system.
+    4. **Group bonus schemes:** Priestman, Scanlon.
+    5. **Profit sharing and co-partnership.**
+
+    **Double Account System** (question 9, printed with this one)
+
+    A method of presenting the final accounts of **public utility undertakings** (railways, electricity, gas, water) in which the balance sheet is split into two: the **Receipts and Expenditure on Capital Account** and the **General Balance Sheet**. The revenue statements are the **Revenue Account** and the **Net Revenue Account**. Fixed assets are shown at cost; depreciation is credited to a Depreciation Fund.
+  "more":
+  - |
+    **In simple words:** Workers can be paid for the time they spend, for the pieces they make, or by a mix that pays a basic wage plus a reward for finishing early. The double account system is a special way utilities show their accounts, keeping capital money apart from running money.
+  - |
+    **Hook:** Wages: "**Time, Piece, Premium (Halsey 50 %, Rowan proportion), Group, Profit sharing**". Double account: "**Capital A/c + General Balance Sheet; Revenue A/c + Net Revenue A/c**".
+"2023-133-q10":
+  "a": |
+    **Subsidiary books** (books of original entry) are separate books for each class of transaction: cash book, purchases book, sales book, purchases returns book, sales returns book, bills receivable book, bills payable book and journal proper.
+
+    **Reasons for maintaining them**
+    1. **Division of labour:** different clerks can write different books at the same time.
+    2. **Saving of time and labour:** no need to journalise every transaction with narration; periodic totals are posted to the ledger (one posting for a month's sales).
+    3. **Specialisation and efficiency:** a person handling one book repeatedly becomes quick and accurate.
+    4. **Easy reference:** all transactions of one kind are in one place, so information (total credit sales, purchases from a supplier) is quickly found.
+    5. **Easy detection of errors and frauds:** work of one person is checked by another; errors are localised to a book.
+    6. **Flexibility:** more books can be added as business grows.
+    7. **Ledger kept brief:** fewer entries in ledger accounts.
+    8. **Fixing responsibility:** each book has a person answerable for it.
+  "more":
+  - |
+    **In simple words:** If every transaction went into one journal, only one person could write at a time and the book would be huge. Splitting it into a sales book, a purchases book, a cash book and so on lets several people work together and makes anything easy to find.
+  - |
+    **Hook:** "**D-S-E-R-C**: Division of work, Saving time, Easy reference, Responsibility fixed, Checking errors". Eight books: cash, purchases, sales, two returns books, B/R, B/P, journal proper.
+"2023-133-q11":
+  "a": |
+    **Basic limitations of accounting**
+
+    1. **Only monetary transactions are recorded:** health of the owner, skill of staff, quality of management, labour relations are ignored.
+    2. **Historical cost:** assets are shown at cost less depreciation, not at current market value.
+    3. **Price-level changes ignored:** money is assumed to have stable value; inflation distorts figures.
+    4. **Personal bias and estimates:** depreciation, provision for bad debts and stock valuation depend on judgement.
+    5. **Alternative methods:** different acceptable policies give different profits, reducing comparability.
+    6. **Historical in nature:** it reports the past; it is not a forecast.
+    7. **Window dressing:** accounts can be manipulated to show a better position.
+    8. **Not exact:** profit is an approximation; true profit is known only on winding up.
+    9. **Incomplete picture for management:** it does not show cost per unit or efficiency of departments; cost and management accounting are needed.
+    10. **Conflict between conventions** (e.g. conservatism against consistency).
+  "more":
+  - |
+    **In simple words:** Accounts tell you only what can be counted in money and only about the past. They use old prices and several estimates, so they are useful but not the whole truth about a business.
+  - |
+    **Hook:** "**M-H-P-E-W**: Money items only, Historical cost, Price changes ignored, Estimates and bias, Window dressing".
+"2023-133-q12":
+  "a": |
+    | Basis | Trial Balance | Balance Sheet |
+    |---|---|---|
+    | Meaning | A list of debit and credit balances of all ledger accounts | A statement of assets and liabilities on a particular date |
+    | Purpose | To check the arithmetical accuracy of the books | To show the financial position of the business |
+    | Accounts included | All accounts: personal, real and nominal | Only personal and real accounts (nominal accounts are closed to Profit and Loss) |
+    | Headings | Debit and Credit columns | Liabilities and Assets sides |
+    | Stage | Prepared before final accounts; a working paper | Prepared after Trading and Profit and Loss Account; the last step |
+    | Closing stock | Generally does not appear | Always appears |
+    | Compulsion | Not compulsory | Compulsory for companies; needed by law and for tax |
+    | Frequency | Monthly, quarterly or whenever needed | Normally at the end of the accounting year |
+    | Part of final accounts | No | Yes |
+    | Adjustments | Not needed | Outstanding and prepaid items, depreciation must be adjusted |
+    | Use by outsiders | Internal use only | Used by owners, banks, creditors, government |
+  "more":
+  - |
+    **In simple words:** The trial balance is a rough check that debits equal credits, for the accountant's own use. The balance sheet is the finished statement that tells the world what the business owns and owes.
+  - |
+    **Hook:** "**Trial balance = test of arithmetic, all accounts. Balance sheet = position statement, only assets and liabilities**". Order: Journal → Ledger → Trial balance → Trading and P&L → Balance sheet.
+"2023-133-q13":
+  "a": |
+    **Balance Sheet of ………… as at 31 March 20XX (liquidity order)**
+
+    | Liabilities | Rs. | Assets | Rs. |
+    |---|---|---|---|
+    | **Current liabilities** | | **Current assets** | |
+    | Bank overdraft | xxx | Cash in hand | xxx |
+    | Outstanding expenses | xxx | Cash at bank | xxx |
+    | Bills payable | xxx | Bills receivable | xxx |
+    | Sundry creditors | xxx | Short-term investments | xxx |
+    | Income received in advance | xxx | Sundry debtors (less provision) | xxx |
+    | **Long-term liabilities** | | Closing stock | xxx |
+    | Loans | xxx | Prepaid expenses, accrued income | xxx |
+    | **Capital** | | **Fixed assets** | |
+    | Opening balance | xxx | Furniture and fixtures | xxx |
+    | Add: net profit (or less net loss) | xxx | Motor vehicles | xxx |
+    | Add: interest on capital | xxx | Plant and machinery | xxx |
+    | Less: drawings | (xxx) | Land and buildings | xxx |
+    | | | Goodwill | xxx |
+    | **Total** | **xxx** | **Total** | **xxx** |
+
+    In liquidity order, **assets** begin with the most liquid (cash) and end with the least liquid (goodwill); **liabilities** begin with those payable soonest and end with capital.
+  "more":
+  - |
+    **In simple words:** Line the assets up by how fast they can become cash, starting with cash itself. Line the debts up by how soon they must be paid, with the owner's own capital last.
+  - |
+    **Hook:** Assets: "**Cash, Bank, Bills, Investments, Debtors, Stock, Prepaid … Furniture, Machinery, Building, Goodwill**". Permanence order is the exact reverse (used by companies).
+"2023-133-q14":
+  "a": |
+    When a **Provision for Depreciation Account** (accumulated depreciation) is kept, the asset stays in the books at **original cost** and depreciation collects in the provision account.
+
+    | | Particulars | Dr | Cr |
+    |---|---|---|---|
+    | 1. Charging depreciation each year | Depreciation A/c Dr | xxx | |
+    | | To Provision for Depreciation A/c | | xxx |
+    | 2. Closing depreciation at year end | Profit and Loss A/c Dr | xxx | |
+    | | To Depreciation A/c | | xxx |
+    | 3. On sale: transfer of accumulated depreciation | Provision for Depreciation A/c Dr | xxx | |
+    | | To Asset A/c (or Asset Disposal A/c) | | xxx |
+    | 4. Sale proceeds | Bank A/c Dr | xxx | |
+    | | To Asset A/c (or Asset Disposal A/c) | | xxx |
+    | 5. Profit on sale | Asset A/c (or Disposal A/c) Dr | xxx | |
+    | | To Profit and Loss A/c | | xxx |
+    | 6. Loss on sale | Profit and Loss A/c Dr | xxx | |
+    | | To Asset A/c (or Disposal A/c) | | xxx |
+
+    **Balance sheet:** asset at cost **less** provision for depreciation (or the provision shown on the liabilities side).
+  "steps":
+  - "**Step 1. Yearly charge.** Debit Depreciation, credit Provision for Depreciation."
+  - "**Step 2. Transfer to profit and loss.** Debit Profit and Loss, credit Depreciation."
+  - "**Step 3. On sale, clear the provision.** Debit Provision for Depreciation with the depreciation accumulated on the asset sold, credit the Asset (or Disposal) Account."
+  - "**Step 4. Record sale and result.** Debit Bank with the proceeds; the difference in the asset account is profit or loss, transferred to Profit and Loss."
+  "more":
+  - |
+    **In simple words:** Instead of cutting the machine's value in its own account each year, the depreciation is saved up in a separate account. The machine stays at what it cost, and the pile of depreciation is shown against it.
+  - |
+    **Hook:** "**Dep Dr, To Provision; P&L Dr, To Dep**". Without provision: Dep Dr, To Asset. Advantage: original cost and total depreciation are both visible.
+"2023-133-q15":
+  "a": |
+    **Methods of providing depreciation**
+
+    1. **Straight line (fixed instalment) method:** equal amount each year = (cost − scrap) ÷ life.
+    2. **Written down value (diminishing balance) method:** fixed percentage on the reducing book value.
+    3. **Annuity method:** depreciation plus interest on capital locked in the asset; suited to leases.
+    4. **Depreciation (sinking) fund method:** depreciation invested outside so that a fund is ready for replacement.
+    5. **Insurance policy method:** premium paid on a policy that matures when the asset needs replacing.
+    6. **Revaluation method:** opening value + additions − closing valuation; for loose tools, livestock, packages.
+    7. **Depletion method:** per unit extracted; for mines, quarries, oil wells.
+    8. **Machine hour rate method:** by hours worked.
+    9. **Sum of the years' digits method:** decreasing fractions of cost.
+    10. **Units of production (production units) method** and **mileage method** (vehicles).
+    11. **Double declining balance method.**
+  "more":
+  - |
+    **In simple words:** Depreciation can be spread evenly, charged more in early years, tied to how much the asset is used, or linked to saving up for a replacement. The method is chosen to suit the kind of asset.
+  - |
+    **Hook:** Top two: "**SLM: same amount, value reaches zero; WDV: same rate, falling amount, never zero**". Match: mines → depletion; loose tools → revaluation; lease → annuity; vehicles → mileage.
+"2023-133-q16":
+  "a": |
+    Three bills drawn on 30 October 2022. The third (Rs. 8,000, 4 months) falls due on **3 March 2023** (28 February + 3 days of grace). Discounted on 3 December 2022, so the unexpired period is **3 months**: discount = 8,000 × 6 % × 3/12 = **Rs. 120**.
+
+    **Journal of A**
+
+    | Date | Particulars | Dr (Rs.) | Cr (Rs.) |
+    |---|---|---|---|
+    | 2022 Oct 30 | B A/c Dr | 14,000 | |
+    | | To Sales A/c | | 14,000 |
+    | Oct 30 | Bills Receivable A/c Dr | 14,000 | |
+    | | To B A/c | | 14,000 |
+    | | *(Three bills of 2,000, 4,000 and 8,000 received)* | | |
+    | Oct 30 | C A/c Dr | 4,000 | |
+    | | To Bills Receivable A/c | | 4,000 |
+    | | *(Second bill endorsed to C)* | | |
+    | Dec 3 | Bank A/c Dr | 7,880 | |
+    | | Discount A/c Dr | 120 | |
+    | | To Bills Receivable A/c | | 8,000 |
+    | | *(Third bill discounted at 6 % for 3 months)* | | |
+    | 2023 Jan 2 | Bank (or Cash) A/c Dr | 2,000 | |
+    | | To Bills Receivable A/c | | 2,000 |
+    | | *(First bill met on maturity)* | | |
+
+    **No entry** is passed by A when the second bill (due 2 February 2023) and the third bill (due 3 March 2023) are met, because A no longer holds them.
+  "steps":
+  - "**Step 1. Sale and receipt of bills.** Debit B, credit Sales 14,000; then debit Bills Receivable, credit B 14,000."
+  - "**Step 2. Due dates.** 2 months: 2 January 2023. 3 months: 2 February 2023. 4 months: 28 February + 3 days = 3 March 2023."
+  - "**Step 3. Endorsement.** Debit C, credit Bills Receivable 4,000."
+  - "**Step 4. Discounting.** From 3 December to 3 March is 3 months. Discount = 8,000 × 6 % × 3/12 = 120. Debit Bank 7,880 and Discount 120, credit Bills Receivable 8,000."
+  - "**Step 5. Maturity.** Only the first bill is with A: debit Bank, credit Bills Receivable 2,000. No entry for the other two."
+  "more":
+  - |
+    **In simple words:** A got three written promises from B. He waited and collected the first, handed the second to his own creditor to settle a debt, and sold the third to the bank for a little less than its face value. Once a bill has left A's hands and is paid properly, A has nothing more to record.
+  - |
+    **Hook:** "**Retained: Bank Dr on maturity. Endorsed: Creditor Dr, no entry on honour. Discounted: Bank Dr + Discount Dr, no entry on honour**". Maturity = term + **3 days of grace**. Discount = amount × rate × unexpired months/12.
+"2023-133-q17":
+  "a": |
+    A **Voyage Account** is prepared by a shipping company to find the profit or loss of each voyage. Special items:
+
+    **Credit side (incomes)**
+    - **Freight:** charge for carrying cargo, the main income.
+    - **Primage:** an extra percentage on freight, originally a tip to the captain for care of cargo; now part of the owner's income.
+    - **Passage money:** fares from passengers.
+
+    **Debit side (expenses)**
+    - **Address commission:** paid to the charterer or his agent for providing cargo, as a percentage of freight (plus primage).
+    - **Brokerage:** paid to the ship broker for arranging the charter.
+    - **Port charges / harbour dues:** for use of ports; includes pilotage and wharfage.
+    - **Stevedoring charges:** for loading and unloading cargo.
+    - **Bunker cost:** coal, diesel or fuel oil consumed.
+    - **Stores and provisions** consumed; **wages and salaries** of captain and crew.
+    - **Insurance:** on ship (hull, time basis) and on freight (voyage basis).
+    - **Depreciation** of the ship for the voyage period.
+    - **Manager's commission** on profit.
+
+    **Other terms:** *charter party* (agreement to hire the ship), *ballast* (weight carried for stability on an empty leg), *voyage in progress* (incomplete voyage at year end).
+  "more":
+  - |
+    **In simple words:** A ship's trip is treated like a small business of its own. What it earns (freight, primage, passenger fares) is put on one side, what the trip cost (fuel, port fees, loading, crew, commissions) on the other, and the difference is the profit of that voyage.
+  - |
+    **Hook:** Credit: "**Freight, Primage, Passage money**". Debit: "**Address commission, Brokerage, Bunker, Port charges, Stevedoring, Stores, Wages, Insurance, Depreciation**".
+"2023-133-q18":
+  "a": |
+    A voyage that is not finished on the closing date is a **voyage in progress**. Its income and expenses must be split so that only the completed part enters this year's profit.
+
+    **Freight**
+    - If freight for the **outward journey** is fully earned (cargo delivered), it is credited in full; freight for the return journey not begun is left out.
+    - If only a proportion of the voyage is done, freight is credited **in proportion to the voyage completed**, or the whole is credited and a matching share of expenses carried forward.
+    - **Address commission, brokerage and primage** follow the freight credited.
+
+    **Expenses**
+    - **Expenses that relate to the whole voyage** (stores, bunker, port charges, stevedoring of the whole trip, crew wages, depreciation, insurance of the ship) are **apportioned on a time basis**; the share of the unfinished part is carried forward.
+    - **Insurance on freight** and **loading charges** relating to cargo already carried are charged in full; unloading charges not yet incurred are ignored.
+    - The unexpired part of expenses is shown on the **credit side of the Voyage Account as "Voyage in progress"** (like closing work-in-progress) and appears as an **asset in the balance sheet**. Next year it is brought down on the debit side.
+    - **Closing stock of stores and coal** is also credited.
+
+    **Example:** a round trip of 60 days, 45 days done at year end, outward freight fully earned. Outward freight is credited in full; time expenses are charged for 45 days and 15/60 is carried forward as voyage in progress.
+  "more":
+  - |
+    **In simple words:** If the ship is still at sea when the books close, count only the income already earned and the costs of the part already sailed. The rest of the cost is parked as "voyage in progress" and moved to next year.
+  - |
+    **Hook:** "**freight: earned part only; time expenses: time ratio; cargo expenses already incurred: in full; unexpired cost = voyage in progress (credit side, asset)**".
+"2023-133-q19":
+  "a": |
+    The scan runs questions 19 to 30 together. All are answered in order.
+
+    **19. Advantages of the self-balancing system**
+    - Each ledger (debtors, creditors, general) has its own trial balance, so **errors are localised** and found quickly.
+    - Work can be divided among staff; **responsibility is fixed** ledger by ledger.
+    - **Fraud is harder**, since the adjustment accounts act as a check.
+    - Final accounts and interim accounts can be prepared quickly without waiting for all ledgers.
+    - Total debtors and creditors are known at a glance from the adjustment accounts.
+    - Suits large businesses with many customers and suppliers.
+
+    **20. Capital or revenue (removal of works)**
+    - **(a) Rs. 4,750 dismantling, removing and reinstalling:** **revenue** in nature (no new asset is created), but being heavy and non-recurring it is usually treated as **deferred revenue expenditure** and written off over a few years.
+    - **(b) Obsolete machine:** loss on sale, 1,700 − 450 = **Rs. 1,250, revenue loss** (Profit and Loss Account). The new machine, **Rs. 2,400, is capital**.
+    - **(c) Freight and cartage Rs. 150 and erection Rs. 275:** **capital**, since they bring the new machine into working condition. Cost of new machine = 2,400 + 150 + 275 = Rs. 2,825.
+    - **(d) Painting the new factory Rs. 1,100:** **capital**, as the initial cost of making the new premises ready for use (repainting later would be revenue).
+
+    **21. Proforma Manufacturing Account**
+
+    | Dr | Rs. | Cr | Rs. |
+    |---|---|---|---|
+    | To Opening work-in-progress | xxx | By Closing work-in-progress | xxx |
+    | To Raw materials consumed (opening stock + purchases + carriage inwards − closing stock) | xxx | By Sale of scrap | xxx |
+    | To Direct wages | xxx | By Cost of production transferred to Trading A/c | xxx |
+    | To Direct expenses | xxx | | |
+    | To Factory overheads: power and fuel, factory rent and rates, lighting, repairs, depreciation of plant, works manager's salary | xxx | | |
+    | **Total** | **xxx** | **Total** | **xxx** |
+
+    **22. Cost sheet with imaginary figures**
+
+    | | Rs. |
+    |---|---|
+    | Direct materials consumed | 50,000 |
+    | Direct wages | 30,000 |
+    | Direct expenses | 5,000 |
+    | **Prime cost** | **85,000** |
+    | Factory overheads | 15,000 |
+    | **Works (factory) cost** | **1,00,000** |
+    | Office and administration overheads | 10,000 |
+    | **Cost of production** | **1,10,000** |
+    | Selling and distribution overheads | 8,000 |
+    | **Cost of sales (total cost)** | **1,18,000** |
+    | Profit | 22,000 |
+    | **Sales** | **1,40,000** |
+
+    Adjust opening and closing work-in-progress at works cost and finished goods at cost of production.
+
+    **23. Obsolescence in cost accounts**
+    Obsolescence is the loss in value of an asset because it is **outdated** by new inventions, change in fashion or fall in demand, before it wears out.
+    - If it can be **foreseen** (normal for the industry), it is included in the depreciation rate and charged to **production overhead**.
+    - If it is **sudden and abnormal**, the loss is **not charged to cost**; it is written off to the **Costing Profit and Loss Account**.
+    - Some firms create an obsolescence reserve by an annual charge.
+
+    **24. Single account system and double account system**
+
+    | Basis | Single | Double |
+    |---|---|---|
+    | Users | Trading and manufacturing concerns | Public utilities |
+    | Balance sheet | One | Two parts: Capital Account and General Balance Sheet |
+    | Fixed assets | At cost less depreciation | At original cost |
+    | Depreciation | Deducted from the asset | Credited to Depreciation Fund on the liabilities side |
+    | Revenue statements | Profit and Loss and Appropriation Account | Revenue Account and Net Revenue Account |
+    | Interest on loans | Charge against profit | Appropriation (Net Revenue Account) |
+    | Premium/discount on shares | Shown separately | Treated as capital receipt or deducted permanently |
+    | Replacement of asset | New cost capitalised, old written off | Present cost of replacing the old asset is charged to revenue; only the excess is capitalised |
+
+    **25. Rectification of errors by their effect on the trial balance**
+    - **Errors not affecting the trial balance (two-sided):** complete omission, errors of principle, compensating errors, wrong entry in the original book, posting to the wrong account on the correct side. *Rectify by a journal entry* debiting and crediting the accounts concerned. Example: machinery bought Rs. 5,000 debited to Purchases: *Machinery A/c Dr, To Purchases A/c*.
+    - **Errors affecting the trial balance (one-sided):** wrong totalling of a subsidiary book, posting a wrong amount or on the wrong side, omission of one posting, wrong balancing.
+      - *Before the trial balance:* correct by a note or by a single entry on the proper side of the account.
+      - *After the trial balance but before final accounts:* open a **Suspense Account** with the difference and rectify through it. Example: sales book undercast by Rs. 100: *Suspense A/c Dr, To Sales A/c*.
+      - *After final accounts:* nominal accounts are corrected through **Profit and Loss Adjustment Account**.
+
+    **26. Adjustments after the trial balance (entries)**
+    - Closing stock: *Closing Stock A/c Dr, To Trading A/c*.
+    - Outstanding expenses: *Expense A/c Dr, To Outstanding Expenses A/c*.
+    - Prepaid expenses: *Prepaid Expenses A/c Dr, To Expense A/c*.
+    - Accrued income: *Accrued Income A/c Dr, To Income A/c*.
+    - Income received in advance: *Income A/c Dr, To Income Received in Advance A/c*.
+    - Depreciation: *Depreciation A/c Dr, To Asset A/c*.
+    - Bad debts: *Bad Debts A/c Dr, To Sundry Debtors A/c*.
+    - Provision for doubtful debts: *Profit and Loss A/c Dr, To Provision for Doubtful Debts A/c*; provision for discount on debtors similarly.
+    - Interest on capital: *Interest on Capital A/c Dr, To Capital A/c*; interest on drawings: *Capital A/c Dr, To Interest on Drawings A/c*.
+    - Manager's commission: *Commission A/c Dr, To Outstanding Commission A/c*.
+    - Goods taken for personal use: *Drawings A/c Dr, To Purchases A/c*; loss by fire: *Loss by Fire A/c (and Insurance Company) Dr, To Trading A/c*.
+    Each adjustment appears **twice** in the final accounts: once in Trading or Profit and Loss Account and once in the balance sheet.
+
+    **27. Crossing of cheques (Negotiable Instruments Act, 1881, Sections 123 to 131)**
+    - **General crossing (Section 123):** two parallel transverse lines across the face, with or without "and Company", "& Co." or "not negotiable". Payable only through a bank, not at the counter.
+    - **Special crossing (Section 124):** the **name of a banker** written across the face. Payable only to that banker or its collecting agent.
+    - **Not negotiable crossing (Section 130):** the transferee gets **no better title** than the transferor had; the cheque remains transferable.
+    - **Account payee crossing:** "A/c payee only" directs the collecting banker to credit only the payee's account (by banking practice and RBI direction).
+    - **Double crossing (Section 127):** a cheque crossed specially to more than one banker shall not be paid, except when crossed to an agent for collection.
+    Who may cross: drawer, holder or banker (Section 125). Crossing gives safety, as the payment can be traced.
+
+    **28. Receipts and Payments Account and Income and Expenditure Account**
+
+    | Basis | Receipts and Payments | Income and Expenditure |
+    |---|---|---|
+    | Nature | Real account; summary of cash book | Nominal account; like Profit and Loss Account |
+    | Sides | Debit receipts, credit payments | Debit expenditure, credit income |
+    | Basis | Cash basis | Accrual basis |
+    | Items | Capital and revenue | Revenue only |
+    | Period | All receipts and payments of any year | Current year only |
+    | Opening balance | Opening cash and bank | None |
+    | Closing balance | Closing cash and bank | Surplus or deficit |
+    | Adjustments | None | Outstanding, prepaid, depreciation adjusted |
+    | Balance sheet | Need not accompany | Must accompany |
+
+    **29. Procedure of process costing**
+    Used where production passes through continuous, successive processes (chemicals, oil, sugar, paper, textiles).
+    1. The factory is divided into **processes (cost centres)** and a **Process Account** is opened for each.
+    2. Each account is **debited** with materials, labour, direct expenses and a share of production overheads of that process.
+    3. **Output of one process is transferred at cost to the next process** as its input; the last process transfers to the Finished Stock Account.
+    4. **Normal loss** (unavoidable) is credited at scrap value only; its cost is borne by good units. Cost per unit = (total cost − scrap value of normal loss) ÷ (input − normal loss units).
+    5. **Abnormal loss** is valued like good output and transferred to Abnormal Loss Account, then to Costing Profit and Loss; **abnormal gain** is debited to the process at the same rate.
+    6. **Work-in-progress** at the period end is converted into **equivalent units** to share costs.
+    7. **Joint products and by-products** are separated at the split-off point and joint costs apportioned.
+    8. **Inter-process profit**, if output is transferred at above cost, is eliminated from closing stocks.
+
+    **30. Double account system: advantages and disadvantages**
+    *Advantages:* capital raised and its use on fixed assets are clearly shown; assets at original cost with the Depreciation Fund shown separately; easily understood by the public; uniform statutory forms make undertakings comparable; shows whether capital has been properly spent.
+    *Disadvantages:* assets shown at cost may not reflect true value, so the balance sheet does not show the real financial position; replacement rules are complicated; fictitious and worthless assets may continue at cost; depreciation is not compulsory in concept, so profit may be overstated; unsuitable for ordinary trading concerns.
+  "steps":
+  - "**Step 1. Removal expenses (Q20).** Ask of each item: is a new asset created or made ready for use? New machine 2,400, freight 150 and erection 275 are capital. Loss on the old machine, 1,700 − 450 = 1,250, is revenue. Removal cost 4,750 is revenue in nature, written off over years."
+  - "**Step 2. Cost sheet (Q22).** 50,000 + 30,000 + 5,000 = prime cost 85,000. Add factory overheads 15,000: works cost 1,00,000. Add office overheads 10,000: cost of production 1,10,000. Add selling overheads 8,000: total cost 1,18,000. Add profit 22,000: sales 1,40,000."
+  - "**Step 3. Errors (Q25).** First decide whether the trial balance is affected. If not, pass a correcting journal entry between the two accounts. If yes, and the trial balance is already drawn, route the correction through the Suspense Account."
+  - "**Step 4. Adjustments (Q26).** For each adjustment pass one entry and show it in two places: the Trading or Profit and Loss Account and the balance sheet."
+  - "**Step 5. Process costing (Q29).** Debit each process with its costs, credit normal loss at scrap value, divide the net cost by expected good units, and transfer the output to the next process at that rate."
+  "more":
+  - |
+    **In simple words:** This block covers several chapters. The common thread is classification: which ledger an error sits in, whether spending makes an asset (capital) or is used up (revenue), which statement an item belongs to, and how costs build up layer by layer from prime cost to sales.
+  - |
+    **Hook:** "**Self-balancing: each ledger its own trial balance**; **capital = makes or improves an asset, revenue = keeps it running**; **cost sheet: Prime → Works → Production → Total → Sales**; **one-sided error → Suspense, two-sided → journal entry**; **crossing: general (two lines), special (banker's name)**; **R&P = cash summary, I&E = accrual result**".
