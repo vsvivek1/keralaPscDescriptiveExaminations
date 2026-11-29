@@ -880,7 +880,7 @@
 
     **Population inversion**
     1. Electrons accelerated in the discharge collide with helium atoms and excite them to the **metastable** levels 2³S (19.81 eV) and 2¹S (20.61 eV). Being metastable, they cannot return by emitting light.
-    2. These levels nearly coincide with the **2s (18.70 eV region, taken as 19.83 eV group) and 3s (20.66 eV)** levels of neon. In collisions, excited helium atoms pass their energy to ground-state neon atoms: **resonant energy transfer** (collisions of the second kind). He* + Ne → He + Ne*.
+    2. These levels nearly coincide with the **2s (about 19.83 eV) and 3s (about 20.66 eV)** levels of neon. In collisions, excited helium atoms pass their energy to ground-state neon atoms: **resonant energy transfer** (collisions of the second kind). He* + Ne → He + Ne*.
     3. Because helium atoms are ten times as numerous, the neon 3s and 2s levels are filled quickly.
     4. The lower levels (3p and 2p) empty very fast, so **population inversion** is established between 3s and 2p (and 2s and 2p, 3s and 3p).
 
