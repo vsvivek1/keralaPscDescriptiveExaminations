@@ -1,0 +1,930 @@
+2021-154-q1:
+  a: |
+    The range is maximum when the angle of projection is **45°**.
+
+    At the point of projection: E = ½mu².
+
+    At the highest point the vertical velocity is zero; only the horizontal component **u cos 45° = u/√2** remains.
+
+    KE at the top = ½m(u/√2)² = ½ × ½mu² = **E/2**
+
+    The kinetic energy at the highest point is **half** the initial kinetic energy. (The other half has become potential energy.)
+  steps:
+    - "**Step 1. Angle for maximum range.** R = u² sin 2θ / g is largest when θ = 45°."
+    - "**Step 2. Initial kinetic energy.** E = ½mu²."
+    - "**Step 3. Velocity at the top.** The vertical part is zero. The horizontal part u cos 45° = u/√2 never changes."
+    - "**Step 4. Kinetic energy at the top.** ½m(u/√2)² = ½mu² × ½."
+    - "**Step 5. Answer.** E/2. In general it is E cos²θ."
+  more:
+    - |
+      **In simple words:** At the top the ball has stopped going up but is still going forward. At 45° exactly half of its energy was in the forward motion, so half is left.
+    - |
+      **Hook:** "KE at top = E cos²θ." For 45° it is E/2, for 60° it is E/4, for 30° it is 3E/4.
+
+2021-154-q2:
+  a: |
+    **Coefficient of restitution** e = (velocity of separation)/(velocity of approach).
+
+    - Velocity just before hitting the ground: v = √(2gh).
+    - Velocity just after rebound: v′ = e·v.
+    - Rebound height: h′ = v′²/2g = e²·(2gh)/2g = **e²h**.
+
+    With **e = 1** (perfectly elastic collision): **h′ = h**.
+
+    The ball rebounds to the **same height h metres**. The value of g does not matter, as it cancels.
+  steps:
+    - "**Step 1. Speed on reaching the ground.** v = √(2gh)."
+    - "**Step 2. Speed after the bounce.** v′ = e × v."
+    - "**Step 3. Height reached.** h′ = v′²/(2g) = e² × 2gh/(2g) = e²h."
+    - "**Step 4. Put e = 1.** h′ = h."
+    - "**Step 5. Note.** g cancels out, so g = 10 m/s² is not needed."
+  more:
+    - |
+      **In simple words:** e = 1 means a perfect bounce with no energy lost. So the ball climbs back to exactly where it was dropped from.
+    - |
+      **Hook:** "Rebound height = e²h." After n bounces it is e²ⁿh. A real ball with e = 0.5 reaches only a quarter of the height.
+
+2021-154-q3:
+  a: |
+    Impedance of a series LCR circuit:
+
+    **Z = √[R² + (X_L − X_C)²]**
+
+    At **resonance**, X_L = X_C (that is ωL = 1/ωC), so the reactances cancel:
+
+    **Z = R**
+
+    The impedance is **minimum and purely resistive**, the current is maximum (I = V/R) and in phase with the voltage. Resonant frequency f₀ = 1/(2π√(LC)).
+  more:
+    - |
+      **In simple words:** The coil and the capacitor oppose the current in opposite ways. At resonance their oppositions are equal and cancel, leaving only the resistor.
+    - |
+      **Hook:** "At resonance, L and C fight each other and R rules." This is how a radio picks one station: maximum current at the tuned frequency only.
+
+2021-154-q4:
+  a: |
+    For two rods of **equal length l and equal cross-section A** joined in **series**, thermal resistances add (R = l/KA):
+
+    2l/(K·A) = l/(K₁A) + l/(K₂A)
+
+    2/K = 1/K₁ + 1/K₂
+
+    **K = 2K₁K₂/(K₁ + K₂)**
+
+    (For unequal lengths: K = (l₁ + l₂)/(l₁/K₁ + l₂/K₂). In parallel, with equal areas: K = (K₁ + K₂)/2.)
+  steps:
+    - "**Step 1. Thermal resistance.** For a rod, R = l/(KA), just like electrical resistance."
+    - "**Step 2. Series rule.** The same heat current flows through both rods, so resistances add: R = R₁ + R₂."
+    - "**Step 3. Write it out.** The combined rod has length 2l: 2l/(KA) = l/(K₁A) + l/(K₂A)."
+    - "**Step 4. Cancel l and A.** 2/K = 1/K₁ + 1/K₂."
+    - "**Step 5. Answer.** K = 2K₁K₂/(K₁ + K₂), the harmonic mean."
+  more:
+    - |
+      **In simple words:** Heat flowing through two rods end to end is slowed by both, like current through two resistors in series. The combined conductivity is the harmonic mean, and it is closer to the poorer conductor.
+    - |
+      **Hook:** "Series → harmonic mean, parallel → arithmetic mean." Same rule as springs and resistors.
+
+2021-154-q5:
+  a: |
+    **Diode equation (Shockley equation):**
+
+    **I = I₀ [e^(eV/ηkT) − 1]**
+
+    where
+    - **I** = current through the diode
+    - **I₀** = reverse saturation current
+    - **e** = electronic charge (1.6 × 10⁻¹⁹ C)
+    - **V** = voltage across the diode (positive for forward bias, negative for reverse)
+    - **η** = ideality factor (1 for Ge, about 2 for Si)
+    - **k** = Boltzmann constant (1.38 × 10⁻²³ J/K)
+    - **T** = absolute temperature
+
+    kT/e is the thermal voltage V_T ≈ 26 mV at 300 K.
+  more:
+    - |
+      **In simple words:** In forward bias the current shoots up exponentially with voltage. In reverse bias the exponential term dies and only a tiny constant leakage current −I₀ flows.
+    - |
+      **Hook:** "Forward: exponential rise. Reverse: flat I₀." That one equation draws the whole diode characteristic curve.
+
+2021-154-q6:
+  a: |
+    | Feature | Amplifier | Oscillator |
+    |---|---|---|
+    | Function | Increases the strength of an **input signal** | **Generates** an alternating signal on its own |
+    | Input signal | **Needs** an external input signal | **No** external input signal; only DC supply |
+    | Feedback | Usually **negative** feedback (or none) | **Positive** (regenerative) feedback essential |
+    | Output frequency | Same as the input frequency | Fixed by its own circuit components (LC, RC, crystal) |
+    | Energy conversion | Uses DC power to enlarge an AC signal | Converts DC power into AC power |
+    | Condition | Gain A or A/(1 + Aβ) | **Barkhausen criterion:** loop gain Aβ = 1, total phase shift 0° or 360° |
+    | Examples | CE amplifier, op-amp amplifier | Hartley, Colpitts, RC phase shift, crystal oscillators |
+
+    An oscillator is essentially an amplifier with positive feedback that supplies its own input.
+  more:
+    - |
+      **In simple words:** An amplifier makes a weak signal stronger; give it nothing and it gives nothing. An oscillator creates a signal from a battery alone by feeding part of its output back to its own input.
+    - |
+      **Hook:** A loudspeaker system is an amplifier. Bring the mike near the speaker and the howl you hear is the same system turned into an oscillator by positive feedback.
+
+2021-154-q7:
+  a: |
+    The **universal logic gates** are **NAND** and **NOR**, because any other gate (AND, OR, NOT) can be built using only one of them.
+
+    **NAND gate:** Y = (A·B)′ (output is 0 only when both inputs are 1)
+
+    | A | B | Y = NAND |
+    |---|---|---|
+    | 0 | 0 | 1 |
+    | 0 | 1 | 1 |
+    | 1 | 0 | 1 |
+    | 1 | 1 | 0 |
+
+    **NOR gate:** Y = (A + B)′ (output is 1 only when both inputs are 0)
+
+    | A | B | Y = NOR |
+    |---|---|---|
+    | 0 | 0 | 1 |
+    | 0 | 1 | 0 |
+    | 1 | 0 | 0 |
+    | 1 | 1 | 0 |
+  more:
+    - |
+      **In simple words:** NAND is AND followed by NOT; NOR is OR followed by NOT. Just flip the output column of the AND and OR tables.
+    - |
+      **Hook:** "NAND: any zero gives one. NOR: any one gives zero." A NAND with its two inputs tied together is a NOT gate, which is the first step in building everything else.
+
+2021-154-q8:
+  a: |
+    **Maxwell's equations** (differential form):
+
+    1. **∇ · D = ρ** (Gauss's law for electricity: electric flux comes from charges)
+    2. **∇ · B = 0** (Gauss's law for magnetism: no magnetic monopoles)
+    3. **∇ × E = −∂B/∂t** (Faraday's law: a changing magnetic field produces an electric field)
+    4. **∇ × H = J + ∂D/∂t** (Ampère–Maxwell law: currents and changing electric fields produce a magnetic field)
+
+    Here D = εE, B = μH, ρ = charge density, J = current density; ∂D/∂t is the **displacement current density** added by Maxwell.
+
+    **Integral form:**
+    1. ∮ E · dA = q/ε₀
+    2. ∮ B · dA = 0
+    3. ∮ E · dl = −dΦ_B/dt
+    4. ∮ B · dl = μ₀I + μ₀ε₀ dΦ_E/dt
+
+    They predict electromagnetic waves travelling at c = 1/√(μ₀ε₀).
+  more:
+    - |
+      **In simple words:** Four rules sum up all of electricity and magnetism: charges make electric fields, magnets have no single poles, changing magnetism makes electricity, and currents or changing electricity make magnetism.
+    - |
+      **Hook:** "Two Gauss, one Faraday, one Ampère (with Maxwell's patch)." The last two together let fields create each other and run through space as light.
+
+2021-154-q9:
+  a: |
+    An acrobat uses the **principle of conservation of angular momentum**.
+
+    **Statement:** when no external torque acts on a body, its angular momentum **L = Iω** remains constant. So **I₁ω₁ = I₂ω₂**.
+
+    **Application:**
+    - While leaving the swing or board, the acrobat has a certain angular momentum with arms and legs stretched (large moment of inertia I, small ω).
+    - In the air, the acrobat **curls up** (tucks arms and legs close to the body). The moment of inertia **decreases**, so the angular velocity **increases**, allowing several somersaults in a short time.
+    - Before landing, the acrobat **stretches out** again; I increases, ω decreases, and a safe landing is possible.
+
+    The same principle is used by divers, ballet dancers and ice skaters.
+
+    (A tight-rope walker also carries a long pole: it increases the moment of inertia, so the body tilts slowly, and helps to keep the centre of gravity above the rope.)
+  more:
+    - |
+      **In simple words:** A spinning body speeds up when it pulls its mass inwards and slows down when it spreads out. The acrobat curls into a ball to spin fast and opens up to slow down before landing.
+    - |
+      **Hook:** "Tuck to spin, stretch to stop." Try it on a revolving chair: pull your arms in and you turn faster.
+
+2021-154-q10:
+  a: |
+    **Bragg's law:** a crystal acts as a set of parallel atomic planes separated by distance **d**. X-rays of wavelength λ falling at a **glancing angle θ** are reflected from successive planes.
+
+    Path difference between rays reflected from two adjacent planes = **2d sin θ**.
+
+    For constructive interference (a strong reflected beam):
+
+    **2d sin θ = nλ**, n = 1, 2, 3, … (order of reflection)
+
+    Reflection occurs only at those angles that satisfy this condition. Since sin θ ≤ 1, λ must be ≤ 2d, which is why X-rays (not visible light) are used.
+
+    **X-ray diffraction methods (any two):**
+    1. **Laue method:** single fixed crystal, continuous (white) X-rays.
+    2. **Rotating crystal method:** single crystal rotated, monochromatic X-rays.
+    3. **Powder (Debye–Scherrer) method:** powdered sample, monochromatic X-rays.
+  more:
+    - |
+      **In simple words:** Layers of atoms act like a stack of half-silvered mirrors. The reflections from all layers add up only when the extra distance travelled between layers is a whole number of wavelengths.
+    - |
+      **Hook:** "2d sin θ = nλ" and the three methods "**L**ook, **R**otate, **P**owder" (Laue, Rotating crystal, Powder).
+
+2021-154-q11:
+  a: |
+    Consider two parallel plates, each of area **A**, separated by a small distance **d** in vacuum, carrying charges +Q and −Q.
+
+    - Surface charge density: σ = Q/A
+    - Electric field between the plates (by Gauss's law): **E = σ/ε₀ = Q/(ε₀A)** (uniform)
+    - Potential difference: **V = E·d = Qd/(ε₀A)**
+    - Capacitance: C = Q/V
+
+    **C = ε₀A/d**
+
+    With a dielectric of relative permittivity εᵣ: C = ε₀εᵣA/d.
+
+    Hence, for a given separation and medium, **C ∝ A**: the capacitance is directly proportional to the area of the plates (and inversely proportional to d).
+  steps:
+    - "**Step 1. Charge density.** Put charge +Q and −Q on the plates. σ = Q/A."
+    - "**Step 2. Field between the plates.** From Gauss's law, E = σ/ε₀ = Q/(ε₀A)."
+    - "**Step 3. Potential difference.** The field is uniform, so V = E × d = Qd/(ε₀A)."
+    - "**Step 4. Capacitance.** C = Q/V = ε₀A/d."
+    - "**Step 5. Conclusion.** With d and the medium fixed, C is proportional to A."
+  more:
+    - |
+      **In simple words:** Bigger plates give the charge more room to spread, so the same charge produces a smaller voltage. Smaller voltage for the same charge means larger capacitance.
+    - |
+      **Hook:** "C = ε₀A/d: big plates, small gap, big capacity." That is why real capacitors are long foils rolled up tightly with a thin insulator.
+
+2021-154-q12:
+  a: |
+    The relation **n = √(εᵣ)** (for non-magnetic materials, μᵣ ≈ 1) is correct only when εᵣ and n are taken **at the same frequency**.
+
+    **Reason for the mismatch:**
+    - The value **εᵣ = 80.37** is the **static (low-frequency)** permittivity of water. √80.37 ≈ 8.96, not 1.33.
+    - Water molecules are **polar** (permanent dipoles). In a static or slowly varying field they have time to **rotate and align**, giving a very large **orientational polarisation** and hence a large εᵣ.
+    - Light is an electromagnetic wave of very **high frequency (about 5 × 10¹⁴ Hz)**. The heavy molecular dipoles **cannot follow** such rapid reversals of the field, so orientational polarisation disappears.
+    - Only the fast **electronic polarisation** remains. So at optical frequencies **εᵣ ≈ 1.77**, and n = √1.77 ≈ **1.33**.
+
+    Thus permittivity depends on frequency (**dispersion**), and the relation holds when the optical-frequency value of εᵣ is used.
+  more:
+    - |
+      **In simple words:** The figure 80 is measured with a steady field, where water molecules have time to turn and line up. Light flips its field so fast that the molecules cannot turn at all, so for light water behaves as if its permittivity were only about 1.77.
+    - |
+      **Hook:** "Slow field: molecules dance, ε = 80. Light: too fast to dance, ε = 1.77." A microwave oven works at the in-between frequency where water molecules try to keep up and heat up by friction.
+
+2021-154-q13:
+  a: |
+    A **rainbow** is formed by **dispersion, refraction and total internal reflection** of sunlight in spherical raindrops, seen when the sun is behind the observer.
+
+    **Primary rainbow:**
+    - Light enters the upper part of a drop, is refracted (and dispersed), undergoes **one internal reflection** and is refracted out.
+    - Rays emerge at about **42° (red) and 40° (violet)** to the direction of sunlight.
+    - **Red is on the outer edge, violet on the inner edge.**
+    - Bright.
+
+    **Secondary rainbow:**
+    - Light enters the lower part of a drop and undergoes **two internal reflections** before emerging.
+    - Angles are about **50° (red) and 53° (violet)**; it lies **above (outside)** the primary bow.
+    - **Colours are reversed:** violet outside, red inside.
+    - **Fainter**, because light is lost at the second reflection.
+
+    | Feature | Primary | Secondary |
+    |---|---|---|
+    | Internal reflections | One | Two |
+    | Angular radius | 40°–42° | 50°–53° |
+    | Colour order | Red outside | Violet outside |
+    | Brightness | Bright | Faint |
+    | Width | Narrower (about 2°) | Wider (about 3°) |
+
+    The darker region between the two bows is called **Alexander's dark band**.
+  more:
+    - |
+      **In simple words:** Each raindrop acts like a tiny prism with a mirror at the back. One bounce inside gives the bright bow; two bounces give a second, dimmer bow higher up with the colours flipped.
+    - |
+      **Hook:** "One bounce: bright, red on top. Two bounces: faint, red below." Angles 42 and 51: "primary before secondary".
+
+2021-154-q14:
+  a: |
+    An amplitude-modulated wave: v = V_c(1 + m sin ω_m t) sin ω_c t, where m is the modulation index. It contains:
+
+    - **Carrier:** amplitude V_c, frequency f_c
+    - **Lower side band:** amplitude mV_c/2, frequency f_c − f_m
+    - **Upper side band:** amplitude mV_c/2, frequency f_c + f_m
+
+    **Powers** (in a resistance R):
+    - Carrier power: P_c = V_c²/2R
+    - Each side band: (mV_c/2)²/2R = (m²/4)P_c
+    - **Total side band power: P_SB = (m²/2)P_c**
+    - **Total power: P_t = P_c(1 + m²/2)**
+
+    **Fraction in the side bands:**
+
+    P_SB/P_t = (m²/2)/(1 + m²/2) = **m²/(2 + m²)**
+
+    For **100% modulation (m = 1)**: P_SB/P_t = 1/3 = **33.3%**
+
+    So at best only one-third of the transmitted power is in the side bands, which carry the information; two-thirds is in the carrier.
+  steps:
+    - "**Step 1. Components of the AM wave.** Carrier of amplitude V_c and two side bands each of amplitude mV_c/2."
+    - "**Step 2. Carrier power.** P_c = V_c²/(2R)."
+    - "**Step 3. Side band power.** Each side band has (m²/4)P_c, so both together have (m²/2)P_c."
+    - "**Step 4. Total power.** P_t = P_c(1 + m²/2)."
+    - "**Step 5. Ratio at m = 1.** (1/2)/(1 + 1/2) = 1/3, that is 33.3 per cent."
+  more:
+    - |
+      **In simple words:** In AM radio most of the power goes into the plain carrier, which carries no message. Even with the strongest possible modulation only a third of the power carries the voice or music.
+    - |
+      **Hook:** "AM: two-thirds wasted in the carrier." This waste is why single side band (SSB) and FM were developed.
+
+2021-154-q15:
+  a: |
+    **Why oil is used for frying:**
+    1. **High boiling (and smoke) point:** cooking oils can be heated to **170–200 °C or more** without boiling away. Frying needs temperatures well above 100 °C.
+    2. **Quick cooking and crisping:** at these temperatures the water at the food surface turns to steam at once, forming a dry, **crisp crust**; browning reactions (Maillard reaction, caramelisation), which need about 140 °C or more, give colour and flavour.
+    3. **Low specific heat:** oil has about half the specific heat of water, so it heats up quickly.
+    4. Oil does not dissolve into the food as water does; it carries fat-soluble flavours.
+
+    **Why water cannot be used:**
+    1. At normal pressure water **boils at 100 °C**, and its temperature cannot rise above this however much heat is supplied; the extra heat only converts it into steam (latent heat).
+    2. 100 °C is too low for browning and crisping, so food only gets **boiled**, soft and soggy.
+    3. Water has a high specific heat and high latent heat, so it takes more energy and evaporates away.
+  more:
+    - |
+      **In simple words:** Water gets stuck at 100 °C. Oil can go nearly twice as hot. Crispness and the golden-brown colour only happen at those higher temperatures.
+    - |
+      **Hook:** "Water boils, oil fries." A drop of water in hot oil splutters because it instantly turns to steam: proof that the oil is far above 100 °C.
+
+2021-154-q16:
+  a: |
+    **Reason: the anomalous expansion of water on freezing.**
+
+    - When water freezes into ice its volume **increases by about 9%**.
+    - In very cold countries, water in the pipes freezes in winter. In a rigid **circular** pipe there is no room for this expansion; huge pressure develops and the **pipe bursts**.
+    - For a given perimeter (wall length), a **circle encloses the maximum area**. An oval (elliptical) cross-section encloses **less area** than a circle of the same perimeter.
+    - So when ice forms and expands, an oval pipe can simply **change its shape towards a circle**. Its cross-sectional area increases **without stretching the wall**, giving the extra volume needed.
+    - The stress in the wall therefore stays small and the pipe does not burst. On thawing, it returns to the oval shape.
+  more:
+    - |
+      **In simple words:** Ice needs more room than water. A round pipe is already "full" for its wall size, so it cracks. An oval pipe has spare room: it just rounds itself out as the ice swells.
+    - |
+      **Hook:** "Oval can become round; round can only burst." The same expansion on freezing breaks a full glass bottle left in the freezer.
+
+2021-154-q17:
+  a: |
+    **Statement:** the moment of inertia of a **plane lamina** about an axis **perpendicular to its plane** is equal to the **sum of its moments of inertia about two mutually perpendicular axes lying in its plane** and intersecting at the point where the perpendicular axis passes through it.
+
+    **I_z = I_x + I_y**
+
+    **Proof:** Let the lamina lie in the xy-plane. Consider a particle of mass m at (x, y), at distance r from the origin O, so **r² = x² + y²**.
+
+    - Moment of inertia about the x-axis: I_x = Σmy²
+    - About the y-axis: I_y = Σmx²
+    - About the z-axis (perpendicular to the plane through O): I_z = Σmr² = Σm(x² + y²) = Σmx² + Σmy²
+
+    **∴ I_z = I_x + I_y**
+
+    **Example:** for a circular disc, I about the axis through the centre perpendicular to the plane is MR²/2. By symmetry I_x = I_y = I_d (diameter). So 2I_d = MR²/2 and **I_d = MR²/4**.
+
+    **Limitation:** valid only for plane (two-dimensional) bodies.
+  steps:
+    - "**Step 1. Set the axes.** Lamina in the xy-plane; z-axis perpendicular to it through the origin O."
+    - "**Step 2. Take one particle.** Mass m at (x, y). Its distance from the x-axis is y, from the y-axis is x, and from the z-axis is r."
+    - "**Step 3. Write the three moments.** I_x = Σmy², I_y = Σmx², I_z = Σmr²."
+    - "**Step 4. Use Pythagoras.** r² = x² + y², so I_z = Σmx² + Σmy²."
+    - "**Step 5. Result.** I_z = I_x + I_y. Example: disc about a diameter = MR²/4."
+  more:
+    - |
+      **In simple words:** For a flat object, the difficulty of spinning it like a wheel equals the sum of the difficulties of flipping it about two crossed lines drawn on it.
+    - |
+      **Hook:** "Flat body: I_z = I_x + I_y." Perpendicular axis theorem works only for flat bodies; the parallel axis theorem (I = I_cm + Md²) works for any body.
+
+2021-154-q18:
+  a: |
+    **Heisenberg's uncertainty principle:** Δx · Δp ≥ ħ/2 (order of magnitude Δx · Δp ≈ ħ).
+
+    **Assume an electron is inside a nucleus.** The nuclear diameter is about 10⁻¹⁴ m, so the uncertainty in its position is at most
+
+    Δx ≈ 10⁻¹⁴ m
+
+    **Uncertainty in momentum:**
+
+    Δp ≈ ħ/Δx = (1.055 × 10⁻³⁴)/(10⁻¹⁴) ≈ **1.1 × 10⁻²⁰ kg m s⁻¹**
+
+    The momentum of the electron must be at least of this order: p ≈ 1.1 × 10⁻²⁰ kg m s⁻¹.
+
+    **Energy:** this momentum is so large that the electron is relativistic (pc ≫ m₀c² = 0.511 MeV), so E ≈ pc:
+
+    E ≈ (1.1 × 10⁻²⁰)(3 × 10⁸) = 3.3 × 10⁻¹² J = (3.3 × 10⁻¹²)/(1.6 × 10⁻¹³) MeV ≈ **20 MeV**
+
+    **Conclusion:** an electron confined in a nucleus must have a kinetic energy of about 20 MeV. But the electrons emitted in β-decay have energies of only about **2–4 MeV**, and no nuclear force could hold a 20 MeV electron. Hence **electrons cannot exist inside the nucleus**. (β-particles are created at the instant of decay when a neutron changes into a proton.)
+
+    For a proton or neutron the same Δp gives a kinetic energy of only a few hundred keV to a few MeV, so nucleons can exist in the nucleus.
+  steps:
+    - "**Step 1. Position uncertainty.** If the electron is in the nucleus, Δx is about the nuclear size, 10⁻¹⁴ m."
+    - "**Step 2. Momentum uncertainty.** Δp ≈ ħ/Δx = 1.055 × 10⁻³⁴ / 10⁻¹⁴ ≈ 1.1 × 10⁻²⁰ kg m/s."
+    - "**Step 3. Minimum momentum.** The momentum itself must be at least as big as its uncertainty."
+    - "**Step 4. Energy.** The electron is relativistic, so E ≈ pc = 1.1 × 10⁻²⁰ × 3 × 10⁸ = 3.3 × 10⁻¹² J ≈ 20 MeV."
+    - "**Step 5. Compare with experiment.** Beta electrons have only 2 to 4 MeV. So electrons cannot be residents of the nucleus."
+  more:
+    - |
+      **In simple words:** Squeezing a particle into a tiny space makes it move wildly. An electron squeezed into a nucleus would be so energetic that nothing could hold it there, and no such energetic electrons are ever seen coming out.
+    - |
+      **Hook:** "Small cage, wild bird." The electron's cage would need 20 MeV bars; beta rays show only about 3 MeV.
+
+2021-154-q19:
+  a: |
+    The hydrogen bomb works on the principle of **uncontrolled nuclear fusion (thermonuclear reaction)**.
+
+    **Nuclear fusion:** two light nuclei combine to form a heavier nucleus; the mass of the product is less than the total mass of the reactants, and the **mass defect is released as energy (E = Δmc²)**.
+
+    Typical reactions (isotopes of hydrogen):
+    - ²H + ³H → ⁴He + n + **17.6 MeV**
+    - ²H + ²H → ³He + n + 3.3 MeV
+
+    **Why very high temperature is needed:** nuclei are positively charged and repel each other. To overcome this Coulomb barrier they need very high kinetic energy, which requires temperatures of the order of **10⁷–10⁸ K** and high pressure. Hence the name thermonuclear.
+
+    **Working principle:**
+    1. A **fission bomb (uranium or plutonium)** is used as the **trigger (primary)**.
+    2. Its explosion produces the temperature of millions of kelvin and intense X-rays, which compress and heat the fusion fuel (the secondary).
+    3. The fusion fuel is usually solid **lithium deuteride (⁶LiD)**; neutrons convert lithium into tritium (⁶Li + n → ⁴He + ³H), which then fuses with deuterium.
+    4. The fast neutrons from fusion may cause further fission in a surrounding uranium casing (fission–fusion–fission), adding to the yield.
+
+    **Features:**
+    - Energy released per unit mass is several times that of fission; yields are in megatons of TNT.
+    - No critical-mass limit, so its power can be made very large.
+    - The same process (fusion of hydrogen into helium) powers the **sun and stars**.
+    - First tested by the USA in 1952.
+  more:
+    - |
+      **In simple words:** A hydrogen bomb squeezes and heats hydrogen so hard that the nuclei merge into helium, just as in the sun. An ordinary atom bomb is used only as the matchstick to light it.
+    - |
+      **Hook:** "Atom bomb = splitting (fission). Hydrogen bomb = joining (fusion), lit by a fission match." The sun is a slow, controlled hydrogen bomb held together by gravity.
+
+2021-154-q20:
+  a: |
+    **Doppler effect:** the **apparent change in the frequency** (or wavelength) of a wave due to **relative motion between the source and the observer**.
+
+    - When they approach each other, the observed frequency is **higher**; when they move apart, it is **lower**.
+    - Sound: f′ = f (v ± v₀)/(v ∓ v_s), where v is the speed of sound, v₀ and v_s the speeds of observer and source.
+    - Light (v ≪ c): **Δλ/λ = v/c**. A receding source shows a shift towards longer wavelength (**red shift**); an approaching source shows a **blue shift**.
+
+    **Uses in astrophysics:**
+    1. **Radial velocity of stars and galaxies:** measured from the shift of spectral lines.
+    2. **Expansion of the universe:** almost all galaxies show red shift, increasing with distance (**Hubble's law, v = H₀d**); this supports the Big Bang theory.
+    3. **Spectroscopic binary stars:** periodic splitting and shifting of spectral lines reveals double stars too close to be resolved, and gives their orbital speeds and masses.
+    4. **Rotation of the sun, planets and galaxies:** one edge approaches (blue shift) and the other recedes (red shift); rotation curves of galaxies gave evidence for **dark matter**.
+    5. **Saturn's rings:** shown to be made of separate particles, since inner parts move faster.
+    6. **Discovery of exoplanets:** the tiny wobble of a star caused by an orbiting planet is detected by the radial velocity (Doppler) method.
+    7. **Temperature of stars and plasmas:** thermal motion of atoms broadens spectral lines (Doppler broadening).
+    8. **Quasars and pulsars:** large red shifts indicate great distances and speeds.
+  more:
+    - |
+      **In simple words:** The pitch of a train whistle rises as it comes towards you and drops as it goes away. Light behaves the same way: it looks bluer when the source approaches and redder when it recedes. Astronomers use this to measure how fast stars and galaxies are moving.
+    - |
+      **Hook:** "**R**ed = **R**eceding, **B**lue = **B**ack towards us." Galaxies are nearly all red-shifted, so the universe is expanding.
+
+2021-154-q21:
+  a: |
+    A **pile of plates** is a simple device for producing **plane polarised light by refraction**.
+
+    **Principle:**
+    - When unpolarised light falls on a glass surface at the **polarising (Brewster) angle i_p**, where **tan i_p = n** (about **57°** for glass, n = 1.5), the **reflected** light is completely plane polarised with vibrations **perpendicular to the plane of incidence**.
+    - Only a small part (about 15%) of the perpendicular vibrations is reflected at each surface; the vibrations **parallel to the plane of incidence are not reflected at all** and are wholly transmitted.
+    - So the refracted beam is only **partially polarised**. After passing through many plates, each surface removes more of the perpendicular component, and the transmitted light becomes almost completely plane polarised with vibrations **in the plane of incidence**.
+
+    **Construction:**
+    - About **15–20 thin glass plates** (microscope cover slips) are stacked in a tube.
+    - They are inclined at about **32.5° to the axis of the tube**, so that light travelling along the axis strikes them at the polarising angle 57.5°.
+
+    **Working:**
+    - A beam of unpolarised light enters along the axis.
+    - At each of the many surfaces, part of the perpendicular component is reflected out to the sides and absorbed by the blackened tube.
+    - The emerging beam contains almost only vibrations parallel to the plane of incidence: it is **plane polarised**.
+
+    **Use:** as a polariser and as an analyser. Malus and Brewster's law form its basis.
+  more:
+    - |
+      **In simple words:** Tilted glass reflects away a little of one direction of vibration and lets the other direction pass fully. Stack many tilted plates and the unwanted direction is skimmed off again and again until only one direction is left.
+    - |
+      **Hook:** "Each plate skims; twenty plates clean." Brewster angle: tan i_p = n, 57° for glass, and reflected and refracted rays are at 90°.
+
+2021-154-q22:
+  a: |
+    The **V number (normalised frequency)** is a dimensionless parameter of an **optical fibre** that determines the **number of modes** the fibre can support.
+
+    **Expression:** for a step-index fibre with core radius a, core index n₁, cladding index n₂ and light of free-space wavelength λ:
+
+    **V = (2πa/λ) √(n₁² − n₂²) = (2πa/λ) × NA**
+
+    **Obtaining it:**
+    1. For total internal reflection at the core–cladding boundary, the critical angle is sin θ_c = n₂/n₁.
+    2. For a ray entering from air (n₀ = 1) at the maximum acceptance angle θ_a: sin θ_a = n₁ sin(90° − θ_c) = n₁ cos θ_c = n₁√(1 − n₂²/n₁²) = **√(n₁² − n₂²) = NA** (numerical aperture).
+    3. The transverse part of the propagation constant in the core cannot exceed k√(n₁² − n₂²), where k = 2π/λ. Multiplying by the core radius a gives the dimensionless quantity
+       **V = k·a·NA = (2πa/λ)√(n₁² − n₂²)**.
+    4. With Δ = (n₁ − n₂)/n₁, NA ≈ n₁√(2Δ), so V ≈ (2πa n₁/λ)√(2Δ).
+
+    **Significance:**
+    - **V < 2.405:** only one mode (HE₁₁/LP₀₁) propagates: **single-mode fibre**.
+    - **V > 2.405:** **multimode** fibre.
+    - Number of modes: **N ≈ V²/2** (step index); **N ≈ V²/4** (graded index).
+    - **Cut-off wavelength:** λ_c = 2πa·NA/2.405; above it the fibre is single mode.
+    - V shows that modes increase with core radius and NA, and decrease with wavelength. It also fixes how much power travels in the cladding.
+  steps:
+    - "**Step 1. Critical angle.** At the core–cladding boundary, sin θ_c = n₂/n₁."
+    - "**Step 2. Numerical aperture.** The widest entry angle gives NA = sin θ_a = √(n₁² − n₂²)."
+    - "**Step 3. Wave number.** k = 2π/λ. The largest transverse wave number allowed in the core is k × NA."
+    - "**Step 4. Make it dimensionless.** Multiply by the core radius a: V = (2πa/λ) × NA = (2πa/λ)√(n₁² − n₂²)."
+    - "**Step 5. Read its meaning.** V below 2.405 means single mode. Above that, number of modes ≈ V²/2."
+  more:
+    - |
+      **In simple words:** The V number tells how "roomy" the fibre is for light. A thin core with a small V lets light travel in only one way; a fat core with a large V lets it travel in many ways at once.
+    - |
+      **Hook:** "V < 2.405 → single lane. Bigger V → multi-lane highway (V²/2 lanes)."
+
+2021-154-q23:
+  a: |
+    Laser action needs **population inversion**: more atoms in the upper level than in the lower level (N₂ > N₁). In a system with only two levels this can never be achieved by optical pumping.
+
+    **Proof (rate equation):** Let E₁ and E₂ be the two levels with populations N₁ and N₂, and let the pumping radiation have energy density ρ at frequency ν = (E₂ − E₁)/h.
+
+    Three processes occur (Einstein coefficients):
+    - **Absorption** (1 → 2): rate = B₁₂ρN₁
+    - **Stimulated emission** (2 → 1): rate = B₂₁ρN₂
+    - **Spontaneous emission** (2 → 1): rate = A₂₁N₂
+
+    For non-degenerate levels **B₁₂ = B₂₁ = B**.
+
+    dN₂/dt = BρN₁ − BρN₂ − A₂₁N₂
+
+    At steady state dN₂/dt = 0:
+
+    BρN₁ = (Bρ + A₂₁)N₂
+
+    **N₂/N₁ = Bρ/(Bρ + A₂₁)**
+
+    Since A₂₁ > 0, the right side is **always less than 1**. So **N₂ < N₁** for any pumping intensity.
+
+    Even for infinitely strong pumping (ρ → ∞), N₂/N₁ → 1, that is **N₂ = N₁** at best (**saturation**): the medium becomes transparent, but there is no net gain.
+
+    **Physical reason:** the same radiation that lifts atoms up also knocks them down with equal probability; as soon as N₂ approaches N₁, upward and downward transitions balance.
+
+    (Thermal equilibrium also fails: N₂/N₁ = e^(−(E₂−E₁)/kT) < 1.)
+
+    **Conclusion:** a two-level laser is not possible. At least **three levels** (ruby) or **four levels** (He–Ne, Nd:YAG) are needed, with pumping to a different, short-lived level that feeds a **metastable** upper laser level.
+  steps:
+    - "**Step 1. List the processes.** Absorption at rate BρN₁; stimulated emission at rate BρN₂; spontaneous emission at rate A N₂. The two B coefficients are equal."
+    - "**Step 2. Rate equation.** dN₂/dt = BρN₁ − BρN₂ − A N₂."
+    - "**Step 3. Steady state.** Set it to zero: BρN₁ = (Bρ + A)N₂."
+    - "**Step 4. Ratio.** N₂/N₁ = Bρ/(Bρ + A), which is always less than 1."
+    - "**Step 5. Strongest pumping.** As ρ becomes very large the ratio tends to 1 but never exceeds it. No inversion, so no laser."
+  more:
+    - |
+      **In simple words:** Pumping a two-level atom is like filling a bucket with a mug that also scoops water out at the same rate. The best you can do is half and half, never more upstairs than downstairs.
+    - |
+      **Hook:** "Two levels: up and down are equally likely → at most 50:50." A third level acts as a one-way side door, so atoms can pile up in the upper laser level.
+
+2021-154-q24:
+  a: |
+    **Young's modulus (Y):** within the elastic limit, the ratio of **longitudinal stress** to **longitudinal strain**.
+
+    **Y = (F/A)/(ΔL/L) = FL/(AΔL)**
+
+    Unit: N m⁻² (Pa). It measures the stiffness of a material for stretching or compression (steel ≈ 2 × 10¹¹ Pa).
+
+    **A shear is equivalent to an extension and a compression at right angles**
+
+    Consider a cube of side L with face ABCD, its base DC fixed. A tangential force on the top face shifts A to A′ and B to B′ through a small distance l. The **angle of shear** is θ = l/L (small).
+
+    **Diagonal DB (elongated to DB′):**
+    - Drop a perpendicular BN from B to DB′. Since θ is small, angle BB′N ≈ 45°.
+    - Extension = NB′ = BB′ cos 45° = l/√2
+    - Original length DB = L√2
+    - **Extensional strain = (l/√2)/(L√2) = l/2L = θ/2**
+
+    **Diagonal AC (shortened to A′C):**
+    - Similarly, the decrease in length = l/√2, and AC = L√2
+    - **Compressional strain = l/2L = θ/2**
+
+    **Result:** a shear θ is equivalent to an **extensional strain θ/2** along one diagonal and a **compressional strain θ/2** along the other diagonal, the two being **at right angles** to each other (each at 45° to the direction of shear).
+
+    Conversely, equal and simultaneous extension and compression strains at right angles are equivalent to a shear of twice either strain. This idea is used in relating the elastic constants (Y = 2η(1 + σ)).
+  steps:
+    - "**Step 1. Set up the sheared cube.** Side L, base fixed, top face pushed sideways by l. Shear angle θ = l/L."
+    - "**Step 2. Look at the long diagonal.** DB stretches to DB′. The extra length is l cos 45° = l/√2."
+    - "**Step 3. Strain along it.** Divide by the diagonal length L√2: strain = l/(2L) = θ/2 (extension)."
+    - "**Step 4. Look at the other diagonal.** AC shortens by l/√2, giving a compressional strain θ/2."
+    - "**Step 5. Conclude.** The two diagonals are perpendicular. So a shear θ equals an extension θ/2 plus a compression θ/2 at right angles."
+  more:
+    - |
+      **In simple words:** Push the top of a square sideways and it becomes a rhombus. One diagonal gets longer and the other gets shorter by the same amount. So shearing is really stretching one way and squeezing the other.
+    - |
+      **Hook:** "Shear θ = stretch θ/2 + squeeze θ/2, crossed at 90°." Draw the square, the rhombus and both diagonals; the figure is worth half the marks.
+
+2021-154-q25:
+  a: |
+    **Meissner effect:** when a superconductor is cooled below its **critical temperature T_c** in a magnetic field (weaker than the critical field), the **magnetic flux is completely expelled** from its interior. Discovered by **Meissner and Ochsenfeld (1933)**.
+
+    - Inside the superconductor **B = 0**.
+    - Since B = μ₀(H + M) = 0, **M = −H**, so the susceptibility **χ = −1**: a superconductor is a **perfect diamagnet**.
+    - The flux is kept out by **surface (screening) currents**; the field actually penetrates only a thin layer called the **London penetration depth** (about 10–100 nm).
+    - The effect is **reversible** and shows that superconductivity is more than perfect conductivity (a perfect conductor would only trap existing flux).
+    - Superconductivity is destroyed if the field exceeds the **critical field**: H_c(T) = H_c(0)[1 − (T/T_c)²].
+    - Application: **magnetic levitation** (maglev trains).
+
+    **Type I and Type II superconductors:**
+
+    | Feature | Type I (soft) | Type II (hard) |
+    |---|---|---|
+    | Critical field | **One** critical field H_c | **Two:** lower H_c1 and upper H_c2 |
+    | Meissner effect | **Complete** up to H_c | Complete only up to H_c1 |
+    | Transition | **Abrupt** change to the normal state at H_c | **Gradual:** between H_c1 and H_c2 flux partly penetrates |
+    | Mixed state | Absent | Present (**vortex state**): flux enters as quantised tubes (fluxoids) with normal cores, while the rest stays superconducting |
+    | Value of critical field | Low (about 0.01–0.1 T) | High (up to 30 T or more) |
+    | Examples | Pure metals: Pb, Hg, Sn, Al | Alloys and compounds: Nb–Ti, Nb₃Sn, YBCO; Nb, V |
+    | Uses | Limited | Superconducting magnets (MRI, accelerators) |
+
+    Resistance is zero up to H_c2 in Type II materials, so they can carry large currents in strong fields.
+  more:
+    - |
+      **In simple words:** A superconductor not only carries current without loss, it also pushes magnetic field lines out of itself, so a magnet floats above it. Type I gives up all at once in a weak field; Type II lets the field leak in through thin tubes and keeps superconducting up to very strong fields.
+    - |
+      **Hook:** "Type I: one field, all or nothing. Type II: two fields, with a mixed zone in between." MRI magnets are always Type II.
+
+2021-154-q26:
+  a: |
+    **Raman effect:** when monochromatic light of frequency ν₀ is scattered by molecules, the scattered light contains, besides ν₀ (**Rayleigh line**), weak lines at **ν₀ − ν_m (Stokes)** and **ν₀ + ν_m (anti-Stokes)**, where ν_m is a vibrational or rotational frequency of the molecule. Discovered by **C. V. Raman (1928)**.
+
+    **Classical theory (polarisability theory):**
+
+    The electric field of the light, **E = E₀ cos 2πν₀t**, induces a dipole moment in the molecule:
+
+    **p = αE**, where α is the **polarisability**.
+
+    If the molecule vibrates with frequency ν_m, its normal coordinate is q = q₀ cos 2πν_m t, and the polarisability changes with q:
+
+    α = α₀ + (∂α/∂q)₀ q = α₀ + (∂α/∂q)₀ q₀ cos 2πν_m t
+
+    Therefore
+
+    p = α₀E₀ cos 2πν₀t + (∂α/∂q)₀ q₀E₀ cos 2πν₀t · cos 2πν_m t
+
+    Using 2 cos A cos B = cos(A − B) + cos(A + B):
+
+    **p = α₀E₀ cos 2πν₀t + ½(∂α/∂q)₀q₀E₀ [cos 2π(ν₀ − ν_m)t + cos 2π(ν₀ + ν_m)t]**
+
+    An oscillating dipole radiates at its frequencies of oscillation, so the scattered light has:
+    - **ν₀:** Rayleigh scattering (first term)
+    - **ν₀ − ν_m:** Stokes line
+    - **ν₀ + ν_m:** anti-Stokes line
+
+    **Selection rule:** a vibration is Raman active only if **(∂α/∂q)₀ ≠ 0**, that is the polarisability must change during the vibration.
+
+    **Limitation:** the classical theory predicts the correct frequencies but nearly equal intensities for Stokes and anti-Stokes lines, which is not observed.
+
+    **Why Stokes lines are more intense (quantum explanation):**
+    - A **Stokes** line arises when a molecule in the **ground vibrational state** (v = 0) takes energy from the photon and goes to v = 1.
+    - An **anti-Stokes** line arises when a molecule **already in the excited state** (v = 1) gives energy to the photon and returns to v = 0.
+    - By the **Boltzmann distribution**, N₁/N₀ = e^(−hν_m/kT), so at ordinary temperatures far more molecules are in the ground state.
+    - Hence Stokes transitions are much more frequent. Intensity ratio:
+      **I(anti-Stokes)/I(Stokes) = [(ν₀ + ν_m)/(ν₀ − ν_m)]⁴ e^(−hν_m/kT)**
+    - Anti-Stokes lines grow stronger as temperature rises.
+  steps:
+    - "**Step 1. Induced dipole.** The light field E = E₀ cos 2πν₀t induces p = αE in the molecule."
+    - "**Step 2. Vibrating polarisability.** As the molecule vibrates at ν_m, α = α₀ + (∂α/∂q) q₀ cos 2πν_m t."
+    - "**Step 3. Multiply.** p = α₀E₀ cos 2πν₀t + (∂α/∂q) q₀E₀ cos 2πν₀t cos 2πν_m t."
+    - "**Step 4. Split the product of cosines.** It gives two terms with frequencies ν₀ − ν_m and ν₀ + ν_m, each with half the amplitude."
+    - "**Step 5. Interpret.** Three frequencies are radiated: Rayleigh (ν₀), Stokes (ν₀ − ν_m) and anti-Stokes (ν₀ + ν_m). Stokes is stronger because most molecules start in the ground state."
+  more:
+    - |
+      **In simple words:** Light shakes the electron cloud of a molecule. Because the molecule is itself vibrating, the shaking is slightly modulated, and the scattered light comes out with two faint side tones, one lower and one higher in frequency.
+    - |
+      **Hook:** It is exactly like AM radio: carrier ν₀ with two side bands ν₀ ± ν_m. Stokes is brighter because "most molecules are sitting downstairs, ready to take energy; few are upstairs to give it."
+
+2021-154-q27:
+  a: |
+    **Method:** press the two blocks of ice **firmly together** for some time and then **release the pressure**. They freeze into a single block. This is **regelation**.
+
+    **Explanation by the Clausius–Clapeyron equation:**
+
+    **dP/dT = L / [T(V₂ − V₁)]**
+
+    where L = latent heat of fusion, T = melting point (absolute), V₁ = specific volume of the solid (ice), V₂ = specific volume of the liquid (water).
+
+    - For most substances V₂ > V₁, so dP/dT is positive: pressure raises the melting point.
+    - **Ice is anomalous: it contracts on melting.** V₁ (ice) = 1.091 cm³/g and V₂ (water) = 1.000 cm³/g, so **(V₂ − V₁) is negative**.
+    - Hence **dP/dT is negative**: an **increase of pressure lowers the melting point** of ice.
+
+    **Magnitude:** with L = 3.34 × 10⁵ J/kg, T = 273 K, V₂ − V₁ = −9.1 × 10⁻⁵ m³/kg:
+
+    dP/dT = (3.34 × 10⁵)/(273 × (−9.1 × 10⁻⁵)) ≈ −1.34 × 10⁷ Pa/K
+
+    So **dT/dP ≈ −0.0074 K per atmosphere**: each extra atmosphere lowers the melting point by about 0.0074 °C.
+
+    **What happens:**
+    1. Where the blocks touch, the contact area is small, so the pressure is large. The melting point there falls below 0 °C.
+    2. The ice at the contact, being at 0 °C, is now above its melting point and **melts**, forming a thin film of water. The latent heat is taken from the neighbouring ice, cooling it slightly.
+    3. When the pressure is released, the melting point returns to 0 °C. The water film, now below its freezing point, **refreezes** and welds the two blocks together.
+
+    **Other examples:** making snowballs, a weighted wire passing through an ice block without cutting it in two, movement of glaciers.
+  steps:
+    - "**Step 1. Write the equation.** dP/dT = L / [T(V₂ − V₁)], with V₁ for ice and V₂ for water."
+    - "**Step 2. Note the sign.** Ice shrinks on melting, so V₂ − V₁ is negative and dP/dT is negative."
+    - "**Step 3. Meaning.** Raising the pressure lowers the melting point, by about 0.0074 °C per atmosphere."
+    - "**Step 4. Press the blocks.** At the contact the pressure is high, the melting point drops and a thin layer of ice melts."
+    - "**Step 5. Release.** The melting point goes back to 0 °C, the water film refreezes and the blocks are joined."
+  more:
+    - |
+      **In simple words:** Squeezing ice makes it melt a little at the squeezed spot. Let go and that water freezes again, acting as glue. That is why two ice cubes pressed together stick.
+    - |
+      **Hook:** "Press: melts. Release: refreezes. Re-gelation = freezing again." You do this every time you squeeze snow into a snowball.
+
+2021-154-q28:
+  a: |
+    **Length contraction (Lorentz–FitzGerald contraction):** the length of an object measured by an observer **moving relative to it** is **shorter** than its length measured in its own rest frame, along the direction of motion.
+
+    **Derivation:**
+
+    Let frame S′ move with velocity v along the x-axis relative to frame S. A rod lies **at rest in S′** along the x′-axis with ends at x′₁ and x′₂.
+
+    **Proper length** (rest length): **L₀ = x′₂ − x′₁**
+
+    An observer in S measures the positions of the two ends, x₁ and x₂, **at the same instant t** in S. Measured length: **L = x₂ − x₁**
+
+    Lorentz transformation: x′ = γ(x − vt), where **γ = 1/√(1 − v²/c²)**
+
+    x′₁ = γ(x₁ − vt), x′₂ = γ(x₂ − vt)
+
+    Subtracting: x′₂ − x′₁ = γ(x₂ − x₁)
+
+    L₀ = γL
+
+    **L = L₀/γ = L₀√(1 − v²/c²)**
+
+    Since √(1 − v²/c²) < 1, **L < L₀**.
+
+    **Features:**
+    1. Contraction occurs **only along the direction of motion**; dimensions perpendicular to it are unchanged.
+    2. It is **reciprocal**: each observer finds the other's rods shortened.
+    3. It is significant only when v is comparable to c; for everyday speeds L ≈ L₀.
+    4. As v → c, L → 0; hence no material body can reach the speed of light.
+    5. It is a real effect of measurement, a consequence of the **relativity of simultaneity**, not a physical squeezing.
+
+    **Example:** a 1 m rod moving at 0.8c appears 1 × √(1 − 0.64) = **0.6 m** long.
+
+    **Evidence:** cosmic-ray **muons** reach the ground: in the muon's frame the thickness of the atmosphere is contracted, so it can cross it within its short lifetime.
+  steps:
+    - "**Step 1. Proper length.** Rod at rest in the moving frame S′: L₀ = x′₂ − x′₁."
+    - "**Step 2. Measurement in S.** The observer in S marks both ends at the same time t: L = x₂ − x₁."
+    - "**Step 3. Lorentz transformation.** x′ = γ(x − vt) for each end."
+    - "**Step 4. Subtract.** x′₂ − x′₁ = γ(x₂ − x₁), so L₀ = γL."
+    - "**Step 5. Result.** L = L₀√(1 − v²/c²). Example: at 0.8c a metre rod measures 0.6 m."
+  more:
+    - |
+      **In simple words:** A fast-moving object is measured to be shorter in the direction it moves. The faster it goes, the shorter it gets, though you only notice near the speed of light.
+    - |
+      **Hook:** "Moving rods shrink, moving clocks slow." Both use the same factor √(1 − v²/c²). At 0.6c the factor is 0.8; at 0.8c it is 0.6.
+
+2021-154-q29:
+  a: |
+    **Electric potential** at a point in an electric field is the **work done by an external agent in bringing a unit positive test charge from infinity to that point**, slowly (without acceleration), against the electric force.
+
+    **V = W/q₀**
+
+    It is a **scalar**; unit **volt** (J/C). For a point charge Q: V = Q/(4πε₀r).
+
+    **Potential as the line integral of the electric field:**
+
+    Consider a test charge q₀ in a field **E**. The electric force on it is **F = q₀E**.
+
+    To move it without acceleration, the external agent must apply a force **−q₀E**. The work done by the agent in a small displacement **dl** is
+
+    dW = −q₀ **E · dl**
+
+    Work done in moving the charge from point A to point B:
+
+    W_AB = −q₀ ∫ₐᴮ **E · dl**
+
+    By definition, the potential difference is the work per unit charge:
+
+    **V_B − V_A = W_AB/q₀ = −∫ₐᴮ E · dl**
+
+    Taking A at infinity, where V = 0, the potential at a point P is
+
+    **V(P) = −∫ (∞ to P) E · dl**
+
+    Thus the electric potential is the **negative line integral of the electric field** from infinity to the point.
+
+    **Consequences:**
+    1. The electrostatic field is **conservative**: the line integral is independent of the path, and ∮ **E · dl** = 0.
+    2. In differential form, **E = −∇V** (E = −dV/dr): the field is the negative gradient of the potential and points from higher to lower potential.
+
+    **Check with a point charge:** E = Q/(4πε₀r²); V = −∫ (∞ to r) Q/(4πε₀r²) dr = Q/(4πε₀r). ✓
+  steps:
+    - "**Step 1. Force on the test charge.** In field E, the electric force on q₀ is q₀E."
+    - "**Step 2. External force.** To move it slowly, the agent applies −q₀E."
+    - "**Step 3. Small work.** dW = −q₀ E · dl for a small step dl."
+    - "**Step 4. Integrate from A to B and divide by q₀.** V_B − V_A = −∫ E · dl from A to B."
+    - "**Step 5. Take A at infinity.** V(P) = −∫ E · dl from infinity to P. For a point charge this gives Q/(4πε₀r)."
+  more:
+    - |
+      **In simple words:** Potential is the "electrical height" of a point: the effort needed to push one unit of positive charge up to it from far away. Adding up field times distance along the route gives that effort.
+    - |
+      **Hook:** "Field is the slope, potential is the height." E = −dV/dr: the field points downhill, and integrating the slope along the path gives the height difference.
+
+2021-154-q30:
+  a: |
+    *The scan merges Questions 30 and 31. Both are answered.*
+
+    **Q30. Ensembles**
+
+    An **ensemble** (Gibbs) is a **large collection of mentally constructed copies of a system**, all identical in their macroscopic state (same N, V, E or T, etc.) but differing in their microscopic states (positions and momenta of particles). Each copy is a point in **phase space**. The **ensemble average** of a quantity is taken as equal to its time average for the real system (ergodic hypothesis). Ensembles make the calculation of thermodynamic properties possible.
+
+    **Types:**
+
+    | Ensemble | Systems are separated by | Exchange with surroundings | Fixed quantities | Distribution / function |
+    |---|---|---|---|---|
+    | **Microcanonical** | Rigid, impermeable, insulating walls | Neither energy nor particles (isolated) | **N, V, E** | All accessible microstates equally probable; entropy S = k ln Ω |
+    | **Canonical** | Rigid, impermeable, conducting walls; in contact with a heat bath | **Energy only** | **N, V, T** | Probability ∝ e^(−E/kT); partition function Z = Σe^(−Eᵢ/kT); F = −kT ln Z |
+    | **Grand canonical** | Rigid, permeable, conducting walls; heat and particle reservoir | **Energy and particles** | **μ, V, T** | Probability ∝ e^((μN−E)/kT); grand partition function |
+
+    **Q31. One-dimensional time-dependent Schrödinger equation for a free particle**
+
+    A free particle of momentum p and energy E moving along x is represented by the plane wave
+
+    **ψ(x, t) = A e^(i(kx − ωt))**
+
+    Using de Broglie and Planck relations, **p = ħk** and **E = ħω**:
+
+    ψ = A e^((i/ħ)(px − Et)) … (1)
+
+    Differentiate (1) with respect to t:
+
+    ∂ψ/∂t = −(iE/ħ)ψ ⇒ **Eψ = iħ ∂ψ/∂t** … (2)
+
+    Differentiate (1) twice with respect to x:
+
+    ∂²ψ/∂x² = −(p²/ħ²)ψ ⇒ **p²ψ = −ħ² ∂²ψ/∂x²** … (3)
+
+    For a free particle (V = 0) the energy is entirely kinetic: **E = p²/2m**, so Eψ = (p²/2m)ψ.
+
+    Substituting (2) and (3):
+
+    **iħ ∂ψ/∂t = −(ħ²/2m) ∂²ψ/∂x²**
+
+    This is the one-dimensional time-dependent Schrödinger equation for a free particle. (With a potential V: iħ ∂ψ/∂t = −(ħ²/2m) ∂²ψ/∂x² + Vψ.)
+  steps:
+    - "**Step 1. Wave function of a free particle.** ψ = A e^(i(kx − ωt)), and with p = ħk, E = ħω it becomes A e^((i/ħ)(px − Et))."
+    - "**Step 2. Differentiate with respect to time.** ∂ψ/∂t = −(iE/ħ)ψ, so Eψ = iħ ∂ψ/∂t."
+    - "**Step 3. Differentiate twice with respect to x.** ∂²ψ/∂x² = −(p²/ħ²)ψ, so p²ψ = −ħ² ∂²ψ/∂x²."
+    - "**Step 4. Energy of a free particle.** E = p²/2m, so Eψ = (p²/2m)ψ."
+    - "**Step 5. Substitute.** iħ ∂ψ/∂t = −(ħ²/2m) ∂²ψ/∂x². For ensembles, remember: micro (N, V, E), canonical (N, V, T), grand (μ, V, T)."
+  more:
+    - |
+      **In simple words:** An ensemble is an imaginary crowd of copies of your system, used to take averages. The three kinds differ in what the copies may swap with the outside: nothing, heat only, or heat and particles. Schrödinger's equation is just "energy = p²/2m" rewritten for a wave.
+    - |
+      **Hook:** Ensembles as flasks: **sealed thermos** (microcanonical), **closed bottle in a water bath** (canonical), **open bottle in a water bath** (grand canonical).
+
+      For Schrödinger: "E becomes iħ ∂/∂t, p becomes −iħ ∂/∂x." Put these operators into E = p²/2m and the equation appears.
+
+2021-154-q32:
+  a: |
+    **Negative feedback:** a fraction of the output of an amplifier is fed back to the input **in opposite phase** to the input signal.
+
+    **Voltage gain with negative feedback:**
+
+    Let
+    - A = gain of the amplifier without feedback (open-loop gain)
+    - β = feedback fraction (fraction of the output fed back)
+    - V_s = signal voltage, V_o = output voltage
+
+    Feedback voltage: V_f = βV_o
+
+    Since the feedback opposes the signal, the actual input to the amplifier is
+
+    V_i = V_s − βV_o
+
+    Output: V_o = A·V_i = A(V_s − βV_o)
+
+    V_o(1 + Aβ) = A·V_s
+
+    **A_f = V_o/V_s = A/(1 + Aβ)**
+
+    Since (1 + Aβ) > 1, the gain is **reduced** by the factor (1 + Aβ), called the desensitivity or sacrifice factor. Aβ is the loop gain.
+
+    **Improvement of gain stability:**
+
+    Differentiating A_f with respect to A:
+
+    dA_f/dA = 1/(1 + Aβ)²
+
+    Dividing by A_f = A/(1 + Aβ):
+
+    **dA_f/A_f = [1/(1 + Aβ)] · (dA/A)**
+
+    So the **fractional change in gain with feedback is 1/(1 + Aβ) times** the fractional change without feedback. Variations in A (due to temperature, ageing, transistor replacement, supply changes) affect A_f much less.
+
+    **Example:** A = 1000, β = 0.1 gives 1 + Aβ = 101 and A_f ≈ 9.9. A 10% change in A produces only about 0.1% change in A_f.
+
+    **When Aβ ≫ 1:** **A_f ≈ 1/β**. The gain depends only on the feedback network (stable resistors), not on the amplifier's parameters.
+
+    **Other advantages:** reduced distortion and noise, increased bandwidth, higher input impedance and lower output impedance (voltage-series feedback). The price is a lower gain.
+  steps:
+    - "**Step 1. Feedback voltage.** A fraction β of the output is returned: V_f = βV_o."
+    - "**Step 2. Net input.** Feedback is in opposite phase, so V_i = V_s − βV_o."
+    - "**Step 3. Output.** V_o = A(V_s − βV_o), which gives V_o(1 + Aβ) = A V_s."
+    - "**Step 4. Gain with feedback.** A_f = A/(1 + Aβ)."
+    - "**Step 5. Stability.** Differentiating: dA_f/A_f = (dA/A)/(1 + Aβ). Changes in gain are cut by the factor (1 + Aβ). For large Aβ, A_f ≈ 1/β."
+  more:
+    - |
+      **In simple words:** The amplifier keeps checking its own output and subtracts a bit of it from the input. This self-correction costs some gain but keeps the gain steady whatever happens to the transistor.
+    - |
+      **Hook:** "Give up gain, gain stability." With strong feedback the gain is simply 1/β, set by two resistors. It is like a driver constantly correcting the steering: slower, but the car stays in the lane.
