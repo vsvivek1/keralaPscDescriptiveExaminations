@@ -1,0 +1,753 @@
+2021-153-q2:
+  a: |
+    **Prions** are **infectious protein particles** that contain **no nucleic acid** (no DNA or RNA).
+
+    - Discovered and named by **Stanley Prusiner** (Nobel Prize 1997).
+    - A prion is a **misfolded form (PrPˢᶜ)** of a normal cell protein (PrPᶜ); it forces normal proteins to misfold too, forming clumps that destroy nerve cells.
+    - Diseases: **scrapie** (sheep), **mad cow disease (BSE)**, **Creutzfeldt–Jakob disease** and **kuru** in humans.
+  more:
+    - |
+      **In simple words:** A prion is a "bad-shaped" protein that turns good proteins bad just by touching them. No genes are involved, yet it spreads like an infection and damages the brain.
+    - |
+      **Hook:** "**Pr**otein + **i**nfecti**on** = Prion." Think of one rotten apple spoiling the basket: the rot spreads by contact, not by seeds.
+
+2021-153-q3:
+  a: |
+    **Erythroblastosis fetalis** is the **haemolytic disease of the newborn** caused by **Rh incompatibility** between mother and foetus.
+
+    - It occurs when an **Rh-negative mother** carries an **Rh-positive foetus** (Rh-positive father).
+    - During the first delivery, foetal Rh⁺ blood enters the mother, who forms **anti-Rh antibodies (IgG)**.
+    - In later Rh⁺ pregnancies these antibodies cross the placenta and **destroy the foetal RBCs**, causing anaemia, jaundice and release of immature RBCs (erythroblasts).
+    - **Prevention:** anti-D (Rh immunoglobulin) injection to the mother soon after each delivery.
+  more:
+    - |
+      **In simple words:** The mother's body treats the baby's blood as foreign and attacks it. The first baby is usually safe; the trouble starts from the second Rh-positive baby.
+    - |
+      **Hook:** "**Negative mum, positive baby, second pregnancy.**" The name itself says it: erythro-blast-osis = too many baby red cells in the foetus, pushed out to replace the destroyed ones.
+
+2021-153-q4:
+  a: |
+    **Coacervates** are **microscopic, membrane-like bounded droplets** formed by the aggregation of large organic molecules (proteins, polysaccharides, nucleic acids) in water.
+
+    - Proposed by **A. I. Oparin** as the **first pre-cellular structures (protobionts)** in the origin of life.
+    - They can absorb substances from the surroundings, grow, and divide by budding, but they **cannot reproduce** truly and have no hereditary material.
+  more:
+    - |
+      **In simple words:** Coacervates are tiny blobs of organic molecules that clumped together in the ancient "soup" of the sea. They looked a bit like cells but were not yet alive.
+    - |
+      **Hook:** "**O**parin's **C**oacervates, **F**ox's **M**icrospheres" (OC, FM). Picture oil droplets gathering in soup: separate from the water around them, but not living.
+
+2021-153-q5:
+  a: |
+    A **living fossil** is a living organism that has remained **almost unchanged over millions of years** and closely resembles its fossil ancestors, while its relatives have become extinct.
+
+    **Examples:** *Latimeria* (coelacanth), *Limulus* (king crab), *Sphenodon* (tuatara), *Peripatus*, *Nautilus*; among plants, *Ginkgo biloba* and *Cycas*.
+  more:
+    - |
+      **In simple words:** A living fossil is an animal or plant that "forgot to evolve". It looks the same today as its ancestors preserved in rocks.
+    - |
+      **Hook:** "**L**azy **L**ife: **L**atimeria, **L**imulus." The coelacanth was thought extinct for 65 million years until one was caught off South Africa in 1938.
+
+2021-153-q6:
+  a: |
+    **Har Gobind Khorana** (1922–2011), Indian-born American biochemist; **Nobel Prize in Physiology or Medicine 1968** (shared with Nirenberg and Holley).
+
+    Contributions:
+    1. **Deciphering the genetic code:** synthesised RNA molecules with **known repeating sequences** (copolymers such as UCUCUC…) and showed which amino acids they coded for, confirming that the code is a **triplet** and non-overlapping.
+    2. **Chemical synthesis of oligonucleotides:** developed methods to join nucleotides in a defined order.
+    3. **First artificial gene:** synthesised the gene for **yeast alanine tRNA** (1970), and later a functional **tyrosine suppressor tRNA gene** of *E. coli* that worked in a living cell (1976).
+    4. His synthetic oligonucleotides led to **primers and probes** used in PCR, sequencing and gene cloning.
+    5. Later work on **bacteriorhodopsin and rhodopsin** (membrane proteins of vision).
+  more:
+    - |
+      **In simple words:** Khorana built RNA and DNA letter by letter in the lab. Using these hand-made messages he helped read the cell's code, and he made the first man-made gene.
+    - |
+      **Hook:** "**Khorana = Code + Chemical gene.**" Nirenberg cracked the first word (UUU), Khorana supplied the rest of the dictionary with his repeating copolymers.
+
+2021-153-q7:
+  a: |
+    The **primary (fundamental) chordate characters** are features present in all chordates at some stage of life:
+
+    1. **Notochord:** a stiff, flexible rod of vacuolated cells lying **dorsal to the gut**; it supports the body. In vertebrates it is replaced by the vertebral column.
+    2. **Dorsal hollow (tubular) nerve cord:** a single, hollow nerve cord lying **above the notochord**; forms the brain and spinal cord.
+    3. **Pharyngeal gill slits:** paired openings in the wall of the pharynx; persist in fishes, present only in the embryo of higher vertebrates.
+    4. **Post-anal tail:** a muscular tail extending behind the anus (often listed as the fourth character).
+
+    Many authors also add the **endostyle/thyroid gland** as a fifth chordate feature.
+  more:
+    - |
+      **In simple words:** Every chordate, at least as an embryo, has a supporting rod in the back, a hollow nerve tube above it, gill slits in the throat and a tail beyond the anus.
+    - |
+      **Hook: "N-N-P-T"** → **N**otochord, **N**erve cord (dorsal, hollow), **P**haryngeal slits, post-anal **T**ail. Even a human embryo shows all four for a short time.
+
+2021-153-q8:
+  a: |
+    Factors affecting enzyme action:
+
+    1. **Temperature:** activity rises with temperature up to an **optimum** (about 37 °C in humans); higher temperatures **denature** the enzyme, low temperatures only inactivate it.
+    2. **pH:** each enzyme has an optimum pH (pepsin 2, trypsin 8); extreme pH changes the shape of the active site.
+    3. **Substrate concentration:** rate rises with substrate until all active sites are occupied (**Vmax**); Km is the substrate concentration at half Vmax.
+    4. **Enzyme concentration:** rate is directly proportional to enzyme concentration when substrate is in excess.
+    5. **Inhibitors:** **competitive** (resemble the substrate, e.g. malonate on succinate dehydrogenase), **non-competitive** and **feedback (allosteric)** inhibitors reduce activity.
+    6. **Activators and cofactors:** metal ions (Mg²⁺, Zn²⁺) and coenzymes (NAD, FAD) are needed by many enzymes.
+    7. **Product concentration:** accumulation of products slows the reaction.
+  more:
+    - |
+      **In simple words:** An enzyme is like a worker with a favourite room temperature and working condition. Too hot, too acidic, too little raw material or someone blocking the workbench, and the work slows or stops.
+    - |
+      **Hook: "TPSEI"** → **T**emperature, **p**H, **S**ubstrate, **E**nzyme amount, **I**nhibitors. Boiled milk does not curdle with fresh pineapple juice because heat has killed (denatured) the enzymes.
+
+2021-153-q9:
+  a: |
+    **Hybridoma technology** is the method of producing **monoclonal antibodies** (identical antibodies against a single epitope) in large amounts. Developed by **Köhler and Milstein (1975)**; Nobel Prize 1984.
+
+    **Steps:**
+    1. **Immunise** a mouse with the desired antigen.
+    2. Collect **antibody-producing B lymphocytes** from its spleen.
+    3. **Fuse** them with **myeloma (cancer) cells** using polyethylene glycol (PEG).
+    4. Select fused cells on **HAT medium**: only hybrid cells survive.
+    5. **Screen** the hybrid clones (by ELISA) for the required antibody and grow the chosen clone in culture.
+
+    The **hybridoma cell** has the antibody-making power of the B cell and the unlimited division of the myeloma cell.
+
+    **Uses:** diagnostic kits (pregnancy test, ELISA), blood typing, cancer therapy, tissue typing, purification of proteins.
+  more:
+    - |
+      **In simple words:** A B cell makes one kind of antibody but dies quickly. A cancer cell lives for ever but makes nothing useful. Fuse the two and you get an immortal factory for one pure antibody.
+    - |
+      **Hook:** "**Hybrid** + **oma** (tumour) = short-lived expert married to an immortal." HAT medium is the gatekeeper that lets only the married cells live.
+
+2021-153-q10:
+  a: |
+    *Read as T₄ bacteriophage (a T-even phage that infects E. coli).*
+
+    T₄ has a **tadpole-shaped (binal symmetry)** body with a head and a tail.
+
+    **1. Head (capsid)**
+    - Elongated **icosahedral (prism-shaped)**, about 95 × 65 nm.
+    - Made of protein subunits (capsomeres).
+    - Encloses **linear double-stranded DNA** (about 168 kb), tightly packed.
+
+    **2. Neck and collar**
+    - A short neck with a collar joins the head to the tail.
+
+    **3. Tail**
+    - **Hollow core (tube)** through which DNA passes.
+    - Surrounded by a **contractile sheath** of protein with helical symmetry.
+    - Ends in a hexagonal **base plate** bearing **six tail pins (spikes)** and **six long tail fibres**.
+    - Tail fibres recognise and attach to receptors on the bacterial cell wall; the base plate carries **lysozyme** to pierce the wall.
+
+    **Function:** the phage lands on its tail fibres, the sheath contracts, and the DNA is injected into the bacterium like a syringe.
+  more:
+    - |
+      **In simple words:** T₄ looks like a tiny lunar lander: a head packed with DNA, a spring-loaded tail, and six legs that grip the bacterium. It works like an injection syringe.
+    - |
+      **Hook: "Head holds, tail injects, fibres find."** Draw it in the exam: hexagon head, neck with collar, sheath, base plate, six bent legs. A labelled sketch earns most of the marks.
+
+2021-153-q11:
+  a: |
+    An **antigen** is any substance that is recognised by the immune system and reacts specifically with antibodies or T-cell receptors.
+
+    **1. Based on immunogenicity**
+    - **Complete antigens (immunogens):** induce an immune response and react with its products; usually large proteins or polysaccharides.
+    - **Incomplete antigens (haptens):** small molecules that react with antibodies but cannot induce their formation unless bound to a **carrier protein** (e.g. penicillin, dinitrophenol).
+
+    **2. Based on origin**
+    - **Exogenous:** enter from outside (bacteria, viruses, pollen, toxins).
+    - **Endogenous:** formed inside body cells (viral proteins in infected cells, tumour antigens).
+    - **Autoantigens:** the body's own components that are wrongly attacked (autoimmune diseases).
+
+    **3. Based on source relationship**
+    - **Alloantigens (isoantigens):** differ between members of the same species (ABO and Rh blood groups, HLA).
+    - **Heteroantigens (xenoantigens):** from other species.
+    - **Heterophile antigens:** shared by unrelated species (Forssman antigen).
+
+    **4. Based on T-cell requirement**
+    - **T-dependent antigens:** need helper T cells (most proteins); give memory.
+    - **T-independent antigens:** activate B cells directly (bacterial polysaccharides, LPS).
+
+    **Other:** **superantigens** (staphylococcal toxins) activate very many T cells non-specifically.
+  more:
+    - |
+      **In simple words:** An antigen is anything the body can flag as "not me". Some can start the alarm on their own, some need a carrier, some come from outside, some from our own cells.
+    - |
+      **Hook:** "**C**omplete starts the fight; **H**apten needs a helper." For source: **Auto** = self, **Allo** = same species, **Xeno** = other species.
+
+2021-153-q12:
+  a: |
+    **Global warming** is the rise in the Earth's average temperature due to increased greenhouse gases (CO₂, CH₄, N₂O, CFCs).
+
+    **Consequences:**
+    1. **Melting of polar ice caps and glaciers** and **rise in sea level**; flooding of coastal areas and islands (a risk for Kerala's coast, Kuttanad, Lakshadweep).
+    2. **Climate change and extreme weather:** more heat waves, cyclones, floods and droughts; erratic monsoon.
+    3. **Odd climatic effects such as El Niño** become more frequent.
+    4. **Effect on agriculture:** shift of crop zones, lower yields, more pests and weeds.
+    5. **Loss of biodiversity:** species shift towards poles and higher altitudes; many become extinct; **coral bleaching**; changes in flowering and migration timing.
+    6. **Ocean changes:** warming and **acidification** harm plankton, corals and fisheries.
+    7. **Human health:** spread of vector-borne diseases (malaria, dengue), heat stress, water scarcity.
+    8. **Economic and social impact:** climate refugees, damage to infrastructure.
+  more:
+    - |
+      **In simple words:** A warmer Earth melts ice, raises the sea, upsets rainfall and pushes plants, animals and people out of the places they are used to.
+    - |
+      **Hook: "ICE-FAB"** → **I**ce melts, **C**limate extremes, **E**l Niño, **F**arming hit, **A**cid oceans, **B**iodiversity loss. The 2018 Kerala floods are a ready local example of extreme rainfall.
+
+2021-153-q13:
+  a: |
+    ***Archaeopteryx lithographica*** is a fossil bird of the **Jurassic period** (about 150 million years ago), found in Bavaria, Germany. It is a **connecting link between reptiles and birds** because it shows characters of both.
+
+    **Reptilian characters:**
+    - **Teeth** in both jaws.
+    - **Long tail** with many free vertebrae.
+    - **Claws** on the three fingers of the wing.
+    - Weak sternum without a well-developed keel; solid (non-pneumatic) bones.
+    - Scales on parts of the body.
+
+    **Avian characters:**
+    - Body covered with **feathers**.
+    - Forelimbs modified into **wings**.
+    - Jaws drawn out into a **beak**.
+    - **Furcula (wishbone)** present.
+    - Hind limbs bird-like with a reversed first toe (for perching).
+
+    **Significance:** it proves that **birds evolved from reptiles**; hence birds are called "glorified reptiles" (Huxley).
+  more:
+    - |
+      **In simple words:** Archaeopteryx was half lizard and half bird. It had feathers and wings like a bird, but teeth, claws and a long bony tail like a reptile.
+    - |
+      **Hook:** Reptile side "**TTC**": **T**eeth, **T**ail, **C**laws. Bird side "**FWB**": **F**eathers, **W**ings, **B**eak. Imagine a crow with a lizard's tail and a toothy grin.
+
+2021-153-q14:
+  a: |
+    **Neurotransmitters** are **chemical messengers** released from the axon terminal of a neuron that carry the nerve impulse across a **synapse** to the next neuron, muscle or gland.
+
+    **Mechanism:**
+    1. Stored in **synaptic vesicles** in the synaptic knob.
+    2. When an impulse arrives, **Ca²⁺ enters** and vesicles release the transmitter into the synaptic cleft (exocytosis).
+    3. It binds to **receptors** on the post-synaptic membrane, opening ion channels and producing an excitatory or inhibitory potential.
+    4. It is then removed by **enzymes** (acetylcholinesterase) or **reuptake**.
+
+    **Types and examples:**
+    - **Acetylcholine:** neuromuscular junctions, parasympathetic nerves.
+    - **Biogenic amines:** noradrenaline, adrenaline, **dopamine**, **serotonin**, histamine.
+    - **Amino acids:** **glutamate** (main excitatory), **GABA** and glycine (inhibitory).
+    - **Neuropeptides:** endorphins, enkephalins, substance P.
+    - **Gases:** nitric oxide.
+
+    **Importance:** low dopamine causes **Parkinson's disease**; low acetylcholine is linked to **Alzheimer's**; serotonin imbalance to depression.
+  more:
+    - |
+      **In simple words:** Nerve cells do not touch each other. A neurotransmitter is the chemical "boat" that ferries the message across the tiny gap between them.
+    - |
+      **Hook:** "**ACh** moves muscles, **Dopamine** rewards, **Serotonin** soothes, **GABA** brakes, **Glutamate** accelerates." Nerve gas and some pesticides kill by blocking the enzyme that clears acetylcholine.
+
+2021-153-q15:
+  a: |
+    Both are forms of **gametogenesis** with multiplication, growth and maturation phases and meiosis. Differences:
+
+    | Feature | Spermatogenesis | Oogenesis |
+    |---|---|---|
+    | Site | Seminiferous tubules of testis | Ovary |
+    | Starts | At puberty, continues through life | Before birth (foetal life); completed only after fertilisation |
+    | Growth phase | Short | Very long; much yolk stored |
+    | Products of one primary cell | **4 functional sperms** | **1 ovum + 3 polar bodies** |
+    | Division of cytoplasm | Equal | Unequal |
+    | Resting stages | None | Arrested at prophase I (till puberty) and metaphase II (till fertilisation) |
+    | Further change | Spermatids change to sperms by **spermiogenesis** | No such metamorphosis |
+    | Gamete | Small, motile, little cytoplasm | Large, non-motile, with food reserve |
+    | Number | Millions daily | One per month; about 400–500 in a lifetime |
+
+    **Similarity:** both produce haploid gametes from diploid germ cells through two meiotic divisions.
+  more:
+    - |
+      **In simple words:** The testis makes huge numbers of tiny swimmers, four from each starting cell. The ovary invests everything in one big, well-stocked egg and throws away the spare nuclei as polar bodies.
+    - |
+      **Hook:** "**Sperm: 4 small. Egg: 1 big + 3 thrown.**" Quantity versus quality.
+
+2021-153-q16:
+  a: |
+    *Read as RasMol.*
+
+    **RasMol** (Raster Molecules) is a free **molecular visualisation software** used to view the **three-dimensional structure** of biological macromolecules such as proteins, DNA, RNA and small molecules.
+
+    - Developed by **Roger Sayle** in the early 1990s.
+    - Reads atomic coordinate files, mainly from the **Protein Data Bank (PDB format)**.
+    - **Display styles:** wireframe, backbone, sticks, ball-and-stick, **spacefill**, ribbons, strands and cartoons.
+    - **Colour schemes:** by atom (CPK), chain, residue, secondary structure (helix, sheet), temperature.
+    - The molecule can be **rotated, zoomed, sliced and labelled**; has a **command line** for selecting particular atoms, residues or chains and measuring distances and angles.
+    - Works on ordinary computers (Windows, Linux, Mac) and produces publication-quality images.
+
+    **Uses:** teaching structural biology, studying active sites and ligand binding, comparing structures, drug design and bioinformatics.
+  more:
+    - |
+      **In simple words:** RasMol is a 3-D viewer for molecules. Load a protein file and you can spin it round on screen, colour its parts and look at where a drug fits.
+    - |
+      **Hook:** "**Ras**ter **Mol**ecules = Google Earth for proteins." Input = PDB file; output = a picture you can turn with the mouse.
+
+2021-153-q17:
+  a: |
+    **Polytene chromosomes** are **giant chromosomes** found in the **salivary glands of dipteran larvae** (e.g. *Drosophila*, *Chironomus*); also in gut, Malpighian tubules and rectum of these larvae.
+
+    - Discovered by **E. G. Balbiani (1881)**; named by Koller.
+
+    **Formation:** by **endomitosis (endoreduplication)**: the DNA replicates many times without separation of strands or cell division. About 1,000 or more chromatids (chromonemata) lie side by side, so the chromosome is many times thicker and longer.
+
+    **Structure:**
+    - **Somatic pairing:** homologous chromosomes are closely paired, so the number appears haploid.
+    - All chromosomes are joined at a common **chromocentre** by their centromeres.
+    - Show alternating **dark bands** (tightly coiled DNA) and light **interbands**.
+    - **Chromosome puffs / Balbiani rings:** swollen regions where DNA uncoils for active **RNA synthesis** (gene transcription).
+
+    **Significance:**
+    - Used for **cytological mapping of genes** and detecting deletions, inversions and duplications.
+    - Puffs show gene activity at different stages of development.
+  more:
+    - |
+      **In simple words:** In fruit-fly larvae the chromosome copies itself again and again but the copies stay stuck together, like a thick rope made of a thousand threads. That makes it big enough to study easily under a light microscope.
+    - |
+      **Hook:** "**Poly-tene = many threads.**" Bands are closed books, puffs are open books being read (genes switched on).
+
+2021-153-q18:
+  a: |
+    **Coral reefs** are massive limestone structures built by colonies of coral polyps (Cnidaria) with their symbiotic algae (**zooxanthellae**) in warm, shallow, clear seas. They are called the **"rainforests of the sea"**.
+
+    **Importance to the marine ecosystem:**
+    1. **Biodiversity hotspots:** occupy less than 1% of the ocean floor but support about **25% of marine species** (fishes, molluscs, crustaceans, sponges, echinoderms).
+    2. **Habitat, shelter and nursery:** provide breeding, spawning and nursery grounds for many fishes and invertebrates.
+    3. **High productivity:** zooxanthellae carry out photosynthesis, making reefs highly productive in nutrient-poor tropical waters.
+    4. **Food webs:** form the base of complex food chains that support reef fisheries.
+    5. **Nutrient recycling:** efficient cycling of nitrogen, phosphorus and carbon.
+    6. **Coastal protection:** act as natural breakwaters, reducing wave energy, storm and tsunami damage, and protecting lagoons, seagrass beds and mangroves.
+    7. **Carbon and calcium cycles:** fix calcium carbonate; build islands and atolls (e.g. **Lakshadweep**).
+    8. **Indicators:** sensitive to temperature and pollution, so they signal the health of the sea (**coral bleaching**).
+    9. **Human benefits:** fisheries, tourism, medicines from reef organisms.
+
+    **Threats:** warming and bleaching, ocean acidification, pollution, destructive fishing, coral mining. Indian reefs: Gulf of Mannar, Gulf of Kachchh, Andaman and Nicobar, Lakshadweep.
+  more:
+    - |
+      **In simple words:** A coral reef is an underwater city built by tiny animals. It gives homes and food to a quarter of all sea life and shields the coast from waves.
+    - |
+      **Hook: "HNPC"** → **H**ome, **N**ursery, **P**roductivity, **C**oast guard. When the sea gets too warm the corals throw out their coloured algae and turn white: that is bleaching.
+
+2021-153-q19:
+  a: |
+    **ELISA = Enzyme-Linked Immunosorbent Assay**, developed by Engvall and Perlmann (1971).
+
+    **Principle:** it is based on the **specific binding of antigen and antibody**. One of them is fixed to a solid surface (microtitre plate well); the antibody used for detection is **linked to an enzyme** (horseradish peroxidase or alkaline phosphatase). When a colourless **substrate** is added, the enzyme converts it to a **coloured product**. The intensity of colour, read in an ELISA reader, is proportional to the amount of antigen or antibody in the sample.
+
+    **Forms of ELISA:**
+
+    1. **Direct ELISA:** antigen is coated on the well; an enzyme-labelled **primary antibody** is added directly. Quick but less sensitive.
+
+    2. **Indirect ELISA** (detects **antibody**): antigen coated → patient serum (primary antibody) → enzyme-labelled **secondary antibody** (anti-immunoglobulin) → substrate. Used in **HIV** testing.
+
+    3. **Sandwich ELISA** (detects **antigen**): capture antibody coated → sample antigen → enzyme-labelled second antibody; the antigen is "sandwiched". Used for hormones (**hCG pregnancy test**), hepatitis B antigen.
+
+    4. **Competitive ELISA:** sample antigen competes with labelled or coated antigen for a limited amount of antibody; **more antigen in the sample gives less colour**.
+
+    **Applications:** diagnosis of HIV, hepatitis, dengue, COVID-19 antibodies; hormone assays; detection of food allergens and plant viruses.
+  more:
+    - |
+      **In simple words:** ELISA is a colour test. If the germ's protein or the antibody you are looking for is present, an enzyme stuck to it turns the liquid coloured. Deeper colour means more of it.
+    - |
+      **Hook: "DISC"** → **D**irect, **I**ndirect, **S**andwich, **C**ompetitive. Indirect looks for anti**body** (I for immune response), Sandwich looks for anti**gen**. In competitive ELISA only, less colour means positive.
+
+2021-153-q20:
+  a: |
+    The **cell cycle** is the ordered sequence of events by which a cell grows, duplicates its DNA and divides into two daughter cells. A human cell in culture takes about **24 hours**.
+
+    **A. Interphase** (about 95% of the cycle; cell prepares for division)
+
+    1. **G₁ phase (first gap):** cell grows, synthesises RNA and proteins, organelles increase. DNA content 2C. Longest and most variable phase.
+    2. **S phase (synthesis):** **DNA replication**; DNA doubles from 2C to 4C but chromosome number stays 2n. Histones are made; centrioles duplicate.
+    3. **G₂ phase (second gap):** further growth; synthesis of tubulin and proteins for spindle; cell checks DNA.
+
+    **G₀ (quiescent stage):** cells that stop dividing leave G₁ and rest (nerve cells, heart muscle).
+
+    **B. M phase (mitotic phase)**
+
+    1. **Karyokinesis** (division of nucleus): **prophase** (chromosomes condense, spindle forms), **metaphase** (chromosomes at equator), **anaphase** (chromatids separate to poles), **telophase** (nuclei re-form).
+    2. **Cytokinesis:** division of cytoplasm (furrow in animals, cell plate in plants).
+
+    **Regulation:** controlled by **cyclins and cyclin-dependent kinases (CDKs)** at **checkpoints**: G₁/S (restriction point), G₂/M and the spindle (metaphase) checkpoint. The p53 protein stops the cycle if DNA is damaged. Failure of control leads to **cancer**.
+  more:
+    - |
+      **In simple words:** A cell's life runs in a loop: grow, copy the DNA, grow a little more and check, then split. Guards at checkpoints stop the loop if something is wrong.
+    - |
+      **Hook:** "**G**o → **S**ynthesise → **G**et ready → **M**ultiply" (G₁, S, G₂, M). For mitosis: "**PMAT**". Cancer is simply a cell cycle with broken brakes.
+
+2021-153-q21:
+  a: |
+    Both striated (skeletal) and cardiac muscles show cross-striations, but they differ as follows:
+
+    | Feature | Striated (skeletal) muscle | Cardiac muscle |
+    |---|---|---|
+    | Location | Attached to bones (limbs, body wall, tongue) | Wall of the heart only |
+    | Shape of fibres | Long, cylindrical, **unbranched** | Short, cylindrical, **branched** and interconnected |
+    | Nuclei | **Many**, peripheral (syncytium) | **One** (rarely two), central |
+    | Intercalated discs | **Absent** | **Present** (with gap junctions and desmosomes) |
+    | Control | **Voluntary** (somatic nerves) | **Involuntary** (autonomic nerves) |
+    | Origin of contraction | Neurogenic: needs nerve impulse | **Myogenic:** self-excitatory (pacemaker) |
+    | Contraction | Quick and powerful | Rhythmic and continuous |
+    | Fatigue | Fatigues soon | **Never fatigues** |
+    | Refractory period | Short; can be tetanised | Long; cannot be tetanised |
+    | Mitochondria and blood supply | Moderate | Very rich |
+    | Sarcoplasmic reticulum, T-tubules | Well developed; triads | Less developed; diads |
+    | Regeneration | Limited (satellite cells) | Almost none |
+
+    **Similarity:** both have actin and myosin arranged in sarcomeres, giving light and dark bands.
+  more:
+    - |
+      **In simple words:** Arm muscle works when you order it and gets tired. Heart muscle works on its own, all your life, and never rests. Its branched, linked cells make the whole heart squeeze together.
+    - |
+      **Hook:** Cardiac = "**B**ranched, **I**ntercalated discs, **I**nvoluntary, **S**ingle nucleus" (BIIS). Skeletal = straight, many nuclei, willed.
+
+2021-153-q22:
+  a: |
+    The **genetic code** is the relationship between the sequence of bases in mRNA and the sequence of amino acids in a protein.
+
+    **Characteristics:**
+    1. **Triplet:** each codon has **three bases**; 4³ = **64 codons** for 20 amino acids.
+    2. **Degenerate (redundant):** most amino acids are coded by **more than one codon** (leucine, serine, arginine have six each). Only methionine (AUG) and tryptophan (UGG) have a single codon.
+    3. **Unambiguous (specific):** one codon codes for **only one** amino acid.
+    4. **Non-overlapping:** each base belongs to only one codon.
+    5. **Commaless:** read continuously without gaps or punctuation between codons.
+    6. **Universal:** the same codon means the same amino acid in nearly all organisms (exceptions: mitochondria, some protozoa).
+    7. **Start codon:** **AUG** (methionine) initiates translation; GUG rarely.
+    8. **Stop (nonsense) codons:** **UAA, UAG, UGA** do not code for any amino acid and end the chain. So 61 are sense codons.
+    9. **Polarity:** always read in the **5′ → 3′** direction.
+    10. **Wobble:** the third base of a codon pairs loosely (Crick's wobble hypothesis), explaining degeneracy.
+    11. **Collinearity:** the order of codons matches the order of amino acids.
+
+    Worked out by **Nirenberg, Matthaei, Khorana and Ochoa**.
+  more:
+    - |
+      **In simple words:** The cell's language has four letters and only three-letter words. There are 64 words for 20 meanings, so several words mean the same thing, but no word has two meanings.
+    - |
+      **Hook: "TUNDUC"** → **T**riplet, **U**niversal, **N**on-overlapping, **D**egenerate, **U**nambiguous, **C**ommaless. Stop codons: "**U A**re **A**way, **U A**re **G**one, **U G**o **A**way" (UAA, UAG, UGA).
+
+2021-153-q23:
+  a: |
+    Viruses are **obligate intracellular parasites**: they multiply only inside living host cells, using the host's ribosomes, enzymes and energy.
+
+    **General steps of viral replication:**
+    1. **Attachment (adsorption):** viral surface proteins bind to specific receptors on the host cell (HIV gp120 to CD4).
+    2. **Penetration:** by injection of nucleic acid (phages), endocytosis or membrane fusion (animal viruses).
+    3. **Uncoating:** the capsid is removed, releasing the genome.
+    4. **Biosynthesis:** the viral genome is replicated and viral mRNA is translated into early proteins (enzymes) and late proteins (capsid).
+    5. **Assembly (maturation):** genome and capsid proteins assemble into new virions.
+    6. **Release:** by **lysis** of the cell (naked viruses, phages) or by **budding** (enveloped viruses).
+
+    **Replication in bacteriophages:**
+    - **Lytic cycle (virulent phages, T₄):** adsorption → injection of DNA → host DNA degraded → synthesis of phage DNA and proteins → assembly → lysis, releasing 100–200 phages in about 25 minutes.
+    - **Lysogenic cycle (temperate phages, lambda):** phage DNA integrates into the bacterial chromosome as a **prophage**, replicates with it, and may later be induced (UV) to enter the lytic cycle.
+
+    **Strategies by genome type (Baltimore):**
+    - **dsDNA viruses** (herpes, adeno): replicate in the nucleus using host RNA polymerase.
+    - **(+) ssRNA viruses** (polio, corona): genome acts directly as mRNA; RNA-dependent RNA polymerase copies it.
+    - **(−) ssRNA viruses** (influenza, rabies): carry their own RNA polymerase to make mRNA.
+    - **Retroviruses** (HIV): **reverse transcriptase** makes DNA from RNA; DNA integrates as a provirus.
+
+    **Significance:** each step is a target for antiviral drugs (e.g. reverse transcriptase and protease inhibitors).
+  more:
+    - |
+      **In simple words:** A virus is a set of instructions in a coat. It lands on a cell, slips its instructions inside, forces the cell to make thousands of copies, and the copies break out to infect more cells.
+    - |
+      **Hook: "A-P-U-B-A-R"** → **A**ttach, **P**enetrate, **U**ncoat, **B**iosynthesis, **A**ssemble, **R**elease. Lytic = "hit and run"; lysogenic = "sleeper agent".
+
+2021-153-q24:
+  a: |
+    **A. Respiratory disturbances (abnormal states)**
+    1. **Hypoxia:** shortage of oxygen at tissue level. Types: hypoxic (high altitude), anaemic (low haemoglobin, CO poisoning), stagnant (poor circulation), histotoxic (cyanide).
+    2. **Asphyxia:** hypoxia with rise in CO₂ (choking, drowning).
+    3. **Dyspnoea:** difficult or laboured breathing.
+    4. **Apnoea:** temporary stoppage of breathing.
+    5. **Cyanosis:** bluish skin due to excess reduced haemoglobin.
+    6. **Mountain sickness:** headache, nausea, breathlessness at high altitude due to low oxygen.
+    7. **Carbon monoxide poisoning:** CO binds haemoglobin about 200 times more strongly than O₂, forming carboxyhaemoglobin.
+    8. **Caisson disease (bends):** nitrogen bubbles form in blood when divers surface too fast.
+
+    **B. Respiratory diseases**
+    1. **Asthma:** allergic inflammation and spasm of bronchi and bronchioles; wheezing and difficulty in breathing.
+    2. **Bronchitis:** inflammation of bronchi with excess mucus and cough; common in smokers.
+    3. **Emphysema:** alveolar walls break down, reducing the respiratory surface; mainly from cigarette smoking. Bronchitis and emphysema together form **COPD**.
+    4. **Pneumonia:** infection of alveoli (*Streptococcus pneumoniae*, *Haemophilus influenzae*), which fill with fluid.
+    5. **Tuberculosis:** *Mycobacterium tuberculosis*; chronic cough, blood in sputum, fever, weight loss.
+    6. **Occupational lung diseases:** **silicosis**, **asbestosis**, pneumoconiosis (coal dust) causing fibrosis of lung tissue.
+    7. **Lung cancer:** chiefly due to tobacco smoke.
+    8. **Common cold, influenza, COVID-19:** viral infections of the respiratory tract; diphtheria and whooping cough are bacterial.
+
+    **Prevention:** avoid smoking and pollution, use protective masks at work, vaccination (BCG, DPT, pneumococcal).
+  more:
+    - |
+      **In simple words:** Breathing trouble comes in two kinds. Either the body is not getting enough oxygen because of the situation (altitude, CO, diving), or the airways and air sacs themselves are diseased.
+    - |
+      **Hook:** Diseases "**A-B-E-P-T**": **A**sthma (airways narrow), **B**ronchitis (airways inflamed), **E**mphysema (air sacs burst), **P**neumonia (air sacs flooded), **T**B (lung eaten by bacteria).
+
+2021-153-q25:
+  a: |
+    **Renewable energy resources** are those that are **naturally replenished** and are practically inexhaustible; they cause little pollution compared with fossil fuels.
+
+    **1. Solar energy**
+    - Used as heat (solar cookers, water heaters, dryers) and as electricity through **photovoltaic cells** and solar thermal plants.
+    - Abundant in India; examples: Cochin International Airport (first fully solar-powered airport), Bhadla Solar Park.
+
+    **2. Wind energy**
+    - Wind turns turbines of wind farms. Tamil Nadu and Gujarat lead; in Kerala, Ramakkalmedu and Kanjikode.
+
+    **3. Hydropower**
+    - Energy of falling water turns turbines (Idukki in Kerala). Small and micro hydel projects have less ecological impact.
+
+    **4. Biomass energy**
+    - Firewood, crop residues, **biogas** (methane from dung and waste by anaerobic digestion), **bioethanol** and **biodiesel** (Jatropha).
+
+    **5. Tidal and wave energy**
+    - Rise and fall of tides and motion of waves drive turbines (potential in Gulf of Kachchh, Sundarbans; wave energy plant trial at Vizhinjam).
+
+    **6. Ocean thermal energy (OTEC)**
+    - Uses the temperature difference between warm surface water and cold deep water.
+
+    **7. Geothermal energy**
+    - Heat of the Earth's interior from hot springs and geysers (Puga valley, Ladakh; Manikaran).
+
+    **8. Hydrogen and fuel cells**
+    - Green hydrogen made using renewable electricity; a clean fuel.
+
+    **Advantages:** inexhaustible, low pollution and greenhouse emissions, energy security, suited to remote areas.
+    **Limitations:** intermittent supply, high initial cost, need for storage and land.
+  more:
+    - |
+      **In simple words:** Renewable energy comes from sources that nature keeps refilling: sunshine, wind, flowing water, plant matter, tides and the Earth's heat. Use them today and they are back tomorrow.
+    - |
+      **Hook: "SWH-BTG"** → **S**olar, **W**ind, **H**ydro, **B**iomass, **T**idal, **G**eothermal. Coal is like spending savings; renewables are like living on a salary.
+
+2021-153-q26:
+  a: |
+    **Barriers** are physical, climatic or biological factors that **prevent or restrict the dispersal** of animals from one area to another. They explain discontinuous distribution and the different faunas of zoogeographical regions.
+
+    **1. Physical (topographic) barriers**
+    - **Land masses:** barriers to aquatic animals (the Isthmus of Panama separates Atlantic and Pacific marine faunas).
+    - **Water bodies:** oceans, seas and large rivers are barriers to terrestrial animals; amphibians cannot cross salt water (hence absent on oceanic islands).
+    - **Mountains:** high ranges like the **Himalayas** separate the Oriental and Palaearctic faunas.
+    - **Deserts:** the **Sahara** separates the Ethiopian from the Palaearctic fauna.
+    - **Large forests:** barriers to grassland animals; open land is a barrier to forest dwellers.
+    - **Salinity and depth:** fresh water is a barrier for marine forms and vice versa; deep sea separates shallow-water forms.
+
+    **2. Climatic barriers**
+    - **Temperature:** most important; reptiles and amphibians are limited to warmer regions; polar bears to the Arctic.
+    - **Moisture / humidity / rainfall:** amphibians and snails need moist places.
+    - **Light:** limits deep-sea and cave distribution.
+
+    **3. Biological barriers**
+    - **Food:** absence of a suitable food plant or prey (koala and eucalyptus; silkworm and mulberry).
+    - **Predators, competitors, parasites and diseases:** the tsetse fly restricts cattle and horses in parts of Africa.
+    - **Vegetation** type and lack of nesting sites.
+    - **Physiological and behavioural limits:** poor powers of dispersal, homing tendency.
+
+    **Related ideas:** means of crossing barriers are **corridors** (land bridges like Bering), **filter bridges** and **sweepstake routes** (chance rafting to islands). **Wallace's line** between Bali and Lombok marks a deep-water barrier between Oriental and Australian faunas.
+  more:
+    - |
+      **In simple words:** Animals do not live everywhere because something stops them spreading: a sea, a mountain, a desert, the wrong climate, no food or a dangerous enemy.
+    - |
+      **Hook: "PCB"** → **P**hysical (sea, mountain, desert), **C**limatic (heat, moisture), **B**iological (food, foes). Kangaroos stayed in Australia because the sea is their wall.
+
+2021-153-q27:
+  a: |
+    **Biosphere reserves** are large, internationally recognised protected areas of representative ecosystems, set up under UNESCO's **Man and the Biosphere (MAB) Programme** (1971), to conserve biodiversity together with the **sustainable development of local people**.
+
+    **Zones:**
+    1. **Core zone:** strictly protected; no human activity; conserves genetic diversity.
+    2. **Buffer zone:** surrounds the core; research, education, limited tourism allowed.
+    3. **Transition (manipulation) zone:** outermost; settlements, farming and sustainable use in cooperation with local communities.
+
+    **Functions:** conservation, development and logistic support (research, monitoring, education).
+
+    **In India:** 18 biosphere reserves; first was **Nilgiri (1986)**. Others include Nanda Devi, Sundarbans, Gulf of Mannar and **Agasthyamala** (Kerala–Tamil Nadu).
+
+    **Differences:**
+
+    | Feature | Biosphere reserve | National park | Wildlife sanctuary |
+    |---|---|---|---|
+    | Aim | Conserve the **whole ecosystem** with people | Protect wildlife **and its habitat** | Protect **particular species** of wildlife |
+    | Legal basis | MAB programme; no separate Act | Wildlife (Protection) Act 1972 | Wildlife (Protection) Act 1972 |
+    | Size | Very large | Medium | Smaller |
+    | Boundaries | Zoned: core, buffer, transition | Fixed by legislation | Not always sharply defined |
+    | Human activity | Allowed in buffer and transition zones; tribal life protected | **Not allowed** (no grazing, private rights) | **Limited** activities allowed (grazing, collection of minor produce) |
+    | Focus | Ecosystem, genetic diversity, culture | Flora, fauna, landscape | Species oriented |
+    | Research | Major objective | Limited | Limited |
+
+    A biosphere reserve may include national parks and sanctuaries within it (Nilgiri BR includes Silent Valley, Mudumalai, Bandipur, Wayanad).
+  more:
+    - |
+      **In simple words:** A sanctuary protects certain animals, a national park protects the animals and their home with people kept out, and a biosphere reserve protects the whole landscape along with the people living in it.
+    - |
+      **Hook:** "**Sanctuary = species, Park = place, Biosphere = people too.**" Zones from the centre outwards: **C-B-T** (Core, Buffer, Transition), like the layers of an egg: yolk untouched, white for study, shell where people live.
+
+2021-153-q28:
+  a: |
+    ***Plasmodium*** is a sporozoan blood parasite causing **malaria**. Its life cycle is **digenetic**: asexual phase in **man (intermediate host)** and sexual phase in the **female *Anopheles* mosquito (definitive host)**.
+
+    **A. Cycle in man (schizogony)**
+
+    1. **Infection:** an infected mosquito bites and injects **sporozoites** with its saliva.
+    2. **Pre-erythrocytic (liver) schizogony:** sporozoites enter **liver cells** within 30 minutes, grow into schizonts and divide to form **merozoites**. In *P. vivax* some remain dormant as **hypnozoites**, causing relapse.
+    3. **Erythrocytic schizogony:** merozoites enter **RBCs** and pass through the **trophozoite (signet ring)** and amoeboid stages, then form a **schizont** which divides into merozoites. The RBC bursts, releasing merozoites and the toxin **haemozoin**, causing **chill and fever every 48 hours** (*P. vivax*) . Merozoites attack fresh RBCs.
+    4. **Gametocyte formation:** some merozoites develop into **male (micro-) and female (macro-) gametocytes** in RBCs; they develop further only in the mosquito.
+
+    **B. Cycle in mosquito (sexual cycle and sporogony)**
+
+    5. When a female *Anopheles* sucks blood, gametocytes reach its stomach.
+    6. **Gametogenesis:** the microgametocyte forms 6–8 motile microgametes by **exflagellation**; the macrogametocyte forms one macrogamete.
+    7. **Fertilisation** forms a **zygote**, which becomes a motile **ookinete**.
+    8. The ookinete bores through the stomach wall and forms an **oocyst**.
+    9. **Sporogony:** the oocyst produces thousands of **sporozoites**, which migrate to the **salivary glands**. The mosquito is now infective.
+
+    **Species:** *P. vivax* (benign tertian), *P. falciparum* (malignant tertian, most dangerous), *P. malariae* (quartan), *P. ovale*.
+
+    **Control:** destroy mosquito breeding sites, bed nets, *Gambusia* fish; drugs such as chloroquine and artemisinin combinations.
+  more:
+    - |
+      **In simple words:** The parasite needs two hosts. In people it hides in the liver, then bursts red blood cells in waves, which gives the regular fever. In the mosquito it mates and makes new infective forms that wait in the saliva for the next bite.
+    - |
+      **Hook:** "**S**pit → **L**iver → **R**BC → **G**ametocytes → **M**osquito gut → **S**pit." (Sporozoite, Liver schizont, RBC cycle, Gametocyte, then back to sporozoite.) Sexual part in the mosquito, so the mosquito is the real (definitive) host.
+
+2021-153-q29:
+  a: |
+    **Ribosomes** are ribonucleoprotein particles that are the sites of **protein synthesis**. Prokaryotes have **70S** ribosomes; the cytoplasm of eukaryotes has **80S** ribosomes.
+
+    | Feature | Prokaryotic ribosome | Eukaryotic ribosome |
+    |---|---|---|
+    | Sedimentation coefficient | **70S** | **80S** |
+    | Subunits | **50S + 30S** | **60S + 40S** |
+    | Size and mass | Smaller (about 20 nm; 2.7 million daltons) | Larger (about 25 nm; 4.2 million daltons) |
+    | rRNA in large subunit | **23S and 5S** | **28S, 5.8S and 5S** |
+    | rRNA in small subunit | **16S** | **18S** |
+    | Number of proteins | About 55 (34 in 50S, 21 in 30S) | About 80 (about 47 in 60S, 33 in 40S) |
+    | RNA : protein ratio | About 60 : 40 | About 50 : 50 |
+    | Location | Free in cytoplasm; also on mRNA as polysomes | Free in cytoplasm and **bound to ER and nuclear envelope** |
+    | Site of formation | Cytoplasm (no nucleolus) | **Nucleolus** |
+    | Also found in | Mitochondria and chloroplasts of eukaryotes | Cytoplasm only |
+    | Initiating amino acid | **Formyl-methionine (fMet)** | Methionine |
+    | mRNA binding | **Shine–Dalgarno sequence** pairs with 16S rRNA | Binds the 5′ cap and scans to AUG (Kozak sequence) |
+    | Initiation factors | Three (IF1, IF2, IF3) | Many (eIFs) |
+    | Sensitivity to antibiotics | Inhibited by **streptomycin, tetracycline, chloramphenicol, erythromycin** | Not affected by these; inhibited by **cycloheximide** |
+    | Coupling | Transcription and translation occur together | Separated in space and time |
+
+    **Similarities:** both have two subunits that join in the presence of **Mg²⁺**, contain rRNA and proteins, have A, P and E sites, and the **peptidyl transferase** activity lies in the rRNA of the large subunit (a ribozyme).
+
+    **Importance:** the difference allows antibiotics to kill bacteria without harming human ribosomes. (S = Svedberg unit; values are not additive because they depend on shape as well as mass.)
+  more:
+    - |
+      **In simple words:** Both are the cell's protein-making machines built from two pieces. The bacterial one is the smaller model (70S), ours is the bigger model (80S), and many antibiotics jam only the small model.
+    - |
+      **Hook:** "**Pro = 70 (50 + 30), Eu = 80 (60 + 40).**" Odd tens for prokaryotes, even tens for eukaryotes. And remember 50 + 30 is not 80: Svedberg units do not add up.
+
+2021-153-q30:
+  a: |
+    **Asexual reproduction** is the production of offspring from a **single parent without the formation and fusion of gametes**. The offspring are genetically identical (clones). It is common in lower invertebrates.
+
+    **1. Binary fission**
+    - The body divides into two equal halves.
+    - Simple (*Amoeba*), transverse (*Paramecium*, *Planaria*), longitudinal (*Euglena*, some sea anemones).
+
+    **2. Multiple fission (schizogony / sporulation)**
+    - The nucleus divides repeatedly and many daughter cells form at once: *Plasmodium*, *Amoeba* under unfavourable conditions (inside a cyst).
+
+    **3. Budding**
+    - A small outgrowth (bud) develops on the parent, grows and separates.
+    - **Exogenous budding:** *Hydra*, corals, sponges, some tunicates; in colonial forms buds stay attached (*Obelia*).
+    - **Endogenous budding (gemmule formation):** freshwater sponges like *Spongilla* form internal buds called **gemmules** with archaeocytes inside a resistant coat, to survive drought and cold. Bryozoans form similar **statoblasts**.
+
+    **4. Fragmentation**
+    - The body breaks into pieces and each grows into a new individual: sponges, sea anemones, some flatworms and annelids.
+
+    **5. Regeneration**
+    - Rebuilding a whole animal from a part: *Planaria*, *Hydra*, starfish arm with part of the central disc. **Autotomy** followed by regeneration is seen in echinoderms.
+
+    **6. Strobilation**
+    - Transverse segmentation of the body into a pile of discs: the scyphistoma of ***Aurelia*** forms **ephyra** larvae; also the proglottid formation in tapeworms.
+
+    **7. Parthenogenesis** (development of an unfertilised egg)
+    - Often treated with asexual methods: rotifers, aphids, drones of honey bee.
+
+    **8. Polyembryony and larval multiplication**
+    - Sporocysts and rediae of the liver fluke multiply asexually.
+
+    **Significance:** rapid multiplication, needs only one parent, keeps favourable characters; but gives **no genetic variation**, so adaptability is low.
+  more:
+    - |
+      **In simple words:** Many simple animals do not need a partner. They can split in two, grow a baby as a bud, break into pieces that each regrow, or pack cells in a survival capsule that hatches later.
+    - |
+      **Hook: "FBF-RSG"** → **F**ission, **B**udding, **F**ragmentation, **R**egeneration, **S**trobilation, **G**emmules. Examples: *Amoeba* splits, *Hydra* buds, *Planaria* regrows, *Aurelia* stacks plates, *Spongilla* packs gemmules.
+
+2021-153-q31:
+  a: |
+    **Polymerase Chain Reaction (PCR)** is an in vitro technique to **amplify a specific DNA segment** into millions of copies in a few hours. Invented by **Kary Mullis (1983)**; Nobel Prize 1993.
+
+    **Requirements:**
+    - **Template DNA** containing the target sequence.
+    - Two **primers** (short oligonucleotides, forward and reverse) complementary to the ends of the target.
+    - ***Taq* DNA polymerase:** heat-stable enzyme from *Thermus aquaticus*.
+    - **dNTPs** (dATP, dGTP, dCTP, dTTP), buffer with **Mg²⁺**.
+    - A **thermal cycler**.
+
+    **Steps of each cycle:**
+    1. **Denaturation (about 94 °C):** the double-stranded DNA separates into single strands.
+    2. **Annealing (50–60 °C):** primers bind to their complementary sequences on each strand.
+    3. **Extension (72 °C):** *Taq* polymerase adds nucleotides to the 3′ end of the primers, making new strands.
+
+    Each cycle **doubles** the DNA. After n cycles there are **2ⁿ copies**; 30 cycles give about a billion copies. The product is checked by agarose gel electrophoresis.
+
+    **Variants:** **RT-PCR** (RNA is first copied to cDNA by reverse transcriptase), **real-time/quantitative PCR**, multiplex PCR, nested PCR.
+
+    **Applications:**
+    1. **Medical diagnosis:** detection of pathogens such as HIV, TB, hepatitis and **COVID-19** (RT-PCR) even at very low levels.
+    2. **Genetic disorders and cancer:** detecting mutations; prenatal diagnosis.
+    3. **Forensic science:** **DNA fingerprinting** from tiny samples of blood or hair; paternity testing.
+    4. **Molecular biology:** gene cloning, sequencing, site-directed mutagenesis, gene expression studies.
+    5. **Evolution and wildlife:** DNA from fossils and museum specimens; **DNA barcoding**, species identification in wildlife crime, sexing of birds.
+    6. **Agriculture:** detection of GM crops and plant pathogens; marker-assisted selection.
+  more:
+    - |
+      **In simple words:** PCR is a photocopier for DNA. Heat opens the DNA, cooling lets short starter pieces stick, and an enzyme copies. Repeat 30 times and one piece becomes a billion.
+    - |
+      **Hook: "DAE" at "94–55–72"** → **D**enature, **A**nneal, **E**xtend. The enzyme comes from a hot-spring bacterium, which is why it survives the boiling step.
+
+2021-153-q32:
+  a: |
+    **Plastic waste** is a major pollutant because plastics are **non-biodegradable**, persist for hundreds of years, choke drains, kill cattle and marine animals, release toxic gases (dioxins) when burnt, and break into **microplastics** that enter the food chain.
+
+    **Management: the waste hierarchy**
+
+    1. **Reduce (and refuse)**
+       - Avoid **single-use plastics** (carry bags, straws, cutlery); India banned identified single-use plastic items from **1 July 2022**; Kerala banned them from January 2020.
+       - Use cloth, jute or paper bags, steel and glass containers.
+
+    2. **Reuse**
+       - Reuse bottles and containers; refill systems.
+
+    3. **Recycle**
+       - **Segregation at source** and collection (in Kerala through the **Haritha Karma Sena** and Clean Kerala Company).
+       - Mechanical recycling into granules for new products; chemical recycling to monomers.
+       - Resin identification codes (1–7) help sorting; PET and HDPE are easily recycled.
+
+    4. **Recovery (alternative uses)**
+       - **Plastic in road laying:** shredded plastic mixed with bitumen (polymer-blended roads).
+       - **Co-processing in cement kilns** and waste-to-energy plants as fuel.
+       - **Pyrolysis** to produce fuel oil.
+
+    5. **Safe disposal**
+       - Scientific landfills for non-recyclable residue; no open burning.
+
+    **Policy and legal measures:**
+    - **Plastic Waste Management Rules, 2016** (amended 2021, 2022): minimum thickness of carry bags raised to 120 microns; **Extended Producer Responsibility (EPR)** makes producers, importers and brand owners collect back their plastic.
+    - Local bodies are responsible for collection systems; user fees and fines.
+
+    **Alternatives and research:** **bioplastics** (PLA, PHA, starch-based), compostable bags, plastic-degrading microbes (*Ideonella sakaiensis*).
+
+    **Public role:** awareness, green protocol at functions and festivals, beach and river clean-ups.
+  more:
+    - |
+      **In simple words:** Plastic never really goes away, so the best plan is to use less of it, use it again, recycle what is left, turn the rest into roads or fuel, and never burn or dump it in the open.
+    - |
+      **Hook: "5 R"** → **R**efuse, **R**educe, **R**euse, **R**ecycle, **R**ecover. In Kerala, the green-uniformed Haritha Karma Sena collecting clean plastic from homes is the system in action.
