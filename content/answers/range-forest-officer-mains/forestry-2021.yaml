@@ -1,0 +1,983 @@
+2021-156-q4:
+  a: |
+    | Regeneration period | Rotation period |
+    |---|---|
+    | The **time taken to regenerate** the whole of a periodic block or coupe: from the first regeneration (seeding) felling until the new crop is fully established and the last overwood is removed | The **planned number of years between the regeneration of a crop and its final felling** at a specified stage of maturity |
+    | Concerns one periodic block; it is a **part** of the rotation | Concerns the **whole life** of the crop |
+    | Usually short, e.g. 10–30 years | Long, e.g. 50–60 years for teak plantations in Kerala |
+
+    Number of periodic blocks = rotation ÷ regeneration period.
+  more:
+    - |
+      **In simple words:** Rotation is the full lifetime you allow a crop of trees before harvesting. Regeneration period is just the few years it takes to get the next generation of seedlings settled on that area.
+    - |
+      **Hook:** "Rotation = birth to harvest. Regeneration period = time to get the babies established." A 60-year rotation with a 20-year regeneration period gives 3 periodic blocks.
+
+2021-156-q5:
+  a: |
+    **De Liocourt's law (1898):** in a fully stocked, **uneven-aged (selection) forest**, the **number of trees in successive diameter classes forms a decreasing geometric series**. That is, the ratio between the number of trees in one diameter class and the next higher class is a **constant, q** (de Liocourt's quotient).
+
+    Number of trees: a, a/q, a/q², a/q³, …
+
+    - q usually lies between **1.3 and 2.0** (lower for good sites, wider classes give higher q).
+    - Plotted against diameter, it gives a **reverse-J shaped curve**.
+    - It is used to define the **normal growing stock** of a selection forest.
+  more:
+    - |
+      **In simple words:** In a natural mixed-age forest there are very many thin trees, fewer medium ones and very few giants, and the drop from each size class to the next is by the same proportion.
+    - |
+      **Hook:** "Halve it each step" (if q = 2): 160 trees, then 80, 40, 20, 10. The graph looks like a J written backwards.
+
+2021-156-q6:
+  a: |
+    A **silvicultural system** is a method of silvicultural procedure worked out in accordance with accepted principles, by which crops constituting forests are **tended, harvested and replaced by new crops** of distinctive forms.
+
+    **Important characters (features) of any silvicultural system:**
+    1. **Method of regeneration:** how the new crop is obtained: natural or artificial; from **seed (high forest)** or from **coppice**.
+    2. **Form (character) of the crop produced:** **even-aged (regular)** or **uneven-aged (irregular)**; pure or mixed.
+    3. **Pattern of felling / orderly arrangement of crops over the forest:** how felling is carried out in space and time (clear-felling in coupes, strips or groups, or selection of single trees), with attention to silviculture, protection and economic harvesting.
+    4. **Tending:** the cleanings, thinnings and other operations given to the crop during its life.
+
+    These together must suit the **silvicultural needs of the species** (light demander or shade bearer), **site protection** and the **objects of management**.
+  more:
+    - |
+      **In simple words:** Every system answers three questions: how do we get the young trees, what will the crop look like (all one age or mixed ages), and in what pattern do we cut the old trees?
+    - |
+      **Hook: "R-F-A"** → **R**egeneration method, **F**orm of crop, **A**rrangement of fellings. Clear-felling: planted, even-aged, whole coupe cut. Selection: natural, uneven-aged, scattered trees cut.
+
+2021-156-q7:
+  a: |
+    Based on the **position (layer) of the fuel burnt**, forest fires are classified as:
+
+    **1. Ground fire**
+    - Burns the **organic matter below the surface litter**: humus, peat, duff and roots.
+    - **Smoulders slowly** without flame, with little smoke; hard to detect and to put out.
+    - Kills roots and soil life; common in thick humus of temperate and high-altitude forests; rare in Kerala.
+
+    **2. Surface fire**
+    - Burns the **litter, dry leaves, grass, herbs and shrubs on the forest floor**.
+    - The **most common** type in India (dry deciduous forests in summer); spreads fast with wind.
+    - Kills seedlings and saplings, scorches tree bases.
+
+    **3. Crown fire**
+    - Burns the **crowns of trees and shrubs**, spreading from crown to crown, usually sustained by a surface fire.
+    - The **most destructive** and fastest; common in **coniferous forests** with resinous foliage (chir pine).
+    - Types: dependent and running (independent) crown fires.
+
+    (A **creeping fire** is a slow surface fire with low flame.)
+  more:
+    - |
+      **In simple words:** A fire can burn under the floor (ground fire), on the floor (surface fire) or in the roof (crown fire). The floor fire is the commonest; the roof fire is the deadliest.
+    - |
+      **Hook: "G-S-C = Ground, Surface, Crown" = "below, on, above".** Kerala's summer fires in Wayanad and Palakkad are nearly all surface fires.
+
+2021-156-q8:
+  a: |
+    **Form factor (F)** is the **ratio of the volume of a tree (or its part) to the volume of a cylinder** having the same length as the tree and a cross-section equal to that of the tree at a chosen height.
+
+    **F = V / (S × h)**, where V = tree volume, S = basal area at the reference height, h = tree height.
+
+    Since a tree tapers, F is less than 1 (commonly 0.3–0.6). It is used to calculate volume: **V = S × h × F**.
+
+    **Classes of form factor** (by the height at which the basal area is taken):
+
+    1. **Artificial form factor (breast-height form factor):** basal area measured at **breast height (1.37 m)**; volume refers to the whole tree. The most commonly used and easiest; but it varies with height, so it is not a true measure of tree form.
+    2. **Absolute form factor:** basal area measured at **any convenient height** (often ground level or stump height); volume refers only to the part of the tree **above that point**. Little used now.
+    3. **Normal (true) form factor:** basal area measured at a **fixed proportion of the tree's height** (e.g. 1/10th or 1/20th of total height). It compares trees of different heights fairly, but the height must be known before the girth can be measured, so it is inconvenient.
+
+    (Form factors are also named by the volume they cover: tree, stem, timber form factor.)
+  more:
+    - |
+      **In simple words:** A tree trunk is not a perfect cylinder; it narrows towards the top. The form factor says what fraction of the "imaginary cylinder" is real wood.
+    - |
+      **Hook: "A-A-N"** → **A**rtificial (at breast height), **A**bsolute (at any height), **N**ormal (at a fixed fraction of height). Do not confuse with form quotient, which is a ratio of two diameters (mid-height ÷ breast height).
+
+2021-156-q9:
+  a: |
+    **Wood seasoning** is the process of **drying timber under controlled conditions** to reduce its moisture content to a level suited to its end use (about 12% for most uses in India), with the least possible seasoning defects. Methods: **air seasoning** and **kiln seasoning** (also solar kilns, chemical seasoning).
+
+    **Benefits:** prevents shrinkage, warping and cracking in use; increases strength and durability; reduces weight; makes wood fit for painting, gluing and preservative treatment; resists fungal decay.
+
+    **Categories of wood based on seasoning behaviour (refractoriness)** (Indian classification, FRI):
+
+    **Class A: Highly refractory woods**
+    - Slow and difficult to season; very liable to cracking and splitting; need slow, careful drying with protection.
+    - Examples: **sal (*Shorea robusta*), laurel (*Terminalia tomentosa*), axlewood (*Anogeissus latifolia*), hopea, *Xylia***, *Mesua ferrea*, oak.
+
+    **Class B: Moderately refractory woods**
+    - Can be seasoned free from surface and end cracks with moderate care and some protection against rapid drying.
+    - Examples: **teak (*Tectona grandis*), rosewood (*Dalbergia latifolia*), sissoo, *Pterocarpus marsupium*, mango, *Lagerstroemia***, jack, *Adina*.
+
+    **Class C: Non-refractory woods**
+    - Can be dried rapidly without trouble, even in open air and sun; may be liable to discolouration (sap stain) if dried slowly.
+    - Examples: **deodar, chir pine, fir, *Bombax ceiba* (semul), *Boswellia*, *Ailanthus***, mulberry, rubber wood.
+  more:
+    - |
+      **In simple words:** Seasoning is drying wood properly so that furniture does not crack or twist later. Some woods are stubborn and crack easily if hurried (Class A), some need a little care (Class B) and some dry easily (Class C).
+    - |
+      **Hook:** "**A**ngry sal, **B**ehaved teak, **C**ool pine." Refractory means "resisting": the harder and denser the wood, the more it resists drying.
+
+2021-156-q10:
+  a: |
+    **Resins** are plant exudates insoluble in water but soluble in organic solvents; oleo-resins also contain essential oils, gum-resins contain gum. Major **broad-leaved** resin-yielding species of India:
+
+    | Scientific name | Family | Trade name of resin |
+    |---|---|---|
+    | ***Shorea robusta*** | Dipterocarpaceae | **Sal dammar** (ral, laldhuna) |
+    | ***Vateria indica*** | Dipterocarpaceae | **White dammar** (piney resin, Indian copal, vellapayin) |
+    | ***Canarium strictum*** | Burseraceae | **Black dammar** (kunthirikkam) |
+    | ***Boswellia serrata*** | Burseraceae | **Salai guggul** (Indian olibanum, Indian frankincense) |
+    | ***Commiphora wightii*** (*C. mukul*) | Burseraceae | **Guggul** (Indian bdellium) |
+    | ***Dipterocarpus turbinatus*, *D. indicus*** | Dipterocarpaceae | **Gurjan oil** (gurjan balsam; an oleo-resin) |
+    | ***Hopea odorata*** and other *Hopea* spp. | Dipterocarpaceae | **Rock dammar** |
+    | ***Kingiodendron pinnatum*** (*Hardwickia pinnata*) | Fabaceae | **Kingiodendron (Malabar) oleo-resin**, a copaiba balsam substitute |
+    | ***Garcinia morella*** | Clusiaceae | **Gamboge** (gum-resin) |
+    | ***Ferula asafoetida*** (herb) | Apiaceae | Asafoetida (hing) |
+    | ***Ailanthus triphysa*** (*A. malabarica*) | Simaroubaceae | **Halmaddi** (mattipal) |
+
+    **Uses:** varnishes, paints, incense, caulking boats, medicine, adhesives. (The chief resin of commerce in India, however, comes from a conifer: chir pine, *Pinus roxburghii*.)
+  more:
+    - |
+      **In simple words:** Certain forest trees "bleed" a sticky sap when cut, which hardens into resin. It is used for incense, varnish and medicine. In Kerala the best known are the white dammar of *Vateria* and the black dammar of *Canarium*.
+    - |
+      **Hook:** "**W**hite = ***V*ateria**, **B**lack = ***C*anarium**, **S**al = ***S*horea**, **S**alai = ***B*oswellia**." Dipterocarps and Burseraceae are the two resin families to remember.
+
+2021-156-q11:
+  a: |
+    **Coppice** is the shoot arising from an adventitious or dormant bud near the base of a cut stump. Regeneration from coppice depends on:
+
+    **1. Species**
+    - Coppicing power varies: **strong coppicers** (teak, sal, eucalyptus, *Acacia catechu*, *Dalbergia sissoo*, *Anogeissus*, *Cassia siamea*, casuarina poorly), fair, bad and non-coppicers (most conifers, *Bombax*).
+
+    **2. Age and size of the tree**
+    - Young trees (saplings and poles) coppice best. Vigour **declines with age and diameter**, as bark thickens and dormant buds die. Coppice rotations are therefore short (up to 30–40 years).
+
+    **3. Season of cutting**
+    - Best a **little before growth starts in spring** (end of the dormant season), when food reserves in the roots are highest. Cutting during active growth or the rains gives weak shoots and may cause bark to peel.
+
+    **4. Height of the stump**
+    - **Low stumps (15–25 cm)** give vigorous shoots near ground level that can develop their own roots. Very high stumps give weak shoots liable to wind damage; stumps flush with the ground may dry or be damaged (except where sucker production is desired).
+
+    **5. Method of cutting (stump treatment)**
+    - Cut with a sharp axe or saw; the cut surface should be **smooth and sloping** (convex or slanting) so that water drains off; **bark should not be torn or separated** from the wood. Dress the stump after felling.
+
+    **6. Silvicultural system and light**
+    - Coppice shoots are strong **light demanders**: clear-felling gives the best growth; shade from standards reduces vigour.
+
+    **7. Rotation and number of coppice cycles**
+    - Stool vigour falls after several rotations; stools must be replaced after 2–3 cycles (eucalyptus).
+
+    **8. Site factors**
+    - Good soil moisture and fertility favour coppice. Frost, drought, **fire, grazing and browsing** damage young tender shoots; climbers and weeds suppress them.
+
+    **9. Tending**
+    - Reducing the shoots to one or two per stool (singling) improves growth.
+  more:
+    - |
+      **In simple words:** Whether a cut stump sprouts well depends on the kind of tree, how old it is, when and how neatly you cut it, how low the stump is, and whether the new shoots get light and are protected from cattle and fire.
+    - |
+      **Hook: "SASH"** → **S**pecies, **A**ge, **S**eason, **H**eight (and how) of cut. "Cut young, cut low, cut clean, cut before spring."
+
+2021-156-q12:
+  a: |
+    ***Tectona grandis*** (teak; family **Lamiaceae**, earlier Verbenaceae) is a large deciduous tree, the principal timber species of India and Kerala (**Nilambur**, world's first teak plantation, 1840s, by Conolly and Chathu Menon).
+
+    **Silvicultural characters:**
+
+    1. **Light:** a **strong light demander**; cannot tolerate shade or suppression at any stage; needs full overhead light and room for the crown.
+    2. **Climate and rainfall:** grows best in warm, moist tropical climate with **1200–2500 mm** rainfall and a marked dry season of 3–5 months; temperature 13–40 °C.
+    3. **Soil:** needs **deep, well-drained, fertile alluvial soil**, rich in calcium; pH 6.5–7.5; **very sensitive to waterlogging and poor drainage**; avoids laterite hardpans and stiff clays. It is a **calcicolous** species.
+    4. **Frost:** **frost tender**, especially seedlings and saplings.
+    5. **Drought:** seedlings are sensitive; trees are moderately drought resistant because they shed leaves in the dry season.
+    6. **Fire:** **fire resistant** compared with its associates because of thick bark; seedlings killed back by fire shoot up again (die-back and recovery). Severe fires damage timber.
+    7. **Coppicing and pollarding:** **coppices and pollards vigorously**, retaining the power to a fairly large size.
+    8. **Root system:** a long taproot at first, later strong laterals; needs good soil aeration; **sensitive to root competition** (from grass and bamboo).
+    9. **Wind:** fairly wind-firm, but shallow-rooted trees on poor sites are thrown.
+    10. **Browsing and grazing:** leaves are not readily browsed; damage is by trampling.
+    11. **Pests:** attacked by the **defoliator *Hyblaea puera*** and **skeletoniser *Eutectona machaeralis***; the parasite *Dendrophthoe* (loranthus).
+    12. **Flowering and seed:** flowers June–September; fruits ripen November–January; the fruit is a hard drupe with a felty calyx; **germination is poor and delayed**, so pre-treatment is needed (**alternate wetting and drying**).
+    13. **Regeneration:** natural regeneration by seed and coppice; artificial regeneration by **stump planting** (root–shoot cuttings), the standard method.
+    14. **Growth:** fast in youth; rotation 50–60 years in Kerala plantations, with thinnings at about 4, 8, 12, 18, 28 and 40 years.
+  more:
+    - |
+      **In simple words:** Teak loves sunshine, deep well-drained soil and a clear dry season. It hates shade, standing water and frost. It survives fire and sprouts strongly from cut stumps, which is why it is so easy to raise from "stumps".
+    - |
+      **Hook:** "Teak wants its **head in the sun and its feet dry**." Light demander, lime lover, waterlogging hater, fire hardy, coppices well.
+
+2021-156-q13:
+  a: |
+    **Water erosion** is the detachment and transport of soil by raindrops and flowing water. Its forms, in order of increasing severity:
+
+    **1. Splash (raindrop) erosion**
+    - Falling raindrops strike bare soil, **break the aggregates and throw particles** up to a metre away. The first stage; it seals surface pores and increases run-off.
+
+    **2. Sheet erosion**
+    - Removal of a **thin, fairly uniform layer of topsoil** over the whole slope by shallow run-off. It is not easily noticed, yet removes the most fertile soil; light-coloured subsoil patches and exposed roots are signs.
+
+    **3. Rill erosion**
+    - Run-off concentrates in **small finger-like channels (rills)** a few centimetres deep. Rills can be **smoothed out by normal tillage**. It is an intermediate stage between sheet and gully erosion.
+
+    **4. Gully erosion**
+    - Rills deepen and widen into **gullies** too large to be removed by tillage; they cut the land into pieces. Stages: formation, development, healing and stabilisation. Shapes: **V-shaped** (resistant subsoil) and **U-shaped** (soft subsoil). Extreme form: **ravines** (Chambal).
+
+    **5. Stream bank erosion**
+    - Cutting and scouring of **banks of streams and rivers** by flowing water, especially at bends and during floods.
+
+    **6. Landslides (slip erosion)**
+    - Mass movement of saturated soil and rock down steep slopes in heavy rain; common in the Western Ghats (Idukki, Wayanad).
+
+    **7. Other forms**
+    - **Pipe (tunnel) erosion:** subsurface channels (soil piping in Kerala highlands). **Pedestal erosion**, **coastal (sea) erosion** by waves, and torrent erosion in hill streams.
+
+    **Control:** vegetative cover, mulching, contour bunds and trenches, terracing, check dams, gully plugging, afforestation, grassed waterways.
+  more:
+    - |
+      **In simple words:** Erosion starts with single raindrops knocking soil loose, then water carries away a thin skin of soil, then cuts tiny channels, and finally deep gullies. Rivers eat their banks, and whole slopes can slide.
+    - |
+      **Hook:** "**S**ome **S**illy **R**ain **G**ets **S**erious" → **S**plash, **S**heet, **R**ill, **G**ully, **S**tream bank. A rill can be ploughed away; a gully cannot.
+
+2021-156-q14:
+  a: |
+    **Yield regulation** means fixing the quantity of timber that may be removed annually or periodically (the **allowable cut**) so that yield is sustained. In methods **based on growing stock (volume) only**, the yield is fixed as a fraction of the total standing volume, without using increment.
+
+    **1. Von Mantel's formula** (the classic method)
+
+    **Annual yield = 2 × G.S. / R**
+
+    where G.S. = actual growing stock (volume) and R = rotation in years.
+    - Based on the idea that in a normal forest the growing stock is a triangle: G.S. = (R × final yield)/2.
+    - **Merits:** very simple; needs only volume and rotation.
+    - **Demerits:** assumes a normal age-class distribution; ignores increment; the young, unmeasurable classes are included in theory but not in practice; overcuts or undercuts abnormal forests.
+
+    **2. Masson's ratio** (the same in another form)
+    - Annual yield = G.S. ÷ (R/2); the **utilisation percentage = 200/R**. Essentially the same as Von Mantel.
+
+    **3. Modified Von Mantel formula (for partial enumeration)**
+    - In practice the young classes are not measured. When only trees above a certain diameter are enumerated, the formula is modified (modifications associated with Howard, Smythies and the Burma practice):
+      **Annual yield = 2 × V / (R − r)**
+      where V = volume of the enumerated classes and r = age at which trees reach the lowest enumerated diameter.
+
+    **4. Simmons' modification**
+    - For selection forests where only the mature class is measured: **Y = 2V/x**, where V = volume of trees over the exploitable size and x = period for the next lower class to reach exploitable size.
+
+    **5. Hufnagl's and similar fixed-fraction methods**
+    - A fixed percentage of the growing stock (utilisation per cent) is prescribed as the annual cut for each working circle.
+
+    **6. French method of 1883 (Mélard's method)**
+    - Growing stock is divided into **old, middle and young wood** (in the ratio 5:3:1 by volume in a normal forest). The **old wood is removed over one-third of the rotation**:
+      **Annual yield = (volume of old wood ÷ (R/3)) + half its increment during that period.**
+    - Strictly it uses some increment, but it is basically a growing-stock (volume) method.
+
+    **General merits:** simple, quick, need only an enumeration. **Limitation:** since increment is ignored, the yield should be revised at each working plan revision.
+  steps:
+    - "**Step 1. Find the growing stock.** Enumerate the forest and work out the total standing volume, G.S."
+    - "**Step 2. Fix the rotation R** from the working plan."
+    - "**Step 3. Apply Von Mantel.** Annual yield = 2 × G.S. ÷ R. Example: G.S. = 300,000 m³ and R = 60 years gives 10,000 m³ a year."
+    - "**Step 4. If only bigger trees were measured,** use the modified form: 2 × V ÷ (R − r), where r is the age of the smallest measured class. Example: V = 240,000 m³, R = 60, r = 20 gives 12,000 m³ a year."
+    - "**Step 5. Revise periodically.** Because increment is ignored, recalculate after each new enumeration."
+  more:
+    - |
+      **In simple words:** These methods say: "count the wood standing in the forest and each year cut a fixed slice of it". Von Mantel's slice is twice the stock divided by the rotation.
+    - |
+      **Hook:** "**Two G.S. by R**." Why 2? In an ideal forest the stock forms a triangle of ages from 0 to R, and the area of a triangle has the half in it. Simple, but blind to how fast the forest is actually growing.
+
+2021-156-q15:
+  a: |
+    *The scan merges Questions 15, 16 and 17. All three are answered.*
+
+    **Q15. Stump preparation and advantages of stump planting**
+
+    A **stump** is a root–shoot cutting made from a nursery seedling, used widely for **teak**, also for *Gmelina*, *Dalbergia sissoo*, *Pterocarpus*, *Cassia*.
+
+    **Preparation:**
+    1. Raise seedlings in nursery beds for about **one year** (12–15 months); select those with a **collar thickness of 1–2 cm** (thumb thickness).
+    2. Water the beds and **uproot carefully** without damaging the taproot.
+    3. With a sharp knife, cut the **shoot leaving 2.5–5 cm** above the collar with one or two pairs of buds, and cut the **taproot to 15–22 cm**. Total length about 20–25 cm.
+    4. **Trim off all lateral roots** and leaves cleanly, without tearing the bark.
+    5. Grade, tie in bundles, wrap in wet gunny or leaves and transport; plant promptly.
+    6. **Planting:** with the pre-monsoon showers, in crowbar holes, buried **up to the collar**, and the soil pressed firmly so that no air gap is left.
+
+    **Advantages:**
+    - **Easy and cheap to transport** and handle; large numbers can be carried.
+    - **High survival and quick, vigorous early growth** because of stored food in the root; withstands drought and delay in planting.
+    - Planting is simple and fast (crowbar method); low cost.
+    - Stumps can be stored for some days (even months in dry pits).
+    - Diseased and weak plants can be culled at preparation.
+
+    **Q16. Crown classification of a regular (even-aged) forest**
+
+    Trees of an even-aged crop are grouped by the position and condition of their crowns (Indian classification):
+
+    **I. Dominant trees (D):** form the uppermost leaf canopy, with leading shoots free.
+    - **Predominant:** the tallest, free from competition.
+    - **Co-dominant:** slightly shorter (about 5/6 of the height of predominants).
+    - Each further graded by crown: (a) good form and vigour, (b) defective form (crowded, forked), (c) defective and unhealthy.
+
+    **II. Dominated trees (d):** do not form part of the uppermost canopy, but their leading shoots are not overtopped by neighbours (about 3/4 of the height of the tallest).
+    - (a) leading shoot free, (b) leading shoot defective.
+
+    **III. Suppressed trees (s):** reach only 1/2 to 5/8 of the height of the best trees; leading shoots **overtopped** by neighbours or shaded from the sides.
+
+    **IV. Dead and moribund trees (m).**
+
+    **V. Diseased trees (k).**
+
+    (Kraft's European classification uses five classes: predominant, dominant, co-dominant, dominated, suppressed.) Crown classes are the basis for **thinning**.
+
+    **Q17. Components of social forestry**
+
+    **Social forestry** is forestry **outside conventional forest areas, for the benefit of rural and urban communities**: "forestry of the people, by the people, for the people". The term was used by Westoby (1968) and recommended by the **National Commission on Agriculture (1976)**.
+
+    1. **Farm forestry:** farmers grow trees on their own land, on field bunds and boundaries or as blocks, for fuel, fodder, small timber and income (commercial and non-commercial farm forestry).
+    2. **Extension forestry:** tree planting on lands outside forests:
+       - **Mixed forestry** on village wastelands and panchayat lands (fodder grasses, fruit, fuel and timber trees).
+       - **Shelterbelts and windbreaks** to protect crops from wind.
+       - **Linear strip plantations** along roads, canals and railway lines.
+    3. **Reforestation / rehabilitation of degraded forests:** with people's participation, to meet local needs and restore the ecosystem.
+    4. **Recreation forestry (aesthetic/urban forestry):** trees and parks in and around towns for beauty and recreation.
+    5. **Community forestry** (often listed): raising trees on community land by the community, with shared benefits.
+
+    **Objectives:** fuelwood, fodder, small timber, employment, protection of farmland, and reducing pressure on natural forests.
+  more:
+    - |
+      **In simple words:** A stump is a year-old seedling trimmed down to a short stick of root with a bit of stem; it travels easily and sprouts strongly. Crown classes rank the trees in a same-age crop from leaders to losers. Social forestry is growing trees outside the forest, by and for local people.
+    - |
+      **Hook:** Stump: "thumb-thick, **2.5 cm shoot, 20 cm root**". Crown classes: "**D-d-s-m-k**" (Dominant, dominated, suppressed, moribund, diseased). Social forestry: "**F-E-R-R**" (Farm, Extension, Rehabilitation, Recreation).
+
+2021-156-q18:
+  a: |
+    A **forest nursery** is an area where seedlings are raised for planting out. A good site decides the success and cost of seedling production. Factors considered:
+
+    **1. Location and accessibility**
+    - As **near as possible to the planting area** (or central to several planting sites) to reduce transport cost and damage to plants.
+    - On or near a **good road**, accessible in all seasons, for bringing materials and taking out seedlings.
+
+    **2. Water supply**
+    - A **perennial, adequate and assured source of good-quality water** (stream, well, tank) close by, preferably allowing gravity flow. The most critical factor for a permanent nursery. Water should not be saline or alkaline.
+
+    **3. Topography and drainage**
+    - **Level or gently sloping land** (up to about 5°) for easy working and good drainage; steep slopes need terracing.
+    - **Free from waterlogging and flooding**; avoid frost hollows and depressions.
+
+    **4. Soil**
+    - **Deep, fertile, well-drained sandy loam to loam**, free from stones, hardpan and termite or pest problems; pH **5.5–7.5**; good organic matter. Heavy clays and pure sands are avoided. (For container nurseries soil at site matters less, but a nearby source of good potting soil, sand and manure is needed.)
+
+    **5. Aspect and shelter**
+    - In hills, a **northern aspect** is cooler and moister at low elevations; at high altitudes a southern or south-western aspect is warmer. The site should be **sheltered from strong, desiccating winds**, but not under heavy shade or the drip of big trees.
+
+    **6. Climate similar to the planting area**
+    - The nursery should be in the **same climatic zone and altitude** as the planting site, so that seedlings are adapted.
+
+    **7. Labour and supervision**
+    - Near a **village or settlement** for a regular supply of labour, and close to staff quarters for supervision and protection.
+
+    **8. Protection**
+    - Free from **grazing, wild animals, fire and theft**; fencing should be feasible. Avoid areas with heavy weed growth, soil-borne diseases, nematodes and white grubs.
+
+    **9. Size and shape, and room for expansion**
+    - Enough area for beds, paths, sheds, compost pits and water tanks (roughly 40% for beds and 60% for other uses), preferably **square or rectangular**; scope for future expansion.
+
+    **10. Previous land use**
+    - Old agricultural land may carry pests and weeds; freshly cleared forest land is usually fertile and has mycorrhiza. A source of **mycorrhizal soil** is essential for pines.
+
+    **11. Type of nursery**
+    - **Permanent** nurseries need all the above; **temporary** nurseries are sited close to the planting area for a few seasons.
+  more:
+    - |
+      **In simple words:** Put the nursery where water is always available, the land is nearly flat with good loamy soil, a road and workers are close by, the climate matches the planting site, and cattle, wind and floods cannot reach it.
+    - |
+      **Hook: "WATER-S"** → **W**ater, **A**ccess, **T**opography, **E**xposure (aspect, wind), **R**esources (labour), **S**oil. Water comes first, in the word and in the field.
+
+2021-156-q19:
+  a: |
+    An **exotic** is a species **introduced and grown outside its natural range** (in forestry, usually from another country). Examples in India: *Eucalyptus* (Australia), *Acacia auriculiformis* and *A. mangium*, *Casuarina equisetifolia*, tropical pines (*Pinus caribaea*, *P. patula*), *Leucaena leucocephala*, rubber, silver oak, wattle (*Acacia mearnsii*), poplar (*Populus deltoides*), *Prosopis juliflora*.
+
+    **Advantages:**
+    1. **Fast growth and high yield** on short rotations (eucalyptus 10–40 m³/ha/year), far above most natives.
+    2. **Meet industrial demand** for pulp, paper, plywood, poles, fuelwood and tannin, reducing pressure on natural forests.
+    3. **Suited to difficult and degraded sites:** casuarina on coastal sands, prosopis on saline and arid lands, wattle on high-altitude grasslands.
+    4. **Uniform raw material** and straight stems suited to industry; easy plantation techniques already known.
+    5. **Freedom from native pests and diseases** (at least at first), as natural enemies were left behind.
+    6. **Fill gaps** where native species are lacking for a purpose (long-fibred pulp from pines; quick fuelwood).
+    7. **Quick economic returns** to farmers (farm forestry with eucalyptus, casuarina, poplar), employment and income.
+    8. Soil improvement by nitrogen-fixing exotics (*Acacia*, *Leucaena*, *Casuarina*); shelterbelts and sand-dune fixation.
+
+    **Disadvantages:**
+    1. **Risk of failure:** a species may not adapt in the long run; later rotations may decline.
+    2. **Epidemics of pests and diseases:** pure exotic plantations can be wiped out when a pest arrives (**pink disease** of eucalyptus in Kerala, *Leucaena* psyllid, eucalyptus gall wasp).
+    3. **Invasiveness:** some escape and become weeds, displacing native flora (***Prosopis juliflora*, *Lantana camara*, *Acacia mearnsii* in the Nilgiris, *Senna spectabilis* in Wayanad, *Mikania***).
+    4. **Loss of biodiversity:** monocultures replace diverse natural forests and grasslands; poor habitat and food for wildlife; little undergrowth.
+    5. **Ecological effects:** heavy **water use** and lowering of the water table (eucalyptus), nutrient depletion on short rotations, allelopathy, increased fire hazard, soil erosion under clean floors.
+    6. **Social problems:** fewer non-timber products for local people (fodder, fruit, medicine); opposition from communities.
+    7. **Genetic risks:** narrow genetic base of introductions; hybridisation with native relatives.
+    8. Timber may have defects when grown fast outside its home (growth stresses, low durability).
+
+    **Conclusion:** exotics should be introduced only after **species and provenance trials**, on suitable non-forest or degraded sites, in mixtures where possible, and never at the cost of natural forest. The National Forest Policy, 1988 discourages exotics unless long-term trials prove them suitable and harmless.
+  more:
+    - |
+      **In simple words:** Foreign trees like eucalyptus and acacia grow fast, give quick wood and money, and can survive on bad land. But they may drink too much water, crowd out native plants and animals, fall to a new disease all at once, or run wild as weeds.
+    - |
+      **Hook:** "Fast wood, but at a price." Advantage side: **eucalyptus for pulp, casuarina for the coast**. Disadvantage side: **lantana, prosopis and senna gone wild**. Test first, then plant.
+
+2021-156-q20:
+  a: |
+    **Rotation** is the **planned number of years between the regeneration of a crop and its final felling**. Its length depends on the objects of management. Types:
+
+    **1. Physical rotation**
+    - Coincides with the **natural lease of life** of the species on a given site, or the age up to which trees remain sound and can give viable seed. Used in **protection and recreation forests**, parks and roadside avenues. Very long and variable.
+
+    **2. Silvicultural rotation**
+    - The age up to which a species **retains satisfactory vigour of growth and reproduction** on the site: neither below the age of good seed production nor beyond the age of declining vigour. Has wide limits; used where natural regeneration and aesthetics matter.
+
+    **3. Technical rotation**
+    - The rotation under which the species **yields the maximum material of a specified size and quality** for a particular use: fuel, poles, pulpwood, sawlogs, veneer logs. Example: eucalyptus pulpwood 7–10 years; teak sawlogs 50–60 years; match wood 10–15 years.
+
+    **4. Rotation of maximum volume production**
+    - Yields the **maximum quantity of wood per unit area per year**. It is the age at which the **mean annual increment (MAI) culminates**, which is when the **MAI and current annual increment (CAI) curves intersect**. Important and commonly adopted where total volume matters (fuel, pulp).
+
+    **5. Rotation of the highest income (highest forest rent)**
+    - Yields the **highest average annual net income**, irrespective of the capital value of the forest (no interest calculated). Forest rent = (final yield + thinnings − costs) ÷ rotation. Usually longer, as big timber fetches higher prices.
+
+    **6. Financial rotation (highest soil rent / soil expectation value)**
+    - Yields the **highest net return on the invested capital**, calculated with **compound interest**: the rotation with the maximum soil expectation value (Faustmann) or the highest rate of return. Usually **shorter** than the others; favoured in commercial plantations.
+
+    **Choice:** in practice a compromise is adopted, considering species, site, market, object of management and regeneration needs. In protection forests the physical rotation prevails; in production forests the technical, volume or financial rotation.
+  more:
+    - |
+      **In simple words:** "When should we cut?" has several answers. Cut when the tree is naturally old (physical), when it is still healthy enough to regenerate (silvicultural), when it reaches the size the market wants (technical), when the forest has grown the most wood per year (volume), when yearly income is highest (income), or when the investment pays best (financial).
+    - |
+      **Hook: "P-S-T-V-I-F"** → "**P**lease **S**ave **T**rees, **V**alue **I**s **F**orever": **P**hysical, **S**ilvicultural, **T**echnical, **V**olume, **I**ncome, **F**inancial. Key fact: maximum volume rotation = where MAI and CAI curves cross.
+
+2021-156-q21:
+  a: |
+    The **Central Zoo Authority (CZA)** is a **statutory body** under the Ministry of Environment, Forest and Climate Change, set up in **1992** under **Chapter IVA (Section 38A) of the Wildlife (Protection) Act, 1972**, inserted by the 1991 amendment. Headquarters: **New Delhi**. It has a chairperson (the Union Environment Minister), ten members and a member-secretary.
+
+    **Objectives:**
+    1. To **complement and strengthen the national effort in conserving the rich biodiversity** of the country, particularly wild fauna, in line with the National Zoo Policy, 1998.
+    2. To **enforce minimum standards and norms for the upkeep and health care of animals** in Indian zoos.
+    3. To **restrain the mushrooming of unplanned and ill-conceived zoos**.
+    4. To make zoos centres of **ex situ conservation, education and research**, not mere places of amusement.
+
+    **Functions (Section 38C):**
+    1. **Specify the minimum standards** for housing, upkeep and veterinary care of animals kept in zoos.
+    2. **Evaluate and assess** the functioning of zoos with respect to the prescribed standards.
+    3. **Recognise or derecognise zoos**: no zoo can operate without CZA recognition.
+    4. **Identify endangered species** of wild animals for **captive breeding** and assign responsibility to specific zoos.
+    5. **Coordinate the acquisition, exchange and loaning of animals** for breeding purposes (it also regulates exchange between Indian and foreign zoos).
+    6. Ensure maintenance of **stud books** of endangered species bred in captivity.
+    7. Identify priorities and themes for the **display of captive animals**.
+    8. **Coordinate training of zoo personnel** in India and abroad.
+    9. **Coordinate research** in captive breeding and **educational programmes** for zoos.
+    10. Provide **technical and other assistance** (including funds) to zoos for their proper management and development on scientific lines.
+    11. Perform other functions necessary to carry out the purposes of the Act with regard to zoos.
+
+    **Related points:** the **Recognition of Zoo Rules** (1992, revised 2009) lay down the standards; zoos are classed as large, medium, small and mini; CZA approves zoo **master plans** and supports conservation breeding programmes (e.g. for vultures, lion-tailed macaque, red panda) and the Laboratory for Conservation of Endangered Species (LaCONES).
+  more:
+    - |
+      **In simple words:** The CZA is the national regulator of zoos. It sets the rules for how zoo animals must be kept, inspects zoos, gives or cancels their licence, and guides the breeding of endangered animals and the exchange of animals between zoos.
+    - |
+      **Hook:** "**CZA = licence, standards, breeding, exchange.**" Born 1992 under the Wildlife (Protection) Act; its chairperson is the Environment Minister. No recognition, no zoo.
+
+2021-156-q22:
+  a: |
+    **Physical properties** of soil depend on the size, shape, arrangement and mineral composition of its particles, and on its pore space. They govern water, air, root growth and workability.
+
+    **1. Soil texture**
+    - The **relative proportion of sand (2.0–0.02 mm), silt (0.02–0.002 mm) and clay (< 0.002 mm)** (ISSS system). Textural classes (sandy, loamy, clayey; 12 classes) are found from the textural triangle. A **permanent** property; controls water-holding capacity, drainage, aeration and nutrient retention. Loam is ideal for most plants.
+
+    **2. Soil structure**
+    - The **arrangement of primary particles into aggregates (peds)**. Types: platy, prismatic, columnar, blocky (angular and sub-angular), and **spheroidal (granular and crumb)**. Crumb structure is best for plant growth. Improved by organic matter, roots and soil fauna; destroyed by puddling and compaction.
+
+    **3. Density**
+    - **Particle density:** mass per unit volume of soil solids; about **2.65 g/cm³** for mineral soils.
+    - **Bulk density:** mass of dry soil per unit **total volume** (solids + pores); **1.1–1.6 g/cm³**; higher in sandy and compacted soils, lower in forest soils rich in organic matter.
+
+    **4. Porosity (pore space)**
+    - The volume of soil occupied by air and water: **Porosity % = (1 − bulk density/particle density) × 100**; about 30–60%. **Macropores** drain water and hold air; **micropores** (capillary) hold water. Clay has more total pore space; sand has larger pores.
+
+    **5. Soil colour**
+    - Indicates composition and condition: **dark** = organic matter; **red/yellow** = oxidised iron (well drained); **grey/blue (gley), mottles** = poor drainage; white = salts or lime. Described with the **Munsell colour chart** (hue, value, chroma).
+
+    **6. Soil consistence**
+    - Resistance of soil to deformation or rupture at various moisture contents: **loose, friable, firm** (moist); **sticky and plastic** (wet); **soft to hard** (dry). Atterberg limits (liquid limit, plastic limit) describe it. Decides the right moisture for tillage.
+
+    **7. Soil water**
+    - Forms: gravitational, **capillary** (available) and hygroscopic. Constants: **field capacity** (about −1/3 bar), **permanent wilting point** (−15 bar); available water = FC − PWP. Movement: **infiltration, percolation, permeability**.
+
+    **8. Soil air (aeration)**
+    - Soil air has more CO₂ (0.25% or more) and less O₂ than the atmosphere; exchange occurs by diffusion. Poor aeration in waterlogged soils harms roots and microbes.
+
+    **9. Soil temperature**
+    - Affects seed germination, root growth, microbial activity and nutrient availability. Depends on colour, moisture, cover and slope; mulches and litter moderate it.
+
+    **10. Soil depth**
+    - The thickness available to roots above rock or hardpan; crucial for tree growth and wind-firmness.
+
+    **Importance in forestry:** these properties decide site quality, choice of species (teak needs deep, well-drained loam), nursery soil mixes and erosion risk.
+  more:
+    - |
+      **In simple words:** Physical properties describe the "body" of the soil: how coarse or fine it is, how it clumps, how heavy and how airy it is, what colour it is, and how it holds water, air and heat.
+    - |
+      **Hook: "T-S-D-P-C-C"** → **T**exture, **S**tructure, **D**ensity, **P**orosity, **C**olour, **C**onsistence (plus water, air, temperature). Numbers to remember: particle density 2.65, bulk density about 1.3, so pore space is about 50%.
+
+2021-156-q23:
+  a: |
+    **Thinning** is a felling made in an **immature stand** to improve the growth and form of the remaining trees, **without permanently breaking the canopy**. It starts after the sapling stage and continues until the regeneration period. Thinning in regular (even-aged) crops is based on **crown classes** (dominant, dominated, suppressed, dead, diseased).
+
+    **Objects:** better growth of the retained trees, improved hygiene and wood quality, intermediate yield and income, and a suitable final crop.
+
+    **Kinds of thinning:**
+
+    **1. Mechanical thinning**
+    - Trees are removed by a **fixed rule** (alternate rows, alternate diagonals, every third row, or a fixed spacing), **without regard to crown class**. Used in **young, uniform plantations** where trees have not yet differentiated (first and second thinnings in **teak**), and for extraction lines. Also called row or line thinning; "stick thinning" uses a fixed spacing stick.
+
+    **2. Ordinary thinning (low thinning / thinning from below; German thinning)**
+    - Removal starts with the **inferior, lower crown classes** and proceeds upwards: dead, dying, diseased and suppressed first, then dominated, then some defective dominants. It follows nature. The **most common** type, suited to **light demanders**.
+    - **Grades (intensity):**
+      - **A grade (light):** dead, moribund, diseased and suppressed trees only.
+      - **B grade (moderate):** A + defective dominated stems and whips; branchy advance growth.
+      - **C grade (heavy):** B + remaining dominated stems and defective dominants that can be removed without making permanent gaps. **The standard grade in India.**
+      - **D grade (very heavy):** C + some sound dominants, leaving well-spaced good dominants.
+      - **E grade (extremely heavy):** heaviest; many good dominants removed, leaving only the best, without permanent gaps.
+
+    **3. Crown thinning (high thinning / thinning from above; French thinning)**
+    - Removal mainly among the **dominant trees**: dead, dying and diseased trees plus those dominants that hinder the best neighbours. The **dominated and suppressed trees are retained** as a lower storey to protect the soil and prune the stems. Suited to **shade bearers** and mixed crops.
+    - **Grades:** **light crown thinning (LC)** and **heavy crown thinning (HC)**.
+
+    **4. Free thinning (elite thinning; Heck's thinning)**
+    - **Elite (final crop) trees** are selected early and marked; thinning is done only to **free them from competition**, irrespective of the crown class of the trees removed. The rest of the crop is largely ignored.
+
+    **5. Maximum (advance) thinning: Craib's and O'Connor's thinning**
+    - Very heavy early thinnings (developed for wattle and pines in South Africa) to give each tree full growing space from the start, so that stems reach saleable size quickly. Fewer trees, short rotation.
+
+    **6. Selection thinning (Borggreve's thinning)**
+    - The **largest dominants are removed** to favour the smaller classes; suited only to tolerant species; not common in India.
+
+    **7. Numerical thinning**
+    - Thinning to a prescribed **number of stems per hectare** for a given crop diameter or height (from yield or stand tables), as in teak plantations.
+
+    **Thinning cycle and regime:** defined by the age of first thinning, the interval (cycle), the grade and the kind. Example: in Kerala teak, mechanical thinnings at about 4 and 8 years, then silvicultural thinnings at about 12, 18, 28 and 40 years.
+
+    **Rule of thumb:** "thin early, thin lightly, thin often"; crowns of retained trees should be free but the canopy never permanently broken.
+  more:
+    - |
+      **In simple words:** Thinning is removing some trees from a young crop so the rest grow fatter. You can remove by fixed pattern (mechanical), weed out the weak ones from the bottom (ordinary), relieve the best trees by cutting rivals at the top (crown), or pick champions early and clear around them (free).
+    - |
+      **Hook:** "**M-O-C-F**" → **M**echanical, **O**rdinary (grades A to E), **C**rown (light, heavy), **F**ree. "Ordinary thins from below like nature; crown thins from above like a coach removing rivals." Standard Indian grade: **C grade**.
+
+2021-156-q24:
+  a: |
+    A **coppice system** is a silvicultural system in which the crop **originates mainly from coppice (stool shoots)** and the rotation is short. Coppice forests are also called **low forests**. Types:
+
+    **1. Simple coppice system**
+    - The whole crop in the annual coupe is **clear-felled**, and the new crop comes entirely from **coppice shoots** from the stumps. Gives an **even-aged** crop.
+    - **Felling:** in the dormant season; low stumps (10–25 cm) with clean, slanting cuts.
+    - Rotation 30–40 years or less. Species: sal, teak, eucalyptus, *Acacia catechu*, *Anogeissus*, *Prosopis*.
+    - **Merits:** simple, cheap, certain regeneration, quick early growth, good for fuel and small timber, early returns.
+    - **Demerits:** only small-sized produce, stools lose vigour over cycles, site deterioration on poor soils, frost and browsing damage, not aesthetic.
+
+    **2. Coppice of two rotations system**
+    - A modification in which, at the end of the first coppice rotation, a few **selected poles are retained** (scattered or in groups) to grow for a **second rotation** to give larger-sized timber, while the rest are clear-felled. Used where some bigger poles are needed.
+
+    **3. Shelterwood coppice system**
+    - Some of the old trees (about 125–150 shelter trees per hectare) are **retained as shelter** when the coupe is felled, to **protect the young coppice against frost** (and drought); they are removed when the coppice is established. Used in frost-prone sal areas.
+
+    **4. Coppice-with-standards system**
+    - A **two-storeyed** forest: a lower storey of **even-aged coppice** worked on a short rotation (r) and an upper storey of **standards**, usually of seedling origin, forming an **uneven-aged** crop worked on a rotation that is a **multiple of the coppice rotation** (2r, 3r, 4r).
+    - At each coppice felling, new standards are reserved and the oldest are felled. Standards give large timber, seed and some protection.
+    - **Merits:** yields both fuel/small wood and large timber; better soil protection; seedling regeneration supplements stools; more aesthetic.
+    - **Demerits:** needs skill in selecting and balancing standards; standards suppress the coppice; epicormic branching and wind damage in suddenly isolated standards.
+
+    **5. Coppice-with-reserves system**
+    - Felling is carried out **only in suitable areas**; **reserves** are retained, either as individual trees or in **groups**, for protection of the site, for valuable species and promising young growth, for fruit and other needs, or because they are immature. Regeneration is from coppice supplemented by seedlings. Developed for **mixed dry deciduous forests** of central India (Madhya Pradesh), where conditions vary greatly within a coupe.
+    - It is flexible: unsuitable or eroded patches, areas along streams and good pole crops are not clear-felled.
+
+    **6. Coppice selection system**
+    - Only shoots that have reached a **fixed exploitable girth** are felled in each felling cycle; smaller shoots remain. Gives an **uneven-aged** coppice crop with continuous soil cover. Used for *Quercus* (oak) fuel forests in the hills and for protecting steep slopes.
+
+    **7. Pollard system**
+    - Trees are cut at a **height of 2–2.5 m** (above the reach of cattle) and shoots arising at the top are harvested periodically. Used for *Salix* (Kashmir), *Hardwickia binata*, *Grewia*, mulberry.
+
+    **8. Coppice-with-seedling regeneration** is sometimes distinguished, where seedling regeneration is deliberately encouraged along with coppice.
+  more:
+    - |
+      **In simple words:** In coppice forestry you cut trees and let the stumps sprout the next crop. In the simplest form everything is cut. Variations keep some trees standing: for a second round (two rotations), as a frost shield (shelterwood), as big timber trees over the coppice (standards), or wherever the site needs them (reserves). You can also cut only the big shoots (selection) or cut high above cattle reach (pollard).
+    - |
+      **Hook:** "**S**imple, **T**wo rotations, **S**helterwood, **S**tandards, **R**eserves, **S**election, **P**ollard." Standards = "upstairs timber, downstairs fuel". Reserves = "cut where you can, keep where you must".
+
+2021-156-q25:
+  a: |
+    **Seed (pre-sowing) treatment** is any treatment given to seeds before sowing to **hasten and improve germination**, break dormancy, or protect the seed and seedling. Many forest seeds have hard coats, inhibitors or immature embryos.
+
+    **A. Treatments to overcome seed-coat dormancy (scarification)**
+
+    1. **Mechanical scarification**
+       - Scratching, filing, nicking, cracking or abrading the hard seed coat with sandpaper, a file, a seed scarifier or by pounding with sand, so that water can enter.
+       - Species: *Acacia*, *Albizia*, *Cassia fistula*, *Santalum* (nicking), *Terminalia* (cracking the stone).
+
+    2. **Cold water soaking**
+       - Soaking in water at room temperature for **12–48 hours** softens the coat and leaches inhibitors.
+       - Species: *Acacia nilotica*, *Dalbergia sissoo*, *Gmelina arborea*, bamboo, *Pinus roxburghii*.
+
+    3. **Hot / boiling water treatment**
+       - Seeds are put in **boiling or hot water (80–100 °C)**, the heat removed, and left to **cool and soak for 12–24 hours**. For very hard leguminous seeds.
+       - Species: *Acacia auriculiformis*, *A. mangium*, *Leucaena leucocephala*, *Albizia lebbeck*, *Cassia siamea*.
+
+    4. **Acid scarification**
+       - Soaking in **concentrated sulphuric acid** for **10–60 minutes** (depending on species), then **washing thoroughly** in running water and drying.
+       - Species: *Acacia* spp., *Prosopis*, *Albizia*, *Cassia*, *Tamarindus*, *Delonix*.
+
+    5. **Alternate wetting and drying**
+       - Seeds are soaked in water for a day (or night) and dried in the sun for a day, repeated for **1–2 weeks**. The standard treatment for **teak** fruits; also weathering in the open or in pits.
+
+    6. **Biological methods**
+       - Passing through the gut of animals or birds (sandal, *Acacia nilotica* through goats), or **termite treatment** (teak fruits spread on the ground for termites to eat the felty mesocarp); cow-dung slurry soaking.
+
+    **B. Treatments to overcome embryo (physiological) dormancy**
+
+    7. **Stratification**
+       - **Cold (moist-chilling) stratification:** seeds mixed with moist sand or peat and kept at **1–5 °C for 30–120 days**. Temperate species: *Pinus wallichiana*, *Cedrus*, *Abies*, *Prunus*, *Juglans* (walnut), oak.
+       - **Warm stratification** at 20–30 °C for immature embryos, sometimes followed by cold.
+
+    8. **Chemical and hormonal treatments**
+       - **Gibberellic acid (GA₃, 100–500 ppm)**, **potassium nitrate (0.2%)**, **thiourea**, hydrogen peroxide, ethrel; soaking for 12–24 hours.
+
+    9. **Leaching** in running water to remove inhibitors; **light, temperature fluctuation** and **dry storage (after-ripening)** as required.
+
+    **C. Treatments to protect and improve seed**
+
+    10. **Fungicide and insecticide dressing:** thiram, captan, carbendazim (2–4 g/kg), *Trichoderma*; insecticides against termites and ants.
+    11. **Inoculation:** ***Rhizobium*** for legumes, ***Frankia*** for casuarina, **mycorrhiza** for pines, in nursery soil or as seed pellets.
+    12. **Pelleting and priming:** coating with clay, nutrients or pesticides for aerial or direct sowing; hydro-priming and osmo-priming for quick, uniform germination.
+    13. **De-winging, de-pulping and fermenting** fleshy fruits (*Gmelina*, neem, *Azadirachta*) before sowing; **recalcitrant seeds** (sal, neem, *Hopea*, dipterocarps, rubber) must be sown fresh without drying.
+
+    **Choice** depends on the type of dormancy, seed size and quantity; over-treatment (too long in acid or hot water) kills the embryo, so duration must be standardised for each species.
+  more:
+    - |
+      **In simple words:** Many tree seeds will not sprout readily because of a stone-hard coat or a sleeping embryo. So before sowing we scratch them, soak them in cold or hot water or acid, wet and dry them repeatedly, chill them or give a hormone. We may also coat them with fungicide or helpful microbes.
+    - |
+      **Hook:** Match species to method: "**Teak = wet and dry; Acacia = hot water or acid; Sandal = nick the coat or GA; Deodar and pines of the hills = cold stratification; Sal and neem = sow at once.**" Mnemonic "**M-W-H-A-S**": Mechanical, Water, Hot water, Acid, Stratification.
+
+2021-156-q26:
+  a: |
+    **Breast height (BH)** is the universally adopted standard height for measuring the diameter or girth of standing trees. In **India, Burma, the USA, South Africa and other former British colonies** it is **1.37 m (4 ft 6 in)** above ground level; in Europe, the UK and FAO practice it is **1.30 m**. The diameter is called **dbh** and the girth **gbh**.
+
+    **Why breast height:** it is a convenient height for a person to measure without bending; the abnormal root swell at the base generally disappears below this height; and it gives a uniform point of measurement for all trees.
+
+    **Standard rules for breast-height measurement:**
+
+    1. **Marking:** breast height should be **marked with a measuring stick** 1.37 m long placed on the ground at the base, not guessed.
+    2. **Level ground:** measure at 1.37 m above the ground level.
+    3. **Sloping ground:** measure at 1.37 m above ground on the **uphill side** of the tree.
+    4. **Leaning tree:** measure 1.37 m along the stem on the **under side of the lean** (the side towards which it leans) on level ground; on a slope, along the uphill side. The tape or caliper is kept **at right angles to the axis of the stem**, not horizontal.
+    5. **Mid-point of measurement:** the mark should be the **lower edge of the tape/caliper position**; where a cross mark (+) is made, the centre of the cross is at 1.37 m.
+    6. **Abnormal breast height:** if the stem at BH is abnormal (a **swelling, knot, branch whorl, canker or wound**), the mark is **shifted up or down as little as necessary** to a normal position and the diameter measured there (or the mean of measurements at equal distances above and below is taken).
+    7. **Buttressed trees:** if **buttresses** extend above breast height, the measurement is taken at the **lowest point above which the buttress formation is not likely to extend** (usually just above the buttress), and the height of measurement is recorded.
+    8. **Forked trees:**
+       - If the fork is **above** breast height, the tree is counted as **one tree** and measured at BH (or just below the swell of the fork if BH is abnormal).
+       - If the fork is **below** breast height, **each limb is treated as a separate tree** and measured at BH.
+    9. **Coppice crops:** breast height is measured **from ground level**, not from the stool level.
+    10. **Removal of obstructions:** **moss, creepers, loose bark and lichens** must be removed before measurement.
+    11. **Using calipers:** take **two diameters at right angles** to each other and record their mean, since stems are rarely circular. The caliper arms must be perpendicular to the beam and the beam pressed against the stem.
+    12. **Using tape:** the tape must be **taut, not twisted**, and lie in a plane perpendicular to the stem axis.
+    13. **Rounding:** diameters are recorded to the nearest 2 mm or 0.5 cm (or in diameter classes); girth to the nearest centimetre, rounded down for volume calculations as per the rule in force.
+    14. **Fluted or irregular stems:** girth by tape over-estimates; use calipers in two directions, or measure where the stem is regular.
+
+    **Note:** in research plots the BH point is permanently marked with a paint ring so that repeated measurements are made at exactly the same place.
+  more:
+    - |
+      **In simple words:** To compare trees fairly, everyone measures thickness at the same height: 1.37 m in India. The rules tell you what to do when the tree stands on a slope, leans, forks, has a buttress or has a bump exactly at that height.
+    - |
+      **Hook:** "**Up**hill side on a slope, **under** side of a lean, **above** the buttress, **away** from the bump, **two** trees if it forks below." And the number: **1.37 m = 4½ feet**.
+
+2021-156-q27:
+  a: |
+    **Remote sensing (RS)** is acquiring information about objects on the Earth without physical contact, using sensors on satellites, aircraft or drones. **Geographic Information System (GIS)** is a computer system to **store, analyse and display spatially referenced data** in layers. With **GPS**, they form the geospatial toolkit of modern forestry.
+
+    **Applications in forestry:**
+
+    **1. Forest cover mapping and monitoring**
+    - Mapping of forest area and **canopy density classes** (very dense, moderately dense, open forest, scrub). The **Forest Survey of India** uses satellite data (IRS LISS-III, Resourcesat) for the biennial **India State of Forest Report** since 1987.
+    - **Change detection:** deforestation, degradation, encroachment, shifting cultivation, afforestation, by comparing images of different dates.
+
+    **2. Forest type and species mapping**
+    - Classification of forest types (evergreen, deciduous, mangrove, plantations) using spectral signatures; **NDVI** and other vegetation indices show vigour and phenology.
+
+    **3. Forest inventory and growing stock estimation**
+    - Stratification of forests for sampling design; estimation of **volume, biomass and carbon stock**; **LiDAR** and radar give tree height and stand structure; drones give stand-level data. Supports REDD+ reporting.
+
+    **4. Forest fire management**
+    - **Near-real-time fire alerts** from MODIS and SNPP-VIIRS (FSI Forest Fire Alert System); **fire risk zonation** maps using fuel, slope, roads and settlements in GIS; **burnt-area assessment**; planning of fire lines and watch towers.
+
+    **5. Wildlife and biodiversity management**
+    - **Habitat suitability mapping**, corridor identification, home-range analysis using GPS collars and radio telemetry; mapping of water holes and grasslands; **biodiversity characterisation at landscape level**; protected area zonation; human–wildlife conflict hotspot mapping.
+
+    **6. Working plan preparation and forest management**
+    - Digital **stock maps**, compartment and boundary maps; digitisation and **survey and demarcation of forest boundaries** using DGPS; management maps showing roads, plantations, coupes; monitoring of plantations (e-Green Watch for CAMPA).
+
+    **7. Watershed management and soil conservation**
+    - **Digital elevation models** for slope, aspect and drainage; delineation and prioritisation of watersheds; soil erosion modelling; siting of check dams.
+
+    **8. Site suitability and afforestation planning**
+    - Overlay of soil, rainfall, slope and land-use layers to choose sites and species; wasteland mapping; agroforestry and trees-outside-forest assessment.
+
+    **9. Forest health and damage assessment**
+    - Detection of **pest and disease outbreaks**, drought stress, storm, flood and **landslide damage**; mapping of **invasive species** (lantana, senna).
+
+    **10. Protection and enforcement**
+    - Detecting illegal felling, mining and encroachment; patrol planning and monitoring (M-STrIPES in tiger reserves); decision support systems for diversion of forest land.
+
+    **11. Ecological and climate studies**
+    - Monitoring mangroves and wetlands, glacier and tree-line shifts, phenology, carbon flux modelling, eco-sensitive zone mapping.
+
+    **Advantages:** synoptic and repetitive coverage, access to remote terrain, speed, objectivity, low cost per unit area, and easy updating and integration of many data layers.
+
+    **Limitations:** cloud cover in the monsoon (optical data), limited ability to see undergrowth or identify individual species, need for ground truth, trained staff and equipment.
+  more:
+    - |
+      **In simple words:** Satellites and drones are the forester's eyes in the sky, and GIS is the smart map that stacks all the information together. With them one can map forests, spot fires within hours, catch encroachment, plan plantations and track animals without walking every hectare.
+    - |
+      **Hook: "MI-FI-WI-PLAN"** → **M**apping cover, **I**nventory, **F**ire alerts, **I**nvasives and health, **W**ildlife habitat, **I**llegal activity, working **PLAN**s. One-line example: FSI's forest report every two years and its SMS fire alerts.
+
+2021-156-q28:
+  a: |
+    **Ecotourism** (The International Ecotourism Society, TIES): **"responsible travel to natural areas that conserves the environment, sustains the well-being of the local people, and involves interpretation and education."** The term is credited to **Héctor Ceballos-Lascuráin (1983)**. Kerala example: **Thenmala** (India's first planned ecotourism destination), Periyar Tiger Reserve's community-based programmes.
+
+    **Principles of ecotourism:**
+    1. **Nature-based:** travel to relatively undisturbed natural areas.
+    2. **Minimise impact:** low physical, social, behavioural and psychological impact; respect **carrying capacity**; low-impact facilities, waste and energy management.
+    3. **Build environmental and cultural awareness and respect.**
+    4. **Education and interpretation:** provide memorable interpretative experiences that raise visitors' sensitivity to the host area's environment and culture.
+    5. **Provide direct financial benefits for conservation:** entry fees and revenue ploughed back into protection.
+    6. **Provide financial benefits and empowerment for local people:** employment as guides, homestays, sale of local produce; local ownership and participation in decisions.
+    7. **Respect local culture, rights and spiritual beliefs** of indigenous people; work in partnership with them.
+    8. **Positive experiences for both visitors and hosts.**
+    9. **Sustainability:** ecological, economic and socio-cultural; small scale, small groups, locally owned enterprises.
+    10. **Support for conservation, human rights and democratic participation.**
+
+    **Stakeholders involved:**
+
+    | Stakeholder | Role |
+    |---|---|
+    | **Local communities** (including tribal people) | Hosts, guides, trackers, providers of homestays, food and crafts; custodians of resources and culture; organised as **Eco-Development Committees (EDCs)** and **Vana Samrakshana Samithies (VSS)** in Kerala |
+    | **Government: Forest and Wildlife Department** | Owner and manager of the resource; fixes carrying capacity, zoning and rules; protection; revenue sharing |
+    | **Tourism Department and other government agencies** | Policy, planning, promotion, infrastructure, funding (e.g. Thenmala Ecotourism Promotion Society); local self-governments |
+    | **Tourists / visitors** | Responsible behaviour, payment of fees, learning; their demand drives the activity |
+    | **Tourism industry / private sector** | Tour operators, travel agents, hotels, resorts, transport providers; investment, marketing and service; must follow eco-norms |
+    | **NGOs and community organisations** | Awareness, training, capacity building, monitoring, mediation between community and government |
+    | **Scientific and academic institutions** | Research, carrying-capacity studies, impact assessment, interpretation content, training of guides |
+    | **Funding and international agencies** | Financial and technical support (UNDP, World Bank's India Eco-Development Project) |
+    | **Media** | Publicity, awareness, watchdog role |
+
+    **Benefits:** income and jobs for forest-dependent people (former poachers turned protectors at Periyar), funds and public support for conservation, education.
+
+    **Concerns if badly managed:** crowding, pollution, disturbance to wildlife, commercialisation of culture, leakage of income to outsiders. Hence the need for regulation, carrying-capacity limits and monitoring.
+  more:
+    - |
+      **In simple words:** Ecotourism is nature travel done right: it does not harm the place, it teaches the visitor, and it puts money in the pockets of local people and into conservation. Many players must work together: villagers, forest officials, tourism agencies, tour operators, NGOs, scientists and the tourists themselves.
+    - |
+      **Hook:** Principles in three words: "**Conserve, Community, Educate.**" Stakeholders: "**L-G-T-I-N-A**" → **L**ocal people, **G**overnment, **T**ourists, **I**ndustry, **N**GOs, **A**cademics. Kerala examples: Thenmala and the Periyar bamboo rafting run by EDCs.
+
+2021-156-q29:
+  a: |
+    **Natural defects** are abnormalities or irregularities that develop **in the growing tree** (as distinct from seasoning and conversion defects) and that lower the strength, durability, appearance or utility of timber.
+
+    **1. Knots**
+    - Bases of **branches embedded in the wood** of the stem. The commonest defect.
+    - **Live (tight / inter-grown) knot:** from a living branch; fibres continuous with the stem; firm.
+    - **Dead (loose / encased) knot:** from a dead branch; surrounded by bark, may fall out leaving a knot hole.
+    - Also classed by size (pin, small, medium, large) and form (round, oval, spike); sound or decayed.
+    - Knots disturb the grain, reduce strength (especially in tension and bending) and cause difficulty in working.
+
+    **2. Shakes** (separation of wood fibres along the grain in the standing tree)
+    - **Heart shake:** cracks starting at the **pith** and running towards the sapwood, widest at the centre; due to shrinkage of the over-mature heart.
+    - **Star shake:** several radial cracks from the **bark towards the centre**, widest at the circumference; due to frost or severe heat.
+    - **Cup shake:** separation **along part of an annual ring**; due to frost, wind sway or uneven growth.
+    - **Ring shake:** a cup shake extending around the **whole ring**.
+    - **Radial shake:** fine, irregular radial cracks.
+
+    **3. Twisted (spiral) grain**
+    - Fibres run **spirally around the axis** of the tree, due to wind action or heredity. Such timber twists on seasoning and is weak; unfit for sawing into planks but usable as poles.
+
+    **4. Cross grain, interlocked grain, wavy and curly grain; burrs (burls)**
+    - Deviation of fibres from the axis. **Burr:** a swelling formed by a cluster of dormant buds or an injury, giving an irregular (but decorative) figure.
+
+    **5. Reaction wood**
+    - Formed in leaning stems and branches. **Compression wood** on the lower side in conifers (dense, dark, brittle, high longitudinal shrinkage); **tension wood** on the upper side in hardwoods (gelatinous fibres, woolly surface on sawing, warps on drying).
+
+    **6. Rind gall and callus**
+    - A **swelling formed by wood growing over a wound** or a badly cut branch; bark and decay may be enclosed.
+
+    **7. Bark pocket (ingrown bark / inbark) and resin (pitch) pockets, gum veins, kino veins**
+    - Patches of bark, resin or gum enclosed in the wood; common in conifers and eucalypts.
+
+    **8. Upsets (ruptures) and compression failures**
+    - Fibres **crushed or buckled across the grain** by violent wind, lightning or bad felling; the timber is brittle at that point.
+
+    **9. Foxiness**
+    - **Red or yellow tinge / spots** in the wood due to over-maturity or lack of ventilation; an early sign of decay.
+
+    **10. Druxiness**
+    - **White decayed spots or streaks** caused by fungus entering through wounds (broken branches).
+
+    **11. Rots and other fungal defects in the standing tree**
+    - **Heart rot** (hollow stems), wet rot, **sap stain / blue stain**, brown and white rots; **dead wood** from over-mature trees.
+
+    **12. Brittle heart (soft heart)**
+    - Weak, brittle wood near the pith of large, fast-grown tropical trees, with compression failures.
+
+    **13. Defects of stem form**
+    - **Taper, sweep (crookedness), fluting, buttressing, forking**, eccentric pith; coarse or uneven growth rings.
+
+    **14. Damage by insects, birds and parasites**
+    - **Borer holes** (pin holes, shot holes, grub holes of beehole borer in teak), termite damage, woodpecker holes, mistletoe (loranthus) swellings; **wind cracks, frost cracks (frost ribs), sun scorch, lightning scars** and **fire scars**.
+
+    **15. Mineral streaks, water-soaked (wet) wood and calcium deposits** (white stone-like deposits in teak, "stone" in *Terminalia*).
+
+    **Effect:** defects decide the **grade** of timber; structural timber is graded by permissible size and number of knots, slope of grain and shakes.
+  more:
+    - |
+      **In simple words:** A tree's life leaves marks in its wood. Branches leave knots, wind and frost leave cracks (shakes), leaning leaves stressed wood, wounds leave swellings and pockets, and age and fungi leave stains and rot. All of these lower the value of the timber.
+    - |
+      **Hook:** "**K-S-T-R-U-F-D**" → **K**nots, **S**hakes (heart, star, cup, ring), **T**wisted grain, **R**ind gall, **U**psets, **F**oxiness (red), **D**ruxiness (white). Shake shapes: heart shake = cracks from the centre; star shake = cracks from the bark; cup shake = along the ring.
+
+2021-156-q30:
+  a: |
+    A **volume table** is a statement showing, for a given species, the **average contents (volume) of trees, logs or sawn timber for one or more given dimensions** such as dbh alone, dbh and height, or dbh, height and form. It lets us estimate the volume of standing trees from simple measurements.
+
+    **Classifications:**
+
+    **A. Based on the number of variables (independent factors) used**
+
+    1. **Local volume tables (one variable):** volume against **dbh (or girth) only**. Assume a fixed height–diameter relation, so applicable only to a **limited locality** and particular crop. Simple and quick; used in enumerations for working plans.
+    2. **Standard (general) volume tables (two variables):** volume against **dbh and height** (total or merchantable). Applicable over a **wide area** for the species.
+    3. **Form-class volume tables (three variables):** volume against **dbh, height and a measure of form** (form quotient, form class or taper). Most accurate but need form measurement.
+
+    **B. Based on the scope of application (area)**
+
+    1. **General volume tables:** based on average volumes of trees growing over a **large geographical area** (two variables).
+    2. **Regional volume tables:** for a region, as a subset of general tables.
+    3. **Local volume tables:** for a restricted area; usually derived from the general table using the local height–diameter curve.
+
+    **C. Based on the kind of outturn / unit of volume**
+
+    1. **Total volume tables:** whole stem (and sometimes branches).
+    2. **Standard timber / stem timber volume tables:** volume to a fixed top diameter (e.g. 20 cm) over or under bark.
+    3. **Commercial (merchantable) volume tables:** volume of utilisable timber, allowing for stump and unusable parts, in units used by trade.
+    4. **Sawn outturn (assortment) tables:** sawn timber, sleepers, poles, fuel (firewood) by assortments.
+    5. **Small wood / branch wood and fuel volume tables**; **over-bark** and **under-bark** tables.
+
+    **D. Based on the object measured**
+
+    1. **Tree volume tables.**
+    2. **Stand volume tables** (crop volume per hectare from basal area and crop height).
+    3. **Log tables and sawn-timber tables.**
+
+    **E. Other related tables**
+
+    - **Yield tables:** show the course of development of an even-aged stand (number of trees, height, basal area, volume, increment) per unit area at different ages for site qualities. They are stand tables over time, not volume tables proper.
+    - **Stand tables and stock tables:** number of trees and volume by diameter classes per unit area.
+    - **Outturn and taper tables.**
+
+    **Preparation in brief:** fell and measure sample trees (or measure standing with instruments) → compute volumes (Smalian, Huber, Newton formulae) → relate volume to dbh and height by **graphical** methods or **regression equations** (e.g. V = a + bD²H; log V = a + b log D + c log H) → check and tabulate.
+
+    **Uses:** estimation of growing stock, yield calculation, sale of standing trees, working plans and research.
+  more:
+    - |
+      **In simple words:** A volume table is a ready reckoner: look up a tree's girth (and height) and read off how much wood it holds. Tables differ by how many measurements they need, how wide an area they suit, and what kind of wood volume they report.
+    - |
+      **Hook:** "**1-2-3 variables = Local, Standard, Form-class.**" Local = dbh only, small area. General/standard = dbh + height, wide area. Form class = dbh + height + form. Remember that a local table is "born" from a general table.
+
+2021-156-q31:
+  a: |
+    **Agrisilvicultural systems** are agroforestry systems in which **agricultural crops and trees (woody perennials) are grown together on the same land**, either at the same time or in sequence (crops + trees; Nair's classification). Types:
+
+    **1. Improved fallow species in shifting cultivation**
+    - Fast-growing, usually **nitrogen-fixing trees** (*Sesbania*, *Leucaena*, *Gliricidia*, *Tephrosia*) are planted during the fallow period to restore fertility quickly and give fuel and fodder, in place of natural bush fallow.
+
+    **2. Taungya system**
+    - Agricultural crops are raised **between the rows of forest plantation trees for the first 2–3 years**, until the canopy closes. Originated in **Burma (Myanmar) in 1856 (Dietrich Brandis)**; "taung" = hill, "ya" = cultivation. Introduced to India in 1890s. Used for teak (with rice, tapioca, ginger in Kerala), sal and eucalyptus.
+    - Types: **departmental, leased and village taungya**.
+    - Benefits: cheap plantation establishment, weeding done by cultivators, food and employment for landless people. Problems: soil erosion on slopes, exploitation of labour.
+
+    **3. Multispecies tree gardens**
+    - Many kinds of trees and crops grown mixed, with no organised arrangement, mainly for food, fodder and wood for home use and sale.
+
+    **4. Alley cropping (hedgerow intercropping)**
+    - Food crops are grown in **alleys (4–8 m wide) between hedgerows** of fast-growing, coppicing, preferably leguminous trees or shrubs (*Leucaena*, *Gliricidia*, *Cassia siamea*, *Calliandra*). Hedges are **pruned regularly**; prunings are used as green manure and mulch, fodder or fuel. Reduces erosion on slopes (contour hedgerows) and recycles nutrients.
+
+    **5. Multipurpose trees and shrubs on farmlands**
+    - Trees **scattered in crop fields or planted on bunds and boundaries**: *Prosopis cineraria* (khejri) with millets in Rajasthan, *Acacia nilotica* in rice fields, *Faidherbia albida*, palmyra, jack and mango in fields. Give fodder, fuel, fruit, timber and shade.
+
+    **6. Crop combinations with plantation crops**
+    - **(a) Integrated multistorey mixtures** of plantation crops: coconut + cocoa + pepper + pineapple.
+    - **(b) Mixtures of plantation crops** in alternate or regular arrangement.
+    - **(c) Shade trees for plantation crops:** silver oak, *Erythrina*, *Albizia*, *Gliricidia* over **coffee, tea, cocoa and cardamom**.
+    - **(d) Intercropping with agricultural crops** in young plantations: tapioca, banana, ginger in coconut and rubber.
+
+    **7. Shelterbelts and windbreaks**
+    - Rows of trees and shrubs planted **across the prevailing wind** to protect crops from wind, sand and desiccation, reduce evaporation and erosion (casuarina on coasts; *Acacia*, *Azadirachta*, *Dalbergia* in arid regions). A shelterbelt protects a distance of about 15–20 times its height on the leeward side.
+
+    **8. Trees for soil conservation and reclamation**
+    - Trees and grasses on **bunds, terraces, risers and gully sides** to stabilise soil; trees for reclaiming saline, alkaline and waterlogged lands (bio-drainage with eucalyptus).
+
+    **9. Fuelwood production (energy plantations) with crops**
+    - Fuelwood species interplanted in or around agricultural land.
+
+    **10. Live fences, boundary planting and relay / sequential systems**
+    - *Gliricidia*, *Erythrina*, *Jatropha* as live fences that also give green manure.
+
+    **Benefits:** higher total output per unit land, risk spreading, nutrient cycling and nitrogen fixation, soil and water conservation, fuel, fodder and timber on the farm, extra income, microclimate improvement and carbon storage.
+
+    **Limitations:** competition for light, water and nutrients; allelopathy; trees may harbour pests and birds; long wait for tree returns.
+  more:
+    - |
+      **In simple words:** Agrisilviculture is simply "crops plus trees" on the same land. The crops may grow between young forest trees for a few years (taungya), in lanes between hedges of manure trees (alley cropping), under scattered field trees, under shade trees as with coffee, or behind a protective wall of trees (shelterbelt).
+    - |
+      **Hook: "I-T-A-M-P-S"** → **I**mproved fallow, **T**aungya, **A**lley cropping, **M**ultipurpose trees on farms, **P**lantation crop combinations, **S**helterbelts. Dates and names: taungya = Burma, 1856, Brandis. (The other agroforestry families: silvopastoral = trees + pasture; agrosilvopastoral = all three, e.g. Kerala home gardens.)
+
+2021-156-q32:
+  a: |
+    **Ecological succession** is the **orderly, gradual and predictable process of change in the species composition and structure of a community over time**, in which one community replaces another on the same area until a stable **climax community** in equilibrium with the environment is reached. The term was used by Hult (1885); the concept was developed by **Clements (1916)**. The whole sequence is a **sere**; each transitional community is a **seral stage**; the first is the **pioneer community**.
+
+    **Primary and secondary succession:**
+
+    | Feature | Primary succession | Secondary succession |
+    |---|---|---|
+    | Starting area | A **bare, lifeless area** never before colonised: bare rock, new lava, sand dunes, newly formed ponds, glacial deposits | An area where the **previous vegetation was destroyed** but soil remains: abandoned farmland, burnt or clear-felled forest, flooded land |
+    | Soil | **Absent** at the start; must be formed | **Present**, with humus and nutrients |
+    | Reproductive structures | None; all must arrive from outside | Seeds, spores, roots, rhizomes (**seed bank**) already present |
+    | Pioneers | Lichens, mosses, phytoplankton | Grasses, annual weeds, shrubs |
+    | Rate | **Very slow** (hundreds to a thousand years or more) | **Fast** (50–200 years) |
+    | Seral stages | Many | Fewer |
+    | Environment at start | Harsh, unfavourable | Favourable |
+
+    **Stages (process) of succession (Clements):**
+
+    1. **Nudation:** formation of a **bare area** by topographic (erosion, deposition, landslide, volcanic), climatic (drought, glacier, storm) or biotic (fire, felling, cultivation, disease) causes.
+    2. **Invasion:** arrival and successful establishment of species on the bare area. It includes:
+       - **Migration (dispersal):** seeds, spores and propagules reach the area by wind, water or animals.
+       - **Ecesis (establishment):** germination, growth and reproduction of the migrants; only a few survive.
+       - **Aggregation:** the survivors multiply and increase in number.
+    3. **Competition and coaction:** as numbers rise, individuals compete (within and between species) for space, light, water and nutrients, and influence each other.
+    4. **Reaction:** the living organisms **modify the environment** (soil formation, shade, humus, moisture). The changed habitat becomes less suitable for the existing community and more suitable for new species, so one community is replaced by another. This produces the series of seral stages.
+    5. **Stabilisation (climax):** finally a **stable, self-perpetuating community** is formed, in dynamic equilibrium with the climate and soil of the region: the **climax community** (usually forest where rainfall permits).
+
+    **Example of seral stages: xerosere (on bare rock)**
+    Crustose lichen stage → foliose lichen stage → moss stage → herb stage → shrub stage → climax forest stage.
+
+    **Hydrosere (in a pond)**
+    Phytoplankton stage → rooted submerged stage → rooted floating stage → reed-swamp stage → sedge-meadow (marsh) stage → woodland stage → climax forest stage. Both converge on a **mesic** climax.
+
+    **Trends during succession:** species diversity, biomass, soil depth, humus, niche specialisation and food-web complexity **increase**; net community productivity decreases towards the climax (gross production ≈ respiration); stability increases.
+
+    **Types by cause and nature:** **autogenic** (driven by the community itself) and **allogenic** (driven by outside forces); **autotrophic** and **heterotrophic**; progressive and **retrogressive**; a **deflected succession** gives a **disclimax** (e.g. grassland maintained by fire and grazing).
+
+    **Climax theories:** monoclimax (Clements), polyclimax (Tansley), climax-pattern (Whittaker).
+
+    **Importance in forestry:** silviculture works with succession: natural regeneration, choice of pioneer or climax species, fire and grazing control, and restoration of degraded land all depend on it.
+  more:
+    - |
+      **In simple words:** Leave a bare patch alone and nature fills it in a fixed order: first tiny tough pioneers, then grasses, shrubs and finally a stable forest. Each group improves the place for the next and loses out to it. If it starts on bare rock with no soil it is primary and very slow; if soil is already there, as on an abandoned field, it is secondary and fast.
+    - |
+      **Hook:** Stages "**N-I-C-R-S**" → **N**udation, **I**nvasion (migration, ecesis, aggregation), **C**ompetition, **R**eaction, **S**tabilisation. On rock: "**L**ittle **M**en **H**elp **S**mall **F**orests" → **L**ichen, **M**oss, **H**erb, **S**hrub, **F**orest.
