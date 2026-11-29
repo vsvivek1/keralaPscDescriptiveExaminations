@@ -1,0 +1,1004 @@
+2021-160-q1:
+  a: |
+    - **Forbidden energy gap (E_g):** the energy difference between the top of the valence band and the bottom of the conduction band. No electron state exists in this range. An electron needs at least this much energy to become free and conduct.
+    - The paper's phrase "forward energy gap" is read as this forbidden gap. (In a forward-biased p–n junction, the related idea is the barrier or cut-in voltage that must be overcome: about 0.7 V for Si and 0.3 V for Ge.)
+    - **Band gap of silicon: about 1.1 eV** at room temperature (1.12 eV at 300 K; 1.21 eV at 0 K). Germanium is about 0.67 eV.
+  more:
+    - |
+      **In simple words:** electrons in a semiconductor are stuck on a lower floor. The forbidden gap is the height of the staircase to the upper floor where they can move freely. For silicon that staircase is 1.1 eV high.
+    - |
+      **Hook:** Si **1.1**, Ge **0.7** (eV). Insulators are above about 3 eV, metals have no gap. The 0.7 V diode drop of silicon is a cousin of this number.
+2021-160-q2:
+  a: |
+    **CMRR (Common Mode Rejection Ratio)** is the ratio of the **differential-mode gain** of an op amp to its **common-mode gain**.
+
+    **CMRR = A_d / A_cm**, usually given in decibels: **CMRR (dB) = 20 log₁₀(A_d / A_cm)**
+
+    - It measures how well the op amp amplifies the difference between its two inputs while rejecting signals common to both (noise, hum).
+    - Ideal value is infinite. A 741 op amp has about 90 dB.
+  more:
+    - |
+      **In simple words:** an op amp should respond only to the difference between its two inputs. CMRR tells how good it is at ignoring anything that appears equally on both, such as mains hum.
+    - |
+      **Example:** A_d = 100 000 and A_cm = 1 gives CMRR = 10⁵ = 100 dB. Higher is better; ECG amplifiers need very high CMRR.
+2021-160-q3:
+  a: |
+    **Tie both inputs of a two-input NAND gate together** and apply the input A to them.
+
+    Output of NAND = (A · B)′. With B = A: **Y = (A · A)′ = A′**
+
+    ```
+    A ──┬──┐
+        │  │NAND )o── Y = A'
+        └──┘
+    ```
+
+    | A | Y |
+    |---|---|
+    | 0 | 1 |
+    | 1 | 0 |
+
+    (Alternative: connect one input permanently to logic 1; then Y = (A · 1)′ = A′.)
+  more:
+    - |
+      **In simple words:** a NAND gate gives 0 only when both inputs are 1. If both inputs are the same wire, then 1 gives 0 and 0 gives 1. That is exactly an inverter.
+    - |
+      **Why it matters:** NAND is a **universal gate**. NOT needs 1 NAND, AND needs 2, OR needs 3. Any logic circuit can be built from NAND alone.
+2021-160-q4:
+  a: |
+    **Modulation index (m)** of amplitude modulation is the ratio of the **peak amplitude of the modulating signal** to the **peak amplitude of the carrier**.
+
+    **m = V_m / V_c**
+
+    - From the AM wave: **m = (V_max − V_min) / (V_max + V_min)**.
+    - Expressed as a percentage it is the depth (percentage) of modulation.
+    - For distortion-free AM, 0 < m ≤ 1. If m > 1 there is **over-modulation** and the envelope is distorted.
+    - Total power: P_t = P_c (1 + m²/2).
+  more:
+    - |
+      **In simple words:** it tells how deeply the message shakes the height of the carrier wave. m = 0.5 means the carrier's height swings up and down by half of itself.
+    - |
+      **Example:** V_max = 10 V, V_min = 2 V gives m = 8/12 = 0.67 (67 %). At m = 1 the sidebands carry one third of the total power.
+2021-160-q5:
+  a: |
+    A **watchdog timer (WDT)** is a hardware timer inside a microcontroller that **automatically resets the system** if the program hangs or goes into an endless loop.
+
+    - The timer counts continuously from a preset value.
+    - A healthy program must **clear ("kick" or "feed") the timer at regular intervals** before it overflows.
+    - If the software is stuck, the timer is not cleared, it overflows, and it generates a **reset** (or interrupt) so that the system restarts and recovers.
+    - It runs from an independent clock, so it works even if the main clock fails. It is essential in unattended and safety-critical embedded systems.
+  more:
+    - |
+      **In simple words:** it is like a guard who expects a "I am okay" signal every few seconds. If the signal stops coming, the guard presses the restart button.
+    - |
+      **Hook:** "feed the dog or it bites". Used in ATMs, car engine controllers, satellites and routers, where nobody is around to press reset.
+2021-160-q6:
+  a: |
+    **Sampling theorem (Nyquist–Shannon):** a band-limited analog signal with highest frequency **f_m** can be completely represented by, and exactly recovered from, its samples if the sampling frequency is **at least twice f_m**.
+
+    **f_s ≥ 2 f_m**
+
+    - The minimum rate 2 f_m is the **Nyquist rate**; the interval 1/(2 f_m) is the Nyquist interval.
+    - If f_s < 2 f_m the spectra overlap and **aliasing** occurs: high frequencies appear as false low frequencies and the signal cannot be recovered. An anti-aliasing low-pass filter is used before sampling.
+    - The signal is reconstructed by passing the samples through an ideal low-pass filter with cut-off f_m.
+
+    **For a 1 kHz signal:** f_s (min) = 2 × 1 kHz = **2 kHz** (2000 samples per second; sample interval 0.5 ms). In practice a slightly higher rate is used.
+  steps:
+    - "**Step 1. Write the rule.** Sampling frequency must be at least 2 × highest signal frequency."
+    - "**Step 2. Put the value.** Highest frequency = 1 kHz."
+    - "**Step 3. Multiply.** Minimum sampling frequency = 2 × 1 kHz = 2 kHz."
+    - "**Step 4. Interval.** Time between samples = 1/2000 s = 0.5 ms."
+  more:
+    - |
+      **In simple words:** to capture a wave you must take at least two snapshots in every cycle, one for the up part and one for the down part. Fewer than that and the wave looks like a slower, wrong wave.
+    - |
+      **Real life:** telephone speech goes up to 3.4 kHz and is sampled at 8 kHz. CD music goes to 20 kHz and is sampled at 44.1 kHz. Wagon wheels turning backwards in films are aliasing.
+2021-160-q7:
+  a: |
+    *The base current is read as 50 µA.*
+
+    **Definition:** β (h_FE), the **common-emitter current gain**, is the ratio of collector current to base current.
+
+    **β = I_C / I_B**
+
+    **Calculation**
+
+    I_C = 10 mA = 10 × 10⁻³ A, I_B = 50 µA = 50 × 10⁻⁶ A
+
+    β = (10 × 10⁻³) / (50 × 10⁻⁶) = **200**
+
+    **Related values**
+    - I_E = I_C + I_B = 10.05 mA
+    - α = β / (1 + β) = 200/201 = **0.995** (common-base gain)
+  steps:
+    - "**Step 1. Write the definition.** β = collector current ÷ base current."
+    - "**Step 2. Use the same units.** 10 mA = 10 000 µA. Base current = 50 µA."
+    - "**Step 3. Divide.** β = 10 000 / 50 = 200."
+    - "**Step 4. Bonus.** α = β / (β + 1) = 200 / 201 = 0.995, and emitter current = 10.05 mA."
+  more:
+    - |
+      **In simple words:** β tells how many times the transistor multiplies the small base current. Here a 50 µA trickle controls a 10 mA flow, 200 times larger.
+    - |
+      **Hook:** think of a tap. A tiny turn of the handle (base) controls a big flow (collector). Typical β is 50 to 300. Remember α = β/(1 + β) and β = α/(1 − α).
+2021-160-q8:
+  a: |
+    **Race-around condition** occurs in a **level-triggered J-K flip flop** when **J = K = 1** and the clock pulse stays high for longer than the propagation delay of the flip flop.
+
+    - With J = K = 1 the flip flop is in **toggle** mode.
+    - While the clock is still high, the output toggles, the new output is fed back to the inputs, and it toggles again and again: 0 → 1 → 0 → 1 ...
+    - At the end of the clock pulse the final output is **uncertain**. This is the race-around condition.
+    - Condition for it: t_p (clock pulse width) > Δt (propagation delay), with T the clock period.
+
+    **Remedies**
+    1. Make the pulse width less than the propagation delay (t_p < Δt < T), which is hard in practice.
+    2. Use **edge-triggered** flip flops, which respond only at the clock edge.
+    3. Use a **master–slave J-K flip flop**: the master takes the input when the clock is high, the slave copies it when the clock goes low, so the output changes only once per clock pulse.
+  more:
+    - |
+      **In simple words:** you tell the flip flop "flip once", but you hold the button down too long. It keeps flipping back and forth as long as the button is pressed, and nobody knows where it will stop.
+    - |
+      **Hook:** "J = K = 1 and a long clock = race". The cure is a two-stage door, master then slave, so only one flip gets through per clock.
+2021-160-q9:
+  a: |
+    *This item in the data joins two questions of the paper.*
+
+    ### (a) Why CAN bus is chosen as an industrial bus
+    CAN (Controller Area Network, developed by Bosch) is a serial, multi-master, message-based bus.
+
+    1. **High noise immunity:** differential signalling on a twisted pair (CAN-H and CAN-L) rejects electrical interference found in vehicles and factories.
+    2. **Strong error handling:** CRC, bit stuffing, acknowledgement and frame checks; faulty messages are retransmitted automatically and a faulty node is isolated (fault confinement).
+    3. **Priority-based arbitration:** non-destructive bitwise arbitration (CSMA/CD + AMP). The message with the highest priority identifier always gets the bus without delay, so it suits **real-time** control.
+    4. **Multi-master:** any node can transmit; no central computer, so there is no single point of failure.
+    5. **Simple, cheap wiring:** only two wires replace a heavy wiring harness; nodes can be added or removed easily.
+    6. **Good speed and distance:** up to 1 Mbit/s at 40 m, lower speeds up to about 1 km.
+    7. Message-based addressing, low-cost controller chips, and an international standard (ISO 11898) with higher protocols such as CANopen and DeviceNet.
+
+    Used in automobiles, industrial automation, medical equipment, lifts and agricultural machines.
+
+    ### (b) Is the system y(t) = t·x(t) linear?
+    A system is linear if it obeys **superposition** (additivity and homogeneity).
+
+    - Let x₁(t) → y₁(t) = t x₁(t) and x₂(t) → y₂(t) = t x₂(t).
+    - Apply x₃(t) = a x₁(t) + b x₂(t):
+      y₃(t) = t [a x₁(t) + b x₂(t)] = a t x₁(t) + b t x₂(t) = **a y₁(t) + b y₂(t)**
+
+    Superposition holds, so **the system is linear**.
+
+    (Note: it is **time-variant**, because a delayed input gives t x(t − t₀), which is not equal to the delayed output (t − t₀) x(t − t₀). It is also memoryless and causal.)
+  steps:
+    - "**Step 1. Take two inputs.** x1 gives y1 = t x1. x2 gives y2 = t x2."
+    - "**Step 2. Form a combined input.** x3 = a x1 + b x2."
+    - "**Step 3. Find its output.** y3 = t (a x1 + b x2) = a t x1 + b t x2."
+    - "**Step 4. Compare.** a y1 + b y2 = a t x1 + b t x2. This equals y3."
+    - "**Step 5. Conclude.** Superposition holds, so the system is linear (but time-variant)."
+  more:
+    - |
+      **In simple words:** (a) CAN is a tough two-wire party line where the most urgent message always speaks first and every message is checked for errors. (b) Multiplying the input by t still treats a sum of inputs as a sum of outputs, so it is linear. It just behaves differently at different times.
+    - |
+      **Hook:** CAN = "two wires, no boss, urgent first, errors caught". For linearity, the input x must appear only to the first power and never be added to a constant: y = t·x is linear, y = x² or y = x + 2 is not.
+2021-160-q11:
+  a: |
+    **Base width modulation (Early effect)** is the change in the **effective width of the base** of a transistor when the **collector–base reverse voltage** is changed.
+
+    **How it happens**
+    - The collector–base junction is reverse biased. Its depletion region extends mostly into the lightly doped base.
+    - As V_CB (or V_CE) increases, the depletion region widens, so the **effective base width W_B decreases**.
+
+    **Consequences**
+    1. **Less recombination in the base**, so base current falls and α and β **increase** with V_CE.
+    2. The concentration gradient of minority carriers in the base becomes steeper, so **collector current rises** slightly with V_CE. The output characteristics are not perfectly flat; they have a finite slope (finite output resistance r_o).
+    3. Extended backwards, the output curves meet the voltage axis at **−V_A, the Early voltage** (typically 50 to 100 V). I_C = I_C0 (1 + V_CE / V_A) and r_o ≈ V_A / I_C.
+    4. At a very high voltage the base width can shrink to zero: **punch-through (reach-through)**, where the collector and emitter depletion regions meet and a large current flows, breaking down the transistor.
+    5. It gives feedback from output to input (the h_re parameter).
+  more:
+    - |
+      **In simple words:** raising the collector voltage makes the "no-man's land" at the collector junction grow and eat into the thin base. A thinner base lets more carriers get across, so the current creeps up.
+    - |
+      **Hook:** **E**arly effect = base gets **e**aten. That is why the transistor's output curves tilt upwards instead of lying flat, all pointing back to one spot, −V_A.
+2021-160-q12:
+  a: |
+    *The equation is garbled in the scan. It is read as:*
+
+    **d²y/dt² + 2 dy/dt + y(t) = dx/dt + x(t)**
+
+    **Method:** take the Laplace transform of both sides with zero initial conditions (d/dt → s), then form H(s) = Y(s)/X(s).
+
+    s²Y(s) + 2sY(s) + Y(s) = sX(s) + X(s)
+
+    Y(s) (s² + 2s + 1) = X(s) (s + 1)
+
+    **H(s) = Y(s)/X(s) = (s + 1)/(s² + 2s + 1) = (s + 1)/(s + 1)² = 1/(s + 1)**
+
+    - Pole at s = −1, so the system is stable.
+    - Impulse response: h(t) = e⁻ᵗ u(t).
+
+    **If the coefficients in the paper differ,** use the same rule: for
+    a₂ y″ + a₁ y′ + a₀ y = b₁ x′ + b₀ x, **H(s) = (b₁ s + b₀)/(a₂ s² + a₁ s + a₀)**.
+  steps:
+    - "**Step 1. Write the equation.** y'' + 2y' + y = x' + x (assumed reading)."
+    - "**Step 2. Take the Laplace transform.** Replace each derivative by s, with zero initial conditions."
+    - "**Step 3. Result.** s²Y + 2sY + Y = sX + X."
+    - "**Step 4. Factor.** Y (s² + 2s + 1) = X (s + 1)."
+    - "**Step 5. Divide.** H(s) = Y/X = (s + 1) / (s + 1)² = 1 / (s + 1)."
+    - "**Step 6. Check stability.** The pole is at s = −1, in the left half plane, so the system is stable."
+  more:
+    - |
+      **In simple words:** the transfer function is "output over input" in the s-world. Turn every d/dt into s, collect Y on one side and X on the other, and divide.
+    - |
+      **Hook:** output coefficients go in the **denominator**, input coefficients go in the **numerator**. Roots of the denominator are the poles, and they decide stability.
+2021-160-q13:
+  a: |
+    Optical fibre carries information as light pulses in a thin glass strand. It is preferred over copper for these reasons:
+
+    1. **Very large bandwidth / data rate:** light has a very high carrier frequency (about 10¹⁴ Hz), so one fibre carries gigabits to terabits per second, far more than copper.
+    2. **Very low loss:** about 0.2 dB/km at 1550 nm, so repeaters are needed only every 50 to 100 km (copper needs them every few km).
+    3. **Immune to electromagnetic interference:** glass is an insulator, so there is no noise pick-up, no crosstalk and no effect of lightning or power lines.
+    4. **Secure:** it does not radiate and is very hard to tap without detection.
+    5. **Small size and light weight:** easier to lay; saves duct space.
+    6. **Electrical isolation and safety:** no ground loops, no sparks, safe in explosive areas.
+    7. **Cheap, abundant raw material (silica)** and long life, with no corrosion.
+    8. **Easily upgraded:** capacity is increased by changing end equipment (WDM) without relaying the cable.
+
+    **Limitations:** higher cost of terminal equipment, skilled splicing needed, fragile if bent sharply, cannot carry electrical power.
+  more:
+    - |
+      **In simple words:** a hair-thin glass thread carries far more data, much farther, with no electrical noise, and nobody can easily listen in. Copper loses on all four counts.
+    - |
+      **Mnemonic:** "**B**ig **L**ight **I**s **S**afe and **S**mall" for Bandwidth, Low loss, Immunity, Security, Size. Undersea internet cables are all fibre.
+2021-160-q14:
+  a: |
+    | Point | Von Neumann architecture | Harvard architecture |
+    |---|---|---|
+    | **Memory** | **One memory** holds both program and data | **Separate memories** for program and data |
+    | **Buses** | One common address and data bus | Separate buses for program and data |
+    | **Access** | Instruction and data are fetched one after the other | Instruction and data can be fetched **at the same time** |
+    | **Speed** | Slower; suffers from the "Von Neumann bottleneck" | Faster; supports pipelining easily |
+    | **Word size** | Instruction and data widths are tied together | Program word can be a different width from data (for example 14-bit instructions, 8-bit data in PIC) |
+    | **Hardware** | Simple, cheaper, less wiring | More complex, costlier |
+    | **Memory use** | Flexible: free space can be used for either | Fixed: unused data memory cannot hold code |
+    | **Code safety** | Program can be overwritten by data errors (also allows self-modifying code) | Program memory is protected from data errors |
+    | **Examples** | 8085, 8086, general-purpose PCs | 8051, PIC, AVR, DSP processors, ARM Cortex-M |
+
+    ```
+    Von Neumann:  CPU <==> [ Program + Data memory ]
+
+    Harvard:      [Program memory] <==> CPU <==> [Data memory]
+    ```
+  more:
+    - |
+      **In simple words:** Von Neumann is a cook with one shelf for both recipes and ingredients, reaching for one at a time. Harvard gives the cook two shelves and two hands, so the recipe and the ingredient come together.
+    - |
+      **Hook:** **H**arvard = **H**alves (two memories). Most microcontrollers and DSPs are Harvard; most desktop computers follow Von Neumann.
+2021-160-q15:
+  a: |
+    *The number is read as (127)₁₀.*
+
+    **Method:** divide repeatedly by 2 and note the remainders; read them from bottom to top.
+
+    | Division | Quotient | Remainder |
+    |---|---|---|
+    | 127 ÷ 2 | 63 | 1 (LSB) |
+    | 63 ÷ 2 | 31 | 1 |
+    | 31 ÷ 2 | 15 | 1 |
+    | 15 ÷ 2 | 7 | 1 |
+    | 7 ÷ 2 | 3 | 1 |
+    | 3 ÷ 2 | 1 | 1 |
+    | 1 ÷ 2 | 0 | 1 (MSB) |
+
+    **(127)₁₀ = (1111111)₂**, or 0111 1111 as an 8-bit number (7F in hexadecimal).
+
+    **Check:** 64 + 32 + 16 + 8 + 4 + 2 + 1 = 127. Also 127 = 2⁷ − 1, so it is seven 1s.
+
+    *If the number had a fractional part* (for example 127.25), multiply the fraction by 2 repeatedly and read the integer parts downward: 0.25 × 2 = 0.5 → 0; 0.5 × 2 = 1.0 → 1, giving .01, so 127.25 = 1111111.01.
+  steps:
+    - "**Step 1.** 127 ÷ 2 = 63, remainder 1."
+    - "**Step 2.** 63 ÷ 2 = 31, remainder 1."
+    - "**Step 3.** 31 ÷ 2 = 15, remainder 1."
+    - "**Step 4.** 15 ÷ 2 = 7, remainder 1."
+    - "**Step 5.** 7 ÷ 2 = 3, remainder 1. Then 3 ÷ 2 = 1, remainder 1. Then 1 ÷ 2 = 0, remainder 1."
+    - "**Step 6. Read remainders from last to first.** 1111111."
+    - "**Step 7. Check.** 64 + 32 + 16 + 8 + 4 + 2 + 1 = 127."
+  more:
+    - |
+      **In simple words:** keep halving the number and write down whether a 1 is left over each time. Those leftovers, read backwards, are the binary digits.
+    - |
+      **Shortcut:** any number of the form 2ⁿ − 1 is just n ones. 127 = 128 − 1 = 2⁷ − 1, so seven 1s. Same trick: 255 is eight 1s, 15 is four 1s.
+2021-160-q16:
+  a: |
+    **Inverting amplifier**
+
+    ```
+                    Rf
+              ┌────/\/\/\────┐
+              │              │
+    Vin ──/\/\/\──┬──(−)\     │
+            R1    │      >────┴── Vout
+                  │  (+)/
+                 (virtual   │
+                  ground)  GND
+    ```
+
+    - The input is applied through **R₁** to the **inverting (−) terminal**.
+    - **R_f** connects the output back to the inverting terminal (negative feedback).
+    - The non-inverting (+) terminal is grounded.
+
+    **Derivation of gain**
+    1. An ideal op amp has infinite gain, so the two inputs are at the same potential. Since (+) is grounded, the (−) terminal is a **virtual ground**, V₋ = 0.
+    2. The op amp draws no input current, so the current in R₁ equals the current in R_f.
+    3. I = V_in / R₁ = (0 − V_out) / R_f
+
+    **V_out = −(R_f / R₁) V_in**
+
+    **Voltage gain A_v = V_out / V_in = −R_f / R₁**
+
+    - The minus sign means the output is **180° out of phase** with the input.
+    - The gain depends only on the two resistors. Input resistance = R₁; output resistance is nearly zero.
+    - Example: R_f = 100 kΩ, R₁ = 10 kΩ gives a gain of −10.
+  steps:
+    - "**Step 1. Virtual ground.** The + input is grounded, so the − input is also at 0 V."
+    - "**Step 2. Input current.** I = Vin / R1."
+    - "**Step 3. No current enters the op amp.** The same current flows through Rf."
+    - "**Step 4. Output voltage.** Vout = 0 − I × Rf = −(Rf / R1) × Vin."
+    - "**Step 5. Gain.** Av = Vout / Vin = −Rf / R1."
+  more:
+    - |
+      **In simple words:** the op amp does whatever it takes at its output to keep its minus input at zero volts. So the input current has nowhere to go but through R_f, and the output must swing the opposite way to pull it through.
+    - |
+      **Hook:** a see-saw with the pivot at the virtual ground. Push one end down by V_in, the other end goes up by (R_f/R₁) times as much, in the opposite direction.
+2021-160-q17:
+  a: |
+    *This item in the data joins two questions of the paper.*
+
+    ### (a) BPSK signalling
+    *The data bits are unreadable in the scan; the sequence 1 0 1 1 0 1 is taken as the example.*
+
+    In **Binary Phase Shift Keying** the phase of a constant-amplitude, constant-frequency carrier is switched between **0° and 180°** according to the data.
+
+    - Bit 1: s₁(t) = +A cos(2πf_c t)  (phase 0°)
+    - Bit 0: s₀(t) = −A cos(2πf_c t) = A cos(2πf_c t + 180°)
+
+    | Bit | 1 | 0 | 1 | 1 | 0 | 1 |
+    |---|---|---|---|---|---|---|
+    | NRZ level | +1 | −1 | +1 | +1 | −1 | +1 |
+    | Carrier phase | 0° | 180° | 0° | 0° | 180° | 0° |
+
+    ```
+    Data:   1     0     1     1     0     1
+    NRZ:  ‾‾‾‾‾|_____|‾‾‾‾‾‾‾‾‾‾‾|_____|‾‾‾‾‾
+    BPSK: /\/\/ \/\/\ /\/\/ /\/\/ \/\/\ /\/\/
+               ^     ^           ^     ^
+            phase reversal at each change of bit
+    ```
+
+    - **Generation:** the bipolar NRZ data multiplies the carrier in a balanced (product) modulator.
+    - **Detection:** coherent detection: multiply by a recovered carrier, integrate over a bit, and decide by the sign.
+    - Constellation: two points at +√E_b and −√E_b. Bandwidth = 2 f_b. Error probability P_e = ½ erfc(√(E_b/N₀)), the best among binary schemes.
+
+    ### (b) Total internal reflection in optical fibre, with Snell's law
+    A fibre has a **core** of refractive index n₁ surrounded by a **cladding** of slightly lower index n₂ (n₁ > n₂).
+
+    **Snell's law:** n₁ sin θ₁ = n₂ sin θ₂
+
+    - Light going from the core (denser) to the cladding (rarer) bends **away from the normal**.
+    - As the angle of incidence θ₁ increases, θ₂ reaches 90° at the **critical angle θ_c**:
+      n₁ sin θ_c = n₂ sin 90°, so **sin θ_c = n₂ / n₁**
+    - For θ₁ > θ_c no refracted ray exists; all the light is reflected back into the core: **total internal reflection (TIR)**. The ray zig-zags down the fibre with almost no loss.
+
+    ```
+    cladding n2  ─────────────────────────────
+                    /\        /\        /\
+    core n1        /  \      /  \      /  \     (angle at wall > θc)
+                  /    \    /    \    /    \
+    cladding n2  ─────────────────────────────
+    ```
+
+    **Launching condition:** applying Snell's law at the entrance face (air n₀) gives the largest acceptance angle θ_a:
+
+    **NA = n₀ sin θ_a = √(n₁² − n₂²)**
+
+    Only rays inside this acceptance cone are guided.
+
+    Example: n₁ = 1.50, n₂ = 1.47 gives θ_c = sin⁻¹(0.98) = 78.5°, NA = √(2.25 − 2.161) = 0.30, θ_a = 17.4°.
+  more:
+    - |
+      **In simple words:** (a) BPSK sends a 1 as a normal wave and a 0 as the same wave turned upside down. (b) Light hitting the core wall at a shallow, glancing angle cannot escape into the cladding; it bounces back like a stone skipping on water, again and again, all the way down the fibre.
+    - |
+      **Hook:** BPSK = "flip the wave for a zero". TIR needs two things: **dense to rare** and **angle greater than critical**. sin θ_c = n₂/n₁, NA = √(n₁² − n₂²).
+2021-160-q19:
+  a: |
+    An **astable multivibrator** is a free-running oscillator with **no stable state**. It switches continuously between two quasi-stable states and produces a **square wave** without any trigger.
+
+    **Circuit**
+
+    ```
+                 +Vcc
+        ┌─────┬───────┬─────┐
+        Rc1   R2      R1    Rc2
+        │     │       │     │
+        ├─C1──┼───┐ ┌─┼──C2─┤
+        │     │   │ │ │     │
+       C│     └───│─│─┘    C│
+     B──┤ Q1      │ │      Q2├──B
+       E│  ^      │ │      ^ │E
+        │  └──────┘ └──────┘ │
+       GND                  GND
+    ```
+    - Two identical NPN transistors Q₁ and Q₂ with collector loads R_C1, R_C2.
+    - **Cross coupling:** collector of Q₁ is connected to the base of Q₂ through C₁; collector of Q₂ to the base of Q₁ through C₂.
+    - Base resistors R₁ (for Q₁) and R₂ (for Q₂) go to +V_CC.
+
+    **Working**
+    1. At switch-on, small differences make one transistor, say **Q₁**, conduct more. Its collector voltage falls. This fall is passed through C₁ to the base of Q₂, pushing Q₂ towards cut-off. Q₂'s collector rises, driving Q₁ harder. This regenerative action quickly puts **Q₁ in saturation and Q₂ in cut-off**.
+    2. The base of Q₂ is now at about −V_CC. **C₁ charges through R₂** towards +V_CC. When the base of Q₂ reaches about 0.7 V, Q₂ turns on.
+    3. Q₂'s collector falls; this fall goes through C₂ to the base of Q₁ and turns it off. Regeneration gives **Q₂ saturated, Q₁ cut-off**.
+    4. Now **C₂ charges through R₁** until Q₁ turns on again, and the cycle repeats.
+
+    **Timing**
+    - T₁ (Q₂ off) = 0.693 R₂C₁; T₂ (Q₁ off) = 0.693 R₁C₂
+    - **T = 0.693 (R₁C₂ + R₂C₁)**
+    - For R₁ = R₂ = R and C₁ = C₂ = C: **T = 1.386 RC, f = 0.72 / RC** (symmetrical square wave).
+
+    **Output:** square waves at the two collectors, 180° out of phase, swinging between V_CE(sat) ≈ 0 and V_CC.
+
+    **Uses:** clock and square-wave generator, flashing lights, tone generators, timing circuits.
+  more:
+    - |
+      **In simple words:** two transistors are wired so that each switches the other off. One is on while the other waits for its capacitor to charge; then they swap. They keep taking turns forever, like a see-saw, producing a square wave.
+    - |
+      **Hook:** **A**stable = **A**lways changing (0 stable states), monostable = 1 stable state, bistable (flip flop) = 2 stable states. Frequency rule: f ≈ 0.7/RC.
+2021-160-q20:
+  a: |
+    **Cell concept**
+    - Instead of one high-power transmitter covering a whole city, the service area is divided into many small regions called **cells**.
+    - Each cell has its own low-power **base station** (transmitter, receiver, antenna tower) and is given a group of radio channels.
+    - Cells are drawn as **hexagons**, because a hexagon covers an area without gaps or overlaps with the fewest cells and is close to a circle.
+    - All base stations are linked to a **Mobile Switching Centre (MSC)**, which connects calls and to the public telephone network.
+    - When a user moves from one cell to another during a call, the call is transferred to the new base station automatically: **handoff (handover)**.
+    - Cell types by size: macro (1–30 km), micro, pico, femto. When traffic grows, cells are divided (**cell splitting**) or **sectored** with directional antennas.
+
+    **Frequency reuse**
+    - The radio spectrum is limited. **Frequency reuse** means using the **same set of frequencies again in different cells** that are far enough apart so that they do not interfere (co-channel interference).
+    - The available channels S are divided among a group of **N cells called a cluster**; each cell gets k channels, S = kN. The cluster is repeated over the whole area.
+    - Allowed cluster sizes: **N = i² + ij + j²** (3, 4, 7, 12, ...). N = 7 is common.
+    - **Reuse distance:** D = R√(3N), where R is the cell radius. Co-channel reuse ratio Q = D/R = √(3N).
+    - If the cluster is repeated M times, capacity C = M k N = M S.
+    - Small N gives more capacity but more interference; large N gives better quality but less capacity.
+
+    ```
+        ___       ___
+       / B \_____/ B \
+       \___/  A  \___/      Cells with the same letter
+       / G \_____/ C \      use the same frequencies,
+       \___/  F  \___/      placed a distance D apart.
+       / E \_____/ D \
+       \___/     \___/
+    ```
+
+    **Advantages:** very high capacity with limited spectrum, low transmitter power (longer battery life), coverage can grow by adding cells.
+  more:
+    - |
+      **In simple words:** a city is tiled into small zones, each with its own small tower. Because the towers are weak, a far-away zone can safely use the same radio channels again. That is how a few hundred channels serve millions of phones.
+    - |
+      **Hook:** like classrooms in a school: the same room numbers can be reused on every floor because the floors are apart. Formula to remember: D = R√(3N), with N = 7 the classic cluster.
+2021-160-q21:
+  a: |
+    **Geostationary satellite:** a satellite that appears **fixed at one point in the sky** to an observer on Earth, because it moves round the Earth at the same rate and in the same direction as the Earth rotates.
+
+    **Conditions**
+    1. **Orbital period = Earth's rotation period**: one sidereal day, 23 h 56 min 4 s.
+    2. **Circular orbit** (eccentricity zero), so the speed is constant.
+    3. **Equatorial orbit**: inclination zero, the orbit lies in the plane of the equator.
+    4. **Direction west to east**, the same as the Earth's rotation.
+    5. These fix the **height at about 35 786 km** above the equator (orbit radius about 42 164 km) and the speed at about **3.07 km/s**.
+
+    **Height from theory:** gravitational force = centripetal force gives r³ = G M T² / 4π², so r ≈ 42 164 km, and h = r − 6378 ≈ 35 786 km.
+
+    **Features**
+    - One satellite sees about **42 % of the Earth's surface**; **three satellites 120° apart** cover almost the whole globe (except the poles).
+    - Ground antennas can be fixed; no tracking is needed.
+    - Drawbacks: long path gives a delay of about 0.25 s and high path loss; poor coverage of polar regions; costly launch; limited orbital slots.
+
+    **Applications**
+    - **Communication:** television broadcasting and DTH, long-distance telephony, internet, VSAT networks (INSAT, GSAT, Intelsat).
+    - **Meteorology:** continuous weather pictures, cyclone warning (INSAT-3D, GOES, Meteosat).
+    - **Navigation augmentation:** GAGAN, and the geostationary satellites of NavIC.
+    - Search and rescue, disaster warning, tele-education and telemedicine (EDUSAT), military communication.
+
+    *Note:* a geosynchronous orbit also has a 24-hour period but may be inclined or elliptical; geostationary is the special circular, equatorial case.
+  more:
+    - |
+      **In simple words:** put a satellite above the equator at just the right height and it takes exactly one day to go round. Since the Earth turns once a day too, the satellite seems to hang still, and your dish never needs to move.
+    - |
+      **Hook:** remember "**36 000 km, 24 hours, 3 satellites, 0° inclination**". The idea came from Arthur C. Clarke in 1945, so the orbit is also called the Clarke orbit.
+2021-160-q22:
+  a: |
+    A **full adder** adds three bits: **A, B and carry-in C_in**, and gives **Sum (S)** and **Carry-out (C_out)**.
+
+    **Truth table**
+
+    | A | B | C_in | S | C_out |
+    |---|---|---|---|---|
+    | 0 | 0 | 0 | 0 | 0 |
+    | 0 | 0 | 1 | 1 | 0 |
+    | 0 | 1 | 0 | 1 | 0 |
+    | 0 | 1 | 1 | 0 | 1 |
+    | 1 | 0 | 0 | 1 | 0 |
+    | 1 | 0 | 1 | 0 | 1 |
+    | 1 | 1 | 0 | 0 | 1 |
+    | 1 | 1 | 1 | 1 | 1 |
+
+    **Expressions**
+    - S = Σm(1, 2, 4, 7) = A′B′C + A′BC′ + AB′C′ + ABC = **A ⊕ B ⊕ C_in**
+    - C_out = Σm(3, 5, 6, 7). From the K-map:
+
+    | | B′C′ | B′C | BC | BC′ |
+    |---|---|---|---|---|
+    | A′ | 0 | 0 | 1 | 0 |
+    | A | 0 | 1 | 1 | 1 |
+
+    **C_out = AB + BC_in + AC_in** = AB + C_in(A ⊕ B)
+
+    **Circuit (two half adders and an OR gate)**
+
+    ```
+    A ───┐
+         XOR ──┬───────┐
+    B ───┘     │       XOR ───── S = A ⊕ B ⊕ Cin
+               │  Cin ─┘
+               │
+               └──┐
+                  AND ──┐
+           Cin ───┘     OR ───── Cout
+    A ───┐              │
+         AND ───────────┘
+    B ───┘
+    ```
+
+    - First half adder: A ⊕ B and A·B.
+    - Second half adder: (A ⊕ B) ⊕ C_in = S, and (A ⊕ B)·C_in.
+    - OR gate: C_out = A·B + (A ⊕ B)·C_in.
+
+    Gates needed: 2 XOR, 2 AND, 1 OR. (It can also be built with 9 NAND gates.)
+  steps:
+    - "**Step 1. List inputs and outputs.** Inputs A, B, Cin. Outputs S and Cout."
+    - "**Step 2. Fill the truth table.** S is 1 when an odd number of inputs are 1. Cout is 1 when two or more inputs are 1."
+    - "**Step 3. Sum expression.** S = A XOR B XOR Cin."
+    - "**Step 4. Carry expression from the K-map.** Cout = AB + BCin + ACin."
+    - "**Step 5. Rewrite for fewer gates.** Cout = AB + Cin (A XOR B)."
+    - "**Step 6. Draw.** XOR A and B, XOR the result with Cin for S. AND A with B, AND (A XOR B) with Cin, and OR the two for Cout."
+  more:
+    - |
+      **In simple words:** adding three bits is like counting how many 1s there are. If the count is odd, write 1 as the sum. If the count is two or three, carry 1 to the next column.
+    - |
+      **Hook:** Sum = "odd one out" (XOR), Carry = "majority wins". Chain four full adders and you can add two 4-bit numbers (ripple carry adder).
+2021-160-q23:
+  a: |
+    A **superheterodyne receiver** converts every incoming radio frequency to a **fixed intermediate frequency (IF)**, where most of the amplification and filtering are done.
+
+    **Block diagram**
+
+    ```
+    Antenna
+      │
+    [RF amplifier] → [Mixer] → [IF amplifier] → [Detector] → [AF amplifier] → Speaker
+                        ↑            ↑               │
+               [Local oscillator]    └──── AGC ──────┘
+              (ganged tuning with RF stage)
+    ```
+
+    **Stages**
+    1. **Antenna and RF amplifier:** a tuned amplifier selects the wanted station f_s and amplifies it slightly. It improves sensitivity and signal-to-noise ratio and **rejects the image frequency**.
+    2. **Local oscillator (LO):** generates f_o, kept **above the signal by the IF**: f_o = f_s + f_IF. Its tuning capacitor is **ganged** with the RF stage so the difference stays constant.
+    3. **Mixer (frequency converter):** a non-linear stage that combines f_s and f_o and produces f_o ± f_s. The difference, **f_IF = f_o − f_s**, is selected. The modulation is preserved. (Heterodyning = mixing two frequencies.)
+    4. **IF amplifier:** two or three fixed-tuned high-gain stages. They give most of the receiver's **gain and selectivity**. Standard IF: **455 kHz for AM** broadcast, **10.7 MHz for FM**.
+    5. **Detector (demodulator):** recovers the audio from the IF (diode envelope detector for AM; discriminator or ratio detector for FM).
+    6. **AGC (automatic gain control):** a DC voltage from the detector, proportional to signal strength, is fed back to the RF and IF stages to keep the output constant in spite of fading.
+    7. **Audio amplifier and loudspeaker:** voltage and power amplification of the audio.
+
+    **Example:** to receive 1000 kHz with IF = 455 kHz, the LO is at 1455 kHz. The **image frequency** is f_s + 2 f_IF = 1910 kHz; it would also give 455 kHz in the mixer, so the RF stage must reject it.
+
+    **Advantages over a tuned radio frequency (TRF) receiver**
+    - High and **uniform sensitivity and selectivity** over the whole band, since the IF stages work at one fixed frequency.
+    - Stable; no tendency to oscillate.
+    - Constant bandwidth, good adjacent-channel rejection.
+    - Easy tuning with a single knob.
+
+    **Drawbacks:** image frequency and the need for tracking between the RF and LO circuits.
+  more:
+    - |
+      **In simple words:** instead of building an amplifier that works well at every station's frequency, the receiver first shifts whichever station you choose down to one standard frequency. Then one well-made, fixed amplifier does the hard work for all stations.
+    - |
+      **Hook:** "**R**eally **M**ixed **I**ntermediate **D**ata **A**udible" for RF amp, Mixer (+LO), IF amp, Detector, Audio amp. Magic numbers: 455 kHz and 10.7 MHz. Invented by Edwin Armstrong in 1918.
+2021-160-q24:
+  a: |
+    **Idea:** n! = 1 × 2 × 3 × ... × n, with 0! = 1. Factorial is not defined for negative numbers.
+
+    **Algorithm**
+    1. Read n.
+    2. If n < 0, print an error.
+    3. Set fact = 1.
+    4. For i = 1 to n, fact = fact × i.
+    5. Print fact.
+
+    **Program (using a loop)**
+
+    ```c
+    #include <stdio.h>
+
+    int main()
+    {
+        int n, i;
+        unsigned long long fact = 1;
+
+        printf("Enter a number: ");
+        scanf("%d", &n);
+
+        if (n < 0)
+            printf("Factorial is not defined for negative numbers.\n");
+        else
+        {
+            for (i = 1; i <= n; i++)
+                fact = fact * i;
+
+            printf("Factorial of %d = %llu\n", n, fact);
+        }
+        return 0;
+    }
+    ```
+
+    **Sample run**
+
+    ```
+    Enter a number: 5
+    Factorial of 5 = 120
+    ```
+
+    **Trace for n = 5:** fact = 1 → 1 → 2 → 6 → 24 → 120.
+
+    **Explanation**
+    - `unsigned long long` is used because factorials grow very fast (20! is the largest that fits in 64 bits; an `int` overflows after 12!).
+    - When n = 0 the loop does not run and fact stays 1, which is correct.
+
+    **Alternative (recursion)**
+
+    ```c
+    unsigned long long factorial(int n)
+    {
+        if (n <= 1)
+            return 1;               /* base case */
+        return n * factorial(n - 1); /* recursive call */
+    }
+    ```
+  steps:
+    - "**Step 1. Include the header.** stdio.h gives printf and scanf."
+    - "**Step 2. Declare variables.** n for the number, i for the counter, fact = 1 for the result."
+    - "**Step 3. Read n.** Use scanf with the address of n."
+    - "**Step 4. Guard against negatives.** If n is less than 0, print a message."
+    - "**Step 5. Loop.** For i from 1 to n, multiply fact by i."
+    - "**Step 6. Print fact.** For n = 5 the values go 1, 2, 6, 24, 120."
+  more:
+    - |
+      **In simple words:** start with 1 and keep multiplying by the next counting number until you reach n. The loop does the multiplying, the variable fact remembers the running product.
+    - |
+      **Exam tip:** always start fact at **1, not 0** (anything times 0 stays 0). Mention overflow and 0! = 1 to pick up the last marks. Loop and recursion are the two standard versions.
+2021-160-q25:
+  a: |
+    A **bridge rectifier** is a **full-wave rectifier** that uses **four diodes** in a bridge and does not need a centre-tapped transformer.
+
+    **Circuit**
+
+    ```
+                      A
+                    ┌─┴─┐
+                 D1 /   \ D2          D1: A → C      D2: A ← D ... see working
+        AC ~ ──────┤     ├──────┐
+     (secondary)  D4 \   / D3    │
+                    └─┬─┘        RL
+                      B          │
+        AC ~ ─────────┘──────────┘
+    ```
+    - The transformer secondary is connected across one diagonal (A and B) of the bridge.
+    - The load R_L is connected across the other diagonal.
+
+    **Working**
+    - **Positive half cycle** (A positive): **D₁ and D₃** are forward biased, D₂ and D₄ reverse biased. Current flows A → D₁ → R_L → D₃ → B.
+    - **Negative half cycle** (B positive): **D₂ and D₄** conduct. Current flows B → D₂ → R_L → D₄ → A.
+    - In **both half cycles the current through R_L is in the same direction**, so the output is unidirectional (pulsating DC) at twice the supply frequency.
+
+    ```
+    Input :  /\      /\
+               \/      \/
+    Output:  /\  /\  /\  /\
+    ```
+
+    **Expressions** (V_m = peak secondary voltage, I_m = V_m / (R_L + 2R_f))
+    - Average (DC) current: **I_dc = 2I_m/π**; V_dc = 2V_m/π = 0.636 V_m
+    - RMS current: **I_rms = I_m/√2**
+    - **Ripple factor:** γ = (AC component rms)/(DC component) = **√[(I_rms/I_dc)² − 1]**
+      = √[(π/(2√2))² − 1] = √(1.11² − 1) = **0.482**
+    - Efficiency: η = P_dc/P_ac = 8/π² = **81.2 %** (maximum)
+    - **Peak inverse voltage per diode = V_m**
+    - Ripple frequency = 2f (100 Hz for 50 Hz mains)
+    - Transformer utilisation factor = 0.812
+    - With a capacitor filter: γ = 1/(4√3 f C R_L)
+
+    **Advantages**
+    - No centre tap; a smaller, cheaper transformer.
+    - PIV is V_m, half that of the centre-tap rectifier (2V_m), so it suits high voltages.
+    - Better transformer utilisation.
+
+    **Disadvantages:** four diodes; two diode drops (about 1.4 V) in series, which matters at low voltages.
+  more:
+    - |
+      **In simple words:** four diodes act like one-way gates arranged so that, whichever way the AC pushes, the current is always steered through the load in the same direction. Both halves of the AC wave get used.
+    - |
+      **Numbers to memorise:** ripple **0.482** and efficiency **81.2 %** for full wave (bridge or centre tap); ripple **1.21** and efficiency **40.6 %** for half wave. Bridge PIV = V_m.
+2021-160-q26:
+  a: |
+    An **SMPS** is a power supply in which the regulating transistor works as a **high-frequency switch** (fully ON or fully OFF) instead of in its linear region. Because a switch dissipates almost no power in either state, efficiency is high (70 to 95 %).
+
+    **Block diagram**
+
+    ```
+    AC mains → [EMI filter] → [Rectifier + filter] → [High-frequency switch] → [HF transformer] → [Output rectifier + LC filter] → DC out
+                                  (high-voltage DC)        (MOSFET, 20–200 kHz)                                                    │
+                                                              ↑                                                                    │
+                                                    [PWM controller + oscillator] ← [Isolation (opto-coupler)] ← [Error amplifier + reference]
+    ```
+
+    **Principle of operation**
+    1. **Input rectifier and filter:** the mains is rectified directly (no bulky 50 Hz transformer) and smoothed to give unregulated high-voltage DC (about 300 V).
+    2. **High-frequency switch:** a power MOSFET or transistor chops this DC at 20 kHz to a few hundred kHz, producing a high-frequency pulse train.
+    3. **High-frequency transformer:** steps the voltage down (or up) and gives isolation. Because the frequency is high, the ferrite-core transformer is very small and light.
+    4. **Output rectifier and filter:** fast Schottky diodes rectify the pulses, and a small LC filter smooths them into steady DC.
+    5. **Feedback and control:** a sample of the output is compared with a reference voltage. The error signal, sent through an opto-coupler, controls a **pulse width modulator (PWM)**, which changes the **duty cycle** of the switch.
+       - If the output falls, the ON time increases; if it rises, the ON time decreases.
+       - Output is proportional to duty cycle: for a buck stage, **V_out = D × V_in**, where D = T_on/T.
+    6. Protection circuits: over-voltage, over-current, soft start.
+
+    **Types (topologies):** buck (step-down), boost (step-up), buck-boost, flyback, forward, push-pull, half-bridge and full-bridge.
+
+    **Comparison with a linear supply**
+
+    | | SMPS | Linear |
+    |---|---|---|
+    | Efficiency | 70–95 % | 30–50 % |
+    | Size and weight | Small, light | Bulky |
+    | Heat | Low | High; large heat sink |
+    | Input range | Wide | Narrow |
+    | Noise / ripple | Higher; EMI needs filtering | Very low |
+    | Circuit | Complex | Simple |
+
+    **Applications:** computers, mobile chargers, televisions, LED drivers, telecom and medical equipment.
+  more:
+    - |
+      **In simple words:** a linear supply wastes the extra voltage as heat, like controlling a car's speed by braking all the time. An SMPS flicks a switch on and off thousands of times a second and adjusts how long it stays on, like pulsing the accelerator. Very little is wasted.
+    - |
+      **Hook:** "**R**ectify, **C**hop, **T**ransform, **R**ectify again, **F**eed back". That is why a phone charger is tiny and stays cool while an old adapter was a heavy, warm brick.
+2021-160-q27:
+  a: |
+    **Doping** is the deliberate addition of a very small, controlled amount of a suitable impurity (about 1 atom in 10⁶ to 10⁸) to a pure (intrinsic) semiconductor to increase its conductivity. The doped material is an **extrinsic semiconductor**, and the impurity is the **dopant**.
+
+    **N-type semiconductor**
+    - Si or Ge (four valence electrons) is doped with a **pentavalent** impurity: P, As or Sb (**donor**).
+    - Four of its electrons form covalent bonds with neighbouring Si atoms; the **fifth is loosely bound** (about 0.05 eV in Si, 0.01 eV in Ge).
+    - In the band diagram this appears as a **donor level E_D just below the conduction band**.
+    - At room temperature these electrons jump into the conduction band. **Electrons are the majority carriers**, holes the minority carriers (n >> p).
+    - The **Fermi level moves up**, near the conduction band.
+
+    ```
+    N-type
+    ═══════════════════  Conduction band (Ec)
+    • • • • • • • • •    ← electrons
+    - - - - - - - - -    Donor level (Ed)
+    ...................  Fermi level (Ef)
+
+    ═══════════════════  Valence band (Ev)   (few holes)
+    ```
+
+    **P-type semiconductor**
+    - Si or Ge is doped with a **trivalent** impurity: B, Al, Ga or In (**acceptor**).
+    - It has only three electrons, so one bond is incomplete: a **hole**.
+    - This gives an **acceptor level E_A just above the valence band**.
+    - Electrons from the valence band easily jump to this level, leaving holes in the valence band. **Holes are the majority carriers**, electrons the minority carriers (p >> n).
+    - The **Fermi level moves down**, near the valence band.
+
+    ```
+    P-type
+    ═══════════════════  Conduction band (Ec)   (few electrons)
+
+    ...................  Fermi level (Ef)
+    - - - - - - - - -    Acceptor level (Ea)
+    ○ ○ ○ ○ ○ ○ ○ ○ ○    ← holes
+    ═══════════════════  Valence band (Ev)
+    ```
+
+    **Points to add**
+    - The crystal remains **electrically neutral**; the dopant ions are fixed and only the carriers move.
+    - Mass action law: **n p = n_i²**, so increasing one carrier type reduces the other.
+    - Conductivity: σ = q (n μ_n + p μ_p).
+    - Joining P and N types gives the p–n junction, the basis of diodes, transistors, solar cells and ICs.
+  more:
+    - |
+      **In simple words:** pure silicon is a full car park with no spare cars and no empty slots, so nothing moves. Add phosphorus and you get spare cars (free electrons, N-type). Add boron and you get empty slots (holes, P-type) into which neighbours can shift. Either way, traffic can now flow.
+    - |
+      **Mnemonic:** **D**onor = **D**onates electron = level near the conduction band = N-type. **A**cceptor = **A**ccepts electron = level near the valence band = P-type. Fermi level follows the majority carrier.
+2021-160-q28:
+  a: |
+    *This item in the data joins three questions of the paper.*
+
+    ### (a) Delta modulation (DM)
+    Delta modulation is the simplest form of differential PCM. It sends only **one bit per sample**, telling whether the signal has gone **up or down** compared with the previous approximation. The signal is sampled much faster than the Nyquist rate.
+
+    **Transmitter**
+
+    ```
+    m(t) → (+)──→ [1-bit quantiser / comparator] ──→ DM output (1 or 0)
+            ↑ −            │
+            └── [Integrator / accumulator + delay] ←┘
+                 (staircase approximation)
+    ```
+    1. The input m(t) is compared with the staircase approximation built from earlier bits.
+    2. If m(t) is greater, the output is **1** and the staircase rises by one step **Δ**.
+    3. If m(t) is smaller, the output is **0** and the staircase falls by Δ.
+
+    **Receiver:** an integrator (accumulator) rebuilds the staircase from the bits, and a low-pass filter smooths it.
+
+    ```
+    m(t) and staircase:
+                      _.-'''-._
+                 _|‾|_|        ‾|_
+              _|‾                 |_
+           _|‾                      |_
+    Bits:  1 1 1 1 0 1 0 0 0 0 ...
+    ```
+
+    **Errors**
+    - **Slope overload distortion:** when the signal changes faster than the staircase can follow. To avoid it: **Δ / T_s ≥ |dm/dt|max**. For a sine wave A sin ωt: A ≤ Δ f_s / (2π f_m).
+    - **Granular (idle) noise:** when the signal is nearly constant, the staircase hunts up and down by ±Δ. It is reduced by a small Δ.
+    - The two needs conflict; **adaptive delta modulation (ADM)** varies the step size to solve this.
+
+    **Merits:** simple circuit, one bit per sample, no word synchronisation. **Demerits:** the two noises above; needs a high sampling rate.
+
+    ### (b) 4-bit ring counter using D flip flops
+    A ring counter is a shift register whose **last output is fed back to the first input**. One 1 circulates.
+
+    ```
+        ┌──────────────────────────────────────────┐
+        │   ┌─────┐   ┌─────┐   ┌─────┐   ┌─────┐  │
+        └──→│D0 Q0├──→│D1 Q1├──→│D2 Q2├──→│D3 Q3├──┘
+            │ >   │   │ >   │   │ >   │   │ >   │
+            └──┬──┘   └──┬──┘   └──┬──┘   └──┬──┘
+    CLK ───────┴─────────┴─────────┴─────────┘
+    ```
+    - Connections: D₁ = Q₀, D₂ = Q₁, D₃ = Q₂, **D₀ = Q₃**. Common clock.
+    - Initialise with PRESET on FF0 and CLEAR on the others: Q₀Q₁Q₂Q₃ = 1000.
+
+    | Clock | Q₀ | Q₁ | Q₂ | Q₃ |
+    |---|---|---|---|---|
+    | 0 | 1 | 0 | 0 | 0 |
+    | 1 | 0 | 1 | 0 | 0 |
+    | 2 | 0 | 0 | 1 | 0 |
+    | 3 | 0 | 0 | 0 | 1 |
+    | 4 | 1 | 0 | 0 | 0 |
+
+    - 4 flip flops give **4 states** (mod-4); each output is the clock divided by 4. No decoder is needed. Used as a sequence generator, for example in stepper motor control.
+
+    ### (c) 555 astable with 75 % duty cycle
+    In the standard astable circuit (R_A from V_CC to pin 7, R_B from pin 7 to pins 6 and 2, C from pin 2 to ground):
+
+    - T_high = 0.693 (R_A + R_B) C; T_low = 0.693 R_B C
+    - **Duty cycle D = (R_A + R_B)/(R_A + 2R_B)**
+
+    Set D = 0.75: R_A + R_B = 0.75 R_A + 1.5 R_B, so 0.25 R_A = 0.5 R_B, giving **R_A = 2 R_B**.
+
+    Choose f = 1 kHz and C = 0.1 µF (the paper gives no frequency):
+    T = 0.693 (R_A + 2R_B) C = 0.693 × 4R_B × C = 1 ms
+    R_B = 10⁻³ / (0.693 × 4 × 0.1 × 10⁻⁶) ≈ **3.6 kΩ**, **R_A ≈ 7.2 kΩ**
+
+    Check: T_high = 0.693 × 10.8 kΩ × 0.1 µF = 0.75 ms; T_low = 0.693 × 3.6 kΩ × 0.1 µF = 0.25 ms. Duty = 75 %.
+
+    ```
+    +Vcc ──┬──────────┬── pin 8, pin 4
+           RA (7.2k)
+           ├── pin 7 (discharge)
+           RB (3.6k)
+           ├── pin 6 and pin 2
+           C (0.1 µF)        pin 3 → output
+    GND ───┴── pin 1         pin 5 → 0.01 µF → GND
+    ```
+  steps:
+    - "**Step 1. Write the duty cycle formula.** D = (RA + RB) / (RA + 2RB)."
+    - "**Step 2. Put D = 0.75.** RA + RB = 0.75 RA + 1.5 RB."
+    - "**Step 3. Solve.** 0.25 RA = 0.5 RB, so RA = 2 RB."
+    - "**Step 4. Choose f = 1 kHz and C = 0.1 µF.** T = 0.693 × (RA + 2RB) × C = 0.693 × 4RB × C = 1 ms."
+    - "**Step 5. Find RB.** RB = 0.001 / (0.693 × 4 × 0.0000001) ≈ 3.6 kΩ. So RA ≈ 7.2 kΩ."
+    - "**Step 6. Check.** High time 0.75 ms, low time 0.25 ms, duty cycle 75 %."
+  more:
+    - |
+      **In simple words:** (a) delta modulation plays "higher or lower": each bit just says whether the signal is above or below the last guess. (b) A ring counter is pass-the-parcel: a single 1 is handed along the row of flip flops and back to the start. (c) In a 555 the capacitor charges through both resistors but empties through one, so making R_A twice R_B makes the ON time three times the OFF time.
+    - |
+      **Hooks:** DM troubles = "too steep (slope overload) or too flat (granular noise)". Ring counter: n flip flops, n states (Johnson gives 2n). 555: 75 % duty needs R_A = 2R_B; 50 % needs a diode across R_B.
+2021-160-q31:
+  a: |
+    An **RC coupled common-emitter amplifier** is a voltage amplifier in which the signal is passed from one stage to the next (or to the load) through a **coupling capacitor**, with a **resistor** as the collector load. It is the most widely used audio small-signal amplifier.
+
+    **Circuit (one stage)**
+
+    ```
+                       +Vcc
+                  ┌──────┴──────┐
+                  R1            Rc
+                  │             ├────||──── Vout (to next stage / RL)
+                  │             │    Cc
+    Vin ──||──────┼────────B  C─┘
+          Cin     │         Q (NPN)
+                  R2          E
+                  │           ├──────┐
+                  │           Re     Ce
+                 GND          │      │
+                             GND    GND
+    ```
+
+    **Function of each component**
+    - **R₁, R₂:** voltage divider bias; fix the base voltage and a stable operating (Q) point.
+    - **R_C:** collector load; converts the change in collector current to an output voltage.
+    - **R_E:** emitter resistor; gives bias stabilisation against temperature and β changes (DC negative feedback).
+    - **C_E (bypass capacitor):** gives the AC signal a low-reactance path around R_E, so the AC gain is not reduced.
+    - **C_in (input coupling capacitor):** passes the AC signal to the base but blocks DC from the source, so the bias is not disturbed.
+    - **C_C (output coupling capacitor):** passes the amplified AC to the next stage and blocks the DC collector voltage.
+
+    **Working**
+    1. A small AC signal at the base changes the base current.
+    2. The collector current changes by β times as much.
+    3. This varying current through R_C gives a large varying voltage at the collector.
+    4. When the input goes positive, I_C increases, the drop across R_C increases and V_CE falls. So the output is **180° out of phase** with the input.
+    5. Voltage gain (mid band): **A_v = −β R_L′ / r_in ≈ −R_L′ / r_e**, where R_L′ = R_C ∥ R_L and r_e ≈ 25 mV / I_E. For n stages the total gain is the product of the stage gains.
+
+    **Frequency response**
+
+    ```
+    Gain
+     │        ____________________
+     │       /                    \
+     │      /   mid band (flat)    \      ← 0.707 of maximum at f1 and f2
+     │_____/________________________\____
+           f1                       f2    frequency (log)
+    ```
+    - **Low frequencies (below about 50 Hz):** gain falls, because the reactance of the coupling and bypass capacitors (X_C = 1/2πfC) becomes large.
+    - **Mid frequencies (50 Hz to 20 kHz):** gain is constant; capacitors act as short circuits.
+    - **High frequencies (above about 20 kHz):** gain falls, because of the transistor's junction capacitances (Miller effect), stray wiring capacitance and the fall of β.
+    - **Bandwidth = f₂ − f₁**, between the half-power (−3 dB) points.
+
+    **Advantages:** excellent audio frequency response, cheap, small and light, low distortion.
+    **Disadvantages:** low voltage and power gain per stage because of loading, poor impedance matching, becomes noisy with age, unsuitable for very low frequencies.
+    **Uses:** voltage amplification stages in radio, TV, public address systems and audio equipment.
+  more:
+    - |
+      **In simple words:** a tiny wiggle at the base makes a big wiggle in the collector current, and the collector resistor turns that into a big voltage wiggle. Capacitors act as gates that let the wiggle (AC) through to the next stage but hold back the steady DC that sets up each transistor.
+    - |
+      **Hook:** each capacitor has a job: C_in and C_C **couple**, C_E **bypasses**. Capacitors spoil the low end, stray capacitance spoils the high end, the middle is flat. CE = high gain + phase flip of 180°.
+2021-160-q32:
+  a: |
+    **Maxwell's equations** are four equations that describe all electric and magnetic fields and how they are produced by charges and currents.
+
+    | No. | Name | Statement | Differential form | Integral form |
+    |---|---|---|---|---|
+    | 1 | **Gauss's law (electric)** | The electric flux out of a closed surface equals the charge enclosed. | ∇ · D = ρ | ∮ D · dS = ∫ ρ dV = Q |
+    | 2 | **Gauss's law (magnetic)** | The net magnetic flux out of any closed surface is zero; magnetic monopoles do not exist. | ∇ · B = 0 | ∮ B · dS = 0 |
+    | 3 | **Faraday's law** | A changing magnetic field produces an electric field; the induced emf round a closed path equals the negative rate of change of magnetic flux through it. | ∇ × E = −∂B/∂t | ∮ E · dl = −∫ (∂B/∂t) · dS |
+    | 4 | **Ampere's law with Maxwell's correction** | A magnetic field is produced by conduction current and by a changing electric field (displacement current). | ∇ × H = J + ∂D/∂t | ∮ H · dl = ∫ (J + ∂D/∂t) · dS |
+
+    **Constitutive relations:** D = εE, B = μH, J = σE.
+
+    **In free space** (ρ = 0, J = 0): ∇ · E = 0, ∇ · B = 0, ∇ × E = −∂B/∂t, ∇ × B = μ₀ε₀ ∂E/∂t.
+
+    **Significance**
+    - The term **∂D/∂t (displacement current)**, added by Maxwell, makes Ampere's law consistent with the equation of continuity (conservation of charge).
+    - Together, equations 3 and 4 predict **electromagnetic waves**: ∇²E = μ₀ε₀ ∂²E/∂t², travelling with speed **c = 1/√(μ₀ε₀) = 3 × 10⁸ m/s**. This showed that light is an electromagnetic wave.
+    - They are the basis of antennas, waveguides, transmission lines and all wireless communication.
+  more:
+    - |
+      **In simple words:** (1) charges make electric field lines that start and end on them. (2) Magnetic lines never start or end; they always form loops. (3) A changing magnetic field makes an electric field. (4) A current or a changing electric field makes a magnetic field. Because 3 and 4 feed each other, the fields can travel through empty space as a wave: light and radio.
+    - |
+      **Mnemonic:** "**G**ood **G**irls **F**ind **A**nswers" for Gauss (E), Gauss (B), Faraday, Ampere–Maxwell. Two divergence equations (sources), two curl equations (changes).
