@@ -1,0 +1,577 @@
+2022-137-q1:
+  a: |
+    An **error of commission** is a clerical mistake made while recording or posting a transaction: the transaction is entered, but **wrongly** (wrong amount, wrong account of the same class, wrong side, or wrong totalling).
+
+    **Examples**
+    - A sale of Rs. 540 to Ravi is posted to his account as Rs. 450 (wrong amount).
+    - Cash received from Mohan is credited to Sohan's account (wrong personal account).
+    - The purchases book is over-cast (totalled) by Rs. 100.
+
+    Some of these affect the trial balance (wrong amount, wrong side, wrong total); posting to a wrong account of the same class does not.
+  more:
+    - |
+      **In simple words:** the clerk did the job but did it carelessly. The entry exists, yet something in it is wrong. Compare an error of *omission*, where the entry was forgotten altogether.
+    - |
+      **Hook:** four types of error: "**O**mission (forgot), **C**ommission (did it wrongly), **P**rinciple (broke an accounting rule, e.g. machinery bought debited to purchases), **C**ompensating (two mistakes cancel)".
+2022-137-q2:
+  a: |
+    **Marshalling** is the arrangement of assets and liabilities in the balance sheet in a definite, logical order.
+
+    **Two orders**
+    - **Order of liquidity:** the most liquid items first. Assets: cash, bank, debtors, stock … land and buildings last. Liabilities: those payable soonest first, capital last. Used by sole traders, partnerships and banks.
+    - **Order of permanence:** the reverse. Fixed assets first and cash last; capital first and current liabilities last. Used by companies.
+
+    (Putting similar items under common headings is called **grouping**.)
+  more:
+    - |
+      **In simple words:** marshalling means lining up the items of a balance sheet in a sensible sequence, either "what can be turned into cash fastest" or "what stays longest".
+    - |
+      **Hook:** "**grouping = putting like with like; marshalling = putting them in order**". Liquidity order starts with cash; permanence order starts with land and goodwill.
+2022-137-q3:
+  a: |
+    The **Double Account System** is a method of presenting the final accounts of **public utility undertakings** (railways, electricity, gas and water companies) in which the balance sheet is split into two parts:
+
+    1. **Receipts and Expenditure on Capital Account** (Capital Account): capital raised and its spending on fixed assets.
+    2. **General Balance Sheet:** the balance of the Capital Account plus other assets and liabilities.
+
+    The revenue side has the **Revenue Account** and the **Net Revenue Account**. Fixed assets are shown at cost; depreciation is credited to a Depreciation Fund, not deducted from the asset.
+
+    It is a way of *presentation*, not a different system of book-keeping; books are still kept by double entry.
+  more:
+    - |
+      **In simple words:** a utility raises huge capital from the public to build lasting assets. This system shows separately how much capital was raised and how it was spent on assets, so anyone can see that capital money went into capital works.
+    - |
+      **Hook:** four statements: "**Revenue A/c, Net Revenue A/c, Capital A/c (Receipts and Expenditure on Capital Account), General Balance Sheet**". Do not confuse with the double **entry** system.
+2022-137-q4:
+  a: |
+    **Equivalent production** (process costing) expresses the output of a process, including unfinished units, in terms of **completed units**.
+
+    Equivalent units = number of incomplete units × percentage of completion.
+
+    **Example:** 1,000 units introduced; 800 completed; 200 in closing work-in-progress, 50 % complete.
+    Equivalent production = 800 + (200 × 50 %) = **900 units**.
+
+    Process cost ÷ equivalent units gives the cost per unit, which is then used to value finished output and work-in-progress. It is calculated separately for material, labour and overheads when their degrees of completion differ.
+  more:
+    - |
+      **In simple words:** two half-finished shirts have used about as much work as one finished shirt. Equivalent production counts unfinished work in "finished units" so the cost can be shared fairly.
+    - |
+      **Hook:** "**units × % complete**". Statements prepared: statement of equivalent production, statement of cost, statement of evaluation. Methods: FIFO and average.
+2022-137-q5:
+  a: |
+    **Cost of production** is the total cost of making a product up to the point it is ready for sale: all factory costs plus office and administration overheads. It excludes selling and distribution costs.
+
+    **Computation (cost sheet)**
+
+    | | |
+    |---|---|
+    | Direct materials + direct labour + direct expenses | = **Prime cost** |
+    | Add factory (works) overheads, adjust work-in-progress | = **Works (factory) cost** |
+    | Add office and administration overheads | = **Cost of production** |
+    | Adjust opening and closing stock of finished goods | = Cost of goods sold |
+    | Add selling and distribution overheads | = Cost of sales (total cost) |
+    | Add profit | = Sales |
+  steps:
+    - "**Step 1. Prime cost.** Add the three direct costs: direct materials consumed, direct wages and direct expenses."
+    - "**Step 2. Works cost.** Add factory overheads (power, factory rent, supervisors, depreciation of plant). Add opening and deduct closing work-in-progress."
+    - "**Step 3. Cost of production.** Add office and administration overheads (office salaries, stationery, audit fees)."
+    - "**Step 4. Example.** Materials 50,000 + wages 30,000 + direct expenses 5,000 = prime cost 85,000. Factory overheads 15,000 gives works cost 1,00,000. Office overheads 10,000 gives cost of production 1,10,000."
+  more:
+    - |
+      **In simple words:** start with what goes directly into the product, then add the cost of running the factory, then the cost of running the office. That total is what it cost to produce the goods.
+    - |
+      **Hook:** ladder: "**Prime → Works → Production → Sales**" (P-W-P-S). Each rung adds one more kind of overhead: factory, office, selling.
+2022-137-q6:
+  a: |
+    A **capital reserve (fund)** is a reserve created out of **capital profits**, that is, profits not earned in the normal course of business.
+
+    **Sources**
+    - Profit on sale of fixed assets or investments
+    - Profit on revaluation of assets and liabilities
+    - Premium on issue of shares or debentures
+    - Profit on forfeiture and reissue of shares
+    - Profit prior to incorporation
+    - Excess of net assets over the purchase price when a business is bought
+
+    **Features:** not available for distribution as dividend; used to write off capital losses or to issue bonus shares; shown on the liabilities side under Reserves and Surplus.
+
+    In a **non-profit organisation**, the capital fund is the excess of assets over liabilities, increased by surplus, legacies, life membership and entrance fees that are capitalised.
+  more:
+    - |
+      **In simple words:** money the business gained in an unusual, one-off way (for example selling a building at a profit) is kept aside in a capital reserve. It is not ordinary profit, so it is not paid out to owners as dividend.
+    - |
+      **Hook:** "**capital profit → capital reserve → capital losses or bonus shares; revenue profit → revenue (general) reserve → dividends allowed**".
+2022-137-q7:
+  a: |
+    **Honorarium** is a token payment made to a person who is **not a regular employee** for services given voluntarily (for example to the secretary of a club or a guest speaker).
+
+    **Accounting treatment**
+    - It is a **revenue expenditure**.
+    - Paid in cash: shown on the **payments side of the Receipts and Payments Account**.
+    - Debited as an expense to the **Income and Expenditure Account** for the amount relating to the year.
+    - Honorarium due but not paid is added to the expense and shown as an **outstanding liability** in the balance sheet; any amount paid in advance is shown as an asset.
+
+    Entry: Honorarium A/c Dr. To Cash/Bank A/c.
+  more:
+    - |
+      **In simple words:** an honorarium is a "thank-you" payment, not a salary. In the books it is treated like any other running expense of the year.
+    - |
+      **Hook:** "**honorarium = revenue expense → Income and Expenditure A/c (debit)**". Apply the usual adjustment rule: add outstanding, deduct prepaid.
+2022-137-q8:
+  a: |
+    A **voyage in progress** (incomplete voyage) is a voyage that has not been completed on the date the shipping company closes its accounts.
+
+    **Treatment in the Voyage Account**
+    - Income (freight, passage money) is credited in full or only for the part completed.
+    - Expenses relating to the unfinished part of the voyage are carried forward by crediting the Voyage Account with **"Voyage in progress"**, like closing stock, and showing it as an asset in the balance sheet.
+    - Usually the proportionate share of expenses such as coal, stores, port charges, wages, insurance and depreciation for the incomplete part is carried forward. Next year it is brought down on the debit side.
+  more:
+    - |
+      **In simple words:** if a ship is in mid-ocean on 31 March, the trip's cost so far belongs partly to next year. That unfinished part is carried forward, just as a factory carries forward work-in-progress.
+    - |
+      **Hook:** "**voyage in progress = closing stock of a shipping company**": credit side of the Voyage A/c this year, debit side next year.
+2022-137-q9:
+  a: |
+    **Special (restricted) crossing** – Section 124 of the Negotiable Instruments Act, 1881.
+
+    A cheque is specially crossed when the **name of a banker** is written across its face, with or without the words "not negotiable" (two parallel lines are not essential).
+
+    **Effect:** the paying bank must pay the cheque **only to the banker named** in the crossing, or to that banker's agent for collection. It is therefore safer than a general crossing.
+
+    Related restrictive form: **"Account payee only"**, which directs the collecting bank to credit only the payee's account.
+  more:
+    - |
+      **In simple words:** in a general crossing the cheque can be collected through any bank. In a special crossing a particular bank's name is written, so only that bank can collect the money.
+    - |
+      **Hook:** "**general crossing (s. 123) = two parallel lines, any bank; special crossing (s. 124) = bank's name, only that bank**". A general crossing can be converted to special, never the other way.
+2022-137-q10:
+  a: |
+    A **contra entry** is an entry that affects both the **cash column and the bank column** of the cash book, so its debit and credit are both recorded in the cash book itself. It is marked **"C"** in the ledger folio column and needs no posting to the ledger.
+
+    **Situations**
+    1. Cash deposited into the bank: Bank A/c Dr. To Cash A/c.
+    2. Cash withdrawn from the bank for office use: Cash A/c Dr. To Bank A/c.
+    3. Cheques received earlier (entered in the cash column) deposited into the bank later.
+    4. Opening a bank account with cash.
+    5. Transfer of money from one bank account to another (in a cash book with more than one bank column).
+
+    Note: cash withdrawn for personal use is not a contra entry (it is drawings).
+  more:
+    - |
+      **In simple words:** when you move money between your own cash box and your own bank account, the business has not gained or lost anything. Both sides of the entry sit in the cash book, so it is called a contra ("opposite") entry.
+    - |
+      **Hook:** "**cash ↔ bank = contra, mark C**". It appears only in a double- or triple-column cash book.
+2022-137-q11:
+  a: |
+    **Journal entries**
+
+    | | Particulars | Dr. (Rs.) | Cr. (Rs.) |
+    |---|---|---|---|
+    | a) | Drawings A/c Dr. | 50,000 | |
+    | | To Cash / Bank A/c | | 50,000 |
+    | | *(Motorcycle bought for the proprietor's personal use out of business funds)* | | |
+    | b) | Loss by Embezzlement (Theft) A/c Dr. | 30,000 | |
+    | | To Cash A/c | | 30,000 |
+    | | *(Cash stolen by the accountant Kiran)* | | |
+    | c) | Advertisement (Free Samples) A/c Dr. | 1,500 | |
+    | | To Purchases A/c | | 1,500 |
+    | | *(Goods distributed as free samples)* | | |
+    | d) | Salaries A/c Dr. | 500 | |
+    | | To Cash A/c | | 500 |
+    | | *(Salaries paid)* | | |
+    | e) | Bank A/c Dr. | 1,000 | |
+    | | To Debtor's (Customer's) A/c | | 1,000 |
+    | | *(Cheque received and deposited into the bank the same day)* | | |
+  steps:
+    - "**Step 1. (a) Personal use.** Money taken out of the business for the owner's own purpose is drawings, not an asset of the business. Debit Drawings, credit Cash or Bank."
+    - "**Step 2. (b) Theft of cash.** Cash has gone out and it is a loss. Debit Loss by Embezzlement, credit Cash. If recovery from Kiran is expected, debit Kiran's account instead."
+    - "**Step 3. (c) Free samples.** Goods leave without a sale, for publicity. Debit Advertisement, credit Purchases (goods reduce at cost)."
+    - "**Step 4. (d) Salaries.** An expense paid in cash. Debit Salaries, credit Cash."
+    - "**Step 5. (e) Cheque banked at once.** The bank balance rises and the customer's debt falls. Debit Bank, credit the customer. If the question means a cash sale, credit Sales."
+  more:
+    - |
+      **In simple words:** for each transaction ask two questions: what came in or was used up (debit) and what went out or who gave it (credit). Goods taken out without being sold are always credited to Purchases, not Sales.
+    - |
+      **Hook:** modern rules: "**debit: assets ↑, expenses ↑, drawings ↑; credit: liabilities ↑, income ↑, capital ↑**". Traditional: debit the receiver, what comes in, expenses and losses.
+2022-137-q12:
+  a: |
+    *(This entry repeats the five transactions of the previous question; their journal entries are given there. The separate question merged here is "Elucidate different kinds of endorsement".)*
+
+    **Endorsement** is signing on a negotiable instrument (usually on its back) for the purpose of transferring it (Section 15, Negotiable Instruments Act).
+
+    **Kinds**
+    1. **Blank (general):** the endorser only signs. The instrument becomes payable to bearer.
+    2. **Special (full):** names the person to whom it is payable: "Pay to Ravi or order".
+    3. **Restrictive:** stops further negotiation: "Pay Ravi only".
+    4. **Conditional:** payment depends on an event: "Pay Ravi on his marriage".
+    5. **Sans recourse:** the endorser excludes his own liability: "Pay Ravi without recourse to me".
+    6. **Facultative:** the endorser gives up a right, such as notice of dishonour.
+    7. **Partial:** for part of the amount; it is not valid for negotiation.
+  more:
+    - |
+      **In simple words:** endorsing means signing the back of a cheque or bill to pass it on to someone else. The words you add with your signature decide how far the next person can pass it and how far you remain responsible.
+    - |
+      **Hook:** "**B**lank, **S**pecial, **R**estrictive, **C**onditional, **S**ans recourse, **F**acultative, **P**artial". Blank makes it a bearer instrument; partial is invalid.
+2022-137-q13:
+  a: |
+    **Points to remember while preparing an Income and Expenditure Account**
+
+    1. It is a **nominal account**: expenses and losses on the debit side, incomes and gains on the credit side.
+    2. Take **only revenue items**; leave out capital receipts and payments (purchase of assets, legacies, life membership fees, special donations).
+    3. Follow the **accrual basis**: include all income and expenses of the **current year only**, whether received/paid or not.
+    4. **Adjust** for outstanding and prepaid expenses, and for subscriptions in arrear and received in advance.
+    5. **Ignore opening and closing cash and bank balances.**
+    6. Provide for **depreciation**, bad debts and other non-cash items.
+    7. Treat specific funds separately (income and expenses of a fund are adjusted in the fund, not here).
+    8. Profit on sale of an asset is income; loss is an expense.
+    9. The balance is **surplus** (excess of income) or **deficit**, transferred to the Capital Fund.
+  more:
+    - |
+      **In simple words:** this account is the profit and loss account of a club or charity. Put in only this year's running income and running costs, adjust for what is still due or paid ahead, and the difference is the surplus or deficit.
+    - |
+      **Hook:** "**R**evenue only, **A**ccrual, **C**urrent year, no **C**ash balance, **D**epreciation, **S**urplus to capital fund". Subscriptions for the year = received + arrears at end + advance at start − arrears at start − advance at end.
+2022-137-q14:
+  a: |
+    **Benefits of a Profit and Loss Statement to a company**
+
+    1. Shows the **net profit or loss** of the period, the basic test of performance.
+    2. **Controls expenses:** each expense can be compared with sales and with earlier years.
+    3. Allows **comparison** over time and with other firms (ratios such as net profit ratio, operating ratio).
+    4. Basis for **decisions**: pricing, dividends, expansion, cost-cutting.
+    5. Basis for **tax** computation and legal compliance (Companies Act).
+    6. Helps **investors, banks and creditors** judge earning capacity and creditworthiness.
+    7. Helps in **budgeting and forecasting**.
+    8. Shows how much is available for **reserves and dividends**.
+  more:
+    - |
+      **In simple words:** the statement is the company's report card for the year. It tells whether money was made, where it was spent and whether things are getting better or worse.
+    - |
+      **Hook:** "**P**erformance, **C**ontrol, **C**omparison, **D**ecisions, **T**ax, **I**nvestors' confidence".
+2022-137-q15:
+  a: |
+    **ABC analysis** (Always Better Control) is a technique of **selective inventory control**. Items of stock are classified by their annual consumption **value**:
+
+    | Class | Share of items | Share of value | Control |
+    |---|---|---|---|
+    | A | about 10 % | about 70 % | Very strict, frequent review |
+    | B | about 20 % | about 20 % | Moderate |
+    | C | about 70 % | about 10 % | Loose, bulk orders |
+
+    **Advantages**
+    1. Management attention is concentrated on the few costly items.
+    2. Lower investment in stock; better use of working capital.
+    3. Lower carrying and ordering costs.
+    4. Saves clerical time on cheap items.
+    5. Fewer stock-outs of important materials; better stock turnover.
+  more:
+    - |
+      **In simple words:** in any store a few items cost a lot and many items cost very little. Watch the costly few closely and do not waste effort counting nuts and bolts.
+    - |
+      **Hook:** based on **Pareto's 80/20 rule**: "the vital few and the trivial many". A = strict, B = moderate, C = simple control.
+2022-137-q16:
+  a: |
+    **Clear profit** is a term from the accounts of **electricity supply companies** (Sixth Schedule to the Electricity (Supply) Act, 1948).
+
+    **Clear profit = total income − total expenditure, including special appropriations.**
+
+    **Components**
+    - **Income:** gross receipts from sale of energy (less discounts), meter and apparatus rentals, sale and repair of lamps and apparatus, rents, transfer fees, income from investments, other general receipts.
+    - **Expenditure:** cost of generation and purchase of energy, distribution and selling expenses, rent, rates and taxes, interest on loans and security deposits, bad debts, audit and legal fees, management expenses, depreciation, contribution to provident and pension funds.
+    - **Special appropriations:** previous losses, taxes on income and profits, instalments of intangible assets written off, contribution to the Contingencies Reserve, Development Reserve and Customers' Rebate Reserve.
+
+    Clear profit is compared with the **reasonable return**; any excess (limited to 20 % of reasonable return) is disposed of in thirds: one-third to the undertaking, and the rest to the Tariffs and Dividends Control Reserve and to consumers as rebate.
+  more:
+    - |
+      **In simple words:** an electricity company is a monopoly, so the law limited how much it could earn. "Clear profit" is its profit worked out in the manner laid down by law, to be checked against the "reasonable return" it was allowed.
+    - |
+      **Hook:** "**clear profit vs reasonable return**". Formula: income − (expenses + special appropriations). Surplus above the reasonable return is shared with consumers.
+2022-137-q17:
+  a: |
+    | Basis | Trading Account | Profit and Loss Account |
+    |---|---|---|
+    | Purpose | Finds **gross profit or loss** | Finds **net profit or loss** |
+    | Items | Direct items: opening stock, purchases, direct expenses, sales, closing stock | Indirect items: office, selling, finance expenses and other incomes |
+    | Stage | Prepared first | Prepared after the Trading Account |
+    | Balance | Transferred to the Profit and Loss Account | Transferred to the Capital Account |
+    | Relation to goods | Shows result of buying and selling goods | Shows result of the whole business |
+    | Starts with | Opening stock | Gross profit brought down |
+  more:
+    - |
+      **In simple words:** the Trading Account answers "how much did we make on the goods themselves?" The Profit and Loss Account then deducts the cost of running the business and answers "how much is really left?"
+    - |
+      **Hook:** "**Trading = direct = gross profit; P&L = indirect = net profit**". Carriage inwards and wages go to Trading; carriage outwards and salaries go to P&L.
+2022-137-q18:
+  a: |
+    In the **self-balancing ledger system** each ledger contains an adjustment (control) account, so that **each ledger has its own trial balance**.
+
+    **Importance**
+    1. **Quick location of errors:** a mistake is confined to one ledger; the others need not be checked.
+    2. **Saves time and labour** in balancing the books.
+    3. **Division of work:** different clerks can keep different ledgers and be held responsible.
+    4. **Internal check:** fraud is harder because control totals are kept independently.
+    5. **Interim accounts** can be prepared quickly, since total debtors and creditors are available from the adjustment accounts.
+    6. Useful for **large businesses** with many customers and suppliers.
+  more:
+    - |
+      **In simple words:** in a big firm the customers' ledger alone may have thousands of accounts. If each ledger can be proved correct on its own, an error can be hunted in one book instead of all of them.
+    - |
+      **Hook:** "**each ledger carries its own trial balance**". Benefits: locate errors, save time, fix responsibility, prevent fraud.
+2022-137-q19:
+  a: |
+    **Methods of depreciation**
+
+    1. **Straight line (fixed instalment):** equal amount each year. Depreciation = (cost − scrap value) ÷ life. Simple; suits leases, furniture, patents.
+    2. **Written down value (diminishing balance):** fixed percentage on the reducing book value. Charge is high at first and falls later; accepted for income tax.
+    3. **Annuity method:** treats the cost as an investment earning interest; a fixed amount (from annuity tables) is charged. Suits long leases.
+    4. **Sinking fund (depreciation fund):** the annual charge is invested outside so that cash is ready for replacement.
+    5. **Insurance policy method:** a policy is taken to provide the replacement cost.
+    6. **Sum of years' digits:** a falling fraction of the depreciable cost each year.
+    7. **Revaluation method:** depreciation = opening value + additions − value at year end (loose tools, livestock).
+    8. **Depletion method:** for mines and quarries, by quantity extracted.
+    9. **Machine hour / production units method:** by hours worked or units produced.
+  more:
+    - |
+      **In simple words:** every method spreads the cost of an asset over its useful life. They differ in the pattern: equal each year, heavier at the start, linked to use, or linked to building a fund for replacement.
+    - |
+      **Hook:** "**SLM = same amount on cost; WDV = same rate on a falling balance**". Example: Rs. 10,000 asset at 10 %: SLM gives 1,000 every year; WDV gives 1,000, 900, 810 …
+2022-137-q20:
+  a: |
+    *(The word in the scan is "Primage".)*
+
+    **Primage** is an additional charge collected by a shipping company over and above the freight. It was originally paid to the captain for taking care of the cargo; now it is extra income of the shipowner.
+
+    **Calculation:** primage is a fixed **percentage of freight**.
+
+    Primage = Freight × rate of primage ÷ 100
+
+    **Example:** freight Rs. 2,00,000, primage 10 %.
+    Primage = Rs. 20,000. Total earnings = Rs. 2,20,000.
+
+    Both freight and primage are credited to the **Voyage Account**. **Address commission** and **brokerage** are calculated on **freight plus primage**.
+  steps:
+    - "**Step 1. Find the freight.** Freight = quantity carried × rate per tonne. Example: 4,000 tonnes at Rs. 50 = Rs. 2,00,000."
+    - "**Step 2. Apply the primage rate to freight.** 10 % of 2,00,000 = Rs. 20,000."
+    - "**Step 3. Add.** Freight + primage = Rs. 2,20,000, credited to the Voyage Account."
+    - "**Step 4. Commission on the total.** Address commission at 5 % = 5 % of 2,20,000 = Rs. 11,000, debited to the Voyage Account."
+  more:
+    - |
+      **In simple words:** primage is a small surcharge on the freight bill. Work it out as a percentage of freight and add it to the ship's income.
+    - |
+      **Hook:** "**primage is on freight; commission is on freight + primage**". Voyage A/c credit side: freight, primage, passage money, closing stores, voyage in progress.
+2022-137-q21:
+  a: |
+    | Basis | Sinking Fund | Reserve |
+    |---|---|---|
+    | Purpose | A specific purpose: to **repay a liability** (debentures, loans) or **replace an asset** | To strengthen the financial position and meet future contingencies |
+    | Nature | For asset replacement it is a **charge against profit**; for redemption of a liability it is an appropriation | Always an **appropriation of profit** |
+    | Investment | Invested **outside** the business in securities | Normally used **in the business** |
+    | Amount | Fixed yearly, from sinking fund tables | Any amount decided by management |
+    | Interest | Interest on investments is added to the fund | No such requirement |
+    | Use for dividend | Not available until the purpose is served | A general reserve can be used for dividends |
+    | Creation | Obligatory once the scheme is adopted | Optional (except statutory reserves) |
+  more:
+    - |
+      **In simple words:** a sinking fund is like a recurring deposit opened for one goal, such as paying back a loan in ten years, with the money kept outside the business. A reserve is profit simply held back in the business for a rainy day.
+    - |
+      **Hook:** "**sinking fund = specific + invested outside; reserve = general + kept inside**".
+2022-137-q22:
+  a: |
+    **Ledgers in the self-balancing system**
+
+    1. **Debtors' (Sales / Sold) Ledger:** personal accounts of credit customers. It contains a **General Ledger Adjustment Account** to make it balance.
+    2. **Creditors' (Purchases / Bought) Ledger:** personal accounts of suppliers. It also contains a **General Ledger Adjustment Account**.
+    3. **General (Nominal) Ledger:** all real and nominal accounts, capital and others. It contains two adjustment accounts: **Debtors' Ledger Adjustment Account** and **Creditors' Ledger Adjustment Account**.
+
+    The adjustment account in one ledger is the mirror image of the corresponding adjustment account in the other, so each ledger has equal debits and credits.
+  more:
+    - |
+      **In simple words:** the books are split into three: one for customers, one for suppliers and one for everything else. A summary "adjustment" account is added to each so that each book balances by itself.
+    - |
+      **Hook:** "**3 ledgers, 4 adjustment accounts**": two in the General Ledger (one per subsidiary ledger) and one General Ledger Adjustment Account in each of the other two.
+2022-137-q23:
+  a: |
+    A **Voyage Account** is a nominal account prepared by a shipping company to find the **profit or loss of each voyage** (usually the round trip, outward and return).
+
+    **Debit side (expenses)**
+    - Coal, fuel, stores and provisions consumed
+    - Port charges, harbour dues, stevedoring
+    - Wages and salaries of captain and crew
+    - Insurance of ship and of freight (for the period of the voyage)
+    - Address commission and brokerage (on freight + primage)
+    - Depreciation of the ship (for the period), repairs
+    - Share of overhead (manager's commission)
+
+    **Credit side (incomes)**
+    - Freight and primage
+    - Passage money
+    - Closing stock of coal and stores
+    - Voyage in progress (cost carried forward)
+
+    The balance is the profit or loss, transferred to the Profit and Loss Account.
+  more:
+    - |
+      **In simple words:** each trip of a ship is treated as a small business of its own. Put all the costs of the trip on one side and all the earnings on the other; the difference is the profit of that voyage.
+    - |
+      **Hook:** time-based costs (insurance of ship, depreciation, wages) are charged **only for the days of the voyage**. Commission is on **freight + primage**.
+2022-137-q24:
+  a: |
+    **Purposes of a Manufacturing Account**
+
+    1. To find the **cost of goods manufactured** (cost of production) during the period.
+    2. To show the **elements of cost** separately: raw materials consumed, direct wages, direct expenses (prime cost) and factory overheads.
+    3. To account for **work-in-progress** at the start and end.
+    4. To compare the **cost of making** with the cost of buying from outside (make-or-buy decision).
+    5. To find **manufacturing profit** when output is transferred to the Trading Account at market price.
+    6. To help **control costs** and fix selling prices; to compare costs between periods.
+    7. To separate manufacturing activity from trading activity.
+
+    Its balance (cost of production) is transferred to the debit of the Trading Account.
+  more:
+    - |
+      **In simple words:** a trader only buys and sells, but a manufacturer first makes the goods. The Manufacturing Account works out what it cost to make them, before the Trading Account shows the profit on selling them.
+    - |
+      **Hook:** chain: "**Manufacturing A/c (cost of production) → Trading A/c (gross profit) → P&L A/c (net profit)**". Raw materials consumed = opening stock + purchases − closing stock.
+2022-137-q25:
+  a: |
+    *(The scan merges two questions here.)*
+
+    **A. Bill of exchange problem**
+
+    **Date of presentment:** the note is dated 1 January 2000 and payable 20 days after date. Due date = 21 January; add **3 days of grace** = **24 January 2000**. As that day was a public holiday, under the Negotiable Instruments Act (Section 25) the bill falls due on the **preceding business day: 23 January 2000**. *(In the textbook version of this sum the maturity date is 26 January, Republic Day, and the bill is presented on 25 January. The rule is the same.)*
+
+    **Books of Arunima**
+
+    | Date | Particulars | Dr. | Cr. |
+    |---|---|---|---|
+    | Jan 1 | Sanjana A/c Dr. | 30,000 | |
+    | | To Sales A/c | | 30,000 |
+    | Jan 1 | Cash A/c Dr. | 14,700 | |
+    | | Discount Allowed A/c Dr. | 300 | |
+    | | To Sanjana A/c | | 15,000 |
+    | Jan 1 | Bills Receivable A/c Dr. | 15,000 | |
+    | | To Sanjana A/c | | 15,000 |
+    | Jan 23 | Cash A/c Dr. | 15,000 | |
+    | | To Bills Receivable A/c | | 15,000 |
+
+    **Books of Sanjana**
+
+    | Date | Particulars | Dr. | Cr. |
+    |---|---|---|---|
+    | Jan 1 | Purchases A/c Dr. | 30,000 | |
+    | | To Arunima A/c | | 30,000 |
+    | Jan 1 | Arunima A/c Dr. | 15,000 | |
+    | | To Cash A/c | | 14,700 |
+    | | To Discount Received A/c | | 300 |
+    | Jan 1 | Arunima A/c Dr. | 15,000 | |
+    | | To Bills Payable A/c | | 15,000 |
+    | Jan 23 | Bills Payable A/c Dr. | 15,000 | |
+    | | To Cash A/c | | 15,000 |
+
+    **B. "Cost accounting is a system of foresight and not a post-mortem examination; it turns losses into profits, speeds up activities and eliminates wastes."**
+    - **Foresight:** budgets and standard costs are set in advance; actuals are compared as work goes on, so action is taken in time. Financial accounts only report after the year ends.
+    - **Turns losses into profits:** shows the cost and profit of each product, job and department, so loss-making lines can be corrected or dropped and prices fixed properly.
+    - **Speeds up activities:** reveals idle time, idle capacity and bottlenecks; supports incentive schemes.
+    - **Eliminates wastes:** records scrap, spoilage and abnormal losses of material, labour and overheads and fixes responsibility.
+    - Limit: it only provides information; results depend on management acting on it.
+  steps:
+    - "**Step 1. Split the sale.** Total Rs. 30,000. Half, Rs. 15,000, is settled at once; half is covered by a promissory note."
+    - "**Step 2. Cash discount.** 2 % of 15,000 = Rs. 300. Cash actually received = 14,700."
+    - "**Step 3. Due date.** 1 January + 20 days = 21 January. Add 3 days of grace = 24 January."
+    - "**Step 4. Holiday rule.** If the maturity date is a public holiday, the instrument is payable on the preceding business day, so 23 January."
+    - "**Step 5. Record in both books.** For Arunima the note is a Bill Receivable (asset); for Sanjana it is a Bill Payable (liability). On the due date cash settles it."
+  more:
+    - |
+      **In simple words:** half the price is paid in cash with a small discount and half by a written promise to pay later. The law adds three extra days to the promised date, and if that day is a holiday the payment is due one working day earlier.
+    - |
+      **Hook:** "**due date + 3 days of grace; public holiday → previous business day**" (if it is an emergency or unforeseen holiday, the next day). Cost accounting line: "**financial accounts = post-mortem; cost accounts = check-up while the patient is alive**".
+2022-137-q26:
+  a: |
+    | Basis | Receipts and Payments A/c | Income and Expenditure A/c |
+    |---|---|---|
+    | Nature | Real account (summary of the cash book) | Nominal account (like a P&L A/c) |
+    | Basis | Cash basis | Accrual basis |
+    | Items | Capital and revenue, both | Revenue only |
+    | Period | Any year: past, current or future | Current year only |
+    | Sides | Receipts on debit, payments on credit | Expenses on debit, incomes on credit |
+    | Opening balance | Starts with opening cash and bank | No opening balance |
+    | Closing balance | Closing cash and bank | Surplus or deficit |
+    | Non-cash items | Not shown (no depreciation) | Shown |
+    | Balance sheet | Not necessarily accompanied by one | Always accompanied by one |
+  more:
+    - |
+      **In simple words:** the first is the club's cash diary for the year: all money in and out. The second is its result for the year: what it truly earned and spent this year, whether or not the cash has moved.
+    - |
+      **Hook:** "**R&P = cash book summary (real, cash basis, all items); I&E = profit and loss (nominal, accrual, revenue only)**".
+2022-137-q27:
+  a: |
+    | Basis | Single Account System | Double Account System |
+    |---|---|---|
+    | Used by | Trading and manufacturing concerns, ordinary companies | Public utilities: railways, electricity, gas, water |
+    | Balance sheet | One balance sheet | Split into two: **Capital Account** and **General Balance Sheet** |
+    | Revenue statements | Trading and Profit and Loss A/c, P&L Appropriation A/c | **Revenue Account** and **Net Revenue Account** |
+    | Fixed assets | Shown at cost less depreciation | Shown at **original cost**; depreciation not deducted |
+    | Depreciation | Deducted from the asset | Credited to a **Depreciation Fund** shown as a liability |
+    | Interest on loans | A charge against profit (debited to P&L) | Treated as an appropriation in the Net Revenue A/c |
+    | Replacement of assets | Old asset written off; new asset capitalised in full | Only the improvement is capitalised; the rest is charged to revenue |
+    | Preliminary expenses, discount on issue | Shown as fictitious assets | Shown as capital expenditure |
+    | Purpose | Show true financial position | Show how capital raised was spent on fixed assets |
+    | Legal form | Schedule to the Companies Act | Forms under the special Acts |
+
+    Both use the double entry system of book-keeping; the difference is only in presentation.
+  more:
+    - |
+      **In simple words:** an ordinary firm prepares one balance sheet. A utility splits it in two, so the public can see on one page the long-term capital and the permanent assets built with it, and on another the day-to-day position.
+    - |
+      **Hook:** replacement rule under the double account system: "**capitalise only the extra capacity**". Cost of replacement at today's prices, less the part that is improvement, is charged to revenue.
+2022-137-q28:
+  a: |
+    **Main principles for preparing the Trading and Profit and Loss Account**
+
+    1. **Accounting period:** prepare for a fixed period, usually one year.
+    2. **Matching:** set the expenses of the period against the revenue of the same period.
+    3. **Accrual:** include incomes earned and expenses incurred, whether or not cash has moved; adjust outstanding, prepaid, accrued and unearned items.
+    4. **Capital and revenue distinction:** only revenue items enter these accounts; capital items go to the balance sheet.
+    5. **Direct and indirect:** direct expenses and items relating to goods go to the Trading Account; indirect expenses and other incomes go to the Profit and Loss Account.
+    6. **Realisation:** revenue is recognised when the sale is made, not when the order or cash is received.
+    7. **Conservatism (prudence):** provide for all expected losses (bad debts, depreciation); do not anticipate profits. Value closing stock at **cost or market price, whichever is lower**.
+    8. **Consistency:** use the same methods (stock valuation, depreciation) year after year.
+    9. **Business entity:** exclude the owner's personal expenses (drawings).
+    10. **Materiality and full disclosure:** show significant items separately.
+
+    Order: Trading Account gives gross profit; it is carried to the Profit and Loss Account, which gives net profit; this is transferred to capital.
+  more:
+    - |
+      **In simple words:** the aim is a fair profit figure. So count only this year's income and this year's costs, keep capital items out, be cautious about losses, and do things the same way every year.
+    - |
+      **Hook:** "**M**atching, **A**ccrual, **R**ealisation, **C**onservatism, **C**onsistency, capital/revenue split" – MARCC. Stock rule: cost or market value, whichever is lower.
+2022-137-q29:
+  a: |
+    **Definition**
+    The American Institute of Certified Public Accountants (AICPA): "Accounting is the **art of recording, classifying and summarising** in a significant manner and in terms of money, transactions and events which are, in part at least, of a financial character, and **interpreting the results** thereof."
+
+    In short: identifying, measuring, recording and communicating financial information to help users take decisions.
+
+    **Systems of accounting (book-keeping)**
+
+    1. **Double entry system**
+       - Every transaction has two aspects: a debit and an equal credit.
+       - Complete record of personal, real and nominal accounts.
+       - A trial balance proves arithmetical accuracy; profit and financial position can be found accurately.
+       - Scientific, and accepted by law and tax authorities.
+
+    2. **Single entry system**
+       - Incomplete: usually only the cash book and personal accounts are kept.
+       - No trial balance; profit is estimated by comparing capital (statement of affairs).
+       - Cheap and simple, suited only to very small businesses; unreliable.
+
+    **Bases of accounting**
+    - **Cash basis:** records income and expense only when cash is received or paid (professionals, small non-profit bodies, government).
+    - **Accrual (mercantile) basis:** records when earned or incurred; required for companies.
+    - **Hybrid:** a mix of the two.
+
+    Some authors also add the **Indian (Mahajani) system** and the **English system** as systems of keeping books.
+  more:
+    - |
+      **In simple words:** accounting is the language of business: write down every money transaction, sort them, add them up and explain what the totals mean. The complete way is double entry, where each transaction is written twice; the shortcut way is single entry, which leaves gaps.
+    - |
+      **Hook:** process: "**R**ecord (journal), **C**lassify (ledger), **S**ummarise (final accounts), **I**nterpret". Systems: double entry vs single entry. Bases: cash vs accrual.
