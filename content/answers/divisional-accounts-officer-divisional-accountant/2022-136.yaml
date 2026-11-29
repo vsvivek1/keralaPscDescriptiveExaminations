@@ -1,0 +1,771 @@
+2022-136-q1:
+  a: |
+    **Answer: 5**
+
+    The exponent is not readable in the scan, but it does not matter: any power of a number that ends in 5 also ends in 5 (5 × 5 = 25, 25 × 5 = 125, …).
+  steps:
+    - "**Step 1. Look only at the last digit.** The unit digit of a product depends only on the unit digits of the numbers multiplied. 25 ends in 5."
+    - "**Step 2. Multiply the last digits.** 5 × 5 = 25, which again ends in 5. So every further multiplication by 25 keeps the last digit 5."
+    - "**Step 3. Conclude.** 25 raised to any power (1, 2, 3, …) has **5** in the unit place."
+  more:
+    - |
+      **In simple words:** to find the last digit of a big power, you never need the whole number. Just keep multiplying the last digit and watch the pattern.
+    - |
+      **Hook:** digits that never change: **0, 1, 5, 6** (any power ends in the same digit). Digits with a cycle of four: 2 (2, 4, 8, 6), 3 (3, 9, 7, 1), 7 (7, 9, 3, 1), 8 (8, 4, 2, 6). Cycle of two: 4 (4, 6), 9 (9, 1).
+2022-136-q2:
+  a: |
+    *(Reading the polynomial as p(x) = x³ − 4x² + x + 6.)*
+
+    p(3) = 27 − 36 + 3 + 6 = **0**
+
+    So **x = 3 is a zero** of the polynomial.
+  steps:
+    - "**Step 1. Know the test.** A number a is a zero of p(x) if p(a) = 0. So put x = 3."
+    - "**Step 2. Substitute.** p(3) = 3³ − 4(3²) + 3 + 6 = 27 − 36 + 3 + 6."
+    - "**Step 3. Add up.** 27 − 36 = −9; −9 + 3 = −6; −6 + 6 = 0."
+    - "**Step 4. Conclude.** Since p(3) = 0, x = 3 is a zero, and (x − 3) is a factor. In fact p(x) = (x − 3)(x − 2)(x + 1)."
+  more:
+    - |
+      **In simple words:** a "zero" of a polynomial is a number that makes the whole expression equal to nothing. To check, plug the number in and see whether you get 0.
+    - |
+      **Hook:** **Factor theorem: p(a) = 0 means (x − a) is a factor.** Quick check for small integers: try the divisors of the constant term (here 6: ±1, ±2, ±3, ±6).
+2022-136-q3:
+  a: |
+    Given: x² + x − 2 = 0.
+
+    Replace x by 1/x: 1/x² + 1/x − 2 = 0. Multiply by x²: 1 + x − 2x² = 0.
+
+    **Required equation: 2x² − x − 1 = 0**
+
+    Check: the given roots are 1 and −2; the new roots are 1 and −1/2.
+  steps:
+    - "**Step 1. Use the reciprocal trick.** If y = 1/x is to be the new root, then x = 1/y. Put 1/y in place of x in the given equation."
+    - "**Step 2. Substitute.** (1/y)² + (1/y) − 2 = 0."
+    - "**Step 3. Clear the fractions.** Multiply every term by y²: 1 + y − 2y² = 0, that is 2y² − y − 1 = 0."
+    - "**Step 4. Verify.** x² + x − 2 = (x + 2)(x − 1), roots −2 and 1. Reciprocals: −1/2 and 1. Sum = 1/2, product = −1/2, giving x² − (1/2)x − 1/2 = 0, or 2x² − x − 1 = 0."
+  more:
+    - |
+      **In simple words:** to get the equation with "upside-down" roots, just reverse the order of the coefficients. For ax² + bx + c = 0 the reciprocal-root equation is cx² + bx + a = 0.
+    - |
+      **Hook:** "**reverse the coefficients**": 1, 1, −2 becomes −2, 1, 1, so −2x² + x + 1 = 0, the same as 2x² − x − 1 = 0. Works only when no root is zero (c ≠ 0).
+2022-136-q4:
+  a: |
+    *(Reading the equations as 2x + my = 8 and nx − 3y = 5.)*
+
+    For infinitely many solutions: a₁/a₂ = b₁/b₂ = c₁/c₂.
+
+    2/n = m/(−3) = 8/5
+
+    - 2/n = 8/5 gives **n = 5/4**
+    - m/(−3) = 8/5 gives **m = −24/5**
+  steps:
+    - "**Step 1. Recall the condition.** Two lines a₁x + b₁y = c₁ and a₂x + b₂y = c₂ have infinitely many solutions when they are the same line: a₁/a₂ = b₁/b₂ = c₁/c₂."
+    - "**Step 2. Write the ratios.** 2/n = m/(−3) = 8/5."
+    - "**Step 3. Find n.** 2/n = 8/5, so 8n = 10 and n = 5/4."
+    - "**Step 4. Find m.** m/(−3) = 8/5, so m = −24/5."
+    - "**Step 5. Check.** Multiply the second equation (5/4)x − 3y = 5 by 8/5: 2x − (24/5)y = 8, which is the first equation."
+  more:
+    - |
+      **In simple words:** two equations have endless common solutions only when they are really the same line written twice. So every number in one must be the same multiple of the matching number in the other.
+    - |
+      **Hook:** three cases. **All three ratios equal: infinite solutions (same line). First two equal, third different: no solution (parallel). First two different: one solution (lines cross).**
+2022-136-q7:
+  a: |
+    *(The scan merges questions 5, 6, 7 and 8 here.)*
+
+    **Q5. Square root of 15 × 27 × 125**
+    15 × 27 × 125 = (3 × 5) × 3³ × 5³ = 3⁴ × 5⁴. Square root = 3² × 5² = **225**.
+
+    **Q6. Rows in the flower bed**
+    28, 25, 22, …, 1 is an AP with a = 28, d = −3.
+    1 = 28 + (n − 1)(−3), so n − 1 = 9 and **n = 10 rows**.
+
+    **Q7. Price of the book**
+    320 × 1.10 × 0.90 = 320 × 0.99 = **Rs. 316.80** (a net fall of 1 %).
+
+    **Q8. Ratio x : y** *(reading it as (5x + 3y) : (4y + 2x) = 3 : 2)*
+    2(5x + 3y) = 3(4y + 2x), so 10x + 6y = 12y + 6x, 4x = 6y, **x : y = 3 : 2**.
+  steps:
+    - "**Step 1 (Q5). Break into primes.** 15 = 3 × 5, 27 = 3³, 125 = 5³. The product is 3⁴ × 5⁴. Halve each power: 3² × 5² = 9 × 25 = 225."
+    - "**Step 2 (Q6). Spot the AP.** Each row has 3 fewer plants: a = 28, d = −3, last term 1. Use last = a + (n − 1)d: 1 = 28 − 3(n − 1), so n − 1 = 9, n = 10."
+    - "**Step 3 (Q7). Apply the changes one after another.** After a 10 % rise: 320 × 1.1 = 352. After a 10 % discount on 352: 352 × 0.9 = 316.80."
+    - "**Step 4 (Q7). Shortcut.** A rise of x % followed by a fall of x % always gives a net fall of x²/100 %. Here 100/100 = 1 %, and 1 % of 320 = 3.20."
+    - "**Step 5 (Q8). Cross-multiply the ratio.** 2(5x + 3y) = 3(4y + 2x) gives 4x = 6y, so x/y = 6/4 = 3/2."
+  more:
+    - |
+      **In simple words:** four small sums. For a square root, pair up the prime factors. For rows that fall by the same number each time, use the arithmetic-progression formula. For "up 10 %, down 10 %", you do not come back to the start, because the discount is taken on the bigger amount.
+    - |
+      **Hook:** "**+x % then −x % = loss of x²/100 %**". And nth term of an AP: **a + (n − 1)d**. Number of terms = (last − first)/d + 1 = (1 − 28)/(−3) + 1 = 10.
+2022-136-q9:
+  a: |
+    *(The fractions are unreadable in the scan. This is the standard question: a number is multiplied by 3/5 instead of 5/3.)*
+
+    Let the number be 15.
+    - Correct result: 15 × 5/3 = 25
+    - Wrong result: 15 × 3/5 = 9
+    - Error = 25 − 9 = 16
+
+    Percentage error = 16/25 × 100 = **64 %**
+  steps:
+    - "**Step 1. Pick an easy number.** Choose one divisible by both 3 and 5, say 15."
+    - "**Step 2. Find the correct value.** 15 × 5/3 = 25."
+    - "**Step 3. Find the wrong value.** 15 × 3/5 = 9."
+    - "**Step 4. Error as a percentage of the correct value.** (25 − 9)/25 × 100 = 16/25 × 100 = 64 %."
+    - "**Step 5. If your paper has other fractions,** use the same method: error % = (correct − wrong)/correct × 100."
+  more:
+    - |
+      **In simple words:** percentage error tells how far the wrong answer is from the right one, measured against the right one.
+    - |
+      **Hook:** **% error = (true − wrong) / true × 100.** Always divide by the true value, not the wrong one. For a/b used instead of b/a (b > a): error = (1 − a²/b²) × 100.
+2022-136-q10:
+  a: |
+    P = Rs. 10,000, R = 5 %, T = 2 years.
+
+    - Simple interest = 10,000 × 5 × 2 / 100 = Rs. 1,000
+    - Compound interest = 10,000 × (1.05)² − 10,000 = 11,025 − 10,000 = Rs. 1,025
+
+    **Difference = Rs. 25**
+  steps:
+    - "**Step 1. Simple interest.** SI = PRT/100 = 10,000 × 5 × 2 / 100 = 1,000."
+    - "**Step 2. Compound amount.** A = P(1 + R/100)² = 10,000 × 1.05 × 1.05 = 11,025."
+    - "**Step 3. Compound interest.** CI = 11,025 − 10,000 = 1,025."
+    - "**Step 4. Difference.** 1,025 − 1,000 = 25."
+    - "**Step 5. Shortcut for 2 years.** Difference = P × (R/100)² = 10,000 × 0.05 × 0.05 = 25."
+  more:
+    - |
+      **In simple words:** in the second year compound interest also pays interest on the first year's interest. That extra bit, 5 % of Rs. 500, is the whole difference: Rs. 25.
+    - |
+      **Hook:** **CI − SI for 2 years = P(R/100)²**. For 3 years = P(R/100)²(3 + R/100).
+2022-136-q11:
+  a: |
+    - Wrong total = 10 × 75 = 750
+    - Correct total = 750 − 46 + 64 = 768
+
+    **Correct mean = 768 / 10 = 76.8**
+  steps:
+    - "**Step 1. Get the total that was used.** Mean × number = 75 × 10 = 750."
+    - "**Step 2. Fix the total.** Remove the wrong value and add the right one: 750 − 46 + 64 = 768."
+    - "**Step 3. Divide again.** 768 / 10 = 76.8."
+    - "**Step 4. Shortcut.** The value was understated by 64 − 46 = 18, so the mean rises by 18/10 = 1.8: 75 + 1.8 = 76.8."
+  more:
+    - |
+      **In simple words:** a mean is just the total shared equally. If one value was entered wrongly, correct the total and share it again.
+    - |
+      **Hook:** **correct mean = old mean + (right value − wrong value) / n**.
+2022-136-q12:
+  a: |
+    A 16 % stock pays Rs. 16 a year on a face value of Rs. 100. He pays Rs. 128 for it.
+
+    Rate of return = 16 / 128 × 100 = **12.5 %**
+  steps:
+    - "**Step 1. Read the phrase.** 16 % stock at 128 means: face value Rs. 100, yearly income Rs. 16, market price Rs. 128."
+    - "**Step 2. Income on what he actually paid.** He spends 128 to get 16 a year."
+    - "**Step 3. Convert to per cent.** 16/128 × 100 = 12.5 %."
+  more:
+    - |
+      **In simple words:** the dividend is fixed on the face value, but you pay the market price. If you pay more than Rs. 100, your real return is less than the printed rate.
+    - |
+      **Hook:** **yield % = (dividend % × face value) / market price.** Price above par means yield below the stock's rate; price below par means yield above it.
+2022-136-q13:
+  a: |
+    The radius is perpendicular to the tangent at the point of contact, so the radius, tangent and line to the centre form a right triangle.
+
+    r² = 25² − 24² = 625 − 576 = 49
+
+    **Radius = 7 cm**
+  steps:
+    - "**Step 1. Draw it.** Centre O, outside point Q, tangent touching the circle at T. Then angle OTQ = 90°."
+    - "**Step 2. Name the sides.** OQ = 25 cm is the hypotenuse, QT = 24 cm, OT = r."
+    - "**Step 3. Pythagoras.** r² = 25² − 24² = (25 − 24)(25 + 24) = 49."
+    - "**Step 4. Answer.** r = 7 cm."
+  more:
+    - |
+      **In simple words:** a tangent just touches the circle and always meets the radius at a right angle. That gives a right-angled triangle, so Pythagoras does the rest.
+    - |
+      **Hook:** **tangent² = distance² − radius²**. Triples worth knowing: (3, 4, 5), (5, 12, 13), (7, 24, 25), (8, 15, 17).
+2022-136-q14:
+  a: |
+    ∠B = ∠C, so the sides opposite them are equal: AC = AB = 4 cm.
+
+    **Perimeter = 4 + 4 + 6 = 14 cm**
+  steps:
+    - "**Step 1. Use the isosceles rule.** Sides opposite equal angles are equal."
+    - "**Step 2. Match angles to sides.** The side opposite angle B is AC; the side opposite angle C is AB. So AC = AB = 4 cm."
+    - "**Step 3. Add the three sides.** AB + BC + CA = 4 + 6 + 4 = 14 cm."
+  more:
+    - |
+      **In simple words:** if two angles of a triangle are equal, the triangle is isosceles, and the two sides facing those angles are equal.
+    - |
+      **Hook:** "**opposite the equal angles**": do not make the mistake of setting AB = BC. The equal sides are the ones that meet at the third vertex, A.
+2022-136-q15:
+  a: |
+    Joining two cubes of side 4 gives a cuboid 8 × 4 × 4.
+
+    Surface area = 2(lb + bh + hl) = 2(32 + 16 + 32) = **160 square units** (160 m² if the side is 4 m).
+  steps:
+    - "**Step 1. Find the new dimensions.** Only the length doubles: l = 8, b = 4, h = 4."
+    - "**Step 2. Apply the formula.** 2(lb + bh + hl) = 2(8 × 4 + 4 × 4 + 4 × 8) = 2(32 + 16 + 32)."
+    - "**Step 3. Calculate.** 2 × 80 = 160."
+    - "**Step 4. Cross-check.** Two cubes have 2 × 6 × 16 = 192. Two faces (one from each cube) are hidden at the joint: 192 − 2 × 16 = 160."
+  more:
+    - |
+      **In simple words:** when two cubes are stuck together, the two faces that touch disappear inside. So the area is less than the two cubes' areas added.
+    - |
+      **Hook:** n cubes of side a joined in a row: surface area = **(4n + 2)a²**. For n = 2, a = 4: 10 × 16 = 160.
+2022-136-q16:
+  a: |
+    ΔDEF ≅ ΔPQR with right angles at E and Q, so EF = QR = 5 cm.
+
+    DF² = DE² + EF² = 12² + 5² = 169
+
+    **DF = 13 cm**
+  steps:
+    - "**Step 1. Match the letters.** D↔P, E↔Q, F↔R. So EF = QR = 5 cm."
+    - "**Step 2. Find the hypotenuse.** The right angle is at E, so DF is the hypotenuse of triangle DEF."
+    - "**Step 3. Pythagoras.** DF² = 12² + 5² = 144 + 25 = 169, so DF = 13 cm."
+  more:
+    - |
+      **In simple words:** congruent triangles are exact copies, so a length missing from one can be borrowed from the other. The order of the letters tells you which side matches which.
+    - |
+      **Hook:** "**order of letters = order of matching**". The hypotenuse is always opposite the right angle. (5, 12, 13) is a ready-made triple.
+2022-136-q17:
+  a: |
+    *(The scan is garbled. The usual question is: "If sin θ = 5/13, find the value of …".)*
+
+    Taking sin θ = 5/13: opposite = 5, hypotenuse = 13, adjacent = √(169 − 25) = 12.
+
+    - cos θ = 12/13
+    - tan θ = 5/12
+    - 13 cos θ = 12; 13 sin θ = 5; 12 tan θ = 5
+  steps:
+    - "**Step 1. Draw a right triangle.** sin θ = opposite/hypotenuse = 5/13, so opposite = 5, hypotenuse = 13."
+    - "**Step 2. Find the third side.** adjacent = √(13² − 5²) = √144 = 12."
+    - "**Step 3. Write the other ratios.** cos θ = 12/13, tan θ = 5/12, cot θ = 12/5, sec θ = 13/12, cosec θ = 13/5."
+    - "**Step 4. Put them into whatever expression the paper asks for.** For example 13 cos θ = 12."
+  more:
+    - |
+      **In simple words:** one trigonometric ratio gives you two sides of a right triangle. Find the third side by Pythagoras and you can write every other ratio.
+    - |
+      **Hook:** "**SOH-CAH-TOA**": Sin = Opposite/Hypotenuse, Cos = Adjacent/Hypotenuse, Tan = Opposite/Adjacent.
+2022-136-q18:
+  a: |
+    *(Reading the points as P(2, 3) and R(1, −1), ratio 1 : 3.)*
+
+    Section formula: ((m x₂ + n x₁)/(m + n), (m y₂ + n y₁)/(m + n)) with m = 1, n = 3.
+
+    - x = (1 × 1 + 3 × 2)/4 = 7/4
+    - y = (1 × (−1) + 3 × 3)/4 = 8/4 = 2
+
+    **The point is (7/4, 2).**
+  steps:
+    - "**Step 1. Label.** (x₁, y₁) = (2, 3), (x₂, y₂) = (1, −1), m : n = 1 : 3."
+    - "**Step 2. x-coordinate.** (m x₂ + n x₁)/(m + n) = (1 + 6)/4 = 7/4."
+    - "**Step 3. y-coordinate.** (m y₂ + n y₁)/(m + n) = (−1 + 9)/4 = 2."
+    - "**Step 4. Sense check.** Ratio 1 : 3 means the point is nearer to P(2, 3). (1.75, 2) is indeed a quarter of the way from P to R."
+  more:
+    - |
+      **In simple words:** the dividing point is a weighted average of the two end points. The end that is nearer gets the bigger weight.
+    - |
+      **Hook:** "**cross-multiply**": m goes with the second point, n with the first. Midpoint is the special case 1 : 1.
+2022-136-q19:
+  a: |
+    - Distance A to B = 50 × 2 = 100 km
+    - Distance B to C = 60 × 3 = 180 km
+    - Total distance = 280 km; total time = 5 hours
+
+    **Average speed = 280 / 5 = 56 km/h**
+  steps:
+    - "**Step 1. Find each distance.** Distance = speed × time: 100 km and 180 km."
+    - "**Step 2. Add distances and times.** 280 km in 2 + 3 = 5 hours."
+    - "**Step 3. Divide.** 280/5 = 56 km/h."
+    - "**Step 4. Avoid the trap.** Do not take (50 + 60)/2 = 55. She spent more time at 60, so the average leans towards 60."
+  more:
+    - |
+      **In simple words:** average speed is the whole distance divided by the whole time. It is not the plain average of the two speeds unless the times are equal.
+    - |
+      **Hook:** **average speed = total distance / total time.** Same distance at speeds a and b: 2ab/(a + b). Same time at a and b: (a + b)/2.
+2022-136-q20:
+  a: |
+    *(The sets are partly unreadable. Taking A = {a, b, d, f, h} and B = {a, c, d, e, g, h}.)*
+
+    - A − B = elements of A not in B = {b, f}
+    - B − A = elements of B not in A = {c, e, g}
+
+    **(A − B) ∪ (B − A) = {b, c, e, f, g}**
+
+    This is the **symmetric difference** of A and B.
+  steps:
+    - "**Step 1. Find the common elements.** A ∩ B = {a, d, h}."
+    - "**Step 2. A − B.** Remove the common elements from A: {b, f}."
+    - "**Step 3. B − A.** Remove the common elements from B: {c, e, g}."
+    - "**Step 4. Take the union.** {b, c, e, f, g}. With the sets in your paper, do the same: everything in A or B, minus what is in both."
+  more:
+    - |
+      **In simple words:** A − B means "in A but not in B". Joining A − B with B − A gives the things that belong to exactly one of the two sets.
+    - |
+      **Hook:** **(A − B) ∪ (B − A) = (A ∪ B) − (A ∩ B)** = symmetric difference, written A Δ B. In a Venn diagram it is the two outer crescents.
+2022-136-q21:
+  a: |
+    Let x = 0.2373737…
+
+    - 10x = 2.373737…
+    - 1000x = 237.373737…
+    - Subtract: 990x = 235
+
+    **x = 235/990 = 47/198**
+  steps:
+    - "**Step 1. Name it.** x = 0.2373737… One digit (2) does not repeat; two digits (37) repeat."
+    - "**Step 2. Move the non-repeating part left of the point.** 10x = 2.373737…"
+    - "**Step 3. Move one full repeating block as well.** 1000x = 237.373737…"
+    - "**Step 4. Subtract so the tails cancel.** 1000x − 10x = 237.3737… − 2.3737… gives 990x = 235."
+    - "**Step 5. Simplify.** x = 235/990 = 47/198 (divide by 5). Check: 47 ÷ 198 = 0.23737…"
+  more:
+    - |
+      **In simple words:** a repeating decimal is a fraction in disguise. Multiply by powers of ten so that two copies have the same endless tail, then subtract and the tail vanishes.
+    - |
+      **Hook:** shortcut: **(all digits up to one repeat − non-repeating digits) / (a 9 for each repeating digit, then a 0 for each non-repeating digit)** = (237 − 2)/990 = 235/990.
+2022-136-q22:
+  a: |
+    The expression in this question is not readable in the scanned paper (only "Find the values of …" survives), so a worked answer cannot be given without guessing the question.
+
+    It sits between a recurring-decimal question and a remainder-theorem question, so it is most likely a short algebra or surds evaluation. Practise these two standard types:
+    - **Rationalising:** 1/(√3 − √2) = √3 + √2.
+    - **Laws of indices:** aᵐ × aⁿ = aᵐ⁺ⁿ; (aᵐ)ⁿ = aᵐⁿ; a⁰ = 1; a⁻ⁿ = 1/aⁿ.
+  more:
+    - |
+      **In simple words:** the question paper image is damaged here. Rather than invent a question, this entry lists the two skills such a 5-mark "find the value" question normally tests.
+    - |
+      **Hook:** to remove a surd from the bottom, multiply top and bottom by the **conjugate** (change the sign in the middle): (a − b)(a + b) = a² − b².
+2022-136-q23:
+  a: |
+    *(Reading the polynomial as p(x) = 4x³ + 6x² + k.)*
+
+    Divisor 2x + 5 = 0 gives x = −5/2. By the remainder theorem, p(−5/2) = 3.
+
+    4(−125/8) + 6(25/4) + k = −62.5 + 37.5 + k = −25 + k = 3
+
+    **k = 28**
+
+    *(If the polynomial is 4x² + 6x + k instead: 25 − 15 + k = 3, so k = −7.)*
+  steps:
+    - "**Step 1. Remainder theorem.** When p(x) is divided by (ax + b), the remainder is p(−b/a). Here that is p(−5/2)."
+    - "**Step 2. Substitute.** 4 × (−5/2)³ = 4 × (−125/8) = −62.5. 6 × (−5/2)² = 6 × 25/4 = 37.5."
+    - "**Step 3. Set equal to the remainder.** −62.5 + 37.5 + k = 3, so −25 + k = 3."
+    - "**Step 4. Solve.** k = 28."
+  more:
+    - |
+      **In simple words:** you do not need long division to find a remainder. Find the x that makes the divisor zero and put it into the polynomial; the value you get is the remainder.
+    - |
+      **Hook:** **divide by (x − a): remainder p(a). Divide by (ax + b): remainder p(−b/a).** If the remainder is 0, the divisor is a factor.
+2022-136-q24:
+  a: |
+    Let the integers be x and x + 1.
+
+    x² + (x + 1)² = 265 gives 2x² + 2x − 264 = 0, so x² + x − 132 = 0, (x + 12)(x − 11) = 0.
+
+    x is positive, so x = 11. **The integers are 11 and 12** (121 + 144 = 265).
+  steps:
+    - "**Step 1. Name them.** x and x + 1."
+    - "**Step 2. Form the equation.** x² + (x + 1)² = 265, so x² + x² + 2x + 1 = 265."
+    - "**Step 3. Simplify.** 2x² + 2x − 264 = 0; divide by 2: x² + x − 132 = 0."
+    - "**Step 4. Factorise.** Two numbers with product −132 and sum +1 are 12 and −11: (x + 12)(x − 11) = 0."
+    - "**Step 5. Choose the positive root.** x = 11, so the integers are 11 and 12."
+  more:
+    - |
+      **In simple words:** two neighbours whose squares add to 265. Half of 265 is about 132, and the square root of 132 is about 11.5, so the neighbours must be 11 and 12.
+    - |
+      **Hook:** estimate first: **each square ≈ half the sum**. Then the quadratic only confirms what you already suspect.
+2022-136-q25:
+  a: |
+    2a + b = 8 … (1)
+    a + 2b = 6 … (2)
+
+    Multiply (1) by 2: 4a + 2b = 16. Subtract (2): 3a = 10.
+
+    **a = 10/3, b = 8 − 20/3 = 4/3**
+  steps:
+    - "**Step 1. Write the equations.** 2a + b = 8 and a + 2b = 6."
+    - "**Step 2. Make the b terms equal.** Multiply the first by 2: 4a + 2b = 16."
+    - "**Step 3. Subtract the second.** (4a + 2b) − (a + 2b) = 16 − 6, so 3a = 10, a = 10/3."
+    - "**Step 4. Back-substitute.** b = 8 − 2(10/3) = 4/3."
+    - "**Step 5. Check in the other equation.** 10/3 + 8/3 = 18/3 = 6. Correct."
+  more:
+    - |
+      **In simple words:** two unknowns need two equations. Make one unknown disappear by matching its coefficient and subtracting, then find the other.
+    - |
+      **Hook:** symmetric pair shortcut: add the equations (3a + 3b = 14, so a + b = 14/3) and subtract them (a − b = 2). Then a = 10/3, b = 4/3.
+2022-136-q26:
+  a: |
+    *(Reading it as (57 × 57 + 2 × 57 × 43 + 43 × 43) ÷ (57 × 57 − 43 × 43).)*
+
+    - Numerator = (57 + 43)² = 100² = 10,000
+    - Denominator = (57 + 43)(57 − 43) = 100 × 14 = 1,400
+
+    **Value = 10,000 / 1,400 = 50/7 ≈ 7.14**
+  steps:
+    - "**Step 1. Recognise the identities.** a² + 2ab + b² = (a + b)² and a² − b² = (a + b)(a − b), with a = 57, b = 43."
+    - "**Step 2. Numerator.** (57 + 43)² = 100²."
+    - "**Step 3. Denominator.** (57 + 43)(57 − 43) = 100 × 14."
+    - "**Step 4. Cancel.** 100²/(100 × 14) = 100/14 = 50/7."
+  more:
+    - |
+      **In simple words:** the numbers 57 and 43 are chosen because they add up to 100. Never multiply such sums out; look for the algebra pattern hiding in them.
+    - |
+      **Hook:** general result: **(a² + 2ab + b²)/(a² − b²) = (a + b)/(a − b)** = 100/14.
+2022-136-q27:
+  a: |
+    - First multiple of 7 from 500: 504 (7 × 72)
+    - Last multiple up to 1000: 994 (7 × 142)
+    - Number of terms = 142 − 72 + 1 = 71
+
+    Sum = n/2 × (first + last) = 71/2 × (504 + 994) = 71 × 749 = **53,179**
+  steps:
+    - "**Step 1. First term.** 500 ÷ 7 = 71 remainder 3, so the next multiple is 7 × 72 = 504."
+    - "**Step 2. Last term.** 1000 ÷ 7 = 142 remainder 6, so the last multiple is 7 × 142 = 994."
+    - "**Step 3. Count.** From the 72nd to the 142nd multiple: 142 − 72 + 1 = 71 terms."
+    - "**Step 4. Sum of an AP.** S = n(a + l)/2 = 71 × 1498/2 = 71 × 749."
+    - "**Step 5. Multiply.** 71 × 749 = 52,430 + 749 = 53,179."
+  more:
+    - |
+      **In simple words:** the multiples of 7 form an evenly spaced list. To add an evenly spaced list, multiply the number of terms by the average of the first and last.
+    - |
+      **Hook:** **S = n × (first + last)/2.** Counting trap: last index − first index **+ 1**.
+2022-136-q28:
+  a: |
+    Let cost = C, selling price = S, profit = S − C.
+
+    New profit: 2S − C = 3(S − C), so 2S − C = 3S − 3C, giving S = 2C.
+
+    Profit = C, that is **100 %**.
+  steps:
+    - "**Step 1. Write the profit.** Profit = S − C."
+    - "**Step 2. Translate the sentence.** Selling price doubled: 2S. New profit 2S − C is three times the old: 2S − C = 3(S − C)."
+    - "**Step 3. Solve.** 2S − C = 3S − 3C, so S = 2C."
+    - "**Step 4. Percentage.** Profit = 2C − C = C, which is 100 % of cost."
+    - "**Step 5. Check with numbers.** Cost 100, sold at 200: profit 100. Sold at 400: profit 300, which is three times."
+  more:
+    - |
+      **In simple words:** doubling the price adds one whole selling price to the profit. If that makes the profit three times, the selling price must equal twice the old profit.
+    - |
+      **Hook:** profit % is always on **cost price** unless told otherwise. Turn the words into one equation in S and C.
+2022-136-q29:
+  a: |
+    *(Completing the sentence: the profit at Rs. 968 equals the loss at Rs. 712.)*
+
+    968 − CP = CP − 712, so 2 CP = 1,680 and CP = Rs. 840.
+
+    Selling price for 30 % profit = 840 × 1.30 = **Rs. 1,092**
+  steps:
+    - "**Step 1. Equal profit and loss.** 968 − CP = CP − 712."
+    - "**Step 2. Solve.** 2 CP = 968 + 712 = 1,680, so CP = 840."
+    - "**Step 3. Add 30 %.** 840 × 130/100 = 1,092."
+  more:
+    - |
+      **In simple words:** if the gain at one price equals the loss at another, the cost lies exactly midway between the two prices.
+    - |
+      **Hook:** **CP = (SP₁ + SP₂)/2** when profit = loss. Then SP = CP × (100 + profit %)/100.
+2022-136-q30:
+  a: |
+    Incomes: 3x and 4x. Expenditures: 5y and 7y.
+
+    3x − 5y = 1,000 … (1)
+    4x − 7y = 1,000 … (2)
+
+    (1) × 4 − (2) × 3: −20y + 21y = 4,000 − 3,000, so y = 1,000. Then 3x = 6,000, x = 2,000.
+
+    **Incomes: A = Rs. 6,000, B = Rs. 8,000**
+  steps:
+    - "**Step 1. Use the ratios.** Incomes 3x, 4x; expenditures 5y, 7y."
+    - "**Step 2. Saving = income − expenditure.** 3x − 5y = 1,000 and 4x − 7y = 1,000."
+    - "**Step 3. Eliminate x.** 12x − 20y = 4,000 and 12x − 21y = 3,000. Subtract: y = 1,000."
+    - "**Step 4. Find x.** 3x = 1,000 + 5,000 = 6,000, so x = 2,000."
+    - "**Step 5. Check.** A: 6,000 − 5,000 = 1,000. B: 8,000 − 7,000 = 1,000."
+  more:
+    - |
+      **In simple words:** a ratio only tells the shape, not the size. Give each ratio its own unknown multiplier, then use the savings to find them.
+    - |
+      **Hook:** use **different letters** for the two ratios (x for income, y for expenditure). Using the same letter is the commonest mistake.
+2022-136-q31:
+  a: |
+    *(The scan merges questions 31, 32 and 33 here.)*
+
+    **Q31. Monthly salary**
+    Usual expenditure = 80 % of salary S. In April it rises by 15 %: 0.80 S × 1.15 = 0.92 S.
+    Saving = 0.08 S = 400, so **S = Rs. 5,000**.
+
+    **Q32. Maximum marks**
+    Pass mark = 188 + 32 = 220 = 40 % of maximum.
+    **Maximum = 220 / 0.40 = 550**
+
+    **Q33. Years to more than double at 20 % compound interest**
+    (1.2)³ = 1.728 (not yet double); (1.2)⁴ = 2.0736 (more than double).
+    **Least number of complete years = 4**
+  steps:
+    - "**Step 1 (Q31). Usual spending.** He saves 20 %, so he spends 80 % of S."
+    - "**Step 2 (Q31). April spending.** 15 % more: 0.80 × 1.15 = 0.92 of S. Saving falls to 8 % of S."
+    - "**Step 3 (Q31). Solve.** 0.08 S = 400, so S = 5,000."
+    - "**Step 4 (Q32). Pass mark.** He needed 32 more than 188: 220. This is 40 % of the maximum, so maximum = 220 × 100/40 = 550."
+    - "**Step 5 (Q33). Try powers of 1.2.** 1.2, 1.44, 1.728, 2.0736. The amount first crosses double in the 4th year."
+  more:
+    - |
+      **In simple words:** three percentage sums. In the first, the 15 % rise is on his spending, not on his salary. In the second, the marks he got plus the shortfall is the pass mark. In the third, keep multiplying by 1.2 until you pass 2.
+    - |
+      **Hook:** **Rule of 72:** years to double ≈ 72 / rate = 72/20 = 3.6, so 4 complete years. Pass-mark formula: **maximum = (marks obtained + shortfall) × 100 / pass %**.
+2022-136-q34:
+  a: |
+    Population in 2006 = Population in 2004 × (1.02)²
+
+    P = 5,30,450 / 1.0404 ≈ **5,09,852**
+  steps:
+    - "**Step 1. Growth formula.** After n years, population = P(1 + r/100)ⁿ. From 2004 to 2006, n = 2."
+    - "**Step 2. Compute the factor.** (1.02)² = 1.0404."
+    - "**Step 3. Work backwards.** P = 5,30,450 ÷ 1.0404."
+    - "**Step 4. Divide.** ≈ 5,09,852 (to the nearest person)."
+    - "**Step 5. Check.** 5,09,852 × 1.02 = 5,20,049; × 1.02 again = 5,30,450."
+  more:
+    - |
+      **In simple words:** population growth works like compound interest. To go back in time, divide by the growth factor instead of multiplying.
+    - |
+      **Hook:** **forward: multiply by (1 + r/100)ⁿ; backward: divide.** Do not just subtract 4 %: that gives 5,09,232, which is wrong.
+2022-136-q35:
+  a: |
+    *(The scan merges questions 35 and 36. The seventh frequency is read as 7.)*
+
+    **Q35. "Less than" cumulative frequency table**
+
+    | Marks | Cumulative frequency |
+    |---|---|
+    | Less than 10 | 5 |
+    | Less than 20 | 8 |
+    | Less than 30 | 12 |
+    | Less than 40 | 15 |
+    | Less than 50 | 18 |
+    | Less than 60 | 22 |
+    | Less than 70 | 29 |
+    | Less than 80 | 31 |
+
+    **Q36. Arithmetic mean (40 students; frequencies 3, 8, 12, 10, ?)**
+    Missing frequency = 40 − (3 + 8 + 12 + 10) = 7.
+
+    | Class | Mid-value x | f | fx |
+    |---|---|---|---|
+    | 0–4 | 2 | 3 | 6 |
+    | 4–8 | 6 | 8 | 48 |
+    | 8–12 | 10 | 12 | 120 |
+    | 12–16 | 14 | 10 | 140 |
+    | 16–20 | 18 | 7 | 126 |
+    | Total | | 40 | 440 |
+
+    **Mean = 440 / 40 = 11 marks**
+  steps:
+    - "**Step 1 (Q35). Use upper class limits.** Each row says how many values are below the upper limit of a class: less than 10, less than 20, and so on."
+    - "**Step 2 (Q35). Keep a running total.** 5; 5 + 3 = 8; 8 + 4 = 12; 12 + 3 = 15; 15 + 3 = 18; 18 + 4 = 22; 22 + 7 = 29; 29 + 2 = 31."
+    - "**Step 3 (Q36). Find the missing frequency.** Total is 40 students, so the last class has 40 − 33 = 7."
+    - "**Step 4 (Q36). Mid-values.** 2, 6, 10, 14, 18. Multiply each by its frequency: 6, 48, 120, 140, 126."
+    - "**Step 5 (Q36). Divide.** Sum of fx = 440; mean = 440/40 = 11."
+  more:
+    - |
+      **In simple words:** a "less than" table is a running total: how many scored below each boundary. For the mean of grouped data, pretend everyone in a class scored the middle value of that class.
+    - |
+      **Hook:** the last cumulative frequency must equal the **total number**. Mean of grouped data: **Σfx / Σf**, with x the class mid-value.
+2022-136-q37:
+  a: |
+    - Number of shares = 67,200 / 120 = 560
+    - Dividend per share = 15 % of Rs. 100 = Rs. 15
+
+    **Income = 560 × 15 = Rs. 8,400**
+  steps:
+    - "**Step 1. Shares are bought at market price.** 67,200 ÷ 120 = 560 shares."
+    - "**Step 2. Dividend is paid on face value.** 15 % of 100 = Rs. 15 per share."
+    - "**Step 3. Multiply.** 560 × 15 = 8,400."
+    - "**Step 4. Return on investment.** 8,400/67,200 = 12.5 %."
+  more:
+    - |
+      **In simple words:** you buy at the market price but the company pays dividend on the face value printed on the share.
+    - |
+      **Hook:** "**buy at market value, earn on face value**". Income = (investment / market value) × (dividend % × face value / 100).
+2022-136-q38:
+  a: |
+    *(Reading the area as 12π cm².)*
+
+    Area of sector = (30/360) × πr² = 12π, so r² = 144 and r = 12 cm.
+
+    **Perimeter (circumference) of the circle = 2πr = 24π cm**
+  steps:
+    - "**Step 1. Sector formula.** Area = (θ/360) × πr². Here θ = 30°, so the sector is 1/12 of the circle."
+    - "**Step 2. Solve for r.** πr²/12 = 12π gives r² = 144, r = 12 cm."
+    - "**Step 3. Circumference.** 2πr = 2 × π × 12 = 24π cm."
+  more:
+    - |
+      **In simple words:** a 30° slice is one-twelfth of the whole pizza. So the whole circle has area 12 × 12π = 144π, which means the radius is 12.
+    - |
+      **Hook:** **sector = (θ/360) of everything**: area (θ/360)πr², arc length (θ/360)2πr.
+2022-136-q39:
+  a: |
+    - Opposite angles of a cyclic quadrilateral add to 180°: ∠ABC = 180° − 120° = 60°.
+    - AB is a diameter, so the angle in the semicircle ∠ACB = 90°.
+    - In ΔABC: ∠CAB = 180° − 90° − 60° = **30°**
+  steps:
+    - "**Step 1. Cyclic quadrilateral rule.** ∠ADC + ∠ABC = 180°, so ∠ABC = 60°."
+    - "**Step 2. Angle in a semicircle.** C is on the circle and AB is a diameter, so ∠ACB = 90°."
+    - "**Step 3. Angle sum of triangle ABC.** ∠CAB = 180° − 90° − 60° = 30°."
+  more:
+    - |
+      **In simple words:** two circle facts solve it. Opposite corners of a four-sided figure inside a circle add up to 180°, and any angle standing on a diameter is a right angle.
+    - |
+      **Hook:** "**opposite angles supplementary; angle in a semicircle = 90°**".
+2022-136-q40:
+  a: |
+    *(The scan merges questions 40 and 41.)*
+
+    **Q40. Trapezium PQRS (PQ ∥ RS, PQ = 16, QR = 15, RS = 25, ∠S = 90°)**
+    Drop a perpendicular QM on RS. Then MR = 25 − 16 = 9 cm.
+    Height QM = √(15² − 9²) = √144 = 12 cm.
+    **Area = ½ × (16 + 25) × 12 = 246 cm²**
+
+    **Q41. Parallelogram ABCD (∠D = 150°, area 117 cm², AB = 18 cm)**
+    Area = AB × BC × sin of the included angle. ∠B = ∠D = 150°, and sin 150° = ½.
+    117 = 18 × BC × ½ = 9 BC, so **BC = 13 cm**
+  steps:
+    - "**Step 1 (Q40). Use the right angle.** Since angle S = 90°, PS is perpendicular to RS and is the height. Draw QM perpendicular to RS; PQMS is a rectangle, so SM = 16 and MR = 9."
+    - "**Step 2 (Q40). Find the height.** In right triangle QMR: QM = √(15² − 9²) = 12 cm."
+    - "**Step 3 (Q40). Area.** ½ × (sum of parallel sides) × height = ½ × 41 × 12 = 246 cm²."
+    - "**Step 4 (Q41). Height of the parallelogram.** The acute angle is 180° − 150° = 30°. Height on AB = BC × sin 30° = BC/2."
+    - "**Step 5 (Q41). Solve.** Area = base × height = 18 × BC/2 = 9 BC = 117, so BC = 13 cm."
+  more:
+    - |
+      **In simple words:** for the trapezium, cut off a rectangle and you are left with a right triangle that gives the height. For the parallelogram, a 150° corner means a 30° slant, and at 30° the height is half the slanting side.
+    - |
+      **Hook:** **trapezium = ½(a + b)h; parallelogram = ab sin θ.** sin 150° = sin 30° = ½. Triple: (9, 12, 15) is (3, 4, 5) × 3.
+2022-136-q42:
+  a: |
+    Volume of cylinder = volume of cone.
+
+    π × 18² × 32 = ⅓ × π × r² × 24
+
+    324 × 32 = 8 r², so r² = 1,296 and r = 36 cm.
+
+    **Diameter of the heap = 72 cm**
+  steps:
+    - "**Step 1. Same sand, same volume.** πR²H (cylinder) = ⅓πr²h (cone)."
+    - "**Step 2. Substitute and cancel π.** 18² × 32 = ⅓ × r² × 24, so 10,368 = 8r²."
+    - "**Step 3. Solve.** r² = 1,296, r = 36 cm."
+    - "**Step 4. Diameter.** 2 × 36 = 72 cm."
+  more:
+    - |
+      **In simple words:** pouring sand from one shape to another changes the shape, not the amount. Set the two volumes equal.
+    - |
+      **Hook:** **cone = one-third of a cylinder** with the same base and height. Whenever something is melted, poured or recast: "volume before = volume after".
+2022-136-q43:
+  a: |
+    *(Taking PQ parallel to YZ, as the question intends, and the second part as QZ.)*
+
+    XY = XP + PY = 3 + 6 = 9 cm. ΔXPQ ~ ΔXYZ, with ratio XP/XY = 3/9 = 1/3.
+
+    - **PQ = YZ/3 = 18/3 = 6 cm**
+    - XZ = 3 × XQ = 15 cm, so **QZ = 15 − 5 = 10 cm**
+  steps:
+    - "**Step 1. Similar triangles.** A line parallel to one side cuts the other two sides in the same ratio, and triangle XPQ is similar to triangle XYZ."
+    - "**Step 2. Scale factor.** XP/XY = 3/9 = 1/3."
+    - "**Step 3. PQ.** PQ/YZ = 1/3, so PQ = 6 cm."
+    - "**Step 4. XZ and QZ.** XQ/XZ = 1/3, so XZ = 15 cm and QZ = 10 cm."
+    - "**Step 5. Check with the basic proportionality theorem.** XP/PY = 3/6 = ½ and XQ/QZ = 5/10 = ½."
+  more:
+    - |
+      **In simple words:** the small triangle at the top is a shrunken copy of the big one. Every length in it is one-third of the matching length in the big triangle.
+    - |
+      **Hook:** **Thales (basic proportionality) theorem: XP/PY = XQ/QZ.** For the parallel side use the *whole* side: PQ/YZ = XP/XY, not XP/PY.
+2022-136-q44:
+  a: |
+    The angle of depression from the top equals the angle of elevation from the base of the tree: 30°.
+
+    tan 30° = height / distance, so 1/√3 = 30/d.
+
+    **d = 30√3 ≈ 51.96 m**
+  steps:
+    - "**Step 1. Draw it.** Tower top T, tower foot F, tree base B. Angle of depression 30° is measured down from the horizontal at T."
+    - "**Step 2. Move the angle.** By alternate angles, angle TBF = 30°."
+    - "**Step 3. Choose the ratio.** Opposite (tower, 30 m) and adjacent (distance d): tan 30° = 30/d."
+    - "**Step 4. Solve.** d = 30/tan 30° = 30√3 ≈ 51.96 m."
+  more:
+    - |
+      **In simple words:** looking down at 30° from the tower is the same as looking up at 30° from the tree. Then it is a right triangle with the tower as one side.
+    - |
+      **Hook:** **angle of depression = angle of elevation (alternate angles).** Values: tan 30° = 1/√3, tan 45° = 1, tan 60° = √3.
+2022-136-q45:
+  a: |
+    *(Reading the third point as F(2, K).)*
+
+    Slope of DE = (5 − 1)/(3 − 1) = 2. For collinear points the slope of DF is also 2:
+
+    (K − 1)/(2 − 1) = 2, so **K = 3**
+
+    *(If the point is (12, K): (K − 1)/11 = 2, so K = 23.)*
+  steps:
+    - "**Step 1. Collinear means same slope.** Slope between any two of the points must be equal."
+    - "**Step 2. Slope of DE.** (5 − 1)/(3 − 1) = 4/2 = 2."
+    - "**Step 3. Slope from D to the third point.** (K − 1)/(2 − 1) = K − 1."
+    - "**Step 4. Equate.** K − 1 = 2, so K = 3. The line is y = 2x − 1."
+  more:
+    - |
+      **In simple words:** three points lie on one straight line when the steepness from the first to the second equals the steepness from the first to the third.
+    - |
+      **Hook:** alternative test: **area of the triangle formed = 0**: x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂) = 0.
+2022-136-q46:
+  a: |
+    *(The fraction is unreadable in the scan. Taking it as 5/6 of the usual speed.)*
+
+    Speed becomes 5/6, so time becomes 6/5 of the usual time T.
+
+    Extra time = 6T/5 − T = T/5 = 25 minutes.
+
+    **Usual time T = 125 minutes (2 hours 5 minutes)**
+
+    *(Same method for other fractions: 3/4 speed gives 75 minutes; 4/5 gives 100 minutes; 6/7 gives 150 minutes.)*
+  steps:
+    - "**Step 1. Speed and time are inversely proportional** for the same distance. If speed is multiplied by a/b, time is multiplied by b/a."
+    - "**Step 2. New time.** With speed 5/6, time = (6/5)T."
+    - "**Step 3. The difference is the delay.** (6/5)T − T = T/5 = 25 minutes."
+    - "**Step 4. Solve.** T = 125 minutes."
+  more:
+    - |
+      **In simple words:** go slower and the trip takes longer by the inverse fraction. The extra bit of time is the delay, and that tells you the usual time.
+    - |
+      **Hook:** at a/b of usual speed: **usual time = delay × a/(b − a)**. Here 25 × 5/(6 − 5) = 125.
+2022-136-q47:
+  a: |
+    Let A take 6t days. Then B takes 3t days and C takes 2t days.
+
+    One day's work together = 1/6t + 1/3t + 1/2t = (1 + 2 + 3)/6t = 1/t.
+
+    Together they take t days = 2, so t = 2.
+
+    **B alone takes 3t = 6 days** (A: 12 days, C: 4 days).
+  steps:
+    - "**Step 1. Choose a convenient unit.** A's time is twice B's and three times C's. Let A = 6t, then B = 3t, C = 2t."
+    - "**Step 2. Add the daily rates.** 1/6t + 1/3t + 1/2t = 6/6t = 1/t."
+    - "**Step 3. Use the given time.** Together they finish in t days, and this is 2 days. So t = 2."
+    - "**Step 4. Answer.** B = 3 × 2 = 6 days."
+    - "**Step 5. Check.** 1/12 + 1/6 + 1/4 = 1/12 + 2/12 + 3/12 = 6/12 = ½ per day, so 2 days."
+  more:
+    - |
+      **In simple words:** add work rates, not times. If someone takes 6 days, they do one-sixth of the job each day.
+    - |
+      **Hook:** **rate = 1/time; rates add.** Choosing 6t (the LCM of 1, 2, 3) for A avoids fractions.
+2022-136-q48:
+  a: |
+    - People who like at least one game = 60 − 8 = 52
+    - n(C ∪ F) = n(C) + n(F) − n(C ∩ F)
+    - 52 = 45 + 38 − n(C ∩ F)
+
+    **Both games: 83 − 52 = 31 people**
+  steps:
+    - "**Step 1. Remove those who like neither.** 60 − 8 = 52 like cricket or football or both."
+    - "**Step 2. Add the two groups.** 45 + 38 = 83. This is more than 52 because those who like both were counted twice."
+    - "**Step 3. The excess is the overlap.** 83 − 52 = 31."
+    - "**Step 4. Check.** Only cricket 14, only football 7, both 31, neither 8: 14 + 7 + 31 + 8 = 60."
+  more:
+    - |
+      **In simple words:** when you add the cricket fans and the football fans, the people who like both get counted twice. The extra over the real total is exactly the number who like both.
+    - |
+      **Hook:** **n(A ∪ B) = n(A) + n(B) − n(A ∩ B)**. Always subtract the "neither" group first.
