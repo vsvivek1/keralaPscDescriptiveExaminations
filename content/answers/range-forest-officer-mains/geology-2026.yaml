@@ -1,0 +1,972 @@
+2026-016-q1:
+  a: |
+    **Seafloor spreading** (Harry Hess, 1960 to 1962; the name by Robert Dietz)
+    - New oceanic crust is **created at mid-ocean ridges**, where hot mantle material rises, melts and erupts as basalt.
+    - The new crust **moves away symmetrically** on both sides of the ridge, carried by mantle convection.
+    - Old crust is **destroyed at ocean trenches** by subduction, so the Earth does not expand.
+    - The ocean floor is therefore young (nowhere older than about 180 to 200 million years), and its age, sediment thickness and depth all increase away from the ridge.
+
+    **Evidence from palaeomagnetism**
+    - When basalt cools below the **Curie point** (about 580 °C for magnetite), its magnetic minerals lock in the direction of the Earth's magnetic field at that time (thermo-remanent magnetism).
+    - The Earth's field **reverses polarity** at irregular intervals (normal and reversed epochs).
+    - Magnetometer surveys across ridges show long **stripes of alternately high and low magnetic intensity**, parallel to the ridge.
+    - **Vine-Matthews-Morley hypothesis (1963):** each stripe is crust formed during one polarity epoch. As spreading continues, the ocean floor records reversals like a **tape recorder**.
+    - The pattern is a **mirror image** on the two sides of the ridge, which can only happen if crust forms at the axis and splits apart.
+    - Matching the stripes with the dated **reversal time scale** from lava flows on land gives the **age of the floor and the spreading rate** (about 2 to 5 cm a year in the Atlantic, up to 15 cm in the Pacific).
+    - Apparent polar wander paths of different continents also differ and can be reconciled only if continents have moved.
+
+    **Other support:** deep-sea drilling (age and sediment thickness increase from the ridge), high heat flow and shallow earthquakes at ridges, transform faults.
+  more:
+    - "**In simple words:** the ocean floor is like a pair of conveyor belts moving away from a crack in the middle. Lava keeps filling the crack and freezing into new floor. As it freezes it records which way the Earth's magnet was pointing, so the floor carries a striped bar code that matches on both sides."
+    - "**Picture to draw:** a ridge in the centre with black and white stripes on either side, the same widths in the same order moving outward. That mirror-image diagram is the proof examiners look for."
+2026-016-q2:
+  a: |
+    **Elastic rebound theory** (H. F. Reid, 1910, after the 1906 San Francisco earthquake)
+    - Rocks on either side of a fault are slowly moved by tectonic forces, but friction keeps the fault **locked**.
+    - The rocks **bend and store elastic strain energy**, like a stretched spring.
+    - When the stress exceeds the frictional strength, the fault **slips suddenly** at the focus.
+    - The rocks **snap back (rebound)** to an unstrained shape, displaced along the fault, and the stored energy is released as **seismic waves** and heat.
+    - Strain then builds again: the **earthquake cycle**.
+
+    **Evaluation**
+    - **Strengths:** explains shallow tectonic earthquakes on faults; supported by geodetic measurements (GPS, InSAR) showing strain build-up and release; basis of seismic gap and recurrence estimates.
+    - **Limits:** does not predict the time of rupture; does not explain deep-focus earthquakes (300 to 700 km) where rock is too hot and compressed to fracture in a brittle way (phase changes are invoked), volcanic and induced earthquakes, slow slip and aseismic creep; fault behaviour is better described by stick-slip friction.
+
+    **Shadow zones and the outer core**
+    - **S-wave shadow zone:** no direct S-waves are received beyond about **103° to 105°** from the epicentre, over the whole far side of the Earth. S-waves are shear waves and **cannot travel through liquids** (rigidity is zero). So the **outer core is liquid** (Oldham, 1906; Gutenberg, 1913).
+    - **P-wave shadow zone:** no direct P-waves arrive between about **103° and 142°** (105° and 145° in many books). P-waves **slow down sharply** on entering the core (from about 13.7 to 8 km/s) and are **refracted** inward, leaving a ring-shaped gap. A drop in velocity with a rise in density points to a **dense, molten material: liquid iron-nickel** with some lighter elements.
+    - The edge of the shadow fixes the **core-mantle (Gutenberg) boundary at about 2900 km** depth.
+    - Weak P-waves found inside the shadow zone led **Inge Lehmann (1936)** to the **solid inner core**.
+    - A liquid, conducting, convecting outer core also explains the Earth's magnetic field (geodynamo).
+  more:
+    - "**In simple words:** bend a stick slowly and it stores energy; suddenly it snaps and the two halves spring straight. A fault does the same, and the snap is the earthquake. Earthquake waves then act like X-rays of the Earth: the 'shadow' they leave shows a liquid layer deep inside."
+    - "**Key fact:** *S-waves cannot pass through liquid.* A whole hemisphere with no S-waves is the single best proof that the outer core is molten. P-waves pass through but are bent, leaving a ring-shaped shadow from about 103° to 142°."
+2026-016-q3:
+  a: |
+    **Morphology of the ocean floor** (from the coast outward)
+
+    | Province | Depth and slope | Features |
+    |---|---|---|
+    | **Continental shelf** | 0 to about 200 m; very gentle (less than 1°); average width about 70 to 80 km | Submerged edge of the continent; rich fishing grounds, oil and gas, placer deposits |
+    | **Continental slope** | 200 to about 3000 m; steeper (2° to 5°) | True edge of the continent; cut by **submarine canyons** |
+    | **Continental rise** | 3000 to 4000 m; gentle | Wedge of sediment dumped by turbidity currents; **deep-sea fans** |
+    | **Deep-ocean basin (abyssal zone)** | 3000 to 6000 m | Abyssal plains and hills, seamounts, guyots |
+    | **Mid-ocean ridges** | Crest at about 2500 m | A 65,000 km long volcanic mountain chain with a central rift valley, cut by transform faults |
+    | **Ocean trenches (hadal zone)** | Over 6000 m | Deepest parts, at subduction zones; Mariana Trench, about 11 km |
+
+    **Features of the abyssal zone**
+    - **Abyssal plains:** the **flattest surfaces on Earth** (slope less than 1 in 1000), formed where fine sediment and turbidites bury the rough basaltic floor; common in the Atlantic and Indian Oceans.
+    - **Abyssal hills:** small volcanic hills less than 1000 m high; they cover much of the Pacific floor.
+    - **Seamounts:** isolated submarine volcanoes rising more than 1000 m.
+    - **Guyots (tablemounts):** flat-topped seamounts, planed off by waves and later submerged.
+    - **Sediments:** pelagic **red clay**; calcareous ooze (foraminifera, coccoliths) above the carbonate compensation depth; siliceous ooze (radiolaria, diatoms).
+    - **Manganese (polymetallic) nodules** rich in Mn, Fe, Ni, Cu and Co.
+    - **Conditions:** no light, near-freezing water (2 to 4 °C), very high pressure, scanty life feeding on 'marine snow'; hydrothermal vents with chemosynthetic communities near ridges.
+    - Other features: fracture zones, aseismic ridges (Ninety East Ridge), submarine plateaus.
+  more:
+    - "**In simple words:** walk out from the beach under water and you cross a shallow shelf, go down a steep slope, and reach a vast, dark, flat plain 4 to 5 km deep. Out of that plain rise undersea volcanoes and a long mountain chain, and at its edges are the deepest trenches."
+    - "**Memory line: 'Shelf, Slope, Rise, Plain, Ridge, Trench'**. India link: polymetallic nodules of the Central Indian Ocean Basin, where India holds an exploration area from the International Seabed Authority."
+2026-016-q4:
+  a: |
+    **Isostasy** is the state of gravitational balance in which the lighter crust 'floats' on the denser, plastic mantle. The **level (depth) of compensation** is the depth below which pressure is the same everywhere.
+
+    | Point | Airy's model (1855) | Pratt's model (1855) |
+    |---|---|---|
+    | Density of crustal columns | **Uniform** (same everywhere) | **Varies** laterally from column to column |
+    | Thickness of columns | **Varies**: higher mountains have deeper **roots** | Columns extend to the **same depth** |
+    | How heights are balanced | High columns sink deeper, like tall icebergs | High columns are made of lighter rock; low columns of denser rock |
+    | **Level of compensation** | **Not a single flat level** at the base of the crust; the crust-mantle boundary is irregular, deepest under mountains (anti-roots under oceans). Equal pressure is reached only below the deepest root | A **single, flat, uniform level** at the base of all columns (about 100 km in Hayford's calculations) |
+    | Catchphrase | 'Uniform density, varying thickness' | 'Varying density, uniform depth' |
+    | Fits best | Mountain belts: seismic studies show thick crust under the Himalaya (about 70 km) | Mid-ocean ridges and the ocean-continent density contrast |
+
+    Real crust shows both effects, and the lithosphere also bends as an elastic plate (flexural or Vening Meinesz model).
+
+    **Glacial isostatic adjustment (GIA) and sea level**
+    - Thick ice sheets of the last glaciation **pressed the crust down**, pushing mantle material sideways and raising a **forebulge** around the ice.
+    - After the ice melted (from about 20,000 years ago), the crust has been **rebounding slowly** because the mantle is very viscous: Scandinavia and Hudson Bay still rise by up to about 1 cm a year, while the forebulge areas (southern Britain, the US east coast) **sink**.
+    - **Eustatic** sea-level change is the **global** change in the volume of ocean water (melting ice, thermal expansion) or of the ocean basins.
+    - **Relation:**
+      - A tide gauge measures **relative** sea level = eustatic change + local land movement. GIA must be **subtracted** to find the true eustatic signal.
+      - In uplifting areas relative sea level falls even while global sea level rises; in subsiding areas the rise is amplified.
+      - GIA is also enlarging the ocean basins slightly, so satellite altimetry adds a correction of about **0.3 mm a year** to global mean sea-level rise; GRACE gravity estimates of ice loss need a GIA correction too.
+      - Modern eustatic rise is about 3 to 4 mm a year.
+  more:
+    - "**In simple words:** Airy says mountains are like icebergs: the taller they stand, the deeper they go. Pratt says all blocks go equally deep, but the tall ones are made of lighter stuff, like blocks of wood and cork floating to the same depth below water."
+    - "**GIA picture:** press your thumb into a memory-foam mattress and lift it; the dent takes time to rise back. The land that carried the ice age glaciers is still rising today. So a tide gauge there shows the sea 'falling' even though the world's oceans are rising."
+2026-016-q5:
+  a: |
+    **Solid solution**
+    - A mineral whose composition **varies continuously between two or more end members** without change of crystal structure, because ions substitute for one another in the lattice.
+    - **Conditions (Goldschmidt's rules):** ionic radii differing by less than about 15%; similar charge (or coupled substitution to keep neutrality); **high temperature** favours substitution, since the expanded, vibrating lattice tolerates misfit ions.
+    - **Types:** substitutional (simple: Mg²⁺ ⇌ Fe²⁺ in **olivine**, forsterite to fayalite; coupled: Na⁺Si⁴⁺ ⇌ Ca²⁺Al³⁺ in **plagioclase**), interstitial and omission (pyrrhotite, Fe₁₋ₓS).
+    - **Complete** solid solution at all temperatures (olivine, plagioclase) versus **limited** solid solution that is complete only at high temperature (alkali feldspars).
+
+    **Exsolution (unmixing)**
+    - On slow cooling, a solid solution that was homogeneous at high temperature becomes unstable and **separates in the solid state into two minerals**, as lamellae or blebs of one inside the other.
+    - Cause: ions of different size no longer fit at low temperature. The phase diagram shows a **solvus**, a dome below which one phase splits into two.
+    - It occurs by **solid-state diffusion**, so it needs time.
+    - Examples: perthite, antiperthite, pyroxene lamellae (augite in orthopyroxene), ilmenite in magnetite, Widmanstätten pattern in iron meteorites.
+
+    **Critical points**
+    - Solid solution is why mineral formulae are ranges, and why zoning occurs when equilibrium is not kept.
+    - Exsolution textures are **geothermometers and cooling-rate indicators**.
+    - Not every intergrowth is exsolution: some perthites form by replacement.
+
+    **Cooling history and perthite**
+    - At high temperature K-feldspar and Na-feldspar form one **homogeneous alkali feldspar** (sanidine-high albite series). K⁺ (1.38 Å) and Na⁺ (1.02 Å) differ greatly in size.
+    - **Slow cooling (plutonic rocks, low water pressure: hypersolvus granites and syenites):** the feldspar crosses the solvus (about 650 to 700 °C) and has time to unmix into **Na-rich lamellae in a K-rich host: perthite**. Slower cooling gives coarser lamellae: cryptoperthite (X-ray scale) → microperthite (microscope) → macroperthite (hand specimen).
+    - **Rapid cooling (volcanic rocks):** diffusion is frozen; the feldspar stays homogeneous as **sanidine or anorthoclase**, with no perthite.
+    - **High water pressure (subsolvus granites):** the solidus is lowered below the top of the solvus, so **two separate feldspars** crystallise directly from the melt, with little perthite.
+    - K-feldspar lamellae in a plagioclase host is **antiperthite**.
+  more:
+    - "**In simple words:** hot feldspar is like a hot sugar solution: it can hold a lot of 'foreign' atoms. Cool it slowly and it can no longer hold them, so they separate out as thin streaks. Those streaks are perthite. Cool it fast and the atoms are frozen in place before they can separate."
+    - "**Rule for the exam:** *perthite = slow cooling = deep-seated (plutonic) rock; no perthite, clear sanidine = fast cooling = volcanic rock.* The coarser the streaks, the slower the cooling."
+2026-016-q6:
+  a: |
+    A **Nicol prism** (William Nicol, 1828) is a device made from **calcite (Iceland spar)** that produces **plane-polarised light** by removing one of the two rays formed by double refraction.
+
+    **Construction**
+    - A clear cleavage rhomb of calcite, about **three times as long as it is wide**.
+    - The end faces are ground so that the angle in the principal section is reduced from **71° to 68°**.
+    - The crystal is **cut diagonally** into two halves along a plane perpendicular to the principal section.
+    - The cut faces are polished and **cemented with Canada balsam**.
+    - The sides are blackened and the prism is mounted in a tube.
+    - Refractive indices (sodium light): calcite **ordinary ray 1.658**, **extraordinary ray 1.486**; **Canada balsam about 1.55**.
+
+    **Functioning**
+    1. Unpolarised light entering one end is split into two plane-polarised rays vibrating at right angles: the **ordinary ray (O-ray)**, which is bent more, and the **extraordinary ray (E-ray)**.
+    2. For the **O-ray**, balsam (1.55) is optically **rarer** than calcite (1.658). It meets the balsam layer at an angle greater than the **critical angle (about 69°)** and is **totally internally reflected** to the blackened side, where it is absorbed.
+    3. For the **E-ray**, calcite has an index of about 1.49 to 1.54 in its direction of travel, less than or close to that of balsam, so it is **transmitted** through the balsam and emerges.
+    4. The emerging light is **plane polarised**, vibrating in the principal section (parallel to the shorter diagonal of the end face).
+
+    **Why total internal reflection is critical**
+    - It is the means by which the O-ray is **removed completely**; absorption or ordinary reflection could not separate the two rays so cleanly.
+    - TIR needs (i) light going from a **denser to a rarer** medium, satisfied only by the O-ray because the index of balsam lies **between** the two indices of calcite, and (ii) an angle of incidence **above the critical angle**, which is ensured by the **68° end faces, the length of the prism and the direction of the diagonal cut**.
+    - This also limits the usable cone of light to about 28° to 29°.
+
+    **Uses:** as **polariser and analyser** in the petrological microscope and polarimeter. With **crossed nicols**, no light passes unless an anisotropic mineral is placed between them. Polaroid sheets have largely replaced them today.
+  more:
+    - "**In simple words:** calcite splits one beam into two, each polarised differently. The Nicol prism is a trap for one of them: a layer of balsam glue acts like a mirror for one beam, throwing it out sideways, but like clear glass for the other, which passes straight through."
+    - "**Three numbers tell the story:** *1.658 (O-ray) > 1.55 (balsam) > 1.486 (E-ray).* The balsam sits in between, so only the O-ray sees a rarer medium and gets totally reflected."
+2026-016-q7:
+  a: |
+    **Pleochroism**
+    - The property of a coloured **anisotropic** mineral of showing **different colours (or shades) in different crystallographic directions** in **plane-polarised light**, as the stage is rotated.
+    - **Cause:** light vibrating in different directions is **absorbed to different extents** (differential absorption).
+    - **Dichroism** (two colours) in uniaxial minerals such as tourmaline; **trichroism** (three colours) in biaxial minerals such as hornblende and hypersthene.
+    - Examples: **biotite** (pale yellow to dark brown, strongest when cleavage is parallel to the polariser), **hornblende** (green to brown), tourmaline, glaucophane (lavender to blue), hypersthene (pink to green).
+    - Isotropic minerals (garnet) and sections cut perpendicular to an optic axis show none.
+    - Use: a quick diagnostic property, e.g. biotite (strongly pleochroic) versus chlorite; hornblende versus augite.
+
+    **Extinction**
+    - Between **crossed nicols**, an anisotropic mineral becomes **dark four times** in a full rotation of the stage, at 90° intervals. This happens when its vibration directions are **parallel to those of the polariser and analyser**.
+    - **Extinction angle:** the angle between a crystallographic direction (cleavage or length) and the nearest extinction position.
+    - **Types:**
+      - **Parallel (straight):** extinct when cleavage or length is parallel to a cross-wire (biotite, muscovite, orthopyroxene).
+      - **Inclined (oblique):** extinct at an angle (augite 35° to 48°, hornblende 12° to 25°, plagioclase).
+      - **Symmetrical:** cross-wires bisect the angle between two cleavages (calcite; basal sections of amphibole).
+      - **Undulose (wavy):** a shadow sweeps across a strained grain (quartz in deformed rocks).
+    - Isotropic minerals stay dark throughout.
+    - Use: distinguishes ortho- from clinopyroxene; gives plagioclase composition (Michel-Lévy method).
+
+    **Quartz wedge**
+    - A thin wedge of quartz cut **parallel to its optic axis**, mounted on glass, with thickness increasing from one end to the other; the **fast direction is usually along its length** (marked on the mount).
+    - It is inserted in the accessory slot at **45°** to the nicols. As it is pushed in, its retardation rises steadily and it shows the **Newton's interference colours** from first to third or fourth order.
+    - **Uses:**
+      - **Finding fast and slow directions** of a mineral: with the grain at 45°, if colours **rise** (addition) the slow directions of mineral and wedge are parallel; if they **fall** to black (subtraction, **compensation**) they are crossed.
+      - **Determining the order of an interference colour**, and so birefringence, by counting the colour bands that pass before compensation, or bands on a wedge-shaped grain edge.
+      - **Sign of elongation** (length fast or length slow).
+      - **Optic sign** from interference figures, by watching whether colour rings move inward or outward in opposite quadrants.
+  more:
+    - "**In simple words:** pleochroism is a mineral changing colour as you turn it under one polariser. Extinction is a mineral going black as you turn it between two crossed polarisers. The quartz wedge is a 'ruler of colours' you slide in to find which way light goes fast or slow in the grain."
+    - "**Quick identification:** *brown flake, strong colour change, straight extinction: biotite. Green prism, colour change, small extinction angle: hornblende. Pale, no colour change, large extinction angle: augite.*"
+2026-016-q8:
+  a: |
+    | Point | Isomorphism | Polymorphism |
+    |---|---|---|
+    | Meaning | **Different chemical compositions, same (or very similar) crystal structure** and form | **Same chemical composition, different crystal structures** |
+    | Cause | Ions of **similar size and charge** take the same positions in the lattice | The same atoms pack differently under **different temperature and pressure** |
+    | Chemistry | Analogous formulae | Identical formula |
+    | Physical properties | Vary gradually with composition | Markedly different (hardness, density, form) |
+    | Result | Often gives **solid solution** series | Gives **phase transformations**; each form has its stability field |
+    | Term introduced by | Mitscherlich (1819) | Mitscherlich (1822) |
+
+    **Examples of isomorphism**
+    - **Calcite group** (rhombohedral carbonates): calcite CaCO₃, magnesite MgCO₃, siderite FeCO₃, rhodochrosite MnCO₃.
+    - **Olivine series:** forsterite Mg₂SiO₄ and fayalite Fe₂SiO₄.
+    - **Garnet group**, plagioclase series (albite to anorthite), halite NaCl and galena PbS (both cubic), barite group.
+
+    **Examples of polymorphism**
+    - **Carbon:** **diamond** (cubic, hardness 10) and **graphite** (hexagonal, hardness 1 to 2).
+    - **CaCO₃:** calcite (trigonal) and aragonite (orthorhombic).
+    - **Al₂SiO₅:** **kyanite, andalusite and sillimanite** (pressure-temperature indicators in metamorphic rocks).
+    - **SiO₂:** α-quartz, β-quartz, tridymite, cristobalite, coesite, stishovite.
+    - **FeS₂:** pyrite (cubic) and marcasite (orthorhombic).
+
+    **Kinds of polymorphic change:** **reconstructive** (bonds broken, slow: graphite to diamond), **displacive** (slight bending, rapid and reversible: α-quartz ⇌ β-quartz at 573 °C) and **order-disorder** (microcline to sanidine). **Polytypism** is a special case differing only in layer stacking (micas).
+  more:
+    - "**In simple words:** isomorphism is *different ingredients, same shape of building*. Polymorphism is *same ingredients, different building*. Diamond and pencil lead are both pure carbon, built in two different ways."
+    - "**Memory line:** *Iso = same form (different chemistry). Poly = many forms (same chemistry).* Best pair to quote: calcite and magnesite for isomorphism; diamond and graphite for polymorphism."
+2026-016-q9:
+  a: |
+    **Fractional crystallisation** is the process in which **early-formed crystals are removed from contact with the remaining melt**, so that they cannot react with it and the composition of the residual liquid changes progressively. It is the most important mechanism of **magmatic differentiation** (N. L. Bowen).
+
+    **How crystals are separated**
+    - **Gravity settling:** dense olivine, pyroxene and chromite sink to the floor of the chamber, forming **cumulates**.
+    - **Crystal flotation:** light plagioclase may float (anorthosites).
+    - **Filter pressing:** residual liquid is squeezed out of a crystal mush.
+    - **Flow segregation** along conduit walls; convective fractionation.
+    - **Zoning:** rapid growth armours crystal cores, isolating them from the melt.
+
+    **How it produces diversity: Bowen's reaction series**
+    - **Discontinuous series** (ferromagnesian minerals): olivine → pyroxene → amphibole → biotite, each formed by reaction of the earlier mineral with the melt.
+    - **Continuous series** (plagioclase): calcium-rich (anorthite) → sodium-rich (albite).
+    - Both converge on the late, low-temperature minerals: K-feldspar → muscovite → **quartz**.
+    - Early crystals are rich in **Mg, Fe and Ca** and poor in silica. Removing them leaves the liquid **enriched in SiO₂, Na, K, water and incompatible elements**.
+
+    **Result: a rock series from one basaltic parent**
+    - Ultramafic cumulates (**dunite, peridotite**) → **gabbro/basalt** → **diorite/andesite** → **granodiorite/dacite** → **granite/rhyolite**, with late **pegmatites** and hydrothermal fluids.
+    - On variation (Harker) diagrams, MgO, FeO and CaO fall while SiO₂ and alkalis rise.
+
+    **Evidence**
+    - **Layered intrusions:** Skaergaard (Greenland), Bushveld (South Africa), Stillwater (USA) with rhythmic and cryptic layering; the **Sittampundi and Sukinda-Nuasahi complexes** in India.
+    - Zoned plagioclase; reaction rims (corona structure) of pyroxene on olivine.
+    - Economic cumulates: **chromite, platinum-group elements, titaniferous magnetite**.
+
+    **Limitation:** large granite batholiths cannot come from basalt alone, since over 90% of the magma would have to crystallise first; partial melting of the crust, assimilation and magma mixing also contribute.
+  more:
+    - "**In simple words:** as a magma cools, crystals form in a fixed order. If the first crystals sink out, they take iron and magnesium with them, and the leftover liquid becomes richer in silica. Keep doing this and one dark basalt melt can end up producing a pale granite."
+    - "**Kitchen picture:** boil sugarcane juice and skim off what settles first; the liquid left behind keeps changing. **Memory line for the discontinuous series: 'Old Pythons Always Bite'** = Olivine, Pyroxene, Amphibole, Biotite."
+2026-016-q10:
+  a: |
+    **Metamorphic facies** (Pentti Eskola, 1915 to 1920): a set of metamorphic **mineral assemblages**, repeatedly found together in space and time, such that there is a **constant and predictable relation between mineral composition and bulk chemical composition**. All rocks of one facies were metamorphosed within the **same broad range of pressure and temperature**; within it, different mineral assemblages reflect different parent rock chemistry. Facies are named after the assemblage in metabasic (basaltic) rocks: zeolite, prehnite-pumpellyite, greenschist, amphibolite, granulite, blueschist, eclogite and the hornfels facies.
+
+    **Blueschist (glaucophane schist) facies**
+
+    **Conditions:** **high pressure and low temperature**: about **6 to 12 kbar (up to about 18 kbar)** and **200 to 500 °C**, a very low geothermal gradient of about 5 to 10 °C per km.
+
+    **Mineralogy**
+    - **Metabasites:** **glaucophane** (blue sodic amphibole, which gives the colour) + **lawsonite** and/or epidote, with **jadeitic pyroxene**, albite, chlorite, phengite, garnet, sphene (titanite), pumpellyite and **aragonite** in place of calcite.
+    - **Diagnostic assemblages:** glaucophane + lawsonite; **jadeite + quartz** (formed from albite at high pressure).
+    - **Metapelites:** phengite, chlorite, carpholite, chloritoid.
+    - Rocks are fine grained, schistose and bluish.
+
+    **Tectonic environment**
+    - **Subduction zones**: cold oceanic crust and trench sediments are carried down **faster than they can heat up**, giving high pressure at low temperature.
+    - Found in **accretionary wedges and mélanges**, often with ophiolites, and forming the outer (trench-side) belt of **paired metamorphic belts** (Miyashiro), e.g. the Sanbagawa belt of Japan paired with the high-temperature Ryoke belt.
+    - Examples: **Franciscan Complex (California)**, Sanbagawa (Japan), Western Alps, New Caledonia, Cyclades (Greece); in India, the **Indus-Tsangpo suture zone (Ladakh) and the Nagaland ophiolite belt**.
+    - Blueschists are preserved only when **exhumed rapidly**; otherwise they are overprinted by greenschist or amphibolite facies. They are rare in the Precambrian, suggesting hotter early subduction. With deeper burial they pass into the **eclogite facies**.
+  more:
+    - "**In simple words:** a facies is a 'pressure-temperature address'. Rocks with a particular set of minerals all formed at roughly the same depth and heat. Blueschist is the address 'deep but cold', which exists only where a cold ocean plate is pushed quickly down into the Earth."
+    - "**Clue to remember:** *blue rock = glaucophane = subduction zone.* Finding blueschist in an old mountain belt tells geologists that an ocean once closed there."
+2026-016-q11:
+  a: |
+    **The system** (at 1 atm) has three crystalline phases: **forsterite (Fo, Mg₂SiO₄)**, **enstatite (En, MgSiO₃)** and a **silica mineral (cristobalite/tridymite)**. Enstatite **melts incongruently** at about **1557 °C** to forsterite plus a liquid richer in silica. This gives a **peritectic point (P)** at 1557 °C, whose liquid composition lies on the **silica side of enstatite**, and a **eutectic (E)** between enstatite and silica at about **1543 °C**.
+
+    **Equilibrium crystallisation of a silica-undersaturated melt (composition between Fo and En)**
+    - Forsterite crystallises first; the liquid moves towards P.
+    - At P the **peritectic reaction** occurs at constant temperature: **Fo + liquid (SiO₂) → En** (Mg₂SiO₄ + SiO₂ → 2MgSiO₃).
+    - The liquid is used up before the olivine is; the final rock is **forsterite + enstatite**, with no free silica. The liquid never leaves P.
+
+    **Fractional crystallisation at the peritectic point**
+    - **Physical consequence:** forsterite crystals are **removed** from the melt (by settling) or **armoured** by rims of enstatite (**corona or reaction rims**), so they can no longer react.
+    - **Chemical consequence:** the reaction Fo + L → En is **prevented**, so the silica in the liquid is not used up in converting olivine to pyroxene.
+    - The system now behaves as if its bulk composition were that of the **liquid at P**, which is **more siliceous than enstatite**.
+    - The peritectic point no longer holds the liquid: enstatite crystallises **directly** from the melt, and the liquid moves **down the enstatite liquidus from P towards E**, becoming steadily richer in silica.
+    - At the eutectic E, **enstatite + silica mineral** crystallise together until the liquid is exhausted.
+
+    **Result**
+    - A parent melt that was **silica-undersaturated (olivine-normative)** yields, in sequence: an early **olivine cumulate (dunite)** → **orthopyroxenite** → a final **quartz-bearing (quartz-normative, silica-oversaturated)** residue.
+    - The bulk composition of the whole system is unchanged; it is the **separation of crystals from liquid** that lets the residual liquid cross the 'thermal barrier' at the enstatite composition.
+
+    **Geological meaning**
+    - It explains how olivine-bearing basaltic (tholeiitic) magma can give rise to **quartz-bearing differentiates**, and the origin of Bowen's **discontinuous reaction series** (olivine → pyroxene).
+    - It explains olivine cores rimmed by orthopyroxene, and the passage from dunite through harzburgite and bronzitite to quartz-bearing rocks in layered intrusions such as Bushveld and Stillwater.
+    - Note: at pressures above about 3 kbar (dry) enstatite melts congruently, the peritectic disappears, and this route is closed.
+  more:
+    - "**In simple words:** at one special temperature, olivine and the melt are supposed to react and turn into pyroxene, and that reaction eats up the melt's spare silica. If the olivine has already sunk away, the reaction cannot happen. The silica is left over in the melt, and in the end it crystallises as quartz."
+    - "**Money picture:** olivine is a debt that must be paid in silica. If the debtor (olivine) leaves the room, the silica is never spent and piles up as savings (quartz). Same total money, but split between two rooms."
+2026-016-q12:
+  a: |
+    A **pelite** (shale or mudstone) is rich in **Al₂O₃ and K₂O**, so it grows a series of aluminous **index minerals** as grade rises. The classic sequence is the **Barrovian zones** (George Barrow, Scottish Highlands) of medium-pressure regional metamorphism.
+
+    | Facies and zone | Approximate conditions | Rock and structure | Typical assemblage |
+    |---|---|---|---|
+    | **Greenschist: chlorite zone** | 350 to 400 °C | **Slate** with slaty cleavage, then **phyllite** with a silky sheen | Chlorite + muscovite (phengite) + quartz + albite |
+    | **Greenschist: biotite zone** | 400 to 450 °C | Phyllite to fine **schist** | Biotite + chlorite + muscovite + quartz |
+    | **Upper greenschist/epidote-amphibolite: garnet zone** | 450 to 550 °C | **Garnet-mica schist**; porphyroblasts | Almandine garnet + biotite + muscovite + quartz |
+    | **Amphibolite: staurolite zone** | 550 to 600 °C | Coarse schist | Staurolite + garnet + biotite + muscovite + plagioclase |
+    | **Amphibolite: kyanite zone** | 600 to 650 °C | Schist | Kyanite + garnet + biotite + muscovite |
+    | **Upper amphibolite: sillimanite zone** | 650 to 700 °C | Schist to **gneiss** | Sillimanite + garnet + biotite + muscovite; then **sillimanite + K-feldspar** (second sillimanite isograd) |
+    | **Granulite** | Above 750 to 800 °C | **Granulite, khondalite**; granoblastic | Garnet + sillimanite + K-feldspar + quartz ± cordierite, orthopyroxene (hypersthene), spinel; rutile; hydrous minerals nearly gone |
+
+    **Mineralogical evolution**
+    - Clay minerals recrystallise to chlorite and white mica.
+    - A series of **dehydration reactions** releases water as grade rises; minerals become progressively **anhydrous**.
+    - Key reactions: chlorite + muscovite → garnet/biotite + H₂O; **muscovite + quartz → sillimanite + K-feldspar + H₂O**; **biotite + sillimanite + quartz → garnet/cordierite + K-feldspar + melt**.
+
+    **Structural (textural) evolution**
+    - Grain size **increases**.
+    - Fabric: **slaty cleavage → phyllitic sheen → schistosity → gneissic banding → granoblastic (equigranular) texture**.
+    - Porphyroblasts with inclusion trails; crenulation cleavage; tight folding; at high grade, metamorphic differentiation into light (quartz-feldspar) and dark (mica, garnet) bands.
+
+    **Role of anatexis**
+    - **Anatexis** is the **partial melting** of rock at high grade.
+    - It begins at about **650 to 700 °C** if water is present (wet granite solidus), and at higher temperature by **dehydration melting** of muscovite and then biotite.
+    - The first melt has a **granitic (minimum-melt) composition**: quartz + K-feldspar + plagioclase.
+    - It forms **migmatites**: light **leucosome** (crystallised melt), dark **melanosome** (restite of biotite, garnet, sillimanite, cordierite) and unchanged mesosome.
+    - Melt segregates and rises to form **S-type (peraluminous) granites**.
+    - **Water dissolves into the melt and leaves with it**, so the residue becomes the dry, dense **granulite**, depleted in K, Rb, U and Th.
+    - Indian example: the **khondalites** (garnet-sillimanite gneisses) and migmatites of the **Kerala Khondalite Belt** and the Eastern Ghats.
+  more:
+    - "**In simple words:** bake mud harder and harder and it changes step by step: first slate, then shiny phyllite, then glittery schist with garnets, then banded gneiss. Each step drives off water. At the top of the oven the rock starts to 'sweat' drops of granite melt; what is left behind is dry granulite."
+    - "**Memory line for the index minerals: 'Children Buy Good Sweets, Kids Say'** = Chlorite, Biotite, Garnet, Staurolite, Kyanite, Sillimanite. Rock sequence: *slate, phyllite, schist, gneiss, migmatite, granulite*."
+2026-016-q13:
+  a: |
+    A **sedimentary basin** is a region of **long-continued subsidence** of the Earth's surface in which a thick pile of sediments has accumulated and been preserved. The space made available for sediment is called **accommodation**.
+
+    **Mechanisms of subsidence**
+    1. **Crustal thinning (stretching):** extension of the lithosphere, as in rifts (McKenzie model).
+    2. **Thermal subsidence:** the lithosphere cools, becomes denser and sinks after rifting.
+    3. **Flexural loading:** the lithosphere bends under the weight of a thrust belt, volcano or sediment pile.
+    4. **Strike-slip movement:** local extension at bends and step-overs of faults.
+
+    **Classification by plate-tectonic setting**
+    | Setting | Basin type | Example |
+    |---|---|---|
+    | **Divergent** | Continental **rift** | East African Rift; **Gondwana basins** of India |
+    | | **Passive margin** | Atlantic margins; **Krishna-Godavari, Cauvery, Kerala-Konkan** |
+    | | **Aulacogen** (failed rift arm) | Benue Trough; Cambay, Kutch |
+    | **Convergent** | **Foreland** basin | **Indo-Gangetic (Ganga) basin**, Siwalik foredeep |
+    | | Trench, **fore-arc**, **back-arc** | Andaman fore-arc and back-arc basins |
+    | **Transform** | **Pull-apart** | Dead Sea |
+    | **Intraplate** | **Intracratonic sag** | Michigan basin; **Vindhyan, Cuddapah** |
+
+    **Indian example 1: Gondwana rift basins** (Damodar, Son-Mahanadi, Pranhita-Godavari, Satpura)
+    - Formed by **intracratonic rifting** along old Precambrian lineaments during the Late Carboniferous to Early Cretaceous.
+    - **Graben and half-graben** bounded by normal faults.
+    - Filled with fluvial, lacustrine and glacial sediments: Talchir boulder bed at the base, then the coal-bearing Barakar and Raniganj formations.
+    - They hold about **98 to 99% of India's coal**.
+
+    **Indian example 2: Indo-Gangetic foreland basin**
+    - Formed by **flexure of the Indian plate** under the load of the Himalayan thrust sheets after the India-Asia collision.
+    - An **asymmetric** trough, deepest next to the mountains (sediment several kilometres thick), thinning southward onto the craton.
+    - Filled with **Siwalik molasse** (Miocene to Pleistocene) and Quaternary alluvium; a huge groundwater reservoir.
+
+    **Others:** Krishna-Godavari and Cauvery (pericratonic rift to passive margin; oil and gas), Cambay (rift; oil), Bombay Offshore, Vindhyan and Cuddapah (Proterozoic intracratonic).
+  more:
+    - "**In simple words:** a basin is a place where the ground keeps sinking and sediment keeps filling the hollow. The ground can sink because it is pulled apart (rift), because it cools and shrinks, or because a mountain range next door weighs it down."
+    - "**Two Indian pictures:** *Gondwana basins = the crust cracked and dropped like a keystone, and swamps there became coal. Ganga basin = the Himalaya pressing the edge of India down like a person standing on the end of a diving board, with river mud filling the dip.*"
+2026-016-q14:
+  a: |
+    **Oolitic limestone (oolite; oosparite, ooid grainstone)**
+
+    *Petrography*
+    - Made of **ooids**: spherical to ellipsoidal coated grains **0.25 to 2 mm** in diameter (larger ones are pisoids).
+    - Each ooid has a **nucleus** (quartz grain, shell fragment or pellet) surrounded by a **cortex of concentric laminae** of calcium carbonate, originally aragonite or high-Mg calcite; **radial** fabric may also be seen.
+    - Grains are **well sorted and well rounded**; the rock is **grain supported**.
+    - Pore space is usually filled by clear **sparry calcite cement**, with little or no lime mud (micrite).
+    - **Cross-bedding** is common; ooids may be micritised, dissolved (**oomoldic porosity**) or deformed.
+
+    *Environmental significance*
+    - **Warm, shallow (less than about 5 m), agitated, clear marine water supersaturated in CaCO₃**: grains must be rolled constantly by waves and tidal currents to be coated evenly.
+    - Found on **shoals, tidal bars, beaches and platform margins** in tropical to subtropical seas.
+    - Modern examples: **Great Bahama Bank**, Persian (Arabian) Gulf, Shark Bay; also saline lakes (Great Salt Lake).
+    - The absence of mud shows **high energy**; radial, mud-rich ooids suggest quieter or hypersaline water.
+    - Good hydrocarbon reservoir rock (Jurassic Arab Formation of the Middle East).
+
+    **Fossiliferous limestone (biosparite or biomicrite; bioclastic wackestone to grainstone)**
+
+    *Petrography*
+    - Contains abundant **fossils or their fragments (bioclasts)**: brachiopods, bivalves, gastropods, corals, crinoids, bryozoans, foraminifera, calcareous algae.
+    - Matrix may be **micrite** (lime mud) or **sparite** cement.
+    - Fossils may be whole and in life position or broken, worn and sorted.
+    - Varieties: **coquina** (shell hash), **chalk** (coccoliths), crinoidal limestone, reef limestone (**boundstone**), nummulitic limestone.
+
+    *Environmental significance*
+    - The **kind of organism** gives salinity, depth, temperature and light: corals indicate warm, clear, shallow, normal-salinity water in the photic zone; crinoids and brachiopods open-marine shelves; planktonic foraminifera deeper water; a low-diversity fauna suggests restricted lagoons or brackish water.
+    - The **matrix and condition of the shells** give energy: whole fossils in micrite mean **quiet water** (lagoon, deeper shelf); broken, abraded, sorted shells in sparite mean **high energy** (beach, shoal).
+    - Fossils also give the **age** of the rock and aid correlation.
+
+    Both are described using Folk's (allochem + micrite/sparite) and Dunham's (depositional texture) classifications.
+  more:
+    - "**In simple words:** ooids are tiny stone 'pearls' that grow coat by coat as they are rolled about in warm, shallow, wavy sea water. So an oolite says 'tropical shoal, lots of wave action'. A fossil limestone is made of shells, and the type and state of the shells tell you what sort of sea it was and how rough."
+    - "**Rule of thumb:** *clear crystal cement and no mud = rough water; lots of lime mud = calm water.* Indian examples to quote: nummulitic limestones of Kutch and Meghalaya, and the fossiliferous Cretaceous limestones of Ariyalur (Tiruchirappalli)."
+2026-016-q15:
+  a: |
+    (The question reads 'elastic'; this is taken as **clastic**.)
+
+    **Clastic (fragmental) textures:** formed of broken grains transported and deposited mechanically; described by grain size, sorting, rounding and fabric.
+    1. **Psammitic (arenaceous) texture:** sand-sized grains (1/16 to 2 mm), as in **sandstone**.
+    2. **Psephitic (rudaceous) texture:** gravel-sized clasts (over 2 mm) in a finer matrix, as in **conglomerate** (rounded) and **breccia** (angular).
+    - Also: pelitic (argillaceous) texture of mud and shale; bioclastic texture.
+
+    **Non-clastic (crystalline, chemical and biochemical) textures:** formed by precipitation, crystal growth or organic activity in place.
+    1. **Crystalline (interlocking) texture:** a mosaic of intergrown crystals, as in **rock salt, gypsum, crystalline limestone and dolomite**.
+    2. **Oolitic (and pisolitic) texture:** concentrically coated spherical grains, as in oolitic limestone and bauxite.
+    - Also: amorphous or cryptocrystalline (chert, flint), biohermal or skeletal framework (reef limestone), spherulitic, stromatolitic.
+
+    **The phi (φ) scale** (Krumbein, 1934)
+    - A logarithmic transformation of the Udden-Wentworth grade scale: **φ = −log₂ d**, where d is the grain diameter in millimetres.
+    - 1 mm = 0φ; 2 mm = −1φ; 0.5 mm = 1φ; 1/16 mm (0.0625 mm) = 4φ; 1/256 mm = 8φ.
+    - **Coarser grains have negative φ, finer grains positive φ.**
+
+    **Applicability to clastic textures: high**
+    - Converts the geometric size classes into **equal whole-number intervals**, simple to plot on arithmetic graph paper.
+    - Grain-size distributions are close to **log-normal**, so in φ units they become nearly normal and can be treated statistically.
+    - Folk and Ward's graphic measures: **mean, sorting (standard deviation), skewness and kurtosis**, read from the cumulative curve (φ5, φ16, φ50, φ84, φ95).
+    - These help to interpret **transport energy, sorting history and depositional environment** (beach, dune, river), and to compare samples.
+    - Limits: assumes roughly spherical grains; sieve and settling methods measure different things; fine silt and clay need pipette or laser methods; cemented rocks must be disaggregated or measured in thin section; diagenesis may change sizes; grain size alone does not uniquely identify an environment.
+
+    **Applicability to non-clastic textures: limited**
+    - Crystal size reflects **conditions of precipitation and diagenesis** (recrystallisation, cementation), not transport, so sorting and skewness have no hydrodynamic meaning.
+    - Crystals interlock and cannot be sieved; descriptive terms are used instead (coarsely, medium, finely crystalline; micrite and sparite).
+    - **Exception:** carbonate allochems that behaved as sediment particles (ooids, bioclasts, pellets, intraclasts), giving calcirudite, calcarenite and calcilutite, can be measured on the φ scale.
+  steps:
+    - "**Step 1. Formula.** φ = −log₂ d, with d in mm."
+    - "**Step 2. Take d = 0.25 mm.** 0.25 = 1/4 = 2⁻²."
+    - "**Step 3. Take the log.** log₂(2⁻²) = −2."
+    - "**Step 4. Change the sign.** φ = −(−2) = **+2φ** (fine sand boundary)."
+    - "**Step 5. Try a coarse grain, d = 4 mm.** 4 = 2², log₂ 4 = 2, so φ = **−2φ** (pebble)."
+    - "**Check.** Each step of 1φ halves or doubles the size: 1 mm (0φ) → 0.5 mm (1φ) → 0.25 mm (2φ). Correct."
+  more:
+    - "**In simple words:** clastic rocks are made of *bits carried in* (sand, pebbles, mud). Non-clastic rocks are made of *crystals that grew in place* (salt, gypsum). The phi scale is a neat way of numbering grain sizes, and it works well for the first kind because grain size there tells you about the water or wind that carried the grains."
+    - "**Why the minus sign:** most sediment is finer than 1 mm, and the minus sign makes those common sizes positive numbers. Just remember: *bigger φ = smaller grain*."
+2026-016-q16:
+  a: |
+    **Provenance** means everything about the **source area** of a sediment: the **parent rocks**, the **relief and tectonic setting**, and the **climate** and weathering there. Together with transport and diagenesis it controls what a sedimentary rock is made of and how it looks.
+
+    **Control on composition**
+    - **Source rock type:** granite and gneiss supply quartz and feldspar; volcanic rocks supply lithic fragments and plagioclase; older sediments supply recycled, rounded quartz; metamorphic rocks supply mica and schist fragments.
+    - **Heavy minerals** are source indicators: zircon, tourmaline and rutile (acid igneous or recycled); garnet, kyanite, staurolite and sillimanite (metamorphic); augite and olivine (basic igneous); chromite (ultrabasic).
+    - **Climate and relief:** in a humid climate with low relief, feldspar and rock fragments are destroyed by chemical weathering, leaving quartz. In an arid or cold climate or with high relief and rapid erosion, unstable grains survive.
+    - **Tectonic setting** (Dickinson's QFL diagram): continental block (quartz and feldspar), magmatic arc (volcanic lithics, plagioclase), recycled orogen (quartz and sedimentary/metamorphic lithics).
+
+    **Control on texture**
+    - Distance and duration of transport and the number of sedimentary cycles decide **rounding, sorting and textural maturity**.
+    - A nearby, high-relief source gives coarse, angular, poorly sorted sediment; a distant or recycled source gives fine, rounded, well-sorted sediment.
+    - The original crystal size of the source limits the grain size available.
+
+    **Example 1: Arkose**
+    - Over 25% **feldspar**, with quartz; coarse, angular to subangular, poorly to moderately sorted, pink or red.
+    - **Provenance:** a **granite or gneiss** terrain that was **rapidly uplifted** along faults (rift margins, block-faulted basement) and eroded quickly, or weathered in an **arid or cold climate**, so feldspar escaped decay.
+    - Short transport; deposited in **alluvial fans and rift basins**. Compositionally and texturally **immature**.
+    - Indian example: feldspathic Barakar sandstones of the Gondwana basins.
+
+    **Example 2: Quartz arenite (orthoquartzite)**
+    - Over 95% **quartz**; well rounded and very well sorted; only ultra-stable heavy minerals (zircon, tourmaline, rutile).
+    - **Provenance:** a **stable, low-relief craton** with deep chemical weathering, long transport and commonly **recycling** of older sandstones through several cycles; reworked on beaches and in dunes.
+    - Compositionally and texturally **supermature**.
+    - Indian example: Vindhyan (Kaimur) and Cuddapah quartzites.
+
+    **Third contrast: greywacke** (lithic, matrix-rich, poorly sorted) from volcanic arcs and orogenic belts, deposited rapidly by turbidity currents.
+
+    **Caution:** composition is also altered by transport abrasion and by diagenesis (feldspar dissolution, matrix formation), so provenance is read from several lines of evidence, now including detrital zircon ages and geochemistry.
+  more:
+    - "**In simple words:** a sandstone remembers where it came from. Pink, sharp-edged grains with lots of feldspar say 'a granite mountain was close by and was being torn down fast'. Pure, round, white quartz grains say 'this sand has travelled far and been recycled many times'."
+    - "**Memory line:** *Arkose = Angular, near a granite uplift (immature). Quartz arenite = Qualified veteran, far-travelled (mature). Greywacke = Grubby mix from a volcanic arc.*"
+2026-016-q17:
+  a: |
+    **Tectonites** (Bruno Sander) are deformed rocks whose **fabric**, the arrangement and orientation of their mineral grains, is the result of **solid-state flow during tectonic deformation**. The fabric is **penetrative**: it pervades the whole rock at the scale of observation. Examples: schists, gneisses, mylonites, slates.
+
+    **Types by fabric**
+    | Type | Dominant element | Example |
+    |---|---|---|
+    | **S-tectonite** | **Planar** fabric: foliation, cleavage, schistosity | Slate, mica schist |
+    | **L-tectonite** | **Linear** fabric: mineral or stretching lineation, rods | Rodded or pencil gneiss |
+    | **L-S tectonite** | Both foliation and lineation, the commonest | Augen gneiss, many mylonites |
+    - **B-tectonite:** fabric elements (intersecting s-planes) define an axis *b*, often a fold axis; **R-tectonite:** fabric formed by rotation about an axis.
+
+    **Relation to the principal stress axes** (σ₁ = maximum compressive stress, σ₂ = intermediate, σ₃ = minimum)
+    - Strictly, a fabric records **finite strain** (X ≥ Y ≥ Z, the long, intermediate and short axes of the strain ellipsoid). In **coaxial deformation (pure shear)** the strain axes coincide with the stress axes: **Z ∥ σ₁, Y ∥ σ₂, X ∥ σ₃**.
+    - **Foliation (S-plane):** forms **perpendicular to σ₁**, parallel to the XY plane (the plane of flattening, containing σ₂ and σ₃). Platy minerals rotate, dissolve and regrow at right angles to the greatest squeeze. This is why **axial-plane cleavage** is perpendicular to the shortening direction.
+    - **Stretching (mineral) lineation (L):** lies **in the foliation, parallel to the direction of maximum extension X**, which is the direction of **σ₃**.
+    - **Strain type and stress shape (Flinn diagram):**
+      - **Flattening (oblate, 'pancake')**: σ₁ much greater than σ₂ ≈ σ₃ → **S-tectonite**.
+      - **Constriction (prolate, 'cigar')**: σ₁ ≈ σ₂ much greater than σ₃ → **L-tectonite**.
+      - **Plane strain**: σ₁ > σ₂ > σ₃, no change along σ₂ → **L-S tectonite**.
+    - **Intersection and crenulation lineations and fold axes** commonly lie parallel to **σ₂ (Y)**.
+
+    **Caution: non-coaxial deformation**
+    - In **simple shear** (shear zones) the strain axes rotate and are **not parallel** to the stress axes: foliation starts at 45° to the shear plane and rotates towards it.
+    - The sense of shear is read from **kinematic indicators**: S-C fabrics, rotated porphyroclasts (σ and δ types), mica fish, asymmetric folds.
+    - Fabrics are measured on stereonets (petrofabric diagrams), in the field or with a universal stage or EBSD.
+  more:
+    - "**In simple words:** squeeze a ball of clay mixed with rice grains and the flat faces of the grains turn to face the squeeze. Rocks do the same: their flaky minerals line up across the direction of greatest pressure (foliation), and their long minerals line up along the direction in which the rock was stretched (lineation)."
+    - "**Shapes to remember:** *flattened like a pancake = S-tectonite (planes only); pulled like a cigar = L-tectonite (lines only); both = L-S tectonite.* Foliation is perpendicular to σ₁; stretching lineation points along σ₃."
+2026-016-q18:
+  a: |
+    **Width of outcrop** is the breadth of the band along which a bed is exposed at the ground surface, measured on the map at right angles to the strike.
+
+    **It depends on**
+    1. **True thickness** of the bed: thicker beds give wider outcrops.
+    2. **Dip** of the bed: on flat ground, **width = thickness ÷ sin(dip)**. A **vertical** bed shows its true thickness (narrowest outcrop); a gently dipping bed gives a wide outcrop; a horizontal bed on flat ground has an indefinitely wide outcrop.
+    3. **Slope of the ground** and its relation to the dip:
+       - Slope and dip in **opposite** directions: width = t ÷ sin(dip + slope), a narrower outcrop.
+       - Slope and dip in the **same** direction with dip steeper than slope: width = t ÷ sin(dip − slope), a wider outcrop.
+       - Bed **parallel** to the slope: it covers the whole slope (dip slope).
+
+    **Rule of V's:** where a bed crosses a valley, its outcrop is deflected into a **V**. The direction in which the V points and its shape show the attitude of the bed.
+
+    | Attitude of the bed | Outcrop pattern in a valley |
+    |---|---|
+    | **Horizontal** | Outcrop **follows the contours**; the V points **upstream**, parallel to the contour V |
+    | **Vertical** | Outcrop is a **straight line**, crossing contours without deflection; no V |
+    | Dipping **upstream** | V points **upstream**, but is **blunter (more open)** than the contour V |
+    | Dipping **downstream, steeper** than the valley gradient | V points **downstream** (the commonest case: 'the V points in the direction of dip') |
+    | Dipping downstream at the **same angle** as the valley floor | Outcrop runs parallel on both sides; **no V closure** |
+    | Dipping **downstream, gentler** than the valley gradient | V points **upstream**, but is **sharper and longer** than the contour V |
+
+    **Application in map interpretation**
+    - Gives the **direction of dip** and a rough idea of its amount without field measurements.
+    - **Strike lines (structure contours)** can be drawn by joining points where one bedding surface crosses the same contour; their spacing gives the dip: **tan(dip) = contour interval ÷ horizontal spacing**.
+    - True thickness is then found from outcrop width.
+    - On ridges the rule is reversed.
+    - The same rule fixes the dip of **faults, dykes, veins and unconformities**, and helps to recognise folds from repeated, converging outcrops.
+  steps:
+    - "**Step 1. Formula on level ground.** Width = true thickness ÷ sin(dip)."
+    - "**Step 2. Take a bed 50 m thick dipping at 30°.** sin 30° = 0.5."
+    - "**Step 3. Width.** 50 ÷ 0.5 = **100 m**."
+    - "**Step 4. Make the bed vertical (90°).** sin 90° = 1, width = 50 m: the true thickness."
+    - "**Step 5. Make it gentle (10°).** sin 10° = 0.174, width = 50 ÷ 0.174 ≈ 288 m."
+    - "**Step 6. Conclude.** The gentler the dip, the wider the outcrop. A steep bed shows as a thin line, a gentle bed as a broad band."
+  more:
+    - "**In simple words:** cut a sloping slice of cake with a level knife and the layer looks much wider than it really is. In the same way a gently tilted bed makes a broad stripe on the map. And where a stream has cut a notch into the layer, the stripe bends into a V that points the way the layer is tilted."
+    - "**Three quick readings from any map:** *outcrop follows contours = horizontal bed; outcrop ignores contours = vertical bed; V in a valley = dipping bed, and (in most cases) the V points down-dip.*"
+2026-016-q19:
+  a: |
+    A **fault** is a fracture along which the rocks on either side have been **displaced relative to each other**. The block above an inclined fault plane is the **hanging wall**, the block below is the **footwall**.
+
+    **Types by relative movement (genetic)**
+    - **Normal (gravity) fault:** hanging wall moves **down**; caused by **tension**; crust is extended; **omission** of beds. Gives **horst** (upthrown block) and **graben** (downthrown block, rift valley).
+    - **Reverse fault:** hanging wall moves **up**; caused by **compression**; crust is shortened; **repetition** of beds. A low-angle (under 45°, usually under 30°) reverse fault is a **thrust**; a nearly flat one with large displacement is an **overthrust or nappe**.
+    - **Strike-slip (wrench, transcurrent) fault:** movement is **horizontal**, parallel to strike; **dextral (right-lateral)** or **sinistral (left-lateral)**. A plate-boundary type is a **transform fault** (San Andreas).
+    - **Oblique-slip fault:** both dip-slip and strike-slip components.
+
+    **Other classifications**
+    - **Geometric:** strike fault, dip fault, oblique (diagonal) fault, bedding fault.
+    - **By pattern:** parallel, **step**, radial, en echelon, peripheral.
+    - **By rotation:** hinge and pivot (scissor) faults. **Listric** (curved) and growth faults.
+    - **Anderson's dynamic classification:** normal (σ₁ vertical), thrust (σ₃ vertical), strike-slip (σ₂ vertical).
+
+    **Recognition in the field**
+    - **On the fault plane:** **slickensides** (polished, grooved surfaces showing the direction of movement), **fault breccia**, **gouge** (clay), **mylonite**, pseudotachylite.
+    - **In the rocks:** **offset** of beds, dykes and veins; **repetition or omission** of strata; **drag folds**; abrupt ending of structures; contrasting rocks side by side; silicification and **mineralisation** along the zone.
+    - **Physiographic:** **fault scarps** and fault-line scarps, **triangular facets**, **offset streams and ridges**, sag ponds, **aligned springs** (including hot springs), straight valleys, waterfalls, sharp changes in vegetation and soil.
+
+    **Recognition on geological maps**
+    - **Abrupt termination or displacement** of outcrops along a line.
+    - **Repetition or omission** of beds in the outcrop sequence.
+    - **Dip faults** shift outcrops sideways: the outcrop on the **upthrown side moves in the direction of dip**.
+    - **Sudden change in dip, strike or structure contours** across a line; fold axes displaced.
+    - **Older rocks against younger** out of normal order; inliers and outliers bounded by straight lines.
+    - Straight or gently curved traces cutting across topography (steep faults); thrusts follow contours and form **klippen** and **windows**.
+    - On remote-sensing images, **lineaments**.
+  more:
+    - "**In simple words:** a fault is a crack along which one side has slipped past the other. Pull the crust apart and one block drops (normal fault). Push it together and one block rides up (reverse fault). Slide it sideways and the blocks move past each other (strike-slip fault)."
+    - "**Field checklist: 'S-B-O-R-S'** = Slickensides, Breccia, Offset, Repetition or omission, Scarps and springs. **Memory line:** *Normal = tension, Reverse = compression, Strike-slip = shear.*"
+2026-016-q20:
+  a: |
+    A **fold** is a **bend or curvature in rock layers** (bedding, foliation) produced by ductile deformation, usually under compression.
+
+    **Parts:** **hinge** (line of maximum curvature), **limbs**, **axial plane (axial surface)** which contains the hinge lines of successive layers and divides the fold as symmetrically as possible, **fold axis** (a line which, moved parallel to itself, generates the folded surface; in a cylindrical fold it is parallel to the hinge), **plunge**, crest and trough, interlimb angle.
+
+    **Types:** anticline and syncline; antiform and synform; symmetrical, asymmetrical, overturned, recumbent, isoclinal; plunging and non-plunging; open, tight; chevron, box, monocline; domes and basins.
+
+    **Stereographic projection**
+    Planes and lines are plotted on a lower-hemisphere equal-area (Schmidt) or equal-angle (Wulff) net: a plane as a **great circle** or as its **pole**; a line as a **point**.
+
+    **Finding the fold axis**
+    - **β-diagram:** plot bedding planes from the two limbs as great circles. All planes of a **cylindrical fold** contain the fold axis, so their great circles **intersect at one point, the β-axis**. Its position gives the **trend and plunge of the fold axis**.
+    - **π-diagram (preferred with many readings):** plot the **poles** to bedding. For a cylindrical fold they fall along a great circle, the **π-circle (π-girdle)**, which is the plane perpendicular to the fold axis. The **pole of the π-circle is the fold axis (π-axis)**.
+    - A point at the centre means a vertical axis; on the primitive circle, a horizontal fold.
+
+    **Finding the axial plane**
+    - The axial plane contains the **fold axis** and the **trace of the axial surface** (hinge line) measured on the ground or map. Plot both as points; the **great circle through them** is the axial plane.
+    - Or, the axial plane **bisects the interlimb angle**: mark the two concentrations of poles (the two limbs) on the π-circle; the bisector point taken with the fold axis fixes the axial plane (choose the acute or obtuse bisector from field evidence).
+    - **Axial-plane cleavage**, where present, gives it directly.
+
+    **Other information from the net**
+    - **Interlimb angle** (tightness): the angle between the two pole maxima along the π-circle.
+    - **Cylindricity:** a clean girdle means cylindrical; a scatter or small-circle pattern means conical or non-cylindrical folding.
+    - **Symmetry and style:** two equal maxima (chevron or symmetrical); a continuous girdle (rounded hinge); unequal maxima (asymmetrical).
+    - **Fold orientation class:** upright, inclined, reclined, recumbent; plunge amount.
+    - Separation of superposed fold generations.
+  more:
+    - "**In simple words:** bend a sheet of paper into an arch. The crease line along the top is the fold axis, and the imaginary plane that splits the arch into two equal halves is the axial plane. A stereonet lets a geologist find both from a few dip readings taken on the two sides, even when the top of the fold has been eroded away."
+    - "**Net rule to remember:** *all the beds of a fold share one line, the fold axis. Plot the beds as great circles and they cross at that line (β). Plot their poles and they line up on a girdle whose pole is that same line (π).*"
+2026-016-q21:
+  a: |
+    **Trilobites** are extinct marine arthropods (Class Trilobita), known from the **Early Cambrian to the end of the Permian**; they are **index fossils of the Palaeozoic**, especially the Cambrian.
+
+    **Exoskeleton**
+    - **Three lobes lengthwise:** a central **axial lobe** and two **pleural lobes** (hence the name).
+    - **Three parts crosswise:** **cephalon** (head shield, with glabella, compound eyes, facial sutures and free and fixed cheeks, genal spines), **thorax** (2 to over 40 articulated segments) and **pygidium** (fused tail shield).
+    - The **dorsal** exoskeleton is **chitin strengthened with calcium carbonate (low-Mg calcite) and some calcium phosphate**; it turns under at the margin as the **doublure**. A calcified **hypostome** lies under the head.
+    - The **ventral surface, limbs, gills and antennae were thin and unmineralised**.
+    - **Compound eyes** had lenses made of single **calcite crystals** (holochroal and schizochroal eyes).
+
+    **Why preservation potential is high**
+    1. **Mineralised hard parts:** the calcified dorsal shield resists decay, compaction and abrasion; calcite is stable during diagenesis, so fine detail, even the eye lenses, is kept.
+    2. **Moulting (ecdysis):** each animal shed its exoskeleton many times as it grew, splitting along the **facial sutures**. One individual could leave **many fossils**, which is why isolated free cheeks, cranidia, thoracic segments and pygidia are so common.
+    3. **Enrolment:** many trilobites could roll into a ball for protection; if buried suddenly they are preserved **whole and articulated**.
+    4. **Habitat:** they were abundant, widespread dwellers of **shallow marine sea floors**, where burial by sediment is frequent.
+    5. **Many growth stages** (protaspis, meraspis, holaspis) all had a hard shell.
+    6. **Trace fossils** add to the record: *Cruziana* (crawling furrows), *Rusophycus* (resting marks), *Diplichnites* (walking tracks).
+
+    **Limits and biases**
+    - **Soft parts are almost never preserved**; limbs, antennae and gut are known only from exceptional deposits (Burgess Shale, Chengjiang, Beecher's Trilobite Bed with pyritised limbs, Hunsrück Slate).
+    - Moults fall apart, so **complete specimens are rare** compared with fragments.
+    - Thin-shelled pelagic and larval forms are under-represented.
+    - Modes of preservation: original calcite, internal and external **moulds and casts**, pyritisation, phosphatisation and silicification.
+
+    **Significance:** rapid evolution, wide distribution and good preservation make them excellent for **Cambrian biostratigraphy and palaeobiogeography**. Indian occurrences: the Cambrian of **Spiti, Kashmir and Zanskar**.
+  more:
+    - "**In simple words:** a trilobite wore a hard armour on its back, rather like a woodlouse with a stone shell. Hard armour fossilises well. Better still, it threw away its old armour each time it grew, so one animal could leave a dozen fossils. Its soft legs and gills, however, almost always rotted away."
+    - "**Three reasons to remember: 'Hard, Moult, Many'** = a Hard calcite shell, repeated Moulting, and Many individuals living on the sea floor. The parts **Ce-Tho-Py** (cephalon, thorax, pygidium) are often found separately."
+2026-016-q22:
+  a: |
+    **Microfossils** are fossils generally smaller than about 1 mm that need a microscope for study. They are **abundant, widespread, found in small samples (including drill cuttings and cores), sensitive to environment and rapidly evolving**, which makes them ideal for reconstructing past environments.
+
+    **Main groups**
+    | Group | Composition | Environment |
+    |---|---|---|
+    | **Foraminifera** (benthic and planktonic) | Calcareous or agglutinated | Marine |
+    | **Ostracods** | Calcareous | Marine, brackish and fresh water |
+    | **Calcareous nannofossils (coccoliths)** | Calcareous | Open marine plankton |
+    | **Radiolaria** | Siliceous | Open ocean, deep water |
+    | **Diatoms** | Siliceous | Marine and fresh water |
+    | **Dinoflagellate cysts, acritarchs** | Organic walled | Marine |
+    | **Spores and pollen** | Organic (sporopollenin) | Land plants |
+    | **Conodonts** | Phosphatic | Palaeozoic to Triassic seas |
+
+    **Their role**
+    - **Palaeobathymetry (water depth):** benthic foraminiferal assemblages are depth zoned; the **planktonic-to-benthic ratio** rises offshore.
+    - **Palaeosalinity:** ostracods, diatoms and foraminifera separate **fresh, brackish and marine** water; low diversity indicates stressed, restricted settings.
+    - **Palaeotemperature and ice volume:** **oxygen isotopes (δ¹⁸O)** and **Mg/Ca** ratios in foraminiferal tests; the **coiling direction** of *Neogloboquadrina pachyderma* (left-coiling in cold water); warm and cold water assemblages and transfer functions (CLIMAP). These are the basis of **marine isotope stages** and ice age cycles.
+    - **Palaeoproductivity and upwelling:** abundance of diatoms and radiolaria; *Globigerina bulloides* as a tracer of upwelling and **monsoon strength** in the Arabian Sea; δ¹³C.
+    - **Oxygen level of bottom water:** low-oxygen benthic foraminifera such as *Bolivina* and *Uvigerina*.
+    - **Ocean chemistry:** the **carbonate compensation depth** from preservation of calcareous tests; **boron isotopes** for past pH and CO₂.
+    - **Vegetation and climate on land (palynology):** pollen and spores show forest versus grassland, rainfall, mangroves and the arrival of agriculture.
+    - **Sea-level change and shorelines:** shifts in assemblages mark transgressions and regressions; mangrove pollen and salt-marsh foraminifera fix old shorelines.
+    - **Palaeoceanography:** water masses, currents and gateways.
+    - **Events:** mass extinction of planktonic foraminifera at the **Cretaceous-Palaeogene boundary**; the Palaeocene-Eocene Thermal Maximum.
+    - **Thermal maturity:** conodont and spore colour alteration indices.
+
+    **Applications:** biostratigraphic dating and correlation in **oil exploration**, Quaternary climate studies, pollution monitoring. Indian examples: foraminifera of the Cauvery and Krishna-Godavari basins; Gondwana palynology; **pollen from Kerala's peat and sub-fossil wetland deposits** recording Holocene sea-level and monsoon change.
+  more:
+    - "**In simple words:** microfossils are tiny shells and pollen grains, thousands in a teaspoon of mud. Each kind lived only in certain water: warm or cold, shallow or deep, salty or fresh. So counting which kinds are present, layer by layer, is like reading a diary of how the sea and the climate changed."
+    - "**Best single example:** the oxygen locked in foraminifera shells works as a thermometer. Cores of deep-sea mud studied this way revealed the regular rhythm of the ice ages."
+2026-016-q23:
+  a: |
+    Both terms describe how successive beds are arranged at the **margin of a basin** when the shoreline moves.
+
+    **Overlap (onlap)**
+    - Each **younger bed extends farther landward** than the one beneath it and comes to rest directly on the old land surface, **covering (overlapping) the edges of the older beds**.
+    - It forms during a **marine transgression**: relative sea level rises (or the basin subsides) and the shoreline moves **towards the land**.
+    - It is associated with an **unconformity** at the basin margin.
+    - In a vertical section the sequence is **fining upward** (deepening upward): **basal conglomerate → sandstone → shale → limestone**. Beach sand is followed upward by offshore mud and then by deeper-water limestone.
+    - (**Overstep** is related: a younger series rests in turn on different, tilted older beds across an angular unconformity.)
+
+    **Offlap**
+    - Each **younger bed extends less far landward** than the one below; the beds retreat **seaward**, leaving the edges of older beds exposed.
+    - It forms during a **marine regression**: relative sea level falls, the land rises, or sediment supply outpaces subsidence (progradation), and the shoreline moves **towards the sea**.
+    - In a vertical section the sequence is **coarsening upward** (shallowing upward): **limestone → shale → sandstone → conglomerate**, often capped by continental beds, coal or evaporites.
+    - The upper beds are easily eroded, so offlap is **less often preserved** than overlap.
+
+    | Point | Overlap | Offlap |
+    |---|---|---|
+    | Sea movement | Transgression | Regression |
+    | Extent of younger beds | Greater, landward | Smaller, seaward |
+    | Vertical grain-size trend | Fining upward | Coarsening upward |
+    | Facies move | Landward | Seaward |
+    | Preservation | Good | Poor |
+
+    **Interpretation**
+    - By **Walther's law**, facies that lay side by side come to lie one above another when the shoreline shifts, so the vertical succession reveals the direction of shoreline movement.
+    - A full **transgressive-regressive cycle** is overlap followed by offlap; the turning point is the **maximum flooding surface**.
+    - Rock units formed this way are **diachronous**: a sandstone is not the same age everywhere.
+    - In **sequence stratigraphy** these correspond to onlap (transgressive systems tract) and offlap/downlap (regressive, highstand and falling-stage tracts); seismic sections show them and give **sea-level curves**.
+    - Indian example: the **Cretaceous marine transgression** of the Tiruchirappalli (Cauvery basin) area, where the Uttattur, Trichinopoly and Ariyalur groups overlap onto Archaean basement.
+  more:
+    - "**In simple words:** when the sea creeps inland, each new layer of sediment reaches a bit farther up the beach than the last, like a rising tide leaving higher and higher lines of sand. That is overlap. When the sea retreats, each new layer stops a bit farther out. That is offlap."
+    - "**Memory line:** *Overlap = sea comes Over the land (transgression), sediment gets finer upward. Offlap = sea goes Off the land (regression), sediment gets coarser upward.*"
+2026-016-q24:
+  a: |
+    The **Deccan Traps** are a pile of flood basalt flows covering about 500,000 km² of western and central India, erupted mainly around **66 million years ago (Late Cretaceous, Maastrichtian, to earliest Palaeocene)**. Sedimentary beds associated with them are named by their position.
+
+    **Infratrappean beds**
+    - **Position:** lie **below the lowest lava flow**, resting on Precambrian or Gondwana rocks and overlain by the traps.
+    - **Units:** the **Lameta Formation** (Jabalpur, Nagpur, Kheda, Bagh areas; fluvial, lacustrine and pedogenic limestones, sandstones and clays) and the marine **Bagh Beds** (Narmada valley, Cenomanian to Turonian).
+    - **Fossils:** **dinosaurs** (titanosaur sauropods, the abelisaurid *Rajasaurus*, *Indosuchus*), **dinosaur eggs and nests**, coprolites, freshwater molluscs, ostracods, charophytes; the snake *Sanajeh* found with eggs.
+    - **Age:** Maastrichtian (Late Cretaceous).
+
+    **Intertrappean beds** (written 'intratrappeans' in the question)
+    - **Position:** thin, lens-shaped sedimentary beds **between successive lava flows**, deposited in lakes, ponds and rivers during **quiet intervals** between eruptions.
+    - **Lithology:** cherts, limestones, shales, clays, sometimes ash.
+    - **Localities:** Mohgaon Kalan (Chhindwara), Nagpur, **Naskal** (Telangana), Kutch (Anjar), **Bombay (Worli)**, **Rajahmundry** (marine to estuarine).
+    - **Fossils:** rich **silicified flora** (palms, *Nipa*, *Azolla*, charophytes), **frogs** ('Frog Beds' of Bombay), fishes, turtles, crocodiles, insects, molluscs, ostracods, **early mammals**, and dinosaur remains in the lower beds only.
+    - **Age:** latest Maastrichtian to earliest Palaeocene (Danian).
+
+    **Stratigraphic significance**
+    1. **Fix the age of Deccan volcanism:** infratrappeans give the maximum age (volcanism began in the Maastrichtian); intertrappeans date individual pauses; the top beds give its end.
+    2. **Show that eruption was episodic**, with breaks long enough for lakes, soils (bole beds) and forests to form.
+    3. **Bracket the Cretaceous-Palaeogene (K-Pg) boundary:** the disappearance of dinosaurs upward, an **iridium anomaly at Anjar (Kutch)**, and Danian planktonic foraminifera at Rajahmundry and in Meghalaya; central to the debate on **Deccan volcanism versus asteroid impact** as the cause of the mass extinction.
+    4. **Correlation** of lava flows from one area to another.
+    5. **Palaeoenvironment and palaeogeography:** a semi-arid to seasonally wet climate; marine intertrappeans at Rajahmundry mark a sea incursion; fossils show India's drift, its isolation and links with Madagascar, Africa and Asia.
+    6. **Evolutionary record:** last Indian dinosaurs, early angiosperms and mammals.
+  more:
+    - "**In simple words:** think of the Deccan lavas as a stack of rotis. The plate under the stack is the infratrappean (laid down before any lava). The thin smears of curry between rotis are the intertrappeans (laid down during breaks between lava flows). Fossils in them tell us when the lavas began, how often they paused, and what lived then."
+    - "**Fact to quote:** dinosaur eggs come from the Lameta beds *below* the traps; frogs, plants and mammals come from beds *between* the flows. The change from one to the other spans the time when the dinosaurs died out."
+2026-016-q25:
+  a: |
+    **Volcanic exhalative deposits** form where **hot metal-bearing hydrothermal fluids are discharged ('exhaled') onto the sea floor** in association with submarine volcanism and precipitate **stratiform, massive sulphide lenses** together with the enclosing volcanic and sedimentary rocks (syngenetic). The main class is **VMS (volcanogenic massive sulphide)**, with the closely related **SEDEX (sedimentary exhalative)** deposits. They supply **Cu, Zn, Pb, Ag and Au**.
+
+    **Modern analogue:** **'black smokers'** on mid-ocean ridges and in back-arc basins (East Pacific Rise, TAG field on the Mid-Atlantic Ridge, Lau and Manus basins, Okinawa Trough; **Red Sea** metal-rich brine pools).
+
+    **Types and global distribution**
+    | Type | Setting and host | Metals | Examples |
+    |---|---|---|---|
+    | **Cyprus type** | Ocean-ridge and back-arc **ophiolites**; pillow basalt | Cu (±Zn) | **Troodos (Cyprus)**, Semail (Oman), Newfoundland |
+    | **Besshi type** | Mafic volcanics with clastic sediments | Cu-Zn | **Besshi (Japan)**, Windy Craggy (Canada) |
+    | **Kuroko type** | Island-arc and back-arc **felsic volcanics** | Zn-Pb-Cu-Ag-Au | **Hokuroku district (Japan)**; **Iberian Pyrite Belt** (Rio Tinto, Neves-Corvo); Bathurst (Canada); Mount Read (Tasmania); Urals |
+    | **Noranda (Abitibi) type** | **Archaean greenstone belts**; bimodal volcanics | Cu-Zn | **Abitibi belt (Kidd Creek, Noranda), Canada**; Flin Flon; Jerome (USA); Skellefte (Sweden); Golden Grove (Australia) |
+    | **SEDEX** | Rift basins; shales and carbonates, little volcanic rock | Pb-Zn-Ag | **Mount Isa, Broken Hill, McArthur River (Australia)**; **Sullivan (Canada)**; **Red Dog (Alaska)**; **Rammelsberg, Meggen (Germany)**; Gamsberg (South Africa) |
+
+    **Pattern**
+    - **In space:** along present and former **plate margins**: spreading centres, island arcs, back-arc and rift basins; now found in **greenstone belts and orogenic belts**.
+    - **In time:** from the **Archaean (about 3.4 billion years)** to the present, with peaks in the **late Archaean (2.7 Ga), Palaeoproterozoic (1.9 Ga), Palaeozoic** (Cambrian-Ordovician, Devonian-Carboniferous) and Tertiary (Miocene Kuroko).
+    - **Features:** a concordant massive sulphide lens (pyrite, chalcopyrite, sphalerite, galena) over a discordant **stockwork feeder zone** with chlorite-sericite alteration; **metal zoning** Cu at the base passing to Zn-Pb at the top; capped by chert, barite or iron formation (exhalite).
+
+    **India**
+    - **Rajasthan (Aravalli-Delhi belts):** **Rampura-Agucha, Rajpura-Dariba, Zawar** (SEDEX Pb-Zn); **Ambaji-Deri** (VMS, Gujarat-Rajasthan); **Khetri** copper belt.
+    - **Karnataka:** Ingaldhal and Kalyadi in the Chitradurga belt.
+    - **Sikkim and West Bengal:** Rangpo, Gorubathan. **Odisha:** Sargipalli. Banded iron formations are partly exhalative.
+  more:
+    - "**In simple words:** sea water seeps down through hot volcanic rock, picks up metals, and shoots back out of the sea floor as a black cloud. On meeting cold water the metals drop out as a mound of sulphide ore. Old sea floors now lifted onto land carry these mounds as copper, zinc and lead mines."
+    - "**Memory line:** *Cyprus = copper in ocean-floor basalt; Kuroko = zinc-lead in island-arc volcanics (Japan); SEDEX = lead-zinc in rift muds (Mount Isa, Rampura-Agucha).* Where there were plate boundaries, there are exhalative deposits."
+2026-016-q26:
+  a: |
+    **Definition (US Energy Act, 2020):** a **critical mineral** is a **non-fuel mineral or mineral material** that is (i) **essential to the economic or national security** of the United States, (ii) has a **supply chain vulnerable to disruption**, and (iii) serves an **essential function in manufacturing** a product, the absence of which would have significant consequences. The **USGS** (under the Secretary of the Interior) prepares the list and must review it at least every three years.
+
+    **The lists**
+    - **2018:** **35** minerals (first list, after Executive Order 13817 of 2017).
+    - **2022:** **50** minerals. The rare earth elements and platinum-group elements were listed individually; nickel and zinc were added; helium, potash, rhenium, strontium and uranium were removed.
+    - **2025:** expanded to **60**, with additions including **copper, silver, silicon, potash, rhenium, lead, boron, phosphate, uranium and metallurgical coal**.
+
+    **How USGS classifies (methodology)**
+    1. **Quantitative supply-risk assessment**, combining:
+       - **Disruption potential:** how concentrated world production is in a few countries, and the willingness and ability of those countries to keep supplying.
+       - **Trade exposure:** the United States' **net import reliance**.
+       - **Economic vulnerability:** how much US industry would be hurt.
+    2. **Single point of failure:** a commodity is included if US supply depends on **one domestic producer**.
+    3. **Qualitative evaluation** where data are insufficient.
+    - The 2025 method added **economic modelling of the effect of supply disruptions on GDP**, ranking minerals by expected loss.
+    - **Fuel minerals** (oil, gas, coal used for energy) are excluded by law.
+
+    **Groupings used**
+    - **Battery minerals:** lithium, cobalt, nickel, graphite, manganese.
+    - **Rare earth elements:** the lanthanides with scandium and yttrium (magnets, electronics).
+    - **Platinum-group elements:** platinum, palladium, rhodium, iridium, ruthenium (catalysts).
+    - **Alloy and refractory metals:** tungsten, vanadium, niobium, tantalum, titanium, chromium, zirconium, hafnium, beryllium, magnesium, aluminium.
+    - **Semiconductor and minor (by-product) metals:** gallium, germanium, indium, tellurium, arsenic, antimony, bismuth, tin.
+    - **Industrial minerals:** fluorspar, barite.
+    - Many are recovered only as **by-products** of other metals, which raises supply risk.
+
+    **Related classification:** the US Department of Energy keeps a separate list of **critical materials for energy**. **India** released its own list of **30 critical minerals in 2023** and launched the National Critical Mineral Mission in 2025.
+  more:
+    - "**In simple words:** a mineral is 'critical' when a country badly needs it (for batteries, chips, defence) but could easily be cut off from it, because most of it comes from one or two foreign countries. The USGS scores each mineral on *how important* and *how risky*, and lists those that score high on both."
+    - "**Numbers to remember: '35, 50, 60'** = the lists of 2018, 2022 and 2025. Example of the logic: gallium is used in small amounts but almost all of it is refined in one country, so its supply risk is very high."
+2026-016-q27:
+  a: |
+    **Hydrothermal ore deposits** are concentrations of ore minerals **precipitated from hot, aqueous, metal-bearing solutions (hydrothermal fluids)** circulating through the crust, generally at about **50 to 600 °C**.
+
+    **Requirements**
+    - **Source of fluid:** magmatic water, heated meteoric water, sea water, connate (basinal) brines or metamorphic water.
+    - **Source of metals:** the magma or leached country rocks; metals travel as **chloride or bisulphide complexes**.
+    - **Pathways:** faults, fractures, shear zones, permeable beds.
+    - **Deposition** caused by **cooling, fall of pressure and boiling, reaction with wall rock, fluid mixing** or change of pH and oxidation state.
+    - Deposits form by **cavity filling** (veins with crustification, comb and cockade structure, vugs) or by **replacement (metasomatism)**.
+    - **Wall-rock alteration** is a guide to ore: sericitisation, silicification, chloritisation, propylitic, argillic, potassic alteration, greisenisation.
+
+    **Lindgren's classification by depth and temperature**
+    | Type | Temperature and depth | Typical ores | Examples |
+    |---|---|---|---|
+    | **Hypothermal** | 300 to 500 °C; deep | Gold, cassiterite, wolframite, molybdenite, pyrrhotite | **Kolar gold field**; Cornwall tin |
+    | **Mesothermal** | 200 to 300 °C; intermediate | Cu, Pb, Zn, Ag, Au; chalcopyrite, galena, sphalerite | **Zawar**, Khetri; Butte (USA) |
+    | **Epithermal** | 50 to 200 °C; shallow (under 1.5 km) | Au, Ag, Hg, Sb; cinnabar, stibnite | Comstock Lode; Almaden mercury |
+    - Later additions: **telethermal** (far from source, very low temperature), **xenothermal** (high temperature at shallow depth) and leptothermal.
+
+    **Main modern types (by setting)**
+    - **Porphyry deposits (Cu, Mo, Au):** large, low-grade stockwork and disseminated ore in and around porphyritic intrusions at subduction zones; Chuquicamata (Chile), Bingham (USA); **Malanjkhand** (India).
+    - **Skarn (contact metasomatic) deposits:** W, Sn, Cu, Fe, Zn where intrusions meet limestone.
+    - **Greisen and vein deposits of Sn-W** around granites; Degana (Rajasthan).
+    - **Epithermal Au-Ag** deposits (high- and low-sulphidation) in volcanic arcs.
+    - **Orogenic (mesothermal lode) gold** in shear zones of greenstone belts: **Kolar, Hutti**; Kalgoorlie.
+    - **Volcanogenic massive sulphide (VMS)** and **SEDEX** deposits on the sea floor.
+    - **Mississippi Valley-type (MVT)** Pb-Zn-fluorite-barite in carbonates, from low-temperature basinal brines.
+    - Iron oxide-copper-gold (Olympic Dam), Carlin-type gold, unconformity-related uranium.
+  more:
+    - "**In simple words:** hot water deep in the crust dissolves tiny amounts of metal from a huge volume of rock, carries it along cracks, and drops it where the water cools or meets a different rock. Over long periods this builds up rich veins of ore."
+    - "**Memory line for Lindgren: 'Hypo-Meso-Epi = deep, middle, shallow = hot, warm, cool'**. Typical metals: *Hypo: gold, tin, tungsten. Meso: copper, lead, zinc. Epi: silver, mercury, antimony.*"
+2026-016-q28:
+  a: |
+    Lead and zinc usually occur together as **galena (PbS)** and **sphalerite (ZnS)**, with pyrite, pyrrhotite and chalcopyrite; **silver and cadmium** are recovered as by-products.
+
+    **Rajasthan** holds the overwhelming share of India's resources (about 90%) and nearly all of its production. The deposits lie in Proterozoic metasediments of the **Aravalli and Bhilwara Supergroups (and the Delhi Supergroup)** and are mostly **stratiform, sediment-hosted (SEDEX type)**, later deformed and metamorphosed.
+
+    | Deposit | District | Geology and notes |
+    |---|---|---|
+    | **Rampura-Agucha** | Bhilwara | Graphite-mica-sillimanite schist and gneiss; a single lens with very high grade (about 13 to 15% Zn + Pb); among the **largest and richest zinc deposits in the world**; opencast, now underground |
+    | **Zawar** group (Mochia, Balaria, Zawar Mala, Baroi) | Udaipur | Hosted in **dolomite** of the Aravalli Supergroup; one of the **oldest zinc mining and smelting sites in the world**, with retort smelting dated to about 2,000 years ago and earlier |
+    | **Rajpura-Dariba** and **Sindesar Khurd** | Rajsamand | Calc-silicate rocks and graphite-mica schist; **silver-rich**; a prominent gossan at the surface |
+    | **Kayad** | Ajmer | Quartz-mica schist of the Delhi Supergroup |
+    | **Deri-Ambaji-Basantgarh** | Gujarat-Rajasthan border | Volcanogenic (VMS) Cu-Pb-Zn in the Delhi Supergroup |
+
+    **Other occurrences**
+    - **Andhra Pradesh:** Agnigundala (Bandalamottu) in Cuddapah dolomites, Guntur district.
+    - **Odisha:** Sargipalli (Sundargarh).
+    - **Maharashtra:** Kolari-Bhiwapur (Nagpur).
+    - **Madhya Pradesh:** Betul belt (zinc).
+    - **West Bengal:** Gorubathan (Darjeeling). **Sikkim:** Rangpo (Bhotang).
+    - **Meghalaya:** Umpyrtha. **Uttarakhand, Himachal Pradesh, Jammu and Kashmir:** small Himalayan occurrences.
+    - **Tamil Nadu:** Mamandur.
+
+    **Industry**
+    - Mining and smelting are done almost entirely by **Hindustan Zinc Limited** (privatised; Vedanta group), with smelters at **Chanderiya, Debari and Dariba**.
+    - India is **self-sufficient in zinc** and among the world's leading producers; much lead comes from **recycling of batteries**.
+
+    **Uses:** zinc for **galvanising** steel, brass, die-casting alloys and zinc oxide; lead for **lead-acid batteries**, cable sheathing, radiation shielding and alloys.
+  more:
+    - "**In simple words:** almost all of India's lead and zinc comes from one state, Rajasthan, from a few big mines run by Hindustan Zinc. The ore was laid down in muds and limestones on an ancient sea floor about 1.8 billion years ago and later squeezed and baked."
+    - "**Three names to remember:** *Rampura-Agucha (the giant), Zawar (the ancient), Rajpura-Dariba (the silver-rich)*. Zawar is famous in the history of metallurgy as an early centre of zinc distillation."
+2026-016-q29:
+  a: |
+    **Open-cast (open-pit, surface) mining** removes the soil and rock cover (**overburden**) to reach ore or coal lying near the surface. It disturbs a far larger area of land than underground mining.
+
+    **Effects on landforms**
+    - **Large pits and voids:** deep, benched excavations that may become permanent pit lakes.
+    - **Overburden and waste dumps:** huge artificial hills (spoil heaps) with steep, unstable slopes.
+    - **Loss of natural topography:** hills are levelled and valleys filled (mountain-top removal); the land is left barren and pitted, like a moonscape.
+    - **Slope instability:** landslides, dump failures, rock falls, gully erosion.
+    - **Changed drainage:** streams diverted or buried; catchments altered; **siltation** of rivers and reservoirs, raising flood risk.
+    - **Hydrogeology:** dewatering of pits lowers the **water table**, drying wells and springs; aquifers are cut through.
+    - **Ground effects:** blasting vibrations; subsidence near old workings; tailings dams that may fail.
+
+    **Effects on ecosystems**
+    - **Deforestation and habitat loss;** fragmentation of forests and blocking of **wildlife corridors**; more human-wildlife conflict.
+    - **Loss of topsoil** with its seed bank, nutrients and microbes; mine spoils are infertile, stony, compacted and often acidic.
+    - **Loss of biodiversity,** including endemic and medicinal plants; spread of invasive weeds on disturbed ground.
+    - **Water pollution:** **acid mine drainage** (oxidation of pyrite gives sulphuric acid, which dissolves heavy metals), suspended solids, oil; damage to aquatic life.
+    - **Air pollution:** dust (PM₁₀, PM₂.₅) from blasting, haul roads and dumps; coal fires give smoke and gases.
+    - **Noise and vibration** disturb wildlife.
+    - **Soil contamination** by heavy metals (As, Cd, Pb, Hg, Cr⁶⁺) and their build-up in food chains.
+    - **Human impacts:** displacement of tribal and farming communities; loss of farmland, grazing and forest produce; lung diseases such as silicosis.
+
+    **Indian examples:** coal in **Jharia, Singrauli, Korba, Talcher**; iron ore in **Goa, Bellary-Hospet, Kudremukh** (Western Ghats), Keonjhar; bauxite in Odisha; limestone in Meghalaya; **laterite and granite quarries in Kerala**.
+
+    **Mitigation**
+    - Environmental impact assessment and an approved **mine closure plan**.
+    - **Topsoil stripping, storage and re-spreading.**
+    - **Progressive backfilling**, regrading and terracing of dumps; garland drains and settling ponds.
+    - **Revegetation with native species**, grasses and legumes; biological reclamation.
+    - Treatment of acid mine drainage with lime or constructed wetlands; dust suppression by water sprinkling and green belts.
+    - **Compensatory afforestation (CAMPA)** and the District Mineral Foundation; turning pits into water bodies, fish ponds or parks.
+  more:
+    - "**In simple words:** open-cast mining is like scooping out a giant bowl and piling the scooped earth next to it. You lose the forest that stood there, the soil that fed it, the streams that crossed it, and you are left with a hole and a hill of rubble that leak dust and dirty water."
+    - "**Structure for the answer:** *land (pits, dumps, slides), water (lower water table, acid drainage, silt), air (dust), life (forest and wildlife loss), people (displacement, disease)*, then end with reclamation. Kudremukh and Jharia are the examples examiners expect."
+2026-016-q30:
+  a: |
+    | Point | Point source pollution | Non-point (diffuse) source pollution |
+    |---|---|---|
+    | Definition | Pollution discharged from a **single, identifiable, confined location** such as a pipe, drain, ditch, outfall or chimney | Pollution coming from **many scattered sources over a wide area**, with no single point of discharge; carried mainly by **rainfall run-off, seepage or atmospheric deposition** |
+    | Identification | Easy to locate | Difficult to trace to any one source |
+    | Flow | Fairly steady and continuous | Intermittent; linked to rainfall and season |
+    | Monitoring and measurement | Easy, at the outlet | Difficult and costly |
+    | Control | By **treatment at the outlet** and by permits and standards ('end-of-pipe') | By **land management practices** over the whole catchment |
+    | Regulation | Readily regulated (consent under the Water and Air Acts) | Hard to regulate |
+
+    **Examples of point sources**
+    - Effluent pipe of a **factory** (tannery, paper mill, distillery, dye works).
+    - Outfall of a **municipal sewage** treatment plant or a town drain.
+    - **Power plant** chimney (stack) and cooling-water discharge.
+    - Oil refinery outlet; an oil tanker spill; a leaking underground storage tank; discharge from a mine or tailings pond.
+
+    **Examples of non-point sources**
+    - **Agricultural run-off** carrying fertilizers, pesticides and soil; it is the main cause of **eutrophication**.
+    - **Urban storm-water run-off** from roads, car parks and roofs carrying oil, metals and litter.
+    - Run-off from livestock yards, open defecation areas and scattered septic tanks.
+    - **Sediment** from construction sites, deforested and mined land.
+    - **Atmospheric deposition** (acid rain); **vehicle exhaust** from traffic; smoke from **crop-residue burning**; salt-water intrusion; leachate from scattered dumps.
+
+    **Control**
+    - **Point:** effluent and sewage treatment plants, emission-control devices (scrubbers, electrostatic precipitators), zero liquid discharge, online monitoring, 'polluter pays'.
+    - **Non-point:** integrated nutrient and pest management, **buffer strips and riparian vegetation**, contour farming, constructed wetlands, rainwater retention ponds, watershed management, public awareness.
+
+    **Kerala illustrations:** industrial discharge into the **Periyar at Eloor-Edayar** (point); pesticide and fertilizer run-off from **Kuttanad** paddy fields into **Vembanad Lake** (non-point).
+  more:
+    - "**In simple words:** if you can point a finger at the pipe or chimney the dirt comes from, it is a point source. If the dirt washes in from everywhere, a little from each field, road and roof, it is a non-point source."
+    - "**Why the difference matters:** you can fit a filter to a pipe, but you cannot fit a filter to a whole countryside. That is why non-point pollution, especially farm run-off, is today the harder problem to solve."
+2026-016-q31:
+  a: |
+    A **landslide** is the downslope movement of a mass of rock, debris or soil under gravity. It occurs when the **driving (shear) stress exceeds the shear strength** of the slope material (factor of safety below 1). Causes are grouped as **preparatory (conditioning) factors** and **triggers**.
+
+    **Natural causes**
+    - **Geological:** weak, **deeply weathered** or sheared rocks; clay-rich layers; soil or laterite cover resting on hard rock; **joints, bedding or foliation dipping out of the slope**; faults and shear zones; soil piping.
+    - **Geomorphological:** **steep slopes** and high relief; undercutting of the toe by rivers, waves or glaciers; slopes concave in plan, where water collects.
+    - **Hydrological (the commonest trigger):** **intense or prolonged rainfall**, cloudbursts and snowmelt. Water raises **pore-water pressure**, adds weight, reduces cohesion and friction, and lubricates slip surfaces.
+    - **Seismic and volcanic:** earthquake shaking loosens slopes (Himalaya); eruptions and lahars.
+    - Freeze-thaw action; removal of vegetation by forest fire.
+
+    **Human causes**
+    - **Deforestation** and conversion of forest to plantations or seasonal crops, with loss of root binding.
+    - **Road and rail cutting** and building construction that steepen slopes and remove toe support.
+    - **Quarrying, mining and blasting**; vibration from heavy traffic.
+    - **Blocking or diverting natural drainage**; rain pits and contour bunds that hold water on steep slopes; leaking pipes, tanks and canals; irrigation.
+    - **Loading the slope** with buildings, fill and dumps.
+    - Unplanned urbanisation and tourism; shifting cultivation; reservoirs (rapid drawdown).
+    - **Climate change**, which increases extreme rainfall events.
+
+    **Indian context**
+    - About 12 to 13% of India's land area is landslide prone: the **Himalaya** (young, tectonically active, seismic), the **Western Ghats**, the Nilgiris and the North-East.
+    - **Kerala:** debris flows locally called **'urul pottal'**, in the Western Ghats districts of **Idukki, Wayanad, Malappuram, Kozhikode and Kottayam**. Causes: steep slopes, thick lateritic soil over gneiss and charnockite, very heavy monsoon rain, soil piping, quarrying and land-use change. Events: **Puthumala and Kavalappara (2019), Pettimudi (2020), Koottickal (2021), Mundakkai-Chooralmala in Wayanad (2024)**.
+    - Others: Kedarnath (2013), Malin (2014), Joshimath subsidence (2023).
+
+    **Mitigation (brief):** landslide hazard zonation and land-use control, proper surface and subsurface drainage, retaining walls, rock bolts and gabions, bio-engineering with deep-rooted plants (vetiver), afforestation, avoiding toe cutting, rainfall-threshold early warning systems, community awareness and evacuation.
+  more:
+    - "**In simple words:** a slope is a tug of war between gravity pulling the soil down and friction holding it up. Heavy rain soaks the soil, making it heavier and slippery. Cutting the foot of the hill for a road or cutting the trees removes its support. Then gravity wins."
+    - "**Formula in words:** *steep slope + loose weathered soil + heavy rain + human disturbance = landslide.* Kerala's 2024 Wayanad disaster had all four."
+2026-016-q32:
+  a: |
+    **Urbanisation** is the increase in the **proportion of a population living in towns and cities**, through migration, natural increase and the reclassification of rural areas as urban. The socio-economic causes are usually grouped as **pull factors** (attractions of the city) and **push factors** (pressures in the village).
+
+    **Economic factors**
+    - **Industrialisation:** factories concentrate jobs in and around cities.
+    - **Employment and higher wages** in industry, services, trade, construction and the informal sector.
+    - **Growth of the service sector:** information technology, banking, transport, tourism.
+    - **Commercialisation and markets:** cities are centres of trade, capital and enterprise; economies of agglomeration.
+    - **Rural push:** small and fragmented holdings, **mechanisation** reducing farm work, low and uncertain farm income, disguised unemployment, debt, crop failure.
+    - **Transport and communication** links that make movement and commuting easy.
+    - **Globalisation and investment**, special economic zones and industrial corridors.
+    - **Remittances** (as in Kerala) that turn villages into towns.
+
+    **Social factors**
+    - **Education:** schools, colleges, universities and coaching centres.
+    - **Health care:** hospitals and specialist treatment.
+    - **Better amenities and standard of living:** electricity, piped water, housing, internet, entertainment.
+    - **Social mobility and freedom** from caste, class and gender restrictions; anonymity; wider opportunities for women.
+    - **Aspirations and lifestyle**, shaped by media and by relatives already in the city (**chain migration**).
+    - **Marriage and family movement.**
+    - **Safety and security:** escape from conflict, disasters or social discrimination.
+
+    **Demographic and political factors**
+    - **Natural increase** of the urban population.
+    - **Government policy:** administrative capitals, new towns, Smart Cities Mission, AMRUT, housing schemes.
+    - **Reclassification:** growth of **census towns**, expansion of city limits, rural-urban fringe development.
+
+    **India:** the urban share rose from **17.3% (1951) to 31.2% (2011)** and is now about 36%. **Kerala** shows a distinctive **rural-urban continuum**, rising to about 47.7% urban in 2011 mainly through reclassification of census towns.
+
+    **Consequences:** economic growth and innovation on the positive side; slums, housing shortage, congestion, pollution, pressure on water and waste services, and urban heat islands on the negative side, calling for planned and sustainable urban development.
+  more:
+    - "**In simple words:** people move to cities because the city *pulls* them with jobs, colleges, hospitals and a freer life, and the village *pushes* them with too little land, too little work and too few services."
+    - "**Structure to use:** *Pull (jobs, education, health, lifestyle) + Push (land pressure, poverty, lack of services) + Policy (new towns, reclassification).* End with one line on problems and the need for planned cities."
