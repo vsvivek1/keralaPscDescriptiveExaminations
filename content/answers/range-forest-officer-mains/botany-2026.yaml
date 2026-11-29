@@ -1,0 +1,776 @@
+2026-007-q1:
+  a: |
+    **Meristematic tissue** is a group of young, living cells that keep dividing and add new cells to the plant body. The cells are small, thin-walled, with dense cytoplasm, a large nucleus and no intercellular spaces.
+
+    **By origin**
+    | Type | Origin | Example |
+    |---|---|---|
+    | Promeristem | Earliest embryonic cells at the very tip | Tip of root and shoot apex |
+    | Primary meristem | Comes directly from the promeristem; builds the primary body | Apical and intercalary meristems, fascicular cambium |
+    | Secondary meristem | Arises later from permanent cells that start dividing again | Cork cambium, interfascicular cambium |
+
+    **By position**
+    | Type | Position | Work |
+    |---|---|---|
+    | Apical | Tips of root and shoot | Growth in length |
+    | Intercalary | Base of internodes and leaves (grasses) | Growth in length of internodes; regrowth after grazing |
+    | Lateral | Along the sides (vascular cambium, cork cambium) | Growth in thickness (secondary growth) |
+  more:
+    - "**In simple words:** meristems are the plant's 'construction sites'. Wherever a plant is growing longer or fatter, a meristem is working there."
+    - "**Example to quote:** grass grows back after a cow eats the tip because its intercalary meristem sits at the base of the leaf, safely below the bite. **Memory line:** *A-I-L* = Apical (length), Intercalary (length between nodes), Lateral (girth)."
+2026-007-q2:
+  a: |
+    | Feature | Dicot stem (e.g. sunflower) | Monocot stem (e.g. maize) |
+    |---|---|---|
+    | Epidermal hairs | Usually present | Usually absent |
+    | Hypodermis | Collenchyma | Sclerenchyma |
+    | Ground tissue | Divided into cortex, endodermis, pericycle, pith | Not divided; uniform parenchyma |
+    | Vascular bundles | Limited in number, arranged in a **ring** | Many, **scattered** |
+    | Bundle type | Conjoint, collateral, **open** (cambium present) | Conjoint, collateral, **closed** (no cambium) |
+    | Bundle sheath | Absent | Sclerenchymatous sheath present |
+    | Bundle size | Nearly equal | Small outside, large inside |
+    | Xylem | Many vessels in rows | Few vessels in a Y shape; protoxylem lacuna present |
+    | Phloem parenchyma | Present | Absent |
+    | Pith | Well developed | Absent |
+    | Secondary growth | Occurs | Normally absent |
+  more:
+    - "**In simple words:** a dicot stem keeps its 'pipes' in a neat ring and keeps a growth layer (cambium) inside each, so it can thicken into a tree trunk. A monocot stem scatters its pipes and has no growth layer, so it stays slender."
+    - "**Exam hook:** draw two small circles: one with a ring of bundles and a pith, one with scattered bundles. Label 'open' and 'closed'. That diagram alone carries most of the marks. Think of a mango tree (thickens) versus a coconut palm (same girth for years)."
+2026-007-q3:
+  a: |
+    **Periderm** is the protective tissue that replaces the epidermis when a stem or root grows thick.
+
+    **Formation**
+    1. Secondary growth increases girth, so the epidermis stretches and breaks.
+    2. Cells of the outer cortex (or epidermis/pericycle) become meristematic and form the **cork cambium (phellogen)**.
+    3. Phellogen cuts off **cork (phellem)** to the outside: dead, compactly packed cells with suberin in their walls, impervious to water and gases.
+    4. It cuts off **secondary cortex (phelloderm)** to the inside: living parenchyma.
+    5. Phellem + phellogen + phelloderm = **periderm**.
+
+    **Lenticels**
+    - Lens-shaped openings in the periderm, usually formed below old stomata.
+    - Here the phellogen produces loosely arranged, thin-walled **complementary cells** instead of compact cork.
+    - **Role:** exchange of gases between the inner living tissues and the air, and some loss of water vapour (lenticular transpiration).
+  more:
+    - "**In simple words:** when the stem outgrows its skin, it makes a new waterproof coat called cork. But a fully sealed coat would suffocate the cells inside, so the coat has small breathing pores, the lenticels."
+    - "**See it yourself:** the small brown dots on an apple or the rough raised lines on a guava stem are lenticels. Bottle cork comes from the periderm of the cork oak, *Quercus suber*."
+2026-007-q4:
+  a: |
+    **Double fertilization** is the fusion of both male gametes of one pollen tube with two different cells of the same embryo sac. It is unique to angiosperms (discovered by Nawaschin, 1898).
+
+    **Process**
+    1. Pollen tube enters the ovule (usually through the micropyle) and enters one synergid.
+    2. It releases two male gametes.
+    3. **Syngamy:** one male gamete (n) + egg (n) → **zygote (2n)** → embryo.
+    4. **Triple fusion:** second male gamete (n) + two polar nuclei (n + n) → **primary endosperm nucleus (3n)** → endosperm.
+
+    **Significance**
+    - Endosperm forms only if fertilization succeeds, so the plant does not waste food on unfertilized ovules.
+    - Triploid endosperm gives ready nutrition to the growing embryo.
+    - It carries characters of both parents, giving vigour to the seed.
+    - It triggers ovule → seed and ovary → fruit development.
+  more:
+    - "**In simple words:** one pollen tube delivers two 'fathers'. One makes the baby (embryo), the other makes the baby's lunch box (endosperm)."
+    - "**Count to remember:** 5 nuclei take part: 2 male gametes + 1 egg + 2 polar nuclei. Coconut water and the white of a rice grain are endosperm, the product of triple fusion."
+2026-007-q5:
+  a: |
+    ***Polysiphonia*** (a red alga) has three phases in its life cycle, so it is called **triphasic** (haplo-diplo-diplontic).
+
+    | Phase | Ploidy | What it does |
+    |---|---|---|
+    | **Gametophyte** (separate male and female plants) | n | Male plant bears spermatangia giving non-motile **spermatia**; female plant bears **carpogonium** with a trichogyne |
+    | **Carposporophyte** | 2n | Develops on the female plant after fertilization; lives as a parasite on it inside an urn-shaped **cystocarp**; forms diploid **carpospores** |
+    | **Tetrasporophyte** | 2n | Free-living plant from a carpospore; looks like the gametophyte; forms **tetrasporangia** where meiosis gives four haploid **tetraspores** |
+
+    **Cycle:** tetraspores (n) → male and female gametophytes → spermatium fuses with carpogonium → zygote (2n) → carposporophyte → carpospores (2n) → tetrasporophyte → meiosis → tetraspores.
+
+    - Gametophyte and tetrasporophyte look alike: **isomorphic alternation of generations**.
+    - No motile cell at any stage.
+  more:
+    - "**In simple words:** most plants swing between two bodies (parent and spore-plant). *Polysiphonia* adds a third, a small diploid 'guest' that grows on the mother plant and multiplies the result of one fertilization into many spores."
+    - "**Why three phases?** The sperm cannot swim, so fertilization is rare. The carposporophyte copies each lucky zygote into many carpospores. **Memory line:** *G-C-T* = Gametophyte (n), Carposporophyte (2n), Tetrasporophyte (2n)."
+2026-007-q6:
+  a: |
+    Both are Ascomycetes, but their fruiting bodies (ascocarps) differ.
+
+    | Feature | *Peziza* | *Xylaria* |
+    |---|---|---|
+    | Type of ascocarp | **Apothecium** | **Perithecium** (many, sunk in a stroma) |
+    | Shape | Open cup or saucer, fleshy | Flask-shaped with a small opening (ostiole) |
+    | Hymenium | Fully exposed, lines the inside of the cup | Enclosed inside the flask |
+    | Stroma | Absent | Present: club-shaped, hard, black (*dead man's fingers*) |
+    | Texture and colour | Soft, brown, orange or red | Hard, carbonaceous, black |
+    | Asci | Cylindrical, 8 ascospores, open by a lid (operculate) | Cylindrical, 8 ascospores, open by an apical pore (inoperculate) |
+    | Paraphyses | Present, club-shaped | Present, thread-like |
+    | Spore release | Puffed out in a visible cloud | Ooze out through the ostiole |
+    | Habitat | Dung, damp soil, rotting wood | Dead wood, stumps |
+  more:
+    - "**In simple words:** *Peziza* serves its spores in an open cup. *Xylaria* hides them in tiny bottles buried in a black finger-like stalk."
+    - "**Memory line:** *Peziza = Plate (open), Xylaria = Xtra cover (closed with a pore)*. In the exam, draw a cup in section and a club with flask-shaped cavities along its edge."
+2026-007-q7:
+  a: |
+    A bacterial cell is **prokaryotic**: no nuclear membrane and no membrane-bound organelles.
+
+    **Outer structures**
+    - **Capsule or slime layer (glycocalyx):** polysaccharide coat; protects from drying and phagocytosis.
+    - **Cell wall:** made of **peptidoglycan (murein)**. Gram-positive: thick wall with teichoic acids. Gram-negative: thin wall plus an outer lipopolysaccharide membrane.
+    - **Plasma membrane:** lipoprotein; selectively permeable; carries respiratory enzymes.
+    - **Mesosomes:** infoldings of the membrane; help in respiration, DNA replication and septum formation.
+
+    **Appendages**
+    - **Flagella:** for movement; made of flagellin; parts are basal body, hook, filament.
+    - **Pili:** tubular; the sex pilus helps in conjugation.
+    - **Fimbriae:** short bristles for attachment.
+
+    **Inside the cell**
+    - **Nucleoid:** single circular, naked, double-stranded DNA without histones.
+    - **Plasmids:** small extra circular DNA; carry genes such as antibiotic resistance.
+    - **Ribosomes:** 70S (50S + 30S); protein synthesis; polysomes common.
+    - **Inclusion bodies:** glycogen, phosphate (volutin) and poly-β-hydroxybutyrate granules, gas vacuoles.
+    - **Chromatophores** in photosynthetic bacteria.
+    - Some form resistant **endospores**.
+  more:
+    - "**In simple words:** a bacterium is a one-room house. The DNA lies open on the floor (nucleoid), there are no separate rooms (organelles), and a strong wall of peptidoglycan keeps the house from bursting."
+    - "**Exam hook:** draw the cell and label in order from outside to inside: *capsule → wall → membrane → cytoplasm → nucleoid*. Add the line that plasmids are the vectors used in genetic engineering, which links this answer to biotechnology."
+2026-007-q8:
+  a: |
+    **Bordeaux mixture** (Millardet, France, 1882)
+    - **Ingredients (1% mixture):** 1 kg copper sulphate + 1 kg quick lime + 100 litres water.
+    - **Preparation:**
+      1. Dissolve copper sulphate in 50 L water in a plastic, wooden or earthen vessel (not iron).
+      2. Slake the lime and make it up to 50 L of lime water.
+      3. Pour the copper sulphate solution into the lime water with constant stirring.
+      4. Test with a polished iron knife: a reddish deposit means free copper, so add more lime.
+      5. Use on the same day.
+    - **Uses:** a contact fungicide against downy mildew of grape, late blight of potato, bud rot of coconut, mahali (koleroga) of arecanut, abnormal leaf fall of rubber, quick wilt of pepper, citrus canker.
+
+    **Tobacco decoction**
+    - **Ingredients:** 500 g tobacco waste + 120 g bar soap + 4.5 L water.
+    - **Preparation:**
+      1. Steep the tobacco waste in 4.5 L water for 24 hours (or boil for 30 minutes).
+      2. Strain the extract.
+      3. Dissolve the soap separately in water and mix it into the extract with stirring.
+      4. Dilute 6 to 7 times with water before spraying.
+    - **Uses:** a botanical insecticide (active principle **nicotine**) against soft-bodied sucking pests: aphids, jassids, thrips, mealy bugs, whiteflies.
+  more:
+    - "**In simple words:** Bordeaux mixture is a blue copper-and-lime paint that stops fungus spores from sprouting on leaves. Tobacco decoction is a home-made nicotine spray that kills small sap-sucking insects."
+    - "**Memory line:** *Bordeaux = Blue = for fungi (1:1:100). Tobacco = for tiny insects (soap makes it stick).* Story to quote: Millardet noticed that roadside grapevines painted blue to scare thieves had no downy mildew."
+2026-007-q9:
+  a: |
+    **Bryophytes as pioneers in succession**
+    - After lichens, mosses are the next colonisers of bare rock (lithosere) and they also colonise burnt ground and bare soil.
+    - Their rhizoids hold dust and dead lichen, building a thin mat of soil.
+    - The moss cushion holds water like a sponge, so seeds of herbs and grasses can germinate.
+    - In a hydrosere, *Sphagnum* fills pond margins and converts open water into bog and then land.
+
+    **Role in soil formation**
+    - Acids released by mosses slowly corrode rock (biological weathering).
+    - Dead moss adds **humus** and raises fertility.
+    - Dense mats bind soil particles and **prevent erosion** on slopes and stream banks.
+    - They hold many times their weight in water, cut run-off and keep soil moist.
+    - Partly decayed *Sphagnum* builds up as **peat**.
+    - Some host nitrogen-fixing cyanobacteria (*Anthoceros* with *Nostoc*), adding nitrogen.
+  more:
+    - "**In simple words:** mosses are the first 'soil makers'. They sit on bare rock, trap dust, die, and leave behind a thin layer in which bigger plants can root."
+    - "**Sequence to write:** *bare rock → crustose lichen → foliose lichen → moss → herbs → shrubs → forest*. The moss stage is the turning point, because it is the first stage that holds enough water and soil for seed plants."
+2026-007-q10:
+  a: |
+    ***Selaginella*** (spike moss) is a heterosporous lycopod.
+
+    **Anatomical features**
+    - Stem with epidermis, cortex and a central stele hanging in an air space by radially long **trabeculae** (modified endodermal cells).
+    - Stele is a **protostele**; species may have one, two or many steles (polystely).
+    - Xylem exarch; **true vessels** occur in some species.
+    - Leaves small (microphylls) with a single vein and a **ligule** at the base; mesophyll cells often have one large chloroplast.
+    - **Rhizophore:** a leafless, root-like organ from the stem that bears roots at its tip.
+
+    **Reproductive features**
+    - Sporophylls form a **strobilus** (cone) at branch tips.
+    - **Heterospory:** microsporangia with many small microspores, megasporangia with usually 4 large megaspores.
+    - Gametophytes are much reduced and develop **inside the spore wall** (endosporic).
+    - The megaspore is often retained and fertilized in the megasporangium; the embryo starts growing there.
+    - Sperm are biflagellate; water is still needed for fertilization.
+    - Heterospory + retention of megaspore = a step towards the **seed habit**.
+  more:
+    - "**In simple words:** *Selaginella* is a small fern-relative that makes two sizes of spores, small 'male' ones and big 'female' ones. Keeping the big spore on the mother plant is the first step that later led to seeds."
+    - "**Memory line:** *L-R-T-H* = **L**igule, **R**hizophore, **T**rabeculae, **H**eterospory. Add the resurrection plant, *S. lepidophylla* (and *S. bryopteris*, 'sanjeevani'), which curls up dry and opens again with water."
+2026-007-q11:
+  a: |
+    ***Gnetum*** shows many angiosperm-like features, so it is treated as the most advanced gymnosperm.
+
+    **Angiosperm-like (advanced) features**
+    - Habit: woody climbers, shrubs or trees that look like dicots.
+    - Leaves broad, opposite, with **reticulate venation**.
+    - **Vessels** in the xylem.
+    - Companion-cell-like cells in the phloem.
+    - No resin canals.
+    - Cones (strobili) look like inflorescences with whorls of 'flowers'; ovule has a perianth-like envelope.
+    - Micropyle drawn out into a long tube, like a style.
+    - **No archegonia**; the female gametophyte is partly free-nuclear at fertilization.
+    - Pollen tube carries **non-motile male gametes**.
+    - Embryo with **two cotyledons**; the seed looks like a drupe.
+
+    **Still a gymnosperm because**
+    - Ovules are **naked** (no ovary, style or stigma, no fruit).
+    - Pollination is direct on the ovule by a pollination drop.
+    - Endosperm is haploid and formed before fertilization; no double fertilization giving triploid endosperm.
+
+    So *Gnetum* stands as a link between gymnosperms and angiosperms.
+  more:
+    - "**In simple words:** *Gnetum* is a gymnosperm wearing an angiosperm's clothes: broad net-veined leaves, vessels and flower-like cones. Only its naked seed gives it away."
+    - "**Exam hook:** write the answer in two columns, 'resembles angiosperms' and 'remains gymnosperm', and end with one line on its position as a connecting link. *Gnetum ula* is the common climber of the Western Ghats, a good local example."
+2026-007-q12:
+  a: |
+    **Fossilization** is the preservation of remains or traces of past organisms in rocks. It needs quick burial, hard parts and lack of oxygen.
+
+    | Method | How it forms | Example |
+    |---|---|---|
+    | **Petrifaction (permineralization)** | Minerals (silica, calcite, pyrite) fill and replace tissues cell by cell; internal structure kept | Petrified wood, coal balls, dinosaur bone |
+    | **Compression** | Remains flattened by sediment load; a thin carbon film is left | Leaves in shale, coal |
+    | **Impression** | Only the imprint on fine sediment; no organic matter | Leaf and feather prints |
+    | **Mould and cast** | Organism dissolves leaving a cavity (mould); minerals fill it (cast) | Shells, tree trunks |
+    | **Carbonization (distillation)** | Volatile matter driven off, carbon outline remains | Fern fronds, graptolites |
+    | **Amber** | Trapped in tree resin that hardens | Insects, pollen, flowers |
+    | **Freezing** | Whole body preserved in ice | Woolly mammoths of Siberia |
+    | **Tar and peat** | Sinks into asphalt or acidic bog | La Brea tar pits; bog bodies |
+    | **Mummification** | Drying in arid caves or deserts | Mummified skin |
+    | **Trace fossils** | Signs of activity, not the body | Footprints, burrows, coprolites |
+    | **Microfossils** | Resistant walls survive | Pollen, spores, diatoms |
+  more:
+    - "**In simple words:** a fossil forms when a dead plant or animal is buried fast and either turns to stone, gets pressed flat, leaves its print, or is sealed in resin, ice or tar."
+    - "**Memory line:** *'Pet Cats Imitate Model Actors Freely'* = Petrifaction, Compression, Impression, Mould and cast, Amber, Freezing. Indian examples to quote: the fossil wood park at Thiruvakkarai (Tamil Nadu) and the Rajmahal Hills plant fossils (Jharkhand)."
+2026-007-q13:
+  a: |
+    **Aestivation** is the arrangement of sepals or petals in a flower bud in relation to one another.
+
+    | Type | Arrangement | Example |
+    |---|---|---|
+    | **Valvate** | Margins just touch, no overlap | Calyx of *Hibiscus*, *Calotropis*, mustard petals |
+    | **Twisted (contorted)** | One margin of each petal overlaps the next, the other is overlapped; regular spiral | Corolla of *Hibiscus* (china rose), cotton, lady's finger |
+    | **Imbricate** | Irregular overlap: one petal fully outside, one fully inside, three with one margin in and one out | *Cassia*, gulmohar, *Caesalpinia* |
+    | **Quincuncial** | A kind of imbricate: two outer, two inner, one half in and half out | Calyx of guava, *Ipomoea* |
+    | **Vexillary (descending imbricate)** | Large posterior standard overlaps two wings, which overlap two fused keel petals | Pea, bean (Papilionaceae) |
+
+    **Illustration:** draw each as a floral cross-section, five arcs in a circle. Valvate: arcs end to end. Twisted: each arc tucked under the next like a fan. Imbricate: one arc outside, one inside. Vexillary: one big arc at the top covering two side arcs, which cover two joined lower arcs.
+  more:
+    - "**In simple words:** aestivation is how the petals are folded and packed inside a closed bud, like the way you fold the flaps of a box."
+    - "**Memory line:** *Valvate = edges kiss; Twisted = pinwheel; Imbricate = messy overlap; Vexillary = flag on top (pea).* Aestivation is a family character, so it is used in floral formulae and identification."
+2026-007-q14:
+  a: |
+    **Bentham and Hooker's system** (*Genera Plantarum*, 1862 to 1883) is a **natural system** for seed plants: Dicotyledons (Polypetalae, Gamopetalae, Monochlamydeae), Gymnospermae and Monocotyledons; 202 families.
+
+    **Merits**
+    - Based on **actual study of specimens** at Kew, so descriptions are accurate.
+    - Very **practical for identification**; followed in most Indian and Commonwealth herbaria and floras.
+    - Uses many characters together, so related plants come together.
+    - **Ranales placed first**, which agrees with modern views that they are primitive.
+    - Monocots placed after dicots.
+    - Gave importance to small, sharply defined families (called orders).
+
+    **Demerits**
+    - **Not phylogenetic**: the authors believed in fixity of species; evolution is not reflected.
+    - **Gymnosperms placed between dicots and monocots**, which is unnatural.
+    - **Monochlamydeae is artificial**: it separates related families (e.g. those close to Caryophyllaceae).
+    - Advanced families such as **Orchidaceae placed early** among monocots; Asteraceae placed at the beginning of Gamopetalae.
+    - Related families like Liliaceae and Amaryllidaceae kept apart only on ovary position.
+    - No account of algae, fungi, bryophytes, pteridophytes.
+  more:
+    - "**In simple words:** it is the best 'field guide' system: easy to use for naming a plant. But it arranges plants by looks, not by who evolved from whom."
+    - "**Memory line for the dicot classes:** *'Poly-Gamo-Mono'* (free petals, fused petals, one whorl). **Biggest single flaw to quote:** gymnosperms sandwiched between dicots and monocots."
+2026-007-q15:
+  a: |
+    **Orchidaceae** is regarded as the most advanced monocot family because its flowers show extreme specialisation.
+
+    - **Zygomorphic flowers** with one petal modified into a showy **labellum (lip)** as a landing platform.
+    - **Resupination:** the flower twists 180° so the lip comes to the lower side.
+    - **Reduction in stamens:** only one (or two) fertile stamen.
+    - **Gynostemium (column):** stamen fused with style and stigma.
+    - **Rostellum:** a sterile stigma lobe that prevents self-pollination.
+    - **Pollinia:** pollen united into waxy masses carried whole by the insect.
+    - **Inferior ovary**, tricarpellary, syncarpous, unilocular with parietal placentation.
+    - **Highly specialised insect pollination**, including mimicry and pseudocopulation (*Ophrys*).
+    - **Minute, numerous dust seeds** without endosperm; embryo undifferentiated.
+    - **Mycorrhizal dependence** for germination.
+    - **Epiphytic habit** with velamen roots and pseudobulbs; some saprophytic.
+    - One of the largest families, showing successful adaptive radiation.
+  more:
+    - "**In simple words:** an orchid flower is a precision machine. Its parts are fused, reduced and shaped so that one right insect picks up the whole pollen packet and delivers it to the next flower."
+    - "**Rule behind the answer:** in flowers, *fusion, reduction, zygomorphy and inferior ovary* are advanced characters. Orchids have all four. Examples: *Vanda*, *Dendrobium*, and *Vanilla* (the commercially important orchid)."
+2026-007-q16:
+  a: |
+    | Item | Detail |
+    |---|---|
+    | **Binomial** | *Hevea brasiliensis* (Willd. ex A. Juss.) Müll. Arg. |
+    | **Common name** | Para rubber |
+    | **Family** | Euphorbiaceae |
+    | **Native** | Amazon basin, Brazil |
+    | **Useful part** | **Latex** from the bark of the trunk |
+
+    **Morphology of the useful part**
+    - The tree is tall and deciduous with trifoliate leaves.
+    - Latex is produced in **articulated laticiferous vessels** arranged in concentric rings in the **secondary phloem (soft bark)**.
+    - The vessels run in a slight right-handed spiral, so the tapping cut is made sloping from high left to low right, without injuring the cambium.
+    - Latex is a white, milky emulsion with 30 to 40% rubber (**cis-1,4-polyisoprene**).
+    - Trees are tapped from about the 6th or 7th year; latex is coagulated with formic or acetic acid and made into sheets.
+
+    **Uses**
+    - Tyres and tubes (the largest use).
+    - Footwear, belts, hoses, gloves, balloons, foam mattresses.
+    - Electrical insulation, adhesives, erasers.
+    - Vulcanised with sulphur to improve strength and elasticity.
+    - Rubber wood for furniture; seed oil for soap and paint.
+
+    Kerala produces the major share of India's natural rubber.
+  more:
+    - "**In simple words:** the rubber tree carries milk-like latex in tiny pipes in its bark. A thin slanting cut lets the latex drip into a cup, and that latex becomes rubber."
+    - "**Facts to add for marks:** Rubber Board is at Kottayam; Rubber Research Institute of India is at Puthuppally, Kottayam; RRII 105 is the famous high-yielding clone; vulcanisation was discovered by Charles Goodyear."
+2026-007-q17:
+  a: |
+    | Point | **In-situ conservation** | **Ex-situ conservation** |
+    |---|---|---|
+    | Meaning | Protecting species **in their natural habitat** | Protecting species **outside their natural habitat** |
+    | Target | Whole ecosystem and all its species | Selected, usually threatened, species |
+    | Evolution | Continues naturally | Largely halted |
+    | Cost | Cheaper per species | Costly |
+
+    **In-situ methods**
+    - **National parks** (e.g. Silent Valley, Eravikulam).
+    - **Wildlife sanctuaries** (e.g. Periyar, Wayanad).
+    - **Biosphere reserves** with core, buffer and transition zones (e.g. Nilgiri, Agasthyamala).
+    - **Sacred groves** (kavus of Kerala).
+    - **Biodiversity hotspots**, community and conservation reserves, Ramsar wetlands.
+    - Species projects: Project Tiger, Project Elephant.
+
+    **Ex-situ methods**
+    - **Botanical gardens** (JNTBGRI, Palode) and **zoological parks**.
+    - **Seed banks and gene banks** (NBPGR, New Delhi).
+    - **Cryopreservation** in liquid nitrogen at −196 °C.
+    - **Tissue culture** and in-vitro banks.
+    - **Field gene banks**, arboreta, pollen and DNA banks.
+    - **Captive breeding** and reintroduction.
+  more:
+    - "**In simple words:** in-situ means 'save the animal's home, and the animal is saved'. Ex-situ means 'take it to a safe place such as a zoo or seed bank' when its home is no longer safe."
+    - "**Memory line:** *In-situ = In the site (park, sanctuary, reserve, grove). Ex-situ = Exit the site (zoo, garden, seed bank, cryo).* Best answer ends by saying both are complementary: ex-situ stock is used to restore wild populations."
+2026-007-q18:
+  a: |
+    **Disaster management** is a continuous cycle of measures taken before, during and after a disaster to reduce loss of life and property.
+
+    **Before the disaster**
+    1. **Prevention:** stopping the hazard from becoming a disaster (no building on flood plains, land-use zoning).
+    2. **Mitigation:** reducing the impact (embankments, earthquake-resistant buildings, mangrove belts, slope stabilisation).
+    3. **Preparedness:** early warning systems, evacuation plans, mock drills, stockpiles, training, awareness.
+
+    **During the disaster**
+    4. **Response:** search and rescue, first aid, evacuation, relief camps, food, water, sanitation, restoring communication.
+
+    **After the disaster**
+    5. **Recovery (rehabilitation):** restoring basic services, livelihoods, temporary housing, health and counselling.
+    6. **Reconstruction:** permanent rebuilding on the 'build back better' principle, feeding lessons back into prevention.
+
+    **Institutions in India:** Disaster Management Act, 2005; NDMA (chaired by the Prime Minister), SDMA (Chief Minister), DDMA (District Collector); NDRF for response.
+  more:
+    - "**In simple words:** disaster management is a circle: get ready before, save lives during, rebuild better after, and then get ready again."
+    - "**Memory line:** *'P-M-P-R-R-R'* = Prevention, Mitigation, Preparedness, Response, Recovery, Reconstruction. Quote the 2018 Kerala floods and the Rebuild Kerala Initiative as the example of 'build back better'."
+2026-007-q19:
+  a: |
+    **Xerophytes** are plants adapted to dry habitats. They absorb more water, lose less, and store what they get.
+
+    **Morphological adaptations**
+    - **Roots:** deep tap roots (*Prosopis*) or wide shallow roots (cacti); many root hairs.
+    - **Stem:** stunted, woody; **succulent** and green in *Opuntia*, *Euphorbia*; flattened as **phylloclades** or cladodes (*Asparagus*).
+    - **Leaves:** small, scale-like or absent; changed into **spines** (*Opuntia*); needle-like (*Pinus*); fleshy (*Aloe*); rolled (*Ammophila*); petiole becomes a **phyllode** (*Acacia auriculiformis*).
+    - Surface with thick wax, shiny cuticle or dense hairs.
+    - **Ephemerals** finish the life cycle in the short wet season.
+
+    **Anatomical adaptations**
+    - Very **thick cuticle**; multilayered epidermis (*Nerium*).
+    - **Sunken stomata** in pits lined with hairs (*Nerium*), mostly on the lower surface.
+    - Sclerenchymatous **hypodermis**.
+    - Well-developed **palisade**, compact mesophyll, few air spaces.
+    - **Water-storage parenchyma** with mucilage in succulents.
+    - **Bulliform (motor) cells** that roll the leaf in grasses.
+    - Well-developed vascular and mechanical tissue.
+
+    **Physiological:** CAM photosynthesis (stomata open at night), high osmotic concentration of cell sap.
+  more:
+    - "**In simple words:** a desert plant behaves like a careful traveller with little water: it finds more (long roots), carries a bottle (fleshy stem), and stops leaks (waxy skin, hidden stomata, no leaves)."
+    - "**Memory line:** *'Deep roots, fat stems, tiny leaves, sunk stomata, thick skin'*. Draw a T.S. of *Nerium* leaf showing multilayered epidermis and a stomatal pit with hairs; examiners look for this diagram."
+2026-007-q21:
+  a: |
+    | Feature | Cyclic photophosphorylation | Non-cyclic photophosphorylation |
+    |---|---|---|
+    | Photosystems | **PS I only** (P700) | **PS I and PS II** (P700 and P680) |
+    | Electron path | Electron returns to the **same** P700 | Electron does **not** return; moves water → PS II → PS I → NADP⁺ (Z-scheme) |
+    | First electron donor | P700 itself | Water |
+    | Final acceptor | P700 | NADP⁺ |
+    | Photolysis of water | No | Yes |
+    | Oxygen | Not evolved | Evolved |
+    | NADPH | Not formed | Formed |
+    | Products | **ATP only** | **ATP + NADPH + O₂** |
+    | Site | Stroma lamellae | Grana lamellae |
+    | Occurs when | Light above 680 nm, low CO₂, extra ATP needed; main route in photosynthetic bacteria | Normal conditions in green plants |
+    | Effect of DCMU | Not inhibited | Inhibited |
+  more:
+    - "**In simple words:** in the cyclic path the electron runs round a loop and only charges the ATP 'battery'. In the non-cyclic path the electron takes a one-way trip from water to NADP, giving ATP, NADPH and oxygen."
+    - "**Why both?** The Calvin cycle needs 3 ATP for every 2 NADPH. Non-cyclic flow gives them in roughly equal amounts, so cyclic flow tops up the extra ATP. **Memory line:** *Cyclic = Circle = only ATP*."
+2026-007-q22:
+  a: |
+    A **biological clock** is an internal, self-sustaining time-keeping mechanism that makes living things repeat activities at regular intervals, even without outside cues. Rhythms of about 24 hours are **circadian rhythms**.
+
+    **Features**
+    - **Endogenous:** continues under constant light or darkness (free-running period close to, but not exactly, 24 hours).
+    - **Entrainable:** reset by light and temperature signals (through phytochrome and cryptochrome).
+    - **Temperature compensated:** the period hardly changes with temperature.
+
+    **Examples in plants**
+    - **Sleep movements (nyctinasty)** of leaves in bean, *Mimosa*, *Albizia*, tamarind (first recorded by de Mairan, 1729).
+    - **Opening and closing of flowers** at fixed hours: four o'clock plant (*Mirabilis*), night-blooming *Cestrum*, lotus (Linnaeus's 'flower clock').
+    - **Stomatal opening and closing** rhythm.
+    - Daily rhythm of **scent and nectar** release timed to pollinators.
+    - Rhythm in **enzyme activity and gene expression** (e.g. CAB genes peak before dawn).
+    - **Photoperiodic flowering:** the clock measures day length (short-day and long-day plants).
+    - Rhythmic spore discharge in *Pilobolus*; luminescence in *Gonyaulax*.
+  more:
+    - "**In simple words:** plants have a built-in watch. A bean plant kept in a dark cupboard still raises its leaves at 'morning' and droops them at 'night' for several days."
+    - "**Why it helps:** the plant can get ready before sunrise (switch on photosynthesis genes) and open flowers exactly when its pollinator is flying. The 2017 Nobel Prize in Medicine went to work on the molecular clock, a neat current-affairs link."
+2026-007-q23:
+  a: |
+    **Secondary metabolites** are organic compounds made by plants that are **not directly needed** for growth, development or reproduction (unlike primary metabolites such as sugars, amino acids and nucleic acids). They are made from primary metabolites and are often restricted to particular plant groups.
+
+    | Class | Examples |
+    |---|---|
+    | **Alkaloids** (contain nitrogen) | Morphine, quinine, nicotine, caffeine |
+    | **Terpenoids** | Menthol, rubber, carotenoids, essential oils, taxol |
+    | **Phenolics** | Tannins, lignin, flavonoids, anthocyanins |
+    | **Glycosides** | Digoxin, cyanogenic glycosides, saponins |
+
+    **Why plants make them**
+    - **Defence against herbivores:** bitter, toxic or indigestible (nicotine, tannins).
+    - **Defence against microbes:** phytoalexins and antifungal phenolics.
+    - **Attracting pollinators and seed dispersers:** flower pigments and scents.
+    - **Competition (allelopathy):** juglone of walnut suppresses neighbours.
+    - **Protection from stress:** flavonoids screen UV; antioxidants; waxes reduce water loss.
+    - **Mechanical strength:** lignin.
+    - **Signalling:** flavonoids attract *Rhizobium* to legume roots.
+
+    They are useful to people as drugs, dyes, spices, perfumes, rubber and insecticides.
+  more:
+    - "**In simple words:** a plant cannot run away or shout. Secondary metabolites are its chemical language and weapons: bitter poison for enemies, colour and perfume for friends."
+    - "**Memory line:** *'A-T-P-G'* = Alkaloids, Terpenoids, Phenolics, Glycosides. Everyday examples: the kick in coffee (caffeine), the heat of chilli (capsaicin), and the bitterness of neem (azadirachtin) are all plant defences."
+2026-007-q24:
+  a: |
+    **Components of a chromosome**
+    - **DNA:** one long double-stranded molecule per chromatid.
+    - **Histone proteins:** basic proteins H1, H2A, H2B, H3, H4.
+    - **Non-histone proteins:** scaffold proteins, enzymes, condensins.
+    - A little RNA.
+    - DNA + proteins = **chromatin**.
+    - Visible parts at metaphase: two **chromatids**, **centromere** (primary constriction) with kinetochores, **telomeres**, sometimes a secondary constriction and satellite.
+
+    **Levels of packing (about 2 m of DNA into a nucleus of ~6 µm)**
+    1. **DNA double helix:** 2 nm wide.
+    2. **Nucleosome:** 146 bp of DNA wrapped 1¾ turns around a **histone octamer** (two each of H2A, H2B, H3, H4); joined by linker DNA: the 'beads on a string', **10 nm fibre**.
+    3. **Solenoid:** H1 pulls nucleosomes into a coil of about 6 per turn: **30 nm fibre**.
+    4. **Looped domains:** the 30 nm fibre forms loops attached to a non-histone protein **scaffold**: about 300 nm.
+    5. **Further coiling** by condensins gives the chromatid of about 700 nm.
+    6. **Metaphase chromosome:** two chromatids, about 1400 nm wide, the most condensed form, visible under the light microscope.
+
+    Overall packing is roughly 10,000-fold.
+  more:
+    - "**In simple words:** DNA is a very long thread. The cell winds it on protein spools (histones), coils the string of spools, loops the coil, and coils it again until it becomes a short thick rod that can be seen and moved."
+    - "**Numbers to remember:** *2 → 10 → 30 → 300 → 700 → 1400 nm*. Why bother packing? A short, tight rod can be pulled apart in cell division without tangling or breaking."
+2026-007-q25:
+  a: |
+    **Law of independent assortment (Mendel's second law):** when two or more pairs of characters are considered together, the alleles of one pair separate into gametes **independently** of the alleles of the other pair.
+
+    **Principle**
+    - It rests on **meiosis**: at metaphase I each homologous pair lines up on the equator at random, without regard to the other pairs.
+    - So the maternal or paternal chromosome of one pair may go to either pole with either member of another pair.
+    - It holds for genes on **different chromosomes** (or far apart on the same one); linked genes do not obey it.
+
+    **Example:** pea plant RrYy (round yellow)
+    - Gametes: RY, Ry, rY, ry in equal numbers (1:1:1:1).
+    - F2 phenotypic ratio: **9 round yellow : 3 round green : 3 wrinkled yellow : 1 wrinkled green**.
+    - Two new combinations (round green, wrinkled yellow) appear.
+
+    **How it gives high variability**
+    - With n pairs of chromosomes, the number of gamete types = **2ⁿ**.
+    - Pea (n = 7): 2⁷ = 128 types. Humans (n = 23): 2²³ ≈ 8.4 million types.
+    - Random fusion of gametes: 2²³ × 2²³ ≈ 70 trillion possible zygotes.
+    - **Crossing over** in prophase I adds still more new combinations.
+  steps:
+    - "**Step 1. Write the parent's genotype.** Take a pea plant heterozygous for two genes: **RrYy**."
+    - "**Step 2. Separate each gene pair.** R and r go to different gametes. Y and y go to different gametes."
+    - "**Step 3. Combine freely.** R can go with Y or y; r can go with Y or y. Gametes: **RY, Ry, rY, ry**, each ¼."
+    - "**Step 4. Make the 4 × 4 Punnett square.** 16 boxes give 9 R_Y_ : 3 R_yy : 3 rrY_ : 1 rryy."
+    - "**Step 5. Generalise.** 2 gene pairs → 2² = 4 gamete types. n pairs → **2ⁿ** types. For humans, 2²³ = 8,388,608."
+    - "**Check.** 9 + 3 + 3 + 1 = 16 = 4 × 4 boxes. Each single trait still gives 12 : 4 = 3 : 1, as the law of segregation demands."
+  more:
+    - "**In simple words:** which shirt you pick does not decide which trousers you pick. In the same way, the gene for seed shape is handed out without caring which gene for seed colour goes along."
+    - "**Shirt-and-trouser maths:** 2 shirts × 2 trousers = 4 outfits. With 23 such choices you get over 8 million outfits. That is why brothers and sisters from the same parents look different."
+2026-007-q26:
+  a: |
+    **B-DNA** is the common form of DNA in cells; its structure was proposed by **Watson and Crick (1953)** using X-ray data of Franklin and Wilkins.
+
+    - Two **polynucleotide strands** wound around a common axis as a **right-handed double helix**.
+    - Strands are **antiparallel**: one runs 5′→3′, the other 3′→5′.
+    - **Backbone** of sugar (deoxyribose) and phosphate on the outside, joined by 3′–5′ **phosphodiester bonds**.
+    - **Bases inside**, stacked flat and perpendicular to the axis.
+    - **Complementary pairing:** A = T (2 hydrogen bonds), G ≡ C (3 hydrogen bonds); a purine always pairs with a pyrimidine, so the width is uniform.
+    - This explains **Chargaff's rule:** A = T, G = C, and A + G = T + C.
+    - **Diameter:** 20 Å (2 nm).
+    - **Rise per base pair:** 3.4 Å (0.34 nm).
+    - **Pitch:** 34 Å (3.4 nm) with about **10 base pairs per turn** (10.5 in solution).
+    - **Major and minor grooves** alternate; proteins read the bases through the grooves.
+    - Stabilised by hydrogen bonds and **base-stacking** (hydrophobic) forces.
+    - Occurs at high humidity (about 92%) and low salt.
+  more:
+    - "**In simple words:** B-DNA is a twisted ladder. The side rails are sugar and phosphate, the rungs are base pairs, and A always holds hands with T, G with C."
+    - "**Numbers to remember: '2, 0.34, 3.4, 10'** = 2 nm wide, 0.34 nm between rungs, 3.4 nm per turn, 10 rungs per turn. Because each strand fixes the other, the cell can copy DNA by separating the strands and filling in the partners."
+2026-007-q27:
+  a: |
+    In eukaryotes the primary transcript (**pre-mRNA or hnRNA**) is processed in the nucleus before it becomes mature mRNA.
+
+    1. **5′ capping**
+       - A **7-methylguanosine** is added to the 5′ end by an unusual 5′–5′ triphosphate link (guanylyl transferase, methyl transferase).
+       - Protects from exonucleases, helps export, and is recognised by the ribosome for translation.
+    2. **3′ polyadenylation (tailing)**
+       - The transcript is cut 10 to 30 nucleotides after the signal **AAUAAA**.
+       - **Poly-A polymerase** adds about 200 adenine residues without a template.
+       - Gives stability, helps export and translation.
+    3. **Splicing**
+       - **Introns** (non-coding) are removed and **exons** joined.
+       - Done by the **spliceosome** (snRNPs U1, U2, U4, U5, U6) at GU…AG boundaries, through a **lariat** intermediate.
+       - **Alternative splicing** gives different proteins from one gene.
+    4. **RNA editing** (in some transcripts)
+       - Bases are changed, inserted or deleted, e.g. C → U in apolipoprotein B mRNA.
+    5. **Base methylation** at internal adenines (m⁶A).
+
+    The mature mRNA (cap + exons + poly-A tail) then leaves through the nuclear pore.
+  more:
+    - "**In simple words:** the first RNA copy is a rough draft. The cell puts a cap on its head, a tail at its end, and cuts out the junk in the middle before sending it out to make protein."
+    - "**Memory line:** *'Cap, Tail, Splice'*. Think of editing a film: add the title (cap), add end credits (tail), and cut the unwanted scenes (introns). Prokaryotes skip all this because they have no introns and no nucleus."
+2026-007-q28:
+  a: |
+    **Cytodifferentiation** is the process by which undifferentiated cells of a callus or suspension culture change into **specialised cells**, such as tracheary elements (xylem), sieve elements (phloem) or chlorophyll-containing cells. Xylem formation (xylogenesis) is the commonest, studied in the *Zinnia* mesophyll cell system.
+
+    **Chemical factors inducing it**
+    - **Auxins (IAA, NAA, 2,4-D):** the main factor for xylem formation; low auxin favours phloem, higher auxin favours xylem.
+    - **Cytokinins (kinetin, BAP):** act with auxin; the auxin-to-cytokinin ratio decides the result.
+    - **Sucrose:** about 2% favours xylem, about 4% favours phloem, around 3% gives both with a cambium between (Wetmore and Rier).
+    - **Gibberellins:** with auxin, promote xylem fibres and lignification.
+    - **Ethylene** and **brassinosteroids:** promote tracheary element formation.
+    - **Calcium, nitrogen source and cyclic AMP** also modify the response.
+
+    **Physical factors** such as light, temperature and pH play a supporting role.
+  more:
+    - "**In simple words:** a callus is a lump of 'blank' cells. Cytodifferentiation is when some of those blank cells take up a job, for example becoming water pipes (xylem)."
+    - "**Rule to quote:** *more auxin and less sugar → xylem; less auxin and more sugar → phloem*. Classic proof: a bud grafted into lilac callus made xylem below it, and auxin plus sugar in agar could replace the bud."
+2026-007-q29:
+  a: |
+    **Haploids** have the gametic chromosome number (n). Doubling them with colchicine gives fully homozygous **doubled haploids** in one generation.
+
+    **In vivo methods**
+    - **Parthenogenesis:** embryo from an unfertilized egg (gynogenesis).
+    - **Androgenesis in vivo:** egg nucleus eliminated, embryo from the male nucleus.
+    - **Polyembryony (twin seedlings):** one of the twins may be haploid.
+    - **Wide (distant) hybridisation and chromosome elimination:** *Hordeum vulgare* × *H. bulbosum* (**bulbosum method**); wheat × maize.
+    - **Delayed or irradiated pollen**, alien cytoplasm, chemical or temperature shock.
+    - **Haploid inducer lines:** maize Stock 6; *indeterminate gametophyte (ig)* gene.
+
+    **In vitro methods**
+    - **Anther culture:** first by **Guha and Maheshwari (1964)** in *Datura innoxia*; anthers at the uninucleate microspore stage cultured to give embryoids or callus.
+    - **Isolated microspore (pollen) culture:** avoids diploid anther wall tissue.
+    - **Ovary and ovule culture (gynogenesis):** from unfertilized egg cells; used in onion, sugar beet.
+    - **Embryo rescue** after the bulbosum cross.
+
+    **Uses:** quick pure lines, detection of recessive mutations, mapping, shortening of breeding time.
+  more:
+    - "**In simple words:** a haploid plant has only one set of chromosomes, like a book with single pages. Double it and you get a perfectly pure line at once, instead of selfing for six or seven generations."
+    - "**Names to remember:** *Guha and Maheshwari, Datura, 1964* (anther culture) and *Kasha and Kao, 1970* (bulbosum method in barley). Both are Indian-linked success stories that examiners like to see."
+2026-007-q30:
+  a: |
+    **Restriction endonucleases** are bacterial enzymes that recognise a specific short DNA sequence and cut both strands at or near it. They are called **molecular scissors**.
+
+    **Why they are indispensable**
+    - **Site-specific cutting:** Type II enzymes cut within a fixed 4 to 8 bp **palindromic** recognition site, so the fragments are predictable and reproducible.
+    - **Isolating the gene of interest:** the desired gene can be cut out of the genome.
+    - **Opening the vector:** the same enzyme cuts the plasmid at a single site.
+    - **Sticky ends:** staggered cuts (e.g. *Eco*RI at G↓AATTC) leave single-stranded overhangs; gene and vector cut with the same enzyme have **complementary ends** that pair, and DNA ligase seals them to give recombinant DNA.
+    - **Blunt ends** (e.g. *Sma*I) can also be joined with linkers.
+    - **Restriction mapping**, RFLP, DNA fingerprinting, and checking clones all depend on them.
+
+    **Other points**
+    - Bacteria use them to destroy phage DNA; their own DNA is protected by methylation (restriction-modification system).
+    - **Naming:** *Eco*RI = *Escherichia coli*, strain R, first enzyme.
+    - Nobel Prize 1978: Arber, Smith and Nathans.
+    - Without them DNA could only be broken randomly, and joining a gene to a vector would be impossible.
+  more:
+    - "**In simple words:** to paste a gene into a plasmid you must cut both at exact places so the edges fit. Restriction enzymes are scissors that always cut at the same 'word' in the DNA."
+    - "**Picture it:** *Eco*RI cuts like a zig-zag, leaving matching tabs (AATT) on both pieces, like jigsaw edges. Any two pieces cut by *Eco*RI can click together. **Scissors = restriction enzyme, glue = ligase.**"
+2026-007-q31:
+  a: |
+    **Biolistics** (biological ballistics, particle bombardment or **gene gun** method) is a direct gene-transfer technique in which DNA-coated microscopic particles of **gold or tungsten** (1 to 3 µm) are shot at high speed into intact cells or tissues. It was developed by **Sanford and co-workers (1987)**.
+
+    **Principle:** DNA is precipitated on the particles with calcium chloride and spermidine; the particles are accelerated by high-pressure **helium** under partial vacuum, pass through the cell wall and membrane, and the DNA is released and integrates into the genome.
+
+    **Applications**
+    - **Transformation of monocots** (rice, wheat, maize, sugarcane) which are not easily infected by *Agrobacterium*.
+    - **Chloroplast and mitochondrial transformation** (transplastomic plants).
+    - Transformation of **intact tissues**: embryos, meristems, callus, pollen, without making protoplasts.
+    - **Transient expression studies** to test promoters and gene constructs.
+    - Production of **transgenic crops**: Bt maize, herbicide-tolerant soybean, Golden Rice lines.
+    - **DNA vaccines and gene therapy** research in animals (delivery into skin).
+    - Transformation of fungi, algae and bacteria.
+    - Delivery of **CRISPR-Cas** components for genome editing.
+
+    **Limits:** costly equipment, multiple gene copies, tissue damage, lower stable transformation frequency.
+  more:
+    - "**In simple words:** biolistics is literally shooting genes into cells. Tiny gold bullets are coated with DNA and fired into plant tissue; some cells keep the DNA and grow into transgenic plants."
+    - "**When to choose it:** *Agrobacterium* is the natural 'postman' but it refuses many cereals and cannot enter chloroplasts. The gene gun has no such host limit. **Memory line:** *Gold + Gun + Helium = Gene in*."
+2026-007-q32:
+  a: |
+    **Ikebana** ('living flowers', also called *kado*, 'the way of flowers') is the traditional **Japanese art of flower arrangement**. It is unique for the following reasons.
+
+    - **Line over mass:** the beauty lies in the line of stems, branches and leaves, not in a mass of blooms as in Western arrangements.
+    - **Symbolism of three main lines:** **Shin** (heaven, the tallest), **Soe** (man, about two-thirds) and **Hikae or Tai** (earth, about one-third), arranged as a scalene triangle.
+    - **Asymmetry and empty space (ma)** are part of the design.
+    - **Minimalism:** few materials; even buds, dry twigs, moss and seed pods are used.
+    - **Spiritual base:** began with Buddhist flower offerings in the 6th century; practised as a calm, meditative discipline.
+    - **Harmony with season and container:** the vase and the season are part of the composition.
+    - **Tools:** the **kenzan** (pin holder) and shallow containers.
+    - **Styles and schools:** Rikka (formal standing), Shoka or Seika, Nageire (thrown-in, tall vase), **Moribana** (piled-up, shallow dish), Jiyuka (free style); schools include Ikenobo, Ohara and Sogetsu.
+
+    So Ikebana is a disciplined art form that expresses nature and philosophy, not just decoration.
+  more:
+    - "**In simple words:** a Western bouquet says 'look how many flowers'. Ikebana says 'look at this one branch, this one bud, and the space around them'."
+    - "**Memory line:** *Shin-Soe-Hikae = Heaven-Man-Earth = tall-medium-short*. Sketch three lines of different heights rising from a shallow dish at different angles; that sketch shows the examiner you understand the principle."
+2026-007-q33:
+  a: |
+    **Foliar spray (foliar feeding)** is the application of nutrients, growth regulators or pesticides in dilute solution directly on the leaves, where they are absorbed through the cuticle and stomata.
+
+    **Benefits**
+    - **Quick response:** nutrients are absorbed within hours, so deficiency is corrected fast.
+    - **Best for micronutrients:** zinc, iron, boron, manganese, copper needed in small amounts.
+    - **Bypasses soil problems:** useful when nutrients are fixed in alkaline, acidic, saline, waterlogged or dry soils.
+    - **High use efficiency and low dose:** little loss by leaching or fixation.
+    - **Lower cost and less pollution** of soil and groundwater.
+    - **Uniform application** over the crop.
+    - Useful when **roots are damaged or inactive** (cold, drought, nematodes) and at **critical stages** (flowering, grain filling).
+    - **Combined sprays:** can be mixed with compatible pesticides and growth regulators, saving labour.
+    - Improves **yield and quality**, e.g. 2% urea or DAP spray on pulses, boron for fruit set, calcium for bitter pit in apple.
+    - Essential for **epiphytes, orchids and hydroponic or protected crops**.
+
+    **Limits:** only small quantities can be given; leaf scorch at high concentration; wash-off by rain; it supplements, not replaces, soil application.
+  more:
+    - "**In simple words:** foliar spray is like giving medicine by injection instead of by mouth. It reaches the plant fast and in a small dose, without going through the soil."
+    - "**Practical tips to add:** spray in the cool morning or evening, add a sticker or wetting agent, and keep urea at about 1 to 2% to avoid scorching. Example: yellowing of rice in zinc-deficient soils is corrected with 0.5% zinc sulphate spray."
+2026-007-q34:
+  a: |
+    **Selection** is choosing the best plants from a population as parents of the next generation. It works only when the differences are **heritable**.
+
+    **Genetic basis**
+    - **Phenotype = Genotype + Environment** (P = G + E + G×E). Only the genetic part is passed on.
+    - **Selection creates no new variation**; it only sorts and concentrates favourable genes already present.
+    - **Johannsen's pure line theory (1903):** in the self-pollinated bean (Princess variety), selection was effective in a mixed population (it separated different pure lines), but **ineffective within a pure line**, because the remaining variation was only environmental.
+    - **Self-pollinated crops:** plants are homozygous; a landrace is a mixture of homozygous lines; selection isolates the best line (pure line selection) or a group of similar lines (mass selection).
+    - **Cross-pollinated crops:** plants are heterozygous; selection raises the **frequency of favourable alleles** in the population; inbreeding must be avoided.
+    - **Heritability (h²)** = genetic variance ÷ phenotypic variance. High heritability means selection on appearance is reliable.
+    - **Response to selection: R = h² × S** (S = selection differential). **Genetic advance** depends on heritability, variability and selection intensity.
+    - **Additive gene action** is fixed by selection; dominance and epistasis are not.
+    - Qualitative traits (few genes) respond quickly; quantitative, polygenic traits respond slowly.
+  more:
+    - "**In simple words:** picking the tallest plants helps only if they are tall because of their genes, not because they got more manure. Selection is a sieve; it cannot add anything that is not already in the mix."
+    - "**Number example:** population mean 50 g, selected parents average 60 g, so S = 10 g. If h² = 0.4, the gain R = 0.4 × 10 = 4 g, and the next generation averages about 54 g. Quote Johannsen's bean experiment as the proof."
+2026-007-q35:
+  a: |
+    **Social forestry** is raising trees outside traditional forests, on community, village, roadside and private land, by and for the people (term popularised by the National Commission on Agriculture, 1976). **Agroforestry** deliberately grows trees with crops and/or livestock on the same land.
+
+    **How they enhance forest and tree cover**
+    - Bring **wastelands, farm bunds, roadsides, canal banks and railway sides** under trees.
+    - Components: **farm forestry, community woodlots, extension (strip) forestry, urban forestry**, recreation forestry.
+    - Meet local needs of **fuelwood, fodder, small timber and fruit**, so pressure on natural forests falls.
+    - Trees Outside Forests account for a large share of India's tree cover reported by the Forest Survey of India; they move the country towards the **33% cover goal** of the National Forest Policy, 1988.
+    - India adopted a **National Agroforestry Policy in 2014**, the first country to do so; supported by the Sub-Mission on Agroforestry ('Har Medh Par Ped').
+
+    **How they help carbon sequestration**
+    - Trees store carbon in **wood, roots and litter** and raise **soil organic carbon**.
+    - Agroforestry systems store far more carbon per hectare than sole crops.
+    - Wood replaces fossil fuel and energy-intensive materials.
+    - Supports India's Paris pledge of an **additional carbon sink of 2.5 to 3 billion tonnes CO₂ equivalent by 2030**.
+
+    **Other gains:** soil and water conservation, income and jobs, shade and microclimate, biodiversity. Kerala **homegardens** are a classic agroforestry system.
+
+    **Cautions:** monocultures of eucalyptus, market and felling-permit hurdles, and weak community participation need attention.
+  more:
+    - "**In simple words:** India cannot find much new land for forests. So the idea is to put trees wherever people live and farm: on field edges, roadsides and village commons. Every such tree adds green cover and locks away carbon."
+    - "**Memory line for social forestry:** *'F-C-E-U'* = Farm, Community, Extension, Urban. Example to quote: poplar with wheat in Punjab and Haryana, and the multi-storey coconut, pepper, jack and banana homegardens of Kerala."
+2026-007-q36:
+  a: |
+    **Joint Forest Management (JFM)** is a partnership in which the **Forest Department and local communities jointly protect and manage forests** and share the benefits.
+
+    **Background**
+    - Roots in the **Arabari experiment** (West Bengal, 1972, A. K. Banerjee) and Sukhomajri (Haryana).
+    - Based on the **National Forest Policy, 1988**; launched by the Government of India circular of **1 June 1990**; revised guidelines in 2000 and 2002.
+    - Works through village committees: Forest Protection Committees, **Vana Samrakshana Samithi (VSS)** and Eco-Development Committees in Kerala.
+
+    **Significance**
+    - **Regeneration of degraded forests** through social fencing and protection.
+    - **Fall in illicit felling, grazing and fire** because villagers guard the forest.
+    - **Benefit sharing:** free NTFPs and a share of the final timber harvest, giving income.
+    - **Livelihood and employment** through plantation work, micro-enterprises and ecotourism.
+    - **Better relations** between forest staff and people; less conflict.
+    - **Women's participation** made mandatory in committees.
+    - **Decentralised, participatory governance** using local knowledge and micro-plans.
+    - Funded and widened through the National Afforestation Programme and Forest Development Agencies.
+    - Over one lakh committees manage more than 20 million hectares.
+
+    **Weaknesses:** limited legal backing, department-dominated committees, and unequal benefit sharing; the Forest Rights Act, 2006 now gives stronger community rights.
+  more:
+    - "**In simple words:** earlier the forest guard protected the forest *from* the villagers. In JFM the villagers protect the forest *with* the guard, and in return they get a share of what the forest gives."
+    - "**Memory line:** *'Care and Share'*. Kerala example to quote: the Periyar Tiger Reserve eco-development committees, where former poachers became forest protectors and guides, and Thenmala ecotourism run with VSS members."
+2026-007-q37:
+  a: |
+    The **Ramsar Convention** is an international treaty for the **conservation and wise use of wetlands**, signed at Ramsar, Iran, on **2 February 1971** (in force 1975). India joined in **1982**. 2 February is World Wetlands Day.
+
+    **Role in biodiversity conservation**
+    - Designates **Wetlands of International Importance (Ramsar sites)** using nine criteria, including support for threatened species, 20,000 or more waterbirds, or important fish stocks.
+    - Protects habitats of **migratory birds** along flyways, fish nurseries, amphibians, turtles, dolphins and rare plants.
+    - The **wise use** principle ties conservation to sustainable use by local people.
+    - The **Montreux Record** lists sites whose ecological character is under threat, drawing priority action.
+    - Promotes international cooperation for shared wetlands and species.
+
+    **Role in forest conservation**
+    - Many Ramsar sites are **forested wetlands**: mangroves (Sundarbans, Bhitarkanika, Pichavaram), freshwater swamp forests and floodplain forests.
+    - Mangroves and peat swamps are rich **blue carbon** stores and protect coasts from cyclones and erosion.
+    - Wetlands recharge groundwater and regulate floods, sustaining neighbouring forests and wildlife.
+    - Site status brings management plans, funds and legal attention (Wetlands (Conservation and Management) Rules, 2017).
+
+    **India and Kerala:** India has the largest number of Ramsar sites in Asia. Kerala's sites are **Ashtamudi, Sasthamkotta and Vembanad-Kol**.
+  more:
+    - "**In simple words:** Ramsar is a world 'honours list' for important wetlands. Once a lake, lagoon or mangrove is on the list, the country promises to look after it and use it wisely."
+    - "**Memory line:** *'Ramsar 71, India 82, Feb 2'*. First Indian sites (1981): Chilika Lake and Keoladeo National Park. Wetlands are called the 'kidneys of the landscape' because they filter water; use that phrase in the conclusion."
+2026-007-q38:
+  a: |
+    **Non-Timber Forest Products (NTFPs)**, also called minor forest produce, are all biological materials other than timber taken from forests: bamboo, cane, honey, wax, lac, gums, resins, tendu leaves, mahua, sal seed, tamarind, medicinal plants, fibres and wild foods.
+
+    **Economic sustainability**
+    - Give **income and seasonal employment** to millions of forest dwellers; for many tribal households NTFPs make up a large part of annual income.
+    - A **safety net in lean seasons** and drought, when farm work is not available.
+    - Need little capital; collection, processing and sale suit **women and landless families**.
+    - Value addition: honey processing, lac, leaf plates, bamboo craft, herbal products.
+    - **State support:** MSP for Minor Forest Produce scheme, **TRIFED**, **Van Dhan Vikas Kendras**; ownership of minor forest produce given to Gram Sabhas under **PESA, 1996** and the **Forest Rights Act, 2006**.
+
+    **Social sustainability**
+    - **Food and nutrition:** tubers, fruits, leafy greens, mushrooms, honey.
+    - **Health:** medicinal plants are the base of tribal medicine.
+    - **Culture and identity:** mahua, sal and bamboo are tied to festivals, rituals and crafts.
+    - **Community institutions:** collective collection and marketing through cooperatives build social cohesion.
+    - Gives people a **stake in keeping the forest standing**, since NTFPs can be harvested without felling trees.
+
+    **Examples:** tendu leaf in Madhya Pradesh and Chhattisgarh; lac in Jharkhand; honey collected by the Kattunaikkan and Cholanaikkan of Kerala; Kani tribe and *arogyapacha* benefit sharing; Vanasree products of the Kerala Forest Department.
+
+    **Concerns:** over-harvesting, exploitation by middlemen and poor storage call for sustainable harvest norms and fair prices.
+  more:
+    - "**In simple words:** for a tribal family the forest is a shop, a kitchen and a pharmacy. NTFPs let them earn and eat from the forest every year without cutting the trees."
+    - "**Memory line:** *'5 F's'* = Food, Fodder, Fuel, Fibre, Pharmacy (medicine). The Kani tribe case is a model answer point: they shared knowledge of *arogyapacha* and received a share of the earnings from the drug 'Jeevani', an early example of access and benefit sharing."
