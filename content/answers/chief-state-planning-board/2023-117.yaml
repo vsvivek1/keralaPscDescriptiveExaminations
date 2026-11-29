@@ -1,0 +1,608 @@
+"2023-117-q2":
+  "a": |
+    **This entry also answers Question 1 (the weir problem), which is missing in the question list.**
+
+    **Q1. Rectangular concrete weir, height H = 10 m, water up to the top, no tension at base.**
+
+    Take unit weight of water = 10 kN/m³ (as given later in this paper) and concrete = 25 kN/m³. Consider 1 m length, base thickness b.
+
+    - Water thrust P = ½ γw H² = ½ × 10 × 10² = **500 kN**, acting at H/3 = 3.33 m above the base.
+    - Weight W = 25 × b × 10 = **250b kN**, acting at b/2.
+    - For no tension, the resultant must pass through the **middle third**: eccentricity e = M/W ≤ b/6.
+    - e = (500 × 10/3) / 250b = 6.667/b.
+    - 6.667/b = b/6, so b² = 40 and **b = 6.32 m**.
+
+    Shortcut: b = H/√S, where S = specific gravity of concrete = 2.5; b = 10/√2.5 = 6.32 m. (With γw = 9.81 kN/m³, b = 6.26 m.)
+
+    **Q2. Depth at minimum specific energy = critical depth y_c = 4 m. Find the maximum discharge per unit width.**
+
+    For a rectangular channel, y_c = (q²/g)^(1/3), so q = √(g y_c³).
+
+    q = √(9.81 × 4³) = √627.84 = **25.06 m³/s per metre width**
+
+    At this state: critical velocity V_c = √(g y_c) = 6.26 m/s, Froude number = 1, and minimum specific energy E = 1.5 y_c = 6 m.
+  "steps":
+  - "**Step 1.** Weir: water thrust P = ½ γw H² = 500 kN at H/3 above the base."
+  - "**Step 2.** Weight W = 25 × b × 10 = 250b kN through the centre of the base."
+  - "**Step 3.** No tension: eccentricity e = (P × H/3)/W must equal b/6 at the limit."
+  - "**Step 4.** 1666.7/(250b) = b/6 gives b² = 40, b = 6.32 m."
+  - "**Step 5.** Channel: minimum specific energy means critical depth, y_c = 4 m."
+  - "**Step 6.** q = √(g y_c³) = √(9.81 × 64) = 25.06 m²/s."
+  "more":
+  - |
+    **In simple words:** Weir: water pushes the wall sideways and the wall's own weight holds it down. The wall must be thick enough that the combined force lands inside the middle third of the base, or the heel will lift. Channel: for a given energy, the flow carries the most water when it runs at the critical depth.
+  - |
+    **Hook:** **No tension = middle third rule; b = H/√S.** **Critical flow: q = √(g y_c³), E = 1.5 y_c.**
+"2023-117-q3":
+  "a": |
+    **Methods of finding depreciation**
+    1. **Straight line method:** equal amount every year = (cost − salvage)/life.
+    2. **Declining (written down) balance method:** a fixed percentage of the book value at the start of each year; rate = 1 − (S/C)^(1/n).
+    3. **Sum of years' digits method:** larger depreciation in early years, in proportion to the remaining life.
+    4. **Sinking fund method:** equal annual deposits that grow with interest to the amount to be replaced.
+    5. **Double declining balance, units of production (machine hour) and annuity methods.**
+
+    **Problem:** cost C = Rs 50,000; life n = 5 years; salvage S = 10 per cent of cost = Rs 5,000.
+
+    **Straight line method**
+    - Annual depreciation = (50,000 − 5,000)/5 = **Rs 9,000**.
+    - Book value after 2 years = 50,000 − 2 × 9,000 = **Rs 32,000**.
+
+    **For comparison**
+    - Declining balance: rate = 1 − (0.1)^(1/5) = 0.369; book value after 2 years = 50,000 × (0.631)² = about **Rs 19,905**.
+    - Sum of years' digits (sum = 15): depreciation = 5/15 and 4/15 of 45,000 = 15,000 and 12,000; book value = **Rs 23,000**.
+  "steps":
+  - "**Step 1.** Find salvage: 10 per cent of 50,000 = 5,000."
+  - "**Step 2.** Depreciable amount = 50,000 − 5,000 = 45,000."
+  - "**Step 3.** Annual depreciation = 45,000/5 = 9,000."
+  - "**Step 4.** Depreciation for 2 years = 18,000."
+  - "**Step 5.** Book value = 50,000 − 18,000 = Rs 32,000."
+  "more":
+  - |
+    **In simple words:** A machine loses value as it gets old. The simplest way is to cut the same amount each year. The machine must fall from 50,000 to 5,000 in 5 years, which is 9,000 a year; after two years it stands at 32,000.
+  - |
+    **Hook:** **Straight line: D = (C − S)/n.** 45,000/5 = 9,000 a year; book value after 2 years = 32,000.
+"2023-117-q4":
+  "a": |
+    A **trapezoidal footing** is a **combined footing** supporting two columns, whose plan is a trapezium (wider at one end).
+
+    **Conditions under which it is preferred**
+    1. Two columns carry **unequal loads** and the **heavier column is near the property line**, so the footing cannot project beyond it.
+    2. Space restriction at **both ends**, so that a rectangular combined footing cannot be extended to bring its centroid under the resultant load.
+    3. Individual footings would **overlap** or the exterior footing would be eccentric because of the boundary.
+    4. Generally when the distance of the resultant from the outer face lies between **L/3 and L/2**.
+
+    **How its dimensions are fixed**
+    1. **Area:** A = (W₁ + W₂ + self weight, about 10 per cent)/safe bearing capacity.
+    2. **Length L:** fixed by the column spacing and the permissible projections at the two ends.
+    3. **Locate the resultant** of the column loads: distance x̄ from one end.
+    4. **Widths a and b:** chosen so that the **centroid of the trapezium coincides with the resultant**, giving uniform soil pressure. Two equations:
+       - Area: (a + b)L/2 = A
+       - Centroid: x̄ = (L/3)(2a + b)/(a + b), measured from the end of width b
+       Solve for a and b; the wider end comes under the heavier column.
+    5. **Depth:** from bending moment, one-way shear and punching shear, treating the footing as an inverted beam under upward soil pressure.
+  "more":
+  - |
+    **In simple words:** When two pillars stand close and the heavier one is right at the plot boundary, one common footing is used. It is made wider under the heavy pillar and narrower under the light one, so the soil is pressed evenly.
+  - |
+    **Hook:** **Heavier column at the boundary = trapezoidal combined footing.** Two equations: area = load/SBC; centroid of trapezium = line of resultant.
+"2023-117-q5":
+  "a": |
+    **Data:** sand 0 to 4 m, clay 4 to 8 m; water table at 3 m. Sand above water table 17 kN/m³; saturated sand 20 kN/m³; saturated clay 18 kN/m³; γw = 10 kN/m³.
+
+    **Effective stress at 8 m**
+    - Total stress σ = 17 × 3 + 20 × 1 + 18 × 4 = 51 + 20 + 72 = **143 kN/m²**
+    - Pore pressure u = 10 × (8 − 3) = **50 kN/m²**
+    - Effective stress σ' = 143 − 50 = **93 kN/m²**
+
+    **With capillary saturation up to 1 m above the water table**
+    - Sand from 2 m to 3 m is now saturated (20 instead of 17 kN/m³).
+    - Total stress σ = 17 × 2 + 20 × 1 + 20 × 1 + 18 × 4 = 34 + 20 + 20 + 72 = 146 kN/m²
+    - Pore pressure at 8 m is unchanged = 50 kN/m²
+    - σ' = 146 − 50 = **96 kN/m²**
+
+    **Increase in effective stress = 3 kN/m²**
+
+    (Equivalently: the increase equals the extra weight of the capillary zone = (20 − 17) × 1 = 3 kN/m².)
+  "steps":
+  - "**Step 1.** Total stress at 8 m: 17 × 3 (dry sand) + 20 × 1 (wet sand) + 18 × 4 (clay) = 143 kN/m²."
+  - "**Step 2.** Pore pressure: 10 × 5 m of water = 50 kN/m²."
+  - "**Step 3.** Effective stress = 143 − 50 = 93 kN/m²."
+  - "**Step 4.** Capillary case: sand between 2 m and 3 m takes unit weight 20 instead of 17."
+  - "**Step 5.** New total stress = 146; pore pressure still 50; effective stress = 96 kN/m²."
+  - "**Step 6.** Increase = 96 − 93 = 3 kN/m²."
+  "more":
+  - |
+    **In simple words:** Effective stress is the load actually carried by the soil grains: the weight of everything above minus the water pressure. When capillary water rises 1 m, that sand becomes heavier but the water pressure below stays the same, so the grains carry the extra 3.
+  - |
+    **Hook:** **σ' = σ − u.** 143 − 50 = 93. Capillary rise adds only (γsat − γ) × height = 3 × 1 = 3.
+"2023-117-q6":
+  "a": |
+    **CBR (California Bearing Ratio)** is the ratio, in per cent, of the load needed to push a standard plunger (50 mm diameter) into a soil sample at 1.25 mm per minute to the load needed for the same penetration in **standard crushed stone**.
+
+    CBR = (test load / standard load) × 100
+
+    - Standard loads: **1,370 kg at 2.5 mm** and **2,055 kg at 5.0 mm** penetration.
+    - Normally the 2.5 mm value is adopted; if the 5 mm value is higher on repetition, that is used.
+    - The sample is tested after **4 days of soaking** to represent the worst moisture condition.
+    - It is an empirical measure of **subgrade strength**.
+
+    **CBR method of flexible pavement design**
+    - **Principle:** a weaker subgrade (lower CBR) and heavier traffic need a thicker pavement above. Each layer must have enough thickness of better material over it.
+    - **Steps:**
+      1. Find the soaked CBR of the subgrade soil and of sub-base and base materials.
+      2. Estimate the design traffic: commercial vehicles per day (older IRC curves A to G) or **cumulative standard axles in msa** (IRC:37).
+      3. From the **design chart**, read the **total pavement thickness** needed over the subgrade for that CBR and traffic.
+      4. Using the CBR of the sub-base, read the thickness needed above it; the difference gives the sub-base thickness. Repeat for the base course.
+      5. Provide the surfacing as per traffic.
+    - A formula sometimes used: t = √P × [1.75/CBR − 1/(pπ)]^(1/2), where P is wheel load and p is tyre pressure.
+
+    **Merits:** simple and widely used. **Limitations:** empirical; does not directly consider fatigue and rutting, which is why IRC:37 now uses a mechanistic-empirical approach.
+  "more":
+  - |
+    **In simple words:** CBR tells how strong the ground is compared with good crushed stone. If the ground is weak (low CBR), the road above must be thick; if strong, it can be thin. The engineer reads the required thickness from a chart using the CBR value and the traffic.
+  - |
+    **Hook:** **CBR = soil strength as a percentage of standard stone (1,370 kg at 2.5 mm, 2,055 kg at 5 mm).** Low CBR + heavy traffic = thick pavement.
+"2023-117-q7":
+  "a": |
+    **This entry answers the septic tank problem and also Question 8 (construction schedule), which is merged into it in the question list.**
+
+    **Q7. Septic tank for 300 persons**
+    - Sewage flow = 300 × 80 = 24,000 litres/day = **24 m³/day**.
+    - Volume for detention (24 hours) = **24 m³**.
+    - Sludge storage = 30 litres/capita/year × 300 × 0.5 year = 4,500 litres = **4.5 m³**.
+    - Total capacity = 24 + 4.5 = **28.5 m³**.
+    - Assume liquid depth = 1.5 m. Plan area = 28.5/1.5 = 19 m².
+    - Take L = 3B: 3B² = 19, B = 2.52 m. Adopt **B = 2.5 m, L = 7.6 m** (area 19 m²).
+    - Add free board of 0.3 m: overall depth **1.8 m**.
+
+    **Size: 7.6 m × 2.5 m × 1.8 m.** Provide inlet and outlet tees, a baffle wall, a ventilating pipe, and a soak pit or dispersion trench for the effluent.
+
+    **Q8. Minimum construction time**
+
+    Activities in sequence: A excavation 6 days, B PCC 4 days, C RR masonry 9 days, D brick masonry 10 days, E roof slab 12 days.
+
+    Reading used: among the first three activities, each successor starts **2 days before** its predecessor finishes; for the other two activities (D and E), each starts **4 days before** its predecessor finishes.
+
+    | Activity | Start (day) | Finish (day) |
+    |---|---|---|
+    | A Excavation (6) | 0 | 6 |
+    | B PCC (4) | 6 − 2 = 4 | 8 |
+    | C RR masonry (9) | 8 − 2 = 6 | 15 |
+    | D Brick masonry (10) | 15 − 4 = 11 | 21 |
+    | E Roof slab (12) | 21 − 4 = 17 | 29 |
+
+    **Minimum time = 29 days** (sum of durations 41 minus total overlap 2 + 2 + 4 + 4 = 12).
+
+    Representation: a **bar (Gantt) chart** with overlapping bars, or a precedence network with finish-to-start links having negative lag (lead) of 2, 2, 4 and 4 days.
+
+    *If the 2-day lead is taken to apply after each of the first three activities (A, B and C) and the 4-day lead only before the roof slab, the total overlap is 10 and the time is 31 days.*
+  "steps":
+  - "**Step 1.** Flow = 300 × 80 = 24,000 L/day = 24 m³/day; detention volume for 24 hours = 24 m³."
+  - "**Step 2.** Sludge = 30 × 300 × 0.5 = 4,500 L = 4.5 m³. Total = 28.5 m³."
+  - "**Step 3.** Depth 1.5 m gives area 19 m²; with L = 3B, B = 2.5 m and L = 7.6 m; add 0.3 m free board."
+  - "**Step 4.** Schedule: A runs 0 to 6. B starts at 4, ends 8. C starts at 6, ends 15."
+  - "**Step 5.** D starts 4 days before C ends: 11 to 21. E starts 4 days before D ends: 17 to 29."
+  - "**Step 6.** Minimum construction time = 29 days."
+  "more":
+  - |
+    **In simple words:** Septic tank: it must hold one day's sewage plus the sludge that collects in six months. Schedule: the jobs follow one another, but each next job may begin a little before the earlier one ends, so the total time is the sum of all days minus the overlaps.
+  - |
+    **Hook:** **Tank volume = flow × detention + sludge = 24 + 4.5 = 28.5 m³.** **Project time = sum of durations − overlaps = 41 − 12 = 29 days.**
+"2023-117-q8":
+  "a": |
+    **This entry answers Part II Question 1 and also Question 2 (condenser pressure), which is merged into it in the question list.**
+
+    **Q1. Strength of shaft steel in the ASME code**
+
+    The ASME code for transmission shafting is based on the **maximum shear stress theory**. The allowable shear stress is taken as the **smaller** of:
+    - **30 per cent of the yield strength** in tension (0.30 S_yt), and
+    - **18 per cent of the ultimate tensile strength** (0.18 S_ut).
+
+    If the shaft has **keyways**, this value is **reduced by 25 per cent**.
+
+    For commercial steel shafting where properties are not specified: 55 MPa without keyway and 40 MPa with keyway.
+
+    Loads are multiplied by combined shock and fatigue factors K_b (bending) and K_t (torsion):
+
+    τ_max = (16/πd³) √[(K_b M)² + (K_t T)²] ≤ τ_allowable
+
+    **Q2. Effect of higher condenser pressure on COP**
+
+    On the pressure-enthalpy diagram the cycle is 1-2-3-4: compression 1-2, condensation 2-3, throttling 3-4, evaporation 4-1. When condenser pressure rises (evaporator pressure unchanged), the upper line moves up to 2'-3'-4':
+    - **Compressor work increases:** (h₂' − h₁) > (h₂ − h₁), since the pressure ratio is higher.
+    - **Refrigerating effect decreases:** point 3 moves to the right on the saturated liquid line, so h₄' > h₄ and (h₁ − h₄') < (h₁ − h₄). More flash gas forms in throttling.
+    - **COP = (h₁ − h₄)/(h₂ − h₁) decreases.**
+    - Also: higher discharge temperature, lower volumetric efficiency, lower capacity and more power per tonne.
+
+    So condensers must be kept clean and well cooled to keep the condensing pressure low.
+  "more":
+  - |
+    **In simple words:** Shaft: the code allows only a safe fraction of the steel's strength, 30 per cent of yield or 18 per cent of ultimate, whichever is less, and still less if a keyway is cut. Refrigerator: if the hot side is at higher pressure, the compressor works harder and the cooling obtained is less, so efficiency falls.
+  - |
+    **Hook:** **ASME shaft: 0.30 S_y or 0.18 S_u, whichever is less; 25 per cent off for keyway.** **Condenser pressure up: work up, cooling down, COP down.**
+"2023-117-q9":
+  "a": |
+    | Point | Focusing (concentrating) collectors | Non-focusing (flat plate) collectors |
+    |---|---|---|
+    | Principle | Mirrors or lenses concentrate sunlight on a small absorber | Absorber area is the same as the aperture area; no concentration |
+    | Radiation used | Only **beam (direct)** radiation | Both **beam and diffuse** radiation |
+    | Concentration ratio | High (10 to several thousand) | 1 |
+    | Temperature | High: 150 to above 1000 °C | Low: up to about 100 °C |
+    | Tracking | **Sun tracking needed** (one or two axis) | Fixed; no tracking |
+    | Heat loss | Small absorber area, so lower losses and higher efficiency at high temperature | Larger losses at high temperature |
+    | Cost and maintenance | High; reflecting surfaces need cleaning and precise alignment | Low; simple and robust |
+    | Cloudy weather | Poor performance | Works on diffuse light |
+    | Uses | Power generation, process steam, solar furnaces, cooking | Water heating, space heating, drying |
+    | Examples | Parabolic trough, parabolic dish, Fresnel lens, central tower | Flat plate collector, evacuated tube collector |
+  "more":
+  - |
+    **In simple words:** A focusing collector is like a magnifying glass burning paper: it gathers sunlight to a point and gets very hot, but must keep facing the sun. A flat plate collector is like a black tank lying in the sun: it warms gently, needs no turning and works even on hazy days.
+  - |
+    **Hook:** **Focus = high temperature + tracking + direct rays only. Flat = low temperature + fixed + direct and diffuse.**
+"2023-117-q10":
+  "a": |
+    **Stress corrosion** (stress corrosion cracking) is the cracking of a metal under the **combined action of tensile stress and a specific corrosive environment**. Neither alone would cause the failure.
+
+    - The stress may be applied or residual (from welding or cold working).
+    - Cracks are fine, branched, intergranular or transgranular, and failure is sudden and brittle with little overall corrosion.
+    - Examples: **season cracking of brass** in ammonia, **caustic embrittlement** of boiler steel, chloride cracking of austenitic stainless steel.
+
+    **Methods of combating corrosion** (any three)
+    1. **Proper material selection and alloying:** use resistant alloys such as stainless steel; avoid joining dissimilar metals; use pure metals where possible.
+    2. **Protective coatings:** paints, galvanising (zinc), tinning, electroplating, anodising and cladding keep the environment away from the metal.
+    3. **Cathodic protection:** make the structure the cathode by a **sacrificial anode** (zinc or magnesium) or by **impressed current**; used for pipelines, ships and tanks.
+    4. **Modifying the environment:** remove oxygen and moisture, control pH, add **inhibitors**.
+    5. **Proper design and stress relief:** avoid crevices and sharp corners; **stress-relief annealing** and shot peening (very important for stress corrosion).
+    6. **Anodic protection** (passivation) for metals that form a passive film.
+  "more":
+  - |
+    **In simple words:** A metal part that is being pulled and also sits in a harmful chemical can crack suddenly, though either one alone would do little harm. To fight corrosion: choose the right metal, cover it with a coating, or attach a cheaper metal that corrodes in its place.
+  - |
+    **Hook:** **Stress corrosion = tensile stress + specific corrosive medium.** Three cures: Select, Coat, Cathodic protection. For stress corrosion add stress relief.
+"2023-117-q11":
+  "a": |
+    **Entropy** is a measure of the disorder of a system, or of the energy that is unavailable for doing work.
+
+    **Why the entropy of the universe always increases**
+    - The **second law of thermodynamics** (Clausius inequality) gives, for any process: **ΔS(universe) = ΔS(system) + ΔS(surroundings) ≥ 0**.
+    - The equality holds only for an ideal **reversible** process.
+    - All real processes are **irreversible** because of friction, heat transfer across a finite temperature difference, mixing, free expansion and electrical resistance. Each of these **generates entropy**.
+    - The universe is an isolated system, so this generated entropy cannot be removed. Hence its entropy keeps increasing (the principle of increase of entropy).
+
+    **Example:** heat Q flows from a hot body at T₁ to a cold body at T₂. ΔS = Q/T₂ − Q/T₁ > 0, since T₁ > T₂.
+
+    **How this leads to an energy crisis**
+    - By the first law, the **quantity** of energy is conserved. But each irreversible process lowers its **quality**: high-grade energy (work, electricity, fuel) becomes low-grade heat near the surrounding temperature.
+    - The loss of work potential is **T₀ × S(generated)** (Gouy-Stodola theorem); this is **degradation of energy**, or exergy destruction.
+    - So the stock of **available energy** keeps shrinking. The energy crisis is really a crisis of available energy, not of total energy.
+    - In the limit, everything reaches one uniform temperature and no work is possible: the **'heat death' of the universe**.
+
+    **Lesson:** reduce irreversibility and use high-grade energy carefully.
+  "more":
+  - |
+    **In simple words:** Energy never disappears, but it keeps getting spoiled. Hot tea cools and warms the room slightly; that spread-out warmth can never make tea hot again. Every real process spreads energy out like this, so useful energy keeps shrinking even though total energy stays the same.
+  - |
+    **Hook:** **ΔS(universe) ≥ 0.** Quantity of energy constant (first law), quality always falling (second law). Lost work = T₀ × entropy generated.
+"2023-117-q12":
+  "a": |
+    **Passive vibration isolation** uses elements such as springs and dampers that need **no external power or control** to reduce the vibration passed between a machine and its support.
+
+    | Passive isolator | How it works | Applications |
+    |---|---|---|
+    | 1. **Rubber (elastomeric) pads and mounts** | Elastic material with built-in damping | Engine mounts in vehicles, pumps, compressors, electronic equipment |
+    | 2. **Metal coil (helical) springs** | Large static deflection, low natural frequency | Heavy machines, generators, HVAC units, building floors |
+    | 3. **Pneumatic (air) springs** | Compressed air cushion with very low natural frequency | Bus and truck suspensions, optical tables, precision instruments |
+    | 4. **Cork, felt and fibre pads** | Compressible layer under the machine base | Machine tools, presses, foundations, light equipment |
+    | 5. **Wire rope isolators** | Stranded cable gives stiffness and friction damping | Military, marine and aerospace equipment, shipping containers |
+    | 6. **Viscous dampers and dashpots** | Fluid dissipates energy | Vehicle shock absorbers, piping, seismic protection |
+    | 7. **Tuned mass dampers (dynamic absorbers)** | An added mass-spring system tuned to the troublesome frequency | Tall buildings, bridges, transmission lines (Stockbridge damper) |
+    | 8. **Base isolators (laminated rubber bearings) and inertia blocks** | Flexible layer or heavy block under the structure | Earthquake-resistant buildings, forging hammers |
+
+    **Principle:** isolation is effective when the forcing frequency is more than **√2 times** the natural frequency of the mounted system, so isolators are chosen soft enough to give a low natural frequency.
+  "more":
+  - |
+    **In simple words:** A passive isolator is simply something soft or springy kept between a shaking machine and the floor: a rubber pad, a steel spring, an air cushion or a cork sheet. It needs no electricity; it just soaks up the shaking.
+  - |
+    **Hook:** **Five to remember: Rubber, Spring, Air, Cork, Wire rope.** Works when frequency ratio exceeds √2.
+"2023-117-q13":
+  "a": |
+    **Bernoulli's equation:** for steady flow of an ideal, incompressible fluid, the **total energy per unit weight is constant along a streamline**.
+
+    **p/ρg + V²/2g + z = constant**
+
+    - p/ρg = pressure head, V²/2g = velocity (kinetic) head, z = datum (potential) head.
+    - It is a statement of **conservation of energy**.
+
+    **Assumptions**
+    1. The flow is **steady**.
+    2. The fluid is **incompressible** (density constant).
+    3. The fluid is **non-viscous** (ideal, no friction losses).
+    4. The flow is along a **streamline** (or irrotational).
+    5. Gravity is the only body force; no heat transfer or shaft work.
+
+    **Application: Venturimeter**
+    A venturimeter measures discharge in a pipe. At the narrow throat the velocity rises and the pressure falls. Applying Bernoulli's and the continuity equations between inlet (1) and throat (2):
+
+    Q = C_d × a₁a₂ √(2gh) / √(a₁² − a₂²)
+
+    where h is the difference in pressure head.
+
+    Other applications: orifice meter, pitot tube, lift on an aircraft wing, carburettor and sprayer.
+
+    For real fluids a head loss term is added: p₁/ρg + V₁²/2g + z₁ = p₂/ρg + V₂²/2g + z₂ + h_L.
+  "more":
+  - |
+    **In simple words:** Flowing water has three kinds of energy: from pressure, from speed and from height. Bernoulli says their total stays the same along the flow. So where the pipe narrows and water speeds up, its pressure must drop. A venturimeter uses this drop to measure the flow.
+  - |
+    **Hook:** **Pressure head + velocity head + datum head = constant.** Assumptions: Steady, Incompressible, Non-viscous, along a Streamline. Use: venturimeter.
+"2023-117-q14":
+  "a": |
+    **Thermit welding** is a fusion welding process in which the heat comes from an **exothermic chemical reaction** between a metal oxide and aluminium. No external heat or electricity is needed for the weld itself.
+
+    **Process**
+    1. **Clean and align** the ends to be joined with a suitable gap.
+    2. Build a **wax pattern** around the joint and ram a **sand mould** around it, with pouring gate, riser and heating gate.
+    3. **Preheat** the joint with a torch; the wax melts and runs out, and the ends become red hot.
+    4. Put the **thermit mixture** (fine aluminium powder and iron oxide, about 1 : 3 by weight) in a refractory-lined **crucible** above the mould.
+    5. **Ignite** it with a magnesium ribbon or barium peroxide igniter (needs about 1200 °C to start).
+    6. The reaction takes about 30 seconds and gives **superheated molten steel at about 2500 to 3000 °C**, with alumina slag floating on top.
+    7. **Tap** the crucible from the bottom; steel flows into the mould, melts the ends and fuses with them.
+    8. Cool, break the mould, and **chip or grind** off the excess metal.
+
+    **Chemical reactions**
+    - **8Al + 3Fe₃O₄ → 9Fe + 4Al₂O₃ + heat** (about 3,350 kJ; the usual reaction)
+    - 2Al + Fe₂O₃ → 2Fe + Al₂O₃ + heat (about 850 kJ)
+    - 2Al + 3FeO → 3Fe + Al₂O₃ + heat
+    - For copper: 2Al + 3CuO → 3Cu + Al₂O₃ + heat
+
+    **Advantages**
+    - No power supply; equipment is simple, cheap and **portable**, ideal for site work.
+    - Can join **very large and heavy sections** in one operation.
+    - Whole section is welded at once; low residual stress with preheating.
+
+    **Disadvantages**
+    - Suitable mainly for ferrous parts of heavy section; uneconomical for thin or small parts.
+    - Slow: mould making and preheating take time.
+    - Weld quality lower than arc welding: coarse cast structure, slag inclusions and porosity possible.
+    - High temperature and moisture make it hazardous.
+
+    **Applications:** joining **rails**, repairing heavy castings, shafts, ship stern frames and thick cables.
+  "steps":
+  - "**Step 1.** Clean and align the two ends with a gap."
+  - "**Step 2.** Make a wax pattern and sand mould around the joint."
+  - "**Step 3.** Preheat: wax melts out and the ends turn red hot."
+  - "**Step 4.** Ignite the thermit mixture in the crucible with magnesium ribbon."
+  - "**Step 5.** Reaction 8Al + 3Fe₃O₄ → 9Fe + 4Al₂O₃ gives molten steel; slag floats."
+  - "**Step 6.** Tap the steel into the mould, let it cool, break the mould and grind the joint."
+  "more":
+  - |
+    **In simple words:** Mix aluminium powder with rust-like iron oxide and light it. Aluminium grabs the oxygen with enormous heat, leaving white-hot liquid iron. Pour that liquid iron into a mould around two rail ends and they become one piece.
+  - |
+    **Hook:** **Thermit = Al + iron oxide.** 8Al + 3Fe₃O₄ → 9Fe + 4Al₂O₃ + heat, about 3000 °C. Best known use: welding rails on site.
+"2023-117-q15":
+  "a": |
+    | Point | Correlation | Regression |
+    |---|---|---|
+    | Meaning | Measures the **degree and direction** of linear relationship between two variables | Gives the **functional (average) relationship** to estimate one variable from the other |
+    | Cause and effect | Does not imply it; variables treated alike | Distinguishes the **dependent** and **independent** variable |
+    | Measure | Correlation coefficient r | Regression coefficients b_yx and b_xy |
+    | Symmetry | r_xy = r_yx | b_yx ≠ b_xy in general |
+    | Range | −1 ≤ r ≤ +1 | Coefficients can take any value |
+    | Units | Pure number, no units | Has units (unit of y per unit of x) |
+    | Change of origin and scale | Independent of both | Independent of origin, **not** of scale |
+    | Use | To know how closely variables move together | Prediction and forecasting |
+
+    **Relation between the coefficients**
+    - b_yx = r σ_y/σ_x and b_xy = r σ_x/σ_y.
+    - Multiplying: **b_yx × b_xy = r²**, so **r = ± √(b_yx × b_xy)**: r is the **geometric mean** of the two regression coefficients.
+    - r, b_yx and b_xy all have the **same sign**.
+    - Both regression coefficients cannot exceed 1 together.
+    - If r = 0 the regression lines are perpendicular; if r = ±1 they coincide.
+  "more":
+  - |
+    **In simple words:** Correlation tells whether two things move together and how strongly, like height and weight. Regression goes further and gives an equation to predict one from the other, such as weight from height.
+  - |
+    **Hook:** **Correlation = how strongly; regression = how much.** r² = b_yx × b_xy; r is their geometric mean and takes their sign.
+"2023-117-q16":
+  "a": |
+    **Smoothing** removes irregular (random) fluctuations from a time series so that the underlying **trend and cycle** can be seen clearly and used for forecasting. Each value is replaced by an average of neighbouring values.
+
+    **Main techniques:** freehand curve, semi-averages, **moving averages**, **exponential smoothing**, and curve fitting by least squares.
+
+    **1. Moving average smoothing**
+    - A **k-period simple moving average** is the mean of k consecutive values, placed at the middle of the period, then moved forward one period at a time: MAₜ = (yₜ₋₁ + yₜ + yₜ₊₁)/3 for k = 3.
+    - If k is **even**, the averages are **centred** by taking a 2-period moving average of them.
+    - k is chosen equal to the length of the cycle or season (12 for monthly data) to remove it.
+    - A **weighted moving average** gives more weight to central or recent values.
+    - *Merits:* simple and flexible. *Limits:* values are lost at both ends; affected by extreme values; not good for non-linear trend; no formula for forecasting.
+
+    **2. Exponential smoothing**
+    - Uses a weighted average of **all past values**, with weights falling geometrically.
+    - **Simple exponential smoothing:** Sₜ = α yₜ + (1 − α) Sₜ₋₁, with 0 < α < 1; forecast for the next period = Sₜ.
+    - Weights are α, α(1 − α), α(1 − α)², …
+    - **Large α** (near 1): quick response to recent changes, little smoothing. **Small α**: heavy smoothing.
+    - Extensions: **Holt's** double exponential smoothing (level and trend) and **Holt-Winters** (level, trend and seasonality).
+    - *Merits:* needs little data storage, no values lost, good for short-term forecasting. *Limit:* choice of α is subjective and it lags behind a trend.
+  "more":
+  - |
+    **In simple words:** A sales chart looks jagged because of random ups and downs. Smoothing irons out the jaggedness. A moving average replaces each point by the average of a few neighbours. Exponential smoothing mixes the newest value with the previous smoothed value, so recent data count more.
+  - |
+    **Hook:** **Moving average: equal weights on k values. Exponential: Sₜ = α yₜ + (1 − α)Sₜ₋₁, weights fade geometrically.**
+"2023-117-q17":
+  "a": |
+    **a) Probability that at least one of three independent events happens**
+
+    *The three probabilities are damaged in the scan; they are read as* **1/2, 1/3 and 1/4**.
+
+    P(at least one) = 1 − P(none) = 1 − (1 − 1/2)(1 − 1/3)(1 − 1/4)
+    = 1 − (1/2)(2/3)(3/4)
+    = 1 − 1/4
+    = **3/4**
+
+    In general: 1 − (1 − p₁)(1 − p₂)(1 − p₃), because the complements of independent events are also independent.
+
+    **b) Binomial with mean 3 and variance 2; find P(X < 1)**
+
+    - Mean np = 3, variance npq = 2.
+    - q = npq/np = 2/3, so p = 1/3.
+    - n = 3/p = **9**.
+    - P(X < 1) = P(X = 0) = qⁿ = (2/3)⁹ = 512/19683 = **0.026**
+  "steps":
+  - "**Step 1.** Part (a): P(none) = (1/2)(2/3)(3/4) = 1/4."
+  - "**Step 2.** P(at least one) = 1 − 1/4 = 3/4."
+  - "**Step 3.** Part (b): np = 3 and npq = 2, so q = 2/3."
+  - "**Step 4.** p = 1 − q = 1/3; n = 3 ÷ (1/3) = 9."
+  - "**Step 5.** X < 1 means X = 0: P = q⁹ = (2/3)⁹."
+  - "**Step 6.** (2/3)⁹ = 512/19683 = 0.026."
+  "more":
+  - |
+    **In simple words:** For 'at least one', it is easiest to find the chance that none happens and subtract from 1. For the binomial, dividing the variance by the mean gives q straight away; then p and n follow, and 'less than 1' simply means zero successes.
+  - |
+    **Hook:** **At least one = 1 − none.** **Binomial: q = variance/mean.** Here q = 2/3, p = 1/3, n = 9, P(X = 0) = (2/3)⁹ = 0.026.
+"2023-117-q18":
+  "a": |
+    **a) Proportional allocation**
+
+    Stratum sizes: N₁ = 20, N₂ = 10, N₃ = 30; N = 60; sample n = 18.
+
+    Rule: nᵢ = n × Nᵢ/N. Sampling fraction = 18/60 = 0.3.
+
+    - n₁ = 0.3 × 20 = **6**
+    - n₂ = 0.3 × 10 = **3**
+    - n₃ = 0.3 × 30 = **9**
+
+    Total = 18. Each stratum is sampled at the same rate (30 per cent).
+
+    **b) Applications in testing of hypothesis**
+
+    **Student's t statistic** (small samples, population variance unknown, normal population)
+    1. Test for a **single mean**: t = (x̄ − μ₀)/(s/√n), with n − 1 degrees of freedom.
+    2. Test for the **difference of two means** of independent samples (pooled variance; n₁ + n₂ − 2 degrees of freedom).
+    3. **Paired t test** for before-and-after or matched data.
+    4. Test for the significance of an observed **correlation coefficient**: t = r√(n − 2)/√(1 − r²).
+    5. Test for the significance of **regression coefficients**.
+
+    **Chi-square statistic**
+    1. Test for a **population variance**: χ² = (n − 1)s²/σ₀².
+    2. Test of **goodness of fit**: χ² = Σ(O − E)²/E, to check whether data follow a given distribution.
+    3. Test of **independence of attributes** in a contingency table, with (r − 1)(c − 1) degrees of freedom.
+    4. Test of **homogeneity** of several samples or proportions.
+    5. Bartlett's test for homogeneity of variances.
+
+    Conditions for chi-square: random sample, total frequency reasonably large (above 50), and expected cell frequencies not less than 5.
+  "steps":
+  - "**Step 1.** Add the strata: N = 20 + 10 + 30 = 60."
+  - "**Step 2.** Sampling fraction = n/N = 18/60 = 0.3."
+  - "**Step 3.** n₁ = 0.3 × 20 = 6."
+  - "**Step 4.** n₂ = 0.3 × 10 = 3."
+  - "**Step 5.** n₃ = 0.3 × 30 = 9."
+  - "**Step 6.** Check: 6 + 3 + 9 = 18."
+  "more":
+  - |
+    **In simple words:** Proportional allocation means each group gives the same share: 18 out of 60 is 30 per cent, so take 30 per cent from every stratum. The t test is for checking averages with small samples; chi-square is for checking counts in categories and for variance.
+  - |
+    **Hook:** **nᵢ = n Nᵢ/N: 6, 3, 9.** **t for means; chi-square for variance, fit and independence.**
+"2023-117-q19":
+  "a": |
+    **Resource levelling** is a technique that adjusts the start and finish dates of activities to match the **demand for resources with their available supply**, removing peaks and over-allocation so that the resource use is as uniform as possible.
+
+    - It is used when resources are **limited** (resource-constrained scheduling). Activities are shifted first within their **float**; if that is not enough, the **project duration may be extended** and the critical path may change.
+    - **Resource smoothing** is the related technique where the project end date is kept fixed and only float is used.
+    - Benefits: avoids overloading people and machines, reduces hiring and firing, idle time and cost.
+
+    **Manual resource levelling**
+    1. Draw the network and compute early and late times and floats.
+    2. Draw a time-scaled bar chart on early start and a **resource histogram** (daily requirement).
+    3. Identify days when demand exceeds availability.
+    4. **Shift non-critical activities** within their float, starting with the one having the most float, or split or stretch activities.
+    5. Redraw the histogram; repeat until the profile is level. If still over the limit, delay critical activities and accept a longer duration.
+    - Heuristics used: Burgess method, least slack first.
+    - Suitable only for small projects; tedious and trial-and-error.
+
+    **MS Project assisted resource levelling**
+    1. Enter tasks, links, resources with maximum units, and assignments.
+    2. Over-allocated resources are flagged in red in the **Resource Usage** and **Resource Graph** views.
+    3. Go to **Resource > Leveling Options**: choose automatic or manual, the basis (day by day, week by week), the levelling order (ID, Standard, Priority-Standard), 'level only within available slack', and whether levelling can split remaining work or adjust individual assignments.
+    4. Click **Level All** (or Level Resource or Level Selection).
+    5. Review the result in the **Leveling Gantt** view, which shows the delay added; use **Clear Leveling** to undo.
+    - Fast and able to handle large projects, but the result must be reviewed since the software only delays or splits tasks.
+  "more":
+  - |
+    **In simple words:** Suppose a plan needs 10 masons on Monday and only 2 on Tuesday, but you have 6 masons. Levelling moves the jobs that can wait so that about 6 are needed each day. You can do it by hand on a bar chart, or let MS Project shift the tasks with its Level All button.
+  - |
+    **Hook:** **Level the peaks using float.** Manual: histogram and shift non-critical activities. MS Project: Resource tab, Leveling Options, Level All, check in Leveling Gantt.
+"2023-117-q20":
+  "a": |
+    **Critical Chain Project Management (CCPM)** was developed by **Eliyahu Goldratt** (book *Critical Chain*, 1997) by applying the **Theory of Constraints** to projects.
+
+    **Concept**
+    - The **critical chain** is the **longest chain of dependent tasks considering both task dependencies and resource availability**. It differs from the critical path, which ignores resource limits.
+    - Traditional estimates hide safety time inside each task, and this safety is wasted because of:
+      - **Student syndrome:** starting at the last moment.
+      - **Parkinson's law:** work expands to fill the time available.
+      - **Multitasking** and the fact that delays pass on but early finishes do not.
+    - CCPM therefore:
+      1. Uses **aggressive (about 50 per cent probability) task durations**, removing individual safety.
+      2. Pools the safety into **buffers**:
+         - **Project buffer** at the end of the critical chain, protecting the completion date.
+         - **Feeding buffers** where non-critical chains join the critical chain.
+         - **Resource buffers** (alerts) to make sure critical resources are ready.
+      3. Schedules tasks as late as possible and avoids **multitasking**.
+      4. Works in **relay race** fashion: start a task as soon as the previous one ends and pass it on at once.
+      5. Controls the project by **buffer management**: green (no action), yellow (plan), red (act), depending on the buffer consumed.
+
+    **Five focusing steps:** identify the constraint, exploit it, subordinate everything else to it, elevate it, and repeat.
+
+    **Application in organisational decision making**
+    - **Prioritisation:** buffer status gives one clear signal on which task or project needs attention.
+    - **Multi-project management:** projects are staggered according to the capacity of the **drum (bottleneck) resource**, guiding decisions on which projects to launch.
+    - **Resource allocation:** shows where capacity should be added.
+    - **Realistic commitments** to clients and better on-time delivery.
+    - **Early warning and risk control** through buffer trends.
+    - Shifts the culture from blaming individuals for late tasks to protecting the whole project.
+    - Used in construction, product development, software, aircraft maintenance and public projects.
+
+    **Limitations:** needs a change in culture, depends on honest estimates, buffer sizing is rule-of-thumb, and software support is limited.
+  "more":
+  - |
+    **In simple words:** Usually each worker adds extra safety days to a task and then wastes them. Critical chain removes the padding from each task and keeps one common cushion at the end of the project. Managers simply watch how much of the cushion is eaten to decide where to act.
+  - |
+    **Hook:** **CCPM = critical path + resource limits + shared buffers (Goldratt).** Buffers: Project, Feeding, Resource. Enemies: student syndrome, Parkinson's law, multitasking.
+"2023-117-q21":
+  "a": |
+    **Project Portfolio Management (PPM)** is the **centralised management of an organisation's collection of projects and programmes** so as to select, prioritise, balance and control them in line with its **strategic objectives** and limited resources.
+
+    - A **portfolio** is a group of projects, programmes and operations managed together to achieve strategic goals; they need not be related to each other.
+    - Project management is about **doing projects right**; portfolio management is about **doing the right projects**.
+
+    **Objectives**
+    1. **Strategic alignment:** invest only in projects that support the organisation's goals.
+    2. **Maximise the value** of the portfolio (return, benefit to cost).
+    3. **Balance** the portfolio: risk and return, short and long term, across sectors or regions.
+    4. **Optimise scarce resources:** money, staff and equipment; avoid overload.
+    5. Provide **visibility and governance** for decision makers.
+
+    **Process**
+    1. **Inventory:** list all ongoing and proposed projects with cost, benefit, risk and resource needs.
+    2. **Evaluation:** assess each by financial criteria (NPV, IRR, payback, benefit-cost ratio) and non-financial criteria (strategic fit, risk, urgency, social impact).
+    3. **Selection and prioritisation:** scoring models, ranking, analytic hierarchy process, bubble diagrams, efficient frontier.
+    4. **Portfolio balancing** and authorisation; allocation of resources.
+    5. **Monitoring and review:** track performance with dashboards; stage-gate reviews; continue, modify, postpone or **terminate** projects.
+
+    **Benefits**
+    - Stops low-value and duplicate projects; better use of funds.
+    - Clear priorities and fewer resource conflicts.
+    - Better risk management and transparency.
+    - Faster, evidence-based decisions.
+
+    **Tools:** PMO, PPM software (MS Project Online, Primavera), PMI's *Standard for Portfolio Management*.
+
+    **Relevance to planning:** a State's annual plan is itself a portfolio of schemes; PPM thinking helps choose and prioritise schemes within the resource envelope and drop non-performing ones.
+
+    **Challenges:** poor data, political pressure for pet projects, and difficulty in comparing unlike projects.
+  "more":
+  - |
+    **In simple words:** An organisation has money and staff for only some of the projects it would like to do. Portfolio management is the art of looking at all projects together, like a basket of investments, and choosing the mix that gives the most benefit for its goals.
+  - |
+    **Hook:** **Project management: do projects right. Portfolio management: do the right projects.** Steps: List, Evaluate, Select, Balance, Review.

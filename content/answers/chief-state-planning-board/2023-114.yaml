@@ -1,0 +1,577 @@
+"2023-114-q1":
+  "a": |
+    **Meaning:** a 'one size fits all' approach applies the same schemes, norms and funding pattern to every State, district and social group, ignoring their differences.
+
+    **Why it does not work in India**
+    - **Diversity:** States differ widely in income, demography, geography and stage of development. Kerala faces ageing and educated unemployment; Bihar faces basic literacy and nutrition gaps.
+    - **Rigid centrally sponsored schemes:** uniform unit costs and guidelines do not fit hill, coastal, tribal or urban conditions; funds stay unspent or are spent on low priorities.
+    - **Different needs:** a State that has already achieved school enrolment needs quality and higher education, not more primary school buildings.
+    - **Weak ownership:** plans designed in Delhi have little local participation and accountability.
+    - **Regional imbalance:** uniform policies often favour already advanced regions.
+
+    **Evidence of the shift**
+    - Planning Commission replaced by **NITI Aayog** (2015) with **cooperative and competitive federalism**.
+    - **14th Finance Commission** raised States' share to 42 per cent to give untied funds.
+    - Rationalisation of centrally sponsored schemes with flexi-funds; **Aspirational Districts Programme**; decentralised planning through the 73rd and 74th Amendments; Kerala's **People's Plan**.
+
+    **Critical view**
+    - Some uniformity is still needed: national minimum standards (health, education, rights), macro stability, inter-State projects and equity for weaker States.
+    - State capacity varies, so full flexibility can widen gaps.
+
+    **Conclusion:** the answer is **national goals with local design**: common outcomes, but flexible, decentralised and context-specific means.
+  "more":
+  - |
+    **In simple words:** India is like a class with children of very different sizes. If the teacher buys the same size uniform for all, it will fit almost nobody. Planning should fix the goal for all (every child gets a uniform) but let each State stitch its own size.
+  - |
+    **Hook:** **Same goal, different roads.** Diversity + rigid schemes = misfit. Remedy: NITI Aayog, more untied funds, decentralised planning; keep national minimum standards.
+"2023-114-q2":
+  "a": |
+    **Black money** is income on which tax has not been paid, earned from legal activities hidden from the authorities or from illegal activities (corruption, smuggling, drugs). It forms a **parallel economy**.
+
+    **Impact on the Indian economy**
+    1. **Loss of revenue:** lower tax collection, higher fiscal deficit, less spending on health, education and infrastructure; honest taxpayers bear a heavier burden.
+    2. **Distorted data and policy:** GDP, savings and employment are underestimated, so planning becomes inaccurate.
+    3. **Inflation and asset bubbles:** unaccounted money flows into real estate, gold and luxury consumption, pushing up land and house prices.
+    4. **Misallocation of resources:** money goes to unproductive assets instead of productive investment.
+    5. **Widening inequality:** the gains go to a few; the poor pay through inflation and poor public services.
+    6. **Capital flight:** money is sent abroad through hawala, tax havens and trade mis-invoicing, weakening the balance of payments; some returns as round-tripping.
+    7. **Corruption and crime:** funds elections, bribery, terrorism and organised crime; weakens governance and the rule of law.
+    8. **Undermines monetary policy:** a large cash economy lies outside the banking system.
+
+    **Measures taken:** demonetisation (2016), GST, Benami Transactions Act amendment 2016, Black Money (Undisclosed Foreign Income and Assets) Act 2015, PMLA, linking of PAN and Aadhaar, tax information exchange treaties, digital payments.
+
+    **Conclusion:** black money lowers growth quality, equity and trust; the cure is simpler taxes, transparency and strict enforcement.
+  "more":
+  - |
+    **In simple words:** Black money is money hidden from the taxman. When many people hide income, the government has less to build schools and roads, house prices shoot up, and honest people end up paying more.
+  - |
+    **Hook:** **Black money = parallel economy.** Remember R-I-C-E: **R**evenue loss, **I**nflation in assets, **C**orruption and capital flight, **E**quality worsens.
+"2023-114-q3":
+  "a": |
+    A project life cycle has three broad phases: **pre-investment, investment (implementation) and operation**.
+
+    | Point | Pre-investment phase | Investment phase |
+    |---|---|---|
+    | Purpose | To decide **whether** to invest | To **build** the project |
+    | Main activities | Identification of opportunity, pre-feasibility study, detailed feasibility study (technical, market, financial, economic, environmental), appraisal and investment decision | Detailed engineering and design, negotiation and contracting, land acquisition, construction, procurement and installation of machinery, recruitment and training, commissioning and trial run |
+    | Output | Project report and a go or no-go decision | A completed, ready-to-operate asset |
+    | Cost | Small (study costs, usually 1 to 3 per cent of project cost) | Bulk of the capital expenditure |
+    | Flexibility | High: ideas can be changed or dropped cheaply | Low: changes are costly; decisions largely irreversible |
+    | Key concern | **Quality and reliability** of analysis | **Time and cost control** (PERT/CPM, monitoring) |
+    | Risk | Risk of choosing a wrong project | Risk of time and cost overruns |
+
+    **Link:** good pre-investment work reduces overruns in the investment phase. The **UNIDO** manual stresses that time spent on pre-investment studies is never wasted.
+  "more":
+  - |
+    **In simple words:** Before building a house you first think, check the land, draw a plan and count your money: that is pre-investment. Then you actually buy materials and build: that is investment. Thinking is cheap and easy to change; building is costly and hard to undo.
+  - |
+    **Hook:** **Pre-investment = think and decide; investment = spend and build.** In the first, quality of study matters; in the second, time and cost matter.
+"2023-114-q4":
+  "a": |
+    **Data** are facts collected for analysis. They are classified in several ways.
+
+    **1. By source**
+    - **Primary data:** collected first-hand by the researcher (survey, interview, observation, experiment).
+    - **Secondary data:** already collected by others (Census, NSSO, Economic Review, journals).
+
+    **2. By nature**
+    - **Qualitative (categorical):** describe attributes, for example gender, religion, opinion.
+    - **Quantitative (numerical):** measured in numbers. **Discrete** (number of children) or **continuous** (height, income).
+
+    **3. By scale of measurement (Stevens)**
+    - **Nominal:** names only, no order (blood group).
+    - **Ordinal:** ranked order, gaps not equal (class rank, satisfaction level).
+    - **Interval:** equal gaps, no true zero (temperature in Celsius, calendar year).
+    - **Ratio:** equal gaps with true zero (weight, income).
+
+    **4. By time dimension**
+    - **Cross-section data:** many units at one point of time.
+    - **Time series data:** one unit over time.
+    - **Panel (longitudinal) data:** many units over time.
+
+    **5. Others:** structured and unstructured data; spatial data.
+
+    The type of data decides the statistical tool: mode and chi-square for nominal, median and rank correlation for ordinal, mean, t-test and regression for interval and ratio.
+  "more":
+  - |
+    **In simple words:** Data can be new (you collected it) or borrowed (someone else did). It can be words (colour, caste) or numbers (marks, weight). Numbers can be simple labels, ranks, or true measurements. And it can be a photo of one moment or a video over time.
+  - |
+    **Hook:** **Source:** primary, secondary. **Nature:** qualitative, quantitative. **Scale:** N-O-I-R (Nominal, Ordinal, Interval, Ratio). **Time:** cross-section, time series, panel.
+"2023-114-q5":
+  "a": |
+    **Traditional industries of Kerala:** coir, cashew, handloom, handicrafts, khadi, beedi, bamboo and tiles. They employ lakhs of workers, mostly **women** and weaker sections.
+
+    **Major challenges**
+    1. **Raw material shortage and high cost:** poor husk collection for coir (dependence on Tamil Nadu fibre), raw cashew nuts imported from Africa, costly yarn for handloom, clay shortage for tiles.
+    2. **Low technology and productivity:** outdated, manual processes; resistance to mechanisation for fear of job loss.
+    3. **Competition:** from mechanised units in Tamil Nadu and other States, powerlooms, and countries such as Vietnam (cashew) and synthetic substitutes.
+    4. **Low wages and irregular work:** few working days in a year; young people are not entering; ageing workforce.
+    5. **High cost of production:** Kerala's wages are higher, leading to migration of units to neighbouring States.
+    6. **Weak marketing and design:** poor branding, little product diversification, dependence on rebates and government purchase.
+    7. **Sick cooperatives and public sector units:** accumulated losses, poor management, dependence on government support.
+    8. **Finance and working capital shortages;** closure of private cashew factories.
+    9. **Export problems:** falling demand, quality standards, price fluctuations.
+
+    **Way forward:** modernisation with protection of workers, value-added and diversified products (geotextiles, flavoured cashew), geographical indication branding, e-commerce, design support, raw material banks and linking with tourism.
+  "more":
+  - |
+    **In simple words:** Kerala's old industries such as coir, cashew and handloom give jobs to many poor women. But raw material is scarce, machines are old, wages are low, and cheaper products come from other States and countries. So factories close and young people stay away.
+  - |
+    **Hook:** **Coir, cashew, handloom.** Problems = R-T-C-W-M: **R**aw material, **T**echnology, **C**ompetition, **W**ages low, **M**arketing weak.
+"2023-114-q6":
+  "a": |
+    **Short answer:** nominal rural wages have risen steadily, but **real wages** (after adjusting for inflation) have been **nearly stagnant** in recent years. (Figures below are approximate; check the latest Economic Survey and Labour Bureau data.)
+
+    **Trend**
+    - **2007-08 to 2013-14:** rapid rise in real rural wages (about 6 per cent or more a year) due to MGNREGA, the construction boom, high farm prices and higher minimum support prices.
+    - **After 2014-15:** sharp slowdown; real wage growth close to zero or below 1 per cent a year, with negative growth in some years.
+    - **Recent years (2021 to 2024):** nominal wages grew around 5 to 6 per cent, but rural inflation absorbed most of it, so real growth was marginal.
+
+    **Reasons for stagnation**
+    - Slow growth of non-farm rural jobs; fall in construction activity.
+    - Rise in labour supply, including more women in agriculture after the pandemic and reverse migration.
+    - High food inflation; low growth in farm productivity and incomes.
+    - Limited MGNREGA wage revisions and delayed payments.
+
+    **Inter-State variation:** **Kerala** has the highest rural wages in India (more than twice the national average for agricultural and construction workers); Madhya Pradesh and Gujarat are among the lowest.
+
+    **Conclusion:** wages have risen in money terms, but not much in purchasing power. Real wage growth needs productivity growth, rural non-farm jobs and control of food inflation.
+  "more":
+  - |
+    **In simple words:** A village worker gets more rupees per day than before, but prices of rice, vegetables and oil have also gone up. So what the wage can actually buy has hardly improved in the last decade.
+  - |
+    **Hook:** **Nominal up, real flat.** Boom till 2013-14 (MGNREGA era), stagnation after. Kerala pays the highest rural wage.
+"2023-114-q7":
+  "a": |
+    **Good governance** is the exercise of authority in a way that is effective, honest, equitable and accountable. UNDP and UNESCAP list eight traits; each one shapes service delivery.
+
+    1. **Participation:** citizens, especially women and the poor, take part in decisions (Grama Sabha), so services match real needs.
+    2. **Rule of law:** fair and impartial legal framework; entitlements become rights (Right to Service Acts).
+    3. **Transparency:** free flow of information (RTI, citizen's charters, online status tracking) reduces corruption and delay.
+    4. **Responsiveness:** services delivered within a reasonable time; grievance redressal systems.
+    5. **Consensus orientation:** balancing different interests to reach broad agreement.
+    6. **Equity and inclusiveness:** nobody is left out; special care for vulnerable groups.
+    7. **Effectiveness and efficiency:** best use of resources; process re-engineering and e-governance (Akshaya centres, e-District, single window).
+    8. **Accountability:** officials answerable to the public; social audit, Lokayukta, CAG.
+
+    **Other determinants:** decentralisation, capable and motivated staff, ethics, use of technology, and citizen-centric administration (2nd ARC).
+
+    **Conclusion:** service delivery is effective when government is **open, quick, fair and answerable**. Initiatives such as Kerala's Right to Service Act 2012 and doorstep delivery of services show these traits in action.
+  "more":
+  - |
+    **In simple words:** Good governance means the government office works like a good shop: you know the price and time (transparency), you are served quickly (responsive), everybody is treated equally (equity), and you can complain if things go wrong (accountability).
+  - |
+    **Hook:** **Eight traits (UNESCAP):** Participation, Rule of law, Transparency, Responsiveness, Consensus, Equity, Effectiveness and efficiency, Accountability. Hook: **PRT-RCE-EA**.
+"2023-114-q8":
+  "a": |
+    | Point | Ecological Impact Assessment (EcIA) | Environmental Impact Assessment (EIA) |
+    |---|---|---|
+    | Meaning | Identifies, quantifies and evaluates the effects of a project on **ecosystems and their components**: habitats, species, biodiversity | Systematic study of the likely effects of a project on the **whole environment**: physical, biological, social, economic and cultural |
+    | Scope | Narrow and specialised | Broad and comprehensive |
+    | Coverage | Flora, fauna, habitats, food chains, wildlife corridors, protected areas | Air, water, land, noise, ecology, human health, livelihoods, displacement, heritage |
+    | Relationship | Usually a **part of** an EIA (the ecology chapter), or done separately | The umbrella process; EcIA feeds into it |
+    | Methods | Field surveys, species inventories, habitat mapping, ecological modelling | Screening, scoping, baseline study, impact prediction, public hearing, environmental management plan |
+    | Legal basis in India | No separate statute; needed under EIA, Wildlife and Forest clearances | **EIA Notification 2006** under the Environment (Protection) Act 1986 |
+    | Output | Ecological mitigation and compensation measures (avoid, reduce, restore, offset) | Environmental clearance decision with an Environment Management Plan |
+
+    **In short:** EcIA asks what happens to **nature**; EIA asks what happens to **nature and people together**.
+  "more":
+  - |
+    **In simple words:** If a dam is planned, the ecological study asks only about the forest, fish, birds and animals. The environmental study asks about everything: air, water, noise, the forest and also the people who must move.
+  - |
+    **Hook:** **EcIA is a subset of EIA.** Eco = living systems only; Environmental = living + physical + social. EIA has legal force through the 2006 Notification.
+"2023-114-q9":
+  "a": |
+    **Why IT matters for Kerala**
+    1. **Fits Kerala's strengths:** high literacy, a large pool of educated and English-speaking youth, good telecom and internet penetration.
+    2. **Fits Kerala's limits:** land is scarce and the ecology is fragile; IT is **clean, non-polluting and needs little land**.
+    3. **Answers educated unemployment:** creates high-quality jobs, especially for women, and reduces dependence on Gulf migration.
+    4. **Exports and income:** software exports bring foreign exchange; Technopark, Infopark and Cyberpark together employ about 1.5 lakh people directly (approximate figure; see the latest Economic Review).
+    5. **Knowledge economy goal:** the State aims to become a knowledge society (Kerala Knowledge Economy Mission, K-DISC).
+    6. **Start-up ecosystem:** Kerala Startup Mission, Digital University Kerala, Digital Science Park.
+    7. **Better governance:** e-governance, Akshaya, K-FON (internet as a right), IT@School and KITE.
+    8. **Spill-over effects:** boosts real estate, transport, hospitality, and modernises tourism, health and agriculture.
+    9. **Remittance alternative:** attracts return migrants and enables remote work.
+
+    **Concerns:** Kerala's share in national IT exports is still small; needs more large companies, better urban infrastructure and deep-tech skills.
+
+    **Conclusion:** IT matches Kerala's people-rich, land-poor profile and is central to its move to a knowledge economy.
+  "more":
+  - |
+    **In simple words:** Kerala has many educated young people but little land for big factories. Computer and software work needs brains, not land or smoke. So IT gives good jobs at home instead of sending youth to the Gulf.
+  - |
+    **Hook:** **People-rich, land-poor State = IT.** Three parks: Technopark (Thiruvananthapuram), Infopark (Kochi), Cyberpark (Kozhikode). Plus KSUM, K-FON, K-DISC.
+"2023-114-q10":
+  "a": |
+    **Background:** the 17 SDGs (Agenda 2030) were adopted in 2015. In India, **NITI Aayog** coordinates them and publishes the **SDG India Index**.
+
+    **Achievements**
+    - Composite score rose from **57 (2018)** to **66 (2020-21)** and **71 (2023-24)**.
+    - **Poverty (Goal 1):** multidimensional poverty fell sharply; about 24.8 crore people moved out between 2013-14 and 2022-23 (NITI Aayog estimate).
+    - **Clean energy (Goal 7):** near-universal electrification, Ujjwala LPG connections, fast growth of solar capacity.
+    - **Water and sanitation (Goal 6):** Swachh Bharat (open defecation free), Jal Jeevan Mission tap connections.
+    - **Health (Goal 3):** fall in maternal and under-five mortality; Ayushman Bharat.
+    - **Financial inclusion and infrastructure (Goals 8, 9):** Jan Dhan accounts, UPI, roads and digital connectivity.
+    - **Climate action (Goal 13):** updated NDCs, net zero target for 2070.
+    - **States:** **Kerala and Uttarakhand** top the 2023-24 index (score 79); Bihar is at the bottom.
+
+    **Shortfalls**
+    - **Zero hunger (Goal 2):** child stunting, wasting and anaemia remain high.
+    - **Gender equality (Goal 5):** the weakest goal; low female labour participation, wage gaps, violence.
+    - **Quality education (Goal 4)** and learning outcomes; **inequality (Goal 10)**.
+    - Jobs and decent work; air and water pollution; wide inter-State gaps.
+    - Data gaps, pandemic setback and inadequate financing. India's global rank is still around 109 to 112 of 166 countries.
+
+    **Evaluation:** good progress on basic services and poverty, slow on nutrition, gender and quality of jobs. Reaching 2030 targets needs localisation of SDGs to panchayats, more social spending and better data.
+  "more":
+  - |
+    **In simple words:** India promised the world 17 goals by 2030. It has done well in giving electricity, toilets, gas, bank accounts and in cutting poverty. It is still behind in child nutrition, women's equality and good jobs. Kerala is the best-performing State.
+  - |
+    **Hook:** **SDG India Index: 57, 66, 71.** Kerala on top (79). Strong: poverty, energy, sanitation. Weak: hunger (Goal 2) and gender (Goal 5).
+"2023-114-q11":
+  "a": |
+    The **Twelfth Five Year Plan (2012 to 2017)** had the theme **'Faster, More Inclusive and Sustainable Growth'**. It treated inclusiveness as a multi-dimensional concept.
+
+    **Components of inclusive growth**
+    1. **Inclusiveness as poverty reduction:** growth must reduce the share of people below the poverty line; target of a 10 percentage point cut.
+    2. **Inclusiveness as group equality:** special attention to Scheduled Castes, Scheduled Tribes, Other Backward Classes, minorities, women, the differently abled and other marginalised groups.
+    3. **Inclusiveness as regional balance:** reduce gaps between and within States; attention to backward districts, the North East and hill and tribal areas.
+    4. **Inclusiveness and inequality:** check the rise in income inequality (Gini coefficient) so that gains are widely shared.
+    5. **Inclusiveness as empowerment:** participation in decision making through Panchayati Raj institutions and rights-based entitlements (RTI, RTE, MGNREGA, Forest Rights, food security).
+    6. **Inclusiveness through employment:** creation of productive, decent jobs, especially in manufacturing; skill development; target of 50 million non-farm jobs.
+
+    **Supporting pillars**
+    - **Agriculture growth of 4 per cent**, since most of the poor depend on it.
+    - Universal access to **health, education and skill development**; reduction of IMR, MMR and malnutrition.
+    - **Infrastructure:** rural roads, electricity, banking, telecom and drinking water for all villages.
+    - **Environmental sustainability** as part of inclusion.
+    - Better governance and delivery (Aadhaar-based direct benefit transfer).
+
+    **Conclusion:** the Plan saw inclusive growth as growth that reduces poverty, bridges social and regional gaps, empowers people and creates jobs.
+  "more":
+  - |
+    **In simple words:** The 12th Plan said: growth is good only if everybody is in the picture. That means fewer poor people, a fair share for weaker groups and backward regions, smaller gaps between rich and poor, a say for people in decisions, and jobs for the young.
+  - |
+    **Hook:** **12th Plan = Faster, More Inclusive, Sustainable.** Six faces of inclusion: **P-G-R-I-E-E**: Poverty, Group equality, Regional balance, Inequality, Empowerment, Employment.
+"2023-114-q12":
+  "a": |
+    **Gender budgeting** is the use of a gender lens at every stage of the budget so that public spending and revenue promote equality between women and men. It is **not a separate budget for women**.
+
+    **Purpose**
+    - To translate **gender commitments into budget commitments**.
+    - To see how allocations affect women and men differently and correct the bias.
+    - To meet women's specific needs (health, safety, care work, livelihoods).
+    - To improve **efficiency, transparency and accountability** of spending.
+    - To close gender gaps in health, education, work and decision making and fulfil CEDAW and SDG 5.
+
+    **Four phases** (following the budget cycle)
+    1. **Planning and formulation (gender appraisal):** situation analysis with sex-disaggregated data; identify gender gaps; set gender objectives for each scheme; make new schemes gender sensitive.
+    2. **Allocation and approval (budget preparation):** provide adequate funds; prepare the **Gender Budget Statement** (in India since 2005-06: Part A for 100 per cent women-specific schemes, Part B for schemes with at least 30 per cent for women); legislative scrutiny.
+    3. **Implementation and monitoring:** spend as planned; track physical and financial progress with gender-wise beneficiary data; Gender Budget Cells in ministries.
+    4. **Audit and impact evaluation:** gender audit, beneficiary incidence analysis, outcome assessment; feed the lessons into the next cycle.
+
+    **Kerala:** a pioneer; women component plan (10 per cent) in local body plans since the People's Plan, and a regular Gender and Child Budget statement.
+
+    *Note: some texts name the phases differently (for example the five-step framework of Budlender). The four budget-cycle stages above are the usual answer.*
+  "more":
+  - |
+    **In simple words:** Gender budgeting asks one question of every rupee: does it help women as much as men? First study the gap, then give money, then watch how it is spent, and finally check what changed for women.
+  - |
+    **Hook:** **Four phases = budget cycle:** Plan, Allocate, Implement, Audit. India's Gender Budget Statement began in 2005-06 (Part A 100 per cent, Part B 30 per cent or more).
+"2023-114-q13":
+  "a": |
+    **Sampling** is selecting a part of the population to draw conclusions about the whole.
+
+    **A. Probability (random) sampling:** every unit has a known, non-zero chance of selection.
+    1. **Simple random sampling:** every unit has an equal chance; lottery or random number table. *Example: picking 50 students from a roll of 500 by lottery.*
+    2. **Systematic sampling:** every k-th unit after a random start. *Example: every 10th house in a ward list.*
+    3. **Stratified sampling:** population divided into homogeneous strata and a random sample taken from each. *Example: sampling households separately from SC, ST, OBC and general groups.*
+    4. **Cluster sampling:** population divided into clusters; some clusters chosen at random and all units studied. *Example: choosing 10 wards and surveying every household in them.*
+    5. **Multi-stage sampling:** sampling in stages. *Example: district, then block, then panchayat, then household (as in NSSO surveys).*
+    6. **Probability proportional to size (PPS):** bigger units have higher chance. *Example: villages selected in proportion to population.*
+
+    **B. Non-probability sampling:** selection depends on judgement or convenience.
+    1. **Convenience sampling:** whoever is easily available. *Example: interviewing shoppers at a mall.*
+    2. **Purposive (judgement) sampling:** researcher picks typical or expert cases. *Example: selecting experienced farmers for a study on organic farming.*
+    3. **Quota sampling:** fixed quotas for groups, filled non-randomly. *Example: 50 men and 50 women interviewed on the street.*
+    4. **Snowball sampling:** each respondent refers others. *Example: studying migrant workers or drug users.*
+
+    **Comparison:** probability methods allow estimation of sampling error and generalisation; non-probability methods are quicker and cheaper but may be biased.
+  "more":
+  - |
+    **In simple words:** To taste a pot of curry you do not eat it all; you take a spoonful. Sampling is choosing the spoonful. You can choose by pure luck (random), every tenth item (systematic), from each group (stratified), whole bunches (cluster), or just whoever is nearby (convenience).
+  - |
+    **Hook:** **Random family:** Simple, Systematic, Stratified, Cluster, Multi-stage. **Non-random family:** Convenience, Purposive, Quota, Snowball. Strata are alike inside; clusters are mixed inside.
+"2023-114-q14":
+  "a": |
+    The **Kerala Industrial Policy 2023** aims to make Kerala a hub of responsible, sustainable and innovation-led investment. 'Enabling infrastructure' is one of its main pillars. (The list below gives the main initiatives as generally reported; check the policy document for exact wording.)
+
+    **Key initiatives for enabling infrastructure**
+    1. **Private industrial parks:** Private Industrial Estate scheme with government support for development of infrastructure on private land.
+    2. **Land availability:** land bank and land pooling; liberal land allotment and lease norms through **KINFRA, KSIDC and the Directorate of Industries**; plug-and-play built-up space and multi-storeyed industrial estates (standard design factories).
+    3. **Industrial corridors:** **Kochi-Bengaluru Industrial Corridor** with integrated manufacturing clusters at Palakkad and the Global City project; coastal and port-linked development.
+    4. **Sector-specific parks:** life sciences park, petrochemical park, defence park, electronics and EV parks, food parks, spices park, medical devices park, graphene and digital science parks.
+    5. **Campus industrial parks:** industrial parks attached to universities and colleges to link academia and industry.
+    6. **Logistics and connectivity:** logistics parks, multi-modal hubs, use of Vizhinjam port, airports, inland waterways and the national highway.
+    7. **Utilities:** assured quality power, water, common effluent treatment plants, gas (GAIL pipeline) and high-speed internet (K-FON).
+    8. **Green and sustainable infrastructure:** renewable energy use, ESG-compliant parks, circular economy and waste management.
+    9. **Ease of doing business:** K-SWIFT single window clearance, time-bound approvals and facilitation of investors.
+    10. **Public private partnership** in infrastructure creation.
+
+    **Priority sectors supported:** aerospace and defence, AI and robotics, biotechnology, EV, electronics, food technology, logistics, medical devices, nanotechnology, tourism, renewable energy and others (22 priority sectors).
+  "more":
+  - |
+    **In simple words:** A factory needs land, power, water, roads and quick permissions. The 2023 policy promises these: ready-made industrial parks (even by private owners and colleges), a corridor from Kochi to Bengaluru, special parks for each sector and one-window approvals.
+  - |
+    **Hook:** **Parks, corridor, plug-and-play, K-SWIFT.** Private industrial estates + campus parks + Kochi-Bengaluru corridor + sector parks + utilities (power, water, K-FON).
+"2023-114-q15":
+  "a": |
+    **Role of MSMEs in Kerala**
+    - Kerala has scarce land, high density and fragile ecology, so **small, clean units** suit it better than heavy industry.
+    - **Employment:** the largest employer after agriculture; absorbs educated youth, women and return migrants.
+    - **Entrepreneurship base:** food and agro processing, garments, wood, rubber and plastic products, engineering, IT-enabled and service enterprises.
+    - **Regional balance:** units are spread across all districts, including rural areas.
+    - **Exports and linkages:** supply to larger units; value addition to coconut, spices, marine products and rubber.
+    - **Inclusive growth:** women's enterprises through Kudumbashree and SC/ST entrepreneurship.
+
+    **Performance** (figures approximate; see the latest Economic Review)
+    - Kerala has roughly **24 lakh MSMEs** (NSS 73rd round), almost all of them **micro** enterprises.
+    - **Year of Enterprises (2022-23):** target of one lakh new enterprises was crossed; about **1.4 lakh** units started with investment of over Rs 8,000 crore and about 3 lakh jobs. The scheme won national recognition as a best practice and has continued, crossing 3 lakh units.
+    - Udyam registrations have risen sharply; a large share of new units are women-led.
+    - Support systems: District Industries Centres, K-SWIFT, the **MSME Facilitation Act 2019** (start first, licences within three years), entrepreneur support scheme, interest subvention, 'Mission 1000' to scale up 1,000 units, and MSME clinics.
+
+    **Problems**
+    - Dominance of tiny units with low investment, low technology and low survival.
+    - Credit and working capital constraints; delayed payments.
+    - High wage and land costs; marketing and branding weakness.
+
+    **Conclusion:** MSMEs are the backbone of Kerala's industrial sector. The next step is to move from **more enterprises to bigger and better enterprises**.
+  "more":
+  - |
+    **In simple words:** Kerala cannot host many giant factories, so small businesses do the job: bakeries, flour mills, garment units, IT shops. In 2022-23 the State helped start more than one lakh such units in one year. They give many jobs but most remain very small.
+  - |
+    **Hook:** **Year of Enterprises 2022-23: one lakh target, 1.4 lakh achieved.** Start first, licence later (2019 Act). Problem: too micro. Next: Mission 1000 to scale up.
+"2023-114-q16":
+  "a": |
+    A **gender audit** is a participatory assessment of how far an organisation's policies, programmes, structures, budgets and culture promote gender equality. The **ILO participatory gender audit** is the best-known method.
+
+    **Role in workplaces**
+    1. **Diagnosis:** reveals gaps in recruitment, promotion, pay, training and leadership (glass ceiling, pay gap).
+    2. **Checks compliance:** with laws such as the Equal Remuneration provisions, Maternity Benefit Act, and the **Sexual Harassment of Women at Workplace Act 2013** (internal committee).
+    3. **Examines work culture:** attitudes, language, safety, facilities (toilets, creche, transport), flexible work and care leave.
+    4. **Reviews budgets and programmes:** whether resources reach women and men fairly.
+    5. **Builds awareness and ownership:** staff learn to see gender issues; sets a baseline and indicators.
+    6. **Leads to action:** gender action plan, better retention of women, higher productivity and reputation.
+
+    **Critical analysis**
+    - **Often a ritual:** a one-time, checklist exercise done for compliance; reports are not acted upon.
+    - **No legal mandate** in most workplaces; depends on management will.
+    - **Data problems:** lack of sex-disaggregated data; fear among staff to speak openly.
+    - **Focus on numbers** rather than power relations and unpaid care burden.
+    - **Limited reach:** rarely covers the informal sector, contract workers, or gender identities beyond the binary.
+    - **Skill gap:** few trained auditors; findings can be subjective.
+    - **Resistance:** seen as a threat or as a 'women's issue' only.
+
+    **Conclusion:** gender audit is a useful mirror, but it changes a workplace only when it is regular, independent, backed by top management, linked to budgets and followed by time-bound action.
+  "more":
+  - |
+    **In simple words:** A gender audit is a health check-up of an office to see whether women and men are treated equally in hiring, pay, promotion and safety. The check-up is useful, but only if the office actually takes the medicine afterwards.
+  - |
+    **Hook:** **Audit = mirror, not medicine.** Finds gaps in pay, promotion, safety and culture; fails when it is a one-time checklist with no follow-up.
+"2023-114-q17":
+  "a": |
+    **Amartya Sen's capability approach** (*Commodities and Capabilities*, 1985; *Development as Freedom*, 1999) holds that development is the **expansion of people's real freedoms**, not just growth of income.
+
+    **Key concepts**
+    - **Functionings:** the 'beings and doings' a person values: being nourished, healthy, educated, employed, respected.
+    - **Capabilities:** the set of functionings a person can **actually choose** from; real opportunity or freedom.
+    - **Agency:** people are active agents of change, not passive receivers of benefits.
+    - **Conversion factors:** personal (age, sex, disability), social (norms, discrimination) and environmental factors decide how far income turns into well-being. A disabled person needs more income for the same mobility.
+    - **Entitlements:** command over goods through production, trade, labour and transfers; famines occur from entitlement failure, not only food shortage.
+
+    **Development as freedom:** five instrumental freedoms: **political freedoms, economic facilities, social opportunities, transparency guarantees and protective security.** Freedom is both the **end** and the **means** of development.
+
+    **Criticism of other approaches:** GNP per head ignores distribution and non-market goods; utilitarianism ignores adaptive preferences; resource-based views ignore differences between people.
+
+    **Influence:** **Human Development Index** (with Mahbub ul Haq, 1990), Multidimensional Poverty Index, rights-based laws. Kerala's high human development at low income supports the approach.
+
+    **Limitations:** no fixed list of capabilities (Nussbaum offers ten), difficult to measure and weight, and seen as too individualistic.
+  "more":
+  - |
+    **In simple words:** Sen says a country is developed when its people can really do and be what they value: live long, study, work, speak freely. A bicycle is useful only if you can ride it; likewise income matters only for the freedom it gives.
+  - |
+    **Hook:** **Development = freedom.** Functionings (achieved) versus capabilities (possible). Five freedoms: Political, Economic, Social, Transparency, Protective security. Child of the idea: HDI.
+"2023-114-q18":
+  "a": |
+    **Role of tourism in Kerala**
+    - **Income:** contributes roughly **10 per cent of the State's GSDP**; total revenue (direct and indirect) crossed **Rs 43,000 crore in 2023**. (Figures approximate; see the latest Economic Review and Kerala Tourism Statistics.)
+    - **Employment:** supports about 15 lakh jobs directly and indirectly, many for women and local communities.
+    - **Foreign exchange:** earnings of about Rs 10,000 crore in 2019.
+    - **Regional and local development:** homestays, houseboats, ayurveda, handicrafts and local food; **Responsible Tourism Mission** links villagers with the industry.
+    - **Brand and culture:** 'God's Own Country'; conserves heritage and art forms; promotes infrastructure.
+    - **Products:** backwaters, beaches, hill stations, wildlife, ayurveda and wellness, pilgrimage, MICE, adventure and caravan tourism.
+
+    **Major agencies**
+    - **Department of Tourism**, Government of Kerala (policy and promotion).
+    - **KTDC** (Kerala Tourism Development Corporation): hotels and tours.
+    - **DTPCs** (District Tourism Promotion Councils).
+    - **KITTS** (Kerala Institute of Tourism and Travel Studies) and KIHMS: training.
+    - **KTIL** (Kerala Tourism Infrastructure Ltd), **BRDC** (Bekal Resorts Development Corporation).
+    - **Responsible Tourism Mission**, Kerala Adventure Tourism Promotion Society, Eco-tourism Directorate, Muziris Heritage Project.
+    - Trade bodies: KTM Society (Kerala Travel Mart).
+
+    **Trends in tourist arrivals**
+    - Steady growth up to **2019**: about **1.84 crore domestic** and **11.9 lakh foreign** tourists (a peak year despite the 2018 floods and Nipah).
+    - **2020 and 2021:** collapse due to the pandemic; foreign arrivals fell to a few tens of thousands.
+    - **Recovery:** domestic arrivals reached a record **1.88 crore in 2022** and about **2.18 crore in 2023**; foreign arrivals recovered more slowly to about **6.5 lakh in 2023**, still below 2019.
+    - Main foreign sources: UK, USA, France, Germany, Gulf countries. Main domestic sources: Tamil Nadu, Karnataka, Maharashtra. Ernakulam and Thiruvananthapuram receive the most visitors.
+
+    **Challenges:** seasonality, waste management, carrying capacity, climate disasters and connectivity.
+  "more":
+  - |
+    **In simple words:** Tourism is one of Kerala's biggest earners. Visitors spend on hotels, boats, food and taxis, which gives jobs to lakhs of people. Arrivals grew till 2019, crashed in the pandemic, and Indian tourists have since come back in record numbers while foreigners are returning slowly.
+  - |
+    **Hook:** **10 per cent of GSDP.** Agencies: DoT, KTDC, DTPC, KITTS, BRDC, RT Mission. Trend: peak 2019, crash 2020-21, domestic record 2023 (about 2.18 crore), foreign still catching up.
+"2023-114-q20":
+  "a": |
+    **This entry also answers Question 19, which is missing in the question list.**
+
+    **Q19. True or false**
+    - i) A register is a small, high-speed memory that is an integral part of a processor: **True**.
+    - ii) CE is a certification mark showing compliance with European Union standards: **True** (Conformité Européenne).
+    - iii) Bureau of Energy Efficiency (BEE) is an international programme that certifies energy-efficient products: **False**. BEE is an **Indian statutory body** under the Energy Conservation Act 2001 (star labelling). The international programme is Energy Star.
+    - iv) A microprocessor typically comes with a memory unit and integrated peripherals for easy interfacing: **False**. That describes a **microcontroller**; a microprocessor is only the CPU.
+
+    **Q20. 'Free' in Free Software**
+    'Free' refers to **freedom (liberty), not price**. As Richard Stallman put it: free as in free speech, not free beer. The Free Software Foundation lists **four freedoms**:
+    - Freedom 0: to **run** the program for any purpose.
+    - Freedom 1: to **study** how it works and change it (needs source code).
+    - Freedom 2: to **redistribute** copies.
+    - Freedom 3: to **distribute modified versions**.
+
+    Examples: GNU/Linux, LibreOffice. Licence: GNU GPL.
+  "more":
+  - |
+    **In simple words:** Free software means you are free to use it, open it up, change it and share it. It is about liberty, not about paying zero rupees. And remember: a microcontroller is a full mini computer on one chip, a microprocessor is only the brain.
+  - |
+    **Hook:** **Free = freedom, not free of cost.** Four freedoms: Run, Study, Share, Improve. Q19 key: **T, T, F, F**.
+"2023-114-q21":
+  "a": |
+    A **checkpoint** is a point at which the DBMS writes all modified (dirty) buffer pages and log records from memory to the disk and records this in the log.
+
+    **It ensures**
+    - All transactions **committed before the checkpoint** are permanently on disk (**durability**), and the database files are in a **consistent** state with the log.
+    - **Faster recovery after a crash:** the system need not scan the whole log. Recovery starts from the **last checkpoint**: redo transactions committed after it, undo those that were incomplete.
+    - The log before the checkpoint can be truncated or archived, saving space.
+  "more":
+  - |
+    **In simple words:** A checkpoint is like pressing 'Save' in a long game. If the power goes, you restart from the last save point instead of from the beginning.
+  - |
+    **Hook:** **Checkpoint = save point.** Flush to disk, then recover only from the last checkpoint: redo committed, undo uncommitted.
+"2023-114-q22":
+  "a": |
+    **Data rate (bit rate)** is the number of bits transmitted per second over a medium, measured in **bps** (kbps, Mbps, Gbps).
+
+    **Relation to bandwidth:** the data rate a medium can carry is **directly proportional to its bandwidth** (the range of frequencies it passes, in hertz). More bandwidth means a higher maximum data rate.
+
+    - **Nyquist (noiseless channel):** maximum data rate = **2B log2 L** bps, where B is bandwidth and L is the number of signal levels.
+    - **Shannon (noisy channel):** capacity **C = B log2(1 + S/N)** bps, where S/N is the signal-to-noise ratio.
+
+    *Example:* a 3,000 Hz line with S/N = 3162 (35 dB) gives C = 3000 x log2(3163), about 34,860 bps.
+  "steps":
+  - "**Step 1.** Define data rate: bits sent per second (bps)."
+  - "**Step 2.** Define bandwidth: range of frequencies the medium passes, in hertz."
+  - "**Step 3.** State the link: maximum data rate rises in direct proportion to bandwidth."
+  - "**Step 4.** Noiseless channel: use Nyquist, 2B log2 L."
+  - "**Step 5.** Noisy channel: use Shannon, C = B log2(1 + S/N). Example: B = 3000 Hz, S/N = 3162 gives about 34,860 bps."
+  "more":
+  - |
+    **In simple words:** Data rate is how many bits flow per second. Think of bandwidth as the width of a pipe: a wider pipe carries more water per second, and a wider band carries more bits per second.
+  - |
+    **Hook:** **Wider band, more bits.** Nyquist: 2B log2 L. Shannon: B log2(1 + S/N).
+"2023-114-q23":
+  "a": |
+    **Answer**
+    - **a. Router: iii** (connects multiple networks and forwards packets between them based on IP address; network layer).
+    - **b. Bridge: iv** (connects two LANs and forwards frames based on MAC address).
+    - **c. Switch: i** (connects multiple devices, works at the data link layer, directs data intelligently to the right port).
+    - **d. Modem: ii** (allows digital data to be sent over analog lines by modulation and demodulation).
+
+    *The scan shows 'MUAC address' and '0. Modem'; these are read as 'MAC address' and 'd. Modem'.*
+  "more":
+  - |
+    **In simple words:** A router is the post office between towns (networks). A bridge joins two streets (LANs). A switch is the postman who knows each house in the street. A modem is the translator between computer language and telephone-line language.
+  - |
+    **Hook:** **Router = IP, between networks. Bridge and switch = MAC, inside LANs. Modem = MOdulator-DEModulator.** Key: a-iii, b-iv, c-i, d-ii.
+"2023-114-q24":
+  "a": |
+    **This entry also answers Question 25, which is missing in the question list.**
+
+    **Q24.** **Yes.** A **Virtual Private Network (VPN)** creates a secure, encrypted tunnel over the public internet between the remote employee and the company network.
+
+    Two useful services:
+    1. **Encryption (confidentiality):** data is encrypted (IPsec or SSL/TLS), so nobody on the internet can read it.
+    2. **Authentication and access control:** only verified users and devices are allowed in.
+
+    Others: **tunnelling** (the employee's device behaves as if inside the office LAN, reaching internal databases and applications), and **data integrity** (tampering is detected).
+
+    **Q25. True or false**
+    - i) Node.js is a client-side JavaScript runtime environment: **False**. It is a **server-side** runtime (built on Chrome's V8 engine).
+    - ii) XML and JSON are commonly used for data interchange between systems: **True**.
+    - iii) JSON can be parsed and processed efficiently by JavaScript engines: **True** (JSON is based on JavaScript object syntax).
+    - iv) XML uses key-value pairs to represent data: **False**. XML uses **tags (elements and attributes)**; **JSON** uses key-value pairs.
+  "more":
+  - |
+    **In simple words:** A VPN is a private, locked tunnel through the public internet. The employee at home travels through the tunnel into the office network, and nobody outside can peep in. Only people with the right key can enter.
+  - |
+    **Hook:** **VPN = tunnel + lock + ID check** (tunnelling, encryption, authentication). Q25 key: **F, T, T, F**. Node = server; XML = tags; JSON = key-value.
+"2023-114-q26":
+  "a": |
+    **Answer**
+    - i) Hypervisor is a software or firmware layer that enables virtualisation of physical computing resources: **True**. (Examples: VMware ESXi, Hyper-V, KVM.)
+    - ii) Amazon EC2 is a storage service: **False**. EC2 (Elastic Compute Cloud) is a **compute** service that provides virtual servers. Amazon's storage service is **S3**.
+    - iii) Google Kubernetes Engine is a computing service offered by Google: **True**. It is a managed container (Kubernetes) service on Google Cloud.
+    - iv) Hybrid cloud combines public and private cloud environments: **True**.
+  "more":
+  - |
+    **In simple words:** A hypervisor lets one physical computer pretend to be many. EC2 gives you rented computers, not rented cupboards; the cupboard (storage) is S3. A hybrid cloud is part own house, part rented house.
+  - |
+    **Hook:** **T, F, T, T.** EC2 = Compute; S3 = Storage. Hybrid = public + private.
+"2023-114-q27":
+  "a": |
+    **Answer: Precision = 0.80 (80 per cent); Recall = 0.87 (about 86.96 per cent).**
+
+    Take 'malware' as the positive class.
+    - Predicted malware = 250, of which correct = **TP = 200**, so **FP = 50**.
+    - Predicted benign = 1,250, of which wrong = **FN = 30**, so **TN = 1,220**.
+
+    **Precision** = TP / (TP + FP) = 200 / 250 = **0.80**
+
+    **Recall** = TP / (TP + FN) = 200 / 230 = **0.8696, about 0.87**
+
+    (Extra: F1 score = 2PR / (P + R) = about 0.833; accuracy = 1,420 / 1,500 = 0.947.)
+  "steps":
+  - "**Step 1.** Fix the positive class: malware."
+  - "**Step 2.** From the 250 malware predictions, 200 are correct: TP = 200, FP = 250 - 200 = 50."
+  - "**Step 3.** From the 1,250 benign predictions, 30 are wrong (they were malware): FN = 30, TN = 1,220."
+  - "**Step 4.** Precision = TP / (TP + FP) = 200 / 250 = 0.80."
+  - "**Step 5.** Recall = TP / (TP + FN) = 200 / 230 = 0.87 (rounded)."
+  - "**Step 6.** Check: 200 + 50 + 30 + 1,220 = 1,500 samples."
+  "more":
+  - |
+    **In simple words:** Precision asks: of all the alarms the model raised, how many were real? Recall asks: of all the real malware present, how many did the model catch? Here 200 of 250 alarms were real, and 200 of 230 real malware were caught.
+  - |
+    **Hook:** **Precision = TP over predicted positives. Recall = TP over actual positives.** 200/250 and 200/230.
+"2023-114-q28":
+  "a": |
+    **Answer**
+    - i) Decentralised digital ledger shared by multiple parties in a secure, transparent and tamper-resistant way: **Blockchain** (distributed ledger technology).
+    - ii) Network of devices embedded with sensors, software and connectivity to collect and exchange data over the internet: **Internet of Things (IoT)**.
+    - iii) Open-source distributed processing framework that relies on Resilient Distributed Datasets (RDD): **Apache Spark**.
+
+    *The scan prints 'ROD'; this is read as RDD, the core data structure of Spark.*
+  "more":
+  - |
+    **In simple words:** Blockchain is a shared notebook that nobody can secretly erase. IoT is everyday things (bulbs, meters, watches) talking over the internet. Spark is a tool that lets many computers crunch huge data together very fast.
+  - |
+    **Hook:** **Ledger = Blockchain. Things with sensors = IoT. RDD = Spark.**
