@@ -222,3 +222,5 @@ html[data-look="clean"] .pts li{background:#f6f8fc}
 .ans th,.ans td{border:1px solid var(--line);padding:5px 9px;text-align:left;vertical-align:top}
 .ans th{background:var(--soft)}
 .ans code{background:var(--soft);padding:1px 5px;border-radius:6px;font-size:.92em}
+.ans pre{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:10px 12px;overflow-x:auto;max-width:100%;font-size:.88em;line-height:1.45}
+.ans pre code{background:none;padding:0;border-radius:0;font-size:1em;white-space:pre}
