@@ -1,0 +1,621 @@
+2026-006-q1:
+  a: |
+    **Qualitative data** describe a quality or category and cannot be measured as a number. Example: species of a tree (teak, rosewood), soil type.
+    **Quantitative data** are numerical measurements or counts. Example: tree height in metres, number of saplings per plot.
+
+    | | Qualitative | Quantitative |
+    |---|---|---|
+    | Nature | Categories, labels | Numbers |
+    | Scale | Nominal, ordinal | Interval, ratio |
+    | Summary | Mode, proportion | Mean, SD |
+    | Chart | Bar, pie | Histogram, boxplot |
+
+    **Why a boxplot for comparing spread:** it shows the median, quartiles, IQR, range and outliers in one compact figure. Two boxplots can be placed side by side on the same scale, so the spread is compared at a glance. Histograms need separate panels, and their shape changes with the bin width chosen.
+  more:
+    - "**In simple words:** if the answer to 'what is it?' is a *word*, the data are qualitative. If the answer is a *number you can do arithmetic on*, they are quantitative. A pin code is a number but you cannot average it, so it is qualitative."
+    - "**Picture the boxplot:** the box holds the middle 50% of the data. A longer box means more spread. Put the box for Forest A next to the box for Forest B and the taller one has more variable tree heights. Dots beyond the whiskers are outliers."
+2026-006-q2:
+  a: |
+    **New mean = 21, new standard deviation ≈ 4.15.**
+
+    Method: recover Σx and Σx² from the old mean and SD, correct both for the wrong value, then recompute.
+  steps:
+    - "**Find the old total.** Σx = n × mean = 10 × 22 = **220**."
+    - "**Find the old sum of squares.** For a sample SD, (n − 1)s² = Σx² − n·x̄². So Σx² = 9 × 25 + 10 × 22² = 225 + 4840 = **5065**."
+    - "**Correct the total.** Remove 30 and add 20: Σx = 220 − 30 + 20 = **210**. New mean = 210 ÷ 10 = **21**."
+    - "**Correct the sum of squares.** Σx² = 5065 − 30² + 20² = 5065 − 900 + 400 = **4565**."
+    - "**New variance.** s² = (Σx² − n·x̄²) ÷ (n − 1) = (4565 − 10 × 441) ÷ 9 = 155 ÷ 9 = **17.22**."
+    - "**New SD.** s = √17.22 ≈ **4.15**. Check: the wrong value 30 was far from the mean, so removing it should reduce the spread. 4.15 is less than 5, so the answer makes sense."
+  more:
+    - "**Why this works:** the mean and SD are built from only two totals, Σx and Σx². If one entry is wrong, you fix those two totals and rebuild. You never need the other nine values."
+    - "**Common trap:** if the question had said *population* SD, divide by n and not n − 1. Then Σx² = 10 × (25 + 484) = 5090, corrected 4590, variance = 459 − 441 = 18, SD = 4.24. Always state which formula you used."
+2026-006-q3:
+  a: |
+    **Skewness:** mean (50) > median (45), so the distribution is **positively (right) skewed**. A few large values pull the mean to the right. Pearson's second coefficient: Sk = 3(mean − median) ÷ SD = 3(50 − 45) ÷ 10 = **+1.5**, which is a marked positive skew.
+
+    **Kurtosis < 3:** the distribution is **platykurtic**. Compared with the normal curve (kurtosis = 3) it has a flatter, broader peak and thinner tails, so extreme values are less frequent.
+  more:
+    - "**In simple words:** skewness tells you which side the long tail is on. Incomes are right-skewed: most people earn modest amounts and a few earn a lot, which drags the mean above the median."
+    - "**Remember the three shapes:** *lepto*kurtic (>3) 'leaps' up with a sharp peak and fat tails. *meso*kurtic (=3) is the normal curve. *platy*kurtic (<3) is flat like a plateau."
+2026-006-q4:
+  a: |
+    **CV = (SD ÷ mean) × 100.** It measures spread *relative* to the mean and has no units.
+
+    Dataset B (25%) is relatively more variable, or less consistent, than Dataset A (15%). Since the means are equal, B's SD is also larger in absolute terms: the ratio of SDs is 25 : 15 = 5 : 3.
+
+    **Business scenario:** an investor compares two funds.
+    - Fund X: mean return 20%, SD 5% → CV 25%.
+    - Fund Y: mean return 8%, SD 3% → CV 37.5%.
+
+    The SD says Y fluctuates less in absolute terms. The CV says X carries less risk *per unit of return*. A sound decision needs both: SD for the size of possible loss, CV for comparing options with different means or units.
+  more:
+    - "**In simple words:** an SD of 5 kg is huge for babies and tiny for elephants. CV fixes this by asking 'how big is the spread compared with the average?'"
+    - "**Forestry example:** to compare the uniformity of girth (cm) with that of height (m) in a plantation, you cannot compare SDs because the units differ. CV works because the units cancel."
+2026-006-q5:
+  a: |
+    **Axioms of probability (Kolmogorov):**
+    1. **Non-negativity:** P(A) ≥ 0 for every event A.
+    2. **Certainty:** P(S) = 1 for the sample space S.
+    3. **Additivity:** for mutually exclusive events A₁, A₂, …, P(A₁ ∪ A₂ ∪ …) = P(A₁) + P(A₂) + …
+
+    **P(heart or queen) = 16/52 = 4/13 ≈ 0.308.**
+  steps:
+    - "**Write the addition rule.** P(H ∪ Q) = P(H) + P(Q) − P(H ∩ Q). We subtract the overlap because it is counted twice."
+    - "**Count each event.** Hearts = 13, so P(H) = 13/52. Queens = 4, so P(Q) = 4/52."
+    - "**Count the overlap.** Only one card is both a heart and a queen, the queen of hearts. P(H ∩ Q) = 1/52."
+    - "**Combine.** 13/52 + 4/52 − 1/52 = 16/52 = **4/13**."
+  more:
+    - "**Why subtract?** The queen of hearts sits in both groups. If you simply add 13 + 4 you count her twice. So the number of favourable cards is 16, not 17."
+    - "**Check by counting directly:** 13 hearts + the 3 queens that are not hearts = 16 cards. Same answer."
+2026-006-q6:
+  a: |
+    **(a)** P(X ≥ 1) = 1 − e^(−2.5) ≈ **0.918**.
+    **(b)** Y follows a **binomial distribution** with n = 4 and p = 0.918 (assuming the weeks are independent).
+    **(c)** P(Y = 3) ≈ **0.254**.
+  steps:
+    - "**Use the complement for (a).** 'At least one' is easier as 1 − P(none). For a Poisson variable, P(X = 0) = e^(−λ) = e^(−2.5) = 0.0821."
+    - "**Finish (a).** P(X ≥ 1) = 1 − 0.0821 = **0.9179**."
+    - "**Identify Y for (b).** Each week is a yes/no trial: 'at least one failure' (success, p = 0.9179) or 'no failure'. There are 4 independent weeks with the same p. So Y ~ **Binomial(n = 4, p = 0.9179)**."
+    - "**Write the formula for (c).** P(Y = 3) = ⁴C₃ · p³ · (1 − p)¹."
+    - "**Calculate.** p³ = 0.9179³ = 0.7734. So P(Y = 3) = 4 × 0.7734 × 0.0821 = **0.254**."
+  more:
+    - "**In simple words:** Poisson counts *how many* failures occur in a week. Binomial counts *how many weeks* out of 4 were bad. The output of the first model (0.918) becomes the input p of the second."
+    - "**Sanity check:** with p as high as 0.92, the most likely result is all 4 weeks having a failure: 0.9179⁴ = 0.71. Exactly 3 at 0.25 is the next most likely. The two already add to 0.96, which is sensible."
+2026-006-q7:
+  a: |
+    **P(Machine B | defective) = 4/7 ≈ 0.571.**
+  steps:
+    - "**List what is given.** P(A) = 0.60, P(B) = 0.40. P(D | A) = 0.02, P(D | B) = 0.04."
+    - "**Write Bayes' theorem.** P(B | D) = P(B)·P(D | B) ÷ [P(A)·P(D | A) + P(B)·P(D | B)]."
+    - "**Numerator.** 0.40 × 0.04 = **0.016**."
+    - "**Denominator (total probability of a defect).** 0.60 × 0.02 + 0.40 × 0.04 = 0.012 + 0.016 = **0.028**."
+    - "**Divide.** 0.016 ÷ 0.028 = 4/7 = **0.571**. So about 57% of defective items come from Machine B."
+  more:
+    - "**Think in items, not formulas:** imagine 1,000 items. A makes 600, of which 2% = 12 are defective. B makes 400, of which 4% = 16 are defective. Of the 28 defective items, 16 are from B. 16/28 = 4/7."
+    - "**The lesson:** B makes fewer items, yet more than half of the defects are B's, because its defect rate is double. Bayes' theorem updates a prior (40%) to a posterior (57%) after seeing evidence."
+2026-006-q8:
+  a: |
+    For an exponential distribution with mean 1000 hours, λ = 1/1000 and P(T > t) = e^(−λt).
+
+    **P(T > 1200) = e^(−1.2) ≈ 0.301.**
+
+    **Why exponential for time-to-failure:**
+    - It is **memoryless**: P(T > s + t | T > s) = P(T > t). A component that has survived is 'as good as new'.
+    - It gives a **constant hazard (failure) rate λ**, which fits the useful-life phase of electronic parts where failures occur by chance.
+    - It is the waiting time between events of a Poisson process.
+    - It has one parameter and is easy to estimate (λ = 1 ÷ mean life).
+  steps:
+    - "**Get the rate.** Mean = 1/λ = 1000, so λ = 0.001 per hour."
+    - "**Use the survival function.** P(T > t) = e^(−λt)."
+    - "**Substitute.** λt = 0.001 × 1200 = 1.2. P(T > 1200) = e^(−1.2) = **0.3012**."
+    - "**Interpret.** About 30% of components last beyond 1200 hours. Note that only e^(−1) = 37% survive beyond the mean itself."
+  more:
+    - "**Memoryless in simple words:** a light bulb that follows this law does not 'age'. If it has already burned for 500 hours, its chance of lasting another 1200 hours is still 0.30."
+    - "**Limit of the model:** real parts wear out, so the failure rate rises with age. Then the Weibull distribution is used. The exponential is the special case of Weibull with shape parameter 1."
+2026-006-q9:
+  a: |
+    | | Population | Sample |
+    |---|---|---|
+    | Meaning | All units of interest | A part selected from the population |
+    | Measures | Parameters (μ, σ) | Statistics (x̄, s) |
+    | Size | N | n |
+    | Study | Census | Sample survey |
+
+    Example: all trees in a forest division (population), and trees in 50 selected plots (sample).
+
+    **Advantage of stratified random sampling over SRSWOR:** the population is divided into homogeneous strata and a random sample is drawn from each. Because variation *within* a stratum is small, the estimate has a **smaller sampling error (greater precision) for the same sample size**. It also guarantees that every subgroup is represented and gives separate estimates for each stratum.
+  more:
+    - "**In simple words:** to estimate timber volume in a forest that has plantation, natural forest and grassland, SRS might by chance pick mostly grassland plots. Stratifying forces you to pick some from each type."
+    - "**Why precision improves:** the total variance splits into 'between strata' and 'within strata'. Stratified sampling removes the between-strata part from the error. The more the strata differ from one another, the bigger the gain."
+2026-006-q10:
+  a: |
+    The two estimators are σ̂₁² = (1/n) Σ(xᵢ − x̄)² and σ̂₂² = (1/(n − 1)) Σ(xᵢ − x̄)².
+
+    **Unbiasedness:** E[Σ(xᵢ − x̄)²] = (n − 1)σ². Therefore
+    - E(σ̂₁²) = ((n − 1)/n) σ², so σ̂₁² is **biased** and underestimates σ². Bias = −σ²/n.
+    - E(σ̂₂²) = σ², so σ̂₂² is **unbiased**.
+
+    **Other properties:** both are **consistent**, since the bias of σ̂₁² tends to 0 as n → ∞. For a normal population σ̂₁² is the **maximum likelihood estimator** and has a slightly smaller mean square error, while σ̂₂² is the one used in practice (in t-tests and confidence intervals) because it is unbiased.
+  steps:
+    - "**Start with a known identity.** Σ(xᵢ − μ)² = Σ(xᵢ − x̄)² + n(x̄ − μ)²."
+    - "**Take expectations.** E[Σ(xᵢ − μ)²] = nσ², and E[n(x̄ − μ)²] = n · Var(x̄) = n · σ²/n = σ²."
+    - "**Solve.** E[Σ(xᵢ − x̄)²] = nσ² − σ² = **(n − 1)σ²**."
+    - "**Apply to each estimator.** Dividing by n gives ((n − 1)/n)σ², which is biased. Dividing by n − 1 gives exactly σ², which is unbiased."
+  more:
+    - "**Why n − 1?** The deviations are measured from x̄, which was itself computed from the same data. The data are always a little closer to their own mean than to the true mean, so the sum of squares comes out too small. Dividing by n − 1 corrects this. It is called Bessel's correction."
+    - "**Degrees of freedom view:** the n deviations must add up to zero, so only n − 1 of them are free. That is why n − 1 is the divisor."
+2026-006-q11:
+  a: |
+    **Sampling distribution of the sample mean:** the probability distribution of x̄ obtained from all possible samples of size n drawn from a population. Its mean is μ and its standard deviation, called the **standard error**, is σ/√n.
+
+    **Central Limit Theorem:** if random samples of size n are drawn from *any* population with mean μ and finite variance σ², then for large n (usually n ≥ 30) the distribution of x̄ is approximately **normal with mean μ and variance σ²/n**. Equivalently, Z = (x̄ − μ)/(σ/√n) is approximately standard normal.
+
+    **Importance:**
+    - Allows normal-based confidence intervals and tests (Z, t) even when the population is skewed or unknown.
+    - Justifies using the sample mean as a reliable estimator, since its spread shrinks as 1/√n.
+    - Underlies large-sample methods for proportions, differences of means and regression coefficients.
+    - Explains why many natural measurements, which are sums of many small effects, are close to normal.
+  more:
+    - "**In simple words:** one die roll is flat: each face is equally likely. But the *average* of 30 dice is nearly always close to 3.5, and a histogram of such averages looks like a bell. Averages behave normally even when individuals do not."
+    - "**Why √n matters:** to halve the standard error you need four times the sample. This is why very large surveys give only slightly better precision than moderate ones."
+2026-006-q12:
+  a: |
+    **95% confidence interval: 0.70 ± 0.09, that is (0.61, 0.79).**
+
+    **Interpretation:** we are 95% confident that between 61% and 79% of all customers are satisfied. If the survey were repeated many times, about 95% of the intervals built this way would contain the true proportion.
+
+    **If n = 400:** the standard error halves, so the margin becomes ±0.045 and the interval is (0.655, 0.745). The width is **halved**, because width is proportional to 1/√n.
+  steps:
+    - "**Write the formula.** p̂ ± z · √(p̂(1 − p̂)/n), with z = 1.96 for 95%."
+    - "**Standard error.** √(0.70 × 0.30 ÷ 100) = √0.0021 = **0.0458**."
+    - "**Margin of error.** 1.96 × 0.0458 = **0.0898**, about 0.09."
+    - "**Interval.** 0.70 − 0.09 = 0.61 and 0.70 + 0.09 = 0.79. So **(0.61, 0.79)**."
+    - "**Effect of n = 400.** SE = √(0.21 ÷ 400) = 0.0229. Margin = 1.96 × 0.0229 = 0.045. Width falls from 0.18 to 0.09."
+  more:
+    - "**Is the normal method valid here?** Check that np̂ = 70 and n(1 − p̂) = 30 are both at least 5 (or 10). They are, so the normal approximation is appropriate."
+    - "**What '95% confident' does not mean:** it does not mean there is a 95% chance that the true value moves around inside this interval. The true value is fixed. It is the interval that varies from sample to sample."
+2026-006-q13:
+  a: |
+    **(a)** The **null hypothesis (H₀)** is the statement of no difference or no effect that is tested, and is assumed true until evidence shows otherwise. The **alternative hypothesis (H₁)** is the statement accepted when H₀ is rejected.
+
+    **(b)** H₀: p = 0.90 against H₁: p ≠ 0.90.
+    Z = −2.67. Since |Z| = 2.67 > 1.96, **reject H₀**. At the 5% level the data do not support the claim that 9 out of 10 doctors recommend aspirin. The true proportion appears to be lower.
+  steps:
+    - "**State the hypotheses.** H₀: p = 0.90. H₁: p ≠ 0.90 (two-tailed, because the critical value given is Z at α/2 = 1.96)."
+    - "**Sample proportion.** p̂ = 82 ÷ 100 = 0.82."
+    - "**Standard error under H₀.** √(p₀q₀/n) = √(0.9 × 0.1 ÷ 100) = √0.0009 = **0.03**. Use p₀, not p̂, because we assume H₀ is true."
+    - "**Test statistic.** Z = (0.82 − 0.90) ÷ 0.03 = **−2.67**."
+    - "**Decide.** |−2.67| > 1.96, so the result falls in the rejection region. Reject H₀."
+    - "**Conclude in words.** The claim of '9 out of 10' is not accurate at the 5% level of significance."
+  more:
+    - "**In simple words:** if the claim were true, a sample of 100 would usually give between 84 and 96 doctors. Getting only 82 is too unlikely to be bad luck, so we doubt the claim."
+    - "**Common mistake:** using p̂ = 0.82 in the standard error. In a *test*, the SE uses the hypothesised value 0.90. In a *confidence interval*, it uses p̂."
+2026-006-q14:
+  a: |
+    **(a)** t = (x̄ − μ₀) ÷ (s/√n), which follows the t distribution with n − 1 degrees of freedom.
+
+    **(b)** H₀: μ = 20,000 km. t = 1.6 with 15 d.f. Since 1.6 < 1.75, **do not reject H₀**. The sample does not contradict the manufacturer's claim that the average life is 20,000 km. The higher sample mean of 22,000 km can be due to sampling variation.
+  steps:
+    - "**Hypotheses.** H₀: μ = 20,000. H₁: μ > 20,000 (the table value 1.75 is the one-tailed 5% point for 15 d.f.)."
+    - "**Standard error.** s/√n = 5000 ÷ √16 = 5000 ÷ 4 = **1250**."
+    - "**Test statistic.** t = (22,000 − 20,000) ÷ 1250 = **1.6**."
+    - "**Degrees of freedom.** n − 1 = 16 − 1 = 15. Critical value = 1.75."
+    - "**Decide.** 1.6 < 1.75, so t is not in the rejection region. Do not reject H₀."
+    - "**Conclude.** The claim of 20,000 km is valid at the 5% level."
+  more:
+    - "**Why t and not Z?** The population SD is unknown and the sample is small (n = 16 < 30). We use the sample SD, which adds uncertainty. The t distribution has fatter tails to allow for that."
+    - "**Reading the result:** 'do not reject' is not the same as 'proved'. It only means a 2,000 km difference is not large enough, with 16 tyres and this much variation, to rule out chance."
+2026-006-q15:
+  a: |
+    H₀: brand preference is independent of gender.
+    **χ² = 4.0** with 1 d.f. Since 4.0 > 3.84, **reject H₀**. Brand preference is associated with gender at the 5% level: men tend to prefer brand A and women brand B.
+  steps:
+    - "**Set up totals.** Men: 30 + 20 = 50. Women: 20 + 30 = 50. Brand A: 50. Brand B: 50. Grand total: 100."
+    - "**Expected frequencies.** E = (row total × column total) ÷ grand total = 50 × 50 ÷ 100 = **25** for every cell."
+    - "**Compute each (O − E)²/E.** Each cell differs from 25 by 5. So each term is 5² ÷ 25 = 1."
+    - "**Add them.** χ² = 1 + 1 + 1 + 1 = **4**."
+    - "**Degrees of freedom.** (rows − 1)(columns − 1) = 1 × 1 = 1. Table value = 3.84."
+    - "**Decide.** 4 > 3.84, so reject H₀. Preference depends on gender."
+  more:
+    - "**In simple words:** if gender made no difference, we would expect a 25-25-25-25 split. The chi-square number measures how far the real table is from that 'no difference' table."
+    - "**Shortcut for a 2×2 table:** χ² = N(ad − bc)² ÷ (row totals × column totals) = 100 × (900 − 400)² ÷ (50⁴) = 100 × 250000 ÷ 6250000 = 4. With Yates' correction it would be 3.24, which is not significant. Mention this if marks allow."
+2026-006-q16:
+  a: |
+    **(a) Assumptions of ANOVA**
+    1. Observations are **independent** and randomly drawn.
+    2. Each group comes from a **normal** population.
+    3. **Homogeneity of variance:** all populations have the same variance σ².
+    4. Effects are **additive**.
+
+    **(b) One-way ANOVA table** (k treatments, N observations in total)
+
+    | Source | d.f. | Sum of squares | Mean square | F |
+    |---|---|---|---|---|
+    | Between treatments | k − 1 | SST | MST = SST/(k − 1) | MST/MSE |
+    | Within (error) | N − k | SSE | MSE = SSE/(N − k) | |
+    | Total | N − 1 | TSS | | |
+
+    Reject H₀ (all means equal) if the calculated F exceeds the table F for (k − 1, N − k) d.f.
+  more:
+    - "**In simple words:** ANOVA compares two kinds of variation. If the group means differ much more than values differ *inside* groups, the treatments really differ. F is the ratio of those two variations."
+    - "**Remember the assumptions as 'NIHA':** **N**ormality, **I**ndependence, **H**omogeneity of variance, **A**dditivity. If they fail badly, use the Kruskal-Wallis test."
+2026-006-q17:
+  a: |
+    **(a) Scatter diagram:** a graph in which each pair of values (x, y) is plotted as a point. **Purpose:** to see at a glance whether two variables are related, the direction (positive or negative), the form (linear or curved), the strength (how tightly points cluster), and any outliers.
+
+    **(b) Correlation analysis** measures the *degree and direction* of linear association between two variables. Karl Pearson's coefficient r lies between −1 and +1, and it treats both variables alike.
+    **Regression analysis** finds the *functional relationship* between a dependent variable and one or more independent variables, such as y = a + bx, so that one can be predicted from the other.
+  more:
+    - "**In simple words:** correlation answers 'do they move together, and how strongly?'. Regression answers 'if x goes up by 1, by how much does y change?'"
+    - "**Caution to write:** correlation does not prove causation. Ice-cream sales and drowning deaths rise together because both depend on hot weather."
+2026-006-q18:
+  a: |
+    **Regression equation of x on y:** x = 6y + 4.
+    **Regression equation of y on x:** y = 0.135x + 0.6.
+
+    **Estimated sales** for an advertisement expenditure of ₹10 crore = **₹64 crore**.
+  steps:
+    - "**Choose the right line.** We must predict sales (x) from advertisement (y). So use the regression of **x on y**: x − x̄ = b_xy (y − ȳ)."
+    - "**Regression coefficient.** b_xy = r · σx/σy = 0.9 × 10 ÷ 1.5 = **6**."
+    - "**Write the line.** x − 40 = 6(y − 6), so **x = 6y + 4**."
+    - "**Predict.** For y = 10: x = 6 × 10 + 4 = **64**. Sales are likely to be ₹64 crore."
+    - "**The other line.** b_yx = r · σy/σx = 0.9 × 1.5 ÷ 10 = 0.135. So y − 6 = 0.135(x − 40), giving **y = 0.135x + 0.6**."
+    - "**Check.** b_xy × b_yx = 6 × 0.135 = 0.81 = r². Correct."
+  more:
+    - "**Why two lines?** The line that best predicts x from y minimises errors in x. The line that best predicts y from x minimises errors in y. They are the same only when r = ±1. Both pass through the point of means (40, 6)."
+    - "**What the 6 means:** each extra ₹1 crore of advertising goes with ₹6 crore of extra sales, on average, within the range of the data. ₹10 crore is well above the mean of 6, so this is an extrapolation and should be treated with care."
+2026-006-q19:
+  a: |
+    **(a) R² (coefficient of determination)** is the proportion of the total variation in the dependent variable that is explained by the regression. R² = explained variation ÷ total variation = 1 − SSE/SST. It lies between 0 and 1. In simple linear regression R² = r².
+
+    **(b)** r = 0.8, so **R² = 0.64**. About 64% of the variation in per-acre rice yield is explained by rainfall. The remaining 36% is due to other factors such as soil, seed, fertiliser and pests. So although the correlation looks high, more than a third of the variation is left unexplained.
+  more:
+    - "**In simple words:** R² is a mark out of 100 for how well the line explains the data. 0.64 means the line accounts for 64% of the ups and downs in yield."
+    - "**Why square r?** r = 0.8 sounds like '80% related', but that is misleading. An r of 0.5 explains only 25%. Squaring gives the honest share of variation explained."
+2026-006-q20:
+  a: |
+    **(a)**
+
+    | | Simple regression | Multiple regression |
+    |---|---|---|
+    | Independent variables | One | Two or more |
+    | Model | y = a + bx + e | y = a + b₁x₁ + b₂x₂ + … + e |
+    | Geometry | Straight line | Plane or hyperplane |
+    | Coefficient | Total effect of x | Partial effect of each x, others held constant |
+    | Example | Yield on rainfall | Yield on rainfall, fertiliser and temperature |
+
+    **(b) Multicollinearity** is a situation in multiple regression where two or more independent variables are highly correlated with each other. It makes the regression coefficients unstable, inflates their standard errors, and makes it hard to separate the individual effect of each variable. It is detected by the Variance Inflation Factor (VIF > 10 is serious) and is handled by dropping a variable, combining variables, PCA or ridge regression.
+  more:
+    - "**In simple words:** if you put both 'height in cm' and 'height in inches' in a model, they carry the same information. The model cannot decide how to split the credit between them. That is multicollinearity."
+    - "**Key point for marks:** multicollinearity does not spoil the overall prediction or R². It spoils the *interpretation* of individual coefficients, whose signs can even flip."
+2026-006-q21:
+  a: |
+    **(a) Sign test:** a non-parametric test for the median of a population, or for the difference between paired observations. Each observation is replaced by a + or − sign according to whether it is above or below the hypothesised median (ties are dropped). Under H₀ the number of + signs follows a binomial distribution with p = ½. It uses only the direction of differences, not their size.
+
+    **(b) Spearman's rank correlation coefficient** measures the association between the *ranks* of two variables:
+
+    ρ = 1 − 6Σd² ÷ [n(n² − 1)],
+
+    where d is the difference between the two ranks of each unit. It ranges from −1 to +1.
+    **Used when:** the data are ordinal or given as ranks (judges' scores, preferences), the relationship is monotonic but not linear, the data are not normal, or there are outliers.
+  more:
+    - "**In simple words:** the sign test only asks 'did it go up or down?' for each pair, then checks whether ups and downs are about half-half."
+    - "**Example for Spearman:** two officers rank 8 forest ranges by fire risk. If they agree perfectly, every d = 0 and ρ = 1. If one ranking is the exact reverse of the other, ρ = −1."
+2026-006-q22:
+  a: |
+    **Wilcoxon signed-rank test:** a non-parametric test for the median of a single sample or for paired (before-after) data. It is the alternative to the paired t-test.
+
+    **Procedure**
+    1. Find the differences dᵢ between pairs, and drop the zeros.
+    2. Rank the absolute differences |dᵢ| from smallest to largest, giving average ranks to ties.
+    3. Attach the sign of each difference to its rank.
+    4. Find T⁺ (sum of positive ranks) and T⁻ (sum of negative ranks). The test statistic is T = the smaller of the two.
+    5. Reject H₀ (median difference = 0) if T is less than or equal to the table value. For n > 25, a normal approximation is used.
+
+    **Importance**
+    - Does not need the normality assumption, only a symmetric distribution of differences.
+    - Uses both the sign and the size of differences, so it is **more powerful than the sign test**.
+    - Robust to outliers and suitable for small samples and ordinal data.
+    - Nearly as efficient as the t-test (about 95%) when the data are in fact normal.
+  more:
+    - "**In simple words:** the sign test only counts how many pairs improved. Wilcoxon also asks *by how much*, by ranking the sizes of the changes. A big improvement counts more than a tiny one."
+    - "**Forestry example:** soil moisture in 10 plots before and after mulching. If nearly all the large changes are increases, T⁻ will be very small and H₀ is rejected."
+2026-006-q23:
+  a: |
+    **Mann-Whitney U test:** a non-parametric test to decide whether two **independent** samples come from the same population. It is the alternative to the two-sample t-test and is also called the Wilcoxon rank-sum test.
+
+    **Procedure**
+    1. Combine both samples and rank all values from smallest to largest.
+    2. Find R₁ and R₂, the sums of ranks of each sample.
+    3. U₁ = n₁n₂ + n₁(n₁ + 1)/2 − R₁ and U₂ = n₁n₂ − U₁.
+    4. U = the smaller of U₁ and U₂. Reject H₀ if U is less than or equal to the critical value. For large samples, Z = (U − n₁n₂/2) ÷ √[n₁n₂(n₁ + n₂ + 1)/12].
+
+    **Assumptions**
+    - The two samples are random and independent of each other.
+    - Observations are at least ordinal, so they can be ranked.
+    - The variable is continuous, so ties are few.
+    - The two distributions have the same shape, so that a difference means a shift in location (median).
+  more:
+    - "**In simple words:** mix both groups and line everyone up by size. If one group's members crowd at the front of the line, the groups differ. U counts how often a member of one group comes ahead of a member of the other."
+    - "**Example:** leaf litter weights from 6 teak plots and 7 eucalyptus plots, where the data are skewed. Ranking avoids the normality problem."
+2026-006-q24:
+  a: |
+    **Kruskal-Wallis test:** a non-parametric test to compare **three or more independent samples**. It is the rank-based alternative to one-way ANOVA and an extension of the Mann-Whitney U test.
+
+    **Hypotheses:** H₀: all k populations have the same distribution (same median). H₁: at least one differs.
+
+    **Procedure**
+    1. Pool all N observations and rank them, with average ranks for ties.
+    2. Find the rank sum Rᵢ for each of the k groups of size nᵢ.
+    3. H = [12 ÷ N(N + 1)] · Σ(Rᵢ²/nᵢ) − 3(N + 1).
+    4. H approximately follows a χ² distribution with k − 1 d.f. (when each nᵢ ≥ 5). Reject H₀ if H exceeds the table value.
+
+    **Assumptions:** independent random samples, at least ordinal data, and distributions of similar shape.
+    **Use:** when ANOVA's normality or equal-variance assumptions fail. A significant result is followed by pairwise comparisons such as Dunn's test.
+  more:
+    - "**In simple words:** it is ANOVA done on ranks instead of raw numbers. If the treatments are the same, each group should get a fair mix of low and high ranks."
+    - "**Family tree of rank tests:** 1 sample or pairs → sign test and Wilcoxon signed-rank. 2 independent groups → Mann-Whitney. 3 or more independent groups → Kruskal-Wallis. 3 or more related groups → Friedman."
+2026-006-q25:
+  a: |
+    The three basic principles, given by R.A. Fisher:
+
+    **1. Replication:** repeating each treatment on more than one experimental unit. It gives an estimate of experimental error and increases precision.
+    *Example:* each fertiliser dose is applied to 4 teak nursery beds, not one.
+
+    **2. Randomisation:** allotting treatments to units by chance. It removes bias and makes the statistical tests valid.
+    *Example:* the plots that receive the three thinning intensities are decided by drawing lots, so the forester cannot unknowingly put the best treatment on the best soil.
+
+    **3. Local control (blocking):** grouping similar units into blocks and comparing treatments within blocks. It reduces experimental error by removing known sources of variation.
+    *Example:* on a hill slope, plots at the same elevation form one block, so that the fertility gradient down the slope does not mix with the treatment effect.
+  more:
+    - "**In simple words:** *Replication* is 'do it more than once'. *Randomisation* is 'let chance decide who gets what'. *Local control* is 'compare like with like'."
+    - "**How they link to designs:** CRD uses the first two. RBD adds blocking in one direction. Latin square blocks in two directions. Mnemonic: **RRL**."
+2026-006-q26:
+  a: |
+    **Completely Randomised Design (CRD)**
+
+    **Structure and layout:** the simplest design. The whole experimental material is treated as homogeneous. t treatments are allotted completely at random to all N units, with each treatment replicated rᵢ times (replications need not be equal). Model: yᵢⱼ = μ + τᵢ + eᵢⱼ.
+
+    **ANOVA:** treatments (t − 1 d.f.), error (N − t d.f.), total (N − 1 d.f.).
+
+    **Advantages**
+    - Simple layout and analysis.
+    - Flexible: any number of treatments and unequal replications.
+    - Maximum degrees of freedom for error.
+    - Missing observations cause no difficulty.
+
+    **Limitations**
+    - Suitable only when units are homogeneous. Any variation among units inflates the error.
+    - Less precise than RBD or LSD in field conditions, where soil varies.
+
+    **Environmental application:** laboratory or greenhouse studies, for example testing the effect of four concentrations of a heavy metal on seed germination in identical petri dishes in a growth chamber.
+  more:
+    - "**In simple words:** write each treatment on slips of paper, as many slips as replications, shuffle them, and deal them out to the pots. That is a CRD."
+    - "**When to avoid it:** in a forest field trial, plots differ in slope, shade and soil. A CRD would dump all those differences into the 'error', hiding real treatment effects. Use blocks there."
+2026-006-q27:
+  a: |
+    | Basis | Randomised Block Design (RBD) | Latin Square Design (LSD) |
+    |---|---|---|
+    | Layout | Field divided into r blocks. Each block has t plots and contains every treatment once, randomised within the block | t × t square of rows and columns. Each treatment occurs once in every row and once in every column |
+    | Variation controlled | **One** direction (between blocks) | **Two** directions (rows and columns) |
+    | Replications | Any number r | Must equal the number of treatments t |
+    | Treatments | Up to about 20 | Practical for 5 to 12 only |
+    | Error d.f. | (r − 1)(t − 1) | (t − 1)(t − 2) |
+    | Model | y = μ + block + treatment + e | y = μ + row + column + treatment + e |
+    | Use | Fertility gradient in one direction, such as along a slope | Gradients in two directions, such as slope and distance from a stream, or animal × period in feeding trials |
+
+    RBD is flexible and the most widely used field design. LSD is more efficient when two-way variation exists, but it is rigid and assumes no interaction between rows, columns and treatments.
+  more:
+    - "**In simple words:** an RBD is like making sure every classroom (block) tries every teaching method. A Latin square is like a Sudoku: each treatment appears once in each row and once in each column."
+    - "**4 × 4 Latin square to sketch:** row 1: A B C D. Row 2: B C D A. Row 3: C D A B. Row 4: D A B C. Drawing this earns easy marks."
+2026-006-q28:
+  a: |
+    **Role of ANOVA in experimental design**
+
+    ANOVA splits the total variation in the data into parts due to identified sources (treatments, blocks, rows, columns) and a residual part due to chance (error). It then tests whether the treatment variation is significantly larger than the error variation.
+
+    **How it tests treatment effects**
+    1. H₀: all treatment means are equal. H₁: at least one differs.
+    2. Total SS = Treatment SS + (Block SS) + Error SS.
+    3. Mean squares = SS ÷ d.f.
+    4. F = Treatment MS ÷ Error MS. If F is greater than the table value, H₀ is rejected.
+    5. Significant results are followed by mean comparisons (critical difference/LSD, Duncan's or Tukey's test).
+
+    **In ecological and agricultural experiments**
+    - Compares several varieties, fertiliser doses or silvicultural treatments in one test, avoiding the inflated error of many t-tests.
+    - Separates the effect of blocks (soil or slope differences) from the treatment effect, which increases precision.
+    - Factorial ANOVA reveals interactions, for example fertiliser × irrigation.
+    - Gives the error variance needed for the CD and CV of the experiment.
+  more:
+    - "**In simple words:** ANOVA asks: 'Is the difference *between* the treatments large compared with the natural scatter *within* a treatment?' If yes, the treatments really differ."
+    - "**Why not many t-tests?** With 5 treatments there are 10 pairs. At 5% each, the chance of at least one false alarm rises to about 40%. ANOVA keeps the overall error at 5%."
+2026-006-q29:
+  a: |
+    **Multivariate data analysis** is the set of statistical methods that analyse several variables measured on each unit *simultaneously*, taking their inter-relationships into account. Main techniques: PCA, factor analysis, cluster analysis, discriminant analysis, MANOVA, canonical correlation and ordination methods (CCA, NMDS).
+
+    **Importance in environmental and ecological studies**
+    - Environmental data are naturally multivariate: a water sample has pH, DO, BOD, nutrients and metals. A vegetation plot has dozens of species.
+    - Variables are correlated, and analysing them one by one misses joint patterns and inflates error.
+    - **Reduces dimensionality**, summarising many variables into a few components or gradients.
+    - **Classifies** sites or communities into groups (cluster analysis).
+    - **Relates** species composition to environmental gradients (ordination).
+    - Identifies pollution sources and key drivers, which supports monitoring and management decisions.
+  more:
+    - "**In simple words:** judging a forest by only one number, like tree height, is like judging a student by one subject. Multivariate methods look at the whole report card at once."
+    - "**Match the tool to the question:** 'Which variables move together?' → PCA. 'Which sites are alike?' → cluster analysis. 'Which variables separate known groups?' → discriminant analysis."
+2026-006-q30:
+  a: |
+    **Basic idea of PCA:** Principal Component Analysis transforms a set of correlated variables into a smaller set of new, uncorrelated variables called **principal components (PCs)**. Each PC is a linear combination of the original variables. PC1 is the direction of maximum variance in the data. PC2 captures the maximum remaining variance and is at right angles to PC1, and so on.
+
+    **Steps**
+    1. Standardise the variables.
+    2. Compute the correlation (or covariance) matrix.
+    3. Find its eigenvalues and eigenvectors. Eigenvectors give the loadings and eigenvalues give the variance explained.
+    4. Keep the first few PCs (eigenvalue > 1, or a scree plot, or 70 to 80% cumulative variance).
+    5. Interpret loadings and plot the scores (biplot).
+
+    **Reducing the dimensionality of environmental data:** twenty water-quality parameters measured at many stations may be summarised by two or three PCs, for example a 'salinity' component, an 'organic pollution' component and a 'nutrient' component. Sites can then be plotted in two dimensions, redundant variables are removed, the multicollinearity problem is avoided, and the main pollution sources are identified with little loss of information.
+  more:
+    - "**In simple words:** imagine photographing a 3-D object. PCA finds the camera angle that shows the most detail in a flat 2-D picture. You lose a little information but see the main shape clearly."
+    - "**Reading loadings:** if PC1 has high loadings on BOD, COD and ammonia, name it 'sewage pollution'. Naming the components is the interpretive step examiners look for."
+2026-006-q31:
+  a: |
+    **Cluster analysis** is a multivariate technique that groups objects (sites, species, samples) so that objects in the same cluster are similar to each other and different from those in other clusters. It is based on a distance or similarity measure such as Euclidean distance or Bray-Curtis.
+
+    | Basis | Hierarchical clustering | K-means clustering |
+    |---|---|---|
+    | Method | Builds a tree by successively merging (agglomerative) or splitting (divisive) clusters | Partitions the data into k clusters by minimising within-cluster sum of squares around centroids |
+    | Number of clusters | Not needed in advance. Chosen by cutting the dendrogram | k must be fixed beforehand |
+    | Output | Dendrogram | Cluster membership and centroids |
+    | Data size | Small to medium | Large data sets, fast |
+    | Reassignment | Once joined, never changed | Iterative reallocation |
+    | Sensitivity | Linkage method (single, complete, average, Ward) | Initial centroids and outliers |
+    | Environmental use | Classifying vegetation plots into forest types. Grouping river stations by water quality | Zoning a region into air-quality classes. Classifying satellite image pixels into land-cover types |
+  more:
+    - "**In simple words:** hierarchical clustering builds a family tree of your samples, and you decide later where to cut it. K-means is like saying 'make me exactly 3 teams' and then shuffling players until each team is as tight as possible."
+    - "**How to pick k:** the elbow method plots within-cluster variation against k and picks the bend. The silhouette score is another way. Mentioning one earns an extra mark."
+2026-006-q32:
+  a: |
+    **Shannon diversity index (H′):** H′ = −Σ pᵢ ln pᵢ, where pᵢ is the proportion of individuals of species i. It measures the uncertainty in predicting the species of a randomly picked individual. It rises with both the number of species (richness) and the evenness of their abundance. Typical values are 1.5 to 3.5. Evenness J = H′/ln S.
+
+    **Simpson's diversity index:** D = Σ pᵢ² is the probability that two individuals picked at random belong to the same species (dominance). Diversity is expressed as **1 − D** (Gini-Simpson) or 1/D. It ranges from 0 to 1 and gives more weight to common species.
+
+    **Importance in biodiversity and wildlife studies**
+    - Summarise community diversity in one comparable number.
+    - Compare habitats, forest types or protected areas, and monitor change over time.
+    - Assess the impact of disturbance such as logging, fire, grazing or invasive species.
+    - Identify priority areas for conservation and evaluate restoration.
+    - Shannon is sensitive to rare species, and Simpson to dominant species, so both are reported together.
+  steps:
+    - "**Worked example.** A plot has 3 species with 50, 30 and 20 individuals. Proportions: p = 0.5, 0.3, 0.2."
+    - "**Shannon.** −[0.5 ln 0.5 + 0.3 ln 0.3 + 0.2 ln 0.2] = −[−0.347 − 0.361 − 0.322] = **1.03**."
+    - "**Simpson.** D = 0.25 + 0.09 + 0.04 = 0.38. Diversity = 1 − D = **0.62**."
+    - "**Evenness.** Maximum H′ = ln 3 = 1.10. J = 1.03 ÷ 1.10 = **0.94**, so the community is fairly even."
+  more:
+    - "**In simple words:** a forest with 10 species where one species makes up 91% of the trees is less diverse than a forest with 10 species at 10% each. Both indices capture this, while a simple species count does not."
+    - "**Which to trust?** If rare species matter for your study (conservation), stress Shannon. If you care about which species dominate (timber stands), stress Simpson."
+2026-006-q33:
+  a: |
+    **Simple exponential smoothing (SES)** uses one smoothing constant (α) and forecasts a series as a weighted average of past values. It assumes the series has **no trend and no seasonality**, so its forecasts are a flat line.
+
+    **Holt-Winters method** (triple exponential smoothing) uses three equations and three constants: level (α), trend (β) and seasonality (γ).
+
+    **Advantages over SES**
+    1. **Handles trend:** forecasts rise or fall with the series and do not lag behind.
+    2. **Handles seasonality:** captures repeating patterns, in additive or multiplicative form.
+    3. **Better multi-step forecasts:** future values follow the trend and seasonal shape, not a flat line.
+    4. **Adaptive:** the level, trend and seasonal components are updated separately as new data arrive.
+    5. **Lower forecast errors** for most real series, such as monthly rainfall, tourist arrivals or timber demand.
+  more:
+    - "**In simple words:** SES can only say 'tomorrow will be like the recent average'. Holt-Winters can say 'sales are climbing by 5 a month, and December is always 20% higher'."
+    - "**The ladder of methods:** SES (level only) → Holt's method (level + trend) → Holt-Winters (level + trend + season). Each step adds one equation and one constant."
+2026-006-q34:
+  a: |
+    A time series Y is made of trend (T), seasonal (S), cyclical (C) and irregular (I) components.
+
+    **Additive model:** Y = T + S + C + I. The components are independent, and the seasonal effect is a *constant amount* whatever the level of the series.
+    **Multiplicative model:** Y = T × S × C × I. The seasonal effect is a *constant percentage* of the trend, so seasonal swings grow as the series grows.
+
+    **(a) Multiplicative model.** The seasonal rise is stated as 15% *relative to the trend*, and the trend grows exponentially. The size of the seasonal effect therefore increases with the level of the series. Taking logarithms would convert it to an additive form.
+
+    **(b) Additive model.** The summer increase is a fixed ₹10,00,000 every year, irrespective of overall sales growth. A constant absolute seasonal effect is the mark of the additive model.
+  more:
+    - "**In simple words:** if the season adds a *fixed number* (always +10 lakh), it is additive. If it adds a *fixed percentage* (always +15%), it is multiplicative."
+    - "**How to tell from a graph:** if the seasonal waves stay the same height as the series rises, it is additive. If the waves get taller as the series rises, like a funnel opening out, it is multiplicative."
+2026-006-q35:
+  a: |
+    **Autocorrelation function (ACF):** the correlation between a time series and its own lagged values, expressed as a function of the lag k:
+    ρₖ = Cov(Yₜ, Yₜ₋ₖ) ÷ Var(Yₜ). The plot of ρₖ against k is the correlogram. It is used to detect trend, seasonality and randomness, and to identify the order of MA terms in ARIMA.
+
+    **(a) Consistently positive values (slow decay):** the series has a **trend** and is non-stationary. Neighbouring values are alike. Differencing is needed.
+    **(b) Periodic peaks:** the series has **seasonality**. Peaks occur at the seasonal lag and its multiples, for example 12, 24, 36 for monthly data.
+    **(c) Rapid decay towards zero:** the series is **stationary** with short memory, such as a low-order AR or MA process. Shocks die out quickly.
+    **(d) Near-zero values for all lags k > 0:** the series is **white noise**, purely random, with no predictable structure. For model residuals this indicates a good fit.
+  more:
+    - "**In simple words:** the ACF asks 'how much does today look like yesterday, like last week, like last year?'. If today always resembles the same day last year, you see a spike at that lag."
+    - "**The usual bounds:** values inside ±1.96/√n are treated as zero. Only spikes outside these dashed lines on the plot are taken as real."
+2026-006-q36:
+  a: |
+    **ARIMA** stands for **AutoRegressive Integrated Moving Average**. It is a model for forecasting a time series from its own past values and past forecast errors, after making the series stationary by differencing. It is the core of the Box-Jenkins method.
+
+    **The three components of ARIMA(p, d, q)**
+    - **p, the autoregressive (AR) order:** the number of lagged values of the series used. It captures the dependence of the present value on its own past. It is identified from the PACF.
+    - **d, the degree of differencing (I):** the number of times the series is differenced to remove trend and make it stationary. Usually 0, 1 or 2.
+    - **q, the moving average (MA) order:** the number of lagged forecast errors used. It captures the effect of past random shocks. It is identified from the ACF.
+
+    Example: ARIMA(1, 1, 1) means the first difference of the series is modelled with one AR term and one MA term.
+
+    **Steps:** identification → estimation → diagnostic checking (residuals should be white noise) → forecasting.
+  more:
+    - "**In simple words:** **AR** says 'today depends on yesterday'. **I** says 'first remove the upward or downward drift'. **MA** says 'today also depends on yesterday's surprise'."
+    - "**Rule of thumb for identification:** PACF cuts off after lag p for an AR(p). ACF cuts off after lag q for an MA(q). For data with seasons, use SARIMA(p, d, q)(P, D, Q)s."
+2026-006-q37:
+  a: |
+    | Function | Primary use | Example |
+    |---|---|---|
+    | `rep()` | Repeats a value or vector a given number of times | `rep(c("A","B"), times = 3)` → A B A B A B |
+    | `seq()` | Generates a regular sequence of numbers | `seq(1, 10, by = 2)` → 1 3 5 7 9 |
+    | `data.frame()` | Creates a data frame: a table whose columns may be of different types | `data.frame(plot = 1:3, sp = c("teak","sal","neem"))` |
+    | `rank()` | Returns the ranks of the values in a vector (ties get average ranks by default) | `rank(c(10, 30, 20))` → 1 3 2 |
+    | `factor()` | Converts a vector into a categorical variable with levels | `factor(c("low","high","low"))` |
+  more:
+    - "**In simple words:** `rep` copies, `seq` counts, `data.frame` makes a table, `rank` gives positions, and `factor` tells R 'these are categories, not numbers or free text'."
+    - "**Why `factor` matters:** ANOVA and regression in R treat a factor as groups. If treatment codes 1, 2, 3 are left as numbers, R fits a slope and not group means, which is a classic error."
+2026-006-q38:
+  a: |
+    **Importing text files**
+    - `read.table("file.txt", header = TRUE, sep = "\t")`: general function for delimited text.
+    - `read.csv("file.csv")`: comma-separated files. `read.csv2()` for semicolon-separated files.
+    - `read.delim("file.txt")`: tab-delimited files.
+    - `readr::read_csv()` and `data.table::fread()`: faster functions for large files.
+    - `scan()` and `readLines()`: read raw vectors or lines.
+
+    **Importing Excel files**
+    - `readxl::read_excel("file.xlsx", sheet = 1)`: reads .xls and .xlsx with no external dependency. The most common method.
+    - `openxlsx::read.xlsx()` and `xlsx::read.xlsx()`: other packages.
+    - Save the sheet as CSV from Excel and use `read.csv()`.
+    - Copy cells and use `read.table("clipboard", header = TRUE)` on Windows.
+    - RStudio menu: *File → Import Dataset → From Excel / From Text*.
+
+    **Good practice:** set the working directory with `setwd()` or use `file.choose()`, and check the result with `str()` and `head()`.
+  more:
+    - "**In simple words:** a CSV is a plain text file that any program can read, so base R handles it. An Excel file is a packed format, so you need a helper package such as `readxl`."
+    - "**Most common error:** 'cannot open file'. It nearly always means R is looking in the wrong folder. Run `getwd()` to see where R is looking."
+2026-006-q39:
+  a: |
+    **Entering a missing value:** R uses the symbol **`NA`** (Not Available), for example `x <- c(12, NA, 15, 18)`. `NaN` denotes an undefined result such as 0/0.
+
+    **Handling missing observations**
+    1. **Detect:** `is.na(x)`, `sum(is.na(x))`, `colSums(is.na(df))`, `summary(df)`, `complete.cases(df)`.
+    2. **Exclude in calculations:** `mean(x, na.rm = TRUE)`, and the same for `sd()`, `sum()`. `cor(x, y, use = "complete.obs")`.
+    3. **Remove incomplete rows:** `na.omit(df)` or `df[complete.cases(df), ]`. Model functions use `na.action = na.omit`.
+    4. **Impute:** replace with the mean or median, for example `x[is.na(x)] <- mean(x, na.rm = TRUE)`. Use multiple imputation with the `mice` package, or `missForest`, for better results.
+    5. **Recode on import:** `read.csv("f.csv", na.strings = c("", "-99"))`.
+
+    The method chosen depends on how much is missing and on why it is missing (completely at random or not).
+  more:
+    - "**In simple words:** `NA` is R's way of saying 'I do not know this value'. Any arithmetic with an unknown is unknown, so `mean(c(1, NA, 3))` returns `NA` until you add `na.rm = TRUE`."
+    - "**Caution on deleting rows:** dropping every row with a gap can throw away much of a field data set and bias the result if, say, the hard-to-reach plots are the ones with gaps."
+2026-006-q40:
+  a: |
+    **Spatially Explicit Capture-Recapture (SECR)** is a method of estimating animal **density** that uses the *locations* at which individuals are detected, in addition to their capture histories.
+
+    **Idea**
+    - Each animal has an **activity centre** (home-range centre).
+    - The probability of detecting an animal at a detector (camera trap, hair snare, live trap) **declines with distance** from its activity centre, usually by a half-normal function with parameters g₀ (detection probability at the centre) and σ (spatial scale of movement).
+    - Activity centres are treated as a spatial point process with density D.
+    - D, g₀ and σ are estimated together by maximum likelihood or Bayesian methods.
+
+    **Data needed:** identity of each individual (stripes or spots, DNA, tags), the detector location of each capture, the occasion, and the layout of the detector array with a habitat mask.
+
+    **Advantages over conventional capture-recapture**
+    - Estimates density directly, with no arbitrary 'effective trapping area'.
+    - Accounts for differences in capture probability caused by where an animal lives relative to the traps (edge effect).
+    - Can include habitat covariates and works with camera traps and non-invasive DNA.
+
+    **Use:** India's tiger estimation uses camera-trap SECR. Also used for leopards and other individually recognisable species.
+
+    **R package:** **`secr`** (by Murray Efford) is the primary tool. `oSCR` and `SPACECAP` are alternatives.
+  more:
+    - "**In simple words:** an animal living next to a camera is photographed often, while one living far away is rarely seen. SECR uses *where* each animal was photographed to work out where it probably lives, and so how many animals fit in the area."
+    - "**Why older methods struggled:** they gave a number of animals but not the area those animals came from, so density was a guess. SECR builds the area into the model."

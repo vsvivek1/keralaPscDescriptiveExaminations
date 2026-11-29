@@ -56,9 +56,6 @@ function confetti() {
   })();
 }
 
-function setLook(l) { if (l === "arcade") delete document.documentElement.dataset.look; else document.documentElement.dataset.look = l; store.set("look", l); document.querySelectorAll("#looks button").forEach(b => b.classList.toggle("on", b.dataset.l === l)); }
-document.querySelectorAll("#looks button").forEach(b => b.onclick = () => setLook(b.dataset.l));
-setLook(store.get("look", "arcade"));
 window.addEventListener("hashchange", route);
 hud(); route();
 
@@ -121,6 +118,7 @@ const TABS = { topics: "📚 Learn", quiz: "🎮 Quiz game", cards: "🃏 Flashc
 
 async function course(slug, tab) {
   const full = await getJSON(`/data/${slug}.json`);
+  setGloss(full.glossary);
   store.set("recent", [slug, ...store.get("recent", []).filter(s => s !== slug)].slice(0, 3));
   let c = full, subSel = "";
   if (full.subjects && full.subjects.length) {
@@ -134,7 +132,7 @@ async function course(slug, tab) {
   const done = store.get("done:" + slug, {}), nd = full.topics.filter(t => done[t.name]).length;
   $app.innerHTML = `<a class="back" href="#/">← All exams</a>
     <div class="chead" style="--hue:${PASTEL[hueOf(slug)]}"><div class="ic">${icon(c.name)}</div><div><h1>${esc(c.name)}</h1></div></div>
-    <div class="stats"><span class="stat">📄 ${c.papers} papers (${c.years.join(", ")})</span><span class="stat">❓ ${full.topics.reduce((a, t) => a + t.questions, 0)} questions</span><span class="stat">✅ ${nd}/${full.topics.length} topics done</span>${(na => na ? `<span class="stat">🏅 ${na} answers</span>` : "")(full.topics.reduce((a, t) => a + t.past.filter(q => q.a).length, 0))}
+    <div class="stats"><span class="stat">📄 ${c.papers} papers (${c.years.join(", ")})</span><span class="stat">❓ ${full.topics.reduce((a, t) => a + t.questions, 0)} questions</span><span class="stat">✅ ${nd}/${full.topics.length} topics done</span>${(na => na ? `<span class="stat">🏅 ${na} answers</span>` : "")(full.topics.reduce((a, t) => a + t.past.filter(q => q.a || q.steps).length, 0))}
     ${c.syllabus.map((u, i) => `<a class="stat" href="${esc(u)}" target="_blank" rel="noopener">📑 Official syllabus${c.syllabus.length > 1 ? " " + (i + 1) : ""}</a>`).join("")}</div>
     ${c.exam_pattern ? `<p class="muted">${esc(c.exam_pattern)}</p>` : ""}
     ${subSel}
@@ -150,7 +148,50 @@ function mindmap(name, mm) {
   if (!br.length) return "";
   return `<h3>🗺️ Mind map</h3><div class="mm"><div class="root">${esc(name)}</div><div class="stem"></div><div class="br">${br.map(([b, ls], i) => `<div class="b" style="--bh:${HUES[i % 6]}"><b>${esc(b)}</b>${(ls || []).map(l => `<span>• ${esc(l)}</span>`).join("")}</div>`).join("")}</div></div>`;
 }
-const ansBox = q => q.a ? `<details class="qa"><summary>👀 Show answer</summary><div class="ans">${md(q.a)}</div></details>` : "";
+const XLAB = ["Explain more", "Go deeper", "Show an example", "One more level"];
+const XTAG = ["In simple words", "Deeper", "Example", "Even deeper"];
+// chain: each tap reveals the next level of explanation
+const chain = more => more && more.length ? `<div class="xm" data-xm='${esc(JSON.stringify(more))}'></div><button class="xbtn" data-xb>💡 ${XLAB[0]}</button>` : "";
+const stepsBox = steps => `<div class="steps" data-steps='${esc(JSON.stringify(steps))}'></div><div class="stepbar"><button class="btn" data-sb>Next step ▶</button><span class="dots">${steps.map(() => "<i></i>").join("")}</span><button class="xbtn" data-sall>Show all steps</button></div>`;
+const ansBody = q => `${q.a ? md(q.a) : ""}${q.steps ? stepsBox(q.steps) : ""}${chain(q.xm)}`;
+document.addEventListener("click", e => {
+  const xb = e.target.closest("[data-xb]");
+  if (xb) { const box = xb.previousElementSibling, more = JSON.parse(box.dataset.xm), i = box.children.length;
+    box.insertAdjacentHTML("beforeend", `<div class="lv"><b class="tag">${XTAG[Math.min(i, 3)]}</b>${md(more[i])}</div>`); glossify(box.lastElementChild);
+    if (i === 0) addXP(2, "curious");
+    if (i + 1 >= more.length) xb.remove(); else xb.textContent = "💡 " + XLAB[Math.min(i + 1, 3)]; return; }
+  const sb = e.target.closest("[data-sb],[data-sall]");
+  if (sb) { const bar = sb.closest(".stepbar"), box = bar.previousElementSibling, steps = JSON.parse(box.dataset.steps);
+    const upto = sb.hasAttribute("data-sall") ? steps.length : box.children.length + 1;
+    for (let i = box.children.length; i < upto; i++) { box.insertAdjacentHTML("beforeend", `<div class="step">${md(steps[i])}</div>`); glossify(box.lastElementChild); }
+    bar.querySelectorAll(".dots i").forEach((d, i) => d.classList.toggle("on", i < box.children.length));
+    if (box.children.length >= steps.length) { bar.querySelector("[data-sb]").textContent = "✓ Solved"; bar.querySelector("[data-sb]").disabled = true; bar.querySelector("[data-sall]").remove(); }
+    return; }
+});
+/* ---------- glossary: dotted terms show an explanation on hover or tap ---------- */
+let GLOSS = {}, GRE = null;
+function setGloss(g) { GLOSS = {}; Object.entries(g || {}).forEach(([k, v]) => GLOSS[k.toLowerCase()] = [k, v]);
+  const keys = Object.keys(g || {}).sort((a, b) => b.length - a.length).map(k => k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+  GRE = keys.length ? new RegExp("(?<![\\p{L}\\p{N}])(" + keys.join("|") + ")(?![\\p{L}\\p{N}])", "giu") : null; }
+function glossify(root) {
+  if (!GRE || !root) return;
+  const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentElement.closest(".term,button,summary,select,textarea,a,h1,.tabs,.y,.nlab,.tag,[data-nog]") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+  const nodes = []; while (w.nextNode()) nodes.push(w.currentNode);
+  nodes.forEach(n => { GRE.lastIndex = 0; if (!GRE.test(n.nodeValue)) return; GRE.lastIndex = 0;
+    const f = document.createDocumentFragment(); let last = 0, m, s = n.nodeValue;
+    while ((m = GRE.exec(s))) { f.append(s.slice(last, m.index)); const sp = document.createElement("span"); sp.className = "term"; sp.tabIndex = 0; sp.textContent = m[0]; sp.dataset.k = m[0].toLowerCase(); f.append(sp); last = m.index + m[0].length; }
+    f.append(s.slice(last)); n.replaceWith(f); });
+}
+const $tip = () => g$("tip");
+function showTip(el) { const g = GLOSS[el.dataset.k]; if (!g) return; const t = $tip(); t.innerHTML = `<b>${esc(g[0])}</b>${esc(g[1])}`; t.hidden = false;
+  const r = el.getBoundingClientRect(), w = Math.min(300, innerWidth - 24); t.style.width = w + "px";
+  t.style.left = Math.max(12, Math.min(innerWidth - w - 12, r.left + r.width / 2 - w / 2)) + scrollX + "px"; t.style.top = r.bottom + scrollY + 8 + "px"; }
+document.addEventListener("mouseover", e => { const t = e.target.closest && e.target.closest(".term"); if (t) showTip(t); });
+document.addEventListener("mouseout", e => { if (e.target.closest && e.target.closest(".term")) $tip().hidden = true; });
+document.addEventListener("focusin", e => { const t = e.target.closest && e.target.closest(".term"); if (t) showTip(t); });
+document.addEventListener("click", e => { const t = e.target.closest(".term"); if (t) { e.preventDefault(); showTip(t); } else $tip().hidden = true; });
+new MutationObserver(() => { clearTimeout(window._gt); window._gt = setTimeout(() => glossify(g$("tab")), 30); }).observe($app, { childList: true, subtree: true });
+const ansBox = q => (q.a || q.steps) ? `<details class="qa"><summary>👀 ${q.steps ? "Solve step by step" : "Show answer"}</summary><div class="ans">${ansBody(q)}</div></details>` : "";
 const qli = q => `<li><span class="y">${esc(q.y)}</span>${q.m ? `<span class="y t">${q.m} marks</span>` : ""} ${esc(q.t)}${ansBox(q)}</li>`;
 
 function tTopics(el, c, maxM) {
@@ -167,7 +208,7 @@ function tTopics(el, c, maxM) {
     <summary><span class="num">${done[t.name] ? "✓" : i + 1}</span><span class="tt"><b>${esc(t.name)}</b>
       <span class="r">${t.questions} past questions · ${t.marks} marks</span><div class="bar"><i style="width:${(100 * t.marks / maxM).toFixed(0)}%"></i></div></span></summary>
     <div class="in">
-      ${t.points.length ? `<h3>⚡ Key points</h3><ul class="pts">${t.points.map(p => `<li>${mdi(p)}</li>`).join("")}</ul>` : ""}
+      ${t.points.length ? `<h3>⚡ Key points</h3><ul class="pts">${t.points.map((p, j) => `<li>${mdi(p)}${chain((t.more || [])[j])}</li>`).join("")}</ul>` : ""}
       ${t.mnemonic ? `<h3></h3><div class="mn">${esc(t.mnemonic)}</div>` : ""}
       ${mindmap(t.name, t.mindmap)}
       ${t.model_answers.map(a => `<h3>🏅 Model answer: ${esc(a.q)}</h3><div class="ans">${md(a.a)}</div>`).join("")}
@@ -271,7 +312,7 @@ function tPractice(el, c) {
       clearInterval(timer);
       const t = q.topic;
       g$("key").innerHTML = `
-        ${q.a ? `<h3>🏅 Model answer</h3><div class="ans">${md(q.a)}</div>` : ""}
+        ${(q.a || q.steps) ? `<h3>🏅 Model answer</h3><div class="ans">${ansBody(q)}</div>` : ""}
         ${t.points.length ? `<h3>⚡ Points a good answer covers</h3><ul class="pts">${t.points.map(p => `<li>${mdi(p)}</li>`).join("")}</ul>` : `<p class="muted">No notes yet for this topic: check your answer against your textbook.</p>`}
         ${t.mnemonic ? `<h3></h3><div class="mn">${esc(t.mnemonic)}</div>` : ""}
         ${t.model_answers.map(a => `<details><summary>🏅 Model answer: ${esc(a.q)}</summary><div class="ans">${md(a.a)}</div></details>`).join("")}

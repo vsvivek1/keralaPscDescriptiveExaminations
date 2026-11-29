@@ -16,6 +16,37 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
+
+
+def pt_text(x):
+    return x["p"] if isinstance(x, dict) else x
+
+
+def pt_more(x):
+    return list(x.get("more") or []) if isinstance(x, dict) else []
+
+
+def ans_fields(a):
+    """Answer is markdown text, or {a, steps: [...], more: [...]}."""
+    if a is None:
+        return {}
+    if isinstance(a, str):
+        return {"a": a.strip()}
+    out = {"a": (a.get("a") or "").strip()}
+    if a.get("steps"):
+        out["steps"] = [str(x).strip() for x in a["steps"]]
+    if a.get("more"):
+        out["xm"] = [str(x).strip() for x in a["more"]]
+    return out
+
+
+def glossary_for(slug):
+    g = {}
+    for f in ("_common", slug):
+        fp = ROOT / "content" / "glossary" / f"{f}.yaml"
+        if fp.exists():
+            g.update(yaml.safe_load(fp.read_text(encoding="utf-8")) or {})
+    return g
 QDIR = ROOT / "data" / "questions"
 CDIR = ROOT / "content"
 COURSES = ROOT / "courses"
@@ -230,6 +261,15 @@ def build_course(name, meta):
     # ---------- site json ----------
     af = ROOT / "content" / "answers" / f"{s}.yaml"
     answers = (yaml.safe_load(af.read_text(encoding="utf-8")) or {}) if af.exists() else {}
+    for pf in sorted((ROOT / "content" / "answers" / s).glob("*.yaml")):
+        answers.update(yaml.safe_load(pf.read_text(encoding="utf-8")) or {})
+    explain = {}
+    for ef in sorted((ROOT / "content" / "explain").glob("_*.yaml")) + [ROOT / "content" / "explain" / f"{s}.yaml"]:
+        if ef.exists():
+            explain.update(yaml.safe_load(ef.read_text(encoding="utf-8")) or {})
+    for tn, ch in explain.items():
+        if tn in tmap and len(ch) != len(tmap[tn].get("points", [])):
+            print(f"WARN explain length mismatch: {s} / {tn}")
     data = {
         "name": name, "slug": s, "group": group_of(name),
         "exam_pattern": content.get("exam_pattern", ""),
@@ -239,13 +279,15 @@ def build_course(name, meta):
         "schedules": scheds,
         "topics": [{
             "name": t, "subject": tsub.get(t), "questions": weight(t)[1], "marks": weight(t)[0],
-            "points": tmap.get(t, {}).get("points", []),
+            "points": [pt_text(x) for x in tmap.get(t, {}).get("points", [])],
+            "more": explain.get(t) or [pt_more(x) for x in tmap.get(t, {}).get("points", [])],
             "mnemonic": tmap.get(t, {}).get("mnemonic", ""),
             "mindmap": tmap.get(t, {}).get("mindmap", {}),
             "model_answers": tmap.get(t, {}).get("model_answers", []),
-            "past": [dict({"y": q.get("year"), "m": q["marks"], "t": q["text"], "p": q["paper"]}, **({"a": answers[q["id"]].strip()} if q.get("id") in answers else {})) for q in by_topic.get(t, [])],
+            "past": [dict({"y": q.get("year"), "m": q["marks"], "t": q["text"], "p": q["paper"]}, **ans_fields(answers.get(q.get("id")))) for q in by_topic.get(t, [])],
         } for t in ranked],
         "schedule": sched,
+        "glossary": glossary_for(s),
     }
     return data
 
