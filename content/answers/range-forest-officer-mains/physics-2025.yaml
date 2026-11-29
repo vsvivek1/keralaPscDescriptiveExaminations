@@ -1,0 +1,1334 @@
+2025-049-q8:
+  a: |
+    **(a) Modulus of elasticity** = the **ratio of stress to the corresponding strain within the elastic limit** (Hooke's law). It measures a material's resistance to elastic deformation; unit N/m² (Pa).
+
+    **E = stress / strain**
+
+    | Modulus | Stress and strain | Formula |
+    |---|---|---|
+    | **Young's modulus (Y)** | Longitudinal stress / longitudinal strain | Y = (F/A)/(ΔL/L) |
+    | **Bulk modulus (K)** | Volume stress (pressure) / volume strain | K = −ΔP/(ΔV/V) |
+    | **Rigidity (shear) modulus (η)** | Shear stress / shear strain | η = (F/A)/θ |
+
+    **(b) Given:** L = 1 m, A = 1 cm² = 10⁻⁴ m², ΔL = 0.1 cm = 10⁻³ m, load = 1000 kg, g = 10 m/s².
+
+    - Force F = mg = 1000 × 10 = **10⁴ N**
+    - Stress = F/A = 10⁴/10⁻⁴ = **10⁸ N/m²**
+    - Strain = ΔL/L = 10⁻³/1 = **10⁻³**
+
+    **Y = stress/strain = 10⁸/10⁻³ = 1 × 10¹¹ N/m²**
+  steps:
+    - "**Step 1. Convert to SI units.** Area 1 cm² = 1 × 10⁻⁴ m². Extension 0.1 cm = 1 × 10⁻³ m. Length = 1 m."
+    - "**Step 2. Force.** A load of 1000 kg pulls with F = m g = 1000 × 10 = 10,000 N."
+    - "**Step 3. Stress.** Stress = F/A = 10,000 / 10⁻⁴ = 10⁸ N/m²."
+    - "**Step 4. Strain.** Strain = extension / original length = 10⁻³ / 1 = 10⁻³ (no unit)."
+    - "**Step 5. Young's modulus.** Y = stress / strain = 10⁸ / 10⁻³ = 10¹¹ N/m² (100 GPa)."
+    - "**Step 6. Sense check.** Copper is about 1.1 × 10¹¹ and steel about 2 × 10¹¹ N/m², so the answer is realistic for a metal."
+  more:
+    - |
+      **In simple words:** modulus of elasticity tells how "stiff" a material is. A big value means you need a very large pull to stretch it even a little (steel). A small value means it stretches easily (rubber). It is simply "how hard you pull per unit area" divided by "the fraction by which it stretches".
+    - |
+      **Common trap:** "1000 kg" is a mass, not a force; multiply by g. And cm² must become m² (÷ 10,000). **Hook: "Stress = push per area; Strain = change per original; Modulus = stress ÷ strain."**
+
+2025-049-q9:
+  a: |
+    **Given relation:** (∂Q/∂V)_T = T (∂P/∂T)_V.
+
+    **Properties of black-body radiation in an enclosure**
+    - Energy density **u** depends only on temperature: u = u(T).
+    - Total energy U = uV.
+    - Radiation pressure (diffuse radiation): **P = u/3**.
+
+    **Left side.** From the first law, dQ = dU + P dV. At constant temperature u is constant, so dU = u dV.
+
+    (∂Q/∂V)_T = u + P = u + u/3 = **4u/3**
+
+    **Right side.** (∂P/∂T)_V = (1/3)(du/dT), so T(∂P/∂T)_V = **(T/3)(du/dT)**
+
+    **Equating:** 4u/3 = (T/3)(du/dT)
+
+    du/u = 4 dT/T
+
+    Integrating: ln u = 4 ln T + constant
+
+    **u = aT⁴**
+
+    So the **energy density of radiation is proportional to the fourth power of the absolute temperature**. This is the **Stefan–Boltzmann law**; the emissive power is E = (c/4)u = σT⁴, with a = 4σ/c.
+  steps:
+    - "**Step 1. Write what is known for radiation.** U = uV, P = u/3, and u depends only on T."
+    - "**Step 2. First law.** dQ = dU + P dV."
+    - "**Step 3. Keep T constant.** Then u is constant, so dU = u dV, and dQ = (u + P) dV. Hence (∂Q/∂V)_T = u + u/3 = 4u/3."
+    - "**Step 4. Right-hand side.** P = u/3, so (∂P/∂T)_V = (1/3) du/dT. Multiply by T: (T/3) du/dT."
+    - "**Step 5. Equate.** 4u/3 = (T/3) du/dT, so du/u = 4 dT/T."
+    - "**Step 6. Integrate.** ln u = 4 ln T + ln a, so u = a T⁴."
+    - "**Step 7. Conclude.** Radiation energy density ∝ T⁴ (Stefan–Boltzmann law, derived by Boltzmann from thermodynamics)."
+  more:
+    - |
+      **In simple words:** treat the light inside a hot oven as a "gas of radiation". It has energy and it pushes on the walls with a pressure equal to one-third of its energy density. Feed these two facts into a standard thermodynamic relation and the T⁴ law drops out, with no need to know anything about atoms or quanta.
+    - |
+      **What T⁴ means:** double the absolute temperature and the radiation energy becomes 2⁴ = **16 times**. The relation used is one of the "T–dS" equations, which comes from Maxwell's relation (∂S/∂V)_T = (∂P/∂T)_V. Key input to remember: **P = u/3**.
+
+2025-049-q10:
+  a: |
+    **Carnot engine:** an ideal reversible engine working between a source at T₁ and a sink at T₂ (T₁ > T₂), with an ideal gas as working substance. The cycle has four reversible steps.
+
+    | Step | Process | Heat / work (one mole) |
+    |---|---|---|
+    | 1 → 2 | **Isothermal expansion** at T₁ | Heat absorbed Q₁ = RT₁ ln(V₂/V₁) |
+    | 2 → 3 | **Adiabatic expansion**, T₁ → T₂ | No heat exchanged |
+    | 3 → 4 | **Isothermal compression** at T₂ | Heat rejected Q₂ = RT₂ ln(V₃/V₄) |
+    | 4 → 1 | **Adiabatic compression**, T₂ → T₁ | No heat exchanged |
+
+    **Adiabatic relations:** T₁V₂^(γ−1) = T₂V₃^(γ−1) and T₁V₁^(γ−1) = T₂V₄^(γ−1). Dividing: **V₂/V₁ = V₃/V₄**.
+
+    So **Q₂/Q₁ = T₂/T₁**.
+
+    **Net work:** W = Q₁ − Q₂.
+
+    **Efficiency: η = W/Q₁ = 1 − Q₂/Q₁ = 1 − T₂/T₁**
+
+    **Features**
+    - Depends **only on the two temperatures**, not on the working substance (Carnot's theorem).
+    - η is always **less than 1**, since T₂ = 0 K cannot be reached.
+
+    **How it leads to the second law**
+    - To get η = 1, Q₂ must be zero, i.e. the sink must be at absolute zero. This is impossible. So **no engine can convert all the heat taken from a source into work; some heat must be rejected to a colder body**. This is the **Kelvin–Planck statement**.
+    - If T₁ = T₂, η = 0: **work cannot be obtained from a single reservoir** at one temperature.
+    - Run in reverse, the cycle is a refrigerator that needs work W to move heat from T₂ to T₁: **heat cannot flow by itself from a colder to a hotter body** (**Clausius statement**).
+    - Carnot's theorem (no engine is more efficient than a reversible one between the same temperatures) follows from, and is equivalent to, these statements.
+    - From Q₁/T₁ = Q₂/T₂, the quantity **Q/T is conserved in a reversible cycle (∮dQ/T = 0)**; this defines **entropy**. For real, irreversible cycles ∮dQ/T < 0, so the entropy of the universe increases: the general form of the second law.
+  steps:
+    - "**Step 1. Heat taken in.** In the isothermal expansion at T₁, internal energy does not change, so heat absorbed = work done: Q₁ = R T₁ ln(V₂/V₁)."
+    - "**Step 2. Heat given out.** In the isothermal compression at T₂: Q₂ = R T₂ ln(V₃/V₄)."
+    - "**Step 3. Link the volumes.** For the two adiabatics: T₁V₂^(γ−1) = T₂V₃^(γ−1) and T₁V₁^(γ−1) = T₂V₄^(γ−1). Divide one by the other: V₂/V₁ = V₃/V₄."
+    - "**Step 4. Ratio of heats.** The logarithms are equal, so Q₂/Q₁ = T₂/T₁."
+    - "**Step 5. Efficiency.** η = (Q₁ − Q₂)/Q₁ = 1 − Q₂/Q₁ = 1 − T₂/T₁."
+    - "**Step 6. Example.** T₁ = 600 K, T₂ = 300 K gives η = 1 − 300/600 = 50 %. Even a perfect engine wastes half the heat here."
+    - "**Step 7. Second law.** η = 1 would need T₂ = 0 K, which cannot be reached. Hence complete conversion of heat into work is impossible."
+  more:
+    - |
+      **In simple words:** a heat engine is like a water wheel. Water must fall from a high level to a low level to turn the wheel, and it must flow away at the bottom. Heat must "fall" from hot to cold to give work, and some heat must always flow out to the cold side. The bigger the temperature drop, the bigger the share that becomes work.
+    - |
+      **Hook: "η = 1 − T_cold/T_hot, temperatures in kelvin."** Two messages of the second law hidden in it: **you cannot break even** (η < 1) and **you need two temperatures** (η = 0 if T₁ = T₂).
+
+2025-049-q11:
+  a: |
+    **Derivation.** For a small expansion dV at pressure P, work done by the gas is dW = P dV.
+
+    For one mole of ideal gas at constant temperature: P = RT/V.
+
+    W = ∫ P dV (from V₁ to V₂) = RT ∫ dV/V
+
+    **W = RT ln(V₂/V₁) = 2.303 RT log₁₀(V₂/V₁)**
+
+    Since P₁V₁ = P₂V₂ (Boyle's law): **W = RT ln(P₁/P₂)**
+
+    In an isothermal process the internal energy of an ideal gas does not change, so **heat absorbed Q = W**.
+
+    **Calculation.** T = 27 °C = 300 K, P₂ = P₁/10, so P₁/P₂ = 10; R = 8.3 J mol⁻¹ K⁻¹.
+
+    W = 2.303 × 8.3 × 300 × log₁₀ 10 = 2.303 × 2490 × 1
+
+    **W ≈ 5734 J ≈ 5.73 kJ** (work done by the gas)
+  steps:
+    - "**Step 1. Small work.** When the gas pushes the piston out by a small volume dV at pressure P, dW = P dV."
+    - "**Step 2. Use the gas law.** For one mole, PV = RT, so P = RT/V. Temperature T is constant."
+    - "**Step 3. Integrate.** W = ∫ (RT/V) dV from V₁ to V₂ = RT [ln V] = RT ln(V₂/V₁)."
+    - "**Step 4. In terms of pressure.** At constant T, P₁V₁ = P₂V₂, so V₂/V₁ = P₁/P₂ and W = RT ln(P₁/P₂)."
+    - "**Step 5. Put in numbers.** T = 27 + 273 = 300 K. P₁/P₂ = 10. ln 10 = 2.303."
+    - "**Step 6. Calculate.** W = 8.3 × 300 × 2.303 = 2490 × 2.303 = 5734 J."
+    - "**Step 7. Meaning.** The gas does 5.73 kJ of work and absorbs exactly 5.73 kJ of heat, because its internal energy stays the same."
+  more:
+    - |
+      **In simple words:** as the gas expands it pushes the piston, but the push gets weaker as the gas thins out. Adding up "push × small movement" all the way gives a logarithm. Every time the volume grows tenfold, the gas does the same amount of work, RT × 2.303.
+    - |
+      **Graph view:** W is the **area under the PV curve** (a hyperbola PV = constant) between V₁ and V₂. **Hook: "Isothermal: W = RT ln(ratio); ΔU = 0; Q = W."** Always convert °C to K first.
+
+2025-049-q12:
+  a: |
+    **Circuit:** a capacitor C is charged by a battery of emf E through an inductor L and a resistor R in series.
+
+    **Equation (Kirchhoff's law):**
+
+    **L (d²q/dt²) + R (dq/dt) + q/C = E**
+
+    Put x = q − q₀, where **q₀ = CE** is the final charge. Then
+
+    d²x/dt² + (R/L)(dx/dt) + x/(LC) = 0
+
+    or **d²x/dt² + 2b (dx/dt) + k²x = 0**, with **b = R/2L** and **k² = 1/LC**.
+
+    **Trial solution** x = Ae^(αt) gives α² + 2bα + k² = 0, so
+
+    **α = −b ± √(b² − k²)**
+
+    **General solution:** q = q₀ + e^(−bt)[A e^(√(b²−k²) t) + B e^(−√(b²−k²) t)]
+
+    With q = 0 and dq/dt = 0 at t = 0, the constants are fixed, giving the **instantaneous charge**.
+
+    **Three cases**
+    - b² > k² (R²/4L² > 1/LC): **over-damped**, charge rises smoothly to q₀.
+    - b² = k²: **critically damped**.
+    - **b² < k² (R²/4L² < 1/LC): oscillatory.** Then √(b² − k²) = i√(k² − b²) = **iω**, and the solution becomes
+
+    **q = q₀ [1 − e^(−Rt/2L) (cos ωt + (R/2Lω) sin ωt)]**
+
+    where
+
+    **ω = √(1/LC − R²/4L²)**
+
+    This is the **angular frequency of the oscillatory charging**. The charge overshoots and oscillates about q₀ with an amplitude decaying as e^(−Rt/2L).
+
+    - Frequency f = ω/2π = (1/2π)√(1/LC − R²/4L²).
+    - If R is negligible, ω = 1/√(LC), the natural frequency.
+    - Condition for oscillation: **R < 2√(L/C)**.
+  steps:
+    - "**Step 1. Voltage balance.** Battery emf = drop across inductor + resistor + capacitor: L di/dt + R i + q/C = E, with i = dq/dt."
+    - "**Step 2. Shift the variable.** Let x = q − CE. Since CE is constant, x obeys d²x/dt² + (R/L) dx/dt + x/(LC) = 0."
+    - "**Step 3. Name the constants.** 2b = R/L and k² = 1/(LC)."
+    - "**Step 4. Try x = A e^(αt).** Substituting gives α² + 2bα + k² = 0, so α = −b ± √(b² − k²)."
+    - "**Step 5. Oscillatory condition.** If b² < k², the square root is imaginary: √(b² − k²) = iω with ω = √(k² − b²)."
+    - "**Step 6. Write the solution.** x = e^(−bt)(P cos ωt + Q sin ωt), a damped oscillation of angular frequency ω."
+    - "**Step 7. Substitute back.** ω = √(1/LC − R²/4L²). Using q = 0 and i = 0 at t = 0: q = q₀[1 − e^(−Rt/2L)(cos ωt + (R/2Lω) sin ωt)]."
+    - "**Step 8. Check with numbers.** L = 10 mH, C = 1 µF, R = 20 Ω: 1/LC = 10⁸, R²/4L² = 10⁶, ω = √(9.9 × 10⁷) = 9950 rad/s, f = 1.58 kHz."
+  more:
+    - |
+      **In simple words:** the capacitor is a spring, the inductor is a heavy mass, and the resistor is friction. Push a mass on a spring and it overshoots and bounces before settling. In the same way the charge overshoots its final value and swings back and forth, unless the "friction" R is too large. Friction also makes the swinging slightly slower, which is the −R²/4L² term.
+    - |
+      **Hook: "ω² = 1/LC − (R/2L)²; oscillates only if R < 2√(L/C)."** The same mathematics describes a damped pendulum and a car's shock absorber: replace L by mass, R by damping and 1/C by spring constant.
+
+2025-049-q13:
+  a: |
+    **Maxwell's equations in vacuum** (no charges, no currents: ρ = 0, J = 0):
+
+    1. ∇·**E** = 0
+    2. ∇·**B** = 0
+    3. ∇ × **E** = −∂**B**/∂t (Faraday's law)
+    4. ∇ × **B** = μ₀ε₀ ∂**E**/∂t (Ampère–Maxwell law; the right side is the **displacement current** term)
+
+    **Derivation of the wave equation**
+
+    Take the curl of (3): ∇ × (∇ × **E**) = −∂(∇ × **B**)/∂t
+
+    Use the identity ∇ × (∇ × **E**) = ∇(∇·**E**) − ∇²**E** = −∇²**E** (since ∇·**E** = 0), and substitute (4):
+
+    **∇²E = μ₀ε₀ ∂²E/∂t²**
+
+    Similarly, taking the curl of (4): **∇²B = μ₀ε₀ ∂²B/∂t²**
+
+    These have the form of the standard **wave equation** ∇²ψ = (1/v²) ∂²ψ/∂t². So **E** and **B** propagate as waves with speed
+
+    **v = 1/√(μ₀ε₀)**
+
+    **Numerical value:** μ₀ = 4π × 10⁻⁷ H/m, ε₀ = 8.854 × 10⁻¹² F/m
+
+    μ₀ε₀ = 1.1127 × 10⁻¹⁷ s²/m²
+
+    **v = 1/√(1.1127 × 10⁻¹⁷) = 2.998 × 10⁸ m/s ≈ 3 × 10⁸ m/s = c**
+
+    This equals the measured speed of light, so Maxwell concluded that **light is an electromagnetic wave**. Hertz confirmed such waves experimentally in 1887.
+
+    **Properties from the plane-wave solution** E = E₀ sin(kx − ωt), B = B₀ sin(kx − ωt):
+    - **Transverse**: **E**, **B** and the direction of travel are mutually perpendicular.
+    - **E and B are in phase**, with **E₀/B₀ = c**.
+    - **No medium is needed**: a changing E creates B and a changing B creates E, so the wave sustains itself.
+    - Energy flow is given by the Poynting vector **S** = (**E** × **B**)/μ₀.
+  steps:
+    - "**Step 1. Start with Maxwell's equations in empty space.** div E = 0, div B = 0, curl E = −∂B/∂t, curl B = μ₀ε₀ ∂E/∂t."
+    - "**Step 2. Take the curl of Faraday's law.** curl(curl E) = −∂(curl B)/∂t."
+    - "**Step 3. Simplify the left side.** curl(curl E) = grad(div E) − ∇²E = −∇²E, because div E = 0."
+    - "**Step 4. Substitute curl B.** Right side = −∂/∂t (μ₀ε₀ ∂E/∂t) = −μ₀ε₀ ∂²E/∂t²."
+    - "**Step 5. Wave equation.** ∇²E = μ₀ε₀ ∂²E/∂t². The same steps give ∇²B = μ₀ε₀ ∂²B/∂t²."
+    - "**Step 6. Compare with the standard wave equation.** ∇²ψ = (1/v²) ∂²ψ/∂t², so 1/v² = μ₀ε₀ and v = 1/√(μ₀ε₀)."
+    - "**Step 7. Put in values.** μ₀ε₀ = 4π × 10⁻⁷ × 8.854 × 10⁻¹² = 1.113 × 10⁻¹⁷. Square root = 3.336 × 10⁻⁹. v = 1/(3.336 × 10⁻⁹) = 2.998 × 10⁸ m/s."
+    - "**Step 8. Conclude.** Electromagnetic waves exist in vacuum and travel at 3 × 10⁸ m/s, the speed of light."
+  more:
+    - |
+      **In simple words:** a changing magnetic field makes an electric field (Faraday). Maxwell added that a changing electric field makes a magnetic field. Put the two together and each keeps creating the other, leap-frogging through empty space as a wave. When Maxwell worked out how fast the wave must go, using only numbers measured with coils and capacitors, the answer was the speed of light.
+    - |
+      **Hook: "c = 1/√(μ₀ε₀)".** The key step that makes the wave possible is the **displacement current term μ₀ε₀ ∂E/∂t**; without it there is no wave equation. Remember the triple: **E ⊥ B ⊥ direction, in phase, E = cB.**
+
+2025-049-q14:
+  a: |
+    **Given:** R_H = −5 × 10⁻⁵ m³ C⁻¹ (constant from −173 °C to 127 °C, i.e. 100 K to 400 K), σ = 160 Ω⁻¹ m⁻¹.
+
+    **Nature and carriers**
+    - The Hall coefficient is **negative**, so the majority carriers are **electrons**: the specimen is an **n-type semiconductor**.
+    - R_H = −1/(ne) stays **constant over a 300 K range**, so the carrier density n does not change with temperature. In an intrinsic semiconductor n would rise steeply with temperature. Hence the specimen is **extrinsic (doped)** and is in its **saturation (exhaustion) range**: all donor atoms are ionised and intrinsic generation is still negligible.
+
+    **Carrier density**
+
+    n = 1/(|R_H| e) = 1/(5 × 10⁻⁵ × 1.6 × 10⁻¹⁹) = **1.25 × 10²³ m⁻³**
+
+    **Mobility**
+
+    σ = neμ, so μ = σ|R_H| = 160 × 5 × 10⁻⁵ = **8 × 10⁻³ m² V⁻¹ s⁻¹** (= 80 cm² V⁻¹ s⁻¹)
+  steps:
+    - "**Step 1. Look at the sign.** R_H is negative. For electrons R_H = −1/(ne); for holes R_H = +1/(pe). So the carriers are electrons and the material is n-type."
+    - "**Step 2. Look at the constancy.** R_H does not change between 100 K and 400 K, so n is constant. That happens only in a doped (extrinsic) semiconductor in its saturation range, where every donor has given up its electron."
+    - "**Step 3. Carrier density.** n = 1/(|R_H| e) = 1/(5 × 10⁻⁵ × 1.6 × 10⁻¹⁹) = 1/(8 × 10⁻²⁴) = 1.25 × 10²³ per m³."
+    - "**Step 4. Mobility.** μ = σ/(ne) = σ × |R_H| = 160 × 5 × 10⁻⁵ = 8 × 10⁻³ m²/V·s."
+    - "**Step 5. Check.** σ = n e μ = 1.25 × 10²³ × 1.6 × 10⁻¹⁹ × 8 × 10⁻³ = 160 Ω⁻¹ m⁻¹. ✓"
+  more:
+    - |
+      **In simple words:** in the Hall experiment a magnet pushes the moving charges to one side of the sample. Which side becomes negative tells you whether the carriers are electrons or holes. Here the sign says electrons. And because the reading does not change with temperature, the number of electrons is fixed by the doping, not by heat.
+    - |
+      **Hook: "Sign gives type, size gives number: n = 1/(R_H e); mobility = σ × R_H."** The product σR_H is called the **Hall mobility**. Negative R_H → n-type; positive → p-type.
+
+2025-049-q15:
+  a: |
+    **Notation:** [uvw] is one direction; **⟨uvw⟩ is the whole family of directions that are equivalent by the symmetry of the crystal**. In a cubic lattice all permutations and sign changes of the indices are equivalent.
+
+    **⟨110⟩ family = the face diagonals of the cube.** There are **12 directions** (6 lines, each taken in both senses):
+
+    | In the plane | Directions |
+    |---|---|
+    | xy-plane (top and bottom faces) | [110], [1̄1̄0], [11̄0], [1̄10] |
+    | xz-plane (front and back faces) | [101], [1̄01̄], [101̄], [1̄01] |
+    | yz-plane (side faces) | [011], [01̄1̄], [011̄], [01̄1] |
+
+    **How to plot a direction [uvw]**
+    1. Draw a unit cube with origin O at a corner and axes x, y, z along the edges (a, b, c).
+    2. From the origin move **u** units along x, **v** along y and **w** along z.
+    3. Join the origin to that point and put an arrow on it.
+    4. For a **negative index**, shift the origin to a suitable neighbouring corner so that the vector stays inside the cube.
+
+    **Plotting the family**
+    - **[110]**: from O (0,0,0) to (1,1,0): diagonal of the bottom face.
+    - **[1̄10]**: take origin at (1,0,0); go to (0,1,0): the other diagonal of the bottom face.
+    - **[101]**: from O to (1,0,1): diagonal of the front (xz) face. **[1̄01]**: from (1,0,0) to (0,0,1).
+    - **[011]**: from O to (0,1,1): diagonal of the side (yz) face. **[01̄1]**: from (0,1,0) to (0,0,1).
+    - The six reversed directions ([1̄1̄0], [11̄0], [1̄01̄], [101̄], [01̄1̄], [011̄]) are the same lines with arrows reversed.
+
+    **Result:** every face of the cube carries its two diagonals; parallel faces give parallel (identical) directions.
+
+    **Facts about ⟨110⟩**
+    - Length of each = **a√2**.
+    - Angle between two ⟨110⟩ directions: **60°, 90° or 120°** (e.g. [110] and [101]: cos θ = 1/2, θ = 60°).
+    - **Close-packed directions in FCC** (atoms touch along face diagonals: 4r = a√2); slip in FCC metals occurs along ⟨110⟩ on {111} planes (12 slip systems).
+    - [110] is perpendicular to the (110) plane in cubic crystals.
+
+    (If the question intends the **planes {110}**, there are six: (110), (11̄0), (101), (101̄), (011), (011̄): the diagonal planes of the cube, each containing two opposite edges.)
+  steps:
+    - "**Step 1. Understand the bracket.** Angle brackets ⟨110⟩ mean 'all directions like [110]': every arrangement of 1, 1, 0 with every choice of signs."
+    - "**Step 2. Count them.** The zero can sit in 3 positions; the two 1s can each be + or −, giving 4 sign choices. 3 × 4 = 12 directions."
+    - "**Step 3. Draw a cube and mark the origin.** Label x towards you, y to the right, z upward."
+    - "**Step 4. Plot [110].** Go 1 along x and 1 along y, 0 along z: the point (1,1,0). Join it to the origin. This is the diagonal of the bottom face."
+    - "**Step 5. Plot [101] and [011].** (1,0,1) and (0,1,1): diagonals of the front and side faces."
+    - "**Step 6. Plot one with a bar, [1̄10].** Move the origin to the corner (1,0,0); then go −1 along x and +1 along y to reach (0,1,0). This is the second diagonal of the bottom face."
+    - "**Step 7. Complete.** Do the same for [1̄01] and [01̄1]. Reversing all six arrows gives the remaining six."
+    - "**Step 8. See the pattern.** The 12 directions are simply the face diagonals of the cube."
+  more:
+    - |
+      **In simple words:** a direction in a crystal is given like a walking instruction: "so many steps along x, so many along y, so many along z". [110] means one step along x, one along y, none up: you walk across the floor diagonally. ⟨110⟩ means "all diagonal walks of that kind", across the floor, the front wall and the side wall, in either direction.
+    - |
+      **Hook: "⟨100⟩ = edges (6), ⟨110⟩ = face diagonals (12), ⟨111⟩ = body diagonals (8)."** Bracket code: **[ ] one direction, ⟨ ⟩ family of directions, ( ) one plane, { } family of planes.**
+
+2025-049-q16:
+  a: |
+    **Note:** the two curves printed with this question are **missing from the available copy of the paper**, so the exact pair cannot be confirmed. The question sits in the solid-state section, after the Hall effect and Miller indices. The most likely pair is given first, followed by two other standard pairs, so that the method is clear.
+
+    **A. Resistivity–temperature curves: metal versus semiconductor (most likely)**
+
+    | Point | Curve 1: metal | Curve 2: semiconductor |
+    |---|---|---|
+    | Shape | Resistivity **rises** with temperature, nearly linearly above the Debye temperature; flat residual value near 0 K | Resistivity **falls** steeply (exponentially) with temperature |
+    | Law | ρ = ρ₀(1 + αT); α positive | ρ = ρ₀ exp(E_g/2kT); temperature coefficient negative |
+    | Reason | Number of free electrons is fixed; **lattice vibrations (phonons) scatter them more** as T rises, so mobility falls | **Carrier density rises exponentially** as electrons cross the band gap; this outweighs the fall in mobility |
+    | Inference | Partly filled band, no gap | Band gap E_g of about 1 eV; slope of ln ρ against 1/T gives E_g/2k |
+
+    **B. If the curves are B–H hysteresis loops: soft versus hard magnetic material**
+
+    | Point | Narrow, tall loop (soft) | Wide loop (hard) |
+    |---|---|---|
+    | Coercivity and retentivity | Low coercivity | High coercivity and high retentivity |
+    | Loop area (energy loss per cycle) | Small | Large |
+    | Inference and use | Easily magnetised and demagnetised: transformer cores, electromagnets (soft iron, silicon steel, ferrites) | Retains magnetism: permanent magnets (steel, Alnico, NdFeB) |
+
+    **C. If the curves are specific heat against temperature: Einstein versus Debye model**
+    - Both reach the **Dulong–Petit value 3R** at high temperature and fall to zero at 0 K.
+    - Einstein curve (single frequency) falls **too fast**, exponentially, at low temperature; Debye curve (range of frequencies up to ν_D) follows the **T³ law** and agrees with experiment.
+    - Inference: low-temperature heat capacity is due to long-wavelength lattice waves (phonons).
+
+    **How to compare any two curves (method to write)**
+    1. Name the **axes and units**.
+    2. Describe the **shape and trend** of each (rising, falling, saturating, peak).
+    3. Note **key points**: intercepts, slopes, maxima, thresholds, areas.
+    4. State **similarities and differences**.
+    5. **Explain each with the physics** (carriers, scattering, energy gap, domains).
+    6. State the **inference or application**.
+  more:
+    - |
+      **In simple words:** heat a copper wire and it conducts worse, because the shaking atoms get in the way of the electrons. Heat a piece of silicon and it conducts better, because heat frees more electrons to carry current. The two graphs slope in opposite directions, and that single difference tells you which is the metal and which the semiconductor.
+    - |
+      **If you meet an unknown pair of curves in the exam, use "ASK-DEI": Axes, Shape, Key points, Differences, Explanation, Inference.** Even a partly unfamiliar graph earns most of the marks when described in that order.
+
+2025-049-q17:
+  a: |
+    **Rectifier output** is pulsating DC: a steady (DC) part plus an AC part called **ripple**. A **shunt capacitor filter** is a large capacitor C connected **in parallel with the load R_L**.
+
+    **How it reduces ripple**
+    1. **Charging:** as the rectified voltage rises, the diode conducts and the capacitor charges quickly to the **peak voltage V_m** (through the small diode and transformer resistance).
+    2. **Holding:** when the input falls below the capacitor voltage, the diode becomes **reverse biased** and stops conducting.
+    3. **Discharging:** the capacitor now supplies the load current, discharging **slowly through R_L** with time constant **τ = R_L C**.
+    4. **Recharging:** near the next peak the diode conducts briefly and tops the capacitor up.
+
+    The output therefore stays close to V_m with only a small saw-tooth dip. In terms of reactance: X_C = 1/(2πfC) is very low for the AC ripple, so the capacitor **bypasses (shunts) the ripple to ground**, while it blocks DC, which must pass through the load.
+
+    **Formulas (full-wave rectifier, ripple frequency 2f)**
+    - Peak-to-peak ripple voltage: **V_r ≈ I_dc/(2fC) = V_dc/(2fCR_L)**
+    - Ripple factor: **γ = 1/(4√3 f C R_L)** (half-wave: 1/(2√3 f C R_L))
+    - DC output: V_dc ≈ V_m − V_r/2
+
+    **Why effectiveness depends on load resistance**
+    - The capacitor discharges **through the load**, so the discharge rate is set by **R_L C**.
+    - **Large R_L (light load, small current):** discharge is slow, voltage hardly drops between peaks, **ripple is small**, V_dc ≈ V_m.
+    - **Small R_L (heavy load, large current):** the capacitor discharges quickly, voltage falls a lot before the next peak, **ripple is large** and V_dc drops (poor regulation).
+    - For good filtering **R_L C must be much greater than the period T** (about 10 times or more).
+
+    **Consequences**
+    - The capacitor filter suits **light loads (small load currents)**. For heavy loads a **choke-input (L) filter or LC/π filter** is used, since an inductor's filtering improves with load current.
+    - A larger C reduces ripple but causes high **surge current** in the diodes and a short conduction angle; the diode PIV in a half-wave circuit becomes 2V_m.
+  steps:
+    - "**Step 1. Example.** Full-wave rectifier, 50 Hz mains, C = 1000 µF, load R_L = 100 Ω."
+    - "**Step 2. Ripple factor.** γ = 1/(4√3 f C R_L) = 1/(4 × 1.732 × 50 × 0.001 × 100) = 1/34.6 = 0.029, i.e. 2.9 %."
+    - "**Step 3. Make the load heavier.** R_L = 10 Ω: γ = 1/3.46 = 0.29, i.e. 29 %. Ten times more ripple."
+    - "**Step 4. Time-constant view.** R_L C = 0.1 s in the first case (10 times the 10 ms gap between peaks); 0.01 s in the second (equal to the gap), so the capacitor nearly empties between peaks."
+    - "**Step 5. Conclusion.** The same capacitor filters well for a light load and badly for a heavy one."
+  more:
+    - |
+      **In simple words:** the capacitor is a small water tank on the roof. The pump (rectifier) fills it in spurts, and the tap (load) draws from the tank, so the flow from the tap is steady. If only a trickle is drawn, the level barely drops between spurts. Open the tap wide and the tank level falls a lot before the next spurt: that rise and fall is the ripple.
+    - |
+      **Hook: "Ripple ∝ 1/(f C R_L)": bigger capacitor, higher frequency or lighter load means smoother DC.** Capacitor filter = good for light loads; inductor filter = good for heavy loads; together (LC or π) = good for both.
+
+2025-049-q18:
+  a: |
+    **Q-point (operating point)** = the DC values (I_C, V_CE) of the transistor with no signal. It must stay in the middle of the active region for undistorted amplification.
+
+    **Why it drifts with temperature**
+    - **I_CBO (reverse leakage) doubles for about every 10 °C rise**, and I_CEO = (β + 1)I_CBO.
+    - **V_BE falls by about 2–2.5 mV per °C.**
+    - **β increases** with temperature.
+
+    All three **increase I_C**. More current heats the junction further, which may lead to **thermal runaway**.
+
+    **Circuit:** in the voltage-divider (self) bias CE amplifier, R₁ and R₂ hold the base at a nearly fixed voltage **V_B = V_CC R₂/(R₁ + R₂)**, and **R_E is placed between emitter and ground**.
+
+    **Stabilising action (negative feedback)**
+    - Base–emitter loop: **V_BE = V_B − I_E R_E**.
+    - Suppose temperature rises and **I_C (≈ I_E) tries to increase**.
+    - The drop **I_E R_E increases**, raising the emitter voltage V_E.
+    - Since V_B is fixed, **V_BE = V_B − V_E decreases**.
+    - A smaller V_BE **reduces I_B**, which **reduces I_C**, cancelling most of the original rise.
+
+    **T ↑ → I_C ↑ → I_E R_E ↑ → V_BE ↓ → I_B ↓ → I_C ↓**
+
+    This is **current-series negative feedback** for DC.
+
+    **Mathematically**
+    - **I_C ≈ I_E = (V_B − V_BE)/R_E.** If V_B ≫ V_BE and I_E R_E ≫ changes in V_BE, I_C depends on resistors and supply only, **not on β, I_CBO or temperature**.
+    - **Stability factor:** S = ∂I_C/∂I_CBO = **(1 + β)(1 + R_B/R_E)/(1 + β + R_B/R_E)**, where R_B = R₁ ∥ R₂.
+      - Without R_E (fixed bias): S = 1 + β (worst, e.g. 101).
+      - With R_E large compared with R_B: **S → 1** (ideal).
+
+    **Design points**
+    - Choose V_E ≈ 10 % of V_CC (about 1 V or more) and **R_B ≤ about 0.1 β R_E** (stiff divider).
+    - A larger R_E gives better stability but wastes supply voltage and reduces the output swing.
+    - R_E would also reduce the AC gain (A_v ≈ −R_C/R_E). A **bypass capacitor C_E** across R_E shorts it for signal frequencies, so **gain is restored while DC stabilisation remains**.
+  steps:
+    - "**Step 1. Example.** V_CC = 12 V, R₁ = 47 kΩ, R₂ = 10 kΩ, R_E = 1 kΩ, R_C = 4.7 kΩ, V_BE = 0.7 V."
+    - "**Step 2. Base voltage.** V_B = 12 × 10/(47 + 10) = 2.1 V."
+    - "**Step 3. Emitter current.** I_E = (V_B − V_BE)/R_E = (2.1 − 0.7)/1 kΩ = 1.4 mA. So I_C ≈ 1.4 mA and V_CE = 12 − 1.4 × (4.7 + 1) = 4.0 V."
+    - "**Step 4. Heat it by 40 °C.** V_BE falls by about 2 mV × 40 = 80 mV, to 0.62 V."
+    - "**Step 5. New current.** I_E = (2.1 − 0.62)/1 kΩ = 1.48 mA: a rise of under 6 %, and β does not appear at all."
+    - "**Step 6. Compare with no R_E (fixed bias).** I_C = β I_B, so if β rises from 100 to 150 the collector current rises by 50 % and the transistor may saturate."
+  more:
+    - |
+      **In simple words:** R_E is an automatic brake. If the transistor heats up and tries to pass more current, that extra current flowing through R_E lifts the emitter voltage, which "squeezes" the base–emitter junction and pushes the current back down. The circuit corrects itself without anyone touching it.
+    - |
+      **Hook: "More current → more drop across R_E → less V_BE → less current."** Remember the pair: **R_E for DC stability, C_E to keep AC gain.** Ideal stability factor S = 1; fixed bias gives 1 + β.
+
+2025-049-q19:
+  a: |
+    **RC phase-shift oscillator with a CE amplifier (normal working)**
+    - The feedback network has **three RC sections**; at the frequency **f = 1/(2πRC√6)** it gives a total phase shift of **180°** and attenuates the signal to **1/29** (β = 1/29).
+    - The **CE amplifier gives the other 180°** (phase inversion) and a voltage gain of **at least 29**.
+    - **Barkhausen conditions** are met: **loop gain |Aβ| ≥ 1** and **total loop phase = 360° (0°)**. Sustained oscillations result.
+
+    **If the CE stage is replaced by a CC (emitter follower) stage**
+
+    | Property | CE amplifier | CC amplifier (emitter follower) |
+    |---|---|---|
+    | Voltage gain | High (tens to hundreds) | **Slightly less than 1** |
+    | Phase shift | **180°** | **0°** (output in phase with input) |
+    | Input impedance | Moderate | High |
+    | Output impedance | Fairly high | Low |
+
+    **Consequences**
+    1. **Phase condition fails.** Amplifier 0° + network 180° = **180° around the loop**. The feedback is **negative** at the design frequency, not positive.
+    2. **Gain condition fails.** Loop gain = (about 1) × (1/29) ≈ **0.03, far below 1**. Any disturbance dies out.
+    3. The passive three-section RC ladder can never give 0° (or 360°) shift with gain; at no frequency are both conditions satisfied.
+
+    **Result:** the circuit **will not oscillate at the designed frequency, or at any frequency**. The output is only the DC bias level; the stage merely acts as a stable buffer.
+
+    **Further remarks**
+    - The CC stage's high input and low output impedance would load the network less, but this cannot make up for the missing gain and inversion.
+    - A CC stage is useful only as a **buffer between a CE-based oscillator and its load**.
+    - To build an oscillator around a non-inverting amplifier, a network giving **0° phase shift** is needed, as in the **Wien bridge oscillator** (gain 3) or with an op-amp in non-inverting mode; even then the gain must exceed 1, so an emitter follower alone will not do.
+    - In LC oscillators such as the Colpitts, a CC configuration can oscillate because the tuned network provides voltage step-up; an RC phase-shift network cannot.
+  more:
+    - |
+      **In simple words:** an oscillator is like pushing a child on a swing: you must push **in step** with the swing (right phase) and **hard enough** to make up for friction (enough gain). The RC network turns the signal upside down and shrinks it to 1/29. The CE amplifier turns it back the right way and enlarges it 29 times or more, so the swing keeps going. A CC amplifier neither flips nor enlarges the signal, so every push comes at the wrong moment and is too weak. The swing stops.
+    - |
+      **Hook: "Barkhausen: loop gain ≥ 1 and loop phase 360°." CE gives (gain ≥ 29, 180°) ✓. CC gives (gain ≈ 1, 0°) ✗ on both counts.** Numbers to quote: **f = 1/(2πRC√6), β = 1/29.**
+
+2025-049-q20:
+  a: |
+    **To find:** 11010₂ − 10101₂ (26 − 21 in decimal).
+
+    **Method:** A − B = A + (2's complement of B).
+
+    1. **Subtrahend B** = 10101
+    2. **1's complement** of B (invert every bit) = 01010
+    3. **2's complement** = 1's complement + 1 = 01010 + 1 = **01011**
+    4. **Add to the minuend:**
+
+    ```
+        1 1 0 1 0      (minuend, 26)
+      + 0 1 0 1 1      (2's complement of 21)
+      -----------
+      1 0 0 1 0 1
+    ```
+
+    5. There is an **end carry (the sixth bit, 1)**. A carry means the result is **positive**; **discard the carry**.
+
+    **Result = 00101₂ = +5₁₀**
+
+    **Check:** 26 − 21 = 5 ✓
+
+    **Rule:** if a carry is produced, discard it and the answer is positive and in true form. If there is no carry, the answer is negative and is in 2's complement form; take its 2's complement and attach a minus sign.
+  steps:
+    - "**Step 1. Identify.** Minuend A = 11010 (26). Subtrahend B = 10101 (21). Both are 5 bits."
+    - "**Step 2. 1's complement of B.** Flip each bit of 10101: 01010."
+    - "**Step 3. 2's complement of B.** Add 1: 01010 + 00001 = 01011."
+    - "**Step 4. Add A and the 2's complement.** Bit by bit from the right: 0+1 = 1; 1+1 = 0 carry 1; 0+0+1 = 1; 1+1 = 0 carry 1; 1+0+1 = 0 carry 1. Result: 1 00101."
+    - "**Step 5. Handle the carry.** The extra leftmost 1 is the end carry. Discard it. A carry tells us the answer is positive."
+    - "**Step 6. Answer.** 00101 in binary = 4 + 1 = 5."
+    - "**Step 7. Verify.** 26 − 21 = 5. Correct."
+  more:
+    - |
+      **In simple words:** computers find it easier to add than to subtract. So instead of taking away 21, they add a "mirror number" (the 2's complement of 21) and throw away the overflow bit. It is like a car's five-digit odometer: adding 99,995 has the same effect as subtracting 5 if you ignore the digit that rolls off the end.
+    - |
+      **Hook: "Flip the bits, add one, then add; carry out means positive, drop it."** If there had been no carry (say 21 − 26), the result 11011 would be the 2's complement of the answer: flip and add one to get 00101, so the answer is −5.
+
+2025-049-q21:
+  a: |
+    Both are **non-volatile, reprogrammable read-only memories** based on **floating-gate MOS transistors**: charge trapped on an insulated gate stores each bit and stays for years without power.
+
+    **EPROM = Erasable Programmable Read-Only Memory**
+    - **Programmed electrically**: a high voltage (12.5–25 V) injects hot electrons onto the floating gate, using a separate programmer.
+    - **Erased by ultraviolet light**: the chip has a **quartz window**; UV light (about 253.7 nm) for 15–20 minutes gives the trapped electrons enough energy to leak away.
+    - **The whole chip is erased at once**, and it must be **removed from the circuit**.
+    - Examples: 2716, 2732, 2764.
+
+    **EEPROM (E²PROM) = Electrically Erasable Programmable Read-Only Memory**
+    - Both **programming and erasing are done electrically**, by **Fowler–Nordheim tunnelling** of electrons through a very thin oxide.
+    - **Individual bytes can be erased and rewritten** while the chip stays **in the circuit**.
+    - No window, no UV lamp; erase takes milliseconds.
+    - Examples: 2816, 24C02 (serial), 93C46. **Flash memory** is a block-erase form of EEPROM.
+
+    | Feature | EPROM | EEPROM |
+    |---|---|---|
+    | Erase method | UV light | Electrical pulse |
+    | Erase unit | Entire chip | **Single byte** (or block in flash) |
+    | Erase time | 15–20 minutes | A few milliseconds |
+    | Removal from board | Required | **Not required (in-system)** |
+    | Package | Ceramic with quartz window (costly) | Ordinary plastic |
+    | Programming voltage | External high voltage | Generated on chip from 5 V or 3.3 V |
+    | Write/erase cycles | About 1,000 | About 100,000 to 1,000,000 |
+    | Cell size and density | Smaller cell (one transistor) | Larger cell (two transistors), so lower density and higher cost per bit |
+
+    **Why EEPROM is more versatile today**
+    - **In-system reprogramming**: firmware and settings can be updated **without opening the equipment**, even remotely (over-the-air updates).
+    - **Selective erase**: only the bytes that change are rewritten; the rest stay intact.
+    - **Fast and convenient**: no UV eraser, no special programmer, simple serial interfaces (I²C, SPI).
+    - **Low voltage, low power, small cheap packages**, suited to portable and embedded devices.
+    - **High endurance and long data retention** (10–100 years).
+    - Basis of **flash memory**, which gives very high density.
+
+    **Applications:** BIOS/UEFI chips, microcontroller program and data memory, **smart cards and SIM cards**, RFID tags, calibration data in instruments, TV and car-ECU settings, pen drives, memory cards and SSDs (flash).
+  more:
+    - |
+      **In simple words:** an EPROM is like a blackboard that can be wiped only by taking it outside and leaving it in strong sunlight for twenty minutes, and then it is wiped completely. An EEPROM is like a whiteboard on the wall: you can rub out just one word and rewrite it on the spot, in a moment. That convenience is why EEPROM, and its cousin flash, are used everywhere.
+    - |
+      **Hook: "EPROM = Erase by Photons (UV, whole chip, out of circuit). EEPROM = Erase by Electrons (electrical, byte-wise, in circuit)."** Family tree: ROM → PROM (once) → EPROM (UV) → EEPROM (electrical) → Flash (electrical, block erase, high density).
+
+2025-049-q22:
+  a: |
+    **Assumption:** the two 8-bit numbers are in memory locations **2050H and 2051H**; the 8-bit sum is to be stored in **2052H**. The program starts at 2000H.
+
+    **Algorithm**
+    1. Point the HL register pair to the first number.
+    2. Copy the first number into the accumulator.
+    3. Point HL to the second number.
+    4. Add the second number to the accumulator.
+    5. Store the sum in the next memory location.
+    6. Stop.
+
+    **Program**
+
+    | Address | Mnemonic | Hex code | Comment |
+    |---|---|---|---|
+    | 2000 | **LXI H, 2050H** | 21 50 20 | HL points to the first number |
+    | 2003 | **MOV A, M** | 7E | A ← first number |
+    | 2004 | **INX H** | 23 | HL points to 2051H |
+    | 2005 | **ADD M** | 86 | A ← A + second number |
+    | 2006 | **INX H** | 23 | HL points to 2052H |
+    | 2007 | **MOV M, A** | 77 | Store the sum in 2052H |
+    | 2008 | **HLT** | 76 | Stop |
+
+    **Alternative using direct addressing**
+
+    ```
+    LDA 2050H    ; A <- first number
+    MOV B, A     ; save it in B
+    LDA 2051H    ; A <- second number
+    ADD B        ; A <- A + B
+    STA 2052H    ; store the sum
+    HLT          ; stop
+    ```
+
+    **Example:** (2050H) = 25H, (2051H) = 32H → (2052H) = **57H**.
+
+    **Flags:** ADD affects all flags (S, Z, AC, P, CY). Since only an 8-bit sum is asked for, the carry is ignored. (If the sum could exceed FFH, the carry would be saved using JNC and INR into a further location.)
+  steps:
+    - "**Step 1. LXI H, 2050H.** Loads the address 2050H into the HL pair. HL now 'points' to the first number. M means 'the memory location whose address is in HL'."
+    - "**Step 2. MOV A, M.** Copies the first number (say 25H) from memory into the accumulator A."
+    - "**Step 3. INX H.** Increases HL by one, to 2051H, where the second number is kept."
+    - "**Step 4. ADD M.** Adds the second number (say 32H) to A. A = 25H + 32H = 57H."
+    - "**Step 5. INX H.** HL becomes 2052H, the place for the answer."
+    - "**Step 6. MOV M, A.** Copies the sum 57H from A into location 2052H."
+    - "**Step 7. HLT.** The processor stops. Check memory 2052H: it holds 57H."
+  more:
+    - |
+      **In simple words:** the accumulator A is the microprocessor's "working hand". The program says: pick up the first number from its box, add the number from the next box, put the answer in the third box, stop. HL is a finger that points to the box currently in use, and INX H moves the finger to the next box.
+    - |
+      **Hook: "Load, Add, Store, Halt."** Two styles to remember: **register-indirect (LXI H … MOV A,M … ADD M)** is shorter; **direct (LDA … STA)** is easier to read. In 8085, arithmetic always happens in the **accumulator**.
+
+2025-049-q23:
+  a: |
+    **Hexadecimal number:** 2D7₁₆ (D = 13).
+
+    **Decimal equivalent** (positional weights 16², 16¹, 16⁰):
+
+    2 × 16² + 13 × 16¹ + 7 × 16⁰ = 2 × 256 + 13 × 16 + 7 = 512 + 208 + 7
+
+    **= 727₁₀**
+
+    **Binary equivalent** (each hex digit = 4 bits):
+
+    | Hex digit | 2 | D | 7 |
+    |---|---|---|---|
+    | Binary | 0010 | 1101 | 0111 |
+
+    **2D7₁₆ = 0010 1101 0111₂ = 1011010111₂**
+
+    **Check:** 1011010111₂ = 512 + 128 + 64 + 16 + 4 + 2 + 1 = 727 ✓
+  steps:
+    - "**Step 1. Write the place values.** From the right: 16⁰ = 1, 16¹ = 16, 16² = 256."
+    - "**Step 2. Replace letters.** D = 13."
+    - "**Step 3. Multiply and add.** 2 × 256 = 512; 13 × 16 = 208; 7 × 1 = 7. Total = 727. So 2D7₁₆ = 727₁₀."
+    - "**Step 4. Binary: one hex digit → four bits.** 2 = 0010, D (13) = 1101, 7 = 0111."
+    - "**Step 5. Join them.** 0010 1101 0111. Dropping the two leading zeros: 1011010111₂."
+    - "**Step 6. Verify.** Bits set are worth 512, 128, 64, 16, 4, 2, 1; their sum is 727. ✓"
+  more:
+    - |
+      **In simple words:** hexadecimal counts in sixteens, using 0–9 and then A–F for ten to fifteen. To turn hex into decimal, multiply each digit by its place value (1, 16, 256 …). To turn hex into binary, just replace each digit by its four-bit code and write them side by side; no arithmetic is needed.
+    - |
+      **Hook: "8-4-2-1"**: each hex digit is the sum of these weights. D = 13 = 8 + 4 + 1 → 1101. Table worth memorising: **A 1010, B 1011, C 1100, D 1101, E 1110, F 1111.**
+
+2025-049-q24:
+  a: |
+    **Note on reading:** the complement bars are not visible in the available copy. The usual form of this question is taken:
+
+    **y = ABC + AB̄C + ABC̄**
+
+    **Simplification** (using X + X = X to repeat the term ABC):
+
+    y = (ABC + AB̄C) + (ABC + ABC̄)
+
+    = AC(B + B̄) + AB(C + C̄)
+
+    = AC·1 + AB·1
+
+    **y = AB + AC = A(B + C)**
+
+    **Truth-table check:** y = 1 for ABC = 101, 110, 111 only. A(B + C) gives 1 for exactly these three rows. ✓
+
+    **K-map view:** the three 1s (cells 5, 6, 7) form two overlapping pairs: (5,7) = AC and (6,7) = AB.
+
+    **Logic circuit for y = A(B + C)**
+    - Inputs **B and C** go to a **2-input OR gate**; its output is (B + C).
+    - Input **A** and the OR output go to a **2-input AND gate**; its output is **y**.
+    - Only **two gates** are needed, against three 3-input AND gates, one 3-input OR gate and two inverters for the original expression.
+
+    ```
+    B ---\
+          OR ----\
+    C ---/        AND ---- y = A(B + C)
+    A -----------/
+    ```
+
+    (Equivalent form y = AB + AC: two AND gates feeding one OR gate.)
+
+    **If the bars were placed differently, the same method applies.** For example y = ĀBC + AB̄C + ABC gives y = BC + AC = **C(A + B)**: A and B into an OR gate, then AND with C.
+  steps:
+    - "**Step 1. Write the expression.** y = ABC + AB̄C + ABC̄ (three product terms)."
+    - "**Step 2. Duplicate a term.** Since X + X = X, write ABC twice: y = ABC + AB̄C + ABC + ABC̄."
+    - "**Step 3. Group the first pair.** ABC + AB̄C = AC(B + B̄) = AC, because B + B̄ = 1."
+    - "**Step 4. Group the second pair.** ABC + ABC̄ = AB(C + C̄) = AB."
+    - "**Step 5. Combine.** y = AC + AB = A(B + C)."
+    - "**Step 6. Verify with a truth table.** A = 0 gives y = 0 always. A = 1: y = 1 when B or C is 1 (rows 101, 110, 111), and 0 for 100. Same as the original."
+    - "**Step 7. Draw.** One OR gate for (B + C), followed by one AND gate with A."
+  more:
+    - |
+      **In simple words:** the original expression lists three separate cases in which the output is 1. Looking closely, in all three A is 1, and at least one of B or C is 1. So the whole thing just says "A, and also B or C". Fewer words, fewer gates.
+    - |
+      **Hook: "Find terms that differ in only one variable; that variable drops out" (X·Y + X·Ȳ = X).** A K-map does the same thing by eye: neighbouring 1s that form a pair lose one variable. Fewer gates mean lower cost, less power and less delay.
+
+2025-049-q25:
+  a: |
+    **Data:** nine readings equal to x, and a tenth equal to (x − 20). n = 10.
+
+    **Mean:** x̄ = [9x + (x − 20)]/10 = x − 2
+
+    **Deviations from the mean**
+    - Nine readings: x − (x − 2) = **+2** each
+    - Tenth reading: (x − 20) − (x − 2) = **−18**
+
+    **Sum of squared deviations:** 9 × 2² + (−18)² = 36 + 324 = **360**
+
+    **Standard deviation**
+    - **Sample standard deviation** (divide by n − 1, the usual choice for a set of measurements):
+
+      **s = √(360/9) = √40 ≈ 6.32 units**
+
+    - Population standard deviation (divide by n): σ = √(360/10) = √36 = **6 units**
+
+    The answer does not depend on the actual value x of the readings.
+  steps:
+    - "**Step 1. Name the readings.** Nine are x, one is x − 20."
+    - "**Step 2. Mean.** Total = 10x − 20, so mean = x − 2. The one low reading pulls the mean down by 2 units."
+    - "**Step 3. Deviations.** Each of the nine readings is 2 above the mean. The odd one is 18 below the mean."
+    - "**Step 4. Square and add.** 9 × 4 = 36, and 18² = 324. Sum = 360."
+    - "**Step 5. Divide and take the root.** For a sample of measurements divide by n − 1 = 9: variance = 40, s = √40 = 6.32 units."
+    - "**Step 6. Alternative.** Dividing by n = 10 gives variance 36 and σ = 6 units. State which formula you used."
+  more:
+    - |
+      **In simple words:** standard deviation tells how far readings typically lie from their average. Here nine readings agree perfectly, but one stray reading 20 units away drags the average 2 units down and produces a spread of about 6 units. A single bad reading can spoil the statistics of an otherwise perfect set.
+    - |
+      **Hook: "Mean, deviations, square, add, divide, root."** Use **n − 1 for a sample** (a few readings from an instrument) and **n for a whole population**. In practice such a far-off reading would be tested as an outlier (for example by Chauvenet's criterion) before being accepted.
+
+2025-049-q26:
+  a: |
+    **Method:** least-squares straight line **y = mx + c**.
+
+    | x | y | xy | x² |
+    |---|---|---|---|
+    | 0.04 | 3 | 0.12 | 0.0016 |
+    | 0.15 | 16 | 2.40 | 0.0225 |
+    | 0.30 | 13 | 3.90 | 0.0900 |
+    | 1.00 | 70 | 70.00 | 1.0000 |
+    | 2.00 | 90 | 180.00 | 4.0000 |
+    | **Σx = 3.49** | **Σy = 192** | **Σxy = 256.42** | **Σx² = 5.1141** |
+
+    n = 5.
+
+    **Slope:**
+    m = (nΣxy − ΣxΣy)/(nΣx² − (Σx)²)
+    = (5 × 256.42 − 3.49 × 192)/(5 × 5.1141 − 3.49²)
+    = (1282.10 − 670.08)/(25.5705 − 12.1801)
+    = 612.02/13.3904 = **45.7**
+
+    **Intercept:**
+    c = (Σy − mΣx)/n = (192 − 45.71 × 3.49)/5 = (192 − 159.5)/5 = **6.5**
+
+    **Best-fit line: y ≈ 45.7x + 6.5**
+
+    **Check:** the line passes through the mean point (x̄, ȳ) = (0.698, 38.4): 45.7 × 0.698 + 6.5 = 38.4 ✓
+  steps:
+    - "**Step 1. Choose the form.** Straight line y = m x + c; find m and c by the method of least squares."
+    - "**Step 2. Add up x and y.** Σx = 0.04 + 0.15 + 0.3 + 1.0 + 2.0 = 3.49. Σy = 3 + 16 + 13 + 70 + 90 = 192."
+    - "**Step 3. Add up xy.** 0.12 + 2.4 + 3.9 + 70 + 180 = 256.42."
+    - "**Step 4. Add up x².** 0.0016 + 0.0225 + 0.09 + 1 + 4 = 5.1141."
+    - "**Step 5. Slope.** m = (5 × 256.42 − 3.49 × 192)/(5 × 5.1141 − 3.49²) = 612.02/13.3904 = 45.7."
+    - "**Step 6. Intercept.** c = (Σy − m Σx)/n = (192 − 159.5)/5 = 6.5."
+    - "**Step 7. Write the line.** y = 45.7 x + 6.5."
+    - "**Step 8. Test it.** At x = 1.0 the line gives 52.2 (actual 70); at x = 2.0 it gives 97.9 (actual 90). The scatter is large, so the fit is only approximate."
+  more:
+    - |
+      **In simple words:** the five points do not lie exactly on a line. The "best" line is the one for which the total of the squared vertical gaps between the points and the line is as small as possible. Two simple formulas give its slope and its starting height.
+    - |
+      **Hook: slope = (nΣxy − ΣxΣy)/(nΣx² − (Σx)²); then c = ȳ − m x̄.** The best-fit line **always passes through the average point (x̄, ȳ)**, a quick way to check your arithmetic.
+
+2025-049-q27:
+  a: |
+    **Given:** coil resistance R₁₅ = 5000 Ω at 15 °C, temperature coefficient α = 0.004 per °C, applied voltage = 200 V, working temperature 40 °C.
+
+    **Resistance at 40 °C**
+
+    R₄₀ = R₁₅[1 + α(40 − 15)] = 5000[1 + 0.004 × 25] = 5000 × 1.1 = **5500 Ω**
+
+    **Effect on the reading**
+    - A voltmeter's deflection is proportional to the **current** through its coil, I = V/R.
+    - At 15 °C (calibration): I = 200/5000 = 40 mA → reads 200 V.
+    - At 40 °C: I = 200/5500 = 36.36 mA → the pointer shows less.
+
+    **Reading at 40 °C** = 200 × 5000/5500 = **181.8 V**
+
+    **Percentage error** = (181.8 − 200)/200 × 100 = **−9.09 %** (the meter reads about 9.1 % low)
+
+    **Remedy:** a **swamping resistance** of manganin (negligible temperature coefficient) of much larger value is connected in series with the copper coil so that the total resistance hardly changes with temperature.
+  steps:
+    - "**Step 1. Temperature rise.** 40 − 15 = 25 °C."
+    - "**Step 2. New resistance.** R = 5000 × (1 + 0.004 × 25) = 5000 × 1.10 = 5500 Ω."
+    - "**Step 3. How a voltmeter reads.** Deflection ∝ current = V/R. More resistance means less current and a lower reading for the same voltage."
+    - "**Step 4. Reading at 40 °C.** 200 × (5000/5500) = 181.8 V."
+    - "**Step 5. Error.** 181.8 − 200 = −18.2 V."
+    - "**Step 6. Percentage error.** −18.2/200 × 100 = −9.09 %. The instrument reads low by about 9.1 %."
+  more:
+    - |
+      **In simple words:** the voltmeter's needle is really moved by current. On a hot day its copper coil has more resistance, so less current flows for the same voltage and the needle does not swing as far. The meter "thinks" the voltage is lower than it is.
+    - |
+      **Hook: "Hot coil → higher R → lower current → low reading."** Shortcut: error = −αΔT/(1 + αΔT) = −0.1/1.1 = −9.09 %. This is why real voltmeters use a large **manganin swamp resistor**: with, say, 95 % of the resistance in manganin, the same 25 °C rise would cause only about 0.5 % error.
+
+2025-049-q28:
+  a: |
+    **An element with Z = 130 has not been made** (the heaviest known is oganesson, Z = 118). Its likely stability can be judged from nuclear models.
+
+    **Factors against stability**
+    1. **Coulomb repulsion.** Repulsion among protons grows as **Z²**, while the short-range nuclear attraction grows only as A. For 130 protons the repulsion is enormous.
+    2. **Fissility parameter Z²/A.** In the liquid-drop model the fission barrier vanishes when **Z²/A ≈ 48–50**. For Z = 130 with A ≈ 330–350: Z²/A = 16,900/340 ≈ **50**. So the liquid-drop barrier is essentially zero: the nucleus would undergo **spontaneous fission almost instantly**.
+    3. **Not a magic number.** Shell-model calculations predict closed proton shells at **Z = 114, 120 or 126** and a closed neutron shell at **N = 184**: the **"island of stability"**. Z = 130 lies **beyond** these, with four or more protons outside a closed shell, so it gains little extra shell binding.
+    4. **Neutron requirement.** To offset the repulsion it would need N ≈ 200–220; such neutron-rich nuclei cannot be reached with any known projectile–target combination, and may be beyond the neutron drip line considerations for stability.
+    5. **Decay modes.** Very short **alpha-decay** half-life (large Q-value) and **spontaneous fission**; predicted lifetimes are of the order of microseconds or far less, perhaps below the 10⁻¹⁴ s needed for a nucleus to gather electrons and count as an element.
+
+    **Factors in favour (limited)**
+    - **Shell effects** can create a fission barrier of a few MeV even when the liquid-drop barrier is zero; this is why elements 104–118 exist at all.
+    - **Deformed shell closures** and exotic shapes (bubble or toroidal nuclei) have been suggested for very heavy systems.
+    - The atomic (electronic) limit is not yet reached: point-nucleus theory fails at Z ≈ 137 and finite-nucleus calculations at Z ≈ 173, so an atom with Z = 130 could in principle hold its electrons.
+
+    **Chemistry (if it existed):** it would lie in the **8th period among the superactinides**, with electrons entering the **5g (and 6f, 8p₁/₂) orbitals**; strong **relativistic effects** would make its properties hard to predict from the periodic trend.
+
+    **Assessment:** an element with Z = 130 is expected to be **highly unstable**, with an extremely short half-life dominated by spontaneous fission and alpha decay. Any report of its discovery would need very strong evidence (decay chains to known nuclei). Its existence as a long-lived element is very unlikely unless unexpected shell stabilisation occurs.
+  steps:
+    - "**Step 1. Estimate the mass number.** Superheavy nuclei need roughly 1.55 to 1.65 neutrons per proton. For Z = 130, N is about 200 to 215, so A is about 330 to 345."
+    - "**Step 2. Fissility.** Z²/A = 130²/340 = 16,900/340 = 49.7."
+    - "**Step 3. Compare with the limit.** The liquid-drop limit is (Z²/A) critical of about 48 to 50. The value is at the limit: no liquid-drop fission barrier remains."
+    - "**Step 4. Compare with known nuclei.** Uranium-238: 92²/238 = 35.6 (stable against prompt fission). Oganesson-294: 118²/294 = 47.4 (half-life under a millisecond). Z = 130 is worse than both."
+    - "**Step 5. Check the magic numbers.** Predicted closed shells are at Z = 114, 120 or 126 and N = 184. Z = 130 is not one of them."
+    - "**Step 6. Verdict.** Without a strong shell effect, the nucleus would split almost at once. Stability is very unlikely."
+  more:
+    - |
+      **In simple words:** a nucleus is a crowd of protons that hate each other, held together by a short-range "glue". The more protons, the stronger the push apart. Around 100 protons the glue barely wins. Certain "magic" numbers of protons and neutrons fit together extra neatly and give bonus stability, like a perfectly packed box. 130 is past the last predicted magic number, so there is nothing to save it: it should fly apart almost as soon as it forms.
+    - |
+      **Hook: "Z²/A near 50 = no barrier; magic islands at 114, 120, 126 and N = 184; 130 is beyond the island."** Good closing line: *heaviest confirmed element is 118 (oganesson); 119 and 120 are being attempted; 130 is far out of reach.*
+
+2025-049-q29:
+  a: |
+    **Bohr–Wheeler theory (1939)** explains fission using the **liquid-drop model**: the nucleus is treated as a charged, incompressible liquid drop.
+
+    **Outline**
+    - Two energies compete when the drop is deformed:
+      - **Surface energy** E_s ∝ A^(2/3): increases with deformation and **resists** it.
+      - **Coulomb energy** E_c ∝ Z²/A^(1/3): decreases with deformation and **favours** it.
+    - For a small deformation the drop is stable if 2E_s > E_c. The **fissility parameter** is **x = E_c/2E_s = (Z²/A)/(Z²/A)_crit**, with **(Z²/A)_crit ≈ 48–50**.
+    - For x < 1 a **fission barrier (activation energy)** exists, about 6 MeV for uranium. Fission occurs if the excitation energy exceeds the barrier, or by tunnelling (spontaneous fission).
+    - The drop passes from sphere → ellipsoid → dumb-bell with a neck (**saddle point**) → **scission** into two drops.
+
+    **Assumptions and their evaluation**
+
+    | Assumption | Comment |
+    |---|---|
+    | Nucleus is a **uniformly charged, incompressible classical liquid drop** with a sharp surface | Good for bulk properties (binding energy, average barrier) but **ignores quantum shell structure** |
+    | **Only surface and Coulomb energies** change with shape | Leaves out **shell and pairing corrections**, which change the barrier by several MeV |
+    | Deformation is **axially symmetric and reflection (mass) symmetric**, described by a few parameters | **Pre-judges a symmetric split**; real paths to scission involve mass-asymmetric (pear-shaped) and sometimes triaxial shapes |
+    | Fission is **slow (adiabatic)**; nucleons adjust at every stage | **Dynamics, viscosity and dissipation** between saddle and scission are neglected |
+    | The excited **compound nucleus forgets how it was formed** (Bohr's hypothesis); statistical competition between fission and neutron emission | Works at moderate energy; fails for fast, non-equilibrium processes |
+    | Charge and mass divide in the same ratio; no angular momentum effects | Approximate only |
+
+    **Successes**
+    - Explains **why heavy nuclei fission** and the **energy released (about 200 MeV)**.
+    - Explains why **²³⁵U fissions with thermal neutrons** (binding energy of the added neutron, about 6.5 MeV with pairing, exceeds the barrier) while **²³⁸U needs fast neutrons** (about 4.8 MeV is less than the barrier).
+    - Predicts the **limit of stability** at Z²/A ≈ 48–50 and the trend of spontaneous-fission half-lives.
+
+    **Limitations regarding asymmetric fission**
+    1. **Predicts symmetric fission.** For a uniform drop the lowest-energy split is into **two equal fragments**. Experiment shows that thermal fission of ²³⁵U, ²³³U and ²³⁹Pu is **strongly asymmetric**: a **double-humped mass yield** with a light peak near **A ≈ 95** and a heavy peak near **A ≈ 140**; symmetric division is about 600 times less likely.
+    2. **Cannot explain why the heavy peak stays fixed** near A ≈ 132–140 for all actinides while the light peak shifts. This points to the **doubly magic ¹³²Sn core (Z = 50, N = 82)** and the deformed shell at N ≈ 88: a **shell effect** absent from the model.
+    3. **Cannot explain the change to symmetric fission** at higher excitation energy (shell effects wash out) or in ²⁵⁸Fm and around radium (triple-humped yields).
+    4. **Fission isomers** (shape isomers in a second well) and the **double-humped fission barrier** are not predicted.
+    5. **Spontaneous-fission half-lives** show odd–even and shell irregularities of many orders of magnitude; superheavy elements exist although their liquid-drop barrier is nearly zero.
+    6. Does not give fragment **kinetic energy, neutron multiplicity or angular distributions** in detail; ternary fission is ignored.
+
+    **Later improvements**
+    - **Strutinsky's shell-correction method (1967)**: liquid-drop energy + shell and pairing corrections = macroscopic–microscopic model. It yields the **double-humped barrier** and an **asymmetric saddle shape**, explaining asymmetric mass division.
+    - **Two-centre shell model, scission-point (Wilkins) and multi-modal (Brosa) models**, and fully microscopic **Hartree–Fock–Bogoliubov and time-dependent DFT** calculations.
+
+    **Conclusion:** the Bohr–Wheeler model is a sound **first-order, macroscopic** description of *why and when* fission occurs, but being classical it cannot say *how the mass divides*; asymmetric fission is a **quantum shell effect** that needs the shell-corrected theories.
+  more:
+    - |
+      **In simple words:** Bohr and Wheeler pictured the nucleus as a wobbling drop of charged water. Electric repulsion tries to stretch it; surface tension tries to keep it round. Stretch it enough and it pinches into two. That picture explains why fission happens and how much energy comes out. But a uniform drop should split into two equal halves, and real uranium nearly always splits into one bigger and one smaller piece. The reason is that nucleons sit in shells, like electrons in atoms, and the bigger piece likes to form around a specially stable "magic" core of tin-132.
+    - |
+      **Hook: "Liquid drop says 50:50; nature says about 140:95; the shell model says why (¹³²Sn)."** Names to quote in order: **Bohr–Wheeler (1939, liquid drop) → Strutinsky (1967, shell correction) → double-humped barrier → asymmetric fission.**
+
+2025-049-q30:
+  a: |
+    **Radon (Rn, Z = 86)** is a colourless, odourless, **radioactive noble gas**, about eight times denser than air.
+
+    **Generation**
+    - It is produced continuously in rocks and soil by the **alpha decay of radium**, in the natural decay series:
+      - **²²²Rn (radon, half-life 3.82 days)** from ²²⁶Ra in the **²³⁸U series**: the most important isotope.
+      - ²²⁰Rn (thoron, 55.6 s) from ²²⁴Ra in the ²³²Th series.
+      - ²¹⁹Rn (actinon, 3.96 s) from ²²³Ra in the ²³⁵U series.
+    - ²²⁶Ra → ²²²Rn + α (4.78 MeV). Radon itself decays by alpha emission to short-lived **polonium, lead and bismuth daughters** (²¹⁸Po, ²¹⁴Pb, ²¹⁴Bi, ²¹⁴Po).
+    - Sources: uranium- and thorium-bearing rocks such as **granite, pegmatite, black shale, phosphate rock**, and **monazite sands** (as on the Kollam coast of Kerala).
+
+    **Release into the environment**
+    1. **Emanation:** when radium decays, the new radon atom **recoils**; a fraction escapes from the mineral grain into the pore space (emanation coefficient about 0.05–0.7).
+    2. **Transport:** being chemically inert, it moves through pores and cracks by **diffusion** and by **advection** with soil gas (carried by CO₂, methane) and **groundwater**, in which it dissolves.
+    3. **Exhalation:** it escapes from the ground surface into the atmosphere, and into buildings through cracks in floors, drains and building materials; it also degasses from well and spring water.
+    - Release is higher over **faults and fracture zones**, in permeable dry soil, and when atmospheric pressure falls. It **accumulates in closed, poorly ventilated spaces**: basements, mines and caves.
+    - **Health:** inhaled daughters deposit in the lungs and irradiate them with alpha particles; radon is the **second leading cause of lung cancer** after smoking. Action levels: about 100–300 Bq/m³ (WHO), 148 Bq/m³ (US EPA).
+
+    **Detection**
+
+    | Type | Method | Principle |
+    |---|---|---|
+    | **Passive, long-term** | **Solid-state nuclear track detectors (LR-115, CR-39)** | Alpha particles leave damage tracks; etched and counted |
+    | | **Activated charcoal canisters** | Radon adsorbed; gamma rays of daughters counted |
+    | | **Electret ion chambers** | Ionisation reduces the charge of an electret |
+    | **Active, short-term or continuous** | **Scintillation (Lucas) cell** coated with ZnS(Ag) | Alpha flashes counted by a photomultiplier |
+    | | **Ionisation chambers** (AlphaGUARD) | Pulses from alpha ionisation |
+    | | **Solid-state alpha spectrometry** (RAD7) | Electrostatic collection of ²¹⁸Po and ²¹⁴Po on a silicon detector |
+    | | **Emanometry; liquid scintillation counting** | Radon in soil gas and water |
+
+    Unit: **Bq/m³** (or pCi/L; 1 pCi/L = 37 Bq/m³).
+
+    **Increase before earthquakes**
+    - As tectonic stress builds up before an earthquake, rock undergoes **dilatancy**: countless **micro-cracks open** (dilatancy–diffusion model).
+    - This **increases the surface area** of rock exposed to pore space, so **more radon emanates**, and it **raises permeability**, opening new pathways.
+    - **Pore fluids and deep gases are squeezed and move**; groundwater levels and flow change, flushing radon-rich water and soil gas upward along faults.
+    - Changes in strain also alter the mixing of aquifers.
+    - Result: **anomalous rises (sometimes drops or spikes) in radon in soil gas, wells and springs days to weeks before** some earthquakes. Classic reports: **Tashkent 1966**, Haicheng 1975, Kobe 1995, L'Aquila 2009; in India: Uttarkashi, Chamoli, Koyna, Bhuj studies.
+    - Radon is a good tracer because it is inert, easily measured, and its short half-life (3.8 days) means only recent, nearby changes are recorded.
+
+    **Caution:** radon also varies with rainfall, temperature, barometric pressure and soil moisture; many earthquakes show no anomaly and many anomalies are not followed by earthquakes. So it is a **possible precursor, not a reliable predictor**; it is useful only within continuous multi-parameter monitoring networks.
+  more:
+    - |
+      **In simple words:** uranium in rocks slowly decays into radium, and radium into radon, a radioactive gas that can seep out of the ground like fizz from a soda. Before a big earthquake the stressed rock develops millions of tiny cracks, like a biscuit about to snap. More cracks mean more escape routes, so more radon reaches wells and the air. Instruments that count its alpha particles can pick up the rise.
+    - |
+      **Chain hook: "U-238 → Ra-226 → Rn-222 (3.8 days) → Po, Pb, Bi."** Three R's of release: **Recoil out of the grain, Roam through pores, Rise to the surface.** Earthquake link in four words: **stress, micro-cracks, permeability, radon.**
+
+2025-049-q31:
+  a: |
+    **The Sun** is a G2 V main-sequence star: radius about 6.96 × 10⁵ km, mass 2 × 10³⁰ kg, about 73 % hydrogen and 25 % helium, age about 4.6 billion years.
+
+    **Structure**
+
+    | Layer | Extent | Characteristics |
+    |---|---|---|
+    | **Core** | 0 to 0.25 R☉ | About **15 million K**, density about 150 g/cm³; energy from **hydrogen fusion (proton–proton chain)**: 4 ¹H → ⁴He + 26.7 MeV; about 4 million tonnes of mass converted to energy each second |
+    | **Radiative zone** | 0.25 to 0.7 R☉ | Energy carried outward by **photons** absorbed and re-emitted countless times; takes about 10⁵ years; temperature falls from 7 to 2 million K |
+    | **Tachocline** | About 0.7 R☉ | Thin shear layer between rigidly rotating interior and differentially rotating envelope; seat of the **solar dynamo** |
+    | **Convective zone** | 0.7 to 1 R☉ | Gas is opaque; energy carried by **convection** currents; tops of cells seen as **granulation** |
+    | **Photosphere** | Visible "surface", about 500 km thick | **About 5,800 K**; source of visible light; shows granules, **sunspots**, faculae, limb darkening |
+    | **Chromosphere** | About 2,000 km above | 4,500 K rising to about 20,000 K; reddish (Hα); spicules, plages, **prominences/filaments** |
+    | **Transition region** | Very thin | Temperature jumps to about 10⁶ K |
+    | **Corona** | Extends millions of km | **1–2 million K**, very thin plasma; seen in total eclipses and X-rays; source of the **solar wind**; coronal holes and streamers. Why it is so hot is the "coronal heating problem" (waves, nanoflares) |
+
+    **Solar activity** follows the **11-year sunspot cycle** (22-year magnetic cycle).
+
+    - **Sunspots:** dark, cooler (about 3,800–4,500 K) regions of the photosphere where **strong magnetic fields (0.2–0.4 T)** suppress convection; dark umbra and lighter penumbra; occur in bipolar pairs. Their number measures solar activity; they move from mid-latitudes to the equator during a cycle (butterfly diagram). **Active regions around sunspots are the birthplaces of flares and CMEs.**
+    - **Solar flares:** sudden, intense bursts of **electromagnetic radiation (radio to X-rays and gamma rays)** and energetic particles, caused by **magnetic reconnection**; up to about 10²⁵ J in minutes; classed A, B, C, M, X by X-ray flux. Radiation reaches Earth in **about 8 minutes**.
+    - **Coronal mass ejections (CMEs):** huge bubbles of **plasma and magnetic field** (about 10¹²–10¹³ kg) thrown out at 300–3,000 km/s; reach Earth in **1–3 days**.
+
+    **Impact on Earth's magnetosphere**
+    - A CME or fast solar wind stream **compresses the magnetosphere** on the day side. If its magnetic field points **southward (B_z negative)**, it **reconnects** with Earth's field and pours energy in.
+    - Result: a **geomagnetic storm**: strengthened ring current (negative Dst index), disturbed field at the ground, enhanced radiation belts.
+    - Charged particles guided along field lines strike the upper atmosphere near the poles: **auroras** (borealis and australis), seen at unusually low latitudes during big storms.
+    - The **ionosphere** is heated and disturbed; the thermosphere expands.
+
+    **Impact on technological systems**
+
+    | System | Effect |
+    |---|---|
+    | **Radio communication** | Flare X-rays ionise the D-layer: **HF (short-wave) blackouts** on the sunlit side; polar-cap absorption |
+    | **Satellite navigation (GPS/NavIC)** | Ionospheric delay and **scintillation**: position errors, loss of lock |
+    | **Satellites** | Surface and deep charging, single-event upsets, solar-panel degradation, **increased drag** and orbit decay (38 Starlink satellites lost in February 2022) |
+    | **Power grids** | **Geomagnetically induced currents** saturate transformers: **Quebec blackout, March 1989** |
+    | **Pipelines and cables** | Induced currents, corrosion |
+    | **Aviation and astronauts** | Radiation dose on polar routes and in space; rerouting of flights |
+
+    Historic events: **Carrington event (1859)**, Halloween storms (2003), the strong storm of **May 2024**.
+
+    **Monitoring:** SOHO, SDO, Parker Solar Probe, Solar Orbiter, and India's **Aditya-L1** (2023) at the L1 point give early warning of space weather.
+  more:
+    - |
+      **In simple words:** the Sun is like an onion with a nuclear furnace at the centre. Energy creeps out as light through the inner layers, is carried up by boiling gas in the outer layer, and finally shines from the surface. The Sun's tangled magnetic field sometimes snaps like a stretched rubber band: the flash of light is a **flare**, and the cloud of gas hurled out is a **CME**. When that cloud hits Earth's magnetic shield it shakes it, lights up auroras, and can upset satellites, GPS, radio and power grids.
+    - |
+      **Layer hook (inside to outside): "Can Rahul Cook Paneer Curry Carefully?"** = Core, Radiative, Convective, Photosphere, Chromosphere, Corona. Timing hook: **flare light = 8 minutes, CME cloud = 1 to 3 days.** Indian link: **Aditya-L1**.
+
+2025-049-q32:
+  a: |
+    **Layers of the atmosphere (by temperature)**
+
+    | Layer | Height | Temperature trend | Notes |
+    |---|---|---|---|
+    | **Troposphere** | 0 to about 8 km (poles) – 18 km (equator) | **Decreases** at about **6.5 °C/km** (lapse rate), from about 15 °C to about −56 °C (to −80 °C over the equator) | Heated from the ground; all weather; about 75–80 % of the mass. Top: **tropopause** |
+    | **Stratosphere** | To about 50 km | **Increases** to about 0 °C | **Ozone absorbs UV**; stable, no convection. Top: **stratopause** |
+    | **Mesosphere** | To about 80–85 km | **Decreases** to about **−90 °C** (coldest) | Meteors burn; noctilucent clouds. Top: **mesopause** |
+    | **Thermosphere** | To about 500–700 km | **Increases** steeply to 500–2,000 °C, depending on solar activity | Absorbs extreme-UV and X-rays; contains the **ionosphere**; auroras; ISS orbit |
+    | **Exosphere** | Beyond | Nearly isothermal | Very thin H and He; merges with space |
+
+    **Pressure variation**
+    - Pressure and density **fall continuously and roughly exponentially** with height; there are no reversals as with temperature.
+    - About **1013 hPa** at sea level → about 500 hPa at 5.5 km → about 250 hPa at 10 km → about 100 hPa at 16 km → about 1 hPa at 50 km → about 0.01 hPa at 80 km → about 10⁻⁶ hPa at 300 km.
+    - Half of the atmosphere's mass lies below about 5.5 km; 99 % below about 30 km.
+
+    **Scale height**
+    - From hydrostatic balance and the ideal gas law: **P(z) = P₀ e^(−z/H)** and **ρ(z) = ρ₀ e^(−z/H)**, where
+
+      **H = kT/(mg) = RT/(Mg)**
+
+    - **H is the height over which pressure and density fall by a factor e (to about 37 %).** For the lower atmosphere (T ≈ 250–290 K, M = 29 g/mol): **H ≈ 7–8.5 km**.
+    - **Effect on density:**
+      - **Larger H** (hotter gas or lighter molecules) → density falls **slowly** with height: an extended atmosphere.
+      - **Smaller H** (colder gas or heavier molecules) → density falls quickly: a compact atmosphere.
+      - In the thermosphere T is high and gases separate by mass above about 100 km (the heterosphere), so **each gas has its own scale height**: O about 50 km, He and H hundreds of km. Hence light gases dominate at great heights.
+      - During high solar activity the thermosphere heats, **H increases**, density at satellite heights rises and **satellite drag** increases.
+
+    **Ionosphere and its electric fields**
+    - Solar EUV and X-rays ionise the upper atmosphere, forming layers: **D (60–90 km), E (90–150 km), F₁ and F₂ (150–500 km; F₂ has the peak electron density)**.
+    - **Electric fields** arise from the **dynamo action** of neutral winds moving the conducting plasma across the geomagnetic field (E-region dynamo, Sq current system, **equatorial electrojet**), and from the magnetosphere during storms (penetration fields).
+    - These fields move plasma by **E × B drift**: at the magnetic equator the daytime eastward field lifts plasma, which then diffuses down the field lines to form the **equatorial ionisation anomaly** (the "fountain effect"). After sunset the **pre-reversal enhancement** lifts the F-layer and triggers **equatorial spread-F and plasma bubbles**. India lies in this equatorial region.
+
+    **Role in radio communication**
+    - **HF (3–30 MHz) sky-wave propagation:** waves below the **critical frequency f_c ≈ 9√N_max** are refracted back to Earth by the E and F layers, allowing **long-distance, over-the-horizon communication**; the maximum usable frequency = f_c sec θ.
+    - The **D-layer absorbs** MF and HF by day; at night it disappears, so medium-wave stations travel farther.
+    - Electric-field-driven changes in layer height and density alter the usable frequencies; irregularities cause **fading**; storms and flares cause blackouts.
+    - VHF and above pass through, enabling satellite links.
+
+    **Role in satellite navigation (GPS, NavIC, GAGAN)**
+    - Signals crossing the ionosphere suffer a **group delay proportional to the total electron content (TEC) and to 1/f²**: range errors of **several metres to tens of metres**, the largest natural error source.
+    - **Dual-frequency receivers** remove most of it; single-frequency users rely on models (Klobuchar) or augmentation (GAGAN).
+    - Electric fields control TEC gradients (anomaly crests over India) and the formation of **plasma bubbles**, which cause **scintillation**: rapid fluctuations of signal amplitude and phase, cycle slips and loss of lock, mainly after sunset at low latitudes and during geomagnetic storms.
+  steps:
+    - "**Step 1. Scale height of the lower atmosphere.** H = RT/(Mg). Take T = 288 K, M = 0.029 kg/mol, g = 9.8 m/s², R = 8.314 J/mol·K."
+    - "**Step 2. Calculate.** H = 8.314 × 288/(0.029 × 9.8) = 2394/0.284 = about 8,400 m = 8.4 km."
+    - "**Step 3. Use it.** Density at height z is ρ₀ e^(−z/H). At z = 8.4 km it is 37 % of the surface value; at 16.8 km it is 13.5 %; at 25 km about 5 %."
+    - "**Step 4. Quick rule.** Pressure halves about every H × ln 2 = 5.8 km. So at the top of Mount Everest (8.85 km) pressure is about one-third of sea level."
+    - "**Step 5. Why it matters higher up.** In the hot thermosphere (T about 1000 K, atomic oxygen M = 0.016) H is about 55 km, so the thin air there thins out much more slowly. A hotter Sun raises T and H, and satellites feel more drag."
+  more:
+    - |
+      **In simple words:** temperature goes down, up, down, up as you climb through the atmosphere, because different layers are heated in different ways (from the ground, by ozone, by nothing much, by harsh sunlight). Pressure just keeps dropping, by about half every 5.5 km. Scale height is the "thinning-out distance" of the air. High above, sunlight knocks electrons off atoms and makes an electrically charged layer, the ionosphere, which acts as a mirror for short-wave radio but as a wobbly lens that slightly bends and delays GPS signals.
+    - |
+      **Layer hook: "Trust Sir Mohan, The Expert"** = Troposphere, Stratosphere, Mesosphere, Thermosphere, Exosphere; temperature **falls, rises, falls, rises**. Formula hooks: **H = kT/mg ≈ 8 km; f_c = 9√N; GPS delay ∝ TEC/f².**
+
+2025-049-q33:
+  a: |
+    **LASER** = Light Amplification by Stimulated Emission of Radiation.
+
+    **Characteristics of laser light**
+    1. **Monochromatic**: extremely narrow line width.
+    2. **Coherent**: constant phase relation in time (temporal) and across the beam (spatial).
+    3. **Highly directional**: very small divergence (about 1 milliradian or less).
+    4. **High intensity (brightness)**: energy concentrated in a narrow beam; can be focused to a tiny spot.
+
+    **Einstein coefficients.** Consider two levels E₁ and E₂ (E₂ − E₁ = hν) with populations N₁ and N₂ in radiation of energy density u(ν).
+
+    | Process | Rate |
+    |---|---|
+    | **Stimulated absorption** | B₁₂ N₁ u(ν) |
+    | **Spontaneous emission** | A₂₁ N₂ |
+    | **Stimulated emission** | B₂₁ N₂ u(ν) |
+
+    **At thermal equilibrium:** upward rate = downward rate
+
+    B₁₂ N₁ u = A₂₁ N₂ + B₂₁ N₂ u
+
+    u(ν) = A₂₁ / [B₁₂ (N₁/N₂) − B₂₁]
+
+    Using Boltzmann's law N₁/N₂ = e^(hν/kT):
+
+    u(ν) = (A₂₁/B₂₁) / [(B₁₂/B₂₁) e^(hν/kT) − 1]
+
+    Comparing with **Planck's law** u(ν) = (8πhν³/c³) / [e^(hν/kT) − 1]:
+
+    - **B₁₂ = B₂₁** (probabilities of stimulated absorption and stimulated emission are equal)
+    - **A₂₁/B₂₁ = 8πhν³/c³**
+
+    **Inferences**
+    - Ratio of spontaneous to stimulated emission = e^(hν/kT) − 1, which is huge for visible light at ordinary temperature. So stimulated emission dominates only if **N₂ > N₁: population inversion**, obtained by **pumping**.
+    - Since A/B ∝ ν³, lasing is harder at higher frequencies (X-ray lasers are difficult).
+    - Requirements of a laser: **active medium, pumping, optical resonator** (feedback).
+
+    **Semiconductor (diode) laser**
+    - **Structure:** a **heavily doped p–n junction of a direct band-gap semiconductor** (GaAs, AlGaAs, InGaAsP). Two opposite faces are **cleaved to act as mirrors** (Fabry–Pérot cavity); the other faces are roughened.
+    - **Pumping:** **forward bias** injects electrons into the conduction band and holes into the valence band of the thin **active region**.
+    - **Population inversion** is reached above the **threshold current**, when the quasi-Fermi level separation exceeds the band gap.
+    - **Stimulated emission:** electron–hole recombination emits photons of energy ≈ E_g (**λ = hc/E_g**); these stimulate further recombinations, and the cleaved faces give feedback. Coherent light emerges from the junction edge.
+    - Below threshold it behaves as an LED (spontaneous emission).
+    - **Improvements:** **double heterostructure** (carrier and optical confinement, low threshold, room-temperature CW operation), **quantum-well** lasers, **DFB/DBR** lasers (single frequency), **VCSELs**.
+    - Merits: tiny, efficient (30–50 % and more), low voltage, **directly modulated by the drive current at GHz rates**, cheap, long life.
+
+    **Applications in modern communication**
+    - **Light source for optical-fibre communication**: 850 nm (GaAs, short links), **1310 nm (zero dispersion)** and **1550 nm (lowest loss)** InGaAsP lasers; narrow line width gives low dispersion and high bit rates.
+    - **DWDM** systems with many DFB lasers on one fibre; **pump lasers (980/1480 nm) for erbium-doped fibre amplifiers**.
+    - **VCSELs** in data centres and local networks; fibre-to-the-home; submarine cables.
+    - **Free-space and satellite optical links**, Li-Fi.
+    - Also: optical discs, barcode scanners, laser printers, LiDAR, sensing.
+  steps:
+    - "**Step 1. Three processes.** Atoms can absorb a photon (rate B₁₂N₁u), emit by themselves (A₂₁N₂), or be triggered to emit by a passing photon (B₂₁N₂u)."
+    - "**Step 2. Balance at equilibrium.** Upward transitions = downward transitions: B₁₂N₁u = A₂₁N₂ + B₂₁N₂u."
+    - "**Step 3. Solve for u.** u = A₂₁N₂/(B₁₂N₁ − B₂₁N₂) = (A₂₁/B₂₁)/[(B₁₂/B₂₁)(N₁/N₂) − 1]."
+    - "**Step 4. Boltzmann ratio.** N₁/N₂ = e^(hν/kT)."
+    - "**Step 5. Compare with Planck.** Planck: u = (8πhν³/c³)/(e^(hν/kT) − 1). The two agree only if B₁₂ = B₂₁ and A₂₁/B₂₁ = 8πhν³/c³."
+    - "**Step 6. Meaning.** Absorption and stimulated emission are equally likely per atom, so light is amplified only when more atoms are in the upper level than the lower: population inversion."
+    - "**Step 7. Semiconductor laser wavelength.** λ = hc/E_g. For GaAs, E_g = 1.42 eV: λ = 1240/1.42 = 873 nm (near infrared)."
+  more:
+    - |
+      **In simple words:** ordinary light is a crowd of people talking at once. Laser light is a choir singing one note in perfect step. The trick is "stimulated emission": a passing photon makes an excited atom release an identical twin photon. If most atoms are kept excited (population inversion) and mirrors bounce the light back and forth, the twins multiply into a powerful, pure beam. A laser diode does this in a chip smaller than a grain of salt, simply by passing current through a p–n junction.
+    - |
+      **Hooks:** properties = **"MCDI"** (Monochromatic, Coherent, Directional, Intense). Einstein results = **"B₁₂ = B₂₁; A/B = 8πhν³/c³"**. Needs = **"Medium, Pump, Mirrors"**. Fibre windows = **850, 1310, 1550 nm**.
+
+2025-049-q34:
+  a: |
+    **Optical fibre** = a thin strand of very pure silica glass with a **core (refractive index n₁)** surrounded by a **cladding (n₂ slightly less than n₁)** and a protective jacket.
+
+    **Working principle of fibre communication**
+    - **Total internal reflection (TIR):** light striking the core–cladding boundary at an angle greater than the **critical angle θ_c = sin⁻¹(n₂/n₁)** is reflected completely and travels along the core by repeated reflections.
+    - **System:**
+      1. **Transmitter:** electrical signal modulates a light source (**LED or laser diode**).
+      2. **Channel:** the fibre carries the light pulses; **repeaters or optical amplifiers (EDFA)** restore the signal on long routes.
+      3. **Receiver:** a **photodetector (PIN or avalanche photodiode)** converts light back to an electrical signal, followed by amplifier and decoder.
+    - Operating windows: **850 nm, 1310 nm (minimum dispersion), 1550 nm (minimum loss, about 0.2 dB/km)**.
+
+    **Advantages over copper cable and coaxial systems**
+
+    | Feature | Benefit |
+    |---|---|
+    | **Enormous bandwidth** | Carrier frequency about 10¹⁴ Hz; terabits per second with WDM |
+    | **Very low loss** | About 0.2 dB/km: repeater spacing of 80–100 km or more (copper needs one every few km) |
+    | **Immunity to electromagnetic interference** | No pick-up from lightning, power lines or radio; no crosstalk |
+    | **Security** | Difficult to tap without detection; does not radiate |
+    | **Electrical isolation** | Glass is an insulator: no ground loops, sparks or shock hazard; safe in explosive areas |
+    | **Small size and light weight** | Easier to lay; more capacity per duct |
+    | **Abundant raw material** | Silica (sand) instead of costly copper |
+    | **Long life, low cost per bit**, easy upgrading | |
+
+    Limitations: costly splicing and connectors, fragility when bent sharply, cannot carry electrical power.
+
+    **Numerical aperture (NA)**
+    - **NA = sin θ_a = √(n₁² − n₂²) = n₁√(2Δ)**, where θ_a is the **acceptance angle** and Δ = (n₁ − n₂)/n₁.
+    - It is the **light-gathering ability** of the fibre: only rays entering within the **acceptance cone** of half-angle θ_a meet the TIR condition and are guided; others leak into the cladding.
+    - **Larger NA:** easier coupling from the source, less bending loss, but **more modes** and hence more intermodal dispersion.
+    - It fixes the number of modes through the **V-number: V = (2πa/λ) NA**; number of modes in a step-index fibre ≈ V²/2. **Single-mode operation requires V < 2.405.**
+    - Typical NA: 0.1–0.14 (single-mode), 0.2–0.3 (multimode).
+
+    **Why single-mode fibres for long distance**
+    - In a multimode fibre (core 50–62.5 µm), different modes travel different path lengths and arrive at different times: **intermodal dispersion** broadens the pulses, so neighbouring bits overlap. This limits the **bandwidth × distance product** to about 20 MHz·km (step-index) or about 1 GHz·km (graded-index).
+    - A **single-mode fibre** has a very small core (**8–10 µm**) and small index difference, so that **only the fundamental mode (LP₀₁)** propagates. **Intermodal dispersion is eliminated**; only small chromatic and polarisation-mode dispersion remain, and chromatic dispersion can be made zero near 1310 nm or shifted to 1550 nm.
+    - **Lowest attenuation** (about 0.2 dB/km at 1550 nm) and compatibility with **laser sources, EDFAs and DWDM**.
+    - Result: **bit rates of 10–400 Gb/s per wavelength over hundreds to thousands of kilometres**; used in backbone, undersea and metro networks.
+    - Trade-off: needs laser sources and precise alignment because of the small core and low NA; multimode fibre with LEDs or VCSELs remains cheaper for short links (LANs, data centres).
+  steps:
+    - "**Step 1. Example fibre.** Core index n₁ = 1.48, cladding index n₂ = 1.46."
+    - "**Step 2. Numerical aperture.** NA = √(n₁² − n₂²) = √(2.1904 − 2.1316) = √0.0588 = 0.242."
+    - "**Step 3. Acceptance angle.** θ_a = sin⁻¹(0.242) = 14°. Light entering within a cone of ±14° is guided."
+    - "**Step 4. Critical angle inside.** θ_c = sin⁻¹(1.46/1.48) = sin⁻¹(0.9865) = 80.6°."
+    - "**Step 5. Multimode check.** Core radius a = 25 µm, λ = 1.3 µm: V = (2π × 25/1.3) × 0.242 = 29.2. Modes ≈ V²/2 = about 430. Many modes, so pulses spread."
+    - "**Step 6. Single-mode design.** With a = 4 µm and NA = 0.12 at 1.3 µm: V = (2π × 4/1.3) × 0.12 = 2.32, below 2.405. Only one mode travels, so there is no intermodal spreading."
+  more:
+    - |
+      **In simple words:** an optical fibre is a "light pipe". Light inside the glass core keeps bouncing off the wall and cannot escape, like a ball rolling down a pipe. Messages are sent as fast flashes. Numerical aperture is the size of the "funnel" at the mouth of the pipe: a wide funnel catches light easily but lets in rays at many angles, which take longer zig-zag routes and smear the flashes. A single-mode fibre is so narrow that light can go only straight down the middle, so the flashes stay sharp over thousands of kilometres.
+    - |
+      **Hooks:** **NA = √(n₁² − n₂²)**; **single mode if V < 2.405**; **1550 nm = lowest loss, 1310 nm = zero dispersion**. Advantage list: **"BLISS"** = Bandwidth, Low loss, Immunity to interference, Security, Small size.
+
+2025-049-q35:
+  a: |
+    **LED** = a forward-biased p–n junction in which electrons and holes **recombine radiatively**, emitting photons (electroluminescence).
+
+    **1. Material choice → spectral distribution (colour)**
+    - Photon energy ≈ band gap: **λ (nm) ≈ 1240/E_g (eV)**. So the **band gap fixes the peak wavelength**.
+    - **Direct band-gap** materials (GaAs, GaN, InGaN, AlGaInP) recombine efficiently; **indirect** ones (Si, Ge, GaP) need phonons and emit poorly unless special centres are added (nitrogen in GaP).
+    - **Alloy composition tunes the band gap** continuously:
+
+    | Material | Band gap | Colour |
+    |---|---|---|
+    | GaAs | 1.42 eV | Infrared (870 nm) |
+    | AlGaAs | 1.4–1.9 eV | Red, near-IR |
+    | AlGaInP | 1.9–2.3 eV | Red, orange, yellow |
+    | GaP:N | 2.26 eV | Green (low efficiency) |
+    | **InGaN** | 2.4–3.4 eV | Green, **blue**, violet |
+    | AlGaN | 3.4–6.2 eV | Ultraviolet |
+    | InGaAsP | 0.75–1.35 eV | 1.3 and 1.55 µm for fibre links |
+
+    - **Spectral width** is about 1.8 kT in energy (20–40 nm in the visible, 50–100 nm in the infrared); it increases with temperature and doping, and the peak shifts to longer wavelength on heating.
+    - Lattice-matched substrates and low defect density are needed, since defects cause **non-radiative recombination**.
+
+    **2. Device structure → efficiency**
+
+    Overall efficiency = **injection efficiency × internal quantum efficiency × light-extraction efficiency**.
+
+    | Structural feature | Effect |
+    |---|---|
+    | **Homojunction** | Carriers spread out; light is re-absorbed; low efficiency |
+    | **Double heterostructure** | Wide-gap layers **confine carriers** in a thin active layer and are transparent to the emitted light: high internal efficiency |
+    | **Quantum wells / multiple quantum wells** | Stronger confinement, higher recombination rate, narrower spectrum, wavelength set by well width and composition |
+    | **Electron-blocking and current-spreading layers** | Reduce leakage; give uniform emission |
+    | **Extraction design** | Semiconductor index is high (n ≈ 2.5–3.5), so most light suffers total internal reflection (escape cone only about 16–24°). Improved by **dome epoxy lens, surface roughening, patterned sapphire substrates, shaped (truncated-pyramid) chips, flip-chip mounting, back reflectors (DBR), transparent substrates, photonic crystals** |
+    | **Surface-emitting vs edge-emitting** | Edge emitters and superluminescent LEDs give a narrower beam and spectrum for fibre coupling |
+    | **Thermal design** | Heat sinking limits efficiency droop and wavelength shift |
+
+    **Example: the blue and white LED**
+    - **Material:** **InGaN/GaN** (direct gap; indium content sets the colour, about 450 nm for blue).
+    - **Structure:** **multiple quantum wells** between n-GaN and Mg-doped p-GaN with an AlGaN electron-blocking layer, grown on (patterned) sapphire with a low-temperature buffer layer. These innovations (Akasaki, Amano, Nakamura; **Nobel Prize 2014**) raised efficiency from a fraction of a per cent to **over 70 % (wall-plug)**.
+    - **White light:** the blue chip is coated with **yellow YAG:Ce phosphor**; blue + yellow appears white. The phosphor choice changes the spectral distribution (cool or warm white, colour rendering index); efficacy exceeds 150–200 lm/W.
+
+    Contrast: a simple red **GaAsP homojunction** LED of the 1960s had an efficiency of about 0.1 %.
+  more:
+    - |
+      **In simple words:** the *material* decides the colour, and the *way the chip is built* decides how much light actually gets out. The band gap is like the height of a step: electrons falling down a taller step give bluer light. But making light inside the chip is only half the job; most of it is trapped by reflection inside the shiny crystal unless the designer adds confinement layers, a rough surface, a lens and a mirror to let it out.
+    - |
+      **Hooks:** **"λ = 1240/E_g"** (nm, eV). Colour by material: **GaAs infrared, AlGaInP red–yellow, InGaN green–blue.** Efficiency = **"Inject × Create × Extract"**. Example to quote: **blue InGaN quantum-well LED + yellow phosphor = white LED (Nobel 2014).**
+
+2025-049-q36:
+  a: |
+    Both are **reverse-biased semiconductor photodetectors** that convert optical signals into electric current at the receiver of a fibre link.
+
+    | Point | **PIN photodiode** | **Avalanche photodiode (APD)** |
+    |---|---|---|
+    | **Structure** | **p⁺ – intrinsic (i) – n⁺**: a wide, lightly doped intrinsic layer between p and n regions | **p⁺ – π (intrinsic) – p – n⁺ "reach-through"** structure: an absorption region plus a thin **high-field multiplication region**; InGaAs APDs use separate absorption, grading, charge and multiplication (SAGCM) layers |
+    | **Working** | Photons absorbed in the wide depletion (i) region create electron–hole pairs, swept out by the field; **one pair per photon at most** | Photo-generated carriers are accelerated in the high field (above about 3 × 10⁵ V/cm) and create more pairs by **impact ionisation**: **avalanche multiplication** |
+    | **Internal gain (M)** | **1** (none) | **10–100** or more (Si up to about 100–500; InGaAs about 10–30) |
+    | **Responsivity** R = ηqλ/hc (× M for APD) | **0.5–0.7 A/W** (Si at 850–900 nm); **0.8–1.0 A/W** (InGaAs at 1.3–1.55 µm) | **M times higher**: about 50–100 A/W (Si), about 8–20 A/W (InGaAs) |
+    | **Sensitivity** | Lower; limited by amplifier thermal noise | **5–10 dB better** receiver sensitivity |
+    | **Bias voltage** | Low: 5–20 V | High: 30–50 V (InGaAs), 100–400 V (Si) |
+    | **Noise** | Low: shot and dark-current noise only | Extra **excess (multiplication) noise**, factor F(M) ≈ Mˣ; higher dark current |
+    | **Temperature sensitivity** | Small | Gain depends strongly on temperature and bias; needs compensation circuits |
+    | **Speed / bandwidth** | Very high (tens of GHz); simple | High, but limited by avalanche build-up time (gain–bandwidth product) |
+    | **Linearity and dynamic range** | Excellent | Poorer |
+    | **Cost and circuitry** | Cheap, simple, reliable | Costly, complex bias control |
+    | **Materials** | Si (0.4–1.1 µm), Ge, **InGaAs (1.0–1.7 µm)** | Si, Ge, InGaAs/InP |
+
+    **Applications in optical communication**
+    - **PIN:** **short- and medium-distance links** with adequate received power: LANs, data-centre interconnects, fibre-to-the-home, analogue CATV, **PIN-FET/PIN-TIA receiver modules**; also high-speed coherent receivers where optical amplifiers and local oscillators supply the gain; optical power meters.
+    - **APD:** **long-haul and low-light-level links** where the signal is weak: long unrepeatered spans, **passive optical networks (GPON OLT/ONU)**, 2.5 and 10 Gb/s long-reach receivers, free-space and satellite optical links, **OTDR**, LiDAR and photon counting.
+
+    **Similarities:** both rely on the internal photoelectric effect, are reverse biased, have high quantum efficiency (60–90 %), fast response and small size, and work in the same wavelength windows.
+
+    **Choice:** use a **PIN** where simplicity, low noise, low voltage and low cost matter and power is sufficient; use an **APD** where maximum sensitivity is needed and the extra noise, voltage and cost can be accepted.
+  steps:
+    - "**Step 1. Responsivity of a PIN diode.** R = ηqλ/(hc) = η λ(µm)/1.24. For InGaAs with η = 0.8 at λ = 1.55 µm: R = 0.8 × 1.55/1.24 = 1.0 A/W."
+    - "**Step 2. Photocurrent in the PIN.** For a received power of 1 µW: I = R × P = 1.0 µA."
+    - "**Step 3. Same light on an APD with gain M = 20.** I = M × R × P = 20 µA."
+    - "**Step 4. What this buys.** The signal is 20 times larger before it reaches the noisy electronic amplifier, so weaker light can be detected (about 5 to 10 dB better sensitivity)."
+    - "**Step 5. What it costs.** The avalanche is random, so noise is multiplied a little more than the signal; a high, temperature-controlled bias is needed."
+  more:
+    - |
+      **In simple words:** both devices turn light into current. A PIN diode is an honest cashier: one photon in, one electron out. An APD is a snowball rolling downhill: each electron knocks loose more electrons on its way, so one photon gives tens of electrons. That makes the APD far more sensitive to faint light, but the avalanche is a bit noisy and needs a high voltage.
+    - |
+      **Hook: "PIN = Plain, Inexpensive, No gain; APD = Amplifies, Pricey, Delicate."** Formula: **R = ηλ/1.24 A/W (λ in µm)**, times M for an APD. Use: **PIN for short links, APD for long or weak links.**
+
+2025-049-q37:
+  a: |
+    **Nanostructures** have at least one dimension in the range of about 1–100 nm. When a dimension becomes comparable to the **electron's de Broglie wavelength or the exciton Bohr radius**, carriers are **quantum confined** in that direction. The number of confined directions defines the dimensionality.
+
+    | Type | Confined in | Free to move in | Examples |
+    |---|---|---|---|
+    | **3D (bulk)** | None | 3 directions | Bulk Si, gold |
+    | **2D (quantum well, nanosheet)** | 1 direction | 2 | **Graphene, MoS₂, GaAs/AlGaAs quantum wells, thin films** |
+    | **1D (quantum wire)** | 2 directions | 1 | **Carbon nanotubes, Si and ZnO nanowires, nanorods** |
+    | **0D (quantum dot)** | 3 directions | None | **CdSe, PbS, InAs quantum dots, fullerenes, metal nanoclusters** |
+
+    **Effect on electronic properties**
+
+    **1. Density of states (DOS)**
+
+    | Dimensionality | DOS versus energy |
+    |---|---|
+    | 3D | Smooth, ∝ √E |
+    | 2D | **Step-like (staircase)**, constant within each sub-band |
+    | 1D | **Sharp peaks ∝ 1/√E (van Hove singularities)** |
+    | 0D | **Discrete δ-function lines**, like an atom ("artificial atom") |
+
+    **2. Energy levels and band gap**
+    - Confinement energy ≈ **h²n²/(8mL²)**: smaller size → larger level spacing → **wider effective band gap** (blue shift).
+    - **Example:** **CdSe quantum dots** emit red at about 6 nm diameter and blue at about 2 nm, though bulk CdSe has a fixed gap of 1.74 eV. Used in **QLED displays**, bio-imaging and solar cells.
+
+    **3. Transport**
+    - **2D:** high-mobility **two-dimensional electron gas** in heterostructures (HEMTs), **quantum Hall effect**; graphene has massless Dirac carriers, zero band gap and very high mobility; monolayer **MoS₂ changes from an indirect gap (1.2 eV, bulk) to a direct gap (about 1.8 eV)**.
+    - **1D:** reduced scattering gives **ballistic transport** and **quantised conductance (2e²/h per channel)**; **carbon nanotubes are metallic or semiconducting depending on chirality (n, m)**.
+    - **0D:** **Coulomb blockade** and single-electron tunnelling (single-electron transistors); discrete levels, sharp emission lines.
+
+    **Effect on physical properties**
+    - **Surface-to-volume ratio** rises as size and dimensionality fall: a 3 nm particle has about half its atoms on the surface. Consequences: **high chemical reactivity and catalytic activity** (bulk gold is inert; 2–5 nm gold catalyses CO oxidation), strong gas sensing by nanowires.
+    - **Melting point depression:** bulk gold melts at 1064 °C; particles of about 2–3 nm melt several hundred degrees lower.
+    - **Optical:** **surface plasmon resonance** makes gold nanoparticles **ruby red** (not yellow); nanorods have two resonances that depend on aspect ratio; quantum dots show size-tunable, narrow fluorescence; 2D materials absorb strongly despite atomic thickness; excitons are more tightly bound in low dimensions.
+    - **Mechanical:** nanowires and nanotubes are nearly defect-free: **CNT tensile strength about 50–100 GPa, Young's modulus about 1 TPa**; graphene is the strongest known sheet; nanocrystalline metals are harder (Hall–Petch).
+    - **Magnetic:** particles below a critical size become **single-domain and superparamagnetic** (Fe₃O₄ nanoparticles for MRI contrast and hyperthermia); nanoclusters of non-magnetic metals can show magnetism.
+    - **Thermal:** phonon confinement and boundary scattering **lower thermal conductivity** in nanowires and superlattices (good for thermoelectrics), whereas graphene and CNTs conduct heat exceptionally well along their length.
+
+    **Summary:** as dimensionality falls from 3D to 0D, the **density of states sharpens, energy levels become discrete, the band gap widens and becomes size-tunable, and surface effects dominate**. This lets properties be engineered by **size and shape** as well as by composition.
+  steps:
+    - "**Step 1. Confinement energy formula.** For a particle in a box of width L: E₁ = h²/(8 m L²)."
+    - "**Step 2. Put in numbers for an electron with effective mass 0.1 mₑ in a 5 nm dot.** h = 6.63 × 10⁻³⁴ J·s, m = 9.1 × 10⁻³² kg, L = 5 × 10⁻⁹ m."
+    - "**Step 3. Calculate.** E₁ = (6.63 × 10⁻³⁴)²/(8 × 9.1 × 10⁻³² × 25 × 10⁻¹⁸) = 4.4 × 10⁻⁶⁷/1.82 × 10⁻⁴⁷ = 2.4 × 10⁻²⁰ J = 0.15 eV."
+    - "**Step 4. Halve the size to 2.5 nm.** Energy scales as 1/L², so E₁ = 0.60 eV: four times larger."
+    - "**Step 5. Meaning.** Shrinking the dot adds this confinement energy to the band gap, so the emitted light shifts towards blue. Confining in one direction (well), two (wire) or three (dot) adds one, two or three such terms."
+  more:
+    - |
+      **In simple words:** an electron in a big crystal is like a person in an open field: free to wander anywhere, with any energy. Squeeze the field into a flat sheet (2D), then a corridor (1D), then a tiny closed room (0D), and the person can only stand in certain spots. In the same way, electrons in smaller and lower-dimensional structures are allowed only certain energies, so colour, conduction and even melting point change with size and shape.
+    - |
+      **Hook: "3D bulk, 2D sheet (graphene), 1D wire (nanotube), 0D dot (quantum dot)."** DOS shapes: **"smooth curve, staircase, spikes, lines."** Two examples that always impress: **gold nanoparticles look red; CdSe dots change colour with size.**
+
+2025-049-q38:
+  a: |
+    **Top-down** = start with a **bulk material and carve, cut or pattern it down** to nanoscale features. **Bottom-up** = **build the structure up from atoms and molecules** by chemical reaction, growth or self-assembly.
+
+    **Techniques**
+
+    | Top-down | Bottom-up |
+    |---|---|
+    | **Photolithography, extreme-UV lithography** | **Chemical vapour deposition (CVD)**, atomic layer deposition |
+    | Electron-beam and focused-ion-beam lithography | **Sol–gel**, co-precipitation, hydrothermal synthesis |
+    | Nano-imprint lithography | **Molecular beam epitaxy (MBE)**, MOCVD |
+    | Reactive-ion and wet etching | **Self-assembly** (monolayers, block copolymers, DNA origami) |
+    | **Ball milling** (mechanical attrition) | Colloidal synthesis of quantum dots and metal nanoparticles |
+    | Laser ablation | Green (biological) synthesis; vapour–liquid–solid nanowire growth |
+
+    **Comparison**
+
+    | Criterion | **Top-down** | **Bottom-up** |
+    |---|---|---|
+    | **Scalability** | **Excellent for patterned devices**: lithography makes billions of identical, precisely placed features on 300 mm wafers; ball milling gives tonnes of powder. But serial methods (e-beam, FIB) are slow | **Excellent for bulk nanomaterials**: chemical synthesis yields kilograms cheaply. **Poor for placing structures in ordered, addressable arrays** over large areas; batch-to-batch variation |
+    | **Precision (size)** | Limited by wavelength, beam size and etching: features down to a few nanometres with EUV, but with **edge roughness, surface damage and contamination** | **Atomic or molecular precision** in size, composition and crystal quality; features of 1–10 nm are routine; fewer defects |
+    | **Precision (position)** | **Excellent**: exact placement and alignment (overlay of a few nm), long-range order | **Poor**: random positions unless guided by templates |
+    | **Shapes** | Mostly planar (2D layer-by-layer) patterns of arbitrary design | Dots, wires, tubes, sheets and complex 3D assemblies; shapes set by chemistry and thermodynamics |
+    | **Material waste** | High (material is removed) | Low (atom-economical) |
+    | **Cost** | **Very high capital cost**: EUV scanners cost well over a thousand crore rupees each, plus clean rooms, masks; low cost per device only at huge volumes. Ball milling is cheap but crude | **Low equipment cost** for wet-chemical routes; cheap per gram. MBE and ALD are expensive and slow |
+    | **Main limits** | Approaching physical limits; damage; cost rises steeply with each generation | Control of uniformity, purity, integration and reproducibility |
+
+    **Application examples**
+    - **Top-down:** **silicon integrated circuits**: microprocessor and memory chips with FinFET and gate-all-around transistors at the "3–5 nm nodes", patterned by EUV lithography and etching. Also MEMS sensors; nano-powders by ball milling.
+    - **Bottom-up:** **colloidal quantum dots (CdSe, InP) for QLED television displays** and bio-imaging; also **CVD-grown carbon nanotubes and graphene**, gold and silver nanoparticles for medical diagnostics (rapid test strips) and antimicrobial coatings, self-assembled monolayers.
+
+    **Hybrid approach**
+    - Modern devices combine both: **bottom-up growth inside top-down templates**, for example **directed self-assembly of block copolymers** in lithographic trenches, atomic layer deposition on etched fins, and catalyst dots patterned by lithography to grow nanowires at chosen sites.
+
+    **Conclusion:** top-down gives **control of position and proven mass production at high capital cost**; bottom-up gives **atomic precision and low cost but poor placement**. The choice depends on whether the product is an ordered device (chips) or a nanomaterial (particles, tubes, dots).
+  more:
+    - |
+      **In simple words:** there are two ways to make a small statue. A sculptor **chisels it out of a big rock** (top-down): you can make exactly the shape you want where you want it, but you waste stone and need costly tools. Or you **build it brick by brick** from tiny Lego pieces (bottom-up): nothing is wasted and each piece fits perfectly, but it is hard to make millions of bricks arrange themselves exactly where you want. Computer chips are carved; nanoparticles are grown.
+    - |
+      **Hook: "Top-down = carve (lithography, etching, milling) → chips. Bottom-up = grow (CVD, sol–gel, self-assembly) → quantum dots and nanotubes."** Trade-off in one line: **top-down wins on placement, bottom-up wins on atomic perfection and cost per gram.**
