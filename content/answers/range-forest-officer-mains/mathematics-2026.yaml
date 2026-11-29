@@ -488,3 +488,43 @@
   more:
     - "**In simple words:** the same function has different power series in different rings, because the singular points z = 1 and z = 2 act as walls. Inside a wall you expand in powers of z. Outside it you expand in powers of 1/z."
     - "**Quick check of (a):** at z = 0, f = 1/[(−1)(−2)] = ½, which matches the first term. ✓"
+
+2026-017-q40:
+  a: |
+    The scan of this question is badly garbled. The most likely reading is:
+
+    **Evaluate ∮_C [ z·e^(πz)/(z⁴ − 16) + zⁿ·e^(π/z) ] dz, n ≥ 1 an integer, C the ellipse 9x² + y² = 9.**
+
+    **The contour:** 9x² + y² = 9 is x² + y²/9 = 1, an ellipse reaching ±1 on the real axis and ±3 on the imaginary axis.
+
+    **Singular points**
+
+    | Point | From | Inside C? |
+    |---|---|---|
+    | z = 2, z = −2 | z⁴ = 16 | No (the ellipse only reaches x = ±1) |
+    | z = 2i, z = −2i | z⁴ = 16 | **Yes** (the ellipse reaches y = ±3) |
+    | z = 0 | e^(π/z), essential singularity | **Yes** |
+
+    **Residues**
+
+    | Point | Residue |
+    |---|---|
+    | z = 2i | e^(2πi)/(4·(2i)²) = 1/(−16) = **−1/16** |
+    | z = −2i | e^(−2πi)/(4·(−2i)²) = **−1/16** |
+    | z = 0 | coefficient of 1/z in zⁿ·Σ πᵏ/(k!·zᵏ) = **πⁿ⁺¹/(n + 1)!** |
+
+    **Answer by Cauchy's residue theorem**
+
+    ∮_C f(z) dz = 2πi × (sum of residues inside C) = **2πi·[ πⁿ⁺¹/(n + 1)! − 1/8 ]**
+
+    If your printed paper shows a different integrand, the same three steps apply: find which singular points lie inside the ellipse, find each residue, multiply the sum by 2πi.
+  steps:
+    - "**Step 1. Draw the contour.** Divide 9x² + y² = 9 by 9: x² + y²/9 = 1. Semi-axis 1 along x, 3 along y."
+    - "**Step 2. Find the singular points.** z⁴ − 16 = (z − 2)(z + 2)(z − 2i)(z + 2i). Also e^(π/z) is singular at z = 0."
+    - "**Step 3. Test each point.** Put it in 9x² + y²: for ±2 we get 36 > 9, outside. For ±2i we get 4 < 9, inside. For 0 we get 0 < 9, inside."
+    - "**Step 4. Residues at the simple poles.** For g/h with a simple zero of h, residue = g(z₀)/h′(z₀). Here g = z·e^(πz), h′ = 4z³, so residue = e^(πz₀)/(4z₀²). At z₀ = ±2i: z₀² = −4 and e^(±2πi) = 1, giving −1/16 each."
+    - "**Step 5. Residue at the essential singularity.** Expand e^(π/z) = Σ πᵏ/(k!·zᵏ). Multiply by zⁿ: terms πᵏ·zⁿ⁻ᵏ/k!. The 1/z term needs n − k = −1, so k = n + 1. Residue = πⁿ⁺¹/(n + 1)!."
+    - "**Step 6. Add and multiply by 2πi.** Sum = πⁿ⁺¹/(n + 1)! − 1/16 − 1/16. Integral = 2πi·[πⁿ⁺¹/(n + 1)! − 1/8]. For n = 1 this is 2πi·(π²/2 − 1/8) = πi·(π² − ¼)."
+  more:
+    - "**In simple words:** a closed-path integral of a nice function is zero. Only the 'bad points' trapped inside the path contribute, each by 2πi times a single number called its residue. So the whole job is: which bad points are inside, and what is each one's number."
+    - "**Memory hook:** simple pole: residue = top / derivative of bottom. Essential singularity (like e^(1/z)): no shortcut, write the Laurent series and read off the 1/z coefficient."
