@@ -1,0 +1,1152 @@
+2025-050-q8:
+  a: |
+    **Consolidation settlement** is the slow compression of saturated clay as pore water is squeezed out under load. It is calculated from the **e – log p curve** obtained in the oedometer (consolidation) test.
+
+    **Parameters read from the curve**
+
+    | Parameter | Meaning | How obtained |
+    |---|---|---|
+    | e₀ | initial void ratio | at the present overburden pressure σ₀′ |
+    | **Cc** (compression index) | slope of the straight virgin line | Cc = Δe / log₁₀(σ₂′/σ₁′) |
+    | **Cr** (recompression index) | slope of the flatter reloading part | about 1/5 to 1/10 of Cc |
+    | **σc′** (pre-consolidation pressure) | highest past pressure | Casagrande graphical construction |
+
+    **Basic relation:** Sc = H · Δe / (1 + e₀), where H is the clay layer thickness.
+
+    **Formulae**
+    - **Normally consolidated clay (σ₀′ = σc′):**
+      Sc = [Cc · H / (1 + e₀)] · log₁₀[(σ₀′ + Δσ) / σ₀′]
+    - **Over-consolidated, final stress below σc′:**
+      Sc = [Cr · H / (1 + e₀)] · log₁₀[(σ₀′ + Δσ) / σ₀′]
+    - **Over-consolidated, final stress above σc′:**
+      Sc = [Cr · H/(1+e₀)] · log₁₀(σc′/σ₀′) + [Cc · H/(1+e₀)] · log₁₀[(σ₀′+Δσ)/σc′]
+
+    **Procedure:** take σ₀′ and Δσ at the **mid-depth** of the clay layer; divide a thick layer into sub-layers and add the settlements. Alternative form: Sc = mv · Δσ · H.
+  steps:
+    - "**Step 1. Run the oedometer test.** Load a clay sample in stages, note the final void ratio at each pressure, and plot void ratio e against log of pressure."
+    - "**Step 2. Read the slopes.** The steep straight part gives Cc. The flat first part (or the unload-reload loop) gives Cr."
+    - "**Step 3. Find the pre-consolidation pressure.** Use the Casagrande construction: mark the point of sharpest curvature, draw a horizontal and a tangent there, bisect the angle, and extend the virgin line back to cut the bisector. That pressure is σc′."
+    - "**Step 4. Find the stresses at mid-depth of the clay.** σ₀′ is the present effective overburden; Δσ is the extra stress from the new load."
+    - "**Step 5. Pick the right formula.** If σ₀′ equals σc′ use Cc. If the final stress stays below σc′ use Cr. If it crosses σc′ use Cr up to σc′ and Cc beyond."
+    - "**Step 6. Example.** H = 4 m, e₀ = 1.0, Cc = 0.3, σ₀′ = 100 kPa, Δσ = 100 kPa, normally consolidated. Sc = (0.3 × 4 / 2) × log₁₀(200/100) = 0.6 × 0.301 = 0.18 m = 180 mm."
+  more:
+    - |
+      **In simple words:** clay is like a wet sponge. When you build on it, water slowly leaks out and the sponge gets thinner. The e – log p curve tells us how much thinner the sponge gets for each doubling of load. Cc is the "squashiness" for loads the clay has never felt before; Cr is the much smaller squashiness for loads it has already felt in the past.
+    - |
+      **Why two slopes?** Soil has memory. A clay that once carried a glacier or a thicker soil cover (over-consolidated) hardly settles until the new load exceeds that old maximum (σc′). After that it settles fast along the virgin line. **Hook: "Below the memory use Cr, beyond the memory use Cc."** Quick estimate (Terzaghi and Peck): Cc ≈ 0.009 (LL − 10).
+
+2025-050-q9:
+  a: |
+    **Optimum Moisture Content (OMC)** is the water content at which a soil, compacted with a given compactive effort, reaches its **maximum dry density (MDD)**. It is found from the Proctor test by plotting dry density against water content; the peak of the curve gives OMC and MDD.
+
+    **How water influences compaction**
+    - Water acts as a **lubricant** between soil grains, letting them slide into a closer packing.
+    - Each compactive effort has its own OMC. **More effort gives higher MDD and lower OMC.**
+
+    **Dry of optimum (too little water)**
+    - Soil is stiff; friction and capillary tension resist rearrangement.
+    - Many **air voids** remain, so dry density is low.
+    - Adding water raises the dry density up to the peak.
+
+    **Wet of optimum (too much water)**
+    - Voids are nearly full of water; water is incompressible and cannot be squeezed out quickly.
+    - Water **takes the place of soil grains**, so dry density falls.
+    - The curve drops, running roughly parallel to the **zero air voids line**.
+
+    **Shape:** an inverted "U" (bell) curve.
+
+    **Typical values:** sand OMC 8–10 %, clay OMC 15–25 % (clays have higher OMC and lower MDD).
+
+    **Field use:** specify, for example, 95 % of MDD with moisture within ±2 % of OMC. Dry side gives strength (pavement subgrade); wet side gives low permeability (clay core of a dam).
+  more:
+    - |
+      **In simple words:** think of making a sand castle. Bone-dry sand will not pack. Slightly damp sand packs hard. Soaking wet sand turns to slush. The "just right" dampness is the OMC. At that point the same number of hammer blows gives the heaviest, tightest soil.
+    - |
+      **Why density falls on the wet side:** dry density = (bulk density) ÷ (1 + w). Once the air is nearly gone, each extra drop of water only pushes grains apart, because the hammer cannot squeeze water out in a split second. **Hook: "Dry = too stiff, Wet = too sloppy, OMC = Goldilocks."** Standard Proctor uses a 2.6 kg rammer, modified Proctor a 4.9 kg rammer, giving a higher MDD at a lower OMC.
+
+2025-050-q10:
+  a: |
+    **Key idea:** the support stops the wall from yielding, so the soil stays in the **at-rest** condition (not active). The support must carry the at-rest thrust.
+
+    **Given:** H = 4 m, φ = 30°, γ = 18 kN/m³, dry cohesionless level backfill.
+
+    **At-rest coefficient (Jaky):** K₀ = 1 − sin φ = 1 − 0.5 = **0.5**
+
+    **Pressure at base:** p = K₀ γ H = 0.5 × 18 × 4 = 36 kN/m²
+
+    **Total thrust per metre length:**
+    P₀ = ½ K₀ γ H² = ½ × 0.5 × 18 × 4² = **72 kN/m**
+
+    **Point of application:** the pressure diagram is a triangle, so the resultant acts at H/3 = 4/3 = **1.33 m above the base**.
+
+    **Answer:** the support must resist **72 kN per metre run**, placed **1.33 m above the base** (in line with the resultant, so that there is no turning effect).
+
+    *For comparison, if the wall were free to yield the active thrust would be only ½ × (1/3) × 18 × 16 = 48 kN/m.*
+  steps:
+    - "**Step 1. Decide the earth pressure state.** The wall is prevented from moving, so use earth pressure at rest, not active pressure."
+    - "**Step 2. Coefficient.** K₀ = 1 − sin 30° = 1 − 0.5 = 0.5."
+    - "**Step 3. Pressure at the base.** p = K₀ × γ × H = 0.5 × 18 × 4 = 36 kN/m². At the top it is zero."
+    - "**Step 4. Total force.** Area of the triangle = ½ × 36 × 4 = 72 kN for each metre of wall."
+    - "**Step 5. Where it acts.** The centroid of a triangle is one-third of the height from the base: 4/3 = 1.33 m."
+    - "**Step 6. Support.** Provide a support giving 72 kN/m at 1.33 m above the base."
+  more:
+    - |
+      **In simple words:** soil behind a wall pushes sideways. If the wall can lean away a little, the soil relaxes and pushes less (active). If the wall is held rigidly, the soil cannot relax and pushes harder (at rest). The prop must supply exactly that push, at the height where the push is centred.
+    - |
+      **The three states to remember:** active Ka = (1 − sin φ)/(1 + sin φ) = 1/3, at rest K₀ = 1 − sin φ = 1/2, passive Kp = 3 (for φ = 30°). **Ka < K₀ < Kp.** **Hook: "No movement, no mercy: use K₀."** A triangle's force always sits at one-third height, a fact used again in dams and tank walls.
+
+2025-050-q11:
+  a: |
+    **Terzaghi's equation for a strip footing:**
+    q_u = c·Nc + γ·Df·Nq + 0.5·γ·B·Nγ
+
+    **Given:** B = 2 m, Df = 1 m, γ = 18 kN/m³, c = 10 kN/m², Nc = 10, Nq = 4, Nγ = 3.
+
+    | Term | Calculation | Value (kN/m²) |
+    |---|---|---|
+    | Cohesion | 10 × 10 | 100 |
+    | Surcharge | 18 × 1 × 4 | 72 |
+    | Self-weight (width) | 0.5 × 18 × 2 × 3 | 54 |
+
+    **q_u = 100 + 72 + 54 = 226 kN/m²**
+
+    **Effect of water table**
+    - The failure zone extends to about a depth **B below the footing base**, that is Df + B = 1 + 2 = **3 m** below ground.
+    - The water table is at **5 m**, which is below 3 m.
+    - So the water table has **no effect** on the bearing capacity; no reduction factor is needed (Rw = 1).
+
+    *(If the water table rose to footing level, the third term would use the submerged unit weight and roughly halve.)*
+  steps:
+    - "**Step 1. Write the formula.** For a strip footing, q_u = c Nc + γ Df Nq + 0.5 γ B Nγ."
+    - "**Step 2. Cohesion term.** c Nc = 10 × 10 = 100 kN/m²."
+    - "**Step 3. Surcharge term.** γ Df Nq = 18 × 1 × 4 = 72 kN/m²."
+    - "**Step 4. Width term.** 0.5 γ B Nγ = 0.5 × 18 × 2 × 3 = 54 kN/m²."
+    - "**Step 5. Add.** q_u = 100 + 72 + 54 = 226 kN/m²."
+    - "**Step 6. Check the water table.** Zone of influence = Df + B = 3 m. Water table at 5 m is deeper, so it does not change the answer."
+  more:
+    - |
+      **In simple words:** the ground holds up a footing in three ways: the soil's stickiness (cohesion), the weight of soil beside the footing pressing down and stopping the soil from squeezing out (surcharge), and the weight of the soil wedge under the footing (width term). Add the three. Water makes soil lighter by buoyancy, but only if it is inside the zone that actually fails.
+    - |
+      **Memory line: "CNc + qNq + half gamma B N gamma."** For a square footing the factors become 1.3 and 0.4, for a circle 1.3 and 0.3. **Rule of thumb:** water table deeper than B below the base means ignore it; at the base, halve the third term; at ground level, both the second and third terms use submerged weight.
+
+2025-050-q12:
+  a: |
+    **Assumed data** (values lost in printing): tan 14° = 0.25 and tan 36.86° = 0.75.
+
+    **Infinite slope in cohesionless soil**
+
+    **(a) Fully submerged, no seepage**
+    Both the driving and the resisting forces use the submerged weight, so it cancels:
+    FS = tan φ / tan i = 0.75 / 0.25 = **3.0**
+    (same as for a dry slope)
+
+    **(b) Seepage parallel to the slope, water surface at ground level**
+    Driving force uses saturated weight, but resistance uses only submerged weight:
+    FS = (γ′ / γ_sat) × (tan φ / tan i)
+    γ′ = γ_sat − γ_w = 20 − 10 = 10 kN/m³
+    FS = (10/20) × 3.0 = **1.5**
+
+    **Conclusion:** seepage parallel to the slope **halves** the factor of safety (3.0 falls to 1.5). This is why slopes fail during heavy rain or rapid drawdown.
+  steps:
+    - "**Step 1. Read the given tangents.** tan i = tan 14° = 0.25 and tan φ = tan 36.86° = 0.75."
+    - "**Step 2. Case (a): no seepage.** For a dry or fully submerged cohesionless slope, FS = tan φ / tan i."
+    - "**Step 3. Calculate (a).** FS = 0.75 / 0.25 = 3."
+    - "**Step 4. Case (b): seepage along the slope.** FS = (γ′/γ_sat) × tan φ / tan i."
+    - "**Step 5. Submerged unit weight.** γ′ = 20 − 10 = 10 kN/m³, so the ratio γ′/γ_sat = 0.5."
+    - "**Step 6. Calculate (b).** FS = 0.5 × 3 = 1.5. Seepage has cut the safety in half."
+  more:
+    - |
+      **In simple words:** a pile of sand stays up as long as its slope is gentler than the sand's own friction angle. Still water does not change this: it lightens the push and the grip equally. But flowing water drags the grains downhill and at the same time lifts them, so the grip drops while the pull stays. Safety halves.
+    - |
+      **Why about half every time:** soil's submerged weight is roughly half its saturated weight (10 against 20). So for any sandy slope with seepage along it, FS is about half the dry value. **Hook: "Still water is a friend, flowing water is a thief."** Real-life link: most Western Ghats landslides come after days of rain, when seepage runs parallel to the slope.
+
+2025-050-q13:
+  a: |
+    **Euler buckling load** is the smallest axial compressive load at which a long, straight, slender column suddenly bends sideways (buckles) even though the material has not been crushed.
+
+    **P_cr = π² E I / L_e²**
+
+    E = modulus of elasticity, I = least moment of inertia, L_e = effective length.
+
+    **Effective length (L_e)** is the length of an equivalent **pin-ended** column having the same buckling load. It is the distance between points of zero moment (points of contraflexure) on the buckled shape.
+
+    | End condition | L_e | P_cr in terms of π²EI/L² |
+    |---|---|---|
+    | Both ends hinged | L | 1 |
+    | Both ends fixed | L/2 | 4 |
+    | One fixed, one hinged | L/√2 | 2 |
+    | One fixed, one free | 2L | 1/4 |
+
+    **Numerical**
+    Both ends fixed: P = 4 π²EI/L² = 2000 kN, so π²EI/L² = **500 kN**.
+
+    - **(a) Both ends hinged:** P = π²EI/L² = **500 kN**
+    - **(b) One end fixed, other free:** P = (1/4) × 500 = **125 kN**
+
+    **Assumptions:** perfectly straight, homogeneous, axially loaded, long column obeying Hooke's law.
+  steps:
+    - "**Step 1. Formula.** P = π² E I / L_e². The same column gives different loads only because L_e changes."
+    - "**Step 2. Fixed at both ends.** L_e = L/2, so P = 4 × (π²EI/L²) = 2000 kN."
+    - "**Step 3. Base value.** π²EI/L² = 2000 / 4 = 500 kN."
+    - "**Step 4. Both ends hinged.** L_e = L, so P = 500 kN."
+    - "**Step 5. Fixed and free (flagpole).** L_e = 2L, so P = 500 / 4 = 125 kN."
+    - "**Step 6. Compare.** Fixed-fixed is 4 times as strong as hinged-hinged and 16 times as strong as the flagpole case."
+  more:
+    - |
+      **In simple words:** press down on a plastic ruler held between your palms and it suddenly bows out. That is buckling. If you grip the ends tightly so they cannot rotate, the ruler takes much more load. Effective length is a way of saying how long the ruler "feels" to the load: firm grips make it feel shorter, a free end makes it feel longer.
+    - |
+      **Because load depends on 1/L_e², halving the effective length makes the column four times stronger.** That is why builders add bracing and tie beams. **Hook for the multipliers: "4, 2, 1, quarter" for fixed-fixed, fixed-hinged, hinged-hinged, fixed-free.** Euler's formula is valid only for long columns (high slenderness ratio); short columns crush first, and Rankine's formula bridges the two.
+
+2025-050-q14:
+  a: |
+    **Beam:** supports A and B are L apart; overhangs CA and BD are 0.25L each; loads W act downward at the free ends C and D.
+
+    **Reactions (by symmetry):** R_A = R_B = W each.
+
+    **Shear force**
+
+    | Portion | Shear force |
+    |---|---|
+    | C to A (left overhang) | −W (constant) |
+    | A to B (between supports) | **0** |
+    | B to D (right overhang) | +W (constant) |
+
+    **Bending moment**
+
+    | Point | Bending moment |
+    |---|---|
+    | C and D (free ends) | 0 |
+    | A and B (supports) | −W × 0.25L = **−0.25WL** (hogging) |
+    | A to B | constant **−0.25WL** |
+
+    **Sketch**
+    ```
+          W                               W
+          ↓                               ↓
+          C-----A=================B-----D
+                ▲                 ▲
+          0.25L |        L        | 0.25L
+
+    SFD:  |-----|                 |+++++|
+           −W        zero            +W
+
+    BMD:  0\                           /0
+            \_________________________/
+                 −0.25WL (hogging)
+    ```
+
+    **Key points**
+    - SFD: two rectangles (−W and +W), zero between supports.
+    - BMD: a trapezium, entirely hogging; **no point of contraflexure**.
+    - Span AB is in **pure bending** (constant moment, zero shear).
+  steps:
+    - "**Step 1. Reactions.** Total load is 2W and the beam is symmetric, so each support carries W."
+    - "**Step 2. Shear in the left overhang.** Just right of C the only force is W downward, so shear = −W up to A."
+    - "**Step 3. Shear between supports.** At A the upward reaction W cancels it: shear = −W + W = 0 from A to B."
+    - "**Step 4. Shear in the right overhang.** At B the reaction W lifts the shear to +W, and the load at D brings it back to zero."
+    - "**Step 5. Moment at the supports.** Load W at a distance 0.25L gives M = −W × 0.25L = −0.25WL (top fibres in tension)."
+    - "**Step 6. Moment between supports.** Shear is zero there, so the moment does not change: it stays at −0.25WL. Draw a straight line from 0 at each end down to −0.25WL at each support, and a flat line between."
+  more:
+    - |
+      **In simple words:** imagine a plank resting on two bricks with a child sitting on each projecting end. The plank bends like a rainbow (hump upward) between the bricks. Between the bricks nothing is trying to slice the plank (zero shear), but the bending is the same everywhere.
+    - |
+      **Linking rule: slope of the BMD = shear force.** Where shear is zero the moment is constant; where shear is constant the moment is a sloping straight line. This loading is exactly the "four-point bending" used in laboratories to test beams under pure bending, because the middle part has moment without shear. **Hook: "Loads outside, peace inside."**
+
+2025-050-q15:
+  a: |
+    **Influence line:** a graph showing how a particular function at **one fixed point** of a structure (reaction, shear force, bending moment, member force or deflection) varies as a **unit load moves** across the structure. The ordinate at any point gives the value of that function when the unit load is at that point.
+
+    *Difference from a BMD:* a BMD shows moment at all sections for a fixed load; an influence line shows the effect at one section for all load positions.
+
+    **Example 1: Reaction at A of a simply supported beam AB (span L)**
+    - R_A = (L − x)/L for a unit load at x from A.
+    - ILD is a triangle: ordinate **1 at A**, **0 at B**.
+    - *Use:* for a load W at x, R_A = W × ordinate. For a UDL w over the whole span, R_A = w × area = wL/2. Maximum reaction occurs with the heaviest load placed over A.
+
+    **Example 2: Bending moment at mid-span C**
+    - ILD is a triangle with peak ordinate **L/4** at C (in general ab/L).
+    - *Use:* maximum moment at C occurs when the heavy wheel load is at C; M = W·L/4. For a UDL, M = w × area = w × (½ × L × L/4) = wL²/8.
+
+    **Uses in structural analysis**
+    - Finding the **position of moving loads** (vehicles, trains, crane wheels) for the maximum effect.
+    - Computing the **maximum value** of reaction, shear, moment or truss member force.
+    - Design of **bridges, gantry girders and crane rails**.
+    - Finding the absolute maximum bending moment under a train of wheel loads.
+    - Qualitative ILDs for indeterminate structures by the **Müller-Breslau principle**.
+  more:
+    - |
+      **In simple words:** stand at one spot on a bridge with a measuring device. Let a 1 kN trolley roll slowly from one end to the other, and each time note what your device reads. Plot the reading against the trolley's position. That graph is the influence line for your spot. Later, for any real lorry, you just multiply its wheel loads by the graph heights under them.
+    - |
+      **Müller-Breslau shortcut:** to get the shape of an influence line, remove the restraint for that function and give a unit displacement there; the deflected shape is the influence line. For a reaction, lift the support by 1 unit. **Rules to quote:** point load effect = load × ordinate; UDL effect = intensity × area under the ILD. **Hook: "BMD: load fixed, section walks. ILD: section fixed, load walks."**
+
+2025-050-q16:
+  a: |
+    **Interaction curve:** a plot of the axial load capacity **P_u** (vertical axis) against the moment capacity **M_u** (horizontal axis) of a column section. Every point on the curve is a combination of load and moment that just causes failure. It is the **failure envelope** of the section.
+
+    **Salient points and regions**
+
+    | Point / region | Condition |
+    |---|---|
+    | Top point (M = 0) | pure axial compression, P_uz |
+    | Minimum eccentricity point | upper limit allowed by the code (e_min) |
+    | Compression failure region (e < e_b) | concrete crushes before the tension steel yields; more load means less moment capacity |
+    | **Balanced point** (e = e_b) | concrete reaches its crushing strain as the tension steel just yields; **moment capacity is maximum** near here |
+    | Tension failure region (e > e_b) | steel yields first; ductile; axial load actually increases moment capacity |
+    | Bottom point (P = 0) | pure bending, M_u0 |
+
+    A radial line from the origin has slope P/M = 1/e, so each line represents one eccentricity.
+
+    **Interpretation of the load point**
+    - **Inside the envelope:** the section is safe.
+    - **On the curve:** just safe (limit state reached).
+    - **Outside the curve:** demand exceeds capacity; the section is **unsafe**.
+
+    **If the point lies marginally outside:** strictly, the design is **not acceptable**. Since the shortfall is small, a modest revision is enough: slightly **increase the percentage of longitudinal steel**, or the grade of concrete, or the section size, and re-check until the point falls on or inside the design curve. The design curve already includes partial safety factors, so it is not immediate collapse, but the code-required margin is not met.
+  more:
+    - |
+      **In simple words:** a column can carry a lot of straight-down load, or a lot of bending, but not the maximum of both together. The interaction curve is the boundary of what it can carry. Think of it as the fence of a playground: any load-and-moment combination inside the fence is safe, anything outside is out of bounds, even if only by a step.
+    - |
+      **The surprising bulge:** below the balanced point, adding some axial load *increases* moment capacity, because compression delays cracking and tension steel yielding. So the curve bulges outward like a nose. **Hook: "Above balance, concrete fails and it is brittle; below balance, steel yields and it is ductile."** In practice designers use the non-dimensional charts of SP 16 (P_u/f_ck·b·D against M_u/f_ck·b·D²) and read off the steel ratio p/f_ck.
+
+2025-050-q17:
+  a: |
+    In a reinforced concrete beam the applied shear V is carried by several mechanisms acting together:
+
+    **V = V_cz + V_ay + V_d + V_s**
+
+    **1. Shear in the uncracked compression zone (V_cz)**
+    - The concrete above the neutral axis is uncracked and carries shear directly.
+    - Contributes about 20–40 %.
+
+    **2. Aggregate interlock (V_a)**
+    - Across the rough faces of a diagonal crack, protruding aggregate particles lock and transmit shear by friction.
+    - Contributes about 33–50 %; reduces as the crack widens. Less effective in high-strength and lightweight concrete (smoother cracks).
+
+    **3. Dowel action of longitudinal steel (V_d)**
+    - The main bars crossing the crack act like dowels (pins) and resist the relative sliding.
+    - Contributes about 15–25 %; limited by splitting of the cover concrete.
+
+    **4. Shear reinforcement (V_s)**
+    - Stirrups or bent-up bars crossing the crack carry tension (truss action).
+    - They also hold the crack tight (helping aggregate interlock), support the main bars (helping dowel action) and confine the concrete.
+
+    **5. Arch action**
+    - In deep beams or short shear spans (a/d < 2), load goes directly to the support through an inclined compression strut, tied by the bottom steel (tied-arch).
+
+    **Note:** the first three together form the concrete contribution (τ_c in IS 456), which depends on concrete grade and the percentage of tension steel. Stirrups are designed for the balance: V_us = V_u − τ_c·b·d.
+  more:
+    - |
+      **In simple words:** when a beam is about to split along a slanting crack, four "friends" hold it together. The uncracked concrete at the top keeps gripping. The rough crack faces catch on each other like two pieces of sandpaper. The steel bars at the bottom act like nails passing through the crack. And the stirrups work like stitches sewing the crack shut.
+    - |
+      **Truss picture:** after cracking, think of the beam as a truss. The top concrete is the top chord, the main steel is the bottom chord, the stirrups are the vertical ties, and the concrete between cracks forms the diagonal struts. **Hook: "CADS" – Compression zone, Aggregate interlock, Dowel action, Stirrups.** Shear failure is sudden and brittle, which is why codes insist on minimum stirrups even where the calculation says none are needed.
+
+2025-050-q18:
+  a: |
+    **Shape factor (S)** is the ratio of the **plastic moment** to the **yield moment** of a section:
+
+    **S = M_p / M_y = Z_p / Z_e**
+
+    - M_y = f_y · Z_e: moment at which the extreme fibre just yields.
+    - M_p = f_y · Z_p: moment at which the whole section has yielded (plastic hinge forms).
+    - It depends only on the **shape** of the cross-section and shows the **reserve strength** beyond first yield.
+
+    **Rectangular section (width b, depth d)**
+
+    *Elastic:* Z_e = I/y = (b d³/12)/(d/2) = **b d²/6**
+
+    *Plastic:* the equal-area axis is at mid-depth. Z_p = (A/2)(ȳ₁ + ȳ₂) = (b d/2)(d/4 + d/4) = **b d²/4**
+
+    **S = (b d²/4) / (b d²/6) = 1.5**
+
+    So a rectangular section can carry **50 % more moment** after first yield before a plastic hinge forms.
+
+    **Other values:** circle 1.70, diamond 2.0, triangle 2.34, I-section about 1.12–1.15, thin circular tube 1.27.
+  steps:
+    - "**Step 1. Definition.** Shape factor = plastic section modulus / elastic section modulus."
+    - "**Step 2. Elastic modulus.** Stress varies linearly; Z_e = I / y_max = (b d³/12) / (d/2) = b d²/6."
+    - "**Step 3. Plastic state.** The whole section is at yield stress: top half in compression, bottom half in tension. The neutral axis divides the area into two equal halves."
+    - "**Step 4. Forces.** Each half has area b d/2, so force C = T = f_y × b d/2."
+    - "**Step 5. Lever arm.** The centroids of the two halves are d/4 above and d/4 below the centre, so the lever arm is d/2. M_p = f_y × (b d/2) × (d/2) = f_y × b d²/4, so Z_p = b d²/4."
+    - "**Step 6. Ratio.** S = (b d²/4) ÷ (b d²/6) = 6/4 = 1.5."
+  more:
+    - |
+      **In simple words:** when a steel beam first starts to yield, only the outermost skin has given up; the inside is still fighting. If you keep loading, the yielding spreads inward until the whole section has yielded. Shape factor tells how much extra moment you get between "skin yields" and "everything yields". For a rectangle it is 1.5 times.
+    - |
+      **Why an I-beam has a low shape factor (about 1.14):** most of its material is already in the flanges, far from the centre, so it is nearly all working at first yield. Little reserve is left. A solid diamond has much lazy material near the centre, so its reserve is large (2.0). **Hook: "Efficient shapes have small shape factors."** Do not confuse with load factor = shape factor × factor of safety.
+
+2025-050-q19:
+  a: |
+    **Method: reciprocal levelling**
+
+    | Level near | Reading on P | Reading on Q | Apparent difference |
+    |---|---|---|---|
+    | P | 1.650 | 2.900 | 1.250 m |
+    | Q | 1.435 | 2.725 | 1.290 m |
+
+    **True difference of level** = mean = (1.250 + 1.290)/2 = **1.270 m** (Q is lower than P).
+
+    **Combined error in the long sight (800 m)**
+    With the level near P, the correct reading on Q should be 1.650 + 1.270 = 2.920 m.
+    Observed = 2.900 m, so combined error e = 2.900 − 2.920 = **−0.020 m**.
+
+    **Components of the error**
+    - Collimation: +0.002 × (800/100) = **+0.016 m**
+    - Curvature: 0.0785 D² = 0.0785 × (0.8)² = **+0.0502 m**
+    - Refraction: **−r** (refraction bends the line of sight down and reduces the staff reading)
+
+    e = collimation + curvature − refraction
+    −0.020 = 0.016 + 0.0502 − r
+
+    **r = 0.016 + 0.0502 + 0.020 = 0.0862 m ≈ 0.086 m**
+
+    **Results:** true level difference = 1.270 m (Q lower); refraction ≈ **0.086 m**.
+
+    *Remark:* normal refraction is about 1/7 of curvature (≈ 0.007 m here); the larger figure follows from the given data and shows abnormal refraction over water. If the collimation error is taken with the opposite sign, r = 0.014 m.
+  steps:
+    - "**Step 1. Apparent differences.** Level near P: 2.900 − 1.650 = 1.250 m. Level near Q: 2.725 − 1.435 = 1.290 m."
+    - "**Step 2. True difference.** Average the two: (1.250 + 1.290) / 2 = 1.270 m. In reciprocal levelling the errors of the long sight cancel in the mean."
+    - "**Step 3. Expected far reading.** From P, the near reading 1.650 is practically error-free. So the correct reading on Q = 1.650 + 1.270 = 2.920 m."
+    - "**Step 4. Total error on the long sight.** Observed − correct = 2.900 − 2.920 = −0.020 m."
+    - "**Step 5. Known parts.** Collimation over 800 m = 0.002 × 8 = +0.016 m. Curvature = 0.0785 × 0.8² = +0.0502 m."
+    - "**Step 6. Solve for refraction.** −0.020 = 0.016 + 0.0502 − r, so r = 0.0862 m."
+  more:
+    - |
+      **In simple words:** you cannot put the level in the middle of a wide river, so you take readings from both banks. Each time, the far reading is spoiled by three things: the instrument's own tilt, the earth curving away, and light bending in the air. Taking the average of the two results removes all three. Then, working backwards, you can find how big the light-bending (refraction) part was.
+    - |
+      **Signs to remember:** curvature makes the staff reading too **big** (the earth falls away from a horizontal line); refraction makes it **smaller** (the ray bends down toward the earth). Combined correction normally = 0.0673 D² (D in km), subtracted from the reading. **Hook: "Curvature lifts the reading, refraction lowers it."**
+
+2025-050-q20:
+  a: |
+    **Assumptions**
+    - The sag is small compared with the span, so the catenary is treated as a **parabola**.
+    - Tension is uniform along the tape and equal to the applied pull (150 N).
+    - Supports are at the same level; the tape has uniform weight per metre.
+
+    **Sag of a parabolic cable:** h = w L² / (8 T) = W L / (8 T)
+
+    where W = w L = total weight of the tape, L = 30 m, T = 150 N, h = 25.50 cm = 0.255 m.
+
+    **W = 8 T h / L = 8 × 150 × 0.255 / 30 = 10.2 N**
+
+    **Weight of the tape ≈ 10.2 N** (about 1.04 kg mass; 0.34 N per metre).
+
+    **Check with the sag correction:** C_s = W² L / (24 T²) = (10.2)² × 30 / (24 × 150²) = 0.0058 m. The alternative relation C_s = 8h²/(3L) = 8 × 0.255² / 90 = 0.0058 m agrees.
+  steps:
+    - "**Step 1. Model.** Because the sag (0.255 m) is tiny beside the span (30 m), treat the hanging tape as a parabola."
+    - "**Step 2. Moment balance for half the tape.** Half the tape weighs W/2 and its centre of gravity is L/4 from the support. The horizontal pull T acts with a lever arm equal to the sag h. So T × h = (W/2) × (L/4) = W L / 8."
+    - "**Step 3. Rearrange.** W = 8 T h / L."
+    - "**Step 4. Substitute.** W = 8 × 150 × 0.255 / 30."
+    - "**Step 5. Compute.** 8 × 150 = 1200; 1200 × 0.255 = 306; 306 / 30 = 10.2 N."
+    - "**Step 6. Sense check.** A 30 m steel tape of about 1 kg is realistic."
+  more:
+    - |
+      **In simple words:** a tape held at both ends droops in the middle because of its own weight. Pull harder and it droops less; a heavier tape droops more. So if you know the pull and measure the droop, you can work out how heavy the tape is.
+    - |
+      **Why it matters in surveying:** a sagging tape measures along a curve, so the reading is longer than the true straight distance. The **sag correction is always subtracted**: C_s = W² L/(24 T²). **Hook: "Sag makes the tape lie; always subtract."** The pull at which sag shortening exactly cancels the stretch from tension is called the normal tension.
+
+2025-050-q21:
+  a: |
+    **Data:** offsets at 15 m interval: O₁ = 0, O₂ = 3.62, O₃ = 4.90, O₄ = 6.15, O₅ = 7.82, O₆ = 8.50, O₇ = 4.65, O₈ = 0.
+
+    **Point to note:** there are 8 offsets, that is **7 intervals (odd)**. Simpson's rule needs an **even** number of intervals. So apply Simpson's rule to the first six intervals (O₁ to O₇) and the trapezoidal rule to the last one.
+
+    **Simpson's rule (O₁ to O₇)**
+    A₁ = (d/3) [(O₁ + O₇) + 4(O₂ + O₄ + O₆) + 2(O₃ + O₅)]
+    = (15/3) [(0 + 4.65) + 4(3.62 + 6.15 + 8.50) + 2(4.90 + 7.82)]
+    = 5 [4.65 + 4 × 18.27 + 2 × 12.72]
+    = 5 [4.65 + 73.08 + 25.44]
+    = 5 × 103.17 = **515.85 m²**
+
+    **Trapezoidal rule (last interval, O₇ to O₈)**
+    A₂ = d (O₇ + O₈)/2 = 15 × (4.65 + 0)/2 = **34.875 m²**
+
+    **Total area = 515.85 + 34.875 = 550.725 ≈ 550.73 m²**
+  steps:
+    - "**Step 1. Count.** 8 offsets give 7 gaps. Simpson's rule works only on an even number of gaps, so keep the last gap aside."
+    - "**Step 2. Group the first seven offsets.** First + last = 0 + 4.65 = 4.65. Even-numbered (2nd, 4th, 6th) = 3.62 + 6.15 + 8.50 = 18.27. Remaining odd (3rd, 5th) = 4.90 + 7.82 = 12.72."
+    - "**Step 3. Apply the weights 1, 4, 2.** 4.65 + 4 × 18.27 + 2 × 12.72 = 4.65 + 73.08 + 25.44 = 103.17."
+    - "**Step 4. Multiply by d/3.** 15/3 = 5, so area = 5 × 103.17 = 515.85 m²."
+    - "**Step 5. Last strip as a trapezium.** 15 × (4.65 + 0)/2 = 34.875 m²."
+    - "**Step 6. Add.** 515.85 + 34.875 = 550.725 m², about 550.73 m²."
+  more:
+    - |
+      **In simple words:** to find the area between a straight chain line and a wavy boundary, we slice it into strips of equal width. Simpson's rule assumes the boundary between every three points is a smooth curve (a parabola) and so takes strips two at a time. With an odd number of strips, one strip is left without a partner, so we treat that one as a simple trapezium.
+    - |
+      **Memory pattern for Simpson's weights: 1, 4, 2, 4, 2, …, 4, 1** then multiply by d/3. **Hook: "First and last once, evens four times, odds twice."** Trapezoidal rule assumes straight boundaries; Simpson's assumes parabolic arcs, so it is more accurate for curved boundaries. Simpson's needs an **odd number of offsets**.
+
+2025-050-q22:
+  a: |
+    **Bowditch's method (compass rule)** is used to **balance a closed traverse**, that is, to distribute the closing error among the sides so that ΣLatitude = 0 and ΣDeparture = 0.
+
+    **Assumption:** linear and angular measurements are of **equal precision**. Errors in linear measurement are proportional to √l and errors in angular measurement are inversely proportional to √l, where l is the length of a side.
+
+    **Rule:** the total error in latitude (and in departure) is distributed **in proportion to the lengths of the sides**.
+
+    **Correction to latitude of a side = − ΣL × (l / Σl)**
+    **Correction to departure of a side = − ΣD × (l / Σl)**
+
+    where ΣL, ΣD = total errors in latitude and departure (algebraic sums), l = length of that side, Σl = perimeter.
+
+    **Procedure**
+    1. Compute latitude (l cos θ) and departure (l sin θ) of every side.
+    2. Find ΣL and ΣD. Closing error e = √(ΣL² + ΣD²); direction tan δ = ΣD/ΣL.
+    3. Compute corrections for each side by the rule; apply with sign **opposite** to the error.
+    4. Check that the corrected latitudes and departures each sum to zero.
+    5. Compute independent coordinates and plot.
+
+    **Graphical version:** draw the perimeter as a straight line, set up the closing error at the end, join to the start, and shift each station parallel to the closing error by the intercept at that station.
+
+    **Features:** most commonly used method; suits **compass traverses** and theodolite traverses of equal angular and linear precision; it changes **both the lengths and the bearings** of the sides. (Transit rule is used when angles are more precise than distances.)
+  steps:
+    - "**Step 1. Example data.** A closed traverse has perimeter 1000 m. The sums come to ΣL = +0.40 m and ΣD = −0.30 m."
+    - "**Step 2. Closing error.** e = √(0.40² + 0.30²) = 0.50 m. Relative accuracy = 0.50/1000 = 1 in 2000."
+    - "**Step 3. Take one side.** Side AB is 200 m long, so its share is 200/1000 = one-fifth."
+    - "**Step 4. Latitude correction for AB.** −(+0.40) × 200/1000 = −0.08 m."
+    - "**Step 5. Departure correction for AB.** −(−0.30) × 200/1000 = +0.06 m."
+    - "**Step 6. Repeat and check.** Do the same for every side. The corrections add up to −0.40 and +0.30, so the corrected sums become zero and the traverse closes."
+  more:
+    - |
+      **In simple words:** you walk around a field measuring each side and each direction, and plot it. Because of small errors, the last line does not meet the starting point. That gap is the closing error. Bowditch's rule shares the gap among all sides fairly: a longer side probably collected more error, so it gets a bigger share.
+    - |
+      **Bowditch against Transit rule:** Bowditch shares by **length of side / perimeter**. Transit rule shares by **latitude of side / sum of latitudes** (and likewise for departures), and disturbs the bearings less, so it fits theodolite work where angles are trusted more. **Hook: "Bowditch = by length; Transit = by lat and dep."** Nathaniel Bowditch was an American navigator, hence the name "compass rule".
+
+2025-050-q23:
+  a: |
+    *The figure is not available; the usual arrangement is assumed: vertical door 3 m wide × 2 m high, hinge along the bottom edge, clamp at the top edge, water surface 1.0 m above the top of the door.*
+
+    **Depths below the water surface:** top edge 1 m, centroid 2 m, bottom edge (hinge) 3 m.
+
+    **Total hydrostatic force**
+    F = w · A · h̄ = 10 × (3 × 2) × 2 = **120 kN**
+
+    **Centre of pressure**
+    h* = h̄ + I_G / (A h̄)
+    I_G = b d³/12 = 3 × 2³/12 = 2 m⁴
+    h* = 2 + 2/(6 × 2) = 2 + 0.1667 = **2.167 m** below the surface
+
+    Height of F above the hinge = 3 − 2.167 = **0.833 m**
+
+    **Moments about the hinge** (clamp reaction R acts 2 m above the hinge):
+    R × 2 = 120 × 0.833 = 100
+
+    **R = 50 kN** (clamp reaction)
+
+    Hinge reaction = 120 − 50 = 70 kN.
+  steps:
+    - "**Step 1. Set the depths.** Water is 1 m above the top of a 2 m high door, so the door runs from 1 m to 3 m depth. Its centre is at 2 m."
+    - "**Step 2. Force on the door.** F = w × area × depth of centre = 10 × 6 × 2 = 120 kN."
+    - "**Step 3. Where the force acts.** h* = 2 + I/(A × 2). With I = 3 × 8/12 = 2, h* = 2 + 2/12 = 2.167 m below the surface."
+    - "**Step 4. Lever arm about the hinge.** The hinge is at 3 m depth, so the force acts 3 − 2.167 = 0.833 m above it."
+    - "**Step 5. Take moments about the hinge.** Water tries to push the door open with 120 × 0.833 = 100 kN·m. The clamp, 2 m above the hinge, resists with R × 2."
+    - "**Step 6. Solve.** R = 100 / 2 = 50 kN. The hinge takes the remaining 70 kN."
+  more:
+    - |
+      **In simple words:** water pushes harder the deeper you go, so the push on the door is bigger near the bottom than near the top. The total push therefore acts a little below the middle of the door. The door is held by a hinge at the bottom and a clamp at the top; like two people carrying a load that sits nearer to one of them, the hinge takes the bigger share.
+    - |
+      **Alternative check with a pressure diagram:** pressure is 10 kN/m² at the top and 30 at the bottom. Split into a rectangle (10 × 2 × 3 = 60 kN, acting 1 m above the hinge) and a triangle (½ × 20 × 2 × 3 = 60 kN, acting 0.667 m above the hinge). Moment = 60 + 40 = 100 kN·m, so R = 50 kN again. **Hook: "Centre of pressure is always below the centroid."**
+
+2025-050-q24:
+  a: |
+    *The figure is not available; assumed: sharp-edged entry from the tank, horizontal pipe, free discharge to the atmosphere.*
+
+    **Given:** d = 0.10 m, L = 50 m, H = 4 m, f = 0.001, g = 10 m/s².
+
+    **Energy equation between the tank surface and the pipe outlet**
+    H = entry loss + friction loss + exit velocity head
+    H = 0.5 V²/2g + 4 f L V²/(2 g d) + V²/2g
+
+    **Friction term:** 4 f L / d = 4 × 0.001 × 50 / 0.1 = 2.0
+
+    H = (V²/2g) [0.5 + 2.0 + 1.0] = 3.5 V²/2g
+
+    4 = 3.5 × V² / (2 × 10)
+    V² = 80 / 3.5 = 22.86
+
+    **V = 4.78 m/s**
+
+    Discharge Q = (π/4)(0.1)² × 4.78 = **0.0375 m³/s ≈ 37.5 litres/s**
+
+    *Note:* if the intended friction factor is f = 0.01 (a more usual value), 4fL/d = 20 and V = √(80/21.5) = 1.93 m/s. The method is the same.
+  steps:
+    - "**Step 1. Idea.** The 4 m head of water is used up in three ways: getting into the pipe, rubbing along the pipe, and the speed of the jet leaving."
+    - "**Step 2. Entry loss.** For a sharp-edged entrance it is 0.5 V²/2g."
+    - "**Step 3. Friction loss.** h_f = 4 f L V²/(2 g d). The multiplier 4 f L / d = 4 × 0.001 × 50 / 0.1 = 2."
+    - "**Step 4. Velocity head at exit.** The water leaves with kinetic energy V²/2g."
+    - "**Step 5. Add up.** 4 = (0.5 + 2 + 1) × V²/20 = 3.5 V²/20."
+    - "**Step 6. Solve.** V² = 4 × 20 / 3.5 = 22.86, so V = 4.78 m/s."
+  more:
+    - |
+      **In simple words:** the water at the top of the tank has "height energy" of 4 m. As it flows out, part is lost in the squeeze at the pipe mouth, part is lost by rubbing on the pipe wall, and what is left shows up as the speed of the water coming out. Add the three and set them equal to 4 m.
+    - |
+      **Major and minor losses:** friction along the length is the major loss; entry (0.5 V²/2g), exit (V²/2g), bends, valves and sudden changes are minor losses. For long pipes (L/d above about 1000) minor losses are ignored; here L/d = 500, so they count. **Hook: "Half to get in, one to get out."** The 4f in this formula is the Darcy friction factor; f alone is the Fanning coefficient.
+
+2025-050-q25:
+  a: |
+    **To show:** R = ρ D² V² φ(μ / ρ V D)
+
+    **Rayleigh's method:** assume R = K · D^a · V^b · ρ^c · μ^d
+
+    **Dimensions**
+
+    | Quantity | Dimensions |
+    |---|---|
+    | R (force) | M L T⁻² |
+    | D | L |
+    | V | L T⁻¹ |
+    | ρ | M L⁻³ |
+    | μ | M L⁻¹ T⁻¹ |
+
+    M L T⁻² = (L)^a (L T⁻¹)^b (M L⁻³)^c (M L⁻¹ T⁻¹)^d
+
+    **Equating powers**
+    - M: 1 = c + d
+    - L: 1 = a + b − 3c − d
+    - T: −2 = −b − d
+
+    Four unknowns, three equations: express a, b, c in terms of d.
+    - c = 1 − d
+    - b = 2 − d
+    - a = 1 − b + 3c + d = 1 − (2 − d) + 3(1 − d) + d = **2 − d**
+
+    **Substituting**
+    R = K · D^(2−d) · V^(2−d) · ρ^(1−d) · μ^d
+    = K · ρ D² V² · (μ / ρ V D)^d
+
+    **R = ρ D² V² φ(μ / ρVD)** — hence shown.
+
+    Here μ/ρVD = 1/Re, so the drag coefficient R/(ρD²V²) is a function of **Reynolds number** only.
+  steps:
+    - "**Step 1. Assume a power law.** R = K D^a V^b ρ^c μ^d, where K is a pure number."
+    - "**Step 2. Write dimensions.** Force is M L T⁻²; D is L; V is L T⁻¹; ρ is M L⁻³; μ is M L⁻¹ T⁻¹."
+    - "**Step 3. Compare powers of M, L and T.** M: 1 = c + d. L: 1 = a + b − 3c − d. T: −2 = −b − d."
+    - "**Step 4. Solve in terms of d.** From M, c = 1 − d. From T, b = 2 − d. Put these in L: a = 1 − (2 − d) + 3(1 − d) + d = 2 − d."
+    - "**Step 5. Substitute back.** R = K D^(2−d) V^(2−d) ρ^(1−d) μ^d."
+    - "**Step 6. Group.** Collect the plain powers ρ D² V², and the powers of d as (μ/ρVD)^d. Since d is unknown, write it as a general function φ(μ/ρVD)."
+  more:
+    - |
+      **In simple words:** both sides of any correct physics equation must have the same units. Dimensional analysis uses this like a jigsaw: we do not know the exact formula for drag on a ball, but by matching mass, length and time units we can discover how the pieces must be grouped. It cannot give the numbers, only the form.
+    - |
+      **Check with Stokes' law:** for slow flow, d = 1 gives R = K μ V D, and experiment gives K = 3π (Stokes' drag). For fast flow, d = 0 gives R ∝ ρ D² V². Both hide inside the same φ. **Rayleigh's method is handy for up to 3 or 4 variables; beyond that use Buckingham's π theorem.** **Hook: "Always solve in terms of the exponent of μ, so Reynolds number pops out."**
+
+2025-050-q26:
+  a: |
+    **Idea:** the area under the direct runoff hydrograph (DRH) is the **volume of direct runoff**. Dividing by the catchment area gives the depth of **rainfall excess**.
+
+    **Given:** triangular DRH, base = 80 h, peak = 30 m³/s (at 40 h), area = 50 km².
+
+    **Volume of direct runoff**
+    V = ½ × base × peak
+    = ½ × (80 × 3600 s) × 30
+    = ½ × 288,000 × 30
+    = **4.32 × 10⁶ m³**
+
+    **Rainfall excess**
+    = V / A = 4.32 × 10⁶ / (50 × 10⁶ m²) = 0.0864 m
+
+    **Rainfall excess = 8.64 cm**
+
+    (The time to peak, 40 h, does not affect the answer; only the base and the peak matter for a triangle.)
+  steps:
+    - "**Step 1. Link.** Volume of runoff = area under the hydrograph."
+    - "**Step 2. Convert the base to seconds.** 80 h × 3600 = 288,000 s."
+    - "**Step 3. Area of the triangle.** ½ × 288,000 × 30 = 4,320,000 m³."
+    - "**Step 4. Catchment area in m².** 50 km² = 50 × 10⁶ m²."
+    - "**Step 5. Depth.** 4.32 × 10⁶ / 50 × 10⁶ = 0.0864 m."
+    - "**Step 6. Convert.** 0.0864 m = 8.64 cm of rainfall excess."
+  more:
+    - |
+      **In simple words:** imagine collecting all the flood water that passed the river gauge during the storm and spreading it back evenly over the whole catchment like a sheet. The thickness of that sheet is the rainfall excess: the part of the rain that actually ran off, after soaking and other losses.
+    - |
+      **Handy shortcut:** runoff depth in cm = 0.36 × (ΣO × Δt) / A, with flow in m³/s, time in hours and area in km². Here 0.36 × (½ × 80 × 30)/50 = 0.36 × 24 = 8.64 cm. **Link to the unit hydrograph:** a unit hydrograph has exactly 1 cm of rainfall excess, so dividing these ordinates by 8.64 gives a unit hydrograph with a peak of 3.47 m³/s.
+
+2025-050-q27:
+  a: |
+    **Relation between duty (D), delta (Δ) and base period (B):**
+
+    **D = 8.64 B / Δ** (D in ha/cumec, B in days, Δ in metres)
+
+    **Rice:** B = 150 days, Δ = 100 cm = 1 m
+    D_rice = 8.64 × 150 / 1 = 1296 ha/cumec
+    Canal discharge Q = area / duty = 1000 / 1296 = **0.7716 cumec**
+
+    **Wheat:** B = 200 days, Δ = 50 cm = 0.5 m
+    D_wheat = 8.64 × 200 / 0.5 = 3456 ha/cumec
+
+    **Area of wheat = Q × D_wheat = 0.7716 × 3456 = 2666.7 ha**
+
+    **Area of wheat ≈ 2667 ha**
+
+    **Quick check by volume:** water volume = Q × time. Area ∝ B/Δ, so
+    A_wheat = 1000 × (200/150) × (100/50) = 1000 × 1.333 × 2 = 2667 ha.
+  steps:
+    - "**Step 1. Formula.** Duty D = 8.64 × B / Δ, with Δ in metres."
+    - "**Step 2. Duty for rice.** 8.64 × 150 / 1.0 = 1296 hectares per cumec."
+    - "**Step 3. Canal discharge.** The canal serves 1000 ha of rice, so Q = 1000 / 1296 = 0.7716 m³/s."
+    - "**Step 4. Duty for wheat.** 8.64 × 200 / 0.5 = 3456 hectares per cumec."
+    - "**Step 5. Wheat area.** Same canal, so area = 0.7716 × 3456 = 2666.7 ha."
+    - "**Step 6. Sense check.** Wheat needs half the depth of water and takes it over a longer time, so the same canal covers 2 × 4/3 = 2.67 times the area."
+  more:
+    - |
+      **In simple words:** delta is how deep the water would stand on the field if all the irrigation for the season were given at once. Rice is thirsty (1 m), wheat needs only half a metre. Duty is how many hectares one cumec of steady flow can look after for the whole crop period. A less thirsty crop with a longer season lets the same canal serve more land.
+    - |
+      **Where 8.64 comes from:** 1 cumec for 1 day = 86,400 m³. Spread over 1 hectare (10,000 m²) it gives 8.64 m depth. So 1 cumec for B days on D hectares gives Δ = 8.64 B/D metres. **Hook: "Duty up when delta down."** Duty improves with canal lining, good land levelling and careful field channels.
+
+2025-050-q28:
+  a: |
+    **Steady flow to a well in a confined aquifer (Thiem / Dupuit equation):**
+
+    **Q = 2π k b s / ln(R / r_w)**
+
+    **Given**
+    - Q = 100 L/s = 0.1 m³/s
+    - b = 25 m (aquifer thickness)
+    - s = 4 m (drawdown at the well face)
+    - r_w = 20 cm / 2 = 0.1 m
+    - R = 100 m (radius of influence)
+
+    **Rearranging**
+    k = Q ln(R/r_w) / (2π b s)
+
+    ln(100 / 0.1) = ln 1000 = 6.908
+
+    k = 0.1 × 6.908 / (2π × 25 × 4)
+    = 0.6908 / 628.3
+    = **1.1 × 10⁻³ m/s**
+
+    **Permeability k ≈ 1.1 × 10⁻³ m/s** (≈ 0.11 cm/s ≈ 95 m/day), typical of coarse sand or fine gravel.
+
+    Transmissivity T = k b = 0.0275 m²/s.
+  steps:
+    - "**Step 1. Formula.** For a confined aquifer, Q = 2π k b s / ln(R/r)."
+    - "**Step 2. Units.** Q = 100 litres/s = 0.1 m³/s. Well radius = 0.1 m (diameter 20 cm)."
+    - "**Step 3. Log term.** R/r = 100/0.1 = 1000, and ln 1000 = 3 × ln 10 = 3 × 2.303 = 6.908."
+    - "**Step 4. Denominator.** 2π × b × s = 2 × 3.1416 × 25 × 4 = 628.3."
+    - "**Step 5. Solve.** k = 0.1 × 6.908 / 628.3 = 0.0011 m/s."
+    - "**Step 6. Interpret.** 1.1 × 10⁻³ m/s is about 95 m/day, a very permeable sandy-gravel aquifer."
+  more:
+    - |
+      **In simple words:** a confined aquifer is a sandwich of water-bearing sand between two watertight layers. Pumping lowers the water pressure around the well in the shape of a funnel. If the sand lets water through easily (high permeability), the funnel is shallow. Knowing the pumping rate and how deep the funnel is at the well, we can work back to the permeability.
+    - |
+      **Confined against unconfined:** confined uses b·s (thickness is constant): Q = 2πkb(h₂ − h₁)/ln(r₂/r₁). Unconfined uses the difference of squares: Q = πk(h₂² − h₁²)/ln(r₂/r₁), because the flow thickness itself shrinks toward the well. **Hook: "Confined: constant thickness, plain heads. Unconfined: heads squared."** Remember to use the **radius**, not the diameter.
+
+2025-050-q29:
+  a: |
+    **Stopping sight distance**
+    SSD = 0.278 V t + V²/(254 f)
+    = 0.278 × 100 × 2.5 + 100²/(254 × 0.35)
+    = 69.5 + 112.5 = **182 m**
+
+    **Geometry:** R = 200 m; the sight line is measured along the centre of the inner lane, which is d = 5.25 m inside the centre line. Radius of inner lane = R − d = 194.75 m.
+
+    **(a) Length of curve L_c = 200 m > SSD (182 m)**
+
+    α/2 = S / [2(R − d)] radians = 182 / (2 × 194.75) = 0.4673 rad = **26.77°**
+
+    m = R − (R − d) cos(α/2)
+    = 200 − 194.75 × cos 26.77°
+    = 200 − 194.75 × 0.8928
+    = 200 − 173.87 = **26.1 m**
+
+    **(b) L_c = 150 m < SSD (182 m)**
+
+    α/2 = L_c / [2(R − d)] = 150 / 389.5 = 0.3851 rad = **22.07°**
+
+    m = R − (R − d) cos(α/2) + [(S − L_c)/2] sin(α/2)
+    = 200 − 194.75 × 0.9268 + (32/2) × 0.3757
+    = 200 − 180.48 + 6.01 = **25.5 m**
+
+    **Setback distance from the centre line: (a) ≈ 26.1 m, (b) ≈ 25.5 m.**
+  steps:
+    - "**Step 1. Lag distance.** Speed 100 km/h = 27.8 m/s. In 2.5 s of reaction time the vehicle travels 0.278 × 100 × 2.5 = 69.5 m."
+    - "**Step 2. Braking distance.** V²/(254 f) = 10000 / (254 × 0.35) = 112.5 m. So SSD = 69.5 + 112.5 = 182 m."
+    - "**Step 3. Inner lane radius.** The driver sits on the inner lane, 5.25 m inside the centre line: 200 − 5.25 = 194.75 m."
+    - "**Step 4. Case (a), curve longer than SSD.** Half angle = 182 / (2 × 194.75) = 0.4673 rad = 26.77°. Setback = 200 − 194.75 × cos 26.77° = 200 − 173.87 = 26.1 m."
+    - "**Step 5. Case (b), curve shorter than SSD.** Half angle = 150 / (2 × 194.75) = 0.3851 rad = 22.07°. The sight line now extends 16 m onto the straight at each end."
+    - "**Step 6. Finish (b).** Setback = 200 − 194.75 × 0.9268 + 16 × 0.3757 = 19.52 + 6.01 = 25.5 m."
+  more:
+    - |
+      **In simple words:** on a bend, a building or a hill cutting on the inside can block the driver's view of the road ahead. Setback is the clear space that must be kept on the inside of the curve so the driver can see far enough to stop in time. We first find how far ahead the driver must see (182 m), then use circle geometry to find how far back the obstruction must be.
+    - |
+      **Which formula when:** if the curve is longer than the sight distance, the whole sight line lies on the curve (one cosine term). If the curve is shorter, part of the sight line lies on the straights, giving an extra sine term. For a narrow road (d ≈ 0) the quick approximation is m ≈ S²/8R = 182²/1600 = 20.7 m. **Hook: "Long curve: cos only. Short curve: cos plus sin."**
+
+2025-050-q30:
+  a: |
+    **Case:** contrary flexure (branch curve bends opposite to the main curve) on **metre gauge**. The outer rail of the main line is the inner rail of the branch, so the branch gets **negative cant**.
+
+    **Radii (R = 1750/D)**
+    - Main line: 1750/8 = 218.75 m
+    - Branch line: 1750/9 = 194.44 m
+
+    **Average speed on the main line (weighted)**
+    V_av = (10 × 20 + 8 × 25 + 4 × 38)/(10 + 8 + 4) = 552/22 = **25.09 km/h**
+
+    **Equilibrium cant for the main line** (G = 1.058 m for MG)
+    e = G V²/(127 R) = 1.058 × 25.09² / (127 × 218.75)
+    = 666.0 / 27,781 = 0.0240 m = **2.40 cm**
+
+    **Cant for the branch line**
+    Permissible cant deficiency for MG = 5.1 cm
+    Cant on branch = main cant − cant deficiency = 2.40 − 5.10 = **−2.70 cm (negative cant of 2.70 cm)**
+
+    **Speed on the branch line**
+    Theoretical cant for the branch = actual cant + deficiency = −2.70 + 5.10 = 2.40 cm = 0.0240 m
+    V² = e × 127 R / G = 0.0240 × 127 × 194.44 / 1.058 = 560
+    V = **23.7 km/h**
+
+    **Results:** cant on main line 2.40 cm; negative cant on branch 2.70 cm; permissible speed on the branch about **23.7 km/h** (restrict to about 20 km/h in practice).
+  steps:
+    - "**Step 1. Radii.** R = 1750/D. Main: 1750/8 = 218.75 m. Branch: 1750/9 = 194.44 m."
+    - "**Step 2. Average speed.** (10 × 20 + 8 × 25 + 4 × 38)/22 = 552/22 = 25.09 km/h."
+    - "**Step 3. Main line cant.** e = G V²/(127 R) = 1.058 × 629.5 / 27,781 = 0.0240 m = 2.40 cm."
+    - "**Step 4. Negative cant on the branch.** Allowed cant deficiency on MG is 5.1 cm. Branch cant = 2.40 − 5.10 = −2.70 cm."
+    - "**Step 5. Cant the branch may be treated as having.** −2.70 + 5.10 = 2.40 cm."
+    - "**Step 6. Branch speed.** V = √(0.0240 × 127 × 194.44 / 1.058) = √560 = 23.7 km/h."
+  more:
+    - |
+      **In simple words:** on a curve the outer rail is raised so the train leans inward, like a cyclist. At a turnout where the branch curves the opposite way, the rail that is high for the main line is on the wrong side for the branch. So the branch train leans the wrong way (negative cant) and must go slowly to stay safe and comfortable.
+    - |
+      **Standard values to remember:** cant deficiency BG 7.5 cm, MG 5.1 cm, NG 3.8 cm. Centre-to-centre rail distance G: BG 1.75 m, MG 1.058 m. Radius from degree: R = 1750/D (30 m chord gives 1° for 1750 m radius). **Hook: "Negative cant = main cant minus deficiency; branch speed from deficiency minus negative cant."**
+
+2025-050-q31:
+  a: |
+    **(a) Curve resistance and grade compensation**
+
+    **Curve resistance**
+    - When a vehicle moves on a horizontal curve, the tractive force T acts along the vehicle's axis but the direction of motion keeps changing.
+    - Only the component **T cos α** is useful for moving forward; the loss **T (1 − cos α)** is the curve resistance.
+    - Added causes: tyre scrub (the front and rear wheels follow different paths) and steering friction.
+    - It increases as the curve gets sharper.
+
+    **Grade compensation**
+    - Where a horizontal curve lies on a gradient, the vehicle must overcome **grade resistance + curve resistance** together.
+    - To keep the total within limits, the gradient is **reduced** on the curve. This reduction is grade compensation.
+
+    **IRC rule**
+    - Grade compensation (%) = **(30 + R)/R**, subject to a maximum of **75/R**
+    - Not required for gradients flatter than **4 %**; the compensated gradient need not be flatter than 4 %.
+
+    **(b) Numerical:** R = 60 m, gradient = 6 %
+
+    - (30 + R)/R = (30 + 60)/60 = 1.5 %
+    - Maximum = 75/R = 75/60 = 1.25 %
+    - **Grade compensation = 1.25 %** (the lesser value)
+    - **Compensated gradient = 6 − 1.25 = 4.75 %** (above 4 %, so acceptable)
+
+    At 3000 m elevation in mountainous terrain the 6 % gradient is at the limiting value, which makes easing on the curve all the more necessary.
+  steps:
+    - "**Step 1. Formula value.** (30 + R)/R = (30 + 60)/60 = 90/60 = 1.5 %."
+    - "**Step 2. Upper limit.** 75/R = 75/60 = 1.25 %."
+    - "**Step 3. Choose.** Take the smaller one: 1.25 %."
+    - "**Step 4. Compensated gradient.** 6 − 1.25 = 4.75 %."
+    - "**Step 5. Check the floor.** The gradient need not be eased below 4 %. Since 4.75 % is above 4 %, use 4.75 %."
+    - "**Step 6. State.** Grade compensation 1.25 %; gradient to be provided on the curve 4.75 %."
+  more:
+    - |
+      **In simple words:** climbing a hill is hard work for an engine. Turning a sharp bend is also hard work. On a ghat road hairpin the lorry must do both together, and may stall. So engineers make the slope a little gentler exactly where the road bends, to keep the total effort about the same.
+    - |
+      **Think of pushing a loaded trolley uphill around a corner:** some of your push goes sideways instead of forward. That wasted share is curve resistance. **Hook: "30 plus R by R, but never more than 75 by R, and never below 4 per cent."** On railways the same idea applies: 0.04 % per degree of curve for BG.
+
+2025-050-q32:
+  a: |
+    **Purpose of tie bars:** hold the two slabs together at the longitudinal joint; they are designed to resist the friction force when one slab tends to pull away. They are **not** load-transfer devices.
+
+    **Given:** h = 20 cm, total width 7.5 m, so lane width b = 3.75 m; S_s = 1400 kg/cm²; S_b = 24.6 kg/cm²; f = 1.2; W = 2400 kg/m³.
+
+    **1. Area of steel per metre length of joint**
+    A_s = b · h · W · f / S_s
+    Weight of slab per metre length = 3.75 × 1 × 0.20 × 2400 = 1800 kg
+    Friction force = 1800 × 1.2 = 2160 kg
+    A_s = 2160/1400 = **1.543 cm² per metre**
+
+    **2. Diameter and spacing**
+    Use **10 mm** bars: area = 0.785 cm²
+    Spacing = 0.785/1.543 = 0.509 m → **50 cm centre to centre**
+
+    **3. Length of tie bar**
+    L_t = d · S_s / (2 S_b) = 1.0 × 1400 / (2 × 24.6) = **28.5 cm**
+    Add about 10 cm for inaccuracy in placing → **provide 40 cm**
+
+    **Design:** 10 mm diameter deformed tie bars, **40 cm long, at 50 cm c/c**, placed at mid-depth across the longitudinal joint.
+  steps:
+    - "**Step 1. Slab that is pulled.** One lane is 7.5/2 = 3.75 m wide. For 1 m length of joint, its weight = 3.75 × 1 × 0.20 × 2400 = 1800 kg."
+    - "**Step 2. Friction force.** Force needed to drag it = weight × friction coefficient = 1800 × 1.2 = 2160 kg."
+    - "**Step 3. Steel area.** The tie bars must carry this in tension: 2160 / 1400 = 1.543 cm² for every metre of joint."
+    - "**Step 4. Spacing.** A 10 mm bar has area 0.785 cm². Spacing = 0.785 / 1.543 = 0.51 m, so use 50 cm."
+    - "**Step 5. Embedment.** The bar must not pull out. Bond on each side: π d (L/2) × S_b = (π d²/4) × S_s, giving L = d S_s/(2 S_b) = 1400/49.2 = 28.5 cm."
+    - "**Step 6. Finalise.** Add 10 cm tolerance: 40 cm long, 10 mm bars at 50 cm centres."
+  more:
+    - |
+      **In simple words:** a concrete road is cast in lane-wide strips with a joint down the middle. The strips may slowly creep apart on the slope of the camber. Tie bars are steel rods across the joint that act like staples, holding the strips together. Their job is only to stop the slabs separating, so they are made just strong enough to drag one slab over the ground.
+    - |
+      **Tie bars against dowel bars:** tie bars are at **longitudinal** joints, deformed, bonded on both sides, and **do not** transfer wheel load. Dowel bars are at **transverse** (expansion/contraction) joints, smooth, with one end free to slide, and **do** transfer load. **Hook: "Tie bars tie; dowels deliver load."**
+
+2025-050-q33:
+  a: |
+    **(a) Greenshields' linear model**
+
+    - Free mean speed v_f = 80 km/h
+    - Jam density k_j = 1000 / spacing = 1000/6.9 = **144.93 veh/km**
+    - Capacity flow q_max = v_f · k_j / 4 = 80 × 144.93 / 4 = **2899 veh/h (≈ 2900 veh/h per lane)**
+
+    (At capacity, speed = v_f/2 = 40 km/h and density = k_j/2 = 72.5 veh/km.)
+
+    **(b) q = 80k − 0.4k²**
+
+    *Capacity:* dq/dk = 80 − 0.8k = 0, so k = **100 veh/km**
+    q_max = 80 × 100 − 0.4 × 100² = 8000 − 4000 = **4000 veh/h**
+
+    *Speed at capacity:* v = q/k = 4000/100 = **40 km/h**
+    (v = 80 − 0.4k, so free speed is 80 km/h and jam density 200 veh/km.)
+
+    *Density at one-quarter capacity:* q = 1000 veh/h
+    0.4k² − 80k + 1000 = 0, that is k² − 200k + 2500 = 0
+    k = 100 ± √(10000 − 2500) = 100 ± 86.6
+
+    **k = 13.4 veh/km** (free-flowing, speed 74.6 km/h) **or 186.6 veh/km** (congested, speed 5.4 km/h)
+  steps:
+    - "**Step 1. Part (a): jam density.** Stopped vehicles are 6.9 m apart, so in 1 km there are 1000/6.9 = 144.93 vehicles."
+    - "**Step 2. Part (a): capacity.** In the linear model, maximum flow = free speed × jam density / 4 = 80 × 144.93 / 4 = 2899 veh/h."
+    - "**Step 3. Part (b): density at capacity.** Differentiate q = 80k − 0.4k²: 80 − 0.8k = 0, so k = 100 veh/km."
+    - "**Step 4. Part (b): capacity and speed.** q = 8000 − 4000 = 4000 veh/h. Speed = q/k = 40 km/h."
+    - "**Step 5. Part (b): quarter capacity.** Set q = 1000: k² − 200k + 2500 = 0."
+    - "**Step 6. Solve.** k = 100 ± 86.6, so 13.4 veh/km (light traffic) or 186.6 veh/km (near jam)."
+  more:
+    - |
+      **In simple words:** on an empty road cars go fast but there are few of them, so few pass per hour. In a jam there are plenty of cars but they hardly move, so again few pass per hour. The most cars pass per hour somewhere in between: at half the top speed and half the jam density. That best value is the road's capacity.
+    - |
+      **Why two answers for quarter capacity:** the flow-density curve is a hill (parabola). Any flow below the peak is met twice: once on the uphill side (free flow, low density, high speed) and once on the downhill side (congested, high density, low speed). **Key relation: q = k × v.** **Hook: "Half speed, half jam, quarter product."**
+
+2025-050-q34:
+  a: |
+    **Given**
+    - Arrival rate λ = 600 veh/h = 1/6 veh/s
+    - Service (saturation) rate μ = 1800 veh/h = 0.5 veh/s
+    - Cycle C = 60 s, effective green g = 40 s, so effective **red r = 20 s**
+    - FIFO, uniform arrivals and departures (D/D/1 queue)
+
+    **Time to clear the queue after green starts (t)**
+    Arrivals in (r + t) = departures in t
+    λ (r + t) = μ t → (20 + t)/6 = t/2 → 20 + t = 3t → **t = 10 s**
+
+    **Duration of queue** = r + t = 20 + 10 = **30 s** per cycle
+
+    **Number of vehicles that experience the queue** = λ × 30 = 30/6 = **5 vehicles**
+    (Maximum queue length at the end of red = λ r = 20/6 = 3.33 vehicles.)
+
+    **Total delay per cycle** = area of the queue triangle
+    = ½ × r × (vehicles served in queue) = ½ × 20 × 5 = **50 veh·s**
+
+    **Average delay per vehicle** (10 vehicles arrive per cycle)
+    = 50/10 = **5 s per vehicle** (10 s per queued vehicle)
+
+    **Checks:** ρ = λ/μ = 1/3; delay = r²/[2C(1 − ρ)] = 400/(120 × 0.667) = 5 s. Capacity per cycle = 0.5 × 40 = 20 vehicles > 10 arrivals, so the queue clears every cycle. Maximum delay = 20 s (vehicle arriving at the start of red).
+  steps:
+    - "**Step 1. Convert rates.** Arrivals: 600/3600 = 1/6 vehicle per second. Departures in green: 1800/3600 = 1/2 vehicle per second."
+    - "**Step 2. Red time.** Cycle 60 s − green 40 s = 20 s of red."
+    - "**Step 3. Queue clearing time.** After green starts, the queue ends when total arrivals equal total departures: (20 + t)/6 = t/2, giving t = 10 s."
+    - "**Step 4. Queue duration and vehicles.** The queue lasts 20 + 10 = 30 s. Vehicles arriving in that time = 30/6 = 5."
+    - "**Step 5. Total delay.** Draw cumulative arrivals and departures; the gap is a triangle with base 20 s (red) and height 5 vehicles. Area = ½ × 20 × 5 = 50 vehicle-seconds."
+    - "**Step 6. Average delay.** Vehicles per cycle = 60/6 = 10. Average = 50/10 = 5 s."
+  more:
+    - |
+      **In simple words:** during red, cars pile up at a steady rate. When the light turns green, cars leave three times as fast as they arrive, so the pile melts away. Here the pile takes 10 seconds to melt. After that, cars sail through without stopping until the next red. Only half the cars in each cycle are held up at all.
+    - |
+      **Picture the triangle:** plot the number of cars waiting against time. It rises as a straight line for 20 s to 3.33 cars, then falls as a straight line to zero in 10 s. The area under this triangle (½ × 30 × 3.33 = 50) is the total waiting time. **Hook: "Queue grows at λ, melts at μ − λ."** Here μ − λ = 1/3 veh/s, and 3.33 ÷ (1/3) = 10 s.
+
+2025-050-q35:
+  a: |
+    **Given:** Q = 18 million litres/day; detention time t = 8 h; flow velocity v = 15 cm/min; water depth = 4 m; freeboard = 0.5 m.
+
+    **1. Capacity of the tank**
+    Volume = Q × t = 18 × 10⁶ × (8/24) = 6 × 10⁶ litres = **6000 m³**
+
+    **2. Length of the tank**
+    L = velocity × detention time = 0.15 m/min × (8 × 60) min = **72 m**
+
+    **3. Cross-sectional area**
+    A = Volume / L = 6000/72 = 83.33 m²
+
+    **4. Width**
+    B = A / depth = 83.33/4 = 20.83 m → **say 21 m**
+
+    **5. Overall depth** = 4 + 0.5 = **4.5 m**
+
+    **Tank size: 72 m × 21 m × 4.5 m** (rectangular, continuous-flow plain sedimentation tank).
+
+    **Check:** surface overflow rate = Q/(L × B) = 18,000 m³/day ÷ (72 × 21) = 11.9 m³/m²/day ≈ 496 L/h/m², within the usual range for plain sedimentation (500–750 L/h/m²). Being long, the flow may be arranged in two or three parallel channels with baffles.
+  steps:
+    - "**Step 1. Volume to be held.** Water stays 8 hours, so the tank holds 8/24 of a day's flow: 18 × 8/24 = 6 million litres = 6000 m³."
+    - "**Step 2. Length.** Water creeps at 0.15 m per minute for 480 minutes: 0.15 × 480 = 72 m."
+    - "**Step 3. Cross-section.** Volume ÷ length = 6000 / 72 = 83.33 m²."
+    - "**Step 4. Width.** Cross-section ÷ water depth = 83.33 / 4 = 20.83 m; round up to 21 m."
+    - "**Step 5. Total depth.** Water depth 4 m + freeboard 0.5 m = 4.5 m."
+    - "**Step 6. State and check.** Provide 72 m × 21 m × 4.5 m. Overflow rate about 500 L/h/m², which is acceptable."
+  more:
+    - |
+      **In simple words:** muddy water is made to flow very slowly through a long tank so that the mud has time to sink. We first decide how much water must be inside at one time (8 hours' worth), then how long the tank must be so that water moving at a snail's pace takes 8 hours to cross it, and finally the width needed to give that volume.
+    - |
+      **Three numbers control a settling tank:** detention time (volume ÷ flow), horizontal velocity, and surface overflow rate (flow ÷ plan area). Oddly, in theory the removal depends only on the **overflow rate**, not on depth: a particle is removed if its settling speed is more than Q/(L × B). **Hook: "Volume = Q × t; Length = v × t; then width."** With coagulation the detention time drops to 2–4 hours.
+
+2025-050-q36:
+  a: |
+    **Given:** flow = 25,000 m³/day; chlorine used = 10 kg/day; residual after 10 min contact = 0.25 mg/L.
+
+    **Chlorine dosage**
+    Dose = chlorine applied / volume treated
+    = 10 kg/day ÷ 25,000 m³/day
+    = (10 × 10⁶ mg) ÷ (25 × 10⁶ L)
+    = **0.4 mg/L**
+
+    **Chlorine demand**
+    Demand = dose applied − residual chlorine
+    = 0.40 − 0.25 = **0.15 mg/L**
+
+    **Results:** total dosage = 0.4 mg per litre; chlorine demand = 0.15 mg/L.
+
+    *Quick unit trick:* 1 kg per 1000 m³ = 1 mg/L (1 g/m³ = 1 mg/L). So 10 kg in 25,000 m³ = 10/25 = 0.4 mg/L.
+  steps:
+    - "**Step 1. Same units.** 10 kg = 10,000 g = 10,000,000 mg. 25,000 m³ = 25,000,000 litres."
+    - "**Step 2. Dose.** 10,000,000 mg ÷ 25,000,000 L = 0.4 mg per litre."
+    - "**Step 3. Meaning of demand.** Some chlorine is used up killing germs and reacting with impurities. What is used up is the demand; what is left is the residual."
+    - "**Step 4. Demand.** 0.4 − 0.25 = 0.15 mg/L."
+    - "**Step 5. Check.** Demand 0.15 + residual 0.25 = dose 0.40 mg/L."
+  more:
+    - |
+      **In simple words:** when chlorine is added to water, the dirt and germs "eat" some of it first. That eaten amount is the chlorine demand. Whatever is left over is the residual, which stays in the pipes as a guard against fresh contamination. Dose = what the water eats + what is left as guard.
+    - |
+      **Why a residual is kept:** 0.2 mg/L of free chlorine after 30 minutes of contact is the usual target at the consumer's tap, rising to 0.5 mg/L during epidemics. **Break-point chlorination** is dosing past the point where all ammonia compounds are destroyed, so that further chlorine appears as free residual. **Hook: "Dose = Demand + Residual."**
+
+2025-050-q37:
+  a: |
+    **Given:** population 3000; demand 100 L/head/day; filtration rate 100 L/h/m²; L = 2B; maximum daily demand = 2 × average; 3 beds, one as standby.
+
+    **1. Average daily demand** = 3000 × 100 = 300,000 L/day
+
+    **2. Maximum daily demand** = 2 × 300,000 = **600,000 L/day**
+
+    **3. Flow per hour** = 600,000/24 = 25,000 L/h
+
+    **4. Filter area required** = 25,000/100 = **250 m²**
+
+    **5. Area of each bed**
+    One of the three beds is a standby, so **two beds** must give 250 m².
+    Area per bed = 250/2 = **125 m²**
+
+    **6. Dimensions** (L = 2B)
+    2B² = 125 → B² = 62.5 → B = 7.9 m → say **8 m**
+    L = 2B = **16 m**
+
+    **Provide 3 slow sand filter beds, each 16 m × 8 m** (128 m² each; two working, one standby).
+
+    Typical section: 1.0 m water + 0.9 m sand + 0.3 m gravel + under-drains, about 2.5–3 m total depth.
+  steps:
+    - "**Step 1. Average demand.** 3000 people × 100 litres = 300,000 litres per day."
+    - "**Step 2. Design demand.** Maximum day = 2 × average = 600,000 litres per day."
+    - "**Step 3. Hourly rate.** Filters work round the clock: 600,000 / 24 = 25,000 litres per hour."
+    - "**Step 4. Total sand area.** Each square metre passes 100 L/h, so area = 25,000 / 100 = 250 m²."
+    - "**Step 5. Per bed.** Only two beds work at a time (third is spare): 250 / 2 = 125 m² each."
+    - "**Step 6. Size.** L = 2B gives 2B² = 125, B = 7.9 m. Round to 8 m × 16 m. Build three such beds."
+  more:
+    - |
+      **In simple words:** a slow sand filter is a big, shallow tank of sand. Water trickles down through it slowly and comes out clean. Because it is slow, it needs a lot of area. We work out how much water is needed in the busiest hour-by-hour terms, divide by how much one square metre can filter, and share that area between the working beds. One extra bed is kept so that a bed can be taken out for cleaning.
+    - |
+      **The living skin:** the real cleaning in a slow sand filter is done by a slimy biological layer on top of the sand called the **schmutzdecke** (dirty skin). It removes 98–99 % of bacteria. Cleaning means scraping off the top 2–3 cm of sand, not backwashing. **Compare:** slow sand 100–200 L/h/m²; rapid sand 3000–6000 L/h/m². **Hook: "Slow sand: slow, simple, biological, big area."**
+
+2025-050-q38:
+  a: |
+    **Given:** dL/dt = −K L; L₀ = 250 mg/L; K = 0.3 per day; t = 4 days; log₁₀ 250 ≈ 2.4.
+
+    **Solving the equation**
+    dL/L = −K dt
+    Integrating: ln L = ln L₀ − K t, that is **L = L₀ e^(−Kt)**
+
+    **Converting to base 10** (ln x = 2.303 log₁₀ x):
+    log₁₀ L = log₁₀ L₀ − K t / 2.303
+
+    **Substituting**
+    K t = 0.3 × 4 = 1.2
+    log₁₀ L = 2.4 − 1.2/2.303 = 2.4 − 0.521 = **1.879**
+
+    **log₁₀ L ≈ 1.88** (so L ≈ 75 mg/L remains after 4 days)
+
+    **Check:** L = 250 × e^(−1.2) = 250 × 0.301 = 75.3 mg/L; log₁₀ 75.3 = 1.877 ✓
+
+    *Note:* if K = 0.3 per day is meant as a base-10 rate constant (L = L₀ × 10^(−Kt)), then log₁₀ L = 2.4 − 1.2 = **1.2** (L ≈ 15.8 mg/L). The differential form given, dL/dt = −KL, corresponds to base e, so **1.88** is the direct answer.
+  steps:
+    - "**Step 1. Separate.** dL/L = −K dt."
+    - "**Step 2. Integrate from 0 to t.** ln L − ln L₀ = −K t."
+    - "**Step 3. Change to log base 10.** Divide by 2.303: log L = log L₀ − K t / 2.303."
+    - "**Step 4. Put numbers.** K t = 0.3 × 4 = 1.2. So log L = 2.4 − 1.2/2.303."
+    - "**Step 5. Compute.** 1.2 / 2.303 = 0.521. log L = 2.4 − 0.521 = 1.879."
+    - "**Step 6. Meaning.** L = 10^1.879 = about 75 mg/L of organic matter still remaining."
+  more:
+    - |
+      **In simple words:** bacteria eat the organic matter in sewage. The more food there is, the faster it is eaten; as food runs low, eating slows down. So the amount left falls quickly at first and slowly later: an exponential decay, just like radioactive decay or a cooling cup of tea. After 4 days about 30 % of the original is left.
+    - |
+      **Base e against base 10 trap:** K (base e) = 2.303 × K (base 10). A first-order reaction is always a straight line when log L is plotted against time; the slope is −K/2.303. **BOD link:** the organic matter remaining is L; the BOD exerted so far is L₀ − L = L₀(1 − e^(−Kt)) = 250 − 75 = 175 mg/L. **Hook: "Remaining decays; exerted grows."**
+
+2025-050-q39:
+  a: |
+    **Given:** sample 5 mL in a 300 mL bottle; initial DO = 9.1 mg/L; final DO = 5.3 mg/L after 5 days at 20 °C; K = 0.10 per day (base 10); 10^(−0.5) ≈ 0.316.
+
+    **1. Dilution factor**
+    DF = bottle volume / sample volume = 300/5 = **60**
+
+    **2. Five-day BOD**
+    BOD₅ = (DO initial − DO final) × DF
+    = (9.1 − 5.3) × 60 = 3.8 × 60 = **228 mg/L**
+
+    **3. Ultimate BOD (L₀)**
+    BOD_t = L₀ (1 − 10^(−Kt))
+    228 = L₀ (1 − 10^(−0.10 × 5)) = L₀ (1 − 0.316) = 0.684 L₀
+    L₀ = 228/0.684 = **333 mg/L**
+
+    **Results:** BOD₅ = 228 mg/L; ultimate BOD ≈ 333 mg/L.
+
+    (BOD₅ is about 68 % of the ultimate BOD, the usual figure for domestic sewage. The value 228 mg/L indicates medium-strength municipal sewage.)
+  steps:
+    - "**Step 1. Dilution factor.** 5 mL of sewage is made up to 300 mL, so it is diluted 300/5 = 60 times."
+    - "**Step 2. Oxygen used in the bottle.** 9.1 − 5.3 = 3.8 mg/L."
+    - "**Step 3. BOD of the undiluted sample.** 3.8 × 60 = 228 mg/L in 5 days."
+    - "**Step 4. BOD equation.** BOD at time t = L₀ × (1 − 10^(−Kt))."
+    - "**Step 5. Fraction exerted in 5 days.** K t = 0.1 × 5 = 0.5; 10^(−0.5) = 0.316; so the fraction is 1 − 0.316 = 0.684."
+    - "**Step 6. Ultimate BOD.** L₀ = 228 / 0.684 = 333 mg/L."
+  more:
+    - |
+      **In simple words:** BOD is how much oxygen the bacteria need to eat up the organic dirt in water. Sewage is so strong that it would use up all the oxygen in the bottle, so we dilute it a lot (60 times here), measure the small oxygen drop over 5 days, and multiply back. Ultimate BOD is what the bacteria would need if given unlimited time.
+    - |
+      **Why 5 days at 20 °C?** The test was standardised in Britain, where no river takes more than about 5 days to reach the sea. In 5 days roughly two-thirds of the carbonaceous BOD is exerted, and nitrifying bacteria have not yet started. **Hook: "BOD₅ ≈ two-thirds of ultimate."** For a valid test at least 2 mg/L of oxygen should be used up and at least 1 mg/L should remain.
+
+2025-050-q40:
+  a: |
+    **Population equivalent (PE):** the number of persons whose normal domestic sewage would have the same total BOD load as the given waste.
+
+    **PE = total BOD load per day / BOD contribution per person per day**
+
+    *(The 60 g per person per day in the question is taken as the per-capita BOD contribution; the wording "sewage quantity" refers to this.)*
+
+    **Given:** flow = 12 × 10⁶ L/day; BOD₅ = 200 mg/L; per-capita BOD = 60 g/day.
+
+    **Total BOD load**
+    = 12 × 10⁶ L/day × 200 mg/L
+    = 2400 × 10⁶ mg/day
+    = **2400 kg/day**
+
+    **Population equivalent**
+    = 2400 kg/day ÷ 0.060 kg/person/day
+    = **40,000 persons**
+
+    **Population equivalent = 40,000**
+
+    *Per-capita flow implied:* 12 × 10⁶ / 40,000 = 300 L/person/day.
+  steps:
+    - "**Step 1. Total BOD per day.** Multiply flow by concentration: 12,000,000 L × 200 mg/L = 2,400,000,000 mg."
+    - "**Step 2. Convert.** 2,400,000,000 mg = 2,400,000 g = 2400 kg per day."
+    - "**Step 3. One person's share.** 60 g = 0.06 kg of BOD per day."
+    - "**Step 4. Divide.** 2400 / 0.06 = 40,000."
+    - "**Step 5. State.** The sewage load is equal to that from 40,000 people."
+  more:
+    - |
+      **In simple words:** population equivalent is a way of expressing pollution in "number of people". If a dairy's waste has a PE of 5000, its waste pollutes as much as the household sewage of 5000 people. It lets us compare a factory with a town and decide how much each should pay for treatment.
+    - |
+      **Standard per-capita figures:** in Indian practice about 45–54 g of BOD per person per day is common; 60 g is used in European practice; 80 g per person per day is the textbook value for 5-day BOD in some books. Always use the figure given. **Hook: "PE = load ÷ one person's load."** Unit trick: mg/L × million litres per day = kg/day (200 × 12 = 2400).
