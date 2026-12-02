@@ -2,7 +2,7 @@
 
 - **Past papers analysed:** 1 (2021)
 - **Past questions extracted:** 20
-- **Syllabus:** not published separately; topics are taken from past papers
+- **Syllabus:** http://www.keralapsc.gov.in/sites/default/files/2021-01/syllabus_asst__professor_tamil.pdf
 
 ## Exam pattern
 
@@ -16,6 +16,23 @@ Descriptive paper (in Tamil) for Assistant Professor in Tamil. Covers Sangam and
 4. Revise each topic 1, 3, 7, 14 and 30 days after first study (spaced repetition). The schedule below does this for you.
 5. Every 5th day, write timed answers to mixed past questions (interleaving + exam rehearsal).
 See [METHOD.md](../../METHOD.md) for the science behind this.
+
+## Official syllabus coverage
+
+The PSC publishes a syllabus for this post (10 units). all 10 units have appeared in a past paper; nothing in the syllabus is untested.
+
+| # | Syllabus unit | Past questions | Notes in this guide |
+|---|---|---|---|
+| 1 | Ancient Literature (Sangam) | 9 | Sangam literature (சங்க இலக்கியம்), Epics and medieval literature, Thirukkural and ethics literature, Modern literature and criticism |
+| 2 | Epic Literature | 9 | Sangam literature (சங்க இலக்கியம்), Epics and medieval literature, Thirukkural and ethics literature, Modern literature and criticism |
+| 3 | Medieval and Bhakthi Literature | 9 | Sangam literature (சங்க இலக்கியம்), Epics and medieval literature, Thirukkural and ethics literature, Modern literature and criticism |
+| 4 | Modern Literature | 9 | Sangam literature (சங்க இலக்கியம்), Epics and medieval literature, Thirukkural and ethics literature, Modern literature and criticism |
+| 5 | Grammar | 7 | Grammar (இலக்கணம்) |
+| 6 | Linguistics and Comparative Grammar | 9 | Grammar (இலக்கணம்), Folklore and Dravidian linguistics |
+| 7 | Criticism | 4 | Modern literature and criticism |
+| 8 | History of Literature and of the Tamil Language | 9 | Sangam literature (சங்க இலக்கியம்), Epics and medieval literature, Thirukkural and ethics literature, Modern literature and criticism |
+| 9 | Comparative Literature | 9 | Sangam literature (சங்க இலக்கியம்), Epics and medieval literature, Thirukkural and ethics literature, Modern literature and criticism |
+| 10 | Folklore and Mass Communication | 2 | Folklore and Dravidian linguistics |
 
 ## Topics ranked by past-paper weight
 

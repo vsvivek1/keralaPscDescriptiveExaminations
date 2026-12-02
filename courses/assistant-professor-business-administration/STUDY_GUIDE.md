@@ -2,7 +2,7 @@
 
 - **Past papers analysed:** 1 (2021)
 - **Past questions extracted:** 17
-- **Syllabus:** not published separately; topics are taken from past papers
+- **Syllabus:** http://www.keralapsc.gov.in/sites/default/files/2020-12/ba.pdf
 
 ## Exam pattern
 
@@ -16,6 +16,23 @@ Assistant Professor (Collegiate Education) descriptive paper: about 20 questions
 4. Revise each topic 1, 3, 7, 14 and 30 days after first study (spaced repetition). The schedule below does this for you.
 5. Every 5th day, write timed answers to mixed past questions (interleaving + exam rehearsal).
 See [METHOD.md](../../METHOD.md) for the science behind this.
+
+## Official syllabus coverage
+
+The PSC publishes a syllabus for this post (10 units). all 10 units have appeared in a past paper; nothing in the syllabus is untested.
+
+| # | Syllabus unit | Past questions | Notes in this guide |
+|---|---|---|---|
+| 1 | Principles of Management and Organisational Behaviour | 5 | Management, HR and organisational behaviour |
+| 2 | Business Research Methods | 8 | Finance, marketing, IT and research |
+| 3 | Operations Management | 4 | Operations and quality |
+| 4 | Human Resource Management | 5 | Management, HR and organisational behaviour |
+| 5 | Marketing Management | 8 | Finance, marketing, IT and research |
+| 6 | Business Accounting and Financial Management | 8 | Finance, marketing, IT and research |
+| 7 | Management Information Systems | 8 | Finance, marketing, IT and research |
+| 8 | Strategic Management | 5 | Management, HR and organisational behaviour |
+| 9 | Quantitative Techniques and Operations Research | 4 | Operations and quality |
+| 10 | Managerial Economics and Business Laws | 5 | Management, HR and organisational behaviour |
 
 ## Topics ranked by past-paper weight
 

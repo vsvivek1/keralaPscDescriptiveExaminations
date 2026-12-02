@@ -2,7 +2,7 @@
 
 - **Past papers analysed:** 1 (2022)
 - **Past questions extracted:** 19
-- **Syllabus:** not published separately; topics are taken from past papers
+- **Syllabus:** http://www.keralapsc.gov.in/sites/default/files/2020-05/political-science.pdf
 
 ## Exam pattern
 
@@ -16,6 +16,24 @@ Assistant Professor (Collegiate Education) descriptive paper: about 20 questions
 4. Revise each topic 1, 3, 7, 14 and 30 days after first study (spaced repetition). The schedule below does this for you.
 5. Every 5th day, write timed answers to mixed past questions (interleaving + exam rehearsal).
 See [METHOD.md](../../METHOD.md) for the science behind this.
+
+## Official syllabus coverage
+
+The PSC publishes a syllabus for this post (11 units). 9 of the 11 units have appeared in a past paper; **2 have not**, and are marked *not yet asked*. Study those too: an unasked unit is overdue, not exempt.
+
+| # | Syllabus unit | Past questions | Notes in this guide |
+|---|---|---|---|
+| 1 | Indian Government and Politics | 8 | Indian government and international politics |
+| 2 | Modern Political Analysis and Political Sociology | 8 | Political theory and thought |
+| 3 | Modern Western Political Thought | 8 | Political theory and thought |
+| 4 | Theories of Comparative Politics | 8 | Indian government and international politics |
+| 5 | Theories and Concepts of Public Administration | 16 | Political theory and thought, Indian government and international politics |
+| 6 | Theories and Concepts of International Politics | 8 | Indian government and international politics |
+| 7 | Modern Indian Social and Political Ideas | 16 | Political theory and thought, Indian government and international politics, Education: society, community and inclusion |
+| 8 | Research Methodology | *not yet asked* | Education: research methods |
+| 9 | Contemporary Issues in World Politics | 8 | Indian government and international politics |
+| 10 | Teaching Aptitude and Research Methods | *not yet asked* | Education: research methods, Education: teaching, curriculum and teacher development |
+| 11 | Society and Politics in Kerala | 8 | Indian government and international politics, Education: society, community and inclusion |
 
 ## Topics ranked by past-paper weight
 

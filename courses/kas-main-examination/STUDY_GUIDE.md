@@ -2,7 +2,7 @@
 
 - **Past papers analysed:** 11 (2020, 2025)
 - **Past questions extracted:** 198
-- **Syllabus:** https://www.keralapsc.gov.in/sites/default/files/2020-08/syllabus-KAS-MAIN.pdf
+- **Syllabus:** http://www.keralapsc.gov.in/sites/default/files/2020-08/syllabus-KAS-MAIN.pdf
 
 ## Exam pattern
 
@@ -16,6 +16,10 @@ Three descriptive papers of 100 marks each (2 hours). Paper I: History of India,
 4. Revise each topic 1, 3, 7, 14 and 30 days after first study (spaced repetition). The schedule below does this for you.
 5. Every 5th day, write timed answers to mixed past questions (interleaving + exam rehearsal).
 See [METHOD.md](../../METHOD.md) for the science behind this.
+
+## Official syllabus coverage
+
+> Syllabus PDF is published but its text could not be extracted (scanned image, or a legacy non-Unicode font). Topics below are taken from the past papers; read the official PDF linked above alongside them.
 
 ## Topics ranked by past-paper weight
 

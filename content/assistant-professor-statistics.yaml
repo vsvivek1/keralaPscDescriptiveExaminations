@@ -92,3 +92,21 @@ topics:
     mindmap:
       Chains: [transition matrix, classification, stationary distribution]
       Processes: [Poisson process, birth-death, queues]
+  - name: "Statistics: mathematical methods"
+    keywords: [laplace transform, fourier, difference equation, numerical, interpolation, matrix algebra, eigen, quadratic form, generalised inverse, riemann, lebesgue, convergence of series]
+    covers: ["Mathematical Methods for Statistics"]
+    points:
+      - "Matrix algebra for statistics: rank, trace, idempotent matrices (P² = P, so eigenvalues 0 or 1, rank = trace), quadratic forms, positive definiteness; a dispersion matrix must be symmetric positive semi-definite."
+      - "Generalised (Moore-Penrose) inverse A⁻: AA⁻A = A; needed for normal equations X'Xβ = X'y when X is not of full rank, i.e. in every non-orthogonal design."
+      - "Spectral decomposition A = PΛP' for a real symmetric A, with P orthogonal; this is what makes principal component analysis and the distribution of quadratic forms work."
+      - "Cochran's theorem: if Q₁ + ... + Qₖ = Σz² with z ~ N(0, I) and Σrank(Qᵢ) = n, then the Qᵢ are independent chi-squares - the algebraic basis of every ANOVA table."
+      - "Real analysis needed: Riemann vs Lebesgue integration, monotone and dominated convergence theorems, Fatou's lemma; interchanging limit and expectation is justified by these, not by convenience."
+      - "Transforms: Laplace and Fourier transforms, and the characteristic function as a Fourier-Stieltjes transform; uniqueness and inversion theorems give the standard route to distributions of sums."
+      - "Difference and differential equations for Markov chains and birth-death processes; generating functions solve them."
+      - "Numerical methods: Newton-Raphson and Fisher scoring for maximum likelihood, numerical integration for Bayesian posteriors, interpolation formulae (Newton, Lagrange) in life tables and actuarial work."
+    mnemonic: "Four pillars - Matrices, Measure, Transforms, Numerics: 'My Mother Takes Notes'."
+    mindmap:
+      Matrix algebra: [rank and trace, idempotent, quadratic forms, g-inverse, spectral decomposition]
+      Real analysis: [Riemann vs Lebesgue, MCT and DCT, Fatou]
+      Transforms: [Laplace, Fourier, characteristic function]
+      Numerics: [Newton-Raphson, Fisher scoring, interpolation]

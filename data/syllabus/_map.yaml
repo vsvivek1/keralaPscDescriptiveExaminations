@@ -1,0 +1,160 @@
+# Hand-checked mapping: official syllabus unit -> the topics in content/<slug>.yaml
+# that teach it. Written by reading each PSC syllabus PDF against the notes.
+# An empty list means the unit is genuinely not covered by any topic yet;
+# the study guide then shows it as a gap rather than pretending otherwise.
+# Keyword matching is used only for units not listed here.
+
+assistant-professor-sanskrit-sahitya:
+  Linguistics: ["Sahitya: linguistics, Vedic and philosophy"]
+  Poetry: ["Sahitya: kavya and rupaka"]
+  Prose and Champu: ["Sahitya: kavya and rupaka"]
+  Drama: ["Sahitya: kavya and rupaka"]
+  Poetics: ["Sahitya: poetics (alankara sastra)"]
+  Dramaturgy: ["Sahitya: poetics (alankara sastra)", "Sahitya: kavya and rupaka"]
+  History of Sanskrit Literature: ["Sahitya: kavya and rupaka"]
+  Manuscriptology: ["Sahitya: manuscriptology and textual criticism"]
+  Sanskrit Grammar: ["Sahitya: linguistics, Vedic and philosophy"]
+  Six Systems of Indian Philosophy: ["Sahitya: linguistics, Vedic and philosophy"]
+
+assistant-professor-sanskrit-jyothisha:
+  "Jyothishavichara, Bhavabhalam, Grahavirya and Balarishta": ["Jyotisha: hora, muhurta and samhita"]
+  Ganitajyothisham: ["Jyotisha: ganita and siddhanta"]
+  Muhurtabhalanirdesa: ["Jyotisha: hora, muhurta and samhita"]
+  Prasnanustanam: ["Jyotisha: hora, muhurta and samhita"]
+  Grahanaganitham: ["Jyotisha: ganita and siddhanta"]
+  Samhithajyothisham: ["Jyotisha: hora, muhurta and samhita"]
+  Golaganitham: ["Jyotisha: ganita and siddhanta"]
+  Dasavichara: ["Jyotisha: hora, muhurta and samhita"]
+  "Poetry, Drama and Poetics": ["Jyotisha: prescribed kavya, drama and poetics"]
+  Linguistics and Vedic Literature: ["Jyotisha: linguistics and Vedic literature"]
+
+assistant-professor-sociology:
+  "Sociology, the discipline": ["Sociology: the discipline and its basic concepts"]
+  Basic Concepts in Sociology: ["Sociology: the discipline and its basic concepts"]
+  Classical Sociological Traditions: ["Sociological theory"]
+  Structure and Function in Sociological Theory: ["Sociological theory"]
+  Current Debates in Social Theory: ["Sociological theory"]
+  Introduction to Social Research Methods: ["Research methods"]
+  Advanced Social Research Methods: ["Research methods"]
+  Sociology of Indian Society: ["Indian society, family and caste"]
+  Sociology of Development: ["Sociology of development"]
+  Kerala Society: ["Indian society, family and caste"]
+
+assistant-professor-mathematics:
+  Linear Algebra: ["Maths: algebra"]
+  Real Analysis: ["Maths: analysis, topology and complex analysis"]
+  Real Analysis (continued): ["Maths: analysis, topology and complex analysis"]
+  Abstract Algebra: ["Maths: algebra"]
+  Abstract Algebra (continued): ["Maths: algebra"]
+  Topology: ["Maths: analysis, topology and complex analysis"]
+  Complex Analysis: ["Maths: analysis, topology and complex analysis"]
+  Functional Analysis: ["Maths: functional analysis"]
+  Ordinary and Partial Differential Equations: ["Maths: differential equations and number theory"]
+  Theory of Numbers: ["Maths: differential equations and number theory"]
+
+assistant-professor-physics:
+  Classical Mechanics: ["Physics: classical and quantum mechanics"]
+  Mathematical methods and group theory: ["Physics: electronics, optics and mathematical methods"]
+  Electronics: ["Physics: electronics, optics and mathematical methods"]
+  Quantum Mechanics: ["Physics: classical and quantum mechanics"]
+  Statistical mechanics: ["Physics: statistical, solid state and nuclear"]
+  Nuclear and particle Physics: ["Physics: statistical, solid state and nuclear"]
+  Solid State Physics: ["Physics: statistical, solid state and nuclear"]
+  Atomic and molecular Spectroscopy: ["Physics: atomic and molecular spectroscopy"]
+  Microprocessor: ["Physics: electronics, optics and mathematical methods"]
+  Lasers and fibre Optics: ["Physics: electronics, optics and mathematical methods"]
+
+assistant-professor-psychology:
+  Attention and Perception: ["Cognitive and biological psychology"]
+  Cognition and Memory: ["Cognitive and biological psychology"]
+  Intelligence: ["Cognitive and biological psychology"]
+  Learning: ["Cognitive and biological psychology"]
+  Motivation and Emotion: ["Cognitive and biological psychology"]
+  Psychometry and Research Methodology: ["Psychological research and measurement"]
+  Personality: ["Personality, social and clinical psychology"]
+  Social perception: ["Personality, social and clinical psychology"]
+  Psychopathology: ["Personality, social and clinical psychology"]
+  Applied Psychology: ["Psychology: applied and organisational psychology"]
+
+assistant-professor-zoology:
+  "Systematics, Animal Diversity, Ethology and Evolution": ["Systematics and animal diversity", "Genetics, evolution and reproduction"]
+  Research Methodology and Biostatistics: ["Scientific method and biostatistics"]
+  Biophysics and Instrumentation: ["Zoology: biophysics and instrumentation"]
+  "Biochemistry, Physiology and Immunology": ["Biochemistry and cell biology", "Physiology and endocrinology", "Immunology and biotechnology"]
+  "Cell Biology, Molecular Biology and Bioinformatics": ["Biochemistry and cell biology"]
+  Developmental Biology and Genetics: ["Genetics, evolution and reproduction"]
+  Ecology and Biodiversity Conservation: ["Ecology, behaviour and conservation"]
+  Microbiology and Biotechnology: ["Immunology and biotechnology"]
+  "Economic Zoology, Entomology, Fisheries and Wildlife Biology": ["Zoology: economic zoology, entomology and fisheries"]
+  Recent Developments in Zoology: ["Zoology: recent developments"]
+
+assistant-professor-home-science:
+  Human Physiology: ["Home science: human physiology and nutritional biochemistry"]
+  Medical Nutrition Therapy: ["Home science: medical nutrition therapy and sports nutrition"]
+  Food Microbiology and Sanitation: ["Food, nutrition and health"]
+  Research Methodology and Statistical Tools: ["Child development, management and research"]
+  Food Science: ["Food, nutrition and health"]
+  Nutrition through Life Cycle: ["Food, nutrition and health"]
+  Food Technology: ["Food, nutrition and health"]
+  Food Safety and Quality Assurance: ["Food, nutrition and health"]
+  Public Health Nutrition: ["Extension, community development and gender", "Food, nutrition and health"]
+  Sports Nutrition: ["Home science: medical nutrition therapy and sports nutrition"]
+  Nutritional Biochemistry: ["Home science: human physiology and nutritional biochemistry"]
+
+assistant-professor-travel-and-tourism:
+  "Key Components of Tourism: attractions, accommodation, transportation, documentation": ["Tourism concepts and products"]
+  "Tourism Products and Cultural Tourism; World Heritage Sites in India": ["Tourism concepts and products", "Sustainable, MICE and heritage tourism"]
+  "Types of accommodation: classification, categorization and ownership": ["Tourism: accommodation and hospitality"]
+  Travel Geography: ["Tourism concepts and products"]
+  Travel Agency and Tour Operation business: ["Travel agency and tour operations"]
+  Information Technology and the Tourism Industry: ["Travel agency and tour operations"]
+  Ecotourism: ["Sustainable, MICE and heritage tourism"]
+  Business tourism and Event Management (MICE): ["Sustainable, MICE and heritage tourism"]
+  Tourism Marketing: ["Destination management and marketing"]
+  Civil Aviation and Airport Management: ["Aviation and travel formalities"]
+
+assistant-professor-history:
+  Historiography: ["History: historiography"]
+  Research Methodology: ["History: historiography"]
+  World History: ["History: modern India and world"]
+  Early India: ["History: ancient and medieval India"]
+  Medieval India: ["History: ancient and medieval India"]
+  Modern India: ["History: modern India and world"]
+  Contemporary India: ["History: modern India and world"]
+  South India: ["History: ancient and medieval India"]
+  Pre-Modern Kerala: ["History: Kerala history"]
+  Modern Kerala: ["History: Kerala history"]
+
+assistant-professor-commerce:
+  Research Methodology and Quantitative Techniques: ["Management, economy and law"]
+  "Financial Markets and Services, Investment Management": ["Finance and investment"]
+  Portfolio Management and Derivatives: ["Finance and investment"]
+  Income Tax and Goods and Service Tax: ["Accounting and taxation"]
+  Advanced Cost and Management Accounting: ["Accounting and taxation"]
+  Corporate Financial Accounting and Reporting: ["Accounting and taxation"]
+  International Business and Finance: ["Management, economy and law"]
+
+assistant-professor-business-administration:
+  Principles of Management and Organisational Behaviour: ["Management, HR and organisational behaviour"]
+  Business Research Methods: ["Finance, marketing, IT and research"]
+  Operations Management: ["Operations and quality"]
+  Human Resource Management: ["Management, HR and organisational behaviour"]
+  Marketing Management: ["Finance, marketing, IT and research"]
+  Business Accounting and Financial Management: ["Finance, marketing, IT and research"]
+  Management Information Systems: ["Finance, marketing, IT and research"]
+  Strategic Management: ["Management, HR and organisational behaviour"]
+  Quantitative Techniques and Operations Research: ["Operations and quality"]
+  Managerial Economics and Business Laws: ["Management, HR and organisational behaviour"]
+
+assistant-professor-statistics:
+  Mathematical Methods for Statistics: ["Statistics: mathematical methods"]
+
+assistant-professor-urdu:
+  "Urdu zaban ki thareekh (history of the Urdu language)": ["Urdu prose and literary movements"]
+  "Urdu shairi ke mukhtalif dabistan (schools of Urdu poetry)": ["Urdu poetry and prosody"]
+  "Urdu shairi ke aham asnaf (1)": ["Urdu poetry and prosody"]
+  "Urdu shairi ke aham asnaf (2)": ["Urdu poetry and prosody"]
+  "Urdu nasar ke aham asnaf (1)": ["Urdu prose and literary movements"]
+  "Urdu nasar ke aham asnaf (2)": ["Urdu prose and literary movements"]
+  Urdu ke deegar asnaf-e-nasar: ["Urdu prose and literary movements"]
+  "Qawaid (grammar)": ["Urdu: qawaid (grammar)"]

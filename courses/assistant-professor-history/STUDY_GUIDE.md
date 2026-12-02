@@ -2,7 +2,7 @@
 
 - **Past papers analysed:** 1 (2021)
 - **Past questions extracted:** 18
-- **Syllabus:** not published separately; topics are taken from past papers
+- **Syllabus:** http://www.keralapsc.gov.in/sites/default/files/2020-11/assistant_professor_in_history.pdf
 
 ## Exam pattern
 
@@ -16,6 +16,23 @@ Assistant Professor (Collegiate Education) descriptive paper: about 20 questions
 4. Revise each topic 1, 3, 7, 14 and 30 days after first study (spaced repetition). The schedule below does this for you.
 5. Every 5th day, write timed answers to mixed past questions (interleaving + exam rehearsal).
 See [METHOD.md](../../METHOD.md) for the science behind this.
+
+## Official syllabus coverage
+
+The PSC publishes a syllabus for this post (10 units). all 10 units have appeared in a past paper; nothing in the syllabus is untested.
+
+| # | Syllabus unit | Past questions | Notes in this guide |
+|---|---|---|---|
+| 1 | Historiography | 2 | History: historiography |
+| 2 | Research Methodology | 2 | History: historiography |
+| 3 | World History | 6 | History: modern India and world |
+| 4 | Early India | 5 | History: ancient and medieval India |
+| 5 | Medieval India | 5 | History: ancient and medieval India |
+| 6 | Modern India | 6 | History: modern India and world |
+| 7 | Contemporary India | 6 | History: modern India and world |
+| 8 | South India | 5 | History: ancient and medieval India |
+| 9 | Pre-Modern Kerala | 4 | History: Kerala history |
+| 10 | Modern Kerala | 4 | History: Kerala history |
 
 ## Topics ranked by past-paper weight
 

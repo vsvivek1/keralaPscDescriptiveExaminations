@@ -2,7 +2,7 @@
 
 - **Past papers analysed:** 1 (2021)
 - **Past questions extracted:** 21
-- **Syllabus:** not published separately; topics are taken from past papers
+- **Syllabus:** http://www.keralapsc.gov.in/sites/default/files/2020-05/chemistry.pdf
 
 ## Exam pattern
 
@@ -16,6 +16,23 @@ Assistant Professor (Collegiate Education) descriptive paper: about 20 questions
 4. Revise each topic 1, 3, 7, 14 and 30 days after first study (spaced repetition). The schedule below does this for you.
 5. Every 5th day, write timed answers to mixed past questions (interleaving + exam rehearsal).
 See [METHOD.md](../../METHOD.md) for the science behind this.
+
+## Official syllabus coverage
+
+The PSC publishes a syllabus for this post (10 units). all 10 units have appeared in a past paper; nothing in the syllabus is untested.
+
+| # | Syllabus unit | Past questions | Notes in this guide |
+|---|---|---|---|
+| 1 | Inorganic Chemistry-1 | 8 | Inorganic and spectroscopy |
+| 2 | Inorganic Chemistry-2 | 8 | Inorganic and spectroscopy |
+| 3 | Inorganic Chemistry-3 | 8 | Inorganic and spectroscopy |
+| 4 | Organic Chemistry-1 | 14 | Inorganic and spectroscopy, Organic chemistry and mechanisms |
+| 5 | Organic Chemistry-2 | 14 | Inorganic and spectroscopy, Organic chemistry and mechanisms |
+| 6 | Organic Chemistry-3 | 14 | Inorganic and spectroscopy, Organic chemistry and mechanisms |
+| 7 | Physical Chemistry-1 | 3 | Physical chemistry |
+| 8 | Physical Chemistry-2 | 3 | Physical chemistry |
+| 9 | Physical Chemistry-3 | 3 | Physical chemistry |
+| 10 | Analytical, Environmental, Material and Supramolecular chemistry | 9 | Organic chemistry and mechanisms, Physical chemistry |
 
 ## Topics ranked by past-paper weight
 

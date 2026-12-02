@@ -2,7 +2,7 @@
 
 - **Past papers analysed:** 1 (2021)
 - **Past questions extracted:** 20
-- **Syllabus:** not published separately; topics are taken from past papers
+- **Syllabus:** http://www.keralapsc.gov.in/sites/default/files/2020-05/Commerce.pdf
 
 ## Exam pattern
 
@@ -16,6 +16,20 @@ Assistant Professor (Collegiate Education) descriptive paper: about 20 questions
 4. Revise each topic 1, 3, 7, 14 and 30 days after first study (spaced repetition). The schedule below does this for you.
 5. Every 5th day, write timed answers to mixed past questions (interleaving + exam rehearsal).
 See [METHOD.md](../../METHOD.md) for the science behind this.
+
+## Official syllabus coverage
+
+The PSC publishes a syllabus for this post (7 units). all 7 units have appeared in a past paper; nothing in the syllabus is untested.
+
+| # | Syllabus unit | Past questions | Notes in this guide |
+|---|---|---|---|
+| 1 | Research Methodology and Quantitative Techniques | 9 | Management, economy and law |
+| 2 | Financial Markets and Services, Investment Management | 6 | Finance and investment |
+| 3 | Portfolio Management and Derivatives | 6 | Finance and investment |
+| 4 | Income Tax and Goods and Service Tax | 5 | Accounting and taxation |
+| 5 | Advanced Cost and Management Accounting | 5 | Accounting and taxation |
+| 6 | Corporate Financial Accounting and Reporting | 5 | Accounting and taxation |
+| 7 | International Business and Finance | 9 | Management, economy and law |
 
 ## Topics ranked by past-paper weight
 

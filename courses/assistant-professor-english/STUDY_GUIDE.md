@@ -2,7 +2,7 @@
 
 - **Past papers analysed:** 3 (2020, 2023, 2024)
 - **Past questions extracted:** 58
-- **Syllabus:** not published separately; topics are taken from past papers
+- **Syllabus:** http://www.keralapsc.gov.in/sites/default/files/2020-03/Revised%20Syllabus%20_%20Asst.%20Professor%20English.pdf
 
 ## Exam pattern
 
@@ -16,6 +16,27 @@ Assistant Professor (Collegiate Education) descriptive paper: about 20 questions
 4. Revise each topic 1, 3, 7, 14 and 30 days after first study (spaced repetition). The schedule below does this for you.
 5. Every 5th day, write timed answers to mixed past questions (interleaving + exam rehearsal).
 See [METHOD.md](../../METHOD.md) for the science behind this.
+
+## Official syllabus coverage
+
+The PSC publishes a syllabus for this post (14 units). 13 of the 14 units have appeared in a past paper; **1 has not**, and is marked *not yet asked*. Study those too: an unasked unit is overdue, not exempt.
+
+| # | Syllabus unit | Past questions | Notes in this guide |
+|---|---|---|---|
+| 1 | Early English literature to the 18th century: detailed study | 51 | English: poetry (Renaissance to Victorian), English: drama, English: fiction and prose, English: literary theory and criticism, English: linguistics and ELT |
+| 2 | Early English literature to the 18th century: non-detailed study | 51 | English: poetry (Renaissance to Victorian), English: drama, English: fiction and prose, English: literary theory and criticism, English: linguistics and ELT |
+| 3 | Romantic and Victorian poetry: detailed study | 8 | English: poetry (Renaissance to Victorian) |
+| 4 | Romantic and Victorian prose and drama | 25 | English: poetry (Renaissance to Victorian), English: drama, English: fiction and prose |
+| 5 | Twentieth-century British poetry: detailed study | 8 | English: poetry (Renaissance to Victorian) |
+| 6 | Twentieth-century British prose, fiction and criticism | 21 | English: fiction and prose, English: literary theory and criticism, Education: research methods |
+| 7 | Indian writing in English: poetry, detailed study | 51 | English: poetry (Renaissance to Victorian), English: drama, English: fiction and prose, English: literary theory and criticism, English: linguistics and ELT |
+| 8 | Indian writing in English: drama and fiction | 51 | English: poetry (Renaissance to Victorian), English: drama, English: fiction and prose, English: literary theory and criticism, English: linguistics and ELT |
+| 9 | American literature: poetry, detailed study | 8 | English: poetry (Renaissance to Victorian) |
+| 10 | American literature: prose and drama | 17 | English: drama, English: fiction and prose |
+| 11 | History of the English language, phonetics and phonology | 52 | English: poetry (Renaissance to Victorian), English: drama, English: fiction and prose, English: literary theory and criticism, English: linguistics and ELT, Education: learner development and psychology |
+| 12 | English Language Teaching (ELT) | 53 | English: poetry (Renaissance to Victorian), English: drama, English: fiction and prose, English: literary theory and criticism, English: linguistics and ELT, Education: learner development and psychology, Education: teaching, curriculum and teacher development |
+| 13 | Classical and English literary criticism | 51 | English: poetry (Renaissance to Victorian), English: drama, English: fiction and prose, English: literary theory and criticism, English: linguistics and ELT, Education: research methods |
+| 14 | Cultural studies and contemporary theory | *not yet asked* | Education: society, community and inclusion |
 
 ## Topics ranked by past-paper weight
 

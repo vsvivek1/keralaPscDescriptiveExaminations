@@ -2,7 +2,7 @@
 
 - **Past papers analysed:** 2 (2020, 2022)
 - **Past questions extracted:** 36
-- **Syllabus:** not published separately; topics are taken from past papers
+- **Syllabus:** http://www.keralapsc.gov.in/sites/default/files/2020-03/Asst.%20Professor%20Malayalam%20Syllabus_0.pdf
 
 ## Exam pattern
 
@@ -16,6 +16,10 @@ Assistant Professor (Collegiate Education) descriptive paper: about 20 questions
 4. Revise each topic 1, 3, 7, 14 and 30 days after first study (spaced repetition). The schedule below does this for you.
 5. Every 5th day, write timed answers to mixed past questions (interleaving + exam rehearsal).
 See [METHOD.md](../../METHOD.md) for the science behind this.
+
+## Official syllabus coverage
+
+> Syllabus PDF is published but its text could not be extracted (scanned image, or a legacy non-Unicode font). Topics below are taken from the past papers; read the official PDF linked above alongside them.
 
 ## Topics ranked by past-paper weight
 

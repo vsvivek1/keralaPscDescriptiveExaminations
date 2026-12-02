@@ -40,3 +40,23 @@ topics:
       Linguistics: [semantic change, Fortunatov, TG grammar]
       Vedic: [Brahmanas, Upanishads]
       Method: [textual criticism]
+  - name: "Sahitya: manuscriptology and textual criticism"
+    keywords: [manuscriptology, manuscript, palaeography, codicology, textual criticism, recension, stemma, lectio difficilior, colophon, scribal error, grantha, palm leaf, critical edition, apparatus, lacuna]
+    covers: ["Manuscriptology"]
+    points:
+      - "Manuscriptology is the study of the manuscript as a physical object (codicology), its script (palaeography) and its text (textual criticism). India holds an estimated five million manuscripts, the largest such body anywhere; the National Mission for Manuscripts (2003) surveys and digitises them."
+      - "Writing materials: palm leaf (tala patra, in the south, written with a stylus and the grooves rubbed with lamp black), birch bark (bhurja patra, Kashmir), paper from about the 12th century, and copper plates for grants. Scripts to read: Devanagari, Sarada, Newari, Bengali, Grantha, Malayalam, Telugu, Kannada, Nandinagari."
+      - "Parts of a manuscript: mangalacharana at the start, the text, the colophon (pushpika) at the end, which names the scribe, the patron, the date and sometimes the place. The colophon is the single most useful element for dating, and it is the scribe's statement, not the author's."
+      - "Catalogues the candidate must be able to name: Aufrecht's *Catalogus Catalogorum*, the *New Catalogus Catalogorum* (Madras University), and the descriptive catalogues of the Bhandarkar Oriental Research Institute, the Oriental Research Institute Mysore, and the Oriental Research Institute and Manuscripts Library, Thiruvananthapuram."
+      - "Textual criticism, the method of Karl Lachmann as adapted for Sanskrit by V. S. Sukthankar in the Mahabharata critical edition: collate the witnesses, classify them into recensions and families, draw the stemma codicum, then reconstruct the archetype."
+      - "Scribal errors are classified as haplography (writing once what occurs twice), dittography (writing twice what occurs once), lacuna (omission), interpolation, metathesis, eye-skip (saut du meme au meme), and the substitution of a familiar word for an unfamiliar one."
+      - "The two governing canons: *lectio difficilior potior*, the harder reading is the better one, because a scribe simplifies rather than complicates; and *utrum in alterum abiturum erat*, which reading would have given rise to the other. Readings are weighed, not counted, since many copies of one bad exemplar are still one witness."
+      - "A critical edition presents the constituted text with a critical apparatus below it: the sigla of the manuscripts, the variant readings, and the editor's conjectures, marked off so that a reader can reject the editor's judgement and still use the evidence."
+    mnemonic: "Four stages of editing: Collate, Classify, Stemma, Constitute - 'Collect, Class, Stem, Construct'. And the one rule to remember: the harder reading wins."
+    mindmap:
+      Materials and scripts: [palm leaf, birch bark, paper, Grantha, Sarada, Nandinagari]
+      Parts: [mangalacharana, text, colophon or pushpika]
+      Catalogues: [Aufrecht, New Catalogus Catalogorum, BORI, ORI Mysore, ORIML Trivandrum]
+      Method: [collation, recension, stemma, archetype, Sukthankar]
+      Errors: [haplography, dittography, lacuna, interpolation, eye-skip]
+      Canons: [lectio difficilior, weigh not count, critical apparatus]

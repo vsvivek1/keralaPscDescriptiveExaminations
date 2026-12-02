@@ -2,7 +2,7 @@
 
 - **Past papers analysed:** 2 (2021, 2025)
 - **Past questions extracted:** 50
-- **Syllabus:** http://www.keralapsc.gov.in/sites/default/files/2020-08/AIO.pdf ; https://www.keralapsc.gov.in/sites/default/files/2025-01/assistant_informtion_officer___main_exam_des.pdf
+- **Syllabus:** http://www.keralapsc.gov.in/sites/default/files/2020-08/AIO.pdf
 
 ## Exam pattern
 
@@ -16,6 +16,10 @@ Descriptive main exam for Assistant Information Officer in the Information and P
 4. Revise each topic 1, 3, 7, 14 and 30 days after first study (spaced repetition). The schedule below does this for you.
 5. Every 5th day, write timed answers to mixed past questions (interleaving + exam rehearsal).
 See [METHOD.md](../../METHOD.md) for the science behind this.
+
+## Official syllabus coverage
+
+> Syllabus PDF is published but its text could not be extracted (scanned image, or a legacy non-Unicode font). Topics below are taken from the past papers; read the official PDF linked above alongside them.
 
 ## Topics ranked by past-paper weight
 

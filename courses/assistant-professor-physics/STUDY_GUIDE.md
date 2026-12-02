@@ -2,7 +2,7 @@
 
 - **Past papers analysed:** 1 (2021)
 - **Past questions extracted:** 21
-- **Syllabus:** not published separately; topics are taken from past papers
+- **Syllabus:** http://www.keralapsc.gov.in/sites/default/files/2020-03/Syllabus%20Assistant%20Professor%20Physics_0.pdf
 
 ## Exam pattern
 
@@ -17,6 +17,23 @@ Assistant Professor (Collegiate Education) descriptive paper: about 20 questions
 5. Every 5th day, write timed answers to mixed past questions (interleaving + exam rehearsal).
 See [METHOD.md](../../METHOD.md) for the science behind this.
 
+## Official syllabus coverage
+
+The PSC publishes a syllabus for this post (10 units). 9 of the 10 units have appeared in a past paper; **1 has not**, and is marked *not yet asked*. Study those too: an unasked unit is overdue, not exempt.
+
+| # | Syllabus unit | Past questions | Notes in this guide |
+|---|---|---|---|
+| 1 | Classical Mechanics | 4 | Physics: classical and quantum mechanics |
+| 2 | Mathematical methods and group theory | 10 | Physics: electronics, optics and mathematical methods |
+| 3 | Electronics | 10 | Physics: electronics, optics and mathematical methods |
+| 4 | Quantum Mechanics | 4 | Physics: classical and quantum mechanics |
+| 5 | Statistical mechanics | 7 | Physics: statistical, solid state and nuclear |
+| 6 | Nuclear and particle Physics | 7 | Physics: statistical, solid state and nuclear |
+| 7 | Solid State Physics | 7 | Physics: statistical, solid state and nuclear |
+| 8 | Atomic and molecular Spectroscopy | *not yet asked* | Physics: atomic and molecular spectroscopy |
+| 9 | Microprocessor | 10 | Physics: electronics, optics and mathematical methods |
+| 10 | Lasers and fibre Optics | 10 | Physics: electronics, optics and mathematical methods |
+
 ## Topics ranked by past-paper weight
 
 | Rank | Topic | Questions | Marks |
@@ -24,6 +41,7 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 | 1 | Physics: electronics, optics and mathematical methods | 10 | 41 |
 | 2 | Physics: statistical, solid state and nuclear | 7 | 28 |
 | 3 | Physics: classical and quantum mechanics | 4 | 16 |
+| 4 | Physics: atomic and molecular spectroscopy | 0 | 0 |
 
 ## 1. Physics: electronics, optics and mathematical methods
 
@@ -135,20 +153,65 @@ mindmap
 - [2021] Let (൧, 9] be canonical variables. Check whether the following transformations are canonical ര 1 a) (Q, P) = (q tan p, log (sin p)) b) (Q, P) = (2, q ) (4 marks)
 - [2021] Find the values of a and b for which the force F =(axy +z°)i +x’) +bxz’k is conservative (4 marks)
 
+## 4. Physics: atomic and molecular spectroscopy
+
+### Key points
+
+- One-electron atom: fine structure from spin-orbit coupling scales as α²; the Lamb shift and hyperfine structure (nuclear spin) are smaller still. Order of magnitude: gross structure ~ eV, fine ~ 10⁻⁴ eV, hyperfine ~ 10⁻⁶ eV.
+- Many-electron atoms: Russell-Saunders (LS) coupling for light atoms, jj coupling for heavy ones. Term symbol ²ᔆ⁺¹L_J; Hund's rules - maximum S, then maximum L, then J = |L−S| for a less than half-filled shell and J = L+S for more than half-filled.
+- Selection rules for electric dipole transitions: ΔJ = 0, ±1 (not 0→0), ΔL = ±1, ΔS = 0, parity must change (Laporte rule).
+- Zeeman effect: normal (singlet, three lines, ΔM_L = 0, ±1) and anomalous (S ≠ 0, splitting by the Lande g-factor g = 1 + [J(J+1) + S(S+1) − L(L+1)] / 2J(J+1)). At high field LS coupling breaks and the Paschen-Back effect appears. Stark effect: linear in hydrogen (degenerate levels), quadratic otherwise.
+- Rotational spectra: rigid rotor E_J = BJ(J+1) with B = h/8π²cI, so lines are equally spaced by 2B and the moment of inertia, hence bond length, is read off directly. Centrifugal distortion adds −DJ²(J+1)². Selection rule ΔJ = ±1 and a permanent dipole is required, so homonuclear diatomics show no microwave spectrum.
+- Vibrational spectra: harmonic oscillator E_v = (v + ½)hν, anharmonicity gives overtones and convergence; ΔV = ±1 plus a changing dipole moment for infrared activity. Rotation-vibration gives P, Q and R branches.
+- Raman spectroscopy depends on a change of polarisability, not dipole moment, so it is complementary to infrared; Stokes and anti-Stokes lines, and the rule of mutual exclusion in centrosymmetric molecules.
+- Electronic spectra: Franck-Condon principle (vertical transitions, since nuclei are effectively fixed during an electronic transition); fluorescence vs phosphorescence. Magnetic resonance: NMR (chemical shift, spin-spin coupling) and ESR (g-value, hyperfine splitting).
+
+### Mnemonic
+
+> What each technique needs: IR needs a changing dipole, Raman a changing polarisability, microwave a permanent dipole - 'Dipole changes, Polarisability changes, Dipole exists'.
+
+### Mind map
+
+```mermaid
+mindmap
+  root((Physics: atomic and molecular spectroscopy))
+    Atomic structure
+      fine structure
+      hyperfine
+      term symbols
+      Hund's rules
+    Fields
+      Zeeman
+      Paschen-Back
+      Stark
+      Lande g
+    Molecular
+      rotational 2B spacing
+      vibrational
+      Raman
+      Franck-Condon
+    Resonance
+      NMR
+      ESR
+```
+
 ## 30-day spaced-repetition schedule
 
 - **Day 1:** LEARN: Physics: electronics, optics and mathematical methods (read notes, draw the mind map from memory, write 1 answer)
 - **Day 2:** LEARN: Physics: statistical, solid state and nuclear (read notes, draw the mind map from memory, write 1 answer); REVISE: Physics: electronics, optics and mathematical methods (recall points blank-page, then check; flashcards)
 - **Day 3:** LEARN: Physics: classical and quantum mechanics (read notes, draw the mind map from memory, write 1 answer); REVISE: Physics: statistical, solid state and nuclear (recall points blank-page, then check; flashcards)
-- **Day 4:** REVISE: Physics: electronics, optics and mathematical methods (recall points blank-page, then check; flashcards); REVISE: Physics: classical and quantum mechanics (recall points blank-page, then check; flashcards)
-- **Day 5:** REVISE: Physics: statistical, solid state and nuclear (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
+- **Day 4:** LEARN: Physics: atomic and molecular spectroscopy (read notes, draw the mind map from memory, write 1 answer); REVISE: Physics: electronics, optics and mathematical methods (recall points blank-page, then check; flashcards); REVISE: Physics: classical and quantum mechanics (recall points blank-page, then check; flashcards)
+- **Day 5:** REVISE: Physics: statistical, solid state and nuclear (recall points blank-page, then check; flashcards); REVISE: Physics: atomic and molecular spectroscopy (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
 - **Day 6:** REVISE: Physics: classical and quantum mechanics (recall points blank-page, then check; flashcards)
+- **Day 7:** REVISE: Physics: atomic and molecular spectroscopy (recall points blank-page, then check; flashcards)
 - **Day 8:** REVISE: Physics: electronics, optics and mathematical methods (recall points blank-page, then check; flashcards)
 - **Day 9:** REVISE: Physics: statistical, solid state and nuclear (recall points blank-page, then check; flashcards)
 - **Day 10:** REVISE: Physics: classical and quantum mechanics (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
+- **Day 11:** REVISE: Physics: atomic and molecular spectroscopy (recall points blank-page, then check; flashcards)
 - **Day 15:** REVISE: Physics: electronics, optics and mathematical methods (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
 - **Day 16:** REVISE: Physics: statistical, solid state and nuclear (recall points blank-page, then check; flashcards)
 - **Day 17:** REVISE: Physics: classical and quantum mechanics (recall points blank-page, then check; flashcards)
+- **Day 18:** REVISE: Physics: atomic and molecular spectroscopy (recall points blank-page, then check; flashcards)
 - **Day 20:** MOCK: timed answer-writing, 5 past questions mixed from all topics
 - **Day 25:** MOCK: timed answer-writing, 5 past questions mixed from all topics
 - **Day 30:** MOCK: timed answer-writing, 5 past questions mixed from all topics

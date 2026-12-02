@@ -41,3 +41,21 @@ topics:
       Electronics: [diodes, op-amps, 8085]
       Optics: [fibres, lasers]
       Maths: [Cauchy theorem, Legendre polynomials]
+  - name: "Physics: atomic and molecular spectroscopy"
+    keywords: [spectroscopy, zeeman, stark, paschen-back, term symbol, russell-saunders, hund, fine structure, hyperfine, rotational spectra, vibrational, raman, nmr, esr, franck-condon, selection rule]
+    covers: ["Atomic and molecular Spectroscopy"]
+    points:
+      - "One-electron atom: fine structure from spin-orbit coupling scales as α²; the Lamb shift and hyperfine structure (nuclear spin) are smaller still. Order of magnitude: gross structure ~ eV, fine ~ 10⁻⁴ eV, hyperfine ~ 10⁻⁶ eV."
+      - "Many-electron atoms: Russell-Saunders (LS) coupling for light atoms, jj coupling for heavy ones. Term symbol ²ᔆ⁺¹L_J; Hund's rules - maximum S, then maximum L, then J = |L−S| for a less than half-filled shell and J = L+S for more than half-filled."
+      - "Selection rules for electric dipole transitions: ΔJ = 0, ±1 (not 0→0), ΔL = ±1, ΔS = 0, parity must change (Laporte rule)."
+      - "Zeeman effect: normal (singlet, three lines, ΔM_L = 0, ±1) and anomalous (S ≠ 0, splitting by the Lande g-factor g = 1 + [J(J+1) + S(S+1) − L(L+1)] / 2J(J+1)). At high field LS coupling breaks and the Paschen-Back effect appears. Stark effect: linear in hydrogen (degenerate levels), quadratic otherwise."
+      - "Rotational spectra: rigid rotor E_J = BJ(J+1) with B = h/8π²cI, so lines are equally spaced by 2B and the moment of inertia, hence bond length, is read off directly. Centrifugal distortion adds −DJ²(J+1)². Selection rule ΔJ = ±1 and a permanent dipole is required, so homonuclear diatomics show no microwave spectrum."
+      - "Vibrational spectra: harmonic oscillator E_v = (v + ½)hν, anharmonicity gives overtones and convergence; ΔV = ±1 plus a changing dipole moment for infrared activity. Rotation-vibration gives P, Q and R branches."
+      - "Raman spectroscopy depends on a change of polarisability, not dipole moment, so it is complementary to infrared; Stokes and anti-Stokes lines, and the rule of mutual exclusion in centrosymmetric molecules."
+      - "Electronic spectra: Franck-Condon principle (vertical transitions, since nuclei are effectively fixed during an electronic transition); fluorescence vs phosphorescence. Magnetic resonance: NMR (chemical shift, spin-spin coupling) and ESR (g-value, hyperfine splitting)."
+    mnemonic: "What each technique needs: IR needs a changing dipole, Raman a changing polarisability, microwave a permanent dipole - 'Dipole changes, Polarisability changes, Dipole exists'."
+    mindmap:
+      Atomic structure: [fine structure, hyperfine, term symbols, Hund's rules]
+      Fields: [Zeeman, Paschen-Back, Stark, Lande g]
+      Molecular: [rotational 2B spacing, vibrational, Raman, Franck-Condon]
+      Resonance: [NMR, ESR]

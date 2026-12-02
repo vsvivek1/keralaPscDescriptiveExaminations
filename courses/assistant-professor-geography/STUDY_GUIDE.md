@@ -2,7 +2,7 @@
 
 - **Past papers analysed:** 2 (2020, 2023)
 - **Past questions extracted:** 42
-- **Syllabus:** not published separately; topics are taken from past papers
+- **Syllabus:** http://www.keralapsc.gov.in/sites/default/files/2020-03/Asst.%20Prof.%20in%20Geography%20syllabus_0.pdf
 
 ## Exam pattern
 
@@ -16,6 +16,23 @@ Assistant Professor (Collegiate Education) descriptive paper: about 20 questions
 4. Revise each topic 1, 3, 7, 14 and 30 days after first study (spaced repetition). The schedule below does this for you.
 5. Every 5th day, write timed answers to mixed past questions (interleaving + exam rehearsal).
 See [METHOD.md](../../METHOD.md) for the science behind this.
+
+## Official syllabus coverage
+
+The PSC publishes a syllabus for this post (10 units). all 10 units have appeared in a past paper; nothing in the syllabus is untested.
+
+| # | Syllabus unit | Past questions | Notes in this guide |
+|---|---|---|---|
+| 1 | Concepts and Trends in Geography | 33 | Geography: geomorphology and climatology, Geography: oceanography, hydrology and environment, Geography: human, economic and urban geography, Geography: cartography, remote sensing and GIS |
+| 2 | Geomorphology | 12 | Geography: geomorphology and climatology |
+| 3 | Climatology | 12 | Geography: geomorphology and climatology |
+| 4 | Environmental Geography | 33 | Geography: geomorphology and climatology, Geography: oceanography, hydrology and environment, Geography: human, economic and urban geography, Geography: cartography, remote sensing and GIS |
+| 5 | Urban Geography | 33 | Geography: geomorphology and climatology, Geography: oceanography, hydrology and environment, Geography: human, economic and urban geography, Geography: cartography, remote sensing and GIS |
+| 6 | Economic Geography | 33 | Geography: geomorphology and climatology, Geography: oceanography, hydrology and environment, Geography: human, economic and urban geography, Geography: cartography, remote sensing and GIS |
+| 7 | Advanced Cartography | 8 | Geography: cartography, remote sensing and GIS |
+| 8 | Remote Sensing and Geographic Information System | 8 | Geography: cartography, remote sensing and GIS |
+| 9 | Geography of India with special reference to Kerala | 33 | Geography: geomorphology and climatology, Geography: oceanography, hydrology and environment, Geography: human, economic and urban geography, Geography: cartography, remote sensing and GIS |
+| 10 | Research Methods in Geography | 33 | Geography: geomorphology and climatology, Geography: oceanography, hydrology and environment, Geography: human, economic and urban geography, Geography: cartography, remote sensing and GIS, Education: research methods |
 
 ## Topics ranked by past-paper weight
 
