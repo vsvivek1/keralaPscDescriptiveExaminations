@@ -1,8 +1,8 @@
 [
  {
   "n": 1,
-  "marks": null,
-  "text": "Give a general introduction of hand-gestures mentioned in ‘Hasthalakehanadipika’ and “Balaramabharatar’, (4 Miarks)",
+  "marks": 4,
+  "text": "Give a general introduction of hand-gestures mentioned in ‘Hasthalakshanadipika’ and ‘Balaramabharatam’.",
   "ml": "",
   "id": "2023-120-q1",
   "paper": "2023-120-assistant-professor-mohiniyattam",
@@ -12,8 +12,8 @@
  },
  {
   "n": 2,
-  "marks": null,
-  "text": "Define the terms Samgraha, Karika and Nirukta mentioned in Natyasastra, Chapter VI. (4 Maries)",
+  "marks": 4,
+  "text": "Define the terms Saṁgraha, Kārikā and Nirukta mentioned in Natyasastra, Chapter VI.",
   "ml": "",
   "id": "2023-120-q2",
   "paper": "2023-120-assistant-professor-mohiniyattam",
@@ -46,7 +46,7 @@
  {
   "n": 5,
   "marks": 4,
-  "text": "Explain Lokadharmi and Natyadharmi with appropriate examples",
+  "text": "Explain Lokadharmi and Natyadharmi with appropriate examples.",
   "ml": "",
   "id": "2023-120-q5",
   "paper": "2023-120-assistant-professor-mohiniyattam",
@@ -57,7 +57,7 @@
  {
   "n": 6,
   "marks": 4,
-  "text": "Explain the Nayika concept of Mohiniyattam based on the traditional compositions of thisartform",
+  "text": "Explain the Nayika concept of Mohiniyattam based on the traditional compositions of this art form.",
   "ml": "",
   "id": "2023-120-q6",
   "paper": "2023-120-assistant-professor-mohiniyattam",
@@ -79,7 +79,7 @@
  {
   "n": 8,
   "marks": 4,
-  "text": "Describe the classical dance forms of India upon the place of Origin and the speciality of Aharya of each form",
+  "text": "Describe the classical dance forms of India upon the place of origin and the speciality of Aharya of each form.",
   "ml": "",
   "id": "2023-120-q8",
   "paper": "2023-120-assistant-professor-mohiniyattam",
@@ -90,7 +90,7 @@
  {
   "n": 9,
   "marks": 4,
-  "text": "Compare and contrast the theatre architecture of Ranga Mandapa of Natya Sastra to Modern proscenium stage",
+  "text": "Compare and contrast the theatre architecture of Ranga Mandapa of Natya Sastra to Modern proscenium stage.",
   "ml": "",
   "id": "2023-120-q9",
   "paper": "2023-120-assistant-professor-mohiniyattam",
@@ -112,7 +112,7 @@
  {
   "n": 11,
   "marks": 6,
-  "text": "Define the term Ripaka and explain Nataka, Prakarana and Vyayoga with example",
+  "text": "Define the term Rūpaka and explain Nāṭaka, Prakarana and Vyāyoga with example.",
   "ml": "",
   "id": "2023-120-q11",
   "paper": "2023-120-assistant-professor-mohiniyattam",
@@ -123,7 +123,7 @@
  {
   "n": 12,
   "marks": 6,
-  "text": "Analyse the Rasabhinaya in Mohiniyattam, Kathakali and Koodiyattam",
+  "text": "Analyse the Rasabhinaya in Mohiniyattam, Kathakali and Koodiyattam.",
   "ml": "",
   "id": "2023-120-q12",
   "paper": "2023-120-assistant-professor-mohiniyattam",
@@ -167,7 +167,7 @@
  {
   "n": 16,
   "marks": 6,
-  "text": "In the contemporary cultural space of classical dances, several portrayals of women centred themes has been performed and presented by the Mohiniyattam dancers of today. This includes mythycal and living women characters. Choose any one of such new choreographies of leading Mohiniyattam dancers and write an appreciation based on the novelty of theme and presentation",
+  "text": "In the contemporary cultural space of classical dances, several portrayals of women centred themes has been performed and presented by the Mohiniyattam dancers of today. This includes mythycal and living women characters. Choose any one of such new choreographies of leading Mohiniyattam dancers and write an appreciation based on the novelty of theme and presentation.",
   "ml": "",
   "id": "2023-120-q16",
   "paper": "2023-120-assistant-professor-mohiniyattam",
@@ -177,8 +177,8 @@
  },
  {
   "n": 17,
-  "marks": null,
-  "text": "Write about the classifications of dancing women of the Chola period (850 - 1279 period) in Tanjur. | Marks)",
+  "marks": 6,
+  "text": "Write about the classifications of dancing women of the Chola period (850 – 1279 period) in Tanjur.",
   "ml": "",
   "id": "2023-120-q17",
   "paper": "2023-120-assistant-professor-mohiniyattam",
@@ -189,7 +189,7 @@
  {
   "n": 18,
   "marks": 6,
-  "text": "Explain the Tandava and Lasya classifications in Natyasastra.  13. Compare and contrast Bharata’s Rasa theory to Aristotle's theory of imitation",
+  "text": "Explain the Tandava and Lasya classifications in Natyasastra.",
   "ml": "",
   "id": "2023-120-q18",
   "paper": "2023-120-assistant-professor-mohiniyattam",
@@ -198,9 +198,20 @@
   "exam_date": ""
  },
  {
+  "ml": "",
+  "paper": "2023-120-assistant-professor-mohiniyattam",
+  "year": "2023",
+  "exam": "Assistant Professor Mohiniyattam",
+  "exam_date": "",
+  "n": 19,
+  "marks": 6,
+  "text": "Compare and contrast Bharata’s Rasa theory to Aristotle’s theory of imitation.",
+  "id": "2023-120-q19"
+ },
+ {
   "n": 20,
-  "marks": null,
-  "text": "Even though the growth and development of Mohiniyattam was slow in the initial stages of its establishment, when compared to other dance forms, Mohiniyattam now turned out to be the most noted art forms of today in terms of its Nritta, Nritya, Natya and other possibilities — develop this with your reasons. (& Marks)",
+  "marks": 6,
+  "text": "Even though the growth and development of Mohiniyattam was slow in the initial stages of its establishment, when compared to other dance forms, Mohiniyattam now turned out to be the most noted art forms of today in terms of its Nritta, Nritya, Natya and other possibilities – develop this with your reasons.",
   "ml": "",
   "id": "2023-120-q20",
   "paper": "2023-120-assistant-professor-mohiniyattam",
