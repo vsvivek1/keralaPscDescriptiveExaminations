@@ -1,7 +1,7 @@
 import Anthropic from "@anthropic-ai/sdk";
 import { atLeast, body, db, HttpError, route, sessionEmail, tierOf, validSlug } from "./_lib.js";
 
-/** AI marks a day per learner (Premium). */
+/** AI marks a day per learner (full course). */
 const PER_DAY = 20;
 
 const SYSTEM = `You are a Kerala PSC descriptive (mains) examiner. Mark the candidate's answer the way a PSC examiner would.
@@ -14,13 +14,13 @@ What to add or fix:
 Better opening line: <one sentence>
 Be specific to the question. Be kind and direct. Do not rewrite the whole answer.`;
 
-/** Premium: an examiner-style mark and the top fixes for a written answer ({ slug, question, marks, answer, points }). */
+/** Full course: an examiner-style mark and the top fixes for a written answer ({ slug, question, marks, answer, points }). */
 export default route(["POST"], async (req) => {
   const email = sessionEmail(req);
   if (!email) throw new HttpError(401, "Please sign in.");
   const { slug, question, marks, answer, points } = body(req);
   if (!(await validSlug(slug))) throw new HttpError(404, "No such exam.");
-  if (!atLeast(await tierOf(email, slug), "premium")) throw new HttpError(402, "AI marking comes with the Premium plan.");
+  if (!atLeast(await tierOf(email, slug), "premium")) throw new HttpError(402, "AI marking comes with the full course.");
   if (typeof question !== "string" || typeof answer !== "string" || !question.trim() || answer.trim().length < 40) throw new HttpError(400, "Write a little more before asking for marks.");
   if (!process.env.ANTHROPIC_API_KEY) throw new HttpError(503, "AI marking is not set up yet.");
   const { rows } = await db().query(

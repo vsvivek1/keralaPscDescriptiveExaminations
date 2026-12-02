@@ -1,8 +1,8 @@
-import { charge, LABEL, plansOf, pricesFor, route, sessionEmail, TIERS, validSlug } from "./_lib.js";
+import { charge, LABEL, plansOf, pricesFor, route, sessionEmail, ON_SALE, validSlug } from "./_lib.js";
 
 /**
  * Who is signed in and their plan on each exam. With ?slug=, also the plans on
- * sale for that exam and what each costs this learner now (the difference for an upgrade).
+ * sale for that exam and what each costs this learner now.
  */
 export default route(["GET"], async (req) => {
   const email = sessionEmail(req);
@@ -11,6 +11,6 @@ export default route(["GET"], async (req) => {
   if (!(await validSlug(slug))) return { email, plans };
   const prices = pricesFor(slug);
   const owned = plans[slug] || null;
-  const onSale = TIERS.map((tier) => ({ tier, label: LABEL[tier], price: prices[tier], pay: charge(prices, owned, tier) })).filter((p) => p.pay != null);
+  const onSale = ON_SALE.map((tier) => ({ tier, label: LABEL[tier], price: prices[tier], pay: charge(prices, owned, tier) })).filter((p) => p.pay != null);
   return { email, plans, slug, tier: owned, prices, onSale };
 });

@@ -1,8 +1,8 @@
 import { body, charge, createOrder, db, ensureSchema, HttpError, isTier, LABEL, paymentsReady, pricesFor, route, sessionEmail, tierOf, validSlug } from "./_lib.js";
 
 /**
- * Start paying for a plan ({ slug, tier }). The price is worked out here: the
- * plan's price, or the difference for an upgrade. The order is saved first, so
+ * Start paying for a course ({ slug, tier: "premium" }). The price (₹299) is
+ * worked out here, never taken from the browser. The order is saved first, so
  * the payment can only open this plan for this learner.
  */
 export default route(["POST"], async (req) => {
@@ -13,7 +13,7 @@ export default route(["POST"], async (req) => {
   if (!(await validSlug(slug)) || !isTier(tier)) throw new HttpError(400, "Pick a plan.");
   const owned = await tierOf(email, slug);
   const rupees = charge(pricesFor(slug), owned, tier);
-  if (rupees == null) throw new HttpError(400, `You already have the ${LABEL[owned]} plan.`);
+  if (rupees == null) throw new HttpError(400, owned === "premium" ? "You already have this course." : "Pick a plan.");
   const amount = rupees * 100;
   const order = await createOrder({
     amount,
@@ -29,6 +29,6 @@ export default route(["POST"], async (req) => {
     amount,
     currency: "INR",
     email,
-    description: `${LABEL[tier]} plan${owned ? " upgrade" : ""}`,
+    description: `${LABEL[tier]} · one-time`,
   };
 });

@@ -115,7 +115,7 @@ async function method() {
   $app.innerHTML = `<a class="back" href="#/">← Home</a><div class="md" style="margin-top:10px">${md(t)}</div>`;
 }
 
-const TABS = { topics: "📚 Learn", quiz: "🎮 Quiz game", cards: "🃏 Flashcards", practice: "✍️ Write answers", plan: "🗓️ 30-day plan", mistakes: "🔁 Mistakes", questions: "📝 Past questions", report: "📊 My report", plans: "💎 Plans" };
+const TABS = { topics: "📚 Learn", quiz: "🎮 Quiz game", cards: "🃏 Flashcards", practice: "✍️ Write answers", plan: "🗓️ 30-day plan", mistakes: "🔁 Mistakes", questions: "📝 Past questions", report: "📊 My report", plans: "💎 Unlock ₹299" };
 
 async function course(slug, tab) {
   // Through the server: it leaves out what the learner's plan does not include (plans.js).

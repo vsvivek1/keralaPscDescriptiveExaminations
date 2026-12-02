@@ -1,8 +1,9 @@
 /*
- * Shared server code for PSC Mains Prep's plans (approved by Vivek, 2026-11-29).
+ * Shared server code for PSC Mains Prep's course fee.
  *
- * Three one-time plans per exam: Basic, Standard and Premium. An upgrade costs
- * only the difference. Sign-in is Google; payments go through Razorpay; plans
+ * One plan per exam: the full course for a one-time ₹299 (Vivek, 2026-12-02;
+ * this replaced the Basic/Standard/Premium plans of 2026-11-29). Paid courses are
+ * stored with tier "premium", so older rows and checks keep working. Sign-in is Google; payments go through Razorpay; plans
  * live in Postgres (DATABASE_URL). Course files stay in /data but are served
  * only through /api/course, which leaves out what the learner's plan does not
  * include. Files starting with "_" in api/ are not routes on Vercel.
@@ -13,20 +14,23 @@ import path from "node:path";
 import pg from "pg";
 
 export const TIERS = ["basic", "standard", "premium"];
-export const LABEL = { basic: "Basic", standard: "Standard", premium: "Premium" };
+export const LABEL = { basic: "Basic", standard: "Standard", premium: "Full course" };
+/** The only plan on sale: the full course. */
+export const ON_SALE = ["premium"];
+export const COURSE_FEE = 299;
 const RANK = { basic: 1, standard: 2, premium: 3 };
 
-/** The big multi-paper exams cost more; every other exam has one or two papers. */
-const BIG = new Set(["kas-main-examination", "range-forest-officer-mains", "divisional-accounts-officer-divisional-accountant", "chief-state-planning-board"]);
-export const pricesFor = (slug) => (BIG.has(slug) ? { basic: 199, standard: 449, premium: 499 } : { basic: 99, standard: 199, premium: 249 });
+/** Every exam costs the same: ₹299 once for the full course. */
+export const pricesFor = () => ({ premium: COURSE_FEE });
 
 export const atLeast = (tier, need) => !!tier && RANK[tier] >= RANK[need];
 export const isTier = (t) => TIERS.includes(t);
 
-/** Rupees for `to`: the full price first, the difference for an upgrade, null if not above what they have. */
+/** Rupees for `to`, or null if it is not on sale or the learner already has it. */
 export function charge(prices, owned, to) {
+  if (!ON_SALE.includes(to) || prices[to] == null) return null;
   if (owned && RANK[to] <= RANK[owned]) return null;
-  return owned ? prices[to] - prices[owned] : prices[to];
+  return prices[to];
 }
 
 /** Topics anyone can open in full before paying (the two most asked). */

@@ -1,19 +1,24 @@
-/* PSC Mains Prep plans (approved by Vivek, 2026-11-29): Basic, Standard and Premium per exam,
-   each paid once; an upgrade costs only the difference. The server (api/) holds the course
+/* PSC Mains Prep course fee (Vivek, 2026-12-02): each exam's full course is ₹299, paid once.
+   Before paying, the two most-asked topics are open in full. Paid courses are stored with
+   tier "premium" (the old top plan), so earlier code paths keep working. The server (api/) holds the course
    files and sends only what the plan includes. Loaded before app.js; app.js calls the
    functions here (getCourse, tabOpen, lockedTab, lockNote, tPlans, tMistakes, tReport,
    onQuizMiss, afterCheck). */
 
-const PLAN_LABEL = { basic: "Basic", standard: "Standard", premium: "Premium" };
+const PLAN_LABEL = { basic: "Basic", standard: "Standard", premium: "Full course" };
+const COURSE_FEE = 299;
 const PLAN_RANK = { basic: 1, standard: 2, premium: 3 };
-/** What each plan adds (each includes the one before). */
-const PLAN_ADDS = {
-  basic: ["Notes, memory tricks and mind maps for every topic", "Model answers and step-by-step solutions", "Quiz game and flashcards"],
-  standard: ["Timed answer-writing practice", "30-day revision plan", "Mistakes list to try again"],
-  premium: ["AI marks your written answers (20 a day)", "Every past question paper, newest first", "My progress report"],
-};
-/** The lowest plan that opens each tab. Learn and Plans are open to everyone. */
-const TAB_NEED = { quiz: "basic", cards: "basic", practice: "standard", plan: "standard", mistakes: "standard", questions: "premium", report: "premium" };
+/** Everything the full course opens. */
+const COURSE_HAS = [
+  "Notes, memory tricks and mind maps for every topic",
+  "Model answers and step-by-step solutions for every past question",
+  "Quiz game and flashcards",
+  "Timed answer-writing practice, 30-day plan and Mistakes list",
+  "AI marks your written answers (20 a day)",
+  "Every past question paper and your progress report",
+];
+/** Tabs that need the full course. Learn and Plans are open to everyone. */
+const TAB_NEED = { quiz: "premium", cards: "premium", practice: "premium", plan: "premium", mistakes: "premium", questions: "premium", report: "premium" };
 const planAtLeast = (tier, need) => !!tier && PLAN_RANK[tier] >= PLAN_RANK[need];
 
 const courseCache = {};
@@ -71,7 +76,7 @@ async function accountPill() {
   if (!b) return;
   const me = await getMe();
   b.textContent = me.email ? `👤 ${me.email.split("@")[0]}` : "👤 Sign in";
-  b.title = me.email || "Sign in to buy a plan and keep it on every device";
+  b.title = me.email || "Sign in to buy a course and keep it on every device";
   b.onclick = () => accountView(me);
 }
 function accountView(me) {
@@ -79,9 +84,9 @@ function accountView(me) {
   $app.innerHTML = `<a class="back" href="#/">← All exams</a><h1>${me.email ? "Your account" : "Sign in"}</h1>
     ${me.email
       ? `<p>Signed in as <b>${esc(me.email)}</b>.</p>
-        ${plans.length ? `<h3>Your plans</h3><ul>${plans.map(([s, t]) => `<li><a href="#/c/${esc(s)}/topics">${esc(s.replace(/-/g, " "))}</a>: ${PLAN_LABEL[t]}</li>`).join("")}</ul>` : `<p class="muted">No plans yet. Open an exam and tap 💎 Plans.</p>`}
+        ${plans.length ? `<h3>Your courses</h3><ul>${plans.map(([s, t]) => `<li><a href="#/c/${esc(s)}/topics">${esc(s.replace(/-/g, " "))}</a>: ${PLAN_LABEL[t]}</li>`).join("")}</ul>` : `<p class="muted">No courses yet. Open an exam and tap 💎 Unlock ₹299.</p>`}
         <button class="btn o" id="out">Sign out</button>`
-      : `<p>Sign in with Google to buy a plan. Your plan stays with your Google account on every device.</p><div id="gsi"></div>`}`;
+      : `<p>Sign in with Google to buy a course. It stays with your Google account on every device.</p><div id="gsi"></div>`}`;
   const out = g$("out");
   if (out) out.onclick = async () => { await post("/api/logout"); location.hash = "#/"; location.reload(); };
   const gsi = g$("gsi");
@@ -90,25 +95,24 @@ function accountView(me) {
 
 /* ---------- plans and paying ---------- */
 
-/** The three plans for this exam (or the ones above the learner's), with sign-in or pay buttons. */
+/** The ₹299 full course for this exam, with a sign-in or pay button. */
 async function plansPanel(el, slug, heading) {
-  el.innerHTML = `<p class="muted">Loading plans…</p>`;
+  el.innerHTML = `<p class="muted">Loading…</p>`;
   const [me, cfg] = await Promise.all([getMe(slug), getConfig()]);
-  const owned = me.tier || null;
-  if (owned === "premium") {
-    el.innerHTML = `<div class="fc center"><div style="font-size:56px">💎</div><div class="q">You have Premium for this exam.</div><p class="muted">Everything is open. Thank you!</p></div>`;
+  if (me.tier === "premium") {
+    el.innerHTML = `<div class="fc center"><div style="font-size:56px">💎</div><div class="q">You have the full course for this exam.</div><p class="muted">Everything is open. Thank you!</p></div>`;
     return;
   }
-  const sale = me.onSale || [];
+  const p = (me.onSale || [])[0] || { tier: "premium", pay: COURSE_FEE };
   el.innerHTML = `${heading ? `<h2>${esc(heading)}</h2>` : ""}
-    <p class="muted">${owned ? `You have <b>${PLAN_LABEL[owned]}</b>. Upgrade and pay only the difference.` : "Pay once. No subscription. Open till you pass, with free updates."}</p>
-    <div class="plans">${sale.map((p) => `<div class="plan ${p.tier === "premium" ? "best" : ""}">
-      <h3>${p.label}${p.tier === "premium" ? `<span class="tagb">Best value</span>` : ""}</h3>
-      <div class="price">₹${p.pay}${owned ? ` <small>more</small>` : ` <small>one-time</small>`}</div>
-      <ul>${p.tier !== "basic" ? `<li>Everything in ${PLAN_LABEL[p.tier === "premium" ? "standard" : "basic"]}</li>` : ""}${PLAN_ADDS[p.tier].map((f) => `<li>${esc(f)}</li>`).join("")}</ul>
-      ${me.email ? `<button class="btn ${p.tier === "premium" ? "" : "o"}" data-buy="${p.tier}" ${cfg.paymentsReady ? "" : "disabled"}>${owned ? "Upgrade" : "Get"} ${p.label} · ₹${p.pay}</button>` : ""}
-    </div>`).join("")}</div>
-    ${me.email ? (cfg.paymentsReady ? `<p class="muted">Paid through Razorpay: UPI, card or netbanking. Your payment details go to Razorpay, never to us.</p>` : `<p class="muted">Payments open soon.</p>`) : `<p><b>Sign in to buy a plan.</b> It stays with your Google account.</p><div id="gsi-plan"></div>`}
+    <div class="plans"><div class="plan best">
+      <h3>Full course<span class="tagb">One-time</span></h3>
+      <div class="price">₹${p.pay} <small>once</small></div>
+      <ul>${COURSE_HAS.map((f) => `<li>${esc(f)}</li>`).join("")}</ul>
+      <p class="muted">Pay once. No subscription. Open till you pass, with free updates.</p>
+      ${me.email ? `<button class="btn" data-buy="${p.tier}" ${cfg.paymentsReady ? "" : "disabled"}>Unlock full course · ₹${p.pay}</button>` : ""}
+    </div></div>
+    ${me.email ? (cfg.paymentsReady ? `<p class="muted">Paid through Razorpay: UPI, card or netbanking. Your payment details go to Razorpay, never to us.</p>` : `<p class="muted">Payments open soon.</p>`) : `<p><b>Sign in to buy the course.</b> It stays with your Google account.</p><div id="gsi-plan"></div>`}
     <p id="payerr" class="muted" role="alert"></p>`;
   const gsi = g$("gsi-plan");
   if (gsi) signInButton(gsi);
@@ -129,7 +133,7 @@ async function buyPlan(slug, tier, btn) {
         try {
           await post("/api/verify", r);
           delete courseCache[slug];
-          confetti(); toast(`🎉 ${PLAN_LABEL[tier]} plan is open`);
+          confetti(); toast("🎉 Full course is open");
           setTimeout(() => location.reload(), 900);
         } catch (e) { err.textContent = e.message; btn.disabled = false; }
       },
@@ -143,12 +147,11 @@ async function buyPlan(slug, tier, btn) {
 
 /* ---------- tabs ---------- */
 
-function tPlans(el, c) { plansPanel(el, c.slug, `Plans for ${c.name}`); }
-function lockedTab(el, c, _maxM, tab) { plansPanel(el, c.slug, `${TABS[tab].replace(/^\S+\s/, "")} comes with the ${PLAN_LABEL[TAB_NEED[tab]]} plan`); }
-const lockNote = (slug) => `<p class="lock">🔒 Notes, model answers and memory tricks for this topic come with every plan. <a href="#/c/${esc(slug)}/plans">See plans from ₹${slug && BIG_EXAMS.has(slug) ? 199 : 99}</a></p>`;
-const BIG_EXAMS = new Set(["kas-main-examination", "range-forest-officer-mains", "divisional-accounts-officer-divisional-accountant", "chief-state-planning-board"]);
+function tPlans(el, c) { plansPanel(el, c.slug, `Full course: ${c.name}`); }
+function lockedTab(el, c, _maxM, tab) { plansPanel(el, c.slug, `${TABS[tab].replace(/^\S+\s/, "")} comes with the full course`); }
+const lockNote = (slug) => `<p class="lock">🔒 Notes, model answers and memory tricks for this topic come with the full course. <a href="#/c/${esc(slug)}/plans">Unlock for ₹${COURSE_FEE} once</a></p>`;
 
-/** Quiz questions the learner missed, kept to try again on the Mistakes tab (Standard). */
+/** Quiz questions the learner missed, kept to try again on the Mistakes tab (full course). */
 function onQuizMiss(slug, it) {
   const k = "miss:" + slug, list = store.get(k, []);
   if (!list.some((x) => x.q === it.q && x.body === it.body && x.a === it.a)) list.push({ q: it.q, body: it.body, a: it.a, tip: it.tip || "" });
@@ -164,7 +167,7 @@ function tMistakes(el, c) {
   el.querySelectorAll("[data-ok]").forEach((b) => (b.onclick = () => { list.splice(+b.dataset.ok, 1); store.set(k, list); addXP(5, "mistake fixed"); tMistakes(el, c); }));
 }
 
-/** Premium: one page with how the learner is doing on this exam. */
+/** Full course: one page with how the learner is doing on this exam. */
 function tReport(el, c) {
   const done = store.get("done:" + c.slug, {}), log = store.get("prac:" + c.slug, {}), srs = store.get("srs:" + c.slug, {});
   const plan = store.get("plan:" + c.slug, { start: null, done: {} }), miss = store.get("miss:" + c.slug, []);
@@ -187,12 +190,12 @@ function tReport(el, c) {
     ${todo.length ? `<h3>Next to learn</h3><p class="muted">The most asked topics you have not finished.</p><ol>${todo.map((t) => `<li>${esc(t.name)} <span class="muted">(${t.marks} marks asked)</span></li>`).join("")}</ol>` : `<p>🎉 Every topic learned.</p>`}`;
 }
 
-/** After "Check my answer" in Write answers: AI marks (Premium), or a pointer to Premium. */
+/** After "Check my answer" in Write answers: AI marks (full course), or a pointer to it. */
 async function afterCheck(keyEl, q, c, written) {
   const box = document.createElement("div");
   keyEl.prepend(box);
   if (!planAtLeast(c.tier, "premium")) {
-    box.innerHTML = `<p class="lock">✨ <b>AI marking</b>: get examiner-style marks and the top fixes for your answer. <a href="#/c/${esc(c.slug)}/plans">Comes with Premium</a></p>`;
+    box.innerHTML = `<p class="lock">✨ <b>AI marking</b>: get examiner-style marks and the top fixes for your answer. <a href="#/c/${esc(c.slug)}/plans">Comes with the full course</a></p>`;
     return;
   }
   box.innerHTML = `<button class="btn yl" id="aim">✨ Mark my answer with AI</button><div id="aiout"></div>`;
