@@ -5,6 +5,7 @@ exam_pattern: >-
   sometimes with research methodology and higher-education pedagogy.
 topics:
   - name: "Sahitya: kavya and rupaka"
+    mnemonic: "रूपकस्य दश भेदाः (दशरूपकम्) - नाटकं प्रकरणं भाणः प्रहसनं डिमः व्यायोगः समवकारः वीथी अङ्कः ईहामृगः. नाटकस्य पञ्च सन्धयः - मुखं प्रतिमुखं गर्भो विमर्शो निर्वहणम्."
     keywords: [रघुवंश, शिशुपाल, मेघदूत, कुमारसम्भव, नायक, रूपक, दशरूपक, प्रकृति, शृङ्गार, swat, '.']
     points:
       - "रघुवंशे चतुर्दशसर्गे सीतापरित्यागः, सीतायाः रामं प्रति सन्देशः।"
@@ -17,6 +18,7 @@ topics:
       खण्डकाव्यम्: [मेघदूतम्]
       रूपकम्: [दशरूपकम्, नायकप्रकृतयः]
   - name: "Sahitya: poetics (alankara sastra)"
+    mnemonic: "काव्यात्मविषये षट् सम्प्रदायाः - रसः अलङ्कारः रीतिः ध्वनिः वक्रोक्तिः औचित्यम्: 'रस अलङ्कार रीति, ध्वनि वक्रोक्ति औचित्य'. भरतस्य रससूत्रम् - विभावानुभावव्यभिचारिसंयोगाद् रसनिष्पत्तिः."
     keywords: [विभाव, अनुभाव, रस, रसगङ्गाधर, रसगंगाधर, काव्यस्य, विश्वनाथ, मम्मट, गुणीभूत, व्यङ्ग्य, काव्यफल]
     points:
       - "रससूत्रम् (भरतः): विभावानुभावव्यभिचारिसंयोगाद्रसनिष्पत्तिः।"
@@ -28,6 +30,7 @@ topics:
       ध्वनिः: [आनन्दवर्धनः, मम्मटः]
       लक्षणानि: [विश्वनाथः, जगन्नाथः]
   - name: "Sahitya: linguistics, Vedic and philosophy"
+    mnemonic: "षड् वेदाङ्गानि - शिक्षा कल्पो व्याकरणं निरुक्तं छन्दो ज्योतिषम्: 'Sound, Sacrifice, Structure, Sense, Song, Sky'. षड् दर्शनानि जोडीषु - सांख्य-योग, न्याय-वैशेषिक, मीमांसा-वेदान्त."
     keywords: [semantic, fortunatov, patyuh, deep structure, brahmana, textual criticism, कठोपनिषद, श्रेय, सांख्य, शासक, आङ्मर्यादा, सूत्र]
     points:
       - "Semantic change types: widening, narrowing, amelioration, pejoration, metaphor (shift)."
@@ -40,3 +43,23 @@ topics:
       Linguistics: [semantic change, Fortunatov, TG grammar]
       Vedic: [Brahmanas, Upanishads]
       Method: [textual criticism]
+  - name: "Sahitya: manuscriptology and textual criticism"
+    keywords: [manuscriptology, manuscript, palaeography, codicology, textual criticism, recension, stemma, lectio difficilior, colophon, scribal error, grantha, palm leaf, critical edition, apparatus, lacuna]
+    covers: ["Manuscriptology"]
+    points:
+      - "Manuscriptology is the study of the manuscript as a physical object (codicology), its script (palaeography) and its text (textual criticism). India holds an estimated five million manuscripts, the largest such body anywhere; the National Mission for Manuscripts (2003) surveys and digitises them."
+      - "Writing materials: palm leaf (tala patra, in the south, written with a stylus and the grooves rubbed with lamp black), birch bark (bhurja patra, Kashmir), paper from about the 12th century, and copper plates for grants. Scripts to read: Devanagari, Sarada, Newari, Bengali, Grantha, Malayalam, Telugu, Kannada, Nandinagari."
+      - "Parts of a manuscript: mangalacharana at the start, the text, the colophon (pushpika) at the end, which names the scribe, the patron, the date and sometimes the place. The colophon is the single most useful element for dating, and it is the scribe's statement, not the author's."
+      - "Catalogues the candidate must be able to name: Aufrecht's *Catalogus Catalogorum*, the *New Catalogus Catalogorum* (Madras University), and the descriptive catalogues of the Bhandarkar Oriental Research Institute, the Oriental Research Institute Mysore, and the Oriental Research Institute and Manuscripts Library, Thiruvananthapuram."
+      - "Textual criticism, the method of Karl Lachmann as adapted for Sanskrit by V. S. Sukthankar in the Mahabharata critical edition: collate the witnesses, classify them into recensions and families, draw the stemma codicum, then reconstruct the archetype."
+      - "Scribal errors are classified as haplography (writing once what occurs twice), dittography (writing twice what occurs once), lacuna (omission), interpolation, metathesis, eye-skip (saut du meme au meme), and the substitution of a familiar word for an unfamiliar one."
+      - "The two governing canons: *lectio difficilior potior*, the harder reading is the better one, because a scribe simplifies rather than complicates; and *utrum in alterum abiturum erat*, which reading would have given rise to the other. Readings are weighed, not counted, since many copies of one bad exemplar are still one witness."
+      - "A critical edition presents the constituted text with a critical apparatus below it: the sigla of the manuscripts, the variant readings, and the editor's conjectures, marked off so that a reader can reject the editor's judgement and still use the evidence."
+    mnemonic: "Four stages of editing: Collate, Classify, Stemma, Constitute - 'Collect, Class, Stem, Construct'. And the one rule to remember: the harder reading wins."
+    mindmap:
+      Materials and scripts: [palm leaf, birch bark, paper, Grantha, Sarada, Nandinagari]
+      Parts: [mangalacharana, text, colophon or pushpika]
+      Catalogues: [Aufrecht, New Catalogus Catalogorum, BORI, ORI Mysore, ORIML Trivandrum]
+      Method: [collation, recension, stemma, archetype, Sukthankar]
+      Errors: [haplography, dittography, lacuna, interpolation, eye-skip]
+      Canons: [lectio difficilior, weigh not count, critical apparatus]

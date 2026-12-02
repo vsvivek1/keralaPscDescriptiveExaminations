@@ -5,6 +5,7 @@ exam_pattern: >-
   sometimes with research methodology and higher-education pedagogy.
 topics:
   - name: "Physics: classical and quantum mechanics"
+    mnemonic: "The three formulations of mechanics - Newtonian (forces), Lagrangian (L = T − V, energy and coordinates), Hamiltonian (H = T + V, phase space): 'Force, Difference, Sum'. In quantum mechanics the whole subject is one equation plus one interpretation: Schrodinger gives the amplitude, Born's rule makes its square the probability."
     keywords: ['d''?alembert', hamiltonian, canonical, conservative, square well, expectation, quantised, particle]
     points:
       - "D'Alembert's principle: Σ(Fi − ṗi)·δri = 0 – dynamics reduced to statics with inertial forces."
@@ -15,6 +16,7 @@ topics:
       Classical: [D'Alembert, Lagrangian, Hamiltonian, canonical]
       Quantum: [square well, expectation values]
   - name: "Physics: statistical, solid state and nuclear"
+    mnemonic: "Three statistics and who obeys them - Maxwell-Boltzmann for classical distinguishable particles, Bose-Einstein for integer-spin bosons (any number per state), Fermi-Dirac for half-integer-spin fermions (one per state): 'Classical crowds, Bosons bunch, Fermions forbid'."
     keywords: [entropy of mixing, gibbs, fermi gas, pauli, superconductor, meissner, miller, interplanar, shell model, spin, parity, mossbauer, gyromagnetic]
     points:
       - "Gibbs paradox: entropy of mixing identical gases wrongly predicted; resolved by indistinguishability (N! factor)."
@@ -29,6 +31,7 @@ topics:
       Solid state: [superconductivity, crystal planes]
       Nuclear: [shell model, Mossbauer]
   - name: "Physics: electronics, optics and mathematical methods"
+    mnemonic: "Laser action needs three things - a population inversion, a pump, and an optical resonator - and the output is Monochromatic, Coherent, Collimated and Intense: 'Monks Can Climb Inside'. In fibre optics, light stays in because the core's refractive index exceeds the cladding's, giving total internal reflection."
     keywords: [photodiode, solar cell, optical fibre, numerical aperture, laser, population inversion, 8085, ale, 'op-?amp', differential amplifier, sample-and-hold, cauchy, legendre]
     points:
       - "Photodiode (reverse biased, detector) vs solar cell (no bias, power source, large area)."
@@ -41,3 +44,21 @@ topics:
       Electronics: [diodes, op-amps, 8085]
       Optics: [fibres, lasers]
       Maths: [Cauchy theorem, Legendre polynomials]
+  - name: "Physics: atomic and molecular spectroscopy"
+    keywords: [spectroscopy, zeeman, stark, paschen-back, term symbol, russell-saunders, hund, fine structure, hyperfine, rotational spectra, vibrational, raman, nmr, esr, franck-condon, selection rule]
+    covers: ["Atomic and molecular Spectroscopy"]
+    points:
+      - "One-electron atom: fine structure from spin-orbit coupling scales as α²; the Lamb shift and hyperfine structure (nuclear spin) are smaller still. Order of magnitude: gross structure ~ eV, fine ~ 10⁻⁴ eV, hyperfine ~ 10⁻⁶ eV."
+      - "Many-electron atoms: Russell-Saunders (LS) coupling for light atoms, jj coupling for heavy ones. Term symbol ²ᔆ⁺¹L_J; Hund's rules - maximum S, then maximum L, then J = |L−S| for a less than half-filled shell and J = L+S for more than half-filled."
+      - "Selection rules for electric dipole transitions: ΔJ = 0, ±1 (not 0→0), ΔL = ±1, ΔS = 0, parity must change (Laporte rule)."
+      - "Zeeman effect: normal (singlet, three lines, ΔM_L = 0, ±1) and anomalous (S ≠ 0, splitting by the Lande g-factor g = 1 + [J(J+1) + S(S+1) − L(L+1)] / 2J(J+1)). At high field LS coupling breaks and the Paschen-Back effect appears. Stark effect: linear in hydrogen (degenerate levels), quadratic otherwise."
+      - "Rotational spectra: rigid rotor E_J = BJ(J+1) with B = h/8π²cI, so lines are equally spaced by 2B and the moment of inertia, hence bond length, is read off directly. Centrifugal distortion adds −DJ²(J+1)². Selection rule ΔJ = ±1 and a permanent dipole is required, so homonuclear diatomics show no microwave spectrum."
+      - "Vibrational spectra: harmonic oscillator E_v = (v + ½)hν, anharmonicity gives overtones and convergence; ΔV = ±1 plus a changing dipole moment for infrared activity. Rotation-vibration gives P, Q and R branches."
+      - "Raman spectroscopy depends on a change of polarisability, not dipole moment, so it is complementary to infrared; Stokes and anti-Stokes lines, and the rule of mutual exclusion in centrosymmetric molecules."
+      - "Electronic spectra: Franck-Condon principle (vertical transitions, since nuclei are effectively fixed during an electronic transition); fluorescence vs phosphorescence. Magnetic resonance: NMR (chemical shift, spin-spin coupling) and ESR (g-value, hyperfine splitting)."
+    mnemonic: "What each technique needs: IR needs a changing dipole, Raman a changing polarisability, microwave a permanent dipole - 'Dipole changes, Polarisability changes, Dipole exists'."
+    mindmap:
+      Atomic structure: [fine structure, hyperfine, term symbols, Hund's rules]
+      Fields: [Zeeman, Paschen-Back, Stark, Lande g]
+      Molecular: [rotational 2B spacing, vibrational, Raman, Franck-Condon]
+      Resonance: [NMR, ESR]

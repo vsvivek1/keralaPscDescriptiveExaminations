@@ -15,6 +15,7 @@ topics:
       Product: [4 A's, characteristics]
       Tourist: [types, motivation]
   - name: Travel agency and tour operations
+    mnemonic: "The tour operator's cost sheet in order - Transport, Accommodation, Meals, Entrance fees, Guide, Taxes, Markup: 'Travel And Meals Earn Guides Their Money'. And the distinction examiners want: a travel agent retails, a tour operator assembles the package, and a destination management company handles the ground."
     keywords: [travel agen, tour operator, intermediar, distribution channel, itinerar, package, ticketing, gds, virtual tour, entrepreneur]
     points:
       - "Travel agent sells others' products for commission (retail); tour operator assembles and markets packages (wholesale, bears risk)."
@@ -35,6 +36,7 @@ topics:
       India: [Ministry of Tourism, ITDC, TAAI, FHRAI]
       Kerala: [KTDC, DTPC, Responsible Tourism Mission]
   - name: Aviation and travel formalities
+    mnemonic: "The five freedoms of the air from the Chicago Convention 1944 - overfly, technical stop, carry out, carry in, carry between two foreign countries. Travel documents in one line: a passport is permission to leave, a visa is permission to enter, and health certificates are permission to arrive."
     keywords: [freedom, aviation, air, immigration, emigration, passport, visa, customs]
     points:
       - "Freedoms of the air (Chicago Convention 1944): 1 overfly, 2 technical stop, 3 carry out from home, 4 bring back home, 5 beyond rights, 6–9 further cabotage-type rights."
@@ -54,6 +56,7 @@ topics:
       Image: [organic, induced, branding]
       Circuits: [Golden Triangle, Buddhist, Swadesh Darshan]
   - name: Sustainable, MICE and heritage tourism
+    mnemonic: "Sustainability's three pillars - Environmental, Economic, Socio-cultural: 'Planet, Profit, People'. MICE stands for Meetings, Incentives, Conferences and Exhibitions, and it matters because it fills the off season midweek, which is exactly when leisure tourism cannot."
     keywords: [sustainab, mice, unesco, heritage, eco, responsible, kerala, covid]
     points:
       - "Sustainability concern arose from mass-tourism damage (Brundtland 1987, Rio 1992); triple bottom line – economic, social, environmental."
@@ -63,3 +66,25 @@ topics:
       Sustainable: [responsible tourism, carrying capacity, eco-tourism]
       MICE: [venues, Kerala potential, post-Covid]
       Heritage: [UNESCO sites, cultural and natural]
+  - name: "Tourism: accommodation and hospitality"
+    keywords: [accommodation, hotel classification, star rating, heritage hotel, timeshare, condominium, motel, resort, homestay, bed and breakfast, front office, housekeeping, food and beverage, american plan, european plan, occupancy rate, average room rate, revpar, yield management, ownership, franchise, management contract]
+    covers: ["Types of accommodation: classification, categorization and ownership"]
+    points:
+      - "Accommodation is the single largest component of tourist spending and the one that fixes a destination's carrying capacity. It is classified as supplementary or primary; by location (city or downtown, suburban, airport, highway or motel, resort, floating); by length of stay (transient, residential, semi-residential); by size (small up to 25 rooms, medium 26 to 100, large 101 to 300, very large above 300); by level of service (budget, mid-market, luxury or upscale, all-suite, boutique); and by the plan on which it sells rooms."
+      - "Meal plans, which examiners ask for directly: European Plan is room only; Continental Plan is room with continental breakfast; Bermuda Plan is room with full American breakfast; American Plan or full board is room with all three meals; Modified American Plan or half board is room with breakfast and one other meal. All-inclusive adds drinks and often activities."
+      - "In India the Ministry of Tourism classifies hotels through the Hotel and Restaurant Approval and Classification Committee: star categories from one to five star and five star deluxe, plus Heritage, Heritage Classic and Heritage Grand for properties built before 1950, and separate schemes for apartment hotels, time-share resorts, guest houses, bed and breakfast or homestay units and standalone restaurants. Classification is voluntary but carries tax, licence and marketing advantages, and it is valid for five years."
+      - "Supplementary and alternative accommodation: homestays and bed and breakfast (and Kerala's own well-known homestay and houseboat segments), heritage homes, youth hostels and YMCA, dharamshalas and sarais, forest rest houses, camping and caravan sites, tourist bungalows of the state tourism development corporations, farm tourism units, capsule and pod hotels, hostels with dormitory beds, and the peer-to-peer platforms whose growth has forced regulation of short-term lets in many cities."
+      - "Ownership and affiliation, the real 'categorisation by ownership' question: proprietary or independent ownership; a chain, which may be wholly owned; a management contract, where the brand runs the hotel for a fee but does not own it; a franchise, where the owner runs it but buys the brand, reservation system and standards; a referral or consortium group such as Leading Hotels of the World, which gives marketing reach to independents; a lease; and a joint venture. Timeshare or vacation ownership sells a period of use rather than the asset, exchanged through RCI or Interval International, while a condominium is owned outright and placed in a rental pool."
+      - "Hotel organisation: the revenue-earning core is Front Office and Food and Beverage Service, supported by Housekeeping, Food Production, Engineering and Maintenance, Security, Human Resources, Accounts, and Sales and Marketing. The guest cycle has four stages - pre-arrival (reservation), arrival (registration and rooming), occupancy (guest services and accounting), departure (settlement and history) - and front office systems follow it: the Whitney or computerised rack, guest folio, city ledger, and the night audit."
+      - "Performance measurement, which a tourism paper will ask as a numerical: occupancy percentage = rooms sold / rooms available x 100; average room rate or ADR = room revenue / rooms sold; RevPAR = room revenue / rooms available, equivalently ADR x occupancy; double occupancy ratio; and the Hubbart formula for working backwards from the required return to the room rate. Yield or revenue management then manipulates rate and length-of-stay restrictions by segment and date to maximise RevPAR, since a room unsold tonight cannot be stored - the perishability that defines the business."
+      - "Current issues: green and eco-certification (LEED, Green Globe, Ecotel, the Indian GRIHA), energy and water saving and single-use plastic reduction, accessibility and barrier-free design, online travel agency commissions versus direct booking, dynamic pricing and rate parity, online reputation management, contactless check-in, GST on room tariffs, and the staffing and skill-shortage problem that is sharpest in high-seasonality destinations."
+    mnemonic: "Meal plans by how much is included: EP room only, CP breakfast, MAP two meals, AP all three - 'Empty, Continental, Middle, All'. RevPAR in one line: 'rate times how full you are'."
+    mindmap:
+      Classification: [location, stay length, size, service level, plan]
+      Meal plans: [EP, CP, Bermuda, AP, MAP, all-inclusive]
+      India scheme: [HRACC, one to five star deluxe, Heritage categories, homestay]
+      Supplementary: [homestay, houseboat, hostel, forest rest house, caravan, platforms]
+      Ownership: [independent, chain, management contract, franchise, referral, timeshare, condominium]
+      Organisation: [front office, housekeeping, F and B, guest cycle, night audit]
+      Metrics: [occupancy, ADR, RevPAR, Hubbart, yield management]
+      Issues: [green certification, accessibility, OTA commissions, GST, skills]

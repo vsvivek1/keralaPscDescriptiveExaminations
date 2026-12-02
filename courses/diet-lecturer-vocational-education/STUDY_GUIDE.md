@@ -1,7 +1,7 @@
 # DIET Lecturer - Vocational Education: study guide
 
 - **Past papers analysed:** 1 (2023)
-- **Past questions extracted:** 19
+- **Past questions extracted:** 20
 - **Syllabus:** not published separately; topics are taken from past papers
 
 ## Exam pattern
@@ -21,12 +21,12 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 
 | Rank | Topic | Questions | Marks |
 |---|---|---|---|
-| 1 | Vocational education: policy, curriculum and assessment | 9 | 38 |
-| 2 | Education: teaching, curriculum and teacher development | 4 | 18 |
-| 3 | Education: research methods | 2 | 8 |
-| 4 | Education: learner development and psychology | 1 | 4 |
-| 5 | Education: ICT and educational technology | 1 | 4 |
-| 6 | Education: society, community and inclusion | 1 | 4 |
+| 1 | Vocational education: policy, curriculum and assessment | 9 | 46 |
+| 2 | Education: teaching, curriculum and teacher development | 4 | 22 |
+| 3 | Education: research methods | 2 | 10 |
+| 4 | Education: society, community and inclusion | 2 | 10 |
+| 5 | Education: learner development and psychology | 1 | 4 |
+| 6 | Education: ICT and educational technology | 1 | 4 |
 | 7 | Education: assessment and evaluation | 1 | 4 |
 
 ## 1. Vocational education: policy, curriculum and assessment
@@ -38,6 +38,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - Criterion-referenced grading: judges mastery of competencies rather than ranking.
 - Competency-based curriculum: defined outcomes, modular, practical, industry-linked, flexible pacing.
 - Institution-based vs industry-based (apprenticeship, dual system) models.
+
+### Mnemonic
+
+> India's skilling architecture - National Skills Qualifications Framework with its ten levels, Sector Skill Councils writing the Qualification Packs and National Occupational Standards, assessment by a third-party agency: 'Level, Council, Standard, Assessor'. NEP 2020's target is vocational exposure for every learner from class six.
 
 ### Mind map
 
@@ -59,14 +63,14 @@ mindmap
 
 ### Past questions (practice)
 
-- [2023] Point out the important objectives of Vocational Education
+- [2023] Point out the important objectives of Vocational Education (4 marks)
 - [2023] Elucidate the five pillars of vocational education in India, (4 marks)
-- [2023] Bring out various steps taken to vocationalization secondary education in the post-independent era
-- [2023] Illustrate the advantages of using portfolio assessment in Vocational Education,
-- [2023] Describe the hindrances of the universalisation of vocational education in India
-- [2023] Examine the characteristics of a competency-based curriculum in vocational education
-- [2023] Appraise vocational education at different levels of school education in India
-- [2023] Differentiate institution-based model and industry-based model of vocational education,
+- [2023] Bring out various steps taken to vocationalization secondary education in the post-independent era (4 marks)
+- [2023] Illustrate the advantages of using portfolio assessment in Vocational Education, (4 marks)
+- [2023] Describe the hindrances of the universalisation of vocational education in India (6 marks)
+- [2023] Examine the characteristics of a competency-based curriculum in vocational education (6 marks)
+- [2023] Appraise vocational education at different levels of school education in India (6 marks)
+- [2023] Differentiate institution-based model and industry-based model of vocational education, (6 marks)
 - [2023] Analyse the advantages of multiple entry and multiple exit systems in non-formal vocational education, (6 marks)
 
 ## 2. Education: teaching, curriculum and teacher development
@@ -104,10 +108,10 @@ mindmap
 
 ### Past questions (practice)
 
-- [2023] What challenges do teachers commonly face when trying to integrate technology into their teaching methods ?
-- [2023] How can community resources, such as libraries, museums and cultural centres be integrated to educational curriculum to enrich students’ learning experiences ?  . Illustrate with examples the necessity of using classroom assessment techniques in a 21" century classroom (6 marks)
-- [2023] Define mental health. Discuss the strategies for impraving mental health
-- [2023] Explain the characteristics of effective teaching
+- [2023] What challenges do teachers commonly face when trying to integrate technology into their teaching methods ? (4 marks)
+- [2023] Illustrate with examples the necessity of using classroom assessment techniques in a 21st century classroom. (6 marks)
+- [2023] Define mental health. Discuss the strategies for impraving mental health (6 marks)
+- [2023] Explain the characteristics of effective teaching (6 marks)
 
 ## 3. Education: research methods
 
@@ -146,9 +150,46 @@ mindmap
 ### Past questions (practice)
 
 - [2023] What are the important purposes of Academic Research Publication ? (4 marks)
-- [2023] What do you mean by Research Ethics ? Why it is significant today ?
+- [2023] What do you mean by Research Ethics ? Why it is significant today ? (6 marks)
 
-## 4. Education: learner development and psychology
+## 4. Education: society, community and inclusion
+
+### Key points
+
+- Education and social change: transmits culture, socialises, creates new knowledge and values, promotes mobility and equality; can reduce cultural lag (Ogburn – material culture changes faster than non-material).
+- Community resources: people, places, institutions, natural and cultural assets used for learning; forms of engagement – PTA/SMC, field trips, experts in class, service learning.
+- Inclusive education: RPwD Act 2016, NEP 2020; UDL, differentiated instruction, resource teachers.
+- Parent involvement: communication, volunteering, learning at home, decision making (Epstein's six types).
+
+### Mnemonic
+
+> Epstein's six: 'PCV-LDC' = Parenting, Communicating, Volunteering, Learning at home, Decision making, Collaborating with community.
+
+### Mind map
+
+```mermaid
+mindmap
+  root((Education: society, community and inclusion))
+    Society
+      social change
+      cultural lag
+      mobility
+    Community
+      resources
+      engagement
+      SMC
+    Inclusion
+      RPwD Act
+      UDL
+      equity
+```
+
+### Past questions (practice)
+
+- [2023] What are some effective communication strategies for schools to keep parents, community members and stakeholders informed and engaged in education-related initiatives ? (4 marks)
+- [2023] How can community resources, such as libraries, museums and cultural centres be integrated to educational curriculum to enrich students' learning experiences ? (6 marks)
+
+## 5. Education: learner development and psychology
 
 ### Key points
 
@@ -185,9 +226,9 @@ mindmap
 
 ### Past questions (practice)
 
-- [2023] Discuss the dynamics of Language Development in children,
+- [2023] Discuss the dynamics of Language Development in children, (4 marks)
 
-## 5. Education: ICT and educational technology
+## 6. Education: ICT and educational technology
 
 ### Key points
 
@@ -224,43 +265,7 @@ mindmap
 
 ### Past questions (practice)
 
-- [2023] Discuss the different elements of a virtual learning environment
-
-## 6. Education: society, community and inclusion
-
-### Key points
-
-- Education and social change: transmits culture, socialises, creates new knowledge and values, promotes mobility and equality; can reduce cultural lag (Ogburn – material culture changes faster than non-material).
-- Community resources: people, places, institutions, natural and cultural assets used for learning; forms of engagement – PTA/SMC, field trips, experts in class, service learning.
-- Inclusive education: RPwD Act 2016, NEP 2020; UDL, differentiated instruction, resource teachers.
-- Parent involvement: communication, volunteering, learning at home, decision making (Epstein's six types).
-
-### Mnemonic
-
-> Epstein's six: 'PCV-LDC' = Parenting, Communicating, Volunteering, Learning at home, Decision making, Collaborating with community.
-
-### Mind map
-
-```mermaid
-mindmap
-  root((Education: society, community and inclusion))
-    Society
-      social change
-      cultural lag
-      mobility
-    Community
-      resources
-      engagement
-      SMC
-    Inclusion
-      RPwD Act
-      UDL
-      equity
-```
-
-### Past questions (practice)
-
-- [2023] What are some effective communication strategies for schools to keep parents, community members and stakeholders informed and engaged in education-related initiatives ?
+- [2023] Discuss the different elements of a virtual learning environment (4 marks)
 
 ## 7. Education: assessment and evaluation
 
@@ -269,6 +274,10 @@ mindmap
 - Formative (for learning, continuous, feedback) vs summative (of learning, end of term).
 - Characteristics of a good test: validity, reliability, objectivity, usability, discrimination.
 - CCE: scholastic + co-scholastic, continuous and comprehensive; tools – portfolio, rubric, anecdotal record, checklist.
+
+### Mnemonic
+
+> Assessment of, for and as learning - of learning judges at the end, for learning guides while teaching, as learning has the pupil judge their own work: 'Judge, Guide, Reflect'. A tool must be valid, reliable, objective, usable and comprehensive, and validity is the one quality you cannot trade away.
 
 ### Mind map
 
@@ -291,29 +300,29 @@ mindmap
 
 ### Past questions (practice)
 
-- [2023] Assess the advantages of criterian-referenced grading over norm-referenced grading in the evaluation of vocational education programmes
+- [2023] Assess the advantages of criterian-referenced grading over norm-referenced grading in the evaluation of vocational education programmes (4 marks)
 
 ## 30-day spaced-repetition schedule
 
 - **Day 1:** LEARN: Vocational education: policy, curriculum and assessment (read notes, draw the mind map from memory, write 1 answer)
 - **Day 2:** LEARN: Education: teaching, curriculum and teacher development (read notes, draw the mind map from memory, write 1 answer); REVISE: Vocational education: policy, curriculum and assessment (recall points blank-page, then check; flashcards)
 - **Day 3:** LEARN: Education: research methods (read notes, draw the mind map from memory, write 1 answer); REVISE: Education: teaching, curriculum and teacher development (recall points blank-page, then check; flashcards)
-- **Day 4:** LEARN: Education: learner development and psychology (read notes, draw the mind map from memory, write 1 answer); REVISE: Vocational education: policy, curriculum and assessment (recall points blank-page, then check; flashcards); REVISE: Education: research methods (recall points blank-page, then check; flashcards)
-- **Day 5:** MOCK: timed answer-writing, 5 past questions mixed from all topics studied so far; REVISE: Education: teaching, curriculum and teacher development (recall points blank-page, then check; flashcards); REVISE: Education: learner development and psychology (recall points blank-page, then check; flashcards)
-- **Day 6:** LEARN: Education: ICT and educational technology (read notes, draw the mind map from memory, write 1 answer); REVISE: Education: research methods (recall points blank-page, then check; flashcards)
-- **Day 7:** LEARN: Education: society, community and inclusion (read notes, draw the mind map from memory, write 1 answer); REVISE: Education: learner development and psychology (recall points blank-page, then check; flashcards); REVISE: Education: ICT and educational technology (recall points blank-page, then check; flashcards)
-- **Day 8:** LEARN: Education: assessment and evaluation (read notes, draw the mind map from memory, write 1 answer); REVISE: Vocational education: policy, curriculum and assessment (recall points blank-page, then check; flashcards); REVISE: Education: society, community and inclusion (recall points blank-page, then check; flashcards)
-- **Day 9:** REVISE: Education: teaching, curriculum and teacher development (recall points blank-page, then check; flashcards); REVISE: Education: ICT and educational technology (recall points blank-page, then check; flashcards); REVISE: Education: assessment and evaluation (recall points blank-page, then check; flashcards)
-- **Day 10:** REVISE: Education: research methods (recall points blank-page, then check; flashcards); REVISE: Education: society, community and inclusion (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
-- **Day 11:** REVISE: Education: learner development and psychology (recall points blank-page, then check; flashcards); REVISE: Education: assessment and evaluation (recall points blank-page, then check; flashcards)
-- **Day 13:** REVISE: Education: ICT and educational technology (recall points blank-page, then check; flashcards)
-- **Day 14:** REVISE: Education: society, community and inclusion (recall points blank-page, then check; flashcards)
+- **Day 4:** LEARN: Education: society, community and inclusion (read notes, draw the mind map from memory, write 1 answer); REVISE: Vocational education: policy, curriculum and assessment (recall points blank-page, then check; flashcards); REVISE: Education: research methods (recall points blank-page, then check; flashcards)
+- **Day 5:** MOCK: timed answer-writing, 5 past questions mixed from all topics studied so far; REVISE: Education: teaching, curriculum and teacher development (recall points blank-page, then check; flashcards); REVISE: Education: society, community and inclusion (recall points blank-page, then check; flashcards)
+- **Day 6:** LEARN: Education: learner development and psychology (read notes, draw the mind map from memory, write 1 answer); REVISE: Education: research methods (recall points blank-page, then check; flashcards)
+- **Day 7:** LEARN: Education: ICT and educational technology (read notes, draw the mind map from memory, write 1 answer); REVISE: Education: society, community and inclusion (recall points blank-page, then check; flashcards); REVISE: Education: learner development and psychology (recall points blank-page, then check; flashcards)
+- **Day 8:** LEARN: Education: assessment and evaluation (read notes, draw the mind map from memory, write 1 answer); REVISE: Vocational education: policy, curriculum and assessment (recall points blank-page, then check; flashcards); REVISE: Education: ICT and educational technology (recall points blank-page, then check; flashcards)
+- **Day 9:** REVISE: Education: teaching, curriculum and teacher development (recall points blank-page, then check; flashcards); REVISE: Education: learner development and psychology (recall points blank-page, then check; flashcards); REVISE: Education: assessment and evaluation (recall points blank-page, then check; flashcards)
+- **Day 10:** REVISE: Education: research methods (recall points blank-page, then check; flashcards); REVISE: Education: ICT and educational technology (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
+- **Day 11:** REVISE: Education: society, community and inclusion (recall points blank-page, then check; flashcards); REVISE: Education: assessment and evaluation (recall points blank-page, then check; flashcards)
+- **Day 13:** REVISE: Education: learner development and psychology (recall points blank-page, then check; flashcards)
+- **Day 14:** REVISE: Education: ICT and educational technology (recall points blank-page, then check; flashcards)
 - **Day 15:** REVISE: Vocational education: policy, curriculum and assessment (recall points blank-page, then check; flashcards); REVISE: Education: assessment and evaluation (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
 - **Day 16:** REVISE: Education: teaching, curriculum and teacher development (recall points blank-page, then check; flashcards)
 - **Day 17:** REVISE: Education: research methods (recall points blank-page, then check; flashcards)
-- **Day 18:** REVISE: Education: learner development and psychology (recall points blank-page, then check; flashcards)
-- **Day 20:** REVISE: Education: ICT and educational technology (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
-- **Day 21:** REVISE: Education: society, community and inclusion (recall points blank-page, then check; flashcards)
+- **Day 18:** REVISE: Education: society, community and inclusion (recall points blank-page, then check; flashcards)
+- **Day 20:** REVISE: Education: learner development and psychology (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
+- **Day 21:** REVISE: Education: ICT and educational technology (recall points blank-page, then check; flashcards)
 - **Day 22:** REVISE: Education: assessment and evaluation (recall points blank-page, then check; flashcards)
 - **Day 25:** MOCK: timed answer-writing, 5 past questions mixed from all topics
 - **Day 30:** MOCK: timed answer-writing, 5 past questions mixed from all topics

@@ -39,6 +39,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - Mridangam trinity: Palghat Mani Iyer, Palani Subramania Pillai, C. S. Murugabhoopathy.
 - Dance accompaniment follows the nattuvanar's jathis and footwork; concert accompaniment follows sahitya and the singer's phrasing.
 
+### Mnemonic
+
+> The mridangam's two faces - the valanthalai or right head with the karanai black patch tuned to the sruti, and the thoppi or left head loaded with wheat paste for the bass: 'right sings, left thunders'. The banis to name are Pudukkottai and Thanjavur, with Palani Subramania Pillai and Palghat Mani Iyer as the two twentieth-century poles.
+
 ### Mind map
 
 ```mermaid
@@ -124,6 +128,10 @@ mindmap
 - Kathakalakshepam (Harikatha): narration with music; needs voice, scholarship, humour; Nirupanam and Panchapadi structure.
 - Musical stone pillars (Hampi, Madurai, Suchindram) – sruti, gana and laya pillars.
 
+### Mnemonic
+
+> The treatise chain - Natyasastra, Dattilam, Brihaddesi (Matanga, who first names raga), Sangita Ratnakara (Sarangadeva, the 264 ragas), Chaturdandi Prakasika (Venkatamakhin, the 72 mela scheme), Sangraha Chudamani (Govinda, the 72 melakartas as used today): 'Bharata, Matanga, Sarangadeva, Venkatamakhin, Govinda'.
+
 ### Mind map
 
 ```mermaid
@@ -200,6 +208,10 @@ mindmap
 - Concert trends: shorter concerts, thematic and fusion programmes, online streaming (since Covid), sabha season (Chennai Music Academy, December season).
 - Ideal concert hall acoustics: reverberation time ~1.5–2 s for music, diffusion, no echoes, low noise.
 
+### Mnemonic
+
+> The kutcheri paddhati that Ariyakudi fixed - varnam to open, a few kritis, the main raga with alapana, niraval and swarakalpana, the tani avartanam for the percussion, then the tukkada pieces and a mangalam: 'Open, Build, Main, Percussion, Light, Close'.
+
 ### Mind map
 
 ```mermaid
@@ -271,6 +283,10 @@ mindmap
 - Sopana sangeetham: temple music sung at the sopanam steps with edakka; slow, devotional; Ashtapadi (Gita Govinda); artist Njeralathu Rama Poduval.
 - Kathakali music: sopana style, two singers (ponnani and singidi), chenda, maddalam, chengila, elathalam; padams in ragas like Kamodari, Puraneera.
 - Panchavadya (timila, maddalam, ilathalam, idakka, kombu) vs thayambaka (chenda solo with accompaniment); both build through kalams (tempo stages).
+
+### Mnemonic
+
+> Kerala's temple and theatre music by its ensemble - Panchavadyam (timila, maddalam, ilathalam, idakka, kombu), Thayambaka (chenda solo), Pandi and Panchari melam for the elephant processions, Sopanam sung at the shrine steps with the idakka, and the Koodiyattam and Kathakali ensembles with mizhavu and chenda-maddalam respectively.
 
 ### Mind map
 

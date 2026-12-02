@@ -14,6 +14,7 @@ topics:
       Grammar: [sandhi, vachana, vibhakti]
       Vocabulary: [synonyms, spelling]
   - name: Precis and essay
+    mnemonic: "A precis has four rules - about a third of the original, third person, your own words, no new matter and no comment: 'One third, Third person, Own words, Nothing added'. Read twice, underline the thesis of each paragraph, then write from the underlines rather than the text."
     keywords: [precis, précis, ಸಂಕ್ಷೇಪ, essay, humane, ಬಸವಣ್ಣ]
     points:
       - "Precis: one-third length, own words, title."
@@ -22,6 +23,7 @@ topics:
       Precis: [one-third, title]
       Culture: [Basavanna, Vachanas, Yakshagana]
   - name: Translation (Kannada, English, Malayalam)
+    mnemonic: "Translation's standing choice after Nida - formal equivalence keeps the form, dynamic equivalence keeps the effect. Check every translation on four counts: accuracy, naturalness, register, and consistency of terms; the fourth is what distinguishes official translation from literary."
     keywords: [translat, why was india lost, ಭಾರತ, malayalam]
     points:
       - "Translate meaning, keep tone and register; Kannada and Malayalam share Dravidian SOV grammar."

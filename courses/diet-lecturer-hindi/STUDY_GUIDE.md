@@ -76,6 +76,10 @@ mindmap
 - कुन्तक – वक्रोक्ति सिद्धान्त ('वक्रोक्तिः काव्यजीवितम्'); कुन्तकपूर्व वक्रोक्ति – भामह, दण्डी।
 - नई कहानी आंदोलन: मोहन राकेश, कमलेश्वर, राजेन्द्र यादव।
 
+### Mnemonic
+
+> हिंदी काव्य के युग क्रम से - आदिकाल (वीरगाथा), भक्तिकाल (निर्गुण-सगुण), रीतिकाल, आधुनिक काल (भारतेंदु, द्विवेदी, छायावाद, प्रगतिवाद, प्रयोगवाद, नई कविता): 'आदि भक्ति रीति आधुनिक'. रस नौ, छंद मात्रिक और वर्णिक.
+
 ### Mind map
 
 ```mermaid
@@ -301,6 +305,10 @@ mindmap
 - Formative (for learning, continuous, feedback) vs summative (of learning, end of term).
 - Characteristics of a good test: validity, reliability, objectivity, usability, discrimination.
 - CCE: scholastic + co-scholastic, continuous and comprehensive; tools – portfolio, rubric, anecdotal record, checklist.
+
+### Mnemonic
+
+> Assessment of, for and as learning - of learning judges at the end, for learning guides while teaching, as learning has the pupil judge their own work: 'Judge, Guide, Reflect'. A tool must be valid, reliable, objective, usable and comprehensive, and validity is the one quality you cannot trade away.
 
 ### Mind map
 

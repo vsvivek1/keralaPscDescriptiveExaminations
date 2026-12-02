@@ -2,7 +2,7 @@
 
 - **Past papers analysed:** 1 (2021)
 - **Past questions extracted:** 20
-- **Syllabus:** not published separately; topics are taken from past papers
+- **Syllabus:** http://www.keralapsc.gov.in/sites/default/files/2020-03/Asst.Prof_.%20_Philosophy_0.pdf
 
 ## Exam pattern
 
@@ -16,6 +16,23 @@ Assistant Professor (Collegiate Education) descriptive paper: about 20 questions
 4. Revise each topic 1, 3, 7, 14 and 30 days after first study (spaced repetition). The schedule below does this for you.
 5. Every 5th day, write timed answers to mixed past questions (interleaving + exam rehearsal).
 See [METHOD.md](../../METHOD.md) for the science behind this.
+
+## Official syllabus coverage
+
+The PSC publishes a syllabus for this post (10 units). All 10 units have appeared in a past paper; nothing in the syllabus is untested.
+
+| # | Syllabus unit | Past questions | Notes in this guide |
+|---|---|---|---|
+| 1 | Classical Indian Philosophy | 20 | Indian philosophy, Western philosophy, Ethics, logic and applied philosophy |
+| 2 | Western Philosophy | 20 | Indian philosophy, Western philosophy, Ethics, logic and applied philosophy |
+| 3 | Ethics | 7 | Ethics, logic and applied philosophy |
+| 4 | Logic and Symbolic Logic | 7 | Ethics, logic and applied philosophy |
+| 5 | Modern Indian Thought | 5 | Indian philosophy |
+| 6 | Applied Ethics | 7 | Ethics, logic and applied philosophy |
+| 7 | Analytical Philosophy | 20 | Indian philosophy, Western philosophy, Ethics, logic and applied philosophy |
+| 8 | Continental Philosophy (incl. Structuralism and Post-Structuralism) | 20 | Indian philosophy, Western philosophy, Ethics, logic and applied philosophy |
+| 9 | Philosophy of Science | 20 | Indian philosophy, Western philosophy, Ethics, logic and applied philosophy |
+| 10 | Philosophy of Mind | 20 | Indian philosophy, Western philosophy, Ethics, logic and applied philosophy |
 
 ## Topics ranked by past-paper weight
 
@@ -37,6 +54,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - Kuhn: paradigm = shared exemplars and assumptions of normal science; anomalies → crisis → revolution.
 - Wittgenstein (Philosophical Investigations §133): no single method but methods, like therapies.
 - Embodiment (Merleau-Ponty, Butler): one 'does' one's body – lived body, performativity.
+
+### Mnemonic
+
+> The modern line in order - Descartes, Spinoza, Leibniz (rationalists), then Locke, Berkeley, Hume (empiricists), then Kant who joins them: 'Doubt, Substance, Monads; Ideas, Perception, Scepticism; then Synthesis'. Kant's one-line answer: concepts without intuitions are empty, intuitions without concepts are blind.
 
 ### Mind map
 
@@ -77,6 +98,10 @@ mindmap
 - Feminist ethics: care ethics (Gilligan, Noddings), critique of male-biased universalism, relational autonomy.
 - Contraposition by limitation: 'All S is P' → 'Some non-P is not S'.
 - Quantification (∀, ∃) allows analysis of internal structure of propositions, relations and multiple generality.
+
+### Mnemonic
+
+> Three families of normative ethics - Consequentialism (judge the outcome), Deontology (judge the act), Virtue ethics (judge the agent): 'Outcome, Act, Agent'. In logic, remember that validity is about form and truth is about content, so a valid argument can have a false conclusion if a premise is false.
 
 ### Mind map
 

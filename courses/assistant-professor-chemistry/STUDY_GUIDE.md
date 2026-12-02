@@ -2,7 +2,7 @@
 
 - **Past papers analysed:** 1 (2021)
 - **Past questions extracted:** 21
-- **Syllabus:** not published separately; topics are taken from past papers
+- **Syllabus:** http://www.keralapsc.gov.in/sites/default/files/2020-05/chemistry.pdf
 
 ## Exam pattern
 
@@ -16,6 +16,23 @@ Assistant Professor (Collegiate Education) descriptive paper: about 20 questions
 4. Revise each topic 1, 3, 7, 14 and 30 days after first study (spaced repetition). The schedule below does this for you.
 5. Every 5th day, write timed answers to mixed past questions (interleaving + exam rehearsal).
 See [METHOD.md](../../METHOD.md) for the science behind this.
+
+## Official syllabus coverage
+
+The PSC publishes a syllabus for this post (10 units). All 10 units have appeared in a past paper; nothing in the syllabus is untested.
+
+| # | Syllabus unit | Past questions | Notes in this guide |
+|---|---|---|---|
+| 1 | Inorganic Chemistry-1 | 8 | Inorganic and spectroscopy |
+| 2 | Inorganic Chemistry-2 | 8 | Inorganic and spectroscopy |
+| 3 | Inorganic Chemistry-3 | 8 | Inorganic and spectroscopy |
+| 4 | Organic Chemistry-1 | 14 | Inorganic and spectroscopy, Organic chemistry and mechanisms |
+| 5 | Organic Chemistry-2 | 14 | Inorganic and spectroscopy, Organic chemistry and mechanisms |
+| 6 | Organic Chemistry-3 | 14 | Inorganic and spectroscopy, Organic chemistry and mechanisms |
+| 7 | Physical Chemistry-1 | 3 | Physical chemistry |
+| 8 | Physical Chemistry-2 | 3 | Physical chemistry |
+| 9 | Physical Chemistry-3 | 3 | Physical chemistry |
+| 10 | Analytical, Environmental, Material and Supramolecular chemistry | 9 | Organic chemistry and mechanisms, Physical chemistry |
 
 ## Topics ranked by past-paper weight
 
@@ -36,6 +53,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - Mössbauer: isomer shift, quadrupole splitting, magnetic hyperfine splitting; loss of hyperfine sextet at Curie point.
 - Metal carbonyl CO stretching frequency falls as π-back-donation rises (better σ-donor co-ligands, e.g. phosphines > arsines).
 - Character tables: identify symmetry elements → point group (PH3 is C3v).
+
+### Mnemonic
+
+> Crystal field splitting order for the common ligands (the spectrochemical series) - I⁻ < Br⁻ < Cl⁻ < F⁻ < OH⁻ < H₂O < NH₃ < en < NO₂⁻ < CN⁻ < CO: weak field halides give high spin, strong field cyanide and carbonyl give low spin. 'Iodide Barely Cracks Fields, Only Water, Ammonia, Ethylenediamine, Nitrite, Cyanide, Carbonyl Can'.
 
 ### Mind map
 
@@ -75,6 +96,10 @@ mindmap
 - HMO for 1,3-butadiene: E = α ± 1.618β, α ± 0.618β; delocalisation energy 0.472β.
 - Hydroboration–oxidation of terminal alkynes gives aldehydes (anti-Markovnikov).
 
+### Mnemonic
+
+> Which substitution wins: SN1 likes a tertiary carbon, a polar protic solvent and a weak nucleophile and racemises; SN2 likes a primary carbon, a polar aprotic solvent and a strong nucleophile and inverts. 'One is lonely, so it waits for a carbocation; Two is crowded, so it attacks from behind'.
+
 ### Mind map
 
 ```mermaid
@@ -106,6 +131,10 @@ mindmap
 
 - BET isotherm: multilayer adsorption; surface area from monolayer volume.
 - Gibbs–Duhem: Σ ni dμi = 0 at constant T and P.
+
+### Mnemonic
+
+> The four laws of thermodynamics in a line - Zeroth gives temperature, First gives energy, Second gives direction, Third gives an absolute zero: 'Thermometer, Energy, Entropy, Zero'. Gibbs decides everything else: ΔG = ΔH − TΔS, and a reaction is spontaneous only when ΔG is negative.
 
 ### Mind map
 

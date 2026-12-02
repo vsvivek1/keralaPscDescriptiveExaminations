@@ -38,6 +38,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - நாட்டுப்புறக் கதைப்பாடல் அமைப்பு: காப்பு, வரலாறு, நிகழ்ச்சி, முடிவு, வாழி.
 - கணினி வழித் தமிழ் கற்றல்: தமிழ் இணையக் கல்விக்கழகம், மின்னூல்கள், செயலிகள்.
 
+### Mnemonic
+
+> மொழித் திறன்கள் நான்கு, கற்றல் வரிசையில் - கேட்டல், பேசுதல், படித்தல், எழுதுதல்: 'கேள், பேசு, படி, எழுது'. முதல் இரண்டு இயல்பாக வருகின்றன, பின் இரண்டே கற்பிக்கப்பட வேண்டியவை.
+
 ### Mind map
 
 ```mermaid
@@ -55,11 +59,11 @@ mindmap
 
 ### Past questions (practice)
 
-- [2023] சுந்தர ராமசாமி கவினதப்‌ படைப்புகளில்‌ பெண்களின்‌ நினை குறித்து விளக்குக, (6 marks)
-- [2023] மொழியும்‌ சூழலும்‌ குறித்து விளக்குக (6 marks)
-- [2023] நாட்டுப்புறக்கதைப்பாடல்‌ அமைப்பை விவரிக்க, (6 marks)
-- [2023] கணிணி மற்றும்‌ Gene வழி தபரிழிலக்கியம்‌ கற்றல்‌-கற்பித்தவில்‌ சிக்கல்களும்‌ தீர்வுகளும்‌ குறித்து கட்டுரைக்க (6 marks)
-- [2023] இலக்கிய ஆராய்ச்சி நெநறியுனறைகள்‌ குறித்து விளக்குக (6 marks)
+- [2023] சுந்தர ராமசாமி கவிதைப் படைப்புகளில் பெண்களின் நிலை குறித்து விளக்குக. (6 marks)
+- [2023] மொழியும் சூழலும் குறித்து விளக்குக. (6 marks)
+- [2023] நாட்டுப்புறக்கதைப்பாடல் அமைப்பை விவரிக்க. (6 marks)
+- [2023] கணினி மற்றும் இணையம் வழி தமிழிலக்கியம் கற்றல்-கற்பித்தலில் சிக்கல்களும் தீர்வுகளும் குறித்து கட்டுரைக்க. (6 marks)
+- [2023] இலக்கிய ஆராய்ச்சி நெறிமுறைகள் குறித்து விளக்குக. (6 marks)
 
 ## 2. Tamil: classical and medieval literature
 
@@ -91,10 +95,10 @@ mindmap
 
 ### Past questions (practice)
 
-- [2023] சிலம்பில்‌ இளங்கோவடிகளின்‌ புதுனமயும்‌ புரட்சியும்‌ குறித்து விளக்குக, (4 marks)
-- [2023] ஆழ்வார்கள்‌ பக்திடிநறியில்‌ வவணவதக்‌ தத்துவங்கள்‌ குறித்து விளக்குக (4 marks)
-- [2023] முல்லைக்கலியில்‌ ஏறுதமுவுதலைக்‌ காட்சிப்படுத்துக.  ்‌] (6 marks)
-- [2023] தொல்காப்பியரின்‌ இணைக்‌ கோட்பாதி குறித்து விளக்கியுரைக்க (6 marks)
+- [2023] சிலம்பில் இளங்கோவடிகளின் புதுமையும் புரட்சியும் குறித்து விளக்குக. (4 marks)
+- [2023] ஆழ்வார்கள் பக்திநெறியில் வைணவத் தத்துவங்கள் குறித்து விளக்குக. (4 marks)
+- [2023] முல்லைக்கலியில் ஏறுதழுவுதலைக் காட்சிப்படுத்துக. (6 marks)
+- [2023] தொல்காப்பியரின் திணைக் கோட்பாடு குறித்து விளக்கியுரைக்க. (6 marks)
 
 ## 3. Education: teaching, curriculum and teacher development
 
@@ -133,7 +137,7 @@ mindmap
 
 - [2023] Illustrate the different maxims of teaching (4 marks)
 - [2023] Describe eclecticism in educational philosophy and enumerate its advantages (6 marks)
-- [2023] Write the significance of ethics and professional development of teachers (6 marks)
+- [2023] Write the significance of ethics and professional development of teachers. (6 marks)
 
 ## 4. Education: ICT and educational technology
 
@@ -172,8 +176,8 @@ mindmap
 
 ### Past questions (practice)
 
-- [2023] Discuss any four digital learning initiatives taken by Indian Government for educational purpose, (4 marks)
-- [2023] What is ICT 7 Explain the potentials and disadvantages of using ICT in education (6 marks)
+- [2023] Discuss any four digital learning initiatives taken by Indian Government for educational purpose. (4 marks)
+- [2023] What is ICT ? Explain the potentials and disadvantages of using ICT in education. (6 marks)
 
 ## 5. Education: research methods
 
@@ -212,7 +216,7 @@ mindmap
 ### Past questions (practice)
 
 - [2023] What are the process and product of research ? Which are the different types of research reports ? (4 marks)
-- [2023] Whetdo you mean by a ‘Case’ in case study method ? What are the qualities of a researcher wha follows case study method ? (6 marks)
+- [2023] What do you mean by a 'Case' in case study method ? What are the qualities of a researcher who follows case study method ? (6 marks)
 
 ## 6. Education: society, community and inclusion
 
@@ -288,7 +292,7 @@ mindmap
 
 ### Past questions (practice)
 
-- [2023] Discuss the role of mental imagery in the process of thinking (4 marks)
+- [2023] Discuss the role of mental imagery in the process of thinking. (4 marks)
 
 ## 8. Education: assessment and evaluation
 
@@ -297,6 +301,10 @@ mindmap
 - Formative (for learning, continuous, feedback) vs summative (of learning, end of term).
 - Characteristics of a good test: validity, reliability, objectivity, usability, discrimination.
 - CCE: scholastic + co-scholastic, continuous and comprehensive; tools – portfolio, rubric, anecdotal record, checklist.
+
+### Mnemonic
+
+> Assessment of, for and as learning - of learning judges at the end, for learning guides while teaching, as learning has the pupil judge their own work: 'Judge, Guide, Reflect'. A tool must be valid, reliable, objective, usable and comprehensive, and validity is the one quality you cannot trade away.
 
 ### Mind map
 

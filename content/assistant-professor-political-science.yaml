@@ -6,6 +6,7 @@ exam_pattern: >-
 include: [_shared/teacher-education.yaml]
 topics:
   - name: "Political theory and thought"
+    mnemonic: "The social contract trio by what the state of nature is like - Hobbes brutal so the sovereign is absolute, Locke inconvenient so government is limited and revocable, Rousseau innocent so sovereignty is the general will: 'Hobbes fears, Locke limits, Rousseau trusts'."
     keywords: [political culture, democracy, public opinion, sovereignty, anarchism, satyagraha, gandhi, new humanism, roy, narayana]
     points:
       - "Political culture (Almond & Verba): parochial, subject, participant; civic culture is a mix."

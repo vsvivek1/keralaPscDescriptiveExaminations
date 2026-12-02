@@ -122,6 +122,10 @@ mindmap
 - Stay within word limit; one idea per paragraph; link words (moreover, however, therefore).
 - Common topics: women's empowerment, mother-tongue education, environment, mental health, globalisation, technology, Kerala renaissance.
 
+### Mnemonic
+
+> A paragraph has four parts - Topic sentence, Explanation, Example, Link to the next: 'Tell, Explain, Example, Link'. An essay repeats the same shape at a larger scale: introduction states the position, each body paragraph proves one point, the conclusion answers the question asked and nothing else.
+
 ### Mind map
 
 ```mermaid
@@ -154,6 +158,10 @@ mindmap
 - Combining: 'Both Chris and Paul were late'; 'You may go either by bus or by train'.
 - 'used to + verb' (past habit) vs 'be used to + -ing' (accustomed): 'I am used to driving on the left'.
 - Formal e-mail: subject line, salutation (Sir/Madam), purpose in first line, facts, request, polite close, name and designation.
+
+### Mnemonic
+
+> An official e-mail in five lines - Subject that states the ask, salutation, one line of purpose, the detail or request, the close with the action wanted and a deadline: 'Subject, Greet, Purpose, Detail, Ask'. Keep one idea to a paragraph and never bury the request in the last line.
 
 ### Mind map
 
@@ -210,6 +218,10 @@ mindmap
 - Malleability (beaten into sheets) and ductility (drawn into wires) – gold most malleable and ductile.
 - Young Bengal movement: Henry Louis Vivian Derozio (Hindu College, 1820s) – rationalism, free thought, attacked orthodoxy.
 - Satyagraha: truth-force, non-violent resistance (South Africa 1906; Champaran 1917).
+
+### Mnemonic
+
+> Sort current affairs into five buckets as you revise - Polity and schemes, Economy and budget, Science and technology, International and summits, Awards and sport: 'Policy, Prices, Progress, Partners, Prizes'. A fact you cannot place in a bucket will not come back to you in the hall.
 
 ### Mind map
 

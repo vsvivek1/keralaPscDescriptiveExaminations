@@ -1,7 +1,7 @@
 # Music College Lecturer - Veena: study guide
 
 - **Past papers analysed:** 1 (2025)
-- **Past questions extracted:** 18
+- **Past questions extracted:** 20
 - **Syllabus:** not published separately; topics are taken from past papers
 
 ## Exam pattern
@@ -21,14 +21,14 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 
 | Rank | Topic | Questions | Marks |
 |---|---|---|---|
-| 1 | Music history, instruments and treatises | 4 | 22 |
+| 1 | Music history, instruments and treatises | 5 | 26 |
 | 2 | Veena: instrument, banis and artists | 4 | 20 |
 | 3 | Music theory: raga, swara and scale | 4 | 20 |
 | 4 | Composers and compositions | 3 | 16 |
 | 5 | Music education, research and concerts | 1 | 6 |
 | 6 | Music theory: tala | 1 | 4 |
 | 7 | Kerala music traditions | 0 | 0 |
-| 8 | Other / unmapped | 1 | 4 |
+| 8 | Other / unmapped | 2 | 8 |
 
 ## 1. Music history, instruments and treatises
 
@@ -41,6 +41,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - Dhrupad: oldest Hindustani form, nom-tom alap, four parts (sthayi, antara, sanchari, abhog); Tansen, Dagar family.
 - Kathakalakshepam (Harikatha): narration with music; needs voice, scholarship, humour; Nirupanam and Panchapadi structure.
 - Musical stone pillars (Hampi, Madurai, Suchindram) – sruti, gana and laya pillars.
+
+### Mnemonic
+
+> The treatise chain - Natyasastra, Dattilam, Brihaddesi (Matanga, who first names raga), Sangita Ratnakara (Sarangadeva, the 264 ragas), Chaturdandi Prakasika (Venkatamakhin, the 72 mela scheme), Sangraha Chudamani (Govinda, the 72 melakartas as used today): 'Bharata, Matanga, Sarangadeva, Venkatamakhin, Govinda'.
 
 ### Mind map
 
@@ -66,7 +70,8 @@ mindmap
 ### Past questions (practice)
 
 - [2025] Explain how Matanga gives bhava rasa colour and God in each Swara in Brihadesi (4 marks)
-- [2025] Define the first Chapter of Chaturdandi Prakasika (6 marks)
+- [2025] Describe Sruthi sthambas and Gana sthambas of musical stone pillars in detail. (4 marks)
+- [2025] Define the first Chapter of Chaturdandi Prakasika. (6 marks)
 - [2025] Give a note on Tevaram and explain its significance in Tamil music (6 marks)
 - [2025] Give a brief description about the historical roots and special features of Dhrupad. What are the main parts of this musical form ? (6 marks)
 
@@ -78,6 +83,10 @@ mindmap
 - Banis: Thanjavur (gayaki style, Karaikudi brothers), Mysore (Doraiswamy Iyengar), Andhra (Emani Sankara Sastri).
 - S. Balachander (1927–90): self-taught, flamboyant, recorded all 72 melakartas, film director.
 - Viralimalai Kuravanji: Tamil dance-drama (Sarabhendra Bhupala Kuravanji tradition) – fortune-teller theme, folk and classical music.
+
+### Mnemonic
+
+> The Saraswati veena's parts - kudam (resonator), dandi (neck), yali, 24 fixed frets, four playing and three side strings, with the whole instrument carved from one block in the ekandi type and jointed in the ottu type: 'one block is ekandi, three pieces is ottu'. The banis are Thanjavur, Mysore and Andhra.
 
 ### Mind map
 
@@ -99,9 +108,9 @@ mindmap
 
 ### Past questions (practice)
 
-- [2025] Write a brief note on different Dice of Veena Vadana (4 marks)
-- [2025] Write the names of four Tharangas (4 marks)
-- [2025] Life history of S. Balachandar (6 marks)
+- [2025] Write a brief note on different schools of Veena Vadana. (4 marks)
+- [2025] Write the names of four Tharangas. (4 marks)
+- [2025] Life history of S. Balachandar. (6 marks)
 - [2025] Write an essay on Viralimalaikkuravanji Natakam (6 marks)
 
 ## 3. Music theory: raga, swara and scale
@@ -144,8 +153,8 @@ mindmap
 ### Past questions (practice)
 
 - [2025] Ragalakshana of the Raga Thodi. (4 marks)
-- [2025] What is Ragamalika ? Write the difference between Ragamalika and Talamalika.  9 What are the importance of Padachcheda in Music ?  D note on Nandanar Charitam (4 marks)
-- [2025] Explain causation of Nada (6 marks)
+- [2025] What is Ragamalika ? Write the difference between Ragamalika and Talamalika. (4 marks)
+- [2025] Explain causation of Nada. (6 marks)
 - [2025] Differentiate the Raga surutty and Kedara gowla (6 marks)
 
 ## 4. Composers and compositions
@@ -184,7 +193,7 @@ mindmap
 
 ### Past questions (practice)
 
-- [2025] Samudaya Krithies composed by Veena Kuppayyar (4 marks)
+- [2025] Samudaya Krithies composed by Veena Kuppayyar. (4 marks)
 - [2025] List out the Navavidha Bhakthi Keerthanas of Swathi Thirunal (6 marks)
 - [2025] Group Krithies in the concept of ‘Navam’ in South Indian Classical Music (6 marks)
 
@@ -196,6 +205,10 @@ mindmap
 - Research problems: oral tradition, few authentic manuscripts, varying patantharas, lack of funding and archives.
 - Concert trends: shorter concerts, thematic and fusion programmes, online streaming (since Covid), sabha season (Chennai Music Academy, December season).
 - Ideal concert hall acoustics: reverberation time ~1.5–2 s for music, diffusion, no echoes, low noise.
+
+### Mnemonic
+
+> The kutcheri paddhati that Ariyakudi fixed - varnam to open, a few kritis, the main raga with alapana, niraval and swarakalpana, the tani avartanam for the percussion, then the tukkada pieces and a mangalam: 'Open, Build, Main, Percussion, Light, Close'.
 
 ### Mind map
 
@@ -258,7 +271,7 @@ mindmap
 
 ### Past questions (practice)
 
-- [2025] Write the names, symbol and mode of counting of shadangas (4 marks)
+- [2025] Write the names, symbol and mode of counting of shadangas. (4 marks)
 
 ## 7. Kerala music traditions
 
@@ -267,6 +280,10 @@ mindmap
 - Sopana sangeetham: temple music sung at the sopanam steps with edakka; slow, devotional; Ashtapadi (Gita Govinda); artist Njeralathu Rama Poduval.
 - Kathakali music: sopana style, two singers (ponnani and singidi), chenda, maddalam, chengila, elathalam; padams in ragas like Kamodari, Puraneera.
 - Panchavadya (timila, maddalam, ilathalam, idakka, kombu) vs thayambaka (chenda solo with accompaniment); both build through kalams (tempo stages).
+
+### Mnemonic
+
+> Kerala's temple and theatre music by its ensemble - Panchavadyam (timila, maddalam, ilathalam, idakka, kombu), Thayambaka (chenda solo), Pandi and Panchari melam for the elephant processions, Sopanam sung at the shrine steps with the idakka, and the Koodiyattam and Kathakali ensembles with mizhavu and chenda-maddalam respectively.
 
 ### Mind map
 
@@ -289,7 +306,8 @@ mindmap
 
 ### Past questions (practice)
 
-- [2025] Describe Sruthi sthambas and Gana (4 marks)
+- [2025] What are the importance of Padachcheda in Music ? (4 marks)
+- [2025] Write a short note on Nandanar Charitam. (4 marks)
 
 ## 30-day spaced-repetition schedule
 

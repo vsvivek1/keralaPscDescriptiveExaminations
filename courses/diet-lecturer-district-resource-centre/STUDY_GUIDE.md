@@ -40,6 +40,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - Open universities: flexibility, access for working adults, low cost (IGNOU, Sreenarayanaguru Open University).
 - J. Krishnamurti: freedom from fear and conditioning, choiceless awareness, no comparison/competition, teacher as co-learner (Rishi Valley).
 
+### Mnemonic
+
+> Inclusive education's three ideas - access, participation and achievement, with Universal Design for Learning giving multiple means of representation, engagement and expression: 'Many ways in, Many ways to work, Many ways to show'. The Indian framework is the RPwD Act 2016 with its 21 disabilities and the right to reasonable accommodation.
+
 ### Mind map
 
 ```mermaid
@@ -267,6 +271,10 @@ mindmap
 - Formative (for learning, continuous, feedback) vs summative (of learning, end of term).
 - Characteristics of a good test: validity, reliability, objectivity, usability, discrimination.
 - CCE: scholastic + co-scholastic, continuous and comprehensive; tools – portfolio, rubric, anecdotal record, checklist.
+
+### Mnemonic
+
+> Assessment of, for and as learning - of learning judges at the end, for learning guides while teaching, as learning has the pupil judge their own work: 'Judge, Guide, Reflect'. A tool must be valid, reliable, objective, usable and comprehensive, and validity is the one quality you cannot trade away.
 
 ### Mind map
 

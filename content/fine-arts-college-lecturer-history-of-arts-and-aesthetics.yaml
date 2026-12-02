@@ -7,6 +7,7 @@ exam_pattern: >-
 include: [_shared/art-history.yaml]
 topics:
   - name: "Art and society"
+    mnemonic: "The six limbs of Indian painting (shadanga) - rupabheda, pramana, bhava, lavanya yojana, sadrishya, varnikabhanga: 'Form, Proportion, Feeling, Grace, Likeness, Colour'. For colonial art, the sequence is company painting, the colonial art schools, Ravi Varma's academic realism, the Bengal School's revivalism, then the Progressives of 1947."
     keywords: [content and its modes, production, social, colonial, european artists, british settlement, town]
     points:
       - "Marxist art history: the form and content of art depend on the material and social conditions of production (Hauser, Berger 'Ways of Seeing')."

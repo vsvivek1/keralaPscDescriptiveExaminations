@@ -2,7 +2,7 @@
 
 - **Past papers analysed:** 1 (2021)
 - **Past questions extracted:** 20
-- **Syllabus:** not published separately; topics are taken from past papers
+- **Syllabus:** http://www.keralapsc.gov.in/sites/default/files/2020-05/Commerce.pdf
 
 ## Exam pattern
 
@@ -16,6 +16,20 @@ Assistant Professor (Collegiate Education) descriptive paper: about 20 questions
 4. Revise each topic 1, 3, 7, 14 and 30 days after first study (spaced repetition). The schedule below does this for you.
 5. Every 5th day, write timed answers to mixed past questions (interleaving + exam rehearsal).
 See [METHOD.md](../../METHOD.md) for the science behind this.
+
+## Official syllabus coverage
+
+The PSC publishes a syllabus for this post (7 units). All 7 units have appeared in a past paper; nothing in the syllabus is untested.
+
+| # | Syllabus unit | Past questions | Notes in this guide |
+|---|---|---|---|
+| 1 | Research Methodology and Quantitative Techniques | 9 | Management, economy and law |
+| 2 | Financial Markets and Services, Investment Management | 6 | Finance and investment |
+| 3 | Portfolio Management and Derivatives | 6 | Finance and investment |
+| 4 | Income Tax and Goods and Service Tax | 5 | Accounting and taxation |
+| 5 | Advanced Cost and Management Accounting | 5 | Accounting and taxation |
+| 6 | Corporate Financial Accounting and Reporting | 5 | Accounting and taxation |
+| 7 | International Business and Finance | 9 | Management, economy and law |
 
 ## Topics ranked by past-paper weight
 
@@ -33,6 +47,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - Adams' equity theory: compare outcome/input ratio with others; perceived unfairness reduces motivation – link with procedural justice.
 - BoP disequilibrium remedies: devaluation, deflationary policy, exchange control, import restrictions, export promotion.
 - Indian corporate governance moved from insider (German/Japanese) to Anglo-American outsider model – independent directors, SEBI LODR, Companies Act 2013.
+
+### Mnemonic
+
+> Fayol's five functions of management - Planning, Organising, Staffing (commanding), Coordinating, Controlling: 'POSCC', with his fourteen principles behind them. Research method in one line: a hypothesis is only useful if it is falsifiable and the sampling frame matches the population you claim to describe.
 
 ### Mind map
 
@@ -72,6 +90,10 @@ mindmap
 - Behavioural biases: overconfidence, anchoring, herding, loss aversion, mental accounting, disposition effect.
 - Aggressive working-capital financing: short-term funds finance part of permanent current assets – higher return, higher risk.
 
+### Mnemonic
+
+> Risk splits in two - unsystematic risk you can diversify away, systematic risk you cannot, and beta measures only the second. That is why CAPM pays you for beta alone: expected return = risk free rate + beta times the market premium.
+
 ### Mind map
 
 ```mermaid
@@ -104,6 +126,10 @@ mindmap
 - Consolidated balance sheet: mutual owings (inter-company debts, bills) are cancelled; unrealised profit on stock eliminated.
 - Current Cost Accounting: assets at current replacement cost; adjustments – depreciation, cost of sales, monetary working capital, gearing.
 - Transfer pricing bases: market price, cost-based (full, variable, cost-plus), negotiated, dual pricing.
+
+### Mnemonic
+
+> Five heads of income under the Income Tax Act - Salary, House property, Business or profession, Capital gains, Other sources: 'Serving House Businesses Creates Opportunity'. GST in three parts: CGST plus SGST within a state, IGST across states.
 
 ### Mind map
 

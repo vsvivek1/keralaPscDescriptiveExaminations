@@ -41,6 +41,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - Particle interactions allowed only if charge, baryon number, lepton number (and energy) are conserved.
 - Rotational spectra: line spacing 2B, B = h/(8π²Ic), I = μr² → bond length.
 
+### Mnemonic
+
+> Maxwell's four equations by what each says - Gauss for charge, Gauss for magnetism (no monopoles), Faraday for a changing field making a voltage, Ampere-Maxwell for a current making a field: 'Charge, No monopole, Change makes voltage, Current makes field'.
+
 ### Mind map
 
 ```mermaid
@@ -187,6 +191,10 @@ mindmap
 - Two identical particles in N states: Maxwell–Boltzmann N², Bose–Einstein N(N+1)/2, Fermi–Dirac N(N−1)/2 arrangements.
 - Eigenfunctions with the same eigenvalue (degenerate) can be orthogonalised (Gram–Schmidt).
 
+### Mnemonic
+
+> Three statistics and who obeys them - Maxwell-Boltzmann for classical distinguishable particles, Bose-Einstein for bosons that bunch, Fermi-Dirac for fermions that exclude: 'Classical crowds, Bosons bunch, Fermions forbid'. Heisenberg in one line: the product of the uncertainties is at least h-bar over two.
+
 ### Mind map
 
 ```mermaid
@@ -252,6 +260,10 @@ mindmap
 
 - S&T in rural development: improved agriculture, renewable energy (solar pumps, biogas), ICT (e-governance, telemedicine), clean water, rural industries (CAPART, RuTAG).
 
+### Mnemonic
+
+> Appropriate technology's four tests - locally available materials, locally repairable, affordable to the user, and acceptable to the culture: 'Local, Repairable, Affordable, Acceptable'. That is the frame for any question on biogas, solar driers, smokeless chulhas or rainwater harvesting.
+
 ### Mind map
 
 ```mermaid
@@ -314,6 +326,10 @@ mindmap
 - Formative (for learning, continuous, feedback) vs summative (of learning, end of term).
 - Characteristics of a good test: validity, reliability, objectivity, usability, discrimination.
 - CCE: scholastic + co-scholastic, continuous and comprehensive; tools – portfolio, rubric, anecdotal record, checklist.
+
+### Mnemonic
+
+> Assessment of, for and as learning - of learning judges at the end, for learning guides while teaching, as learning has the pupil judge their own work: 'Judge, Guide, Reflect'. A tool must be valid, reliable, objective, usable and comprehensive, and validity is the one quality you cannot trade away.
 
 ### Mind map
 

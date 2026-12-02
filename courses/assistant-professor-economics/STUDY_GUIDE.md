@@ -2,7 +2,7 @@
 
 - **Past papers analysed:** 1 (2020)
 - **Past questions extracted:** 20
-- **Syllabus:** not published separately; topics are taken from past papers
+- **Syllabus:** http://www.keralapsc.gov.in/sites/default/files/2020-03/Asst.%20Prof.%20Economics_0.pdf
 
 ## Exam pattern
 
@@ -16,6 +16,16 @@ Assistant Professor (Collegiate Education) descriptive paper: about 20 questions
 4. Revise each topic 1, 3, 7, 14 and 30 days after first study (spaced repetition). The schedule below does this for you.
 5. Every 5th day, write timed answers to mixed past questions (interleaving + exam rehearsal).
 See [METHOD.md](../../METHOD.md) for the science behind this.
+
+## Official syllabus coverage
+
+The PSC publishes a syllabus for this post (3 units). All 3 units have appeared in a past paper; nothing in the syllabus is untested.
+
+| # | Syllabus unit | Past questions | Notes in this guide |
+|---|---|---|---|
+| 1 | Micro Economics | 14 | Microeconomics and welfare, Macroeconomics and monetary economics, Quantitative economics |
+| 2 | Macro Economics | 14 | Microeconomics and welfare, Macroeconomics and monetary economics, Quantitative economics |
+| 3 | Indian Economy | 6 | Indian and Kerala economy, public finance |
 
 ## Topics ranked by past-paper weight
 
@@ -33,6 +43,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - Banking reforms (Narasimham Committees 1991, 1998): lower CRR/SLR, deregulated interest, prudential norms, NPAs recognition, private banks, SARFAESI, IBC.
 - Principles of federal finance: independence, adequacy, elasticity, equity, administrative economy, accountability.
 - Kerala model: high HDI with low per capita income (earlier), via land reform, public health, education, decentralisation, remittances.
+
+### Mnemonic
+
+> The Kerala model in four facts - high literacy, high life expectancy, low infant mortality, low per capita production: 'good at living, weak at earning', financed historically by remittances. Public finance's three functions after Musgrave: Allocation, Distribution, Stabilisation.
 
 ### Mind map
 
@@ -66,6 +80,10 @@ mindmap
 - Euler's theorem: with constant returns, paying factors their marginal products exhausts total product (adding-up problem solved, Wicksteed).
 - Stackelberg: leader moves first anticipating follower's reaction function; leader earns more than in Cournot.
 - Pareto optimality: efficiency in exchange (equal MRS), production (equal MRTS), and product mix (MRS = MRT).
+
+### Mnemonic
+
+> Market forms by number of sellers - Perfect competition many, Monopolistic competition many but differentiated, Oligopoly few, Monopoly one: 'Many, Many-but-branded, Few, One'. Welfare's two theorems: a competitive equilibrium is Pareto efficient, and any efficient allocation can be reached by competition after the right transfers.
 
 ### Mind map
 
@@ -103,6 +121,10 @@ mindmap
 - Efficiency wages: higher wages raise productivity (less shirking, turnover) → wage rigidity and unemployment.
 - IS-LM: classical – fiscal policy ineffective (vertical LM); Keynesian liquidity trap – monetary policy ineffective (horizontal LM).
 
+### Mnemonic
+
+> Four motives for holding money across the theories - Transactions, Precautionary, Speculative (Keynes), plus the asset motive (Tobin, Baumol): 'Trade, Trouble, Trading profits, Treasure'. Policy rule to remember: fiscal policy moves the IS curve, monetary policy moves the LM curve.
+
 ### Mind map
 
 ```mermaid
@@ -134,6 +156,10 @@ mindmap
 
 - LPP assumptions: linearity, additivity, divisibility, certainty, non-negativity.
 - ANOVA: compares group means using F = between-group variance / within-group variance.
+
+### Mnemonic
+
+> The five Gauss-Markov assumptions give BLUE estimates - linearity, zero mean error, homoscedasticity, no autocorrelation, no correlation between regressor and error. Break homoscedasticity and you lose efficiency, not unbiasedness; break the last one and you lose both.
 
 ### Mind map
 

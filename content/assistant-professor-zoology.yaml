@@ -6,6 +6,7 @@ exam_pattern: >-
   ecology, animal behaviour and biostatistics.
 topics:
   - name: Scientific method and biostatistics
+    mnemonic: "Which test to use - t test for two means, ANOVA for more than two, chi-square for counts and categories, correlation for association, regression for prediction: 'Two means t, Many means F, Counts chi, Link r, Predict b'. And p is the probability of the data given the null, never the probability that the null is true."
     keywords: [inductive, deductive, scientific, mean deviation, standard deviation, statistic, bioinformatic, database]
     points:
       - "Inductive: specific observations → general law; deductive: general theory → testable prediction."
@@ -16,6 +17,7 @@ topics:
       Statistics: [mean, SD, tests]
       Bioinformatics: [GenBank, PDB, BLAST]
   - name: Systematics and animal diversity
+    mnemonic: "The taxonomic hierarchy downwards - Kingdom, Phylum, Class, Order, Family, Genus, Species: 'King Philip Came Over For Good Soup'. Binomial nomenclature follows the ICZN: genus capitalised, species not, both italicised, and the law of priority settles every dispute."
     keywords: [kingdom, classification, scientific name, flight adaptation, bird, taxonom]
     points:
       - "Whittaker's five kingdoms (1969): Monera, Protista, Fungi, Plantae, Animalia; merits – cell type, nutrition; demerits – viruses left out, Monera/Protista mixed."
@@ -24,6 +26,7 @@ topics:
       Classification: [five kingdom, three domain]
       Adaptations: [flight, aquatic]
   - name: Physiology and endocrinology
+    mnemonic: "Muscle contraction in one chain - action potential, calcium out of the sarcoplasmic reticulum, calcium binds troponin, tropomyosin moves, myosin heads grip actin, ATP powers the stroke: 'Signal, Calcium, Troponin, Tropomyosin, Grip, Glide'. The sliding filament theory is Huxley's, and the sarcomere shortens without the filaments themselves shortening."
     keywords: [muscle, twitch, hormone, thyroid, gland, physiology, nerve]
     points:
       - "Muscle twitch: single contraction after one stimulus – latent, contraction and relaxation periods."
@@ -32,6 +35,7 @@ topics:
       Muscle: [twitch, tetanus, sliding filament]
       Endocrine: [thyroid, disorders]
   - name: Biochemistry and cell biology
+    mnemonic: "The four biomolecule families and their monomers - carbohydrates from monosaccharides, proteins from amino acids, lipids from fatty acids and glycerol, nucleic acids from nucleotides: 'Sugars, Acids, Fats, Bases'. Only the last three are true polymers made by condensation with water released."
     keywords: [monosaccharide, glucose, ribosome, structure, enzyme, protein, cell]
     points:
       - "Ribosomes: rRNA + protein; 70S (50S + 30S) in prokaryotes, 80S (60S + 40S) in eukaryotes; site of protein synthesis."
@@ -59,6 +63,7 @@ topics:
       Immunology: [antibodies, RIA, ELISA]
       Techniques: [hybridoma, Southern blot, PCR]
   - name: Ecology, behaviour and conservation
+    mnemonic: "The ten per cent law of Lindeman - only about a tenth of the energy at one trophic level reaches the next, which is why food chains rarely run past four or five links and why pyramids of energy are never inverted. Species interactions by who gains: mutualism both, commensalism one and neutral, predation and parasitism one at the other's cost, competition both lose."
     keywords: [liebig, shelford, tolerance, wildlife, instinct, behaviour, ecology, act]
     points:
       - "Liebig's law of the minimum: growth is limited by the scarcest factor; Shelford's law of tolerance: both too little and too much limit."
@@ -68,3 +73,69 @@ topics:
       Ecology: [Liebig, Shelford, limiting factors]
       Behaviour: [instinct, learning]
       Conservation: [WPA 1972, protected areas]
+  - name: "Zoology: biophysics and instrumentation"
+    keywords: [biophysics, instrumentation, centrifugation, chromatography, electrophoresis, spectrophotometry, microscopy, electron microscope, confocal, flow cytometry, radioisotope, mass spectrometry, nmr, x-ray crystallography, pcr machine, elisa reader, buffer, ph, osmosis]
+    covers: ["Biophysics and Instrumentation"]
+    points:
+      - "Microscopy: resolution d = 0.61 lambda / NA, so resolution improves with shorter wavelength and higher numerical aperture; the light microscope stops at about 200 nm, the transmission electron microscope reaches about 0.2 nm because the electron wavelength is tiny. Phase contrast and differential interference contrast image unstained living cells by converting phase differences to amplitude; fluorescence microscopy uses Stokes shift; confocal microscopy uses a pinhole to reject out-of-focus light and allows optical sectioning; TEM shows internal structure of ultrathin sections while SEM shows surface topography."
+      - "Centrifugation: the relative centrifugal field RCF = 1.118 x 10⁻⁵ x r x N², so always report g and not rpm. Differential centrifugation separates by size in steps (nuclei, then mitochondria, then microsomes, then ribosomes); density gradient centrifugation is rate-zonal (separates by size on a pre-formed sucrose gradient, a timed run) or isopycnic (separates by density to equilibrium, classically CsCl, as in the Meselson-Stahl experiment)."
+      - "Chromatography separates on differential partition between a mobile and a stationary phase: paper and thin layer for small molecules, gel filtration or size exclusion (large molecules elute first, because they cannot enter the beads), ion exchange (by net charge, eluted with a salt or pH gradient), affinity (by specific biological recognition, as with a His-tag on Ni-NTA), hydrophobic interaction, HPLC and gas chromatography. Retention factor Rf = distance moved by solute / distance moved by solvent front."
+      - "Electrophoresis: migration depends on charge-to-mass ratio in an electric field. SDS-PAGE denatures and gives a uniform negative charge, so separation is by mass alone and log(mass) is linear with mobility; native PAGE preserves conformation and activity. Isoelectric focusing separates by pI on a pH gradient, and two-dimensional electrophoresis combines IEF with SDS-PAGE. Agarose is used for nucleic acids; pulsed field gel electrophoresis resolves whole chromosomes."
+      - "Spectrophotometry rests on the Beer-Lambert law A = epsilon c l, with absorbance linear in concentration only over a limited range. Diagnostic maxima: nucleic acids at 260 nm, protein at 280 nm (tryptophan and tyrosine), and the A260/A280 ratio as a purity check (about 1.8 for DNA, 2.0 for RNA). Related techniques are fluorescence spectroscopy, circular dichroism for secondary structure, atomic absorption for metals, and flame photometry."
+      - "Radioisotope techniques: half-life, the common tracers ³H, ¹⁴C, ³²P, ³⁵S and ¹²⁵I, detection by Geiger-Muller counter, scintillation counting (liquid scintillation for weak beta emitters) and autoradiography; specific activity in curies or becquerels per mole. Applications include pulse-chase labelling, Hershey-Chase, radioimmunoassay and ligand-binding studies. Safety is by ALARA: time, distance and shielding."
+      - "Structure determination and large-scale tools: X-ray crystallography (Bragg's law, needs a diffracting crystal), nuclear magnetic resonance (solution structures of smaller proteins), cryo-electron microscopy, and mass spectrometry (MALDI-TOF and electrospray, for peptide mass fingerprinting and proteomics). Flow cytometry and FACS sort cells by fluorescence and scatter; biosensors and surface plasmon resonance measure binding in real time."
+      - "Biophysical essentials that underlie all of it: pH and the Henderson-Hasselbalch equation pH = pKa + log([A⁻]/[HA]), so a buffer works best within one unit of its pKa (phosphate, Tris, acetate, HEPES); diffusion by Fick's law; osmosis, tonicity and osmotic pressure; surface tension and viscosity; Donnan equilibrium; and thermodynamics with free energy, coupled reactions and the role of ATP."
+    mnemonic: "Chromatography by what it sorts on: Size (gel filtration), Charge (ion exchange), Affinity, Hydrophobicity - 'Some Cells Are Hydrophobic'. And always quote g, never rpm."
+    mindmap:
+      Microscopy: [resolution formula, phase contrast, fluorescence, confocal, TEM and SEM]
+      Centrifugation: [RCF formula, differential, rate-zonal, isopycnic]
+      Chromatography: [gel filtration, ion exchange, affinity, HPLC, Rf]
+      Electrophoresis: [SDS-PAGE, native, isoelectric focusing, 2D, agarose]
+      Spectroscopy: [Beer-Lambert, 260 and 280 nm, CD, atomic absorption]
+      Radioisotopes: [tracers, scintillation, autoradiography, ALARA]
+      Structure and omics: [X-ray, NMR, cryo-EM, mass spectrometry, flow cytometry]
+      Biophysics: [pH and buffers, Henderson-Hasselbalch, Fick, osmosis, free energy]
+  - name: "Zoology: economic zoology, entomology and fisheries"
+    keywords: [economic zoology, apiculture, sericulture, lac, pearl culture, poultry, dairy, vermiculture, aquaculture, fisheries, pisciculture, induced breeding, entomology, insect pest, integrated pest management, vector, wildlife biology, sanctuary, project tiger, census]
+    covers: ["Economic Zoology, Entomology, Fisheries and Wildlife Biology"]
+    points:
+      - "Apiculture: Indian species are *Apis cerana indica* (the commonly hived Indian bee), *A. dorsata* (rock bee, the biggest honey yielder but not hiveable), *A. florea* (little bee) and the introduced *A. mellifera*; *Trigona* is the stingless dammer bee. A colony is a queen, drones and workers with a strict division of labour; the Langstroth and Newton hives work on the bee-space principle. Products are honey, beeswax, royal jelly, propolis, bee venom and pollen, but the largest economic value is pollination. Diseases: Thai sac brood virus, European foul brood, *Varroa* and *Tropilaelaps* mites, and the wax moth *Galleria*."
+      - "Sericulture: *Bombyx mori* is the mulberry silkworm (univoltine to multivoltine races, reared on *Morus*); the non-mulberry or vanya silks are tasar (*Antheraea mylitta*), oak tasar (*A. proylei*), eri (*Samia cynthia ricini*, on castor, the only non-violent silk since the moth emerges) and muga (*A. assamensis*, Assam, golden). The cycle is egg, five instars with four moults, spinning the cocoon, pupa, moth; silk is fibroin coated with sericin, degummed in reeling. Diseases: pebrine (*Nosema bombycis*, controlled by Pasteur's mother-moth examination), flacherie, grasserie (viral) and muscardine (fungal)."
+      - "Other animal industries: lac culture (*Kerria lacca* on *Butea*, *Zizyphus* and *Schleichera*, with rangeeni and kusmi strains and the baisakhi, katki, jethwi and aghani crops); pearl culture (*Pinctada fucata* marine and *Lamellidens* freshwater, mantle-graft nucleus insertion); prawn and shrimp culture; poultry (broiler and layer breeds, White Leghorn, Rhode Island Red); dairy (Indian breeds Sahiwal, Red Sindhi, Gir, and Kerala's Vechur cattle); and vermiculture (*Eisenia fetida*, *Eudrilus eugeniae*, *Perionyx excavatus*)."
+      - "Fisheries: capture versus culture; India's inland and marine sectors, the EEZ, and Kerala's position with its 590 km coast, 44 rivers and the Vembanad and Ashtamudi backwaters. Culturable freshwater fish are the Indian major carps (*Labeo rohita*, *Catla catla*, *Cirrhinus mrigala*) and exotic carps (silver, grass, common carp), stocked together as composite fish culture to use all feeding niches. Induced breeding by hypophysation with pituitary extract, HCG or the GnRH analogue ovaprim, in bundh or Chinese hatcheries; nursery, rearing and stocking ponds."
+      - "Fishing craft and gear, and preservation: gill nets, trawl nets, purse seine, Chinese dip nets; the problem of bottom trawling and juvenile fishing, the trawling ban during the monsoon spawning season, and turtle excluder devices. Preservation by chilling, freezing, canning, salting, smoking, drying and irradiation; fish by-products are fish meal, fish oil, isinglass and fish glue. Agencies: CMFRI, CIFRI, CIFT, MPEDA, NFDB, and the Blue Revolution and Pradhan Mantri Matsya Sampada Yojana."
+      - "Entomology: insect success rests on the exoskeleton, flight, small size, metamorphosis and high fecundity. Mouthparts (biting-chewing, piercing-sucking, siphoning, sponging, chewing-lapping) determine both feeding damage and insecticide strategy. Metamorphosis is ametabolous, hemimetabolous or holometabolous, controlled by juvenile hormone and ecdysone. Social insects (termites, ants, bees, wasps) show castes, trophallaxis and pheromone communication."
+      - "Pests and their management: rice stem borer and brown planthopper, cotton bollworms and whitefly, coconut rhinoceros beetle and red palm weevil, pulse beetles in storage; vectors of disease are *Anopheles* for malaria, *Aedes aegypti* for dengue, chikungunya and Zika, *Culex* for filariasis and Japanese encephalitis, sandflies for kala-azar, and the rat flea for plague. Integrated pest management combines cultural, mechanical, physical, biological, behavioural and chemical control, using economic threshold level rather than eradication; biological control by *Trichogramma*, *Chrysoperla*, *Bacillus thuringiensis* and NPV, with the classic cases of the cottony cushion scale controlled by *Rodolia* and *Opuntia* by *Cactoblastis*."
+      - "Wildlife biology: population estimation by total count, line transect, point count, pugmark and camera trap with mark-recapture (the Lincoln-Petersen index N = Mn/m), and the quadrat method for vegetation; habitat evaluation, radio telemetry and GIS. Protected area categories are national park, wildlife sanctuary, conservation and community reserve, biosphere reserve, tiger reserve and Ramsar site; the Wild Life (Protection) Act 1972 with its schedules, Project Tiger 1973 and Project Elephant 1992, CITES and the IUCN Red List categories. Kerala's parks are Eravikulam, Silent Valley, Periyar, Anamudi Shola, Mathikettan Shola, Pampadum Shola and Mangalavanam, with the Nilgiri and Agasthyamala biosphere reserves."
+    mnemonic: "Composite carp culture fills every layer - Catla at the surface, Rohu in the middle, Mrigal at the bottom: 'Catla Climbs, Rohu Rests, Mrigal Mines'. IPM's rule: act at the economic threshold, not at the first insect."
+    mindmap:
+      Apiculture: [Apis species, hive and bee space, products, pollination, Varroa]
+      Sericulture: [Bombyx mori, vanya silks, fibroin and sericin, pebrine]
+      Other industries: [lac, pearl, poultry, dairy, vermiculture]
+      Fisheries: [major carps, composite culture, hypophysation, preservation, MPEDA]
+      Entomology: [mouthparts, metamorphosis hormones, social insects]
+      Pests and vectors: [stem borer, bollworm, Anopheles, Aedes, Culex]
+      IPM: [economic threshold, Trichogramma, Bt, NPV, classic successes]
+      Wildlife: [Lincoln-Petersen, camera trap, protected areas, WPA 1972, Kerala parks]
+  - name: "Zoology: recent developments"
+    keywords: [recent developments, crispr, genome editing, gene drive, crispr-cas9, next generation sequencing, genomics, proteomics, metagenomics, dna barcoding, environmental dna, stem cell, organoid, cloning, crispr therapy, mrna vaccine, nanobiotechnology, synthetic biology, bioinformatics, climate change, one health]
+    covers: ["Recent Developments in Zoology"]
+    points:
+      - "Genome editing: CRISPR-Cas9 uses a guide RNA to direct Cas9 to a 20-nucleotide target next to a PAM sequence, cutting both strands; repair by non-homologous end joining gives knockouts while homology-directed repair gives precise edits. Doudna and Charpentier received the 2020 Nobel Prize. Developments to name: base editors and prime editing (which avoid double-strand breaks), Cas12 and Cas13 (the latter targets RNA), CRISPR interference and activation, and gene drives for vector control, with their containment and ethical problems. Casgevy, approved in 2023 for sickle cell disease, is the first approved CRISPR therapy."
+      - "Sequencing and the omics: Sanger sequencing gave way to next-generation short-read platforms (Illumina) and then long-read single-molecule platforms (PacBio HiFi, Oxford Nanopore). Consequences for zoology are whole genome sequencing of non-model animals (the Earth BioGenome and Vertebrate Genomes projects), single-cell RNA sequencing which resolves cell types rather than tissue averages, spatial transcriptomics, ancient DNA (Paabo, 2022 Nobel, Neanderthal and Denisovan genomes), and chromosome-level assemblies using Hi-C."
+      - "Biodiversity tools: DNA barcoding with COI for animals (Hebert, 2003) and the Barcode of Life database; metabarcoding and environmental DNA from water, soil and air, which detects rare and cryptic species without capture and is now used in fish stock and invasive species surveys; and acoustic monitoring with machine learning for bats, birds and cetaceans."
+      - "Stem cells and developmental biology: induced pluripotent stem cells (Yamanaka, 2006, four factors, 2012 Nobel), organoids as three-dimensional mini-organs for disease modelling and toxicology, gastruloids and embryo models, CAR-T cell therapy, and the gene therapies now approved for spinal muscular atrophy and haemophilia. Somatic cell nuclear transfer gave Dolly (1996) and the cloned primates *Zhong Zhong* and *Hua Hua* (2018); the black-footed ferret and Przewalski's horse have been cloned for conservation."
+      - "Vaccines and immunology: mRNA vaccine platforms, resting on Kariko and Weissman's nucleoside modification (2023 Nobel), lipid nanoparticle delivery; monoclonal antibody therapeutics and nanobodies; and the structure prediction revolution, with AlphaFold2 (2021) and AlphaFold3 effectively solving single-chain protein folding and Hassabis, Jumper and Baker sharing the 2024 Chemistry Nobel."
+      - "Synthetic and nano biology: synthetic minimal cells (*Mycoplasma* JCVI-syn3.0), xenobots, engineered microbial chassis for bioremediation; nanobiotechnology in drug delivery, quantum dot labelling, nanobiosensors and lateral-flow diagnostics; organ-on-a-chip systems reducing animal use, with the 3Rs of replacement, reduction and refinement."
+      - "Ecology and conservation today: climate change effects on phenology, range shifts and coral bleaching, insect decline, defaunation and the sixth extinction, and the IPBES assessments; the Kunming-Montreal Global Biodiversity Framework of 2022 with its 30 by 30 target; rewilding and assisted migration; de-extinction proposals and their critiques; the Nagoya Protocol on access and benefit sharing, and India's Biological Diversity Act 2002 with its 2023 amendment."
+      - "One Health and emerging disease: the recognition that human, animal and environmental health are one system, after SARS-CoV-2, Nipah (recurrent in Kerala), avian influenza H5N1, monkeypox and antimicrobial resistance; wastewater surveillance and genomic epidemiology (GISAID, Nextstrain) as routine tools; and the vector range expansion driven by warming and urbanisation."
+    mnemonic: "CRISPR in one line: 'guide RNA finds it, Cas cuts it, repair decides what you get'. For the omics ladder: Genome, Transcriptome, Proteome, Metabolome - 'Genes Transcribe Proteins, Metabolites follow'."
+    mindmap:
+      Genome editing: [CRISPR-Cas9, base and prime editing, Cas13, gene drives, Casgevy]
+      Sequencing: [NGS, long reads, single-cell, spatial, ancient DNA]
+      Biodiversity tools: [DNA barcoding COI, eDNA metabarcoding, bioacoustics]
+      Cells and therapy: [iPSC, organoids, CAR-T, cloning, conservation cloning]
+      Vaccines and proteins: [mRNA platform, monoclonals, AlphaFold]
+      Synthetic and nano: [minimal cells, nanobiosensors, organ-on-chip, 3Rs]
+      Conservation now: [climate shifts, insect decline, 30 by 30, Nagoya, BD Act]
+      One Health: [zoonoses, Nipah, AMR, genomic surveillance]

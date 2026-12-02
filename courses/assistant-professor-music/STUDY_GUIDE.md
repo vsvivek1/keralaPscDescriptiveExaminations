@@ -35,6 +35,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - Irayimman Thampi: Kathakali plays (Keechakavadham), Omanathinkal kidavo lullaby, padams.
 - Tevaram: Tamil Saiva hymns of Appar, Sambandar, Sundarar.
 
+### Mnemonic
+
+> The Trinity by signature - Tyagaraja wrote mostly kritis in Telugu with the mudra 'Tyagaraja', Dikshitar Sanskrit kritis in the vibhakti groups with 'Guruguha', Syama Sastri the fewest works with 'Syamakrishna' and a mastery of Anandabhairavi: 'Tyagaraja's volume, Dikshitar's Sanskrit, Syama Sastri's swarajati'.
+
 ### Mind map
 
 ```mermaid
@@ -72,6 +76,10 @@ mindmap
 - Graha (starting), jiva (life note), nyasa (ending), amsa, durbala (weak) swaras.
 - Yati: srotovaha, gopuchha, mridanga, damaru, sama, vishama.
 
+### Mnemonic
+
+> The 72 melakartas come from 12 chakras of 6 ragas each, and the chakra names count themselves - Indu 1, Netra 2, Agni 3, Veda 4, Bana 5, Rutu 6, Rishi 7, Vasu 8, Brahma 9, Disi 10, Rudra 11, Aditya 12. Katapayadi gives the number from the name's first two consonants.
+
 ### Mind map
 
 ```mermaid
@@ -107,6 +115,10 @@ mindmap
 - Khayal: Hindustani vocal form – bada (vilambit) and chhota (drut) khayal, sthayi–antara, improvisation.
 - Gottuvadyam (chitravina): fretless 21-string lute played with a slide.
 - Yazh: ancient Tamil harp.
+
+### Mnemonic
+
+> Bharata's four instrument classes - Tata (strings), Avanaddha (membrane), Sushira (wind), Ghana (solid, struck): 'Tight, Attached, Hollow, Solid'. The modern labels match them: chordophone, membranophone, aerophone, idiophone.
 
 ### Mind map
 

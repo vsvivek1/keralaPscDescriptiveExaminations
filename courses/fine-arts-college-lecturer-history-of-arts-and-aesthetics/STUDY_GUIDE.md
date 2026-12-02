@@ -40,6 +40,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - Mughal painting: secular themes – court, portraits, nature studies, history (Akbarnama); Pahari – lyrical, Krishna themes.
 - Kerala murals (Mattancherry, Ettumanoor): panchavarna natural pigments, 'Ramayana' themes, bold outlines.
 
+### Mnemonic
+
+> The temple styles by shape of the superstructure - Nagara in the north with a curvilinear sikhara, Dravida in the south with a stepped pyramidal vimana, Vesara a blend in the Deccan: 'North curves, South steps, Deccan blends'. The schools of early sculpture: Gandhara (Greco-Roman, grey schist), Mathura (red sandstone, indigenous), Amaravati (white limestone, narrative).
+
 ### Mind map
 
 ```mermaid
@@ -116,6 +120,10 @@ mindmap
 - Michelangelo's David (1504): calm before action, idealised; Bernini's David (1624): Baroque – mid-action, twisting, involves the viewer's space.
 - Baroque dramatic (chiaroscuro, movement – Caravaggio, Rubens); Rococo decorative (pastels, playful, aristocratic – Watteau, Fragonard).
 
+### Mnemonic
+
+> Western periods in order - Early Christian and Byzantine, Romanesque, Gothic, Renaissance (Early, High, Mannerist), Baroque, Rococo, Neoclassical: 'Byzantine Romans Go Renaissance, Baroque Rococo Neoclassical'. The pivot to remember is linear perspective, codified by Brunelleschi and Alberti in the early 1400s.
+
 ### Mind map
 
 ```mermaid
@@ -190,6 +198,10 @@ mindmap
 - 1980s: Kerala Radical Painters and Sculptors Association (K. P. Krishnakumar) – socially engaged art.
 - K. G. Subramanyan: mural, terracotta, toys, writing; 'living tradition'; Mrinalini Mukherjee – knotted fibre sculptures.
 
+### Mnemonic
+
+> Modern Indian art in sequence - company painting, the colonial art schools, Ravi Varma's academic realism, the Bengal School's revivalism under Abanindranath, the Santiniketan group, the Progressive Artists' Group of 1947, the Baroda narrative school, then contemporary installation and new media: 'Company, School, Varma, Bengal, Progressives, Baroda, Now'.
+
 ### Mind map
 
 ```mermaid
@@ -219,6 +231,10 @@ mindmap
 
 - Marxist art history: the form and content of art depend on the material and social conditions of production (Hauser, Berger 'Ways of Seeing').
 - European artists in India (Hodges, Daniells): picturesque views of 'old' native towns vs orderly British settlements – colonial gaze.
+
+### Mnemonic
+
+> The six limbs of Indian painting (shadanga) - rupabheda, pramana, bhava, lavanya yojana, sadrishya, varnikabhanga: 'Form, Proportion, Feeling, Grace, Likeness, Colour'. For colonial art, the sequence is company painting, the colonial art schools, Ravi Varma's academic realism, the Bengal School's revivalism, then the Progressives of 1947.
 
 ### Mind map
 

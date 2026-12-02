@@ -1,7 +1,7 @@
 # Assistant Professor - Biotechnology: study guide
 
 - **Past papers analysed:** 1 (2023)
-- **Past questions extracted:** 18
+- **Past questions extracted:** 20
 - **Syllabus:** not published separately; topics are taken from past papers
 
 ## Exam pattern
@@ -21,9 +21,9 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 
 | Rank | Topic | Questions | Marks |
 |---|---|---|---|
-| 1 | Molecular biology and genetic engineering | 10 | 47 |
-| 2 | Cell culture, environment, genetics and IPR | 4 | 26 |
-| 3 | Biochemistry, biophysics and immunology | 4 | 17 |
+| 1 | Molecular biology and genetic engineering | 10 | 48 |
+| 2 | Cell culture, environment, genetics and IPR | 5 | 28 |
+| 3 | Biochemistry, biophysics and immunology | 5 | 24 |
 
 ## 1. Molecular biology and genetic engineering
 
@@ -62,16 +62,16 @@ mindmap
 
 ### Past questions (practice)
 
-- [2023] What is Klenow fragment ? Give its importance. 3. State the principle of SDS-PAGE. Protein A is a homodimer of two polypeptides each of size 30 kDa. Protein B is a heterodimer of 20 kDa and 40 kDa. Diagramatically, show the number and sizes of bands that will be seen on Native-PAGE and 5D5-PAGE (3 marks)
-- [2023] Give an account of repetitive DNA sequences in eukaryotes (5 marks)
-- [2023] Explain the structure and function of zinc finger and leucine zipper protein motifs (5 marks)
-- [2023] Explain the negative regulation of lac operon.  a. State why preservation of cells is important. Explain any three methods of preservation with advantages and disadvantages of each method (5 marks)
-- [2023] Enumerate the various applications of Recombinant DNA Technology. (S Marks) :
-- [2023] Briefly describe the factors affecting expression of cloned genes (5 marks)
-- [2023] What are advantages and disadvantages of DNA transfer by electroporation tT (5 marks)
+- [2023] What is Klenow fragment ? Give its importance. (3 marks)
+- [2023] Give an account of repetitive DNA sequences in eukaryotes. (5 marks)
+- [2023] Explain the structure and function of zinc finger and leucine zipper protein motifs. (5 marks)
+- [2023] Explain the negative regulation of lac operon. (5 marks)
+- [2023] Enumerate the various applications of Recombinant DNA Technology. (5 marks)
+- [2023] Briefly describe the factors affecting expression of cloned genes. (5 marks)
+- [2023] What are advantages and disadvantages of DNA transfer by electroporation ? (5 marks)
 - [2023] How do Bt genes work in Bt transgenic plant ? (5 marks)
-- [2023] Describe role of HAT medium in hybridoma technology (5 marks)
-- [2023] What are catabolic plasmids ¢ (5 marks)
+- [2023] Describe role of HAT medium in hybridoma technology. (5 marks)
+- [2023] What are catabolic plasmids ? (5 marks)
 
 ## 2. Cell culture, environment, genetics and IPR
 
@@ -82,6 +82,10 @@ mindmap
 - Cryopreservation (−196 °C, DMSO/glycerol) keeps cell lines genetically stable.
 - Composting: aerobic (windrow, in-vessel), anaerobic, vermicomposting.
 - Patent infringement: making, using, selling patented invention without consent (Patents Act 1970, s.48); remedies – injunction, damages/account of profits, seizure.
+
+### Mnemonic
+
+> A patent needs three things - Novelty, Non-obviousness (inventive step), Utility (industrial application): 'New, Not obvious, Needed'. And Section 3(j) of the Indian Act bars plants, animals and seeds, which is why Indian biotech patents are processes and constructs, not organisms.
 
 ### Mind map
 
@@ -103,9 +107,10 @@ mindmap
 
 ### Past questions (practice)
 
-- [2023] Describe Hardy-Weinberg principle and its deviations (5 marks)
-- [2023] Define embryonic and adult stem cell culture, each with its characteristics (5 marks)
-- [2023] Give a brief description of types of composting in solid waste management (8 marks)
+- [2023] Describe Hardy-Weinberg principle and its deviations. (5 marks)
+- [2023] State why preservation of cells is important. Explain any three methods of preservation with advantages and disadvantages of each method. (5 marks)
+- [2023] Define embryonic and adult stem cell culture, each with its characteristics. (5 marks)
+- [2023] Give a brief description of types of composting in solid waste management. (5 marks)
 - [2023] What does constitute patent infringement ? What are available remedial measures ? (8 marks)
 
 ## 3. Biochemistry, biophysics and immunology
@@ -138,10 +143,11 @@ mindmap
 
 ### Past questions (practice)
 
-- [2023] What are glycoproteins ? Explain their types (3 marks)
-- [2023] State the Beer-Lambert Law and its limitations. A solution has an extinction coefficient (£) of 1.50, A_ay = 200 nm and absorbance (A) = 0.40. What will happen to the values of €, nan andl A, when the solution is diluted two fold ? (5 marks)
-- [2023] State the Michaelis-Menten Equation. Draw a graph to show the effect of substrate concentration [5] on the velocity (V) of an enzyme-catalyzed reaction. Label [5], Vox Vinay 294 Ky on the graph (5 marks)
-- [2023] Describe the structure, classes and functions of immunoglobulin
+- [2023] What are glycoproteins ? Explain their types. (3 marks)
+- [2023] State the principle of SDS-PAGE. Protein A is a homodimer of two polypeptides each of size 20 kDa. Protein B is a heterodimer of 20 kDa and 40 kDa. Diagramatically, show the number and sizes of bands that will be seen on Native-PAGE and SDS-PAGE. (3 marks)
+- [2023] State the Beer-Lambert Law and its limitations. A solution has an extinction coefficient (ε) of 1.50, λmax = 500 nm and absorbance (A) = 0.40. What will happen to the values of ε, λmax and A, when the solution is diluted two fold ? (5 marks)
+- [2023] State the Michaelis-Menten Equation. Draw a graph to show the effect of substrate concentration [S] on the velocity (V) of an enzyme-catalyzed reaction. Label [S], Vo, Vmax and Km on the graph. (5 marks)
+- [2023] Describe the structure, classes and functions of immunoglobulin. (8 marks)
 
 ## 30-day spaced-repetition schedule
 

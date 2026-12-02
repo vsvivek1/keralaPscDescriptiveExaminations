@@ -5,6 +5,7 @@ exam_pattern: >-
   sometimes with research methodology and higher-education pedagogy.
 topics:
   - name: "Inorganic and spectroscopy"
+    mnemonic: "Crystal field splitting order for the common ligands (the spectrochemical series) - I⁻ < Br⁻ < Cl⁻ < F⁻ < OH⁻ < H₂O < NH₃ < en < NO₂⁻ < CN⁻ < CO: weak field halides give high spin, strong field cyanide and carbonyl give low spin. 'Iodide Barely Cracks Fields, Only Water, Ammonia, Ethylenediamine, Nitrite, Cyanide, Carbonyl Can'."
     keywords: [tanabe, sugano, spinel, mossbauer, méssbauer, curie, term symbol, character table, symmetry, carbonyl, co bond, electronic spectrum, jahn, zinc]
     points:
       - "Tanabe–Sugano diagrams: energy of terms vs Δo/B for dⁿ ions; used to assign d–d bands."
@@ -18,6 +19,7 @@ topics:
       Solids: [spinels]
       Spectroscopy: [Mossbauer, IR of carbonyls, group theory]
   - name: "Organic chemistry and mechanisms"
+    mnemonic: "Which substitution wins: SN1 likes a tertiary carbon, a polar protic solvent and a weak nucleophile and racemises; SN2 likes a primary carbon, a polar aprotic solvent and a strong nucleophile and inverts. 'One is lonely, so it waits for a carbocation; Two is crowded, so it attacks from behind'."
     keywords: [aromatic, annulene, cram, hammett, nmr, kinetic isotop, hydroboration, regio, fmo, huckel, hmo, butadiene]
     points:
       - "Cram's rule: nucleophile attacks carbonyl from the side of the smallest group when the large group is anti to C=O."
@@ -30,6 +32,7 @@ topics:
       Physical organic: [Hammett, KIE]
       Theory: [HMO, FMO, aromaticity]
   - name: "Physical chemistry"
+    mnemonic: "The four laws of thermodynamics in a line - Zeroth gives temperature, First gives energy, Second gives direction, Third gives an absolute zero: 'Thermometer, Energy, Entropy, Zero'. Gibbs decides everything else: ΔG = ΔH − TΔS, and a reaction is spontaneous only when ΔG is negative."
     keywords: [bet, adsorption, isotherm, 'gibbs-?duhem', boltzmann, mesomorphic, liquid crystal, thermodynam]
     points:
       - "BET isotherm: multilayer adsorption; surface area from monolayer volume."

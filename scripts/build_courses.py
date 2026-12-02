@@ -40,6 +40,64 @@ def ans_fields(a):
     return out
 
 
+def syllabus_for(slug):
+    """Official syllabus units for a course, if the PSC publishes one."""
+    fp = ROOT / "data" / "syllabus" / f"{slug}.json"
+    if not fp.exists():
+        return {}
+    return json.loads(fp.read_text(encoding="utf-8"))
+
+
+SYL_STOP = set("""and or the of in to for a an with its their from on as by at into
+study detailed non basic introduction concepts concept theories theory
+modern advanced recent current contemporary general special reference
+methods method system systems analysis""".split())
+
+
+def syl_keywords(title):
+    ws = re.findall(r"[A-Za-z][A-Za-z'-]{3,}", title.lower())
+    return [w for w in ws if w not in SYL_STOP]
+
+
+def syllabus_map(slug):
+    """Hand-checked unit -> topic names mapping (data/syllabus/_map.yaml)."""
+    fp = ROOT / "data" / "syllabus" / "_map.yaml"
+    if not fp.exists():
+        return {}
+    return (yaml.safe_load(fp.read_text(encoding="utf-8")) or {}).get(slug, {}) or {}
+
+
+def syllabus_coverage(units, topics, by_topic, hand=None):
+    """Map each official syllabus unit to the topics that teach it.
+
+    A unit is mapped by the hand-checked map, or by a topic's own `covers:`
+    list, or failing both by matching the unit's title keywords against the
+    topic name and keywords.
+    """
+    hand = hand or {}
+    names = {t["name"] for t in topics}
+    rows = []
+    for u in units:
+        kw = syl_keywords(u)
+        if u in hand:
+            tl = [t for t in (hand[u] or []) if t in names]
+            rows.append({"unit": u, "topics": tl,
+                         "questions": sum(len(by_topic.get(t, [])) for t in tl)})
+            continue
+        named, matched = [], []
+        for t in topics:
+            if u in (t.get("covers") or []):
+                named.append(t["name"])
+                continue
+            hay = (t["name"] + " " + " ".join(str(k) for k in (t.get("keywords") or []))).lower()
+            if kw and any(w in hay for w in kw):
+                matched.append(t["name"])
+        tl = named or matched
+        nq = sum(len(by_topic.get(t, [])) for t in tl)
+        rows.append({"unit": u, "topics": tl, "questions": nq})
+    return rows
+
+
 def glossary_for(slug):
     g = {}
     for f in ("_common", slug):
@@ -182,6 +240,7 @@ def build_course(name, meta):
     topics = list(content.get("topics", []) or [])
     for inc in content.get("include", []) or []:
         topics += yaml.safe_load((CDIR / inc).read_text(encoding="utf-8")).get("topics", [])
+    syl = syllabus_for(s)
     subjects = content.get("subjects", []) or []
     assign_subjects(qs, subjects)
     by_topic = map_questions(qs, topics) if topics else {"All questions (topics not yet mapped)": qs}
@@ -206,7 +265,9 @@ def build_course(name, meta):
     md = [f"# {name}: study guide", ""]
     md += [f"- **Past papers analysed:** {len(papers)} ({', '.join(years) or '-'})",
            f"- **Past questions extracted:** {len(qs)}",
-           f"- **Syllabus:** " + (" ; ".join(meta['syllabus']) if meta["syllabus"] else "not published separately; topics are taken from past papers"),
+           f"- **Syllabus:** " + (" ; ".join(syl["source"] for _ in [0]) if syl.get("source") else
+                                  (" ; ".join(meta['syllabus']) if meta["syllabus"] else
+                                   "not published separately; topics are taken from past papers")),
            ""]
     if content.get("exam_pattern"):
         md += ["## Exam pattern", "", content["exam_pattern"].strip(), ""]
@@ -217,6 +278,27 @@ def build_course(name, meta):
            "4. Revise each topic 1, 3, 7, 14 and 30 days after first study (spaced repetition). The schedule below does this for you.",
            "5. Every 5th day, write timed answers to mixed past questions (interleaving + exam rehearsal).",
            "See [METHOD.md](../../METHOD.md) for the science behind this.", ""]
+    cov = syllabus_coverage(syl.get("units") or [], topics, by_topic, syllabus_map(s))
+    if cov:
+        nq0 = sum(1 for r in cov if r["questions"] == 0)
+        asked = f"All {len(cov)} units have" if nq0 == 0 else (
+            f"{len(cov) - nq0} of the {len(cov)} units have")
+        tail = ("" if nq0 == 0 else
+                f" **{'1 has' if nq0 == 1 else str(nq0) + ' have'} not**, and {'is' if nq0 == 1 else 'are'}"
+                " marked *not yet asked*. Study those too: an unasked unit is overdue, not exempt.")
+        md += ["## Official syllabus coverage", "",
+               f"The PSC publishes a syllabus for this post ({len(cov)} units). "
+               f"{asked} appeared in a past paper;{tail or ' nothing in the syllabus is untested.'}", "",
+               "| # | Syllabus unit | Past questions | Notes in this guide |", "|---|---|---|---|"]
+        for i, r in enumerate(cov, 1):
+            tl = ", ".join(r["topics"]) if r["topics"] else "-"
+            nq = r["questions"] if r["questions"] else "*not yet asked*"
+            md.append(f"| {i} | {r['unit']} | {nq} | {tl} |")
+        md.append("")
+        if syl.get("note"):
+            md += [f"> {syl['note']}", ""]
+    elif syl.get("note"):
+        md += ["## Official syllabus coverage", "", f"> {syl['note']}", ""]
     md += ["## Topics ranked by past-paper weight", "", "| Rank | Topic | Questions | Marks |", "|---|---|---|---|"]
     for i, t in enumerate(ranked, 1):
         w = weight(t)
@@ -280,7 +362,10 @@ def build_course(name, meta):
     data = {
         "name": name, "slug": s, "group": group_of(name),
         "exam_pattern": content.get("exam_pattern", ""),
-        "syllabus": meta["syllabus"], "papers": len(papers), "years": years,
+        "syllabus": ([syl["source"]] if syl.get("source") else meta["syllabus"]),
+        "syllabus_note": syl.get("note", ""),
+        "syllabus_units": cov,
+        "papers": len(papers), "years": years,
         "has_notes": bool(topics),
         "subjects": [sb["name"] for sb in subjects],
         "schedules": scheds,

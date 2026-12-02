@@ -5,6 +5,7 @@ exam_pattern: >-
   sometimes with research methodology and higher-education pedagogy.
 topics:
   - name: "Devices, circuits and VLSI"
+    mnemonic: "A transistor's three regions - Cut-off (off), Active or saturation (amplifier), Saturation or triode (switch): BJT amplifies in active, switches in saturation; MOSFET amplifies in saturation, switches in triode. The names swap between the two devices, which is the standard exam trap."
     keywords: [fill factor, solar, ccd, cmos, nmos, scaling, regulator, scr, adder, carry, dac]
     points:
       - "Fill factor = Pmax/(Voc × Isc); squareness of I–V curve."
@@ -18,6 +19,7 @@ topics:
       Analog: [regulators, op-amps]
       Digital and VLSI: [adders, DAC, scaling]
   - name: "Communication, signals and control"
+    mnemonic: "Nyquist in one line: sample at more than twice the highest frequency or you get aliasing. Stability in one line: all poles in the left half plane for a continuous system, all poles inside the unit circle for a discrete one."
     keywords: [radar, fiber, fibre, pulse broadening, sampled, quantized, pcm, lti, discrete, transfer function, block diagram]
     points:
       - "Radar range: Rmax = [Pt G Ae σ / ((4π)² Smin)]^(1/4)."
@@ -28,6 +30,7 @@ topics:
       Signals: [LTI, convolution]
       Control: [block diagram reduction]
   - name: "Microprocessors, EM and instrumentation"
+    mnemonic: "Maxwell's four equations by what each says - Gauss for charge, Gauss for magnetism (no monopoles), Faraday for a changing field making a voltage, Ampere-Maxwell for a current making a field: 'Charge, No monopole, Change makes voltage, Current makes field'."
     keywords: [8085, 8051, mov, interrupt, ampere, maxwell, potentiometer, piezoelectric, transducer]
     points:
       - "Maxwell added displacement current ε0 ∂E/∂t to Ampère's law to satisfy continuity (capacitor charging paradox)."

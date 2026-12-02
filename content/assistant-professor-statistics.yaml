@@ -18,6 +18,7 @@ topics:
       Tools: [PGF, MGF, characteristic function]
       Limits: [Chebyshev, WLLN, CLT, convergence modes]
   - name: Probability distributions
+    mnemonic: "Which distribution to reach for - Binomial for a fixed number of trials, Poisson for rare events in a fixed interval (mean equals variance), Normal for sums and averages by the central limit theorem, Exponential for waiting times (memoryless), Geometric for the trial of the first success."
     keywords: [binomial, poisson, normal, weibull, exponential family, distribution, 'p\.d\.f', pdf, gamma, beta, uniform, joint, marginal, conditional]
     points:
       - "Binomial: mean np, variance npq; Poisson: mean = variance = λ; Normal: symmetric, mean = median = mode."
@@ -53,6 +54,7 @@ topics:
       Sequential: [SPRT, OC and ASN]
       Non-parametric: [sign, Wilcoxon, Mann–Whitney]
   - name: Sampling theory
+    mnemonic: "Probability sampling in four - Simple random, Systematic, Stratified, Cluster: 'Simple Systems Stratify Clusters'. Stratify to reduce variance by making groups internally alike; cluster to reduce cost by sampling whole groups, which raises variance. That trade-off is the whole subject."
     keywords: [sampling, sample, stratif, systematic, srs, simple random, cluster, non-random, population of]
     points:
       - "SRSWOR: Var(ȳ) = (1−f)S²/n with f = n/N; proportion p̂ has Var = (N−n)PQ/((N−1)n)."
@@ -74,6 +76,7 @@ topics:
       Principles: [randomisation, replication, local control]
       Designs: [CRD, RBD, LSD, BIBD, factorial]
   - name: Multivariate analysis and linear models
+    mnemonic: "Which multivariate method - Principal components to reduce dimensions, Factor analysis to find latent constructs, Discriminant analysis to classify into known groups, Cluster analysis to discover unknown groups, Canonical correlation to relate two sets: 'Reduce, Explain, Classify, Discover, Relate'."
     keywords: [multivariate, hotelling, n_p, wishart, quadratic form, matrix, idempotent, rank, linear model, regression, 'auto-?correlation', principal]
     points:
       - "Hotelling's T² = n(x̄−μ0)'S⁻¹(x̄−μ0); multivariate analogue of the t-test."
@@ -85,6 +88,7 @@ topics:
       Linear models: [OLS, Gauss–Markov, GLS]
       Problems: [autocorrelation, multicollinearity, heteroscedasticity]
   - name: Stochastic processes
+    mnemonic: "The Markov property in one line: the future depends on the present alone, not on how you got here. A chain's states are classified as recurrent or transient, periodic or aperiodic, and a finite irreducible aperiodic chain always has a unique stationary distribution."
     keywords: [markov, transition, ergodic, stochastic, chain, queue, poisson process]
     points:
       - "Markov chain: future depends only on present; transition matrix P with rows summing to 1."
@@ -92,3 +96,21 @@ topics:
     mindmap:
       Chains: [transition matrix, classification, stationary distribution]
       Processes: [Poisson process, birth-death, queues]
+  - name: "Statistics: mathematical methods"
+    keywords: [laplace transform, fourier, difference equation, numerical, interpolation, matrix algebra, eigen, quadratic form, generalised inverse, riemann, lebesgue, convergence of series]
+    covers: ["Mathematical Methods for Statistics"]
+    points:
+      - "Matrix algebra for statistics: rank, trace, idempotent matrices (P² = P, so eigenvalues 0 or 1, rank = trace), quadratic forms, positive definiteness; a dispersion matrix must be symmetric positive semi-definite."
+      - "Generalised (Moore-Penrose) inverse A⁻: AA⁻A = A; needed for normal equations X'Xβ = X'y when X is not of full rank, i.e. in every non-orthogonal design."
+      - "Spectral decomposition A = PΛP' for a real symmetric A, with P orthogonal; this is what makes principal component analysis and the distribution of quadratic forms work."
+      - "Cochran's theorem: if Q₁ + ... + Qₖ = Σz² with z ~ N(0, I) and Σrank(Qᵢ) = n, then the Qᵢ are independent chi-squares - the algebraic basis of every ANOVA table."
+      - "Real analysis needed: Riemann vs Lebesgue integration, monotone and dominated convergence theorems, Fatou's lemma; interchanging limit and expectation is justified by these, not by convenience."
+      - "Transforms: Laplace and Fourier transforms, and the characteristic function as a Fourier-Stieltjes transform; uniqueness and inversion theorems give the standard route to distributions of sums."
+      - "Difference and differential equations for Markov chains and birth-death processes; generating functions solve them."
+      - "Numerical methods: Newton-Raphson and Fisher scoring for maximum likelihood, numerical integration for Bayesian posteriors, interpolation formulae (Newton, Lagrange) in life tables and actuarial work."
+    mnemonic: "Four pillars - Matrices, Measure, Transforms, Numerics: 'My Mother Takes Notes'."
+    mindmap:
+      Matrix algebra: [rank and trace, idempotent, quadratic forms, g-inverse, spectral decomposition]
+      Real analysis: [Riemann vs Lebesgue, MCT and DCT, Fatou]
+      Transforms: [Laplace, Fourier, characteristic function]
+      Numerics: [Newton-Raphson, Fisher scoring, interpolation]

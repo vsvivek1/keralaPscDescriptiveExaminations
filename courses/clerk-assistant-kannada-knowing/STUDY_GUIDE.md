@@ -110,6 +110,10 @@ mindmap
 - Comparatives: strong → stronger than; 'Some of the dresses are good, some/others are bad'.
 - Comprehension: read questions first, answer in your own words from the passage.
 
+### Mnemonic
+
+> The eight parts of speech - Noun, Pronoun, Verb, Adverb, Adjective, Preposition, Conjunction, Interjection: 'No Pronoun Verb Adverb, Adjective Prepares Conjunctions Instantly'. The three concord rules that carry most marks: subject with verb, pronoun with antecedent, tense with time.
+
 ### Mind map
 
 ```mermaid
@@ -161,6 +165,10 @@ mindmap
 
 - East India Company became masters of Bengal–Bihar–Orissa after Battle of Buxar (1764) and Treaty of Allahabad (1765) – Diwani rights; Plassey (1757) began it.
 - Himalayas: climate barrier against cold winds, source of perennial rivers, monsoon trap, forests, hydropower, tourism, strategic defence.
+
+### Mnemonic
+
+> For any GK date question, anchor it to a known neighbour - 1857 revolt, 1885 Congress, 1905 partition of Bengal, 1919 Jallianwala, 1930 Dandi, 1942 Quit India, 1947 independence, 1950 Republic, 1956 states reorganisation and Kerala. Most asked dates sit within five years of one of those.
 
 ### Mind map
 

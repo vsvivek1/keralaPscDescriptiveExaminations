@@ -124,6 +124,10 @@ mindmap
 - Positivism (Comte): only observable, measurable facts; empiricism (Locke, Hume): knowledge from sense experience.
 - Review of related literature guides the researcher – avoids duplication, sharpens the problem, suggests method and tools.
 
+### Mnemonic
+
+> Research by purpose - Basic, Applied, Action; by data - Quantitative, Qualitative, Mixed; by design - Descriptive, Correlational, Experimental, Ex post facto: 'Why, What kind, How'. Action research is the one a teacher does on their own classroom, in cycles of plan, act, observe, reflect.
+
 ### Mind map
 
 ```mermaid
@@ -297,6 +301,10 @@ mindmap
 - Formative (for learning, continuous, feedback) vs summative (of learning, end of term).
 - Characteristics of a good test: validity, reliability, objectivity, usability, discrimination.
 - CCE: scholastic + co-scholastic, continuous and comprehensive; tools – portfolio, rubric, anecdotal record, checklist.
+
+### Mnemonic
+
+> Assessment of, for and as learning - of learning judges at the end, for learning guides while teaching, as learning has the pupil judge their own work: 'Judge, Guide, Reflect'. A tool must be valid, reliable, objective, usable and comprehensive, and validity is the one quality you cannot trade away.
 
 ### Mind map
 

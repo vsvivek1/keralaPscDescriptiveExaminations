@@ -127,6 +127,10 @@ mindmap
 - Mughal painting: secular themes – court, portraits, nature studies, history (Akbarnama); Pahari – lyrical, Krishna themes.
 - Kerala murals (Mattancherry, Ettumanoor): panchavarna natural pigments, 'Ramayana' themes, bold outlines.
 
+### Mnemonic
+
+> The temple styles by shape of the superstructure - Nagara in the north with a curvilinear sikhara, Dravida in the south with a stepped pyramidal vimana, Vesara a blend in the Deccan: 'North curves, South steps, Deccan blends'. The schools of early sculpture: Gandhara (Greco-Roman, grey schist), Mathura (red sandstone, indigenous), Amaravati (white limestone, narrative).
+
 ### Mind map
 
 ```mermaid
@@ -161,6 +165,10 @@ mindmap
 - Kerala wooden sculpture: temple brackets, ceilings (navagraha), dark polished jackwood and teak, ornate jewellery, Ramayana themes.
 - Traditional craft communities (Vishwakarma): carpenters, metal-casters (Aranmula, Mannar), stone-carvers.
 
+### Mnemonic
+
+> Kerala's crafts by material - wood (Nettur casket, temple woodwork), metal (Aranmula kannadi mirror, Payyannur bell metal, uruli and varpu), clay (Aruvacode pottery), fibre (Alappuzha coir, screwpine mats), stone and laterite temple sculpture: 'Wood, Metal, Clay, Fibre, Stone'.
+
 ### Mind map
 
 ```mermaid
@@ -188,6 +196,10 @@ mindmap
 - 1940s collectives: Calcutta Group (1943), Progressive Artists' Group Bombay (1947 – Souza, Raza, Husain) looked to internationalism, away from Bengal School revivalism.
 - 1980s: Kerala Radical Painters and Sculptors Association (K. P. Krishnakumar) – socially engaged art.
 - K. G. Subramanyan: mural, terracotta, toys, writing; 'living tradition'; Mrinalini Mukherjee – knotted fibre sculptures.
+
+### Mnemonic
+
+> Modern Indian art in sequence - company painting, the colonial art schools, Ravi Varma's academic realism, the Bengal School's revivalism under Abanindranath, the Santiniketan group, the Progressive Artists' Group of 1947, the Baroda narrative school, then contemporary installation and new media: 'Company, School, Varma, Bengal, Progressives, Baroda, Now'.
 
 ### Mind map
 
@@ -256,6 +268,10 @@ mindmap
 - Renaissance: linear perspective (Brunelleschi), anatomy, humanism; Northern Renaissance: oil glazes, detail, symbolism (van Eyck, Dürer, Bruegel).
 - Michelangelo's David (1504): calm before action, idealised; Bernini's David (1624): Baroque – mid-action, twisting, involves the viewer's space.
 - Baroque dramatic (chiaroscuro, movement – Caravaggio, Rubens); Rococo decorative (pastels, playful, aristocratic – Watteau, Fragonard).
+
+### Mnemonic
+
+> Western periods in order - Early Christian and Byzantine, Romanesque, Gothic, Renaissance (Early, High, Mannerist), Baroque, Rococo, Neoclassical: 'Byzantine Romans Go Renaissance, Baroque Rococo Neoclassical'. The pivot to remember is linear perspective, codified by Brunelleschi and Alberti in the early 1400s.
 
 ### Mind map
 

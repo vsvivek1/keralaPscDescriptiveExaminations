@@ -37,6 +37,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - Integrated farming system: crops + livestock + fish + poultry + biogas; recycling of wastes, risk spreading, year-round income.
 - Pokkali: saline-tolerant organic rice of Ernakulam/Alappuzha coast, alternated with prawn farming; GI tag 2008; climate-resilient.
 
+### Mnemonic
+
+> Intensity in one line: multiple cropping is more crops a year on the same land, intercropping is more crops at the same time in the same field, and relay cropping overlaps the two. Kerala's own answer is the homestead: coconut above, pepper climbing it, banana and tuber below.
+
 ### Mind map
 
 ```mermaid
@@ -70,6 +74,10 @@ mindmap
 - Forest (Conservation) Act 1980: prior central approval for de-reservation and non-forest use of forest land; compensatory afforestation.
 - Solid waste: segregation at source, composting, biogas, recycling, Solid Waste Management Rules 2016.
 
+### Mnemonic
+
+> India's green statutes in date order - Wildlife 1972, Forest Conservation 1980, Environment Protection 1986, Biological Diversity 2002, Forest Rights 2006: 'Wild Forests Explode Before Rights' (72, 80, 86, 02, 06).
+
 ### Mind map
 
 ```mermaid
@@ -97,6 +105,10 @@ mindmap
 
 - Carbon farming: practices that capture carbon in soil and biomass – agroforestry, cover crops, minimum tillage, biochar, organic manures; Kerala's carbon-neutral farm initiative (Aluva State Seed Farm, 2022).
 - Weather–agriculture link: weather-based agro-advisories (GKMS), crop insurance (PMFBY), climate-resilient varieties.
+
+### Mnemonic
+
+> Four greenhouse culprits of farming - Carbon dioxide from tillage, Methane from paddy and cattle, Nitrous oxide from urea, and black carbon from residue burning: 'Cultivate, Moo, Nitrogen, Burn'.
 
 ### Mind map
 
@@ -161,6 +173,10 @@ mindmap
 - Problem soils: acidic (lime), saline (leaching, drainage), sodic/alkaline (gypsum), Kerala's acid sulphate Kuttanad soils.
 - Water constraints: micro-irrigation (PMKSY 'more crop per drop'), rainwater harvesting, watershed management.
 
+### Mnemonic
+
+> Soil water from wet to dry: Saturation, Field capacity, Permanent wilting point, Hygroscopic - 'Soaked, Full, Parched, Hard'. Only the gap between field capacity and wilting point is available to the plant.
+
 ### Mind map
 
 ```mermaid
@@ -187,6 +203,10 @@ mindmap
 ### Key points
 
 - Biological weed control: Zygogramma bicolorata (Parthenium), Neochetina weevils (water hyacinth), Cyrtobagous salviniae (Salvinia), Cactoblastis (Opuntia).
+
+### Mnemonic
+
+> Five ways to fight a weed or pest - Cultural, Mechanical, Biological, Chemical, Legal: 'Can My Bullock Cart Legally?'. And the rule that decides when to act: spray at the economic threshold, not at the first insect.
 
 ### Mind map
 

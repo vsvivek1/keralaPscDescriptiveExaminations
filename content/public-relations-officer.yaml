@@ -6,6 +6,7 @@ exam_pattern: >-
   (press release, PSA, radio news, explainer).
 topics:
   - name: Communication theory and media studies
+    mnemonic: "The normative theories of the press - Authoritarian, Libertarian, Social responsibility, Soviet communist, plus development and democratic participant for the global south: 'Authority, Liberty, Responsibility, State, Development, Participation'. Effect theories in date order: magic bullet, two-step flow, agenda setting, spiral of silence, cultivation, uses and gratifications."
     keywords: [medium is the message, uses and gratification, two-way, media literacy, democracy, objectivity, storytelling, artificial intelligence, technical communication, science communication, theory]
     points:
       - "McLuhan, 'The medium is the message' (1964): the medium itself shapes perception and society more than the content; hot vs cool media."
@@ -16,6 +17,7 @@ topics:
       Theories: [McLuhan, uses and gratification, agenda setting]
       Society: [media literacy, objectivity, AI and storytelling]
   - name: News writing and journalism practice
+    mnemonic: "Every news lead answers the 5 Ws and H - Who, What, When, Where, Why, How - and the inverted pyramid puts the most important first so an editor can cut from the bottom. News value in one line: timeliness, proximity, prominence, conflict, consequence, human interest."
     keywords: [news, hard news, feature, inverted pyramid, radio station, news agenc, explainer, podcast, investigat, slapp]
     points:
       - "News = timely, accurate account of an event of interest; values – timeliness, proximity, prominence, impact, conflict, human interest, novelty."
@@ -38,6 +40,7 @@ topics:
       Tools: [press release, house journal, events]
       Crisis: [plan, spokesperson, updates]
   - name: Advertising, PSA and marketing
+    mnemonic: "The advertising response ladder AIDA - Attention, Interest, Desire, Action - and the campaign process: situation analysis, objectives, target audience, message, media plan, budget, execution, evaluation. A public service announcement differs on one point only: the payoff is behaviour change, not sales, so measure behaviour."
     keywords: [advertis, psa, spot, campaign, solar, power cut, market, segment, position]
     points:
       - "PSA (public service announcement): non-commercial message for public good (energy saving, safety)."
@@ -47,6 +50,7 @@ topics:
       Campaigns: [PSA, spot ads, social media]
       Marketing: [STP, 4 Ps]
   - name: Online media and web
+    mnemonic: "Digital PR measurement in four steps - Reach, Engagement, Conversion, Sentiment: 'Who saw, Who acted, Who converted, How they felt'. And the crisis rule online: respond within the first hour on the platform where it started, with one named spokesperson and one updating link."
     keywords: [web design, applet, online, digital, social media]
     points:
       - "Web design principles: clear navigation, visual hierarchy, consistency, readability, responsiveness, accessibility, fast loading."
@@ -55,6 +59,7 @@ topics:
       Web: [design principles, accessibility]
       Social: [engagement, analytics]
   - name: Translation and Malayalam writing
+    mnemonic: "Translation's standing choice after Nida - formal equivalence keeps the words, dynamic equivalence keeps the effect. For a press release in Malayalam, prefer dynamic equivalence and short sentences, because a government phrase translated word for word reads as officialese and gets dropped by the desk."
     keywords: [translat, ഇന്‍വെര്‍ട്ടഡ്, രാഷ്ട്രപതി, ഖണ്ഡിക]
     points:
       - "Translate meaning, preserve tone and facts; use standard Malayalam journalistic terms."

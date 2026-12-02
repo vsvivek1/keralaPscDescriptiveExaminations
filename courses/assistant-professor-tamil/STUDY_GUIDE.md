@@ -2,7 +2,7 @@
 
 - **Past papers analysed:** 1 (2021)
 - **Past questions extracted:** 20
-- **Syllabus:** not published separately; topics are taken from past papers
+- **Syllabus:** http://www.keralapsc.gov.in/sites/default/files/2021-01/syllabus_asst__professor_tamil.pdf
 
 ## Exam pattern
 
@@ -16,6 +16,23 @@ Descriptive paper (in Tamil) for Assistant Professor in Tamil. Covers Sangam and
 4. Revise each topic 1, 3, 7, 14 and 30 days after first study (spaced repetition). The schedule below does this for you.
 5. Every 5th day, write timed answers to mixed past questions (interleaving + exam rehearsal).
 See [METHOD.md](../../METHOD.md) for the science behind this.
+
+## Official syllabus coverage
+
+The PSC publishes a syllabus for this post (10 units). All 10 units have appeared in a past paper; nothing in the syllabus is untested.
+
+| # | Syllabus unit | Past questions | Notes in this guide |
+|---|---|---|---|
+| 1 | Ancient Literature (Sangam) | 9 | Sangam literature (சங்க இலக்கியம்), Epics and medieval literature, Thirukkural and ethics literature, Modern literature and criticism |
+| 2 | Epic Literature | 9 | Sangam literature (சங்க இலக்கியம்), Epics and medieval literature, Thirukkural and ethics literature, Modern literature and criticism |
+| 3 | Medieval and Bhakthi Literature | 9 | Sangam literature (சங்க இலக்கியம்), Epics and medieval literature, Thirukkural and ethics literature, Modern literature and criticism |
+| 4 | Modern Literature | 9 | Sangam literature (சங்க இலக்கியம்), Epics and medieval literature, Thirukkural and ethics literature, Modern literature and criticism |
+| 5 | Grammar | 7 | Grammar (இலக்கணம்) |
+| 6 | Linguistics and Comparative Grammar | 9 | Grammar (இலக்கணம்), Folklore and Dravidian linguistics |
+| 7 | Criticism | 4 | Modern literature and criticism |
+| 8 | History of Literature and of the Tamil Language | 9 | Sangam literature (சங்க இலக்கியம்), Epics and medieval literature, Thirukkural and ethics literature, Modern literature and criticism |
+| 9 | Comparative Literature | 9 | Sangam literature (சங்க இலக்கியம்), Epics and medieval literature, Thirukkural and ethics literature, Modern literature and criticism |
+| 10 | Folklore and Mass Communication | 2 | Folklore and Dravidian linguistics |
 
 ## Topics ranked by past-paper weight
 
@@ -37,6 +54,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - Nannool (Pavanandi) and Tolkappiyam on the origin of vowel sounds (place and effort of articulation).
 - Dandi Alankaram: uvamai ani as the chief figure of speech, with its varieties.
 - Irattaikilavi vs adukkuthodar: double words that lose meaning when split vs repeated words for emphasis.
+
+### Mnemonic
+
+> தமிழ் இலக்கணம் ஐந்து - எழுத்து, சொல், பொருள், யாப்பு, அணி: 'எழுத்து சொல் பொருள் யாப்பு அணி'. தொல்காப்பியம் மூன்று அதிகாரம், ஒவ்வொன்றும் ஒன்பது இயல், மொத்தம் 1,610 நூற்பா.
 
 ### Mind map
 
@@ -72,6 +93,10 @@ mindmap
 - Freud's three levels of personality: id, ego, superego – used in psychoanalytic criticism.
 - Tamilannal's four-way literary approach; Mu. Varadarasanar on pattini worship in Silambu.
 
+### Mnemonic
+
+> நவீன தமிழ் இலக்கிய வரிசை - பாரதி, பாரதிதாசன், புதுமைப்பித்தன், மௌனி, ஜெயகாந்தன், சுந்தர ராமசாமி, அசோகமித்திரன்: 'பாரதியில் தொடங்கி, புதுமைப்பித்தனில் சிறுகதை, ஜெயகாந்தனில் சமூகம்'.
+
 ### Mind map
 
 ```mermaid
@@ -101,6 +126,10 @@ mindmap
 - Madhavi was skilled in dance, music (yazh) and the 64 arts.
 - Kalingathu Parani (Jayamkondar) on Kulothunga I's Kalinga war; parani genre of war poetry.
 
+### Mnemonic
+
+> ஐம்பெருங்காப்பியங்கள் - சிலப்பதிகாரம், மணிமேகலை, சீவக சிந்தாமணி, வளையாபதி, குண்டலகேசி: 'சிலம்பு மணி சீவகன் வளை குண்டலம்'. ஐஞ்சிறுகாப்பியங்கள் - யசோதர காவியம், சூளாமணி, பெருங்கதை, நாககுமார காவியம், நீலகேசி.
+
 ### Mind map
 
 ```mermaid
@@ -125,6 +154,10 @@ mindmap
 
 - Kerala's contribution to Indian folklore studies: collections of folk songs, theyyam and padayani research.
 - Malayalam among Dravidian languages: loss of personal endings in verbs, strong Sanskrit influence, nasal assimilation.
+
+### Mnemonic
+
+> திராவிட மொழிக் குடும்பம் நான்கு பிரிவு - தென் திராவிடம் (தமிழ், மலையாளம், கன்னடம்), தென்மத்திய (தெலுங்கு, கோண்டி), மத்திய (கோலாமி), வட திராவிடம் (பிராகுய், குருக்): காலுடுவெல் 1856-ல் இக்குடும்பத்தை நிறுவினார்.
 
 ### Mind map
 
@@ -151,6 +184,10 @@ mindmap
 
 - Thirukkural: 1330 couplets in three books – Aram (virtue), Porul (wealth), Inbam (love).
 - Valluvar insists on self-restraint (நிறை) for men as well as women – a gender-equal ethic.
+
+### Mnemonic
+
+> திருக்குறள் அமைப்பு - 3 பால், 133 அதிகாரம், 1330 குறள்: அறத்துப்பால் 38, பொருட்பால் 70, காமத்துப்பால் 25 அதிகாரங்கள். 'மூன்று பால், நூற்று முப்பத்து மூன்று அதிகாரம், ஆயிரத்து முந்நூற்று முப்பது குறள்'.
 
 ### Mind map
 

@@ -31,6 +31,7 @@ topics:
       Mahakavyas: [Kalidasa, Bharavi, Magha, Sriharsha]
       Drama: [Bhasa, Natyasastra, Koodiyattam]
   - name: Sastras and Indian knowledge systems
+    mnemonic: "The four purusharthas - Dharma, Artha, Kama, Moksha - and the sastra attached to each: Dharmasastra, Arthasastra, Kamasastra, Moksha through the darsanas. The eighteen mahapuranas divide three by three among Brahma, Vishnu and Siva, six each."
     keywords: [charaka, susruta, ayurveda, purushartha, varahamihira, agnipurana, sastra, artha]
     points:
       - "Purusharthas: dharma, artha, kama, moksha; Arthasastra (Kautilya) guides material prosperity."
@@ -42,6 +43,7 @@ topics:
       Science: [Ayurveda, Varahamihira, astronomy]
       Puranas: [Agni Purana, ecology]
   - name: Translation and linguistics (Sanskrit, Malayalam, English)
+    mnemonic: "Translation's standing choice, named by Nida - formal equivalence keeps the form and risks the sense, dynamic equivalence keeps the sense and risks the form. In heritage documents prefer formal equivalence for a legal or ritual text and dynamic for a narrative, and footnote what you had to drop."
     keywords: [morphology, syntax, translat, malayalam, english, sanskrit, history]
     points:
       - "Malayalam is agglutinative, SOV, postpositions, no grammatical gender for verbs; English is analytic, SVO, prepositions, articles."

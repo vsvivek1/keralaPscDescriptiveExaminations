@@ -98,6 +98,10 @@ mindmap
 - Responsible tourism: Kumarakom model; local procurement, community participation, waste management, carrying capacity.
 - Waste management 3 R's: Reduce, Reuse, Recycle; Haritha Keralam Mission, Suchitwa Mission.
 
+### Mnemonic
+
+> Kerala's economy in four facts - services dominate the state income, remittances fund consumption, agriculture is cash crops not food grain, and the state leads India on social indicators while lagging on manufacturing: 'Services earn, Gulf sends, Cash crops grow, Factories lag'.
+
 ### Mind map
 
 ```mermaid
@@ -311,6 +315,10 @@ mindmap
 - Public expenditure trends: rising share of committed spending (interest, salaries, pensions); capex push since 2020–21; subsidies rationalised.
 - Digital payments post-demonetisation: UPI growth (>16 bn transactions/month by 2025), RuPay, Aadhaar-enabled payments; issues – cyber fraud, digital divide.
 
+### Mnemonic
+
+> RBI's instruments - quantitative are the repo and reverse repo rate, bank rate, CRR, SLR and open market operations; qualitative are margin requirements, moral suasion, credit rationing and direct action: 'Price, Reserve, Market, then Persuasion'. The fiscal counterpart: revenue deficit, fiscal deficit, primary deficit, with the FRBM Act setting the targets.
+
 ### Mind map
 
 ```mermaid
@@ -350,6 +358,10 @@ mindmap
 - Second law: entropy of an isolated system never decreases → 'heat death' (energy degradation).
 - Focusing (concentrating) solar collectors reach higher temperatures, track the sun, use direct radiation only; non-focusing (flat plate) use diffuse + direct, lower temperature, no tracking.
 - Depreciation (straight line) = (cost − salvage)/life.
+
+### Mnemonic
+
+> Reynolds number decides the flow regime - below about 2,000 laminar, above about 4,000 turbulent, between the two transitional. For any infrastructure appraisal question the four tests are technical feasibility, financial viability, economic return and environmental and social clearance.
 
 ### Mind map
 

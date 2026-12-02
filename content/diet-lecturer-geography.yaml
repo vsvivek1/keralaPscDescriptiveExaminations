@@ -6,6 +6,7 @@ exam_pattern: >-
 include: [_shared/teacher-education.yaml]
 topics:
   - name: "Geography: physical geography"
+    mnemonic: "Atmosphere upwards - Troposphere, Stratosphere, Mesosphere, Thermosphere, Exosphere: 'The Stars Must Through Expand', and only the lowest makes weather. Rock cycle in three families: igneous from melt, sedimentary from deposition, metamorphic from heat and pressure."
     keywords: [adiabatic, diabetic, condensation, rejuvenation, fluvial, slope, koeppen, climate, pelagic, deposit, ocean]
     points:
       - "Condensation processes: adiabatic cooling (rising air), radiation cooling, contact cooling, mixing of air masses."

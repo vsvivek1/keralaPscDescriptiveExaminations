@@ -5,6 +5,7 @@ exam_pattern: >-
   sometimes with research methodology and higher-education pedagogy.
 topics:
   - name: "Accounting and taxation"
+    mnemonic: "Five heads of income under the Income Tax Act - Salary, House property, Business or profession, Capital gains, Other sources: 'Serving House Businesses Creates Opportunity'. GST in three parts: CGST plus SGST within a state, IGST across states."
     keywords: [consolidated, mutual owing, current cost, price level, income, compute, gst, transfer pricing]
     points:
       - "Consolidated balance sheet: mutual owings (inter-company debts, bills) are cancelled; unrealised profit on stock eliminated."
@@ -15,6 +16,7 @@ topics:
       Inflation: [CPP, CCA]
       Tax: [GST Council, income computation]
   - name: "Finance and investment"
+    mnemonic: "Risk splits in two - unsystematic risk you can diversify away, systematic risk you cannot, and beta measures only the second. That is why CAPM pays you for beta alone: expected return = risk free rate + beta times the market premium."
     keywords: [beta, portfolio, futures, behavioural bias, diversif, working capital, aggressive, project, capital budget, jit]
     points:
       - "Hedging beta with index futures: number of contracts = (β_target − β_current) × portfolio value / futures value."
@@ -26,6 +28,7 @@ topics:
       Behaviour: [biases]
       Corporate finance: [working capital, capital budgeting]
   - name: "Management, economy and law"
+    mnemonic: "Fayol's five functions of management - Planning, Organising, Staffing (commanding), Coordinating, Controlling: 'POSCC', with his fourteen principles behind them. Research method in one line: a hypothesis is only useful if it is falsifiable and the sampling frame matches the population you claim to describe."
     keywords: [social systems, organisational culture, equity theory, econometric, insolvency, ibc, mnc, balance of payment, corporate governance, survey, cross sectional]
     points:
       - "IBC 2016: time-bound resolution (180 + 90 days, max 330), CIRP, NCLT/NCLAT, IBBI, insolvency professionals, committee of creditors."

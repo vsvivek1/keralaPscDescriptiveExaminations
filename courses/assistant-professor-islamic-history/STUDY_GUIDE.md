@@ -2,7 +2,7 @@
 
 - **Past papers analysed:** 1 (2020)
 - **Past questions extracted:** 19
-- **Syllabus:** not published separately; topics are taken from past papers
+- **Syllabus:** http://www.keralapsc.gov.in/sites/default/files/2020-03/Syllabus%20for%20Assistant%20Professor%20Ismalic%20History_0.pdf
 
 ## Exam pattern
 
@@ -16,6 +16,23 @@ Assistant Professor (Collegiate Education) descriptive paper: about 20 questions
 4. Revise each topic 1, 3, 7, 14 and 30 days after first study (spaced repetition). The schedule below does this for you.
 5. Every 5th day, write timed answers to mixed past questions (interleaving + exam rehearsal).
 See [METHOD.md](../../METHOD.md) for the science behind this.
+
+## Official syllabus coverage
+
+The PSC publishes a syllabus for this post (10 units). All 10 units have appeared in a past paper; nothing in the syllabus is untested.
+
+| # | Syllabus unit | Past questions | Notes in this guide |
+|---|---|---|---|
+| 1 | Advent, early spread and principles of Islam | 7 | Early Islam and Islamic thought |
+| 2 | Umayyad and Abbasid Dynasties | 7 | Early Islam and Islamic thought |
+| 3 | Dynasties in West and East | 7 | Medieval India and the Muslim world |
+| 4 | Muslim Historiography and Research Methodology | 5 | Kerala Muslims and historiography |
+| 5 | Muslim rule in medieval India | 7 | Medieval India and the Muslim world |
+| 6 | The history of Muslim heritage in Kerala | 5 | Kerala Muslims and historiography |
+| 7 | Religious sciences and philosophical tendencies in Islam | 7 | Early Islam and Islamic thought |
+| 8 | Political history of West Asia: The Modern Era | 7 | Medieval India and the Muslim world |
+| 9 | Modern reformist thought in the Muslim world | 12 | Medieval India and the Muslim world, Kerala Muslims and historiography |
+| 10 | Contemporary Debates on Islam | 7 | Early Islam and Islamic thought |
 
 ## Topics ranked by past-paper weight
 
@@ -33,6 +50,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - Musamman Burj (Agra Fort): octagonal tower built by Shah Jahan; jharokha darshan; Shah Jahan's captivity and death.
 - Sanusi movement (Libya, 1837): reformist Sufi order, resisted Italian colonialism (Omar Mukhtar).
 - Operation Ajax (1953): CIA–MI6 coup against Mossadegh after oil nationalisation; restored the Shah.
+
+### Mnemonic
+
+> Four Sunni schools of law by founder - Hanafi, Maliki, Shafi'i, Hanbali, with Hanafi dominant in India; and the Sufi silsilas that mattered here - Chishti, Suhrawardi, Qadiri, Naqshbandi: 'Chishti Came, Suhrawardi Settled, Qadiri Quietly, Naqshbandi Narrowly'.
 
 ### Mind map
 
@@ -70,6 +91,10 @@ mindmap
 - Al-Ma'mun's Bayt al-Hikma: translation of Greek works → transmitted to Europe via Spain/Sicily.
 - Ibn al-Haytham's Kitab al-Manazir (Book of Optics): experimental method, vision theory.
 
+### Mnemonic
+
+> The four rightly guided caliphs in order - Abu Bakr, Umar, Uthman, Ali: 'A U U A'. The five pillars - Shahada, Salat, Zakat, Sawm, Hajj: 'Say, Pray, Pay, Fast, Travel'.
+
 ### Mind map
 
 ```mermaid
@@ -105,6 +130,10 @@ mindmap
 - Al-Islam (1918, Vakkom Moulavi): reformist Arabi-Malayalam journal; Muslim renaissance in Kerala.
 - Mayinkutty Elaya: Tarjamathu Tafsiril Quran – first Malayalam (Arabi-Malayalam) Quran translation with commentary.
 - Sir Syed Ahmad Khan as historian: Asar-us-Sanadid, editions of Ain-i-Akbari, Tuzuk-i-Jahangiri; Causes of the Indian Revolt.
+
+### Mnemonic
+
+> Kerala's Muslim history in four turning points - Malik Dinar's early mosques, the Zamorin and the Marakkar naval resistance to the Portuguese, the Mappila outbreaks ending in Malabar 1921, and the reform movement from Vakkom Moulavi and Makti Thangal onward: 'Trade, Resistance, Revolt, Reform'.
 
 ### Mind map
 

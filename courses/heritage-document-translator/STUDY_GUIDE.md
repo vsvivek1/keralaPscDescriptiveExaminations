@@ -124,6 +124,10 @@ mindmap
 - Varahamihira (6th c., Ujjain): Pancha-siddhantika, Brihat Samhita, Brihat Jataka – astronomy, astrology, natural sciences.
 - Agni Purana: tree planting merit, protection of forests and water bodies – environmental awareness.
 
+### Mnemonic
+
+> The four purusharthas - Dharma, Artha, Kama, Moksha - and the sastra attached to each: Dharmasastra, Arthasastra, Kamasastra, Moksha through the darsanas. The eighteen mahapuranas divide three by three among Brahma, Vishnu and Siva, six each.
+
 ### Mind map
 
 ```mermaid
@@ -154,6 +158,10 @@ mindmap
 
 - Malayalam is agglutinative, SOV, postpositions, no grammatical gender for verbs; English is analytic, SVO, prepositions, articles.
 - Translating heritage documents: preserve original names/dates, note uncertain readings, add glossary, keep scribal features.
+
+### Mnemonic
+
+> Translation's standing choice, named by Nida - formal equivalence keeps the form and risks the sense, dynamic equivalence keeps the sense and risks the form. In heritage documents prefer formal equivalence for a legal or ritual text and dynamic for a narrative, and footnote what you had to drop.
 
 ### Mind map
 

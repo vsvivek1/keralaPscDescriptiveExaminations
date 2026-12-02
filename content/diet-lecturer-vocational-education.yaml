@@ -6,6 +6,7 @@ exam_pattern: >-
 include: [_shared/teacher-education.yaml]
 topics:
   - name: "Vocational education: policy, curriculum and assessment"
+    mnemonic: "India's skilling architecture - National Skills Qualifications Framework with its ten levels, Sector Skill Councils writing the Qualification Packs and National Occupational Standards, assessment by a third-party agency: 'Level, Council, Standard, Assessor'. NEP 2020's target is vocational exposure for every learner from class six."
     keywords: [vocational, five pillars, vocationali, criterion, portfolio, competency, 'institution-?based', 'industry-?based', multiple entry]
     points:
       - "Objectives: employability, self-employment, reduce pressure on higher education, link education to work."

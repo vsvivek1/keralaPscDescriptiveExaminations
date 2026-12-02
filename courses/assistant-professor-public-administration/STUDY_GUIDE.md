@@ -34,6 +34,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - People's Plan Campaign (Kerala 1996) vs GPDP (2015, national): both bottom-up through gram sabhas; Kerala's devolution larger.
 - SDG localisation (India): NITI SDG index, state and district indicator frameworks, LSDG themes for panchayats.
 
+### Mnemonic
+
+> The 73rd and 74th amendments of 1992 gave local government constitutional status - 73rd for panchayats (three tiers, Eleventh Schedule, 29 subjects), 74th for municipalities (Twelfth Schedule, 18 subjects): 'Seventy-three for the village, Seventy-four for the town'. Kerala's People's Plan Campaign of 1996 is the standard Indian example of real devolution.
+
 ### Mind map
 
 ```mermaid
@@ -74,6 +78,10 @@ mindmap
 - Taylor's scientific management: time and motion study, standardisation, scientific selection and training, differential piece rate, functional foremanship.
 - Goodnow's politics–administration dichotomy (1900): politics expresses state will, administration executes it; today blurred but useful for neutrality of civil service.
 - New institutionalism: rational choice, historical (path dependence), sociological (norms) variants.
+
+### Mnemonic
+
+> Gulick's seven functions of the executive spell POSDCORB - Planning, Organising, Staffing, Directing, Coordinating, Reporting, Budgeting. The theory sequence to quote: classical (Wilson, Weber, Taylor, Fayol), human relations (Hawthorne, Mayo), behavioural (Simon's bounded rationality), then new public administration and new public management.
 
 ### Mind map
 

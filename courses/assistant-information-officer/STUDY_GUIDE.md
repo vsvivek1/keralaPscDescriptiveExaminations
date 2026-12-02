@@ -2,7 +2,7 @@
 
 - **Past papers analysed:** 2 (2021, 2025)
 - **Past questions extracted:** 50
-- **Syllabus:** http://www.keralapsc.gov.in/sites/default/files/2020-08/AIO.pdf ; https://www.keralapsc.gov.in/sites/default/files/2025-01/assistant_informtion_officer___main_exam_des.pdf
+- **Syllabus:** http://www.keralapsc.gov.in/sites/default/files/2020-08/AIO.pdf
 
 ## Exam pattern
 
@@ -16,6 +16,23 @@ Descriptive main exam for Assistant Information Officer in the Information and P
 4. Revise each topic 1, 3, 7, 14 and 30 days after first study (spaced repetition). The schedule below does this for you.
 5. Every 5th day, write timed answers to mixed past questions (interleaving + exam rehearsal).
 See [METHOD.md](../../METHOD.md) for the science behind this.
+
+## Official syllabus coverage
+
+The PSC publishes a syllabus for this post (10 units). All 10 units have appeared in a past paper; nothing in the syllabus is untested.
+
+| # | Syllabus unit | Past questions | Notes in this guide |
+|---|---|---|---|
+| 1 | Communication | 11 | Communication theory and development communication |
+| 2 | Reporting | 11 | Journalism - reporting, editing and news values |
+| 3 | Editing and Media Law | 16 | Journalism - reporting, editing and news values, Press laws, ethics and media institutions |
+| 4 | History | 13 | Broadcast, cinema and new media, Press laws, ethics and media institutions |
+| 5 | Public Relations | 6 | Public relations and crisis communication |
+| 6 | Advertising | 5 | Advertising and marketing |
+| 7 | Radio, T.V. and Cinema | 8 | Broadcast, cinema and new media |
+| 8 | Magazine Journalism | 11 | Journalism - reporting, editing and news values |
+| 9 | Business Journalism | 13 | General awareness for information officers, Journalism - reporting, editing and news values |
+| 10 | Research and New Media | 8 | Broadcast, cinema and new media |
 
 ## Topics ranked by past-paper weight
 
@@ -190,6 +207,10 @@ mindmap
 - Digital convergence: one device/network carries text, audio, video (McLuhan's global village).
 - Virtual reality: computer-generated immersive environment; uses – training, education, journalism (immersive stories), tourism.
 
+### Mnemonic
+
+> Indian broadcasting milestones - Radio 1927, AIR 1936, TV 1959, colour and SITE 1982, private satellite 1991, Prasar Bharati 1997: 'Radio first, Air next, Television late, Colour with the Asiad, Cable with liberalisation, Autonomy last'.
+
 ### Mind map
 
 ```mermaid
@@ -230,6 +251,10 @@ mindmap
 - Public service broadcasting (Prasar Bharati – AIR, Doordarshan) vs private media: public interest vs profit, universal access vs target audience, accountability to Parliament vs to shareholders.
 - ASCI (Advertising Standards Council of India, 1985): self-regulatory body; code for honest, decent, fair advertising; Consumer Complaints Council.
 - News agencies: PTI, UNI, Reuters, AP, AFP – supply news to subscribers.
+
+### Mnemonic
+
+> Article 19(1)(a) gives the freedom and 19(2) takes back eight things - Security, Friendly relations, Public order, Decency and morality, Contempt of court, Defamation, Incitement to an offence, Sovereignty and integrity: 'Some Friends Prefer Decent Courts, Don't Incite Secession'.
 
 ### Mind map
 
@@ -306,6 +331,10 @@ mindmap
 
 - LPG reforms 1991; Green Revolution (HYV, irrigation, fertiliser); Skill India, Kerala's ASAP and KASE for youth skills.
 - Write explainers/press notes on government schemes: what, who benefits, how to apply, contact.
+
+### Mnemonic
+
+> For any government scheme question, answer in four slots - Year, Ministry, Target group, One headline number. A scheme you can date and cost sounds learnt; one you only praise sounds guessed.
 
 ### Mind map
 

@@ -1,0 +1,900 @@
+"2023-103-q1":
+  "a": |
+    ## a) Iodine value of fats and oils
+
+    **Definition:** the **iodine value (iodine number)** is the **number of grams of iodine absorbed by 100 g of a fat or oil** under standard conditions. Iodine (or iodine monochloride in the Wijs method, or iodine monobromide in the Hanus method) adds across the carbon-carbon double bonds of the fatty acid chains.
+
+    **Significance**
+    - It is a **measure of unsaturation**: the more double bonds, the higher the iodine value.
+    - **Classification of oils:**
+
+    | Type | Iodine value | Examples |
+    |---|---|---|
+    | Non-drying | below 100 | Coconut (7 to 10), palm, groundnut |
+    | Semi-drying | 100 to 130 | Cotton seed, sesame, sunflower |
+    | Drying | above 130 | Linseed (170 to 204), tung |
+
+    - **Drying oils** with a high iodine value harden in air by oxidative polymerisation and are used in paints and varnishes.
+    - **Quality control and identification:** each oil has a characteristic range, so the iodine value detects **adulteration**.
+    - **Stability:** high unsaturation means the oil goes rancid easily, so the iodine value indicates shelf life and the need for antioxidants.
+    - **Hydrogenation:** the fall in iodine value measures the progress of hardening vegetable oil into vanaspati.
+    - **Nutrition:** unsaturated oils are preferred over saturated fats.
+
+    ## b) Sodium benzoate as a food preservative
+
+    **Sodium benzoate (C₆H₅COONa, INS 211)** is the sodium salt of benzoic acid, used up to about 0.1 % in acidic foods: soft drinks, fruit juice, pickles, jam, sauces and salad dressing.
+
+    **How it works**
+    1. In the food it sets up an equilibrium with **benzoic acid**:
+       C₆H₅COO⁻ + H⁺ ⇌ C₆H₅COOH
+    2. Only the **undissociated benzoic acid** is the active antimicrobial, because it is **uncharged and lipophilic** and can diffuse through the cell membrane of the microorganism.
+    3. Inside the cell the pH is near neutral, so the acid **dissociates**, releasing H⁺ and the benzoate ion. The cell cannot expel them easily.
+    4. The **internal pH falls**, which:
+       - inhibits **phosphofructokinase** and so blocks glycolysis, cutting off the energy supply;
+       - uncouples substrate transport and the proton motive force;
+       - denatures enzymes.
+    5. The cell spends energy pumping out protons and eventually dies or stops growing.
+
+    **Why the pH matters:** benzoic acid has pKa about **4.2**, so sodium benzoate is effective only in **acidic foods, pH below about 4.5**, where a large fraction stays undissociated. At pH 6 it is almost useless. This is why it is used in colas, juices and pickles but not in milk or bread.
+
+    **Spectrum:** most active against **yeasts and moulds**, and against many bacteria; less so against lactic acid bacteria.
+
+    **Safety note:** in the presence of ascorbic acid (vitamin C) and heat or light, benzoate can form traces of **benzene**, so the combination is regulated.
+  "more":
+  - |
+    **In simple words:** Iodine value counts the double bonds in an oil by seeing how much iodine it soaks up. More double bonds means a runnier, less stable, drying oil. Sodium benzoate works only in sour foods: there it turns into benzoic acid, slips into the microbe, turns acidic inside and shuts down its energy supply.
+  - |
+    **Hook:** Iodine value: **"grams of iodine per 100 g of fat = a count of double bonds."** Sodium benzoate: **"only the undissociated acid gets in, so only acid foods are protected."** pKa 4.2.
+"2023-103-q2":
+  "a": |
+    **Given:** ds² = (dx)² − 2(dy)² + 3(dz)² − 8 dy dz.
+
+    **Reading the metric.** In general ds² = g_ij dx^i dx^j with x¹ = x, x² = y, x³ = z, summed over i and j. A cross term appears **twice** in the sum, once as g₂₃ dy dz and once as g₃₂ dz dy, so
+
+    −8 dy dz = (g₂₃ + g₃₂) dy dz, and with g₂₃ = g₃₂ we get **g₂₃ = g₃₂ = −4**.
+
+    **Covariant metric tensor**
+
+    g_ij =
+    | | 1 | 2 | 3 |
+    |---|---|---|---|
+    | **1** | 1 | 0 | 0 |
+    | **2** | 0 | −2 | −4 |
+    | **3** | 0 | −4 | 3 |
+
+    **Contravariant form g^ij.** It is the inverse matrix, defined by g^ik g_kj = δ^i_j.
+
+    - The matrix is block diagonal: the 1-1 element is separate.
+    - **g^11 = 1/1 = 1.**
+    - For the 2 by 2 block M = [[−2, −4], [−4, 3]]:
+      det M = (−2)(3) − (−4)(−4) = −6 − 16 = **−22**.
+      M⁻¹ = (1/det) [[3, 4], [4, −2]] = (1/−22) [[3, 4], [4, −2]].
+    - Therefore **g²² = −3/22, g²³ = g³² = −4/22 = −2/11, g³³ = 2/22 = 1/11**.
+
+    g^ij =
+    | | 1 | 2 | 3 |
+    |---|---|---|---|
+    | **1** | 1 | 0 | 0 |
+    | **2** | 0 | −3/22 | −2/11 |
+    | **3** | 0 | −2/11 | 1/11 |
+
+    (The determinant of the full metric is g = 1 × (−22) = **−22**, and det g^ij = −1/22, as it must be.)
+
+    **Check:** row 2 of g^ij times column 2 of g_ij = (−3/22)(−2) + (−2/11)(−4) = 6/22 + 8/11 = 3/11 + 8/11 = 1. Correct.
+
+    **Is the metric tensor symmetric? Yes. Proof.**
+
+    The line element is ds² = g_ij dx^i dx^j. Since i and j are dummy summation indices, we may rename them:
+
+    g_ij dx^i dx^j = g_ji dx^j dx^i = g_ji dx^i dx^j (as dx^i dx^j = dx^j dx^i, ordinary numbers commute).
+
+    Therefore (g_ij − g_ji) dx^i dx^j = 0 for **arbitrary** dx^i.
+
+    Write g_ij = S_ij + A_ij, where S_ij = ½(g_ij + g_ji) is symmetric and A_ij = ½(g_ij − g_ji) is antisymmetric. For an antisymmetric tensor, A_ij dx^i dx^j = 0 identically, because each term A_ij dx^i dx^j is cancelled by A_ji dx^j dx^i = −A_ij dx^i dx^j.
+
+    So the antisymmetric part **makes no contribution to ds²** and can never be determined from the line element. It is therefore taken as zero by convention, and
+
+    **g_ij = g_ji.**
+
+    The metric tensor is a symmetric covariant tensor of rank 2. Its inverse g^ij is then also symmetric, since the inverse of a symmetric non-singular matrix is symmetric. In n dimensions a symmetric metric has n(n+1)/2 independent components, here 6, which is exactly the number we read off above.
+  "steps":
+  - "**Step 1.** Match ds² = g_ij dx^i dx^j term by term. Diagonal: g11 = 1, g22 = −2, g33 = 3."
+  - "**Step 2.** The cross term −8 dy dz is g23 + g32, so with symmetry g23 = g32 = −4."
+  - "**Step 3.** Write the matrix. It is block diagonal: 1 alone, and the 2 by 2 block [[−2,−4],[−4,3]]."
+  - "**Step 4.** g^11 = 1. For the block, det = −6 − 16 = −22."
+  - "**Step 5.** Inverse of the block = (1/−22)[[3,4],[4,−2]], giving g22 = −3/22, g23 = −2/11, g33 = 1/11."
+  - "**Step 6.** Symmetry proof: split g into symmetric and antisymmetric parts; the antisymmetric part gives zero in ds², so only the symmetric part is defined."
+  "more":
+  - |
+    **In simple words:** Read the squared terms straight off the diagonal. A cross term like dy dz must be shared equally between g23 and g32, so each gets half of −8, that is −4. The contravariant metric is just the inverse matrix. The metric must be symmetric, because any antisymmetric part would cancel itself out in ds² and so could never be measured.
+  - |
+    **Hook:** **"Halve the cross terms; invert for the contravariant form."** g23 = −4, det g = −22. Symmetry: the antisymmetric part contributes nothing to ds².
+"2023-103-q3":
+  "a": |
+    **Setting up.** The particle of mass m moves on the parabola **z = x²/a** in the x-z plane, with gravity **g** acting in the negative z direction.
+
+    ## a) Generalized coordinate
+    The constraint z = x²/a removes one degree of freedom, so one coordinate is enough. Take **q = x**, the horizontal displacement. Then z = x²/a is determined by it.
+
+    ## b) The Lagrangian
+    - Velocity components: ẋ, and ż = d/dt (x²/a) = **2xẋ/a**.
+    - Kinetic energy:
+      T = ½m(ẋ² + ż²) = ½m ẋ² (1 + 4x²/a²)
+    - Potential energy (taking V = 0 at the origin):
+      V = mgz = **mgx²/a**
+
+    **L = T − V = ½ m ẋ² (1 + 4x²/a²) − mg x²/a**
+
+    ## c) Equilibrium position
+    Equilibrium is where the potential is stationary:
+    dV/dx = 2mgx/a = 0, so **x = 0** (the vertex of the parabola).
+
+    It is **stable**, since d²V/dx² = 2mg/a > 0, a minimum of the potential.
+
+    ## d) Equation of small oscillations
+    The full Euler-Lagrange equation, from d/dt(∂L/∂ẋ) − ∂L/∂x = 0, is
+
+    m ẍ (1 + 4x²/a²) + m ẋ² (4x/a²) + 2mgx/a = 0.
+
+    For **small oscillations** about x = 0, keep only terms of first order in x and ẋ. The terms 4x²/a² and 4xẋ²/a² are of higher order and are dropped:
+
+    **m ẍ + (2mg/a) x = 0**, that is **ẍ + (2g/a) x = 0**
+
+    This is simple harmonic motion with
+
+    **ω = √(2g/a)**, and period **T = 2π √(a/2g)**.
+
+    (The same result follows faster from the small-oscillation formula ω² = V''(0)/M_eff, with V''(0) = 2mg/a and the effective mass M_eff = m, since the coefficient of ẋ² in T is ½m at x = 0.)
+
+    ## e) Solution of the equation of motion
+    **x(t) = A cos(ωt + φ)**, with ω = √(2g/a),
+
+    or equivalently x(t) = C₁ cos ωt + C₂ sin ωt. The constants A and φ are fixed by the initial conditions. If the particle is released from rest at x = x₀, then
+
+    **x(t) = x₀ cos(√(2g/a) · t)**, and z(t) = x₀² cos²(√(2g/a) t)/a.
+
+    **Note:** the parabolic track behaves for small displacement like a pendulum of length a/2, since ω = √(g/L) gives L = a/2. This matches the radius of curvature of the parabola z = x²/a at the vertex, which is a/2.
+  "steps":
+  - "**Step 1.** Choose q = x; the constraint gives z = x²/a and ż = 2xẋ/a."
+  - "**Step 2.** T = ½m(ẋ² + ż²) = ½m ẋ²(1 + 4x²/a²); V = mgx²/a."
+  - "**Step 3.** L = ½m ẋ²(1 + 4x²/a²) − mgx²/a."
+  - "**Step 4.** Equilibrium: dV/dx = 2mgx/a = 0, so x = 0, and V'' > 0, so it is stable."
+  - "**Step 5.** Linearise: drop terms of order x² and higher. m ẍ + (2mg/a)x = 0."
+  - "**Step 6.** ω = √(2g/a); x(t) = A cos(ωt + φ)."
+  "more":
+  - |
+    **In simple words:** The bead slides along a parabolic wire. Use x alone, since z follows from it. Write the energies, subtract to get the Lagrangian, find where the potential is lowest (the vertex) and keep only the smallest terms near it. What remains is the simple harmonic equation, with the parabola acting like a pendulum of length a/2.
+  - |
+    **Hook:** **"One constraint, one coordinate."** V = mgx²/a gives ω = √(2g/a), so the vertex behaves like a pendulum of length a/2.
+"2023-103-q4":
+  "a": |
+    **To show:** the energy of the quadrupole interaction is **W = −(e/4) Q (∂E_z/∂z)₀**.
+
+    **The electrostatic interaction energy.** A nucleus of charge density ρ(**r**) sitting in an external potential V(**r**) produced by the surrounding electrons has energy
+
+    W = ∫ ρ(**r**) V(**r**) d³r.
+
+    Expand V about the centre of the nucleus (the origin) in a Taylor series:
+
+    V(**r**) = V₀ + Σ_i x_i (∂V/∂x_i)₀ + ½ Σ_ij x_i x_j (∂²V/∂x_i∂x_j)₀ + …
+
+    This gives three terms:
+    1. **Monopole:** V₀ ∫ρ d³r = Ze V₀. A constant shift, the same for all nuclear states, so it causes no splitting.
+    2. **Dipole:** vanishes. Nuclei have **no electric dipole moment**, because nuclear states have definite parity and the dipole operator is odd.
+    3. **Quadrupole:** the first term that produces an observable effect.
+
+    **The quadrupole term with cylindrical symmetry.** Take the symmetry axis as z. Then
+
+    (∂²V/∂x²)₀ = (∂²V/∂y²)₀, and by Laplace's equation at the nucleus (∇²V = 0 for the external field),
+
+    (∂²V/∂x²)₀ + (∂²V/∂y²)₀ + (∂²V/∂z²)₀ = 0, so **(∂²V/∂x²)₀ = (∂²V/∂y²)₀ = −½ (∂²V/∂z²)₀.**
+
+    Write V_zz = (∂²V/∂z²)₀. The quadrupole energy becomes
+
+    W_Q = ½ [ V_xx ∫ρx² + V_yy ∫ρy² + V_zz ∫ρz² ] d³r
+      = ½ V_zz [ ∫ρz² − ½∫ρx² − ½∫ρy² ] d³r
+      = **(1/4) V_zz ∫ ρ (3z² − r²) d³r**, using r² = x² + y² + z².
+
+    **Bringing in the quadrupole moment.** The nuclear electric quadrupole moment is defined (in units of charge e) by
+
+    **eQ = ∫ ρ (3z² − r²) d³r.**
+
+    Substituting,
+
+    W = (1/4) eQ V_zz = (eQ/4) (∂²V/∂z²)₀.
+
+    **Changing to the field gradient.** The electric field is **E = −∇V**, so E_z = −∂V/∂z and
+
+    (∂E_z/∂z)₀ = −(∂²V/∂z²)₀.
+
+    Hence (∂²V/∂z²)₀ = −(∂E_z/∂z)₀ and
+
+    **W = −(e/4) Q (∂E_z/∂z)₀.** Proved.
+
+    **Remarks**
+    - **Q = 0** for a spherical nucleus (3z² = r² on average), **Q > 0** for a prolate (cigar) nucleus and **Q < 0** for an oblate (disc) nucleus.
+    - The interaction vanishes unless the field gradient is non-zero, so it is absent in a cubic or spherically symmetric environment. It is also zero for nuclear spin I = 0 or ½, which cannot support a quadrupole moment.
+    - In a real atom the orientation of the nucleus is quantised, so the full energy carries the Casimir factor depending on the quantum numbers I, J and F. This gives the **quadrupole hyperfine structure** and is the basis of **nuclear quadrupole resonance (NQR)** and of the quadrupole splitting in Mössbauer spectroscopy.
+  "steps":
+  - "**Step 1.** Write W = ∫ρV and expand V in a Taylor series about the nucleus."
+  - "**Step 2.** The monopole term is a constant; the dipole term is zero because nuclei have no electric dipole moment."
+  - "**Step 3.** For cylindrical symmetry Vxx = Vyy, and Laplace's equation gives Vxx = Vyy = −½Vzz."
+  - "**Step 4.** Substitute to get W = (1/4) Vzz ∫ρ(3z² − r²) d³r."
+  - "**Step 5.** Use the definition eQ = ∫ρ(3z² − r²) d³r, so W = (eQ/4)(∂²V/∂z²)₀."
+  - "**Step 6.** Since Ez = −∂V/∂z, (∂²V/∂z²)₀ = −(∂Ez/∂z)₀, giving W = −(e/4)Q(∂Ez/∂z)₀."
+  "more":
+  - |
+    **In simple words:** The nucleus is not a perfect sphere, so its charge feels not just the average electric potential but how fast the field changes across it. Expanding the potential in a series, the first term that matters is the one with the second derivative. Writing it with the definition of Q and converting the second derivative of V into the gradient of the field gives the required formula.
+  - |
+    **Hook:** **"Monopole shifts, dipole vanishes, quadrupole splits."** Use ∇²V = 0 to get Vxx = Vyy = −½Vzz, then E = −∇V gives the minus sign.
+"2023-103-q5":
+  "a": |
+    **Given:** u₁ and u₂ are eigenfunctions of the Hamiltonian with energies E₁ and E₂. The operator A, which does **not** commute with H, has eigenvalues a₁ and a₂ belonging to
+
+    φ₁ = (u₁ + u₂)/√2, φ₂ = (u₁ − u₂)/√2.
+
+    The state at t = 0 is ψ(0) = φ₁. Find ⟨A⟩ at time t.
+
+    **Step 1: invert the relations.** Adding and subtracting,
+
+    u₁ = (φ₁ + φ₂)/√2, u₂ = (φ₁ − φ₂)/√2.
+
+    **Step 2: time evolution.** Only the energy eigenstates carry a simple phase:
+
+    ψ(0) = φ₁ = (u₁ + u₂)/√2
+    ψ(t) = (1/√2) [ u₁ e^(−iE₁t/ħ) + u₂ e^(−iE₂t/ħ) ]
+
+    **Step 3: express ψ(t) in the eigenbasis of A.**
+
+    ψ(t) = (1/√2) [ (φ₁ + φ₂)/√2 · e^(−iE₁t/ħ) + (φ₁ − φ₂)/√2 · e^(−iE₂t/ħ) ]
+      = ½ [ e^(−iE₁t/ħ) + e^(−iE₂t/ħ) ] φ₁ + ½ [ e^(−iE₁t/ħ) − e^(−iE₂t/ħ) ] φ₂
+
+    So c₁(t) = ½(e₁ + e₂) and c₂(t) = ½(e₁ − e₂), writing e_k = e^(−iE_k t/ħ).
+
+    **Step 4: probabilities.** Put **ω = (E₂ − E₁)/ħ** (the Bohr angular frequency).
+
+    |c₁|² = ¼ |1 + e^(−iωt)|² ... taking out the common phase ... = ¼ (2 + 2cos ωt) = **cos²(ωt/2)**
+    |c₂|² = ¼ (2 − 2cos ωt) = **sin²(ωt/2)**
+
+    Their sum is 1, as it must be.
+
+    **Step 5: the expectation value.**
+
+    **⟨A⟩(t) = a₁ cos²(ωt/2) + a₂ sin²(ωt/2)**
+
+    Using cos² θ = (1 + cos 2θ)/2 this can be written compactly as
+
+    **⟨A⟩(t) = (a₁ + a₂)/2 + [(a₁ − a₂)/2] cos[(E₂ − E₁)t/ħ]**
+
+    **Interpretation**
+    - At **t = 0**, ⟨A⟩ = a₁, as expected, since the system starts in the eigenstate φ₁.
+    - ⟨A⟩ **oscillates** between a₁ and a₂ with angular frequency ω = (E₂ − E₁)/ħ, that is with period 2πħ/(E₂ − E₁).
+    - This oscillation is exactly the consequence of **[A, H] ≠ 0**. By the Ehrenfest relation d⟨A⟩/dt = (1/iħ)⟨[A, H]⟩, a quantity whose operator commutes with H has a constant expectation value and is a **constant of the motion**; one that does not commute, as here, oscillates.
+    - If E₁ = E₂ (degenerate), ω = 0 and ⟨A⟩ stays at a₁; the oscillation needs an energy difference.
+    - This is the same mathematics as ammonia inversion and neutrino or kaon oscillation.
+  "steps":
+  - "**Step 1.** Invert the given relations: u₁ = (φ₁ + φ₂)/√2 and u₂ = (φ₁ − φ₂)/√2."
+  - "**Step 2.** Write ψ(0) = φ₁ = (u₁ + u₂)/√2 and attach the phase factor e^(−iE t/ħ) to each energy eigenfunction."
+  - "**Step 3.** Substitute u₁ and u₂ back in terms of φ₁ and φ₂ and collect coefficients."
+  - "**Step 4.** c₁ = ½(e₁ + e₂), c₂ = ½(e₁ − e₂); take the modulus squared to get cos²(ωt/2) and sin²(ωt/2)."
+  - "**Step 5.** ⟨A⟩ = a₁|c₁|² + a₂|c₂|² = a₁cos²(ωt/2) + a₂sin²(ωt/2)."
+  - "**Step 6.** Rewrite as (a₁ + a₂)/2 + [(a₁ − a₂)/2] cos ωt with ω = (E₂ − E₁)/ħ."
+  "more":
+  - |
+    **In simple words:** The state starts as a definite value of A, but A and the energy disagree, so the state does not stay that way. Write the state in energy terms, let each energy part pick up its own phase, then translate back. The two parts drift out of step, so the measured value of A swings between its two possible values at a rate set by the energy gap.
+  - |
+    **Hook:** **"Evolve in the energy basis, measure in the operator's basis."** ⟨A⟩ = a₁cos²(ωt/2) + a₂sin²(ωt/2), ω = (E₂ − E₁)/ħ.
+"2023-103-q6":
+  "a": |
+    **The single-particle states.** Energy levels are E_n = nE with n = 0, 1, 2. The lowest level E₀ = 0 is **doubly degenerate**, so there are **four** single-particle states:
+
+    | State | a | b | c | d |
+    |---|---|---|---|---|
+    | Energy | 0 | 0 | E | 2E |
+
+    Write **x = e^(−βE)** with β = 1/kT, so a state of energy nE carries a factor xⁿ.
+
+    ## 1) Fermi-Dirac statistics
+    Particles are identical, indistinguishable, and **no two may occupy the same state** (Pauli principle). Choose 2 states out of 4: C(4,2) = **6 microstates**.
+
+    | Occupied states | Total energy | Factor |
+    |---|---|---|
+    | a, b | 0 | 1 |
+    | a, c and b, c | E each | 2x |
+    | a, d and b, d | 2E each | 2x² |
+    | c, d | 3E | x³ |
+
+    **Z_FD = 1 + 2x + 2x² + x³**
+
+    **U_FD = E (2x + 4x² + 3x³) / (1 + 2x + 2x² + x³)**
+
+    ## 2) Bose-Einstein statistics
+    Identical and indistinguishable, but **any number may share a state**. Choose 2 from 4 with repetition: C(4+2−1, 2) = C(5,2) = **10 microstates**.
+
+    | Occupation | Total energy | Number of ways | Factor |
+    |---|---|---|---|
+    | aa, ab, bb | 0 | 3 | 3 |
+    | ac, bc | E | 2 | 2x |
+    | cc, ad, bd | 2E | 3 | 3x² |
+    | cd | 3E | 1 | x³ |
+    | dd | 4E | 1 | x⁴ |
+
+    **Z_BE = 3 + 2x + 3x² + x³ + x⁴**
+
+    **U_BE = E (2x + 6x² + 3x³ + 4x⁴) / (3 + 2x + 3x² + x³ + x⁴)**
+
+    ## 3) Maxwell-Boltzmann statistics
+    Particles are treated as **distinguishable**, and every state may hold any number. Each particle independently has the single-particle partition function
+
+    Z₁ = 1 + 1 + x + x² = **2 + x + x²**
+
+    so Z_MB = Z₁² = (2 + x + x²)²
+
+    **Z_MB = 4 + 4x + 5x² + 2x³ + x⁴**   (4² = 16 microstates, as expected)
+
+    **U_MB = 2 × E(x + 2x²)/(2 + x + x²) = E(4x + 10x² + 6x³ + 4x⁴)/(4 + 4x + 5x² + 2x³ + x⁴)**
+
+    (If the particles are taken as indistinguishable in the classical corrected-Boltzmann sense, divide Z by 2! The energy is unchanged, since a constant factor drops out of ln Z on differentiating.)
+
+    ## Useful check and comparison
+
+    **Z_FD + Z_BE = Z_MB**, since
+    (1 + 2x + 2x² + x³) + (3 + 2x + 3x² + x³ + x⁴) = 4 + 4x + 5x² + 2x³ + x⁴. ✓
+    This identity holds for two particles because the 16 distinguishable arrangements split into the symmetric (boson) and antisymmetric (fermion) combinations.
+
+    **Physical reading**
+    - At **T = 0** (x → 0): Z_FD → 1, so the fermions sit one in each of the two degenerate ground states, U = 0. Z_BE → 3 and the bosons also have U = 0, but with three equally likely ground configurations, which is the beginning of condensation.
+    - At **high T** (x → 1): Z_FD = 6, Z_BE = 10, Z_MB = 16, the plain counts of microstates.
+    - Bosons favour being in the same state, fermions are forbidden to be, and Maxwell-Boltzmann lies between them. This is the statistical origin of exchange "attraction" for bosons and "repulsion" for fermions.
+  "steps":
+  - "**Step 1.** List the four single-particle states: two of energy 0, one of E, one of 2E. Put x = e^(−E/kT)."
+  - "**Step 2.** Fermi-Dirac: pick 2 different states, C(4,2) = 6. Add their Boltzmann factors: Z = 1 + 2x + 2x² + x³."
+  - "**Step 3.** Bose-Einstein: pick 2 with repetition, C(5,2) = 10. Z = 3 + 2x + 3x² + x³ + x⁴."
+  - "**Step 4.** Maxwell-Boltzmann: Z₁ = 2 + x + x², so Z = Z₁² = 4 + 4x + 5x² + 2x³ + x⁴."
+  - "**Step 5.** Energy in each case: U = −∂(ln Z)/∂β = E × (sum of n·coefficient·xⁿ) ÷ Z."
+  - "**Step 6.** Check: Z_FD + Z_BE should equal Z_MB. It does."
+  "more":
+  - |
+    **In simple words:** There are four places a particle can sit: two at zero energy, one at E, one at 2E. Fermions must take different places, so count pairs without repeats. Bosons may share, so count pairs with repeats. Classical particles are treated as labelled, so just square the one-particle sum. Each count gives the partition function, and the energy follows from it.
+  - |
+    **Hook:** **"FD: choose 2 of 4. BE: choose 2 of 4 with repeats. MB: Z₁²."** Check with Z_FD + Z_BE = Z_MB.
+"2023-103-q7":
+  "a": |
+    **The circuit.** An ideal operational amplifier. The **non-inverting (+) input** is fed from a 25 V source through 5 Ω, with 3 Ω from the + node to ground. The **inverting (−) input** is fed from a 30 V source through 15 Ω, with a 20 Ω feedback resistor from the output (terminal A) back to the − input.
+
+    **Ideal op-amp rules**
+    - No current flows into either input (infinite input impedance).
+    - **Virtual short:** V₊ = V₋ (infinite open-loop gain with negative feedback).
+
+    **Step 1: voltage at the non-inverting input.**
+    The 5 Ω and 3 Ω form a simple divider from the 25 V source to ground, since no current enters the + input:
+
+    V₊ = 25 × 3/(5 + 3) = 75/8 = **9.375 V**
+
+    **Step 2: voltage at the inverting input.**
+    V₋ = V₊ = **9.375 V** (virtual short).
+
+    **Step 3: current through the 15 Ω resistor.**
+    I = (30 − V₋)/15 = (30 − 9.375)/15 = 20.625/15 = **1.375 A**
+
+    **Step 4: the same current flows through the 20 Ω feedback resistor**, because none enters the − input.
+
+    **Step 5: output voltage.**
+    V_A = V₋ − I × 20 = 9.375 − (1.375 × 20) = 9.375 − 27.5
+
+    **V_A = −18.125 V**
+
+    **Check with the standard difference-amplifier formula**
+
+    V_out = −(R_f/R₁) V₁ + (1 + R_f/R₁) × [R₄/(R₃ + R₄)] V₂
+     = −(20/15)(30) + (1 + 20/15)(3/8)(25)
+     = −40 + (7/3)(9.375)
+     = −40 + 21.875 = **−18.125 V** ✓
+
+    **Comment:** the resistor ratios are not matched (20/15 ≠ 3/5), so this is not a balanced difference amplifier and it does not reject the common-mode signal. For perfect difference operation one would need R₄/R₃ = R_f/R₁, that is 3/5 = 4/3, which is not the case here.
+  "steps":
+  - "**Step 1.** Find V₊ by the divider rule: V₊ = 25 × 3/(5+3) = 9.375 V."
+  - "**Step 2.** By the virtual short, V₋ = 9.375 V."
+  - "**Step 3.** Current in the 15 Ω resistor: I = (30 − 9.375)/15 = 1.375 A, flowing towards the − node."
+  - "**Step 4.** No current enters the op-amp, so all 1.375 A goes through the 20 Ω feedback resistor to the output."
+  - "**Step 5.** V_A = V₋ − 20 I = 9.375 − 27.5 = −18.125 V."
+  - "**Step 6.** Verify with the difference-amplifier formula: −40 + 21.875 = −18.125 V."
+  "more":
+  - |
+    **In simple words:** With an ideal op-amp, no current enters the inputs and both inputs sit at the same voltage. So the 25 V source divides across 5 Ω and 3 Ω to give 9.375 V at both inputs. The current from the 30 V source through 15 Ω must continue through the 20 Ω feedback resistor, which drags the output 27.5 V below the input node.
+  - |
+    **Hook:** **"No input current, equal input voltages."** Divider gives 9.375 V; the 1.375 A through 20 Ω pulls the output to −18.125 V.
+"2023-103-q9":
+  "a": |
+    *This entry also holds printed **Q8 (degrees of freedom of the four molecules)**, which is missing from the question list.*
+
+    ## Q8. Translational, rotational and vibrational degrees of freedom
+
+    **The rules.** A molecule of N atoms has **3N** degrees of freedom in all.
+    - **Translational: always 3** (motion of the centre of mass along x, y, z).
+    - **Rotational: 3** for a **non-linear** molecule (rotation about three axes), but only **2** for a **linear** molecule, because rotation about the molecular axis moves no nucleus and has negligible moment of inertia.
+    - **Vibrational:** whatever is left, that is **3N − 6** for non-linear and **3N − 5** for linear molecules.
+
+    | Molecule | N | Shape | Translational | Rotational | Vibrational |
+    |---|---|---|---|---|---|
+    | **a) CH₃Cl** | 5 | Non-linear (tetrahedral, C₃ᵥ) | 3 | 3 | 3(5) − 6 = **9** |
+    | **b) OCS** | 3 | **Linear** (O=C=S) | 3 | **2** | 3(3) − 5 = **4** |
+    | **c) C₆H₆** | 12 | Non-linear (planar hexagonal, D₆ₕ) | 3 | 3 | 3(12) − 6 = **30** |
+    | **d) H₂CO** | 4 | Non-linear (planar trigonal, C₂ᵥ) | 3 | 3 | 3(4) − 6 = **6** |
+
+    **Reasons**
+    - **CH₃Cl** is tetrahedral about carbon, so it is non-linear and keeps all three rotations. Nine vibrations: three C-H stretches, one C-Cl stretch, and five bending and rocking modes.
+    - **OCS** is the only linear molecule here, being isoelectronic with CO₂ but unsymmetrical. Rotation about the O-C-S axis is not a real degree of freedom, so it has 2 rotations and therefore one extra vibration: two stretches (symmetric and antisymmetric) and one doubly degenerate bend, which counts as 2, giving 4.
+    - **Benzene** is planar but **not linear**, so it keeps 3 rotations; planarity does not reduce the count.
+    - **Formaldehyde** is planar and non-linear: two C-H stretches, one C=O stretch, scissoring, rocking and out-of-plane wagging, giving 6.
+
+    ## Q9 a) Stokes and anti-Stokes lines
+
+    Both arise in the **Raman effect** (C. V. Raman, 1928, Nobel Prize 1930), the inelastic scattering of light by molecules. The strong unshifted line is **Rayleigh scattering**.
+
+    | Point | Stokes lines | Anti-Stokes lines |
+    |---|---|---|
+    | Energy exchange | Molecule **gains** energy from the photon | Molecule **loses** energy to the photon |
+    | Scattered photon | Lower energy than the incident photon | Higher energy |
+    | Frequency | ν₀ − ν_vib (shifted to **lower** frequency, red side) | ν₀ + ν_vib (**higher** frequency, blue side) |
+    | Wavelength | Longer than the exciting line | Shorter |
+    | Initial state of the molecule | Ground vibrational state v = 0 | Excited state v = 1 |
+    | Final state | v = 1 | v = 0 |
+    | **Intensity** | **Strong** | **Weak** |
+    | Effect of temperature | Weakly affected | Intensity rises sharply with temperature |
+
+    **Why Stokes lines are more intense:** the population of the vibrational levels follows the **Boltzmann distribution**, N₁/N₀ = exp(−ΔE/kT). At room temperature far more molecules are in v = 0 than in v = 1, so the process that starts from v = 0, the Stokes process, is far more probable. The ratio of anti-Stokes to Stokes intensity is used as a **non-contact thermometer**.
+
+    **Common feature:** both are shifted from the exciting line by the **same amount**, the Raman shift Δν, which equals the vibrational (or rotational) frequency of the molecule and is independent of the exciting wavelength. The spectrum is therefore symmetric in position but not in intensity.
+
+    ## Q9 b) Selection rule for a simple harmonic oscillator
+
+    For a molecule treated as a **simple harmonic oscillator**, the vibrational selection rule is
+
+    **Δv = ±1**
+
+    - Δv = +1 is absorption, Δv = −1 is emission.
+    - Together with the equal spacing of harmonic levels, E_v = (v + ½)hν, this means **only one line appears**, at the fundamental frequency ν, whatever the value of v.
+
+    **Gross selection rules**
+    - For **infrared** activity the vibration must change the **dipole moment** of the molecule: (dμ/dq) ≠ 0. So homonuclear diatomics such as H₂, N₂ and O₂ are infrared inactive.
+    - For **Raman** activity the vibration must change the **polarisability**: (dα/dq) ≠ 0. H₂, N₂ and O₂ are Raman active.
+    - **Rule of mutual exclusion:** in a molecule with a centre of symmetry, no vibration is both infrared and Raman active.
+
+    **Rotational Raman:** ΔJ = 0, ±2 (the ±2 gives the Stokes and anti-Stokes branches); for pure rotational infrared spectra ΔJ = ±1.
+
+    **Departure from the rule:** real molecules are **anharmonic** (the Morse potential), so Δv = ±2, ±3 become weakly allowed. These give the first and second **overtones**, at slightly less than twice and three times the fundamental, with rapidly falling intensity. Anharmonicity also makes the levels converge and allows dissociation.
+  "steps":
+  - "**Step 1.** Count atoms N; total degrees of freedom = 3N."
+  - "**Step 2.** Decide whether the molecule is linear. OCS is; CH₃Cl, C₆H₆ and H₂CO are not."
+  - "**Step 3.** Translational = 3 always."
+  - "**Step 4.** Rotational = 2 for linear, 3 for non-linear."
+  - "**Step 5.** Vibrational = 3N − 5 (linear) or 3N − 6 (non-linear): 9, 4, 30 and 6 respectively."
+  "more":
+  - |
+    **In simple words:** Count 3N in all: three for moving, three for tumbling (only two if the molecule is a straight line), and the rest for vibrating. In Raman scattering, if the molecule takes energy from the light the scattered light is redder (Stokes); if it gives energy the light is bluer (anti-Stokes). Stokes is stronger because almost all molecules start in the lowest state. A perfect harmonic oscillator can only change one vibrational step at a time.
+  - |
+    **Hook:** **"3N − 6, or 3N − 5 if linear."** Raman: **"Stokes loses energy from the photon and is strong; anti-Stokes gains and is weak."** Selection rule Δv = ±1, with a dipole change for IR and a polarisability change for Raman.
+"2023-103-q10":
+  "a": |
+    **Bloom's Taxonomy** is a classification of educational objectives published by a committee of American college examiners chaired by **Benjamin S. Bloom in 1956**. It divides objectives into three **domains**:
+    - **Cognitive** (knowing), by Bloom, Engelhart, Furst, Hill and Krathwohl, 1956.
+    - **Affective** (feeling), by Krathwohl, Bloom and Masia, 1964: receiving, responding, valuing, organisation, characterisation.
+    - **Psychomotor** (doing), by Simpson (1972), Dave and Harrow: imitation, manipulation, precision, articulation, naturalisation.
+
+    **The cognitive domain: original and revised**
+
+    | Original (1956), nouns | Revised (Anderson and Krathwohl, 2001), verbs |
+    |---|---|
+    | Knowledge | **Remember** |
+    | Comprehension | **Understand** |
+    | Application | **Apply** |
+    | Analysis | **Analyse** |
+    | Synthesis | **Evaluate** |
+    | Evaluation | **Create** (highest) |
+
+    The 2001 revision changed the nouns into verbs, swapped the top two levels, and added a second **knowledge dimension** (factual, conceptual, procedural and metacognitive), producing a two-dimensional table of objectives.
+
+    **Significance**
+
+    1. **Clear, measurable objectives.** It gives the teacher action verbs for each level (define, explain, calculate, compare, justify, design), so that vague aims such as "the pupil should know Ohm's law" become specific, observable behaviours. This is the basis of **behavioural objectives** and of the Indian NCERT practice of writing objectives and specifications.
+    2. **Hierarchy and cumulative learning.** The levels are ordered from simple to complex, each building on the one below. A pupil cannot apply Ohm's law before understanding it. This helps the teacher sequence instruction and diagnose where learning broke down.
+    3. **Balance in teaching and testing.** Most classroom teaching and most examinations stay at the recall level. The taxonomy makes this visible and pushes teachers towards **higher order thinking skills (HOTS)**: analysis, evaluation and creation, which is precisely what science education needs.
+    4. **Blueprint of a question paper.** The **table of specifications** maps content against objectives and fixes the weight of marks at each level, which gives the test **content validity** and prevents an examination that is all memory.
+    5. **Common vocabulary.** It lets teachers, curriculum designers, textbook writers and examiners talk about learning in the same terms across subjects and countries.
+    6. **Curriculum design and alignment.** It aligns objectives, learning experiences and evaluation, the three parts of **Tyler's rationale** and of the modern idea of **constructive alignment**.
+    7. **Whole-person development.** By adding the affective and psychomotor domains it reminds the science teacher that scientific attitude, interest and honesty (affective) and laboratory skills (psychomotor) are objectives too, not by-products.
+    8. **Basis of later work:** mastery learning, formative and summative evaluation, criterion-referenced testing, Gagne's hierarchy of learning, the SOLO taxonomy, and the competency statements of the **NCF 2005**, **NCF 2023** and the NEP 2020's emphasis on critical thinking and conceptual understanding rather than rote learning.
+    9. **Use in the digital age:** Bloom's digital taxonomy maps the levels to activities such as searching, blogging, mashing and programming.
+
+    **Example in physical science (Ohm's law)**
+
+    | Level | Objective |
+    |---|---|
+    | Remember | State Ohm's law |
+    | Understand | Explain why the graph of V against I is a straight line |
+    | Apply | Calculate the current in a 10 Ω resistor across 5 V |
+    | Analyse | Compare the behaviour of a filament lamp with that of a resistor |
+    | Evaluate | Judge whether a given experimental result supports the law |
+    | Create | Design an experiment to test Ohm's law for a new material |
+
+    **Limitations**
+    - The **hierarchy is not strictly cumulative**; creative work can occur early, and the levels overlap.
+    - The original domains are treated separately, although real learning combines them.
+    - It can encourage **fragmentation** of learning into isolated behaviours and over-reliance on verb lists.
+    - It is silent about how learning happens; it classifies outcomes, not processes, and sits uneasily with constructivist teaching.
+    - Difficult to apply to affective objectives, which resist observation and measurement.
+
+    **Conclusion:** Bloom's taxonomy remains the most widely used framework in education because it converts the general purposes of teaching into a graded, testable and communicable set of objectives, and because it constantly reminds the teacher that recall is the floor of learning, not its ceiling.
+  "more":
+  - |
+    **In simple words:** Bloom sorted learning goals into a ladder: remember, understand, apply, analyse, evaluate, create. It gives teachers precise action words for writing aims, helps them sequence lessons, and shows up question papers that only test memory. It also covers attitudes and practical skills, not just knowledge.
+  - |
+    **Hook:** **"Remember, Understand, Apply, Analyse, Evaluate, Create."** Three domains: cognitive, affective, psychomotor. Revised 2001: verbs, and Create at the top.
+"2023-103-q11":
+  "a": |
+    **ICT pedagogy** is not the use of gadgets but the **integration of information and communication technology into the methods of teaching and learning**, so that technology serves the pedagogical purpose. The guiding framework is **TPACK** (Mishra and Koehler, 2006): effective teaching lies at the intersection of **Technological, Pedagogical and Content Knowledge**. Knowing the tool is not enough; the teacher must know *which* tool, for *which* concept, with *which* method.
+
+    **Why expertise in ICT pedagogy matters**
+
+    **1. The learners have changed.** Children already live in a digital environment. A teacher who cannot use their medium loses both credibility and the chance to guide their use of it.
+
+    **2. It makes the invisible visible, which is decisive in science.** Simulations and virtual laboratories (PhET, OLabs, Amrita Virtual Labs) let pupils see atoms, fields, circuits, chemical equilibrium and planetary motion, which no blackboard or demonstration can show. Dangerous, costly, very slow or very fast phenomena become accessible. This directly attacks the most common source of misconceptions in physical science.
+
+    **3. Active and constructivist learning.** Data-logging sensors, spreadsheets, graphing and modelling software let pupils gather and analyse their own data, test hypotheses and build concepts rather than receive them. ICT supports **inquiry-based learning**, project work and the 5E model, which the NCF recommends.
+
+    **4. Individualisation and inclusion.** Adaptive software, varied pace, repeated viewing of a recorded explanation, text-to-speech and screen readers, subtitles and translation help slow learners, gifted learners and children with disabilities. ICT is a major instrument of **equity** when it is available, and of exclusion when it is not.
+
+    **5. Assessment.** Online quizzes, clickers, Google Forms, learning management systems and analytics give **immediate formative feedback** to both pupil and teacher, make item analysis easy, and support continuous and comprehensive evaluation.
+
+    **6. Access to resources.** DIKSHA, SWAYAM, NROER, e-Pathshala, NPTEL, Khan Academy, virtual labs, open educational resources and digital libraries bring expertise and material into the remotest school.
+
+    **7. Collaboration and communication** beyond the classroom: shared documents, discussion forums, video conference with experts, inter-school projects, and parent contact.
+
+    **8. Professional development of the teacher.** Online courses, MOOCs, teacher communities, webinars and reflective e-portfolios make **continuous professional development** practicable without leaving the school.
+
+    **9. Efficiency and record keeping.** Lesson preparation, reuse and revision of material, attendance, marks, timetable and report generation save time for teaching.
+
+    **10. Policy requires it.** The **National Policy on ICT in School Education (2012)**, **NCF 2005 and 2023**, the **NEP 2020** (digital infrastructure, PM e-Vidya, the National Educational Technology Forum, DIKSHA, digital literacy for teachers), and the NCTE curriculum, which makes ICT a compulsory component of teacher education, all require it.
+
+    **11. The pandemic settled the argument.** The closure of schools in 2020 showed that teachers without ICT competence could not reach their pupils at all. Preparedness is now a matter of continuity of education, not of enrichment.
+
+    **12. It develops the pupils' own digital citizenship.** Only a teacher who understands ICT can teach safe, ethical and critical use: plagiarism, data privacy, cyber safety, evaluating the reliability of online information, and recognising misinformation, which is a core scientific skill.
+
+    **The caution: technology without pedagogy fails**
+    - A slide show that replaces chalk talk with a faster chalk talk changes nothing. The question is always "what does the pupil now do that was impossible before?"
+    - Risks: passive viewing, information overload, distraction, reduced hands-on laboratory work, screen fatigue and the **digital divide** between urban and rural, boys and girls, rich and poor.
+    - ICT **supplements, it does not replace** the real experiment, the teacher's questioning or peer discussion.
+
+    **Conclusion:** a teacher must possess expertise in ICT **pedagogy**, not merely ICT skills, because the technology changes what can be taught and how pupils can learn, but only if the teacher knows which tool serves which concept and which method. Without that judgement, ICT adds cost and distraction; with it, ICT makes science teaching visual, active, individual and connected.
+  "more":
+  - |
+    **In simple words:** Knowing how to use a computer is not the point. The teacher must know which digital tool helps with which topic and which teaching method. Simulations show pupils things no blackboard can, online quizzes give instant feedback, and resources reach remote schools. The lockdown proved that a teacher without these skills simply cannot reach the class.
+  - |
+    **Hook:** **TPACK: Technology + Pedagogy + Content.** The test of any tool: **"what can the pupil now do that was impossible before?"**
+"2023-103-q12":
+  "a": |
+    **An achievement test** measures how much a pupil has learned in a defined area of instruction. A **standardised** test is one prepared, tried out and refined by a systematic procedure, with fixed directions for administration and scoring, established **norms**, and demonstrated **reliability and validity**, so that scores mean the same thing wherever and whenever the test is used.
+
+    ## Steps in standardisation
+
+    **1. Planning and defining the purpose**
+    Decide the objective (diagnostic, prognostic, survey, selection), the content area, the age or class group, the time limit, the type of items and the mode of use.
+
+    **2. Preparing the design or blueprint (table of specifications)**
+    A two-way table of **content units against objectives** (Bloom's levels), fixing the number of items and marks for each cell, together with the form of question (objective, short answer, essay) and the difficulty spread. This secures **content validity**. Weightage is given to content, objectives, form of question and difficulty level.
+
+    **3. Writing the items (first draft)**
+    Prepare **two to three times** the number of items finally required, following the rules of item writing: one idea per item, clear language, no ambiguity, no clue to the answer, plausible distractors, no textbook phrasing. Prepare the scoring key and the instructions at the same time.
+
+    **4. Expert review (content and face validity)**
+    Submit the draft to subject experts, experienced teachers and language experts to check correctness, relevance, clarity and level. Revise or reject items on their advice.
+
+    **5. Preliminary try-out (pre-pilot)**
+    Administer to a small group of about 20 to 100 pupils similar to the target group, to detect ambiguous wording, printing errors, time required and the clarity of directions. Interview a few pupils about how they read the items.
+
+    **6. The main try-out (pilot testing)**
+    Administer the revised test to a **large and representative sample**, generally 300 to 500 pupils or more, drawn from the population for whom the test is meant.
+
+    **7. Item analysis**
+    Score the papers, arrange in order of total score, take the **top 27 %** as the upper group and the **bottom 27 %** as the lower group, and for each item compute:
+    - **Difficulty index** P = (R_U + R_L) / (N_U + N_L) × 100, the percentage answering correctly. Items of **P between 30 % and 70 %** are usually retained, with an average around 50 %.
+    - **Discrimination index** D = (R_U − R_L) / N, where N is the number in one group. **D of 0.40 and above is very good**; 0.30 to 0.39 good; 0.20 to 0.29 marginal; below 0.20 is rejected or revised. A **negative D** means the item is faulty and must be discarded.
+    - **Distractor analysis** for objective items: every distractor should attract some pupils from the lower group and few from the upper group; a distractor chosen by nobody is dead and must be replaced.
+
+    **8. Selecting the final items**
+    Choose items with acceptable difficulty and discrimination, keeping the balance of the blueprint intact, arranging them in increasing order of difficulty or by content, and assembling the final form with instructions, a sample item, time limit and the answer key. Equivalent parallel forms may be prepared.
+
+    **9. Establishing reliability**
+    Administer the final form and compute reliability by one or more methods:
+    - **Test-retest** (coefficient of stability),
+    - **Parallel or equivalent forms** (coefficient of equivalence),
+    - **Split-half** with the **Spearman-Brown** correction,
+    - **Internal consistency**: **Kuder-Richardson 20 and 21** for dichotomous items, **Cronbach's alpha** for others.
+    A reliability coefficient of **0.80 or above** is normally expected for an achievement test. The **standard error of measurement** is reported with it.
+
+    **10. Establishing validity**
+    - **Content validity** from the blueprint and expert judgement, the chief form for achievement tests.
+    - **Criterion-related validity**: concurrent (against an existing test or school marks) and predictive (against later performance).
+    - **Construct validity**: factor analysis, correlation with related and unrelated measures, group differentiation.
+    Validity is reported as a coefficient against the criterion.
+
+    **11. Preparing norms**
+    Administer the final test to a large **standardisation sample** representative of the whole population (age, class, sex, region, rural and urban, type of school), and convert raw scores into interpretable form:
+    - **Age norms** and **grade norms**,
+    - **Percentile norms**,
+    - **Standard score norms**: z scores, T scores, stanines.
+    Norms make an individual score meaningful by locating it in a reference group.
+
+    **12. Preparing the manual and publication**
+    The manual states the purpose, the construction procedure, directions for administration and scoring, time limits, the reliability and validity data, the norm tables, the description of the standardisation sample, and guidance on interpretation and limitations.
+
+    **Summary flow:** *plan → blueprint → write items → expert review → try-out → item analysis → select items → reliability → validity → norms → manual*.
+
+    **Qualities of a good test (the reason for all this work):** validity, reliability, objectivity, usability (practicability), comprehensiveness and discriminating power. Validity is the most important, but a test cannot be valid unless it is first reliable.
+  "steps":
+  - "**Step 1.** Fix the purpose, group and content of the test."
+  - "**Step 2.** Prepare the blueprint: content against objectives, with marks for each cell."
+  - "**Step 3.** Write two to three times the needed items, with the scoring key."
+  - "**Step 4.** Get expert review, then run a small pre-try-out for clarity and timing."
+  - "**Step 5.** Run the main try-out on 300 to 500 representative pupils."
+  - "**Step 6.** Do item analysis with the top and bottom 27 %: compute difficulty and discrimination for each item."
+  - "**Step 7.** Select the good items, assemble the final form, then establish reliability and validity."
+  - "**Step 8.** Prepare norms from a large representative sample and write the manual."
+  "more":
+  - |
+    **In simple words:** Standardising a test means making its scores trustworthy and comparable. Plan what to measure, draw a blueprint, write far more questions than needed, get experts to check them, try them on a large group, keep only the questions that are neither too easy nor too hard and that separate strong pupils from weak ones, then measure the test's reliability and validity and build score tables so any teacher can interpret a result.
+  - |
+    **Hook:** **"Plan, Blueprint, Write, Review, Try out, Item analysis, Reliability, Validity, Norms, Manual."** Keep items with P between 30 and 70 % and D of 0.30 or more.
+"2023-103-q13":
+  "a": |
+    ## a) Triangulation
+
+    **Meaning:** the use of **more than one method, source, investigator or theory** to study the same phenomenon, so that the findings can be cross-checked. The term is borrowed from surveying and navigation, where a position is fixed by sighting it from two known points. It was brought into social research by **Campbell and Fiske (1959)** as "multiple operationism" and named by **Denzin (1970)**.
+
+    **Purpose:** to improve **validity, credibility and trustworthiness** by reducing the bias inherent in any single method or source, and to obtain a fuller, more complete picture. The logic is convergence: if several independent approaches point the same way, confidence rises.
+
+    **Denzin's four types**
+
+    | Type | Meaning | Example in science education |
+    |---|---|---|
+    | **Data triangulation** | Different sources, times, places, persons | Pupils, teachers and parents questioned about the same laboratory programme |
+    | **Investigator triangulation** | More than one researcher collects or analyses | Two observers rate the same lesson; inter-rater reliability computed |
+    | **Theoretical triangulation** | More than one theoretical framework | Interpreting conceptual change through both Piagetian and Vygotskian lenses |
+    | **Methodological triangulation** | More than one method | An achievement test, classroom observation and pupil interviews to evaluate a constructivist module |
+
+    A fifth type, **environmental triangulation** (different settings, such as urban and rural schools), is often added.
+
+    **Within-method and between-method:** within-method uses several techniques of the same kind (two scales in one questionnaire); between-method combines qualitative and quantitative approaches, which is the heart of **mixed methods research**.
+
+    **Advantages:** higher validity, richer data, offsets the weakness of one method with the strength of another, reveals contradictions that are themselves informative, and increases the credibility of qualitative work.
+
+    **Limitations:** costly and time-consuming; needs skill in several methods; **conflicting results** can be difficult to reconcile; it does not automatically produce truth, since all the methods may share the same bias. Critics (Silverman, Blaikie) argue that different methods study different constructions of reality, so convergence should not be expected.
+
+    ## b) Cross validation
+
+    **Meaning:** checking whether a finding, an instrument or a predictive model developed on one sample holds good on a **second, independent sample**. In the words of the definition, it is the verification of the results of a study by repeating the analysis on a fresh set of data drawn from the same population.
+
+    **Why it is needed.** A regression equation, a selection formula or a factor structure derived from one sample is fitted partly to the **chance peculiarities** of that sample. The correlation obtained in the original group is therefore an overestimate; on a new sample it falls. This fall is called **shrinkage**. Cross validation measures the shrinkage and tells us how much of the original result was real and how much was sampling error. It is also the guard against **overfitting** in any model.
+
+    **Methods**
+    1. **Hold-out (simple cross validation):** split the sample into a **training or screening sample** (say 70 %) and a **validation or hold-out sample** (30 %). Build the model on the first and test it on the second.
+    2. **Double cross validation:** split into two halves, build a model on each, and apply each to the other half. More rigorous than the hold-out method.
+    3. **k-fold cross validation:** divide the data into k equal parts (commonly k = 5 or 10); use k − 1 parts for building and one for testing; repeat k times so that every part serves once as the test set; average the results. The standard method today.
+    4. **Leave-one-out (LOOCV):** k equals the number of cases. Suitable for small samples, but computationally heavy.
+    5. **External or independent cross validation:** collect an entirely new sample, which is the strongest form.
+    6. **Formula estimates of shrinkage** (the Wherry and the Stein formulas) estimate the drop without a second sample, when data are scarce.
+
+    **Uses in science education research**
+    - Validating an **achievement test, attitude scale or diagnostic instrument** on a second group before publishing norms.
+    - Confirming a **factor structure** found by exploratory factor analysis, usually by confirmatory factor analysis on a new sample.
+    - Testing whether a **predictive equation** (for example predicting board examination performance from internal assessment and attitude scores) works outside the original school.
+    - Checking whether an **intervention effect** found in one school is reproduced in another.
+
+    **Advantages:** detects overfitting and chance findings, gives an honest estimate of how the instrument or model will perform in practice, and strengthens **external validity and generalisability**.
+
+    **Limitations:** requires a large sample or a second data collection; splitting reduces the size available for building the model; results vary with the particular split, which k-fold averaging reduces; and a model validated on one population may still fail on a different one.
+
+    **Relation between the two.** Triangulation strengthens the study **within** itself, by approaching the same question from several directions. Cross validation strengthens it **beyond** itself, by testing whether the result survives in new data. Together they address the two main threats to good research: bias and chance.
+  "more":
+  - |
+    **In simple words:** Triangulation means checking the same thing in more than one way, with different methods, sources, observers or theories, so that one method's blind spot is covered by another. Cross validation means testing on fresh data whether a result found in one sample still holds, which catches findings that were only accidents of that sample.
+  - |
+    **Hook:** **Triangulation = "fix the position by sighting from several points"** (Denzin's four types). **Cross validation = "does it survive on a new sample?"**; the drop in the correlation is called shrinkage.
+"2023-103-q14":
+  "a": |
+    **The bcc structure.** A body-centred cubic unit cell of lattice parameter **a** has lattice points at the eight corners and one at the body centre. Number of atoms per cell:
+
+    8 corners × 1/8 + 1 centre × 1 = **2 atoms per unit cell**.
+
+    The atoms touch along the **body diagonal**, whose length is √3 a and which contains 4 atomic radii:
+
+    4r = √3 a, so **r = √3 a / 4 = 0.433 a**, and **a = 4r/√3**.
+
+    ## a) Free volume per unit cell
+
+    **Volume occupied by the atoms** = 2 × (4/3)πr³ = **(8/3)πr³**
+
+    **Free (void) volume** V_free = a³ − (8/3)πr³
+
+    In terms of **r** alone, putting a = 4r/√3:
+
+    a³ = 64r³/(3√3) = 12.3168 r³
+    Occupied = (8/3)π r³ = 8.3776 r³
+    **V_free = 12.3168 r³ − 8.3776 r³ = 3.939 r³ ≈ 3.94 r³**
+
+    In terms of **a** alone, putting r = √3a/4:
+
+    Occupied = (8/3)π (√3a/4)³ = (8π/3)(3√3 a³/64) = (√3 π/8) a³ = 0.6802 a³
+    **V_free = a³ − 0.680 a³ = 0.3198 a³ ≈ 0.32 a³**
+
+    So the **packing fraction (atomic packing factor) of bcc is 0.68 or 68 %**, and the **free volume is 32 % of the unit cell**, that is about 0.32 a³ per unit cell.
+
+    ## b) Radius of the largest sphere that fits into the voids
+
+    The interstitial sites in bcc are **tetrahedral** and **octahedral**, and in bcc, unusually, the **tetrahedral site is the larger**.
+
+    **Tetrahedral site**, at the position (½, ¼, 0) and equivalent points, on the face of the cube.
+
+    Distance from this site to the nearest lattice atom at (0, 0, 0):
+
+    d = a √[(½)² + (¼)² + 0²] = a √(¼ + 1/16) = a √(5/16) = (√5/4) a = **0.5590 a**
+
+    At contact, d = r + R, where R is the interstitial radius:
+
+    R = 0.5590 a − r = 0.5590 a − 0.4330 a = **0.1260 a**
+
+    As a ratio to the host atom radius:
+
+    **R / r = 0.1260 / 0.4330 = 0.291**, so **R = 0.291 r**
+
+    **Octahedral site**, at the face centre (½, ½, 0) or the edge centre (½, 0, 0). Distance to the nearest atom at (½, 0, 0) is a/2 = 0.5 a, giving
+
+    R = 0.5 a − 0.433 a = 0.067 a, that is **R = 0.155 r**. This site is smaller and also **not symmetric**: two neighbours are at a/2 and four at a/√2, so it is a flattened octahedron.
+
+    **Answer:** the largest sphere that will fit into the voids of a bcc structure has radius
+
+    **R = 0.291 r = 0.126 a** (the tetrahedral void).
+
+    **Comparison of void sizes**
+
+    | Structure | Packing fraction | Octahedral R/r | Tetrahedral R/r |
+    |---|---|---|---|
+    | Simple cubic | 0.52 | 0.732 (cubic hole) | — |
+    | **bcc** | **0.68** | **0.155** | **0.291** |
+    | fcc and hcp | 0.74 | 0.414 | 0.225 |
+
+    **Note the contrast with fcc:** in close-packed structures the octahedral hole is the larger (0.414 r); in bcc the tetrahedral hole is the larger (0.291 r). This is why **carbon dissolves far more readily in fcc austenite than in bcc ferrite**, which is the basis of the heat treatment of steel.
+  "steps":
+  - "**Step 1.** bcc has 2 atoms per cell and atoms touch along the body diagonal: 4r = √3 a, so r = 0.433 a."
+  - "**Step 2.** Volume of atoms = 2 × (4/3)πr³ = (8/3)πr³ = 0.680 a³."
+  - "**Step 3.** Free volume = a³ − 0.680 a³ = 0.32 a³, equivalently 3.94 r³."
+  - "**Step 4.** Locate the tetrahedral void at (½, ¼, 0); its distance from the atom at the origin is a√(5/16) = 0.559 a."
+  - "**Step 5.** At contact r + R = 0.559 a, so R = 0.559 a − 0.433 a = 0.126 a."
+  - "**Step 6.** As a ratio, R/r = 0.126/0.433 = 0.291. The octahedral void gives only 0.155 r, so the tetrahedral one is the answer."
+  "more":
+  - |
+    **In simple words:** A bcc cell holds two atoms, which touch along the body diagonal, so the radius is √3a/4. Subtract the volume of those two spheres from a³ and you get the empty space, about a third of the cell. The biggest gap a small atom could sit in is the tetrahedral hole on the cube face, and it is only about 0.29 times the size of the host atoms.
+  - |
+    **Hook:** **bcc: 2 atoms, 4r = √3a, packing 68 %, free volume 0.32a³.** Largest void is tetrahedral: **R = 0.291 r = 0.126 a** (octahedral is only 0.155 r).
+"2023-103-q15":
+  "a": |
+    **The theory of Multiple Intelligences** was put forward by **Howard Gardner** of Harvard in ***Frames of Mind* (1983)**. He rejected the idea of a single general intelligence **g** measured by an IQ test, and argued that intelligence is "the ability to solve problems or fashion products that are valued in one or more cultural settings". He proposed that human beings possess **several relatively independent intelligences**, each with its own developmental course, its own brain sites, and its own prodigies and cases of selective loss after brain injury.
+
+    Gardner originally listed **seven** intelligences (1983), added **naturalistic** in 1999, and has discussed existential and pedagogical intelligence as candidates. The usual list is **eight**.
+
+    ## Five types explained
+
+    **1. Linguistic (verbal) intelligence**
+    - Sensitivity to spoken and written language, to the meaning, order, sound and rhythm of words, and the ability to use language to persuade, remember and explain.
+    - Core operations: syntax, phonology, semantics, pragmatics. Brain site: Broca's and Wernicke's areas.
+    - Seen in: poets, writers, lawyers, orators, journalists, teachers.
+    - In the science class: pupils who learn by reading and writing, who enjoy explaining and debating, who keep good notes. Serve them with reading, report writing, seminars, debates on science and society, and word-based mnemonics.
+
+    **2. Logical-mathematical intelligence**
+    - Capacity for logical reasoning, abstraction, pattern recognition, numerical calculation and the handling of long chains of deduction. Gardner noted that this, with linguistic intelligence, is what IQ tests mostly measure.
+    - Seen in: mathematicians, scientists, engineers, accountants, programmers.
+    - In the science class: numerical problems, deriving relations, designing controlled experiments, classifying, graphing and inferring. This is the intelligence that formal science teaching most favours, which is exactly Gardner's criticism of schooling.
+
+    **3. Spatial (visual-spatial) intelligence**
+    - The ability to perceive the visual world accurately, to form mental images, to transform and rotate them, and to find one's way. It does not require sight; blind people also possess it.
+    - Brain site: right posterior parietal region.
+    - Seen in: architects, surgeons, sculptors, navigators, chess players, engineers, pilots.
+    - In the science class: reading and drawing diagrams, structural formulae, ray diagrams, field lines, crystal structures, mental rotation of molecules, concept maps, models and simulations.
+
+    **4. Bodily-kinesthetic intelligence**
+    - Skill in using the whole body or parts of it to solve problems or make things; fine motor control, timing, balance and the "thinking hand".
+    - Brain site: the motor cortex and cerebellum.
+    - Seen in: dancers, athletes, surgeons, craftspeople, actors, mechanics.
+    - In the science class: laboratory skill, handling apparatus, building models, role play of particle motion, field work. The practical component of science is where these pupils excel and where they should be allowed to shine.
+
+    **5. Musical intelligence**
+    - Sensitivity to pitch, rhythm, timbre and melody; the ability to compose, perform and appreciate musical patterns. Gardner notes it is the earliest intelligence to appear.
+    - Brain site: right hemisphere regions.
+    - Seen in: composers, singers, instrumentalists, sound engineers.
+    - In the science class: rhythmic mnemonics for sequences such as the reactivity series or the electromagnetic spectrum, songs for the periodic table, and the physics of sound, waves and resonance taught through music.
+
+    *(The remaining three: **interpersonal**, understanding and working with other people, seen in teachers, leaders and counsellors, used through group work and peer tutoring; **intrapersonal**, self-knowledge and reflection, used through journals and self-assessment; and **naturalistic**, recognising and classifying living things and natural patterns, seen in biologists, farmers and environmentalists, used through field study, collection and classification.)*
+
+    ## Educational significance
+    - **Every child is intelligent, but differently.** Teaching and testing should therefore be varied, offering several entry points to the same concept.
+    - Supports **differentiated instruction**, activity-based learning, project work and portfolio assessment rather than a single written test.
+    - Raises the status of art, music, sport and practical work in the curriculum.
+    - Reflected in the **NCF 2005** and **NEP 2020** emphasis on holistic development, multidisciplinary learning and varied assessment.
+
+    ## Criticisms
+    - Weak **empirical support**; the "intelligences" correlate with one another, which argues for a general factor after all.
+    - The criteria for identifying an intelligence are judgemental, and the list has changed.
+    - Critics (notably John White and Lynn Waterhouse) say these are **talents or abilities**, not intelligences, and that renaming them changes nothing.
+    - Often confused in practice with **learning styles**, for which the evidence is poor; teaching every topic in eight ways wastes time and can trivialise content.
+
+    **Conclusion:** whatever its scientific standing, the theory has had a wide and largely healthy influence, because it obliges the teacher to ask not "how intelligent is this child?" but "**in what way is this child intelligent?**".
+  "more":
+  - |
+    **In simple words:** Gardner said there is no single kind of cleverness. Some people think best in words, some in numbers and logic, some in pictures and space, some through their hands and body, and some through music. A good teacher offers the same idea through several of these routes instead of only through talk and sums.
+  - |
+    **Hook:** Gardner 1983, eight intelligences: **"Words, Numbers, Pictures, Body, Music, People, Self, Nature."** The question changes from "how intelligent?" to **"how are you intelligent?"**
+"2023-103-q16":
+  "a": |
+    **Reflective practice** is the habit of the teacher thinking systematically and critically about his or her own teaching, in order to learn from it and improve it. **John Dewey** (*How We Think*, 1933) first distinguished **routine action**, guided by tradition, authority and impulse, from **reflective action**, the "active, persistent and careful consideration of any belief or supposed form of knowledge in the light of the grounds that support it". **Donald Schön** (*The Reflective Practitioner*, 1983) added the key distinction:
+
+    - **Reflection-in-action:** thinking on your feet, adjusting while teaching, when a demonstration fails or a question reveals a misconception.
+    - **Reflection-on-action:** thinking afterwards about what happened and why.
+    - **Reflection-for-action** (Killion and Todnem) was added later: planning the next lesson in the light of that thinking.
+
+    **Models of reflection:** **Kolb's experiential learning cycle** (concrete experience, reflective observation, abstract conceptualisation, active experimentation), **Gibbs' reflective cycle** (description, feelings, evaluation, analysis, conclusion, action plan), **Schön's** reflective practitioner, and **Brookfield's four lenses** (the teacher's own eyes, the pupils' eyes, colleagues' perceptions, and theory and research).
+
+    **Professionalism** means the possession of a specialised knowledge base, autonomy with accountability, adherence to an ethical code, service orientation and a commitment to **continuous professional development (CPD)**. A teacher is a professional, not a technician who merely delivers a prescribed syllabus.
+
+    ## How reflective practice leads to professionalism
+
+    1. **Turns experience into learning.** Twenty years of unexamined teaching may be one year repeated twenty times. Reflection converts classroom experience into tested personal knowledge.
+    2. **Builds the teacher's own theory of practice.** It closes the gap between the theory learned in training and the reality of the classroom, and makes the teacher a producer of pedagogical knowledge, not only a consumer of it.
+    3. **Autonomy with accountability.** A reflective teacher can justify choices with reasons and evidence, which is the mark of a professional rather than a follower of orders.
+    4. **Continuous improvement:** diagnosis of weaknesses, experiment, evaluation, revision, the plan-do-review cycle.
+    5. **Responsiveness to the learner.** Reflection on pupils' errors, questions and misconceptions, central in science teaching, improves explanation and choice of activity.
+    6. **Ethical awareness:** reflection on fairness, bias, inclusion, the treatment of weaker pupils and of girls in the laboratory, and on one's own assumptions.
+    7. **Prevents burnout and routine**, by restoring curiosity and a sense of agency.
+    8. **Collaboration:** sharing reflections builds a professional learning community and breaks the isolation of the classroom.
+    9. **It is required by policy.** The **NCF 2005**, the **NCFTE 2009** ("preparing the reflective practitioner" is its explicit aim), the **NEP 2020** (50 hours of CPD every year for every teacher) and **NISHTHA** all assume a reflective teacher.
+
+    ## Suitable CPD activities that develop reflection
+
+    **A. Individual activities**
+    - **Reflective journal or teaching diary:** a short entry after each lesson on what was planned, what happened, what surprised, and what to change.
+    - **Teaching portfolio or e-portfolio:** lesson plans, pupils' work, test analyses, feedback and the teacher's commentary on them.
+    - **Self-observation by video recording** of one's own lesson, then analysis against an agreed checklist, which shows questioning habits, wait time, who was called on and how much the teacher talked.
+    - **Item and error analysis** of the class test, to find which concepts failed and why.
+    - **Reading professional journals** and research, and relating it to one's own practice.
+    - **MOOCs and online courses:** SWAYAM, DIKSHA, NISHTHA modules, NPTEL, with reflection tasks built in.
+
+    **B. Collaborative activities**
+    - **Peer observation and feedback** with an agreed focus and a non-judgemental protocol.
+    - **Lesson study** (the Japanese *jugyou kenkyuu*): a group of teachers plans one lesson together, one teaches while the others observe the pupils, then all analyse and revise the lesson and teach it again.
+    - **Microteaching** with a peer group, especially in pre-service training: teach, feedback, re-plan, re-teach.
+    - **Professional learning communities, subject forums and teacher clubs**; Kerala's cluster and subject council meetings and the SRG and BRC system are exactly this.
+    - **Mentoring and coaching**, in both directions: being mentored and mentoring a junior.
+    - **Critical friends groups** and online teacher communities.
+
+    **C. Inquiry activities**
+    - **Action research**: identify a classroom problem (for example pupils' misconceptions about electric current), read, plan an intervention, implement, collect data, analyse, act and share. This is the most complete form of reflective CPD and is strongly recommended for science teachers.
+    - **Case study of a single pupil** or of a difficult topic.
+    - **Classroom experiments** with a new strategy (predict-observe-explain, the 5E model, concept cartoons, low-cost apparatus) evaluated against evidence.
+    - **Developing and trialling teaching-learning material**, then revising it on the basis of pupil response.
+
+    **D. Wider professional engagement**
+    - Presenting at seminars, workshops and conferences; writing for journals and teacher magazines.
+    - Participation in textbook writing, question paper setting, curriculum committees and science fairs.
+    - Membership of professional bodies and science teachers' associations.
+    - Industry or laboratory attachment and field visits to refresh subject knowledge.
+
+    **Illustration.** A physical science teacher finds in the unit test that most pupils still think that current is "used up" in a circuit. She records her own lesson and notices that she gave the correct statement but never asked pupils to predict. She reads the research on this well-documented misconception, designs a **predict-observe-explain** activity with ammeters on both sides of a lamp, teaches it, tests again and finds the misconception much reduced, and presents the result at the cluster meeting. That single cycle contains reflection-on-action, reading, collaboration, action research and dissemination, and it leaves her with knowledge nobody gave her.
+
+    **Difficulties:** lack of time, heavy syllabus and workload, the fear that admitting weakness will be used against the teacher, absence of a supportive culture, and the tendency for reflection to become a form-filling ritual when it is made compulsory. Reflection needs **trust, time and a genuine purpose** to work.
+
+    **Conclusion:** reflective practice is what converts teaching from a routine job into a profession, because it gives the teacher a personal, evidence-based and continually revised body of knowledge and the capacity to justify and improve his or her own practice. The CPD activities above are simply the organised forms of that reflection.
+  "more":
+  - |
+    **In simple words:** Teaching the same way for twenty years is not twenty years of experience. A reflective teacher looks honestly at each lesson, asks why it worked or failed, and changes something. Keeping a diary, recording a lesson, watching a colleague, planning a lesson together and running small action research projects are the practical ways to do this, and they are what turn a job into a profession.
+  - |
+    **Hook:** **Dewey: routine action versus reflective action. Schön: reflection-in-action and reflection-on-action.** CPD: journal, video, peer observation, lesson study, action research.

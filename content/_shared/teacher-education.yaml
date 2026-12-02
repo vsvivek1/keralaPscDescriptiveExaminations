@@ -68,6 +68,7 @@ topics:
       Models: [synectics, concept attainment, inquiry]
       Teacher: [professional development, ethics, well-being]
   - name: "Education: assessment and evaluation"
+    mnemonic: "Assessment of, for and as learning - of learning judges at the end, for learning guides while teaching, as learning has the pupil judge their own work: 'Judge, Guide, Reflect'. A tool must be valid, reliable, objective, usable and comprehensive, and validity is the one quality you cannot trade away."
     keywords: [assessment, evaluation, test, examination, grading, ccE, cce, formative, summative, portfolio, rubric]
     points:
       - "Formative (for learning, continuous, feedback) vs summative (of learning, end of term)."

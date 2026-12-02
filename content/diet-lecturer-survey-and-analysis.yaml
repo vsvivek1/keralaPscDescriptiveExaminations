@@ -6,6 +6,7 @@ exam_pattern: >-
 include: [_shared/teacher-education.yaml]
 topics:
   - name: "Survey research and statistical analysis"
+    mnemonic: "The survey chain - Objective, Population, Sampling frame, Sample, Instrument, Pilot, Field work, Editing and coding, Analysis, Report: 'Objectives Pick Frames, Samples Instrument Pilots, Fields Edit, Analyse, Report'. Non-response, not sample size, is what usually ruins a survey."
     keywords: [graphical, primary data, secondary data, literature review, evaluation differ, measurement, anova, ancova, standard error, assessment tool, action research]
     points:
       - "Primary data: collected first-hand (survey, test, interview); secondary: existing records (UDISE+, census)."

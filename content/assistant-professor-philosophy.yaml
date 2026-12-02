@@ -18,6 +18,7 @@ topics:
       Darshanas: [khyativada, Nyaya, Vedanta]
       Modern: [Aurobindo, Krishnamurti]
   - name: "Western philosophy"
+    mnemonic: "The modern line in order - Descartes, Spinoza, Leibniz (rationalists), then Locke, Berkeley, Hume (empiricists), then Kant who joins them: 'Doubt, Substance, Monads; Ideas, Perception, Scepticism; then Synthesis'. Kant's one-line answer: concepts without intuitions are empty, intuitions without concepts are blind."
     keywords: [aristotle, metaphysics, descartes, 'mind-?body', kant, understanding, reason, hegel, marx, dialectic, dasein, heidegger, kuhn, paradigm, wittgenstein, method, body, merleau]
     points:
       - "Aristotle: metaphysics = first philosophy, study of being qua being, first causes; four causes."
@@ -33,6 +34,7 @@ topics:
       Modern: [Descartes, Kant, Hegel, Marx]
       Contemporary: [Heidegger, Wittgenstein, Kuhn, embodiment]
   - name: "Ethics, logic and applied philosophy"
+    mnemonic: "Three families of normative ethics - Consequentialism (judge the outcome), Deontology (judge the act), Virtue ethics (judge the agent): 'Outcome, Act, Agent'. In logic, remember that validity is about form and truth is about content, so a valid argument can have a false conclusion if a premise is false."
     keywords: [ethical language, emotiv, stevenson, ross, pluralism, feminist, media ethic, truth, head of the state, contraposition, quantification, logic]
     points:
       - "Emotivism (Ayer, Stevenson): ethical statements express approval and invite others to share it."

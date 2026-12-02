@@ -2,7 +2,7 @@
 
 - **Past papers analysed:** 2 (2021, 2024)
 - **Past questions extracted:** 44
-- **Syllabus:** not published separately; topics are taken from past papers
+- **Syllabus:** http://www.keralapsc.gov.in/sites/default/files/2020-11/syllabus_statistics_asst_prof.pdf
 
 ## Exam pattern
 
@@ -17,6 +17,23 @@ Descriptive paper for Assistant Professor in Statistics (Collegiate Education). 
 5. Every 5th day, write timed answers to mixed past questions (interleaving + exam rehearsal).
 See [METHOD.md](../../METHOD.md) for the science behind this.
 
+## Official syllabus coverage
+
+The PSC publishes a syllabus for this post (10 units). 9 of the 10 units have appeared in a past paper; **1 has not**, and is marked *not yet asked*. Study those too: an unasked unit is overdue, not exempt.
+
+| # | Syllabus unit | Past questions | Notes in this guide |
+|---|---|---|---|
+| 1 | Probability Theory | 15 | Probability and limit theorems, Probability distributions |
+| 2 | Statistical Estimation Theory | 5 | Estimation theory |
+| 3 | Testing of hypothesis | 6 | Testing of hypotheses and non-parametric tests |
+| 4 | Design of Experiments | 3 | Design of experiments |
+| 5 | Sampling Theory | 5 | Sampling theory |
+| 6 | Distribution Theory | 9 | Probability distributions |
+| 7 | Multivariate Analysis | 3 | Multivariate analysis and linear models |
+| 8 | Stochastic Process | 2 | Stochastic processes |
+| 9 | Regression Analysis | 3 | Multivariate analysis and linear models |
+| 10 | Mathematical Methods for Statistics | *not yet asked* | Statistics: mathematical methods |
+
 ## Topics ranked by past-paper weight
 
 | Rank | Topic | Questions | Marks |
@@ -29,7 +46,8 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 | 6 | Design of experiments | 3 | 12 |
 | 7 | Multivariate analysis and linear models | 3 | 9 |
 | 8 | Stochastic processes | 2 | 7 |
-| 9 | Other / unmapped | 5 | 18 |
+| 9 | Statistics: mathematical methods | 0 | 0 |
+| 10 | Other / unmapped | 5 | 18 |
 
 ## 1. Probability distributions
 
@@ -39,6 +57,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - Exponential family: f(x;θ) = h(x)exp{η(θ)T(x) − A(θ)}; binomial, Poisson, normal, gamma belong; T(x) is sufficient.
 - Weibull f(x)=(k/λ)(x/λ)^{k−1}e^{−(x/λ)^k}; mean λΓ(1+1/k); used in reliability.
 - A valid pdf: f(x) ≥ 0 and ∫f = 1 – check both for 'is this a pdf' questions.
+
+### Mnemonic
+
+> Which distribution to reach for - Binomial for a fixed number of trials, Poisson for rare events in a fixed interval (mean equals variance), Normal for sums and averages by the central limit theorem, Exponential for waiting times (memoryless), Geometric for the trial of the first success.
 
 ### Mind map
 
@@ -205,6 +227,10 @@ mindmap
 - Systematic sampling (N = nk): pick a random start then every k-th unit; efficient when ordering is linear but bad with periodicity.
 - Random (probability) sampling allows error estimation; non-random (judgement, quota, convenience) does not.
 
+### Mnemonic
+
+> Probability sampling in four - Simple random, Systematic, Stratified, Cluster: 'Simple Systems Stratify Clusters'. Stratify to reduce variance by making groups internally alike; cluster to reduce cost by sampling whole groups, which raises variance. That trade-off is the whole subject.
+
 ### Mind map
 
 ```mermaid
@@ -276,6 +302,10 @@ mindmap
 - Linear model Y = Xβ + U: OLS β̂ = (X'X)⁻¹X'Y; BLUE under Gauss–Markov.
 - Autocorrelation: OLS stays unbiased but inefficient, standard errors are biased; detect with Durbin–Watson, remedy with GLS.
 
+### Mnemonic
+
+> Which multivariate method - Principal components to reduce dimensions, Factor analysis to find latent constructs, Discriminant analysis to classify into known groups, Cluster analysis to discover unknown groups, Canonical correlation to relate two sets: 'Reduce, Explain, Classify, Discover, Relate'.
+
 ### Mind map
 
 ```mermaid
@@ -308,6 +338,10 @@ mindmap
 - Markov chain: future depends only on present; transition matrix P with rows summing to 1.
 - Ergodic theorem: an irreducible aperiodic positive-recurrent chain has a unique stationary π = πP with limiting probabilities π.
 
+### Mnemonic
+
+> The Markov property in one line: the future depends on the present alone, not on how you got here. A chain's states are classified as recurrent or transient, periodic or aperiodic, and a finite irreducible aperiodic chain always has a unique stationary distribution.
+
 ### Mind map
 
 ```mermaid
@@ -328,7 +362,49 @@ mindmap
 - [2024] Define recurrent state of a Markov chain. Prove or disprove: A state 7 is recurrent if and eo ° n (4 marks)
 - [2021] State Ergodic theorem (3 marks)
 
-## 9. Other / unmapped
+## 9. Statistics: mathematical methods
+
+### Key points
+
+- Matrix algebra for statistics: rank, trace, idempotent matrices (P² = P, so eigenvalues 0 or 1, rank = trace), quadratic forms, positive definiteness; a dispersion matrix must be symmetric positive semi-definite.
+- Generalised (Moore-Penrose) inverse A⁻: AA⁻A = A; needed for normal equations X'Xβ = X'y when X is not of full rank, i.e. in every non-orthogonal design.
+- Spectral decomposition A = PΛP' for a real symmetric A, with P orthogonal; this is what makes principal component analysis and the distribution of quadratic forms work.
+- Cochran's theorem: if Q₁ + ... + Qₖ = Σz² with z ~ N(0, I) and Σrank(Qᵢ) = n, then the Qᵢ are independent chi-squares - the algebraic basis of every ANOVA table.
+- Real analysis needed: Riemann vs Lebesgue integration, monotone and dominated convergence theorems, Fatou's lemma; interchanging limit and expectation is justified by these, not by convenience.
+- Transforms: Laplace and Fourier transforms, and the characteristic function as a Fourier-Stieltjes transform; uniqueness and inversion theorems give the standard route to distributions of sums.
+- Difference and differential equations for Markov chains and birth-death processes; generating functions solve them.
+- Numerical methods: Newton-Raphson and Fisher scoring for maximum likelihood, numerical integration for Bayesian posteriors, interpolation formulae (Newton, Lagrange) in life tables and actuarial work.
+
+### Mnemonic
+
+> Four pillars - Matrices, Measure, Transforms, Numerics: 'My Mother Takes Notes'.
+
+### Mind map
+
+```mermaid
+mindmap
+  root((Statistics: mathematical methods))
+    Matrix algebra
+      rank and trace
+      idempotent
+      quadratic forms
+      g-inverse
+      spectral decomposition
+    Real analysis
+      Riemann vs Lebesgue
+      MCT and DCT
+      Fatou
+    Transforms
+      Laplace
+      Fourier
+      characteristic function
+    Numerics
+      Newton-Raphson
+      Fisher scoring
+      interpolation
+```
+
+## 10. Other / unmapped
 
 ### Past questions (practice)
 
@@ -350,18 +426,20 @@ mindmap
 - **Day 8:** LEARN: Multivariate analysis and linear models (read notes, draw the mind map from memory, write 1 answer); REVISE: Probability distributions (recall points blank-page, then check; flashcards); REVISE: Design of experiments (recall points blank-page, then check; flashcards)
 - **Day 9:** LEARN: Stochastic processes (read notes, draw the mind map from memory, write 1 answer); REVISE: Probability and limit theorems (recall points blank-page, then check; flashcards); REVISE: Sampling theory (recall points blank-page, then check; flashcards); REVISE: Multivariate analysis and linear models (recall points blank-page, then check; flashcards)
 - **Day 10:** MOCK: timed answer-writing, 5 past questions mixed from all topics studied so far; REVISE: Testing of hypotheses and non-parametric tests (recall points blank-page, then check; flashcards); REVISE: Design of experiments (recall points blank-page, then check; flashcards); REVISE: Stochastic processes (recall points blank-page, then check; flashcards)
-- **Day 11:** LEARN: Other / unmapped (read notes, draw the mind map from memory, write 1 answer); REVISE: Estimation theory (recall points blank-page, then check; flashcards); REVISE: Multivariate analysis and linear models (recall points blank-page, then check; flashcards)
-- **Day 12:** REVISE: Stochastic processes (recall points blank-page, then check; flashcards); REVISE: Other / unmapped (recall points blank-page, then check; flashcards)
-- **Day 13:** REVISE: Sampling theory (recall points blank-page, then check; flashcards)
-- **Day 14:** REVISE: Design of experiments (recall points blank-page, then check; flashcards); REVISE: Other / unmapped (recall points blank-page, then check; flashcards)
-- **Day 15:** REVISE: Probability distributions (recall points blank-page, then check; flashcards); REVISE: Multivariate analysis and linear models (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
+- **Day 11:** LEARN: Statistics: mathematical methods (read notes, draw the mind map from memory, write 1 answer); REVISE: Estimation theory (recall points blank-page, then check; flashcards); REVISE: Multivariate analysis and linear models (recall points blank-page, then check; flashcards)
+- **Day 12:** LEARN: Other / unmapped (read notes, draw the mind map from memory, write 1 answer); REVISE: Stochastic processes (recall points blank-page, then check; flashcards); REVISE: Statistics: mathematical methods (recall points blank-page, then check; flashcards)
+- **Day 13:** REVISE: Sampling theory (recall points blank-page, then check; flashcards); REVISE: Other / unmapped (recall points blank-page, then check; flashcards)
+- **Day 14:** REVISE: Design of experiments (recall points blank-page, then check; flashcards); REVISE: Statistics: mathematical methods (recall points blank-page, then check; flashcards)
+- **Day 15:** REVISE: Probability distributions (recall points blank-page, then check; flashcards); REVISE: Multivariate analysis and linear models (recall points blank-page, then check; flashcards); REVISE: Other / unmapped (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
 - **Day 16:** REVISE: Probability and limit theorems (recall points blank-page, then check; flashcards); REVISE: Stochastic processes (recall points blank-page, then check; flashcards)
 - **Day 17:** REVISE: Testing of hypotheses and non-parametric tests (recall points blank-page, then check; flashcards)
-- **Day 18:** REVISE: Estimation theory (recall points blank-page, then check; flashcards); REVISE: Other / unmapped (recall points blank-page, then check; flashcards)
+- **Day 18:** REVISE: Estimation theory (recall points blank-page, then check; flashcards); REVISE: Statistics: mathematical methods (recall points blank-page, then check; flashcards)
+- **Day 19:** REVISE: Other / unmapped (recall points blank-page, then check; flashcards)
 - **Day 20:** REVISE: Sampling theory (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
 - **Day 21:** REVISE: Design of experiments (recall points blank-page, then check; flashcards)
 - **Day 22:** REVISE: Multivariate analysis and linear models (recall points blank-page, then check; flashcards)
 - **Day 23:** REVISE: Stochastic processes (recall points blank-page, then check; flashcards)
-- **Day 25:** REVISE: Other / unmapped (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
+- **Day 25:** REVISE: Statistics: mathematical methods (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
+- **Day 26:** REVISE: Other / unmapped (recall points blank-page, then check; flashcards)
 - **Day 30:** MOCK: timed answer-writing, 5 past questions mixed from all topics
 

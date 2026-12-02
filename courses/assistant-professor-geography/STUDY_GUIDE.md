@@ -2,7 +2,7 @@
 
 - **Past papers analysed:** 2 (2020, 2023)
 - **Past questions extracted:** 42
-- **Syllabus:** not published separately; topics are taken from past papers
+- **Syllabus:** http://www.keralapsc.gov.in/sites/default/files/2020-03/Asst.%20Prof.%20in%20Geography%20syllabus_0.pdf
 
 ## Exam pattern
 
@@ -16,6 +16,23 @@ Assistant Professor (Collegiate Education) descriptive paper: about 20 questions
 4. Revise each topic 1, 3, 7, 14 and 30 days after first study (spaced repetition). The schedule below does this for you.
 5. Every 5th day, write timed answers to mixed past questions (interleaving + exam rehearsal).
 See [METHOD.md](../../METHOD.md) for the science behind this.
+
+## Official syllabus coverage
+
+The PSC publishes a syllabus for this post (10 units). All 10 units have appeared in a past paper; nothing in the syllabus is untested.
+
+| # | Syllabus unit | Past questions | Notes in this guide |
+|---|---|---|---|
+| 1 | Concepts and Trends in Geography | 33 | Geography: geomorphology and climatology, Geography: oceanography, hydrology and environment, Geography: human, economic and urban geography, Geography: cartography, remote sensing and GIS |
+| 2 | Geomorphology | 12 | Geography: geomorphology and climatology |
+| 3 | Climatology | 12 | Geography: geomorphology and climatology |
+| 4 | Environmental Geography | 33 | Geography: geomorphology and climatology, Geography: oceanography, hydrology and environment, Geography: human, economic and urban geography, Geography: cartography, remote sensing and GIS |
+| 5 | Urban Geography | 33 | Geography: geomorphology and climatology, Geography: oceanography, hydrology and environment, Geography: human, economic and urban geography, Geography: cartography, remote sensing and GIS |
+| 6 | Economic Geography | 33 | Geography: geomorphology and climatology, Geography: oceanography, hydrology and environment, Geography: human, economic and urban geography, Geography: cartography, remote sensing and GIS |
+| 7 | Advanced Cartography | 8 | Geography: cartography, remote sensing and GIS |
+| 8 | Remote Sensing and Geographic Information System | 8 | Geography: cartography, remote sensing and GIS |
+| 9 | Geography of India with special reference to Kerala | 33 | Geography: geomorphology and climatology, Geography: oceanography, hydrology and environment, Geography: human, economic and urban geography, Geography: cartography, remote sensing and GIS |
+| 10 | Research Methods in Geography | 33 | Geography: geomorphology and climatology, Geography: oceanography, hydrology and environment, Geography: human, economic and urban geography, Geography: cartography, remote sensing and GIS, Education: research methods |
 
 ## Topics ranked by past-paper weight
 
@@ -43,6 +60,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - Orographic rainfall: moist air forced up a barrier, cools adiabatically; windward rain, leeward rain shadow (Western Ghats).
 - Negative lapse rate (inversion): temperature rises with height – calm, clear nights, valleys.
 - Climate change and monsoon: more extreme rainfall events, more erratic onset/breaks, Arabian Sea warming.
+
+### Mnemonic
+
+> Davis's cycle of erosion runs Youth, Maturity, Old age, with Penck and King as the rival models. Atmosphere upwards - Troposphere, Stratosphere, Mesosphere, Thermosphere, Exosphere: 'The Stars Must Through Expand', and only the troposphere makes weather.
 
 ### Mind map
 
@@ -86,6 +107,10 @@ mindmap
 - Raster (cells; good for continuous data, overlay, simple) vs vector (points, lines, polygons; precise, compact).
 - Pre-processing: radiometric correction, geometric correction, atmospheric correction, noise removal.
 
+### Mnemonic
+
+> Remote sensing's chain - Energy source, Interaction with the target, Sensor, Transmission, Processing, Interpretation, Application: 'Every Image Should Take Proper Interpretation Always'. And the trade-off to quote: higher spatial resolution usually means lower temporal resolution.
+
 ### Mind map
 
 ```mermaid
@@ -123,6 +148,10 @@ mindmap
 - Unbalanced growth (Hirschman): invest in key sectors with strong linkages to create pressures that induce other investments.
 - Quantitative revolution (1950s–60s): scientific, statistical, model-building, spatial science.
 
+### Mnemonic
+
+> Demographic transition in four stages - high birth high death, high birth falling death, falling birth low death, low both: 'Both high, Death falls, Birth falls, Both low'. Kerala is in stage four or five, most of north India in stage three.
+
 ### Mind map
 
 ```mermaid
@@ -158,6 +187,10 @@ mindmap
 - Aquifers: confined, unconfined, perched; porosity and permeability.
 - Watershed management components: soil and water conservation, afforestation, water harvesting, livelihood, people's participation.
 - Western Ghats: biodiversity hotspot, water tower of peninsular India, endemic species, Gadgil report.
+
+### Mnemonic
+
+> Ocean floor in four steps out from land - Continental shelf, slope, rise, abyssal plain, then the trench: 'Shelf, Slope, Rise, Abyss, Trench'. Salinity averages 35 parts per thousand, highest in the enclosed hot seas, lowest where great rivers or ice dilute it.
 
 ### Mind map
 
@@ -377,6 +410,10 @@ mindmap
 - Formative (for learning, continuous, feedback) vs summative (of learning, end of term).
 - Characteristics of a good test: validity, reliability, objectivity, usability, discrimination.
 - CCE: scholastic + co-scholastic, continuous and comprehensive; tools – portfolio, rubric, anecdotal record, checklist.
+
+### Mnemonic
+
+> Assessment of, for and as learning - of learning judges at the end, for learning guides while teaching, as learning has the pupil judge their own work: 'Judge, Guide, Reflect'. A tool must be valid, reliable, objective, usable and comprehensive, and validity is the one quality you cannot trade away.
 
 ### Mind map
 

@@ -38,6 +38,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - ഭാഷാധ്യാപക നൈപുണികൾ: വായന, ഉച്ചാരണം, ചോദ്യം ചോദിക്കൽ, വിശദീകരണം, ബ്ലാക്ക്ബോർഡ്, ഉദ്ദീപനവ്യതിയാനം – മൈക്രോടീച്ചിംഗ് വഴി ആർജ്ജിക്കാം.
 - ബ്ലോഗ്, ഇ-ലേണിംഗ്, ഗ്രന്ഥശാല: സർഗ്ഗാത്മക രചന, വായനാസംസ്കാരം, സ്വയംപഠനം.
 
+### Mnemonic
+
+> ഭാഷാ നൈപുണികൾ നാല്, പഠനക്രമത്തിൽ - കേൾക്കൽ, സംസാരിക്കൽ, വായന, എഴുത്ത്: 'കേൾക്കുക, പറയുക, വായിക്കുക, എഴുതുക'. ആദ്യ രണ്ട് സ്വാഭാവികം, അവസാന രണ്ട് പഠിപ്പിക്കേണ്ടത് - ഇതാണ് ഭാഷാബോധനത്തിന്റെ അടിസ്ഥാന തത്വം.
+
 ### Mind map
 
 ```mermaid
@@ -266,6 +270,10 @@ mindmap
 - Formative (for learning, continuous, feedback) vs summative (of learning, end of term).
 - Characteristics of a good test: validity, reliability, objectivity, usability, discrimination.
 - CCE: scholastic + co-scholastic, continuous and comprehensive; tools – portfolio, rubric, anecdotal record, checklist.
+
+### Mnemonic
+
+> Assessment of, for and as learning - of learning judges at the end, for learning guides while teaching, as learning has the pupil judge their own work: 'Judge, Guide, Reflect'. A tool must be valid, reliable, objective, usable and comprehensive, and validity is the one quality you cannot trade away.
 
 ### Mind map
 

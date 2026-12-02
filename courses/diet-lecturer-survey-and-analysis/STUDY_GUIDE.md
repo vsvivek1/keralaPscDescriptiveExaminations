@@ -1,7 +1,7 @@
 # DIET Lecturer - Survey and Analysis: study guide
 
 - **Past papers analysed:** 1 (2023)
-- **Past questions extracted:** 19
+- **Past questions extracted:** 20
 - **Syllabus:** not published separately; topics are taken from past papers
 
 ## Exam pattern
@@ -22,8 +22,8 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 | Rank | Topic | Questions | Marks |
 |---|---|---|---|
 | 1 | Survey research and statistical analysis | 6 | 28 |
-| 2 | Education: research methods | 4 | 22 |
-| 3 | Education: teaching, curriculum and teacher development | 4 | 22 |
+| 2 | Education: teaching, curriculum and teacher development | 5 | 26 |
+| 3 | Education: research methods | 4 | 22 |
 | 4 | Education: society, community and inclusion | 2 | 12 |
 | 5 | Education: assessment and evaluation | 1 | 4 |
 | 6 | Education: learner development and psychology | 0 | 0 |
@@ -39,6 +39,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - Literature review: finds gaps, avoids duplication, builds theory, refines questions and methods.
 - ANOVA compares means of 3+ groups; ANCOVA adjusts for a covariate (e.g. pre-test).
 - Standard error of mean = σ/√n; larger sample → smaller SE.
+
+### Mnemonic
+
+> The survey chain - Objective, Population, Sampling frame, Sample, Instrument, Pilot, Field work, Editing and coding, Analysis, Report: 'Objectives Pick Frames, Samples Instrument Pilots, Fields Edit, Analyse, Report'. Non-response, not sample size, is what usually ruins a survey.
 
 ### Mind map
 
@@ -62,12 +66,53 @@ mindmap
 
 - [2023] Explain the advantages of using graphical representations to present educational research findings compared to using only textual descriptions (4 marks)
 - [2023] What is primary data in the context of educational research and how is it different from secondary data ? (4 marks)
-- [2023] What are the characteristics of good assessment tool 7 (4 marks)
+- [2023] What are the characteristics of good assessment tool ? (4 marks)
 - [2023] Why is conducting a literature review an essential step before initiating research in education ? (4 marks)
 - [2023] How does evaluation differ from assessment and measurement ? (6 marks)
 - [2023] Compare and contrast ANOVA and ANCOVA in terms of their primary purposes, key components and when each analysis is most appropriate ? (6 marks)
 
-## 2. Education: research methods
+## 2. Education: teaching, curriculum and teacher development
+
+### Key points
+
+- Maxims of teaching: known to unknown, simple to complex, concrete to abstract, particular to general, whole to part, analysis to synthesis, psychological to logical.
+- Revised Bloom's taxonomy (Anderson & Krathwohl 2001): remember, understand, apply, analyse, evaluate, create (cognitive process) × knowledge dimension.
+- Eclecticism: choosing the best from many philosophies/methods to suit context – flexible, learner-centred.
+- Synectics model (William Gordon): uses analogies (direct, personal, compressed conflict) to foster creativity.
+- Teacher professional development: in-service training, PLCs, reflective practice, research; ethics – fairness, care, integrity.
+- Teacher mental health: workload, stress → counselling, peer support, mindfulness, balanced workload.
+
+### Mnemonic
+
+> Revised Bloom 'RUAAEC' = Remember, Understand, Apply, Analyse, Evaluate, Create.
+
+### Mind map
+
+```mermaid
+mindmap
+  root((Education: teaching, curriculum and teacher development))
+    Principles
+      maxims
+      Bloom's taxonomy
+    Models
+      synectics
+      concept attainment
+      inquiry
+    Teacher
+      professional development
+      ethics
+      well-being
+```
+
+### Past questions (practice)
+
+- [2023] What kind of challenges do a teacher face in VLE's (Virtual Learning Environment) ? (4 marks)
+- [2023] List the main Educational Philosophical contributions of Mahatma Gandhi and Socrates (4 marks)
+- [2023] How can a teacher make use of ICT for inclusive education ? (6 marks)
+- [2023] Evaluate the benefits of reflections in teaching and learning (6 marks)
+- [2023] Explain the concept of action research in education. How can teachers and educators benefit from using action research to address classroom challenges and improve instructional practices ? (6 marks)
+
+## 3. Education: research methods
 
 ### Key points
 
@@ -106,47 +151,7 @@ mindmap
 - [2023] How will you ensure the originality and authenticity of your research article ? (4 marks)
 - [2023] Educational research is meant to provide new outlook for underlying process in research. Expand (6 marks)
 - [2023] What ethical considerations should researchers keep in mind when collecting data from human participants especially in sensitive educational contexts ? (6 marks)
-- [2023] Explain the formula used to calculate the standard error for the mean and discuss how sample size influences the magnitude of the standard errar (6 marks)
-
-## 3. Education: teaching, curriculum and teacher development
-
-### Key points
-
-- Maxims of teaching: known to unknown, simple to complex, concrete to abstract, particular to general, whole to part, analysis to synthesis, psychological to logical.
-- Revised Bloom's taxonomy (Anderson & Krathwohl 2001): remember, understand, apply, analyse, evaluate, create (cognitive process) × knowledge dimension.
-- Eclecticism: choosing the best from many philosophies/methods to suit context – flexible, learner-centred.
-- Synectics model (William Gordon): uses analogies (direct, personal, compressed conflict) to foster creativity.
-- Teacher professional development: in-service training, PLCs, reflective practice, research; ethics – fairness, care, integrity.
-- Teacher mental health: workload, stress → counselling, peer support, mindfulness, balanced workload.
-
-### Mnemonic
-
-> Revised Bloom 'RUAAEC' = Remember, Understand, Apply, Analyse, Evaluate, Create.
-
-### Mind map
-
-```mermaid
-mindmap
-  root((Education: teaching, curriculum and teacher development))
-    Principles
-      maxims
-      Bloom's taxonomy
-    Models
-      synectics
-      concept attainment
-      inquiry
-    Teacher
-      professional development
-      ethics
-      well-being
-```
-
-### Past questions (practice)
-
-- [2023] List the main Educational Philosophical contributions of Mahatma Gandhi and Socrates (4 marks)
-- [2023] How cana teacher make use of ICT for inclusive education ? (6 marks)
-- [2023] Evaluate the benefits of reflections in teaching and learning (6 marks)
-- [2023] Explain the concept of action research in education. How can teachers and educators benefit from using action research to address classroom challenges and improve instructional practices ? (6 marks)
+- [2023] Explain the formula used to calculate the standard error for the mean and discuss how sample size influences the magnitude of the standard error. (6 marks)
 
 ## 4. Education: society, community and inclusion
 
@@ -183,7 +188,7 @@ mindmap
 ### Past questions (practice)
 
 - [2023] How can we make use of community resources in education to develop sense of value and belonging among students ? (6 marks)
-- [2023] List the barriers on Social change in india in the present context (6 marks)
+- [2023] List the barriers on Social change in India in the present context. (6 marks)
 
 ## 5. Education: assessment and evaluation
 
@@ -192,6 +197,10 @@ mindmap
 - Formative (for learning, continuous, feedback) vs summative (of learning, end of term).
 - Characteristics of a good test: validity, reliability, objectivity, usability, discrimination.
 - CCE: scholastic + co-scholastic, continuous and comprehensive; tools – portfolio, rubric, anecdotal record, checklist.
+
+### Mnemonic
+
+> Assessment of, for and as learning - of learning judges at the end, for learning guides while teaching, as learning has the pupil judge their own work: 'Judge, Guide, Reflect'. A tool must be valid, reliable, objective, usable and comprehensive, and validity is the one quality you cannot trade away.
 
 ### Mind map
 
@@ -214,7 +223,7 @@ mindmap
 
 ### Past questions (practice)
 
-- [2023] What challenges might arise in implementing continuous and comprehensive evaluation ¢ (4 marks)
+- [2023] What challenges might arise in implementing continuous and comprehensive evaluation ? (4 marks)
 
 ## 6. Education: learner development and psychology
 
@@ -296,22 +305,22 @@ mindmap
 ## 30-day spaced-repetition schedule
 
 - **Day 1:** LEARN: Survey research and statistical analysis (read notes, draw the mind map from memory, write 1 answer)
-- **Day 2:** LEARN: Education: research methods (read notes, draw the mind map from memory, write 1 answer); REVISE: Survey research and statistical analysis (recall points blank-page, then check; flashcards)
-- **Day 3:** LEARN: Education: teaching, curriculum and teacher development (read notes, draw the mind map from memory, write 1 answer); REVISE: Education: research methods (recall points blank-page, then check; flashcards)
-- **Day 4:** LEARN: Education: society, community and inclusion (read notes, draw the mind map from memory, write 1 answer); REVISE: Survey research and statistical analysis (recall points blank-page, then check; flashcards); REVISE: Education: teaching, curriculum and teacher development (recall points blank-page, then check; flashcards)
-- **Day 5:** MOCK: timed answer-writing, 5 past questions mixed from all topics studied so far; REVISE: Education: research methods (recall points blank-page, then check; flashcards); REVISE: Education: society, community and inclusion (recall points blank-page, then check; flashcards)
-- **Day 6:** LEARN: Education: assessment and evaluation (read notes, draw the mind map from memory, write 1 answer); REVISE: Education: teaching, curriculum and teacher development (recall points blank-page, then check; flashcards)
+- **Day 2:** LEARN: Education: teaching, curriculum and teacher development (read notes, draw the mind map from memory, write 1 answer); REVISE: Survey research and statistical analysis (recall points blank-page, then check; flashcards)
+- **Day 3:** LEARN: Education: research methods (read notes, draw the mind map from memory, write 1 answer); REVISE: Education: teaching, curriculum and teacher development (recall points blank-page, then check; flashcards)
+- **Day 4:** LEARN: Education: society, community and inclusion (read notes, draw the mind map from memory, write 1 answer); REVISE: Survey research and statistical analysis (recall points blank-page, then check; flashcards); REVISE: Education: research methods (recall points blank-page, then check; flashcards)
+- **Day 5:** MOCK: timed answer-writing, 5 past questions mixed from all topics studied so far; REVISE: Education: teaching, curriculum and teacher development (recall points blank-page, then check; flashcards); REVISE: Education: society, community and inclusion (recall points blank-page, then check; flashcards)
+- **Day 6:** LEARN: Education: assessment and evaluation (read notes, draw the mind map from memory, write 1 answer); REVISE: Education: research methods (recall points blank-page, then check; flashcards)
 - **Day 7:** LEARN: Education: learner development and psychology (read notes, draw the mind map from memory, write 1 answer); REVISE: Education: society, community and inclusion (recall points blank-page, then check; flashcards); REVISE: Education: assessment and evaluation (recall points blank-page, then check; flashcards)
 - **Day 8:** LEARN: Education: ICT and educational technology (read notes, draw the mind map from memory, write 1 answer); REVISE: Survey research and statistical analysis (recall points blank-page, then check; flashcards); REVISE: Education: learner development and psychology (recall points blank-page, then check; flashcards)
-- **Day 9:** LEARN: Other / unmapped (read notes, draw the mind map from memory, write 1 answer); REVISE: Education: research methods (recall points blank-page, then check; flashcards); REVISE: Education: assessment and evaluation (recall points blank-page, then check; flashcards); REVISE: Education: ICT and educational technology (recall points blank-page, then check; flashcards)
-- **Day 10:** REVISE: Education: teaching, curriculum and teacher development (recall points blank-page, then check; flashcards); REVISE: Education: learner development and psychology (recall points blank-page, then check; flashcards); REVISE: Other / unmapped (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
+- **Day 9:** LEARN: Other / unmapped (read notes, draw the mind map from memory, write 1 answer); REVISE: Education: teaching, curriculum and teacher development (recall points blank-page, then check; flashcards); REVISE: Education: assessment and evaluation (recall points blank-page, then check; flashcards); REVISE: Education: ICT and educational technology (recall points blank-page, then check; flashcards)
+- **Day 10:** REVISE: Education: research methods (recall points blank-page, then check; flashcards); REVISE: Education: learner development and psychology (recall points blank-page, then check; flashcards); REVISE: Other / unmapped (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
 - **Day 11:** REVISE: Education: society, community and inclusion (recall points blank-page, then check; flashcards); REVISE: Education: ICT and educational technology (recall points blank-page, then check; flashcards)
 - **Day 12:** REVISE: Other / unmapped (recall points blank-page, then check; flashcards)
 - **Day 13:** REVISE: Education: assessment and evaluation (recall points blank-page, then check; flashcards)
 - **Day 14:** REVISE: Education: learner development and psychology (recall points blank-page, then check; flashcards)
 - **Day 15:** REVISE: Survey research and statistical analysis (recall points blank-page, then check; flashcards); REVISE: Education: ICT and educational technology (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
-- **Day 16:** REVISE: Education: research methods (recall points blank-page, then check; flashcards); REVISE: Other / unmapped (recall points blank-page, then check; flashcards)
-- **Day 17:** REVISE: Education: teaching, curriculum and teacher development (recall points blank-page, then check; flashcards)
+- **Day 16:** REVISE: Education: teaching, curriculum and teacher development (recall points blank-page, then check; flashcards); REVISE: Other / unmapped (recall points blank-page, then check; flashcards)
+- **Day 17:** REVISE: Education: research methods (recall points blank-page, then check; flashcards)
 - **Day 18:** REVISE: Education: society, community and inclusion (recall points blank-page, then check; flashcards)
 - **Day 20:** REVISE: Education: assessment and evaluation (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
 - **Day 21:** REVISE: Education: learner development and psychology (recall points blank-page, then check; flashcards)

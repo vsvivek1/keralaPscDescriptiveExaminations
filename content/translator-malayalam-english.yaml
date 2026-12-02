@@ -17,6 +17,7 @@ topics:
       Transfer: [sentence splitting, word order, idiom]
       Polish: [terminology, completeness, flow]
   - name: Malayalam to English translation
+    mnemonic: "The structural shift to watch - Malayalam is subject-object-verb with postpositions, English is subject-verb-object with prepositions, so the verb must travel forward and every vibhakti becomes a preposition: 'move the verb, open the case'. Malayalam's long attributive chains usually need splitting into two English sentences."
     keywords: [ത, ാ, ി]
     points:
       - "Identify subject–verb in long Malayalam sentences; English needs SVO and clear subjects."

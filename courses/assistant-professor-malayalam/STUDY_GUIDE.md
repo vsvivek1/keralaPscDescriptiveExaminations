@@ -2,7 +2,7 @@
 
 - **Past papers analysed:** 2 (2020, 2022)
 - **Past questions extracted:** 36
-- **Syllabus:** not published separately; topics are taken from past papers
+- **Syllabus:** http://www.keralapsc.gov.in/sites/default/files/2020-03/Asst.%20Professor%20Malayalam%20Syllabus_0.pdf
 
 ## Exam pattern
 
@@ -16,6 +16,23 @@ Assistant Professor (Collegiate Education) descriptive paper: about 20 questions
 4. Revise each topic 1, 3, 7, 14 and 30 days after first study (spaced repetition). The schedule below does this for you.
 5. Every 5th day, write timed answers to mixed past questions (interleaving + exam rehearsal).
 See [METHOD.md](../../METHOD.md) for the science behind this.
+
+## Official syllabus coverage
+
+The PSC publishes a syllabus for this post (10 units). All 10 units have appeared in a past paper; nothing in the syllabus is untested.
+
+| # | Syllabus unit | Past questions | Notes in this guide |
+|---|---|---|---|
+| 1 | മലയാള ഭാഷാചരിത്രം / വ്യാകരണം | 6 | Malayalam: language and grammar |
+| 2 | കേരള സംസ്കാരം / ഫോക്‌ലോർ | 10 | Malayalam: literature, drama, cinema and folklore |
+| 3 | ഭാഷാശാസ്ത്രം | 6 | Malayalam: language and grammar |
+| 4 | പൗരസ്ത്യ സാഹിത്യ സിദ്ധാന്തങ്ങൾ | 11 | Malayalam: literary theory and criticism |
+| 5 | പാശ്ചാത്യ സാഹിത്യ സിദ്ധാന്തങ്ങൾ | 11 | Malayalam: literary theory and criticism |
+| 6 | മലയാള കവിതാസാഹിത്യം | 10 | Malayalam: literature, drama, cinema and folklore |
+| 7 | മലയാള ഗദ്യസാഹിത്യം | 10 | Malayalam: literature, drama, cinema and folklore |
+| 8 | ദൃശ്യകലാസാഹിത്യം | 10 | Malayalam: literature, drama, cinema and folklore |
+| 9 | മലയാള സാഹിത്യവിമർശനം | 11 | Malayalam: literary theory and criticism |
+| 10 | താരതമ്യസാഹിത്യം / വിവർത്തനം / മാധ്യമപഠനം | 17 | Malayalam: literary theory and criticism, Malayalam: language and grammar |
 
 ## Topics ranked by past-paper weight
 
@@ -41,6 +58,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - വക്രോക്തി (കുന്തകൻ): കാവ്യജീവിതം വക്രോക്തി; ആറ് തലങ്ങൾ.
 - നവചരിത്രവാദം (Greenblatt): സാഹിത്യവും ചരിത്രവും പരസ്പരം രൂപപ്പെടുത്തുന്നു.
 - താരതമ്യസാഹിത്യം: സ്വാധീനപഠനം, സമാന്തരപഠനം.
+
+### Mnemonic
+
+> കാവ്യാത്മാവിനെക്കുറിച്ചുള്ള ആറ് സിദ്ധാന്തങ്ങൾ - രസം, അലങ്കാരം, രീതി, ധ്വനി, വക്രോക്തി, ഔചിത്യം: 'രസം അലങ്കാരം രീതി, ധ്വനി വക്രോക്തി ഔചിത്യം'. പാശ്ചാത്യ ക്രമം - ഫോർമലിസം, നവവിമർശനം, ഘടനാവാദം, ഉത്തരഘടനാവാദം, മാർക്സിസം, സ്ത്രീവാദം, അപകോളനീകരണം.
 
 ### Mind map
 
@@ -82,6 +103,10 @@ mindmap
 - ഫോക്ലോർ നശിക്കുകയല്ല, പരിണമിക്കുന്നു: പുതിയ മാധ്യമങ്ങളിൽ പുനർജനി; മെറ്റാഫോക്ലോർ – ഫോക്ലോറിനെക്കുറിച്ചുള്ള ഫോക്ലോർ.
 - ഗ്രിഫിത്ത് (Birth of a Nation 1915): ക്രോസ്-കട്ടിംഗ്, ക്ലോസപ്പ് – ചലച്ചിത്രഭാഷയുടെ പിതാവ്.
 
+### Mnemonic
+
+> മലയാള കവിതയുടെ ഘട്ടങ്ങൾ - പാട്ട്, മണിപ്രവാളം, ഭക്തി, കിളിപ്പാട്ട്, വെണ്മണി, കാളിദാസ-കാലം, കാല്പനികത (കവിത്രയം), ആധുനികത, ഉത്തരാധുനികത: 'പാട്ട് മണി ഭക്തി കിളി വെണ്മണി, കാല്പനികം ആധുനികം'. കവിത്രയം - ആശാൻ, ഉള്ളൂർ, വള്ളത്തോൾ.
+
 ### Mind map
 
 ```mermaid
@@ -120,6 +145,10 @@ mindmap
 - കേരളപാണിനീയം (1896, എ.ആർ.): വർണ്ണവ്യവസ്ഥ; ലീലാതിലകം (14-ാം നൂ.): മണിപ്രവാള ലക്ഷണഗ്രന്ഥം – 'ഭാഷാസംസ്കൃതയോഗോ മണിപ്രവാളം'.
 - സമഭാഷാംശരേഖ (isogloss): ഭാഷാഭേദങ്ങളുടെ അതിർത്തി.
 - ഭരണഭാഷയും അധ്യയനഭാഷയും മാതൃഭാഷ: ജനാധിപത്യം, ഗ്രഹണം, സാംസ്കാരിക സ്വത്വം.
+
+### Mnemonic
+
+> വ്യാകരണ ഗ്രന്ഥങ്ങൾ കാലക്രമത്തിൽ - ലീലാതിലകം (14-ാം നൂറ്റാണ്ട്), കേരളപാണിനീയം (എ.ആർ. രാജരാജവർമ്മ), ഭാഷാഭൂഷണം: 'ലീലാതിലകം ആദ്യം, കേരളപാണിനീയം ആധുനികം'. ആറ് നയങ്ങൾ (കേരളപാണിനീയം) - അനുനാസികാതിപ്രസരം, തവർഗ്ഗോപമർദ്ദം, ആദേശം, സ്വരഭക്തി, സമാസം, ഖിലോപസംഗ്രഹം.
 
 ### Mind map
 
@@ -322,6 +351,10 @@ mindmap
 - Formative (for learning, continuous, feedback) vs summative (of learning, end of term).
 - Characteristics of a good test: validity, reliability, objectivity, usability, discrimination.
 - CCE: scholastic + co-scholastic, continuous and comprehensive; tools – portfolio, rubric, anecdotal record, checklist.
+
+### Mnemonic
+
+> Assessment of, for and as learning - of learning judges at the end, for learning guides while teaching, as learning has the pupil judge their own work: 'Judge, Guide, Reflect'. A tool must be valid, reliable, objective, usable and comprehensive, and validity is the one quality you cannot trade away.
 
 ### Mind map
 

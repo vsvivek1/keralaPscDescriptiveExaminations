@@ -45,6 +45,7 @@ topics:
       Political revolts: [Malabar 1921, Punnapra-Vayalar 1946]
       Culture: [Gundert, Raja Ravi Varma, Saraswathi Vijayam]
   - name: "GK: Indian and world history"
+    mnemonic: "Anchor dates to work outwards from - 1857 revolt, 1885 Congress, 1905 Bengal partition, 1919 Jallianwala, 1930 Dandi, 1942 Quit India, 1947 independence, 1950 Republic, 1956 Kerala: 'Revolt, Congress, Partition, Massacre, Salt, Quit, Free, Republic, Kerala'."
     subject: "Paper I: General Knowledge"
     keywords: [1857, revolt, extremism, industrial revolution, versailles, world war, decolonization, decolonisation, socialism, freedom movement, national movement]
     points:
@@ -87,6 +88,7 @@ topics:
       Agriculture: [Green Revolution, HYV, food security]
       Planning: [Five-Year Plans, NITI Aayog, poverty schemes]
   - name: "GK: Geography, science and environment"
+    mnemonic: "Atmosphere upwards - Troposphere, Stratosphere, Mesosphere, Thermosphere, Exosphere: 'The Stars Must Through Expand'. India's biodiversity hotspots are four - the Western Ghats and Sri Lanka, the Himalaya, Indo-Burma, and Sundaland in the Nicobars."
     subject: "Paper I: General Knowledge"
     keywords: [monsoon, river, drainage, landform, el nino, topographic, global warming, isro, drdo, raman, ict, netiquette, air quality, aqi, sustainab, nutrition, public health, space]
     points:
@@ -101,6 +103,7 @@ topics:
       Science: [C.V. Raman, ISRO, DRDO, ICT]
       Environment: [global warming, AQI, sustainability]
   - name: "GK: Arts, literature and sports"
+    mnemonic: "For an awards question, answer in three slots - the award, the year it began, the field it covers. Kerala's literary chain to name: Jnanpith winners from the state are G. Sankara Kurup (the first ever, 1965), S. K. Pottekkatt, Thakazhi, M. T. Vasudevan Nair, O. N. V. Kurup and Akkitham."
     subject: "Paper I: General Knowledge"
     keywords: [kathakali, chavittu, 'o\.n\.v', poet, 'ravi ?varma', award, arjuna, dronacharya, sport, players, painting]
     points:
@@ -158,6 +161,7 @@ topics:
 
           **Conclusion:** choice depends on management objective; Indian plantation teak rotations are 50–70 years (technical), pulpwood species 6–8 years.
   - name: "Forestry: nursery, seed and tree improvement"
+    mnemonic: "Seed handling in order - Collection, Extraction, Cleaning, Drying, Storage, Testing, Pre-treatment, Sowing: 'Collect, Clean, Dry, Store, Test, Treat, Sow'. Orthodox seeds dry and store for years; recalcitrant seeds (most tropical hardwoods such as mahogany and jackfruit) cannot be dried and must be sown fresh."
     subject: "Forestry"
     keywords: [nursery, seed, orchard, micropropagation, vegetative, stump, planting material, mating design, tree breeding, genetic, exotic, clonal]
     points:
@@ -171,6 +175,7 @@ topics:
       Nursery: [site, beds, stumps, protection]
       Improvement: [plus trees, CSO and SSO, cloning, mating designs]
   - name: "Forestry: mensuration and management"
+    mnemonic: "Tree volume is always basal area times height times a form factor, and diameter is measured at breast height, 1.37 m in India. The silvicultural systems - clear felling, shelterwood, selection, coppice - and the rule of a sustained yield: fell no more than the increment, which is the whole idea of a working plan."
     subject: "Forestry"
     keywords: [volume table, form factor, breast height, quarter girth, mensuration, inventory, sampling, yield, increment, cai, mai, working plan, remote sensing, gis, sustained yield]
     points:
@@ -199,6 +204,7 @@ topics:
       Biotic: [pests, diseases, IPM]
       Invasives: [Lantana, Senna, Mikania]
   - name: "Forestry: wood science, products and NTFP"
+    mnemonic: "Wood in one line: heartwood is dead and durable, sapwood is alive and perishable, and the fibre saturation point near 30 per cent moisture is where shrinkage begins. Seasoning before use, then preservation by pressure treatment; shrinkage is greatest tangentially, least longitudinally."
     subject: "Forestry"
     keywords: [wood, seasoning, kiln, preservation, preservative, defect, pulp, paper, resin, gum, ntfp, non-timber, forest industr, mechanical propert]
     points:
@@ -228,6 +234,7 @@ topics:
       Law: [IFA 1927, WPA 1972, FCA 1980, FRA 2006]
       Wildlife: [census, captive breeding, conflict]
   - name: "Forestry: agroforestry and soils"
+    mnemonic: "Agroforestry's three basic systems - Agrisilviculture (crops with trees), Silvopasture (trees with livestock), Agrosilvopasture (all three), with the specialised ones being alley cropping, shelterbelts, homegardens and taungya: 'Crops, Cattle, Both'. Kerala's homestead is the classic agrosilvopastoral system."
     subject: "Forestry"
     keywords: [agroforestry, agrisilvicult, carbon, soil, land capability, ecosystem service]
     points:
@@ -251,6 +258,7 @@ topics:
       Ecosystem: [energy flow, cycles, succession]
       Biodiversity: [threats, hotspots, Ramsar sites]
   - name: "EnvSci: pollution and toxicology"
+    mnemonic: "Dose makes the poison: LD50 is the dose killing half the test animals, and the lower the LD50 the more toxic the substance. Bioaccumulation is within one organism over time, biomagnification is up the food chain, which is why DDT harmed raptors and mercury harmed Minamata's people, not the plankton."
     subject: "Environmental Science"
     keywords: [pollut, smog, bod, water quality, noise, pesticide, toxic, hazardous, radioactive, persistent organic, bioaccumul, biomagnif, air]
     points:
@@ -276,6 +284,7 @@ topics:
       EIA: [screening, scoping, public hearing, EMP]
       Disasters: [types, cycle, DM Act]
   - name: "EnvSci: earth, climate and energy"
+    mnemonic: "The greenhouse gases by share of forcing - carbon dioxide, methane, nitrous oxide, halocarbons, water vapour as a feedback: 'CO2 the bulk, methane the fast one, N2O the long one'. Methane is roughly 28 times as potent as CO2 over a century but lasts about a decade, which is why cutting it buys quick time."
     subject: "Environmental Science"
     keywords: [cloud, el nino, radiation, atmospher, hydrograph, river, fuel, solar, energy, climate, weather, 'rain ?water', geolog]
     points:
@@ -289,6 +298,7 @@ topics:
       Energy: [fuels, solar, management]
   # ---------------- Botany ----------------
   - name: "Botany: plant diversity and taxonomy"
+    mnemonic: "The plant kingdom in ascending order - Algae, Bryophytes, Pteridophytes, Gymnosperms, Angiosperms: 'All Bryophytes Produce Green Angiosperms'. The landmark at each step: bryophytes first on land but tied to water, pteridophytes first with vascular tissue, gymnosperms first with seeds, angiosperms first with flowers and fruit."
     subject: "Botany"
     keywords: [algae, fungi, bryophyt, pteridophyt, gymnosperm, angiosperm, taxonom, family, classification, lichen, apical cell]
     points:
@@ -300,6 +310,7 @@ topics:
       Seed plants: [gymnosperms, angiosperms]
       Taxonomy: [systems, families, nomenclature]
   - name: "Botany: physiology, genetics and biotechnology"
+    mnemonic: "Photosynthesis in three pathways - C3 (Calvin, most plants, photorespires), C4 (Hatch-Slack, maize and sugarcane, concentrates CO2 in bundle sheath cells), CAM (succulents, fixes at night): 'Cool C3, Hot C4, Dry CAM'. Mendel's three laws: dominance, segregation, independent assortment."
     subject: "Botany"
     keywords: [photosynth, respiration, hormone, transpiration, genetic, mendel, dna, tissue culture, biotechnolog, enzyme, nitrogen, cell]
     points:
@@ -311,6 +322,7 @@ topics:
       Genetics: [Mendel, DNA, mutation]
       Biotech: [tissue culture, transgenics]
   - name: "Botany: ecology and economic botany"
+    mnemonic: "Ecological succession in order - Nudation, Invasion, Competition and coaction, Reaction, Stabilisation at the climax: 'Nude Invaders Compete, React, Settle'. Primary succession starts on bare rock or new land, secondary on land already disturbed, and the latter is far faster because soil survives."
     subject: "Botany"
     keywords: [ecolog, econom, medicinal, timber, vegetation, succession, conservation, phytogeograph]
     points:
@@ -334,6 +346,7 @@ topics:
       Molecular: [genetic code, PCR, ELISA]
       Immunology: [antigens, hybridoma]
   - name: "Zoology: animal diversity, physiology and evolution"
+    mnemonic: "The non-chordate phyla in order of complexity - Porifera, Cnidaria, Platyhelminthes, Nematoda, Annelida, Arthropoda, Mollusca, Echinodermata: 'Please Come, Plain Nematodes Are Always Most Everywhere'. Evolution's evidence in four: fossils, homology, embryology, biogeography, now joined by molecular phylogeny."
     subject: "Zoology"
     keywords: [chordate, archaeopteryx, living fossil, coacervate, plasmodium, muscle, respirat, neurotrans, spermatogen, reproduction, invertebrat, erythroblastosis, prion, virus, bacteriophage]
     points:
@@ -346,6 +359,7 @@ topics:
       Physiology: [muscle, respiration, nerves]
       Evolution: [coacervates, living fossils]
   - name: "Zoology: ecology and conservation"
+    mnemonic: "India's protected area categories - National Park (no rights), Wildlife Sanctuary (some rights allowed), Conservation Reserve, Community Reserve, Biosphere Reserve with its core, buffer and transition zones, Tiger Reserve, Ramsar wetland: 'Park strictest, Sanctuary next, Reserves negotiated'."
     subject: "Zoology"
     keywords: [coral, biosphere, national park, distribution, barrier, global warming, renewable, plastic, conservation]
     points:
@@ -356,6 +370,7 @@ topics:
       Protected areas: [biosphere reserves, national parks, sanctuaries]
   # ---------------- Agriculture / Horticulture ----------------
   - name: "Agriculture: agronomy, soils and water"
+    mnemonic: "Soil water from wet to dry - Saturation, Field capacity, Permanent wilting point, Hygroscopic: only the gap between field capacity and wilting point is available to the plant. The 17 essential nutrients split into macro (N, P, K, Ca, Mg, S) and micro (Fe, Mn, Zn, Cu, B, Mo, Cl, Ni), with nitrogen the one most often limiting."
     subject: "Agriculture"
     keywords: [soil, crop, irrigation, fertili, agronom, weed, meteorolog, wind, tillage, cropping, rice, water, manure, nutrient]
     points:
@@ -367,6 +382,7 @@ topics:
       Crop: [cropping systems, weeds, varieties]
       Water: [irrigation methods, scheduling]
   - name: "Agriculture: plant protection, breeding and extension"
+    mnemonic: "Plant breeding's sequence - choose the objective, assemble variation, select, evaluate, release, multiply seed: 'Aim, Collect, Select, Test, Release, Multiply'. Control measures in five families - cultural, mechanical, biological, chemical, legal - and spray only at the economic threshold."
     subject: "Agriculture"
     keywords: [pest, disease, breeding, variety, extension, ipm, seed, biotech, economics, marketing]
     points:
@@ -376,6 +392,7 @@ topics:
       Protection: [pests, diseases, IPM]
       Breeding: [selection, hybrids, biotech]
   - name: "Horticulture: fruits, vegetables and propagation"
+    mnemonic: "Propagation splits in two - sexual by seed, which gives variation, and vegetative by cutting, layering, grafting, budding and tissue culture, which gives a clone true to the parent: 'seed varies, clone repeats'. Which is why every commercial mango, rubber and coconut improvement goes through vegetative propagation."
     subject: "Horticulture"
     keywords: [horticultur, fruit, vegetable, propagat, graft, budding, layer, flower, orchard, spice, plantation crop, 'post.?harvest', nursery]
     points:
@@ -387,6 +404,7 @@ topics:
       Post-harvest: [handling, storage, processing]
   # ---------------- Sciences / Maths ----------------
   - name: "Chemistry: physical, inorganic and organic"
+    mnemonic: "Gibbs decides spontaneity: ΔG = ΔH − TΔS, negative means spontaneous. Periodic trends across a period - atomic radius falls, ionisation energy and electronegativity rise; down a group the opposite. Organic reactions in four families: substitution, addition, elimination, rearrangement."
     subject: "Chemistry"
     keywords: [.]
     points:
@@ -399,6 +417,7 @@ topics:
       Inorganic: [periodicity, coordination, CFT]
       Organic: [mechanisms, named reactions, polymers]
   - name: "Physics: mechanics to modern physics"
+    mnemonic: "The conservation laws that solve most problems without equations of motion - energy, linear momentum, angular momentum, charge: 'Energy, Momentum, Spin, Charge'. Modern physics in three results: the photoelectric effect gives the photon, the Bohr model gives quantised orbits, and mass-energy equivalence gives nuclear binding energy."
     subject: "Physics"
     keywords: [.]
     points:
@@ -410,6 +429,7 @@ topics:
       Fields: [electrostatics, magnetism, Maxwell]
       Modern: [quantum, semiconductors, nuclear]
   - name: "Mathematics: calculus, algebra and analysis"
+    mnemonic: "The mean value theorem family in order of generality - Rolle, Lagrange, Cauchy, then Taylor as the extension: 'Rolle first, Lagrange general, Cauchy ratio, Taylor expands'. For any series, test convergence by comparison, ratio or root, in that order of ease."
     subject: "Mathematics"
     keywords: [.]
     points:
@@ -422,6 +442,7 @@ topics:
       Algebra: [groups, linear algebra]
       Equations: [ODE, PDE, numerical]
   - name: "Statistics: descriptive to inference"
+    mnemonic: "Which test - t for two means, F or ANOVA for more than two, chi-square for counts, r for association, regression for prediction: 'Two means t, Many means F, Counts chi, Link r, Predict b'. Type I error rejects a true null (the alpha you set), Type II accepts a false one."
     subject: "Statistics"
     keywords: [.]
     points:
@@ -434,6 +455,7 @@ topics:
       Probability: [axioms, Bayes, distributions]
       Inference: [estimation, testing, sampling]
   - name: "Geology: earth materials and processes"
+    mnemonic: "The rock cycle in three families - igneous from melt, sedimentary from deposition and cementing, metamorphic from heat and pressure - and Mohs' hardness scale from talc to diamond: 'Talc Gypsum Calcite Fluorite Apatite Feldspar Quartz Topaz Corundum Diamond'."
     subject: "Geology"
     keywords: [.]
     points:
@@ -446,6 +468,7 @@ topics:
       Applied: [hydrogeology, economic geology]
   # ---------------- Engineering ----------------
   - name: "Civil Engineering: core areas"
+    mnemonic: "The design chain for any structure - loads, analysis, member design, detailing, foundation, construction: 'Load, Analyse, Design, Detail, Found, Build'. Terzaghi's effective stress principle is the one idea behind all of soil mechanics: it is the effective stress, not the total, that carries the load."
     subject: "Civil Engineering"
     keywords: [.]
     points:
@@ -456,6 +479,7 @@ topics:
       Geotech: [soil properties, foundations]
       Water: [fluid mechanics, hydrology]
   - name: "Mechanical Engineering: core areas"
+    mnemonic: "Thermodynamics' four laws - Zeroth gives temperature, First gives energy conservation, Second gives direction and entropy, Third gives absolute zero: 'Thermometer, Energy, Entropy, Zero'. Carnot efficiency 1 − T_cold/T_hot is the ceiling no real engine beats."
     subject: "Mechanical Engineering"
     keywords: [.]
     points:
@@ -465,6 +489,7 @@ topics:
       Design: [SOM, machine design, TOM]
       Production: [manufacturing, metrology]
   - name: "Chemical Engineering: core areas"
+    mnemonic: "The three transport phenomena are analogous - momentum by Newton's law of viscosity, heat by Fourier's law, mass by Fick's law, each a flux equal to a coefficient times a gradient: 'Momentum, Heat, Mass; Newton, Fourier, Fick'. That analogy is what makes dimensionless numbers transferable between them."
     subject: "Chemical Engineering"
     keywords: [.]
     points:
@@ -474,6 +499,7 @@ topics:
       Reactions: [kinetics, reactors]
       Plant: [process control, safety]
   - name: "EEE: machines, power systems and electronics"
+    mnemonic: "The machines by what they need - a DC machine needs a commutator, an induction motor needs slip, a synchronous machine needs excitation and runs at exactly synchronous speed, a transformer needs no rotation at all: 'Commutator, Slip, Excitation, None'. Per unit values are used so that a transformer's impedance looks the same from either side."
     subject: "Electrical & Electronics Engineering"
     keywords: [.]
     points:
@@ -486,6 +512,7 @@ topics:
       Power: [transmission, protection, economics]
       Control and electronics: [control systems, power electronics]
   - name: "Electronics: devices, circuits and communication"
+    mnemonic: "Nyquist's rule: sample above twice the highest frequency or get aliasing. Modulation families - analog AM, FM, PM; digital ASK, FSK, PSK, QAM; pulse PAM, PWM, PPM, PCM: 'Amplitude, Frequency, Phase, in analog, digital and pulse form'."
     subject: "Electronics Engineering"
     keywords: [.]
     points:
@@ -497,6 +524,7 @@ topics:
       Digital: [gates, flip-flops, microcontrollers]
       Communication: [modulation, sampling, fibre]
   - name: "Computer Science: core areas"
+    mnemonic: "Complexity in ascending order - O(1), O(log n), O(n), O(n log n), O(n²), O(2ⁿ), O(n!): 'Constant, Log, Linear, Linearithmic, Quadratic, Exponential, Factorial'. The OSI layers upward - Physical, Data link, Network, Transport, Session, Presentation, Application: 'Please Do Not Throw Sausage Pizza Away'."
     subject: "Computer Science / Applications / Engineering"
     keywords: [.]
     points:

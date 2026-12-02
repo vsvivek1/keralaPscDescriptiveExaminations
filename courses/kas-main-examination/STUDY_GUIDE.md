@@ -2,7 +2,7 @@
 
 - **Past papers analysed:** 11 (2020, 2025)
 - **Past questions extracted:** 198
-- **Syllabus:** https://www.keralapsc.gov.in/sites/default/files/2020-08/syllabus-KAS-MAIN.pdf
+- **Syllabus:** http://www.keralapsc.gov.in/sites/default/files/2020-08/syllabus-KAS-MAIN.pdf
 
 ## Exam pattern
 
@@ -16,6 +16,22 @@ Three descriptive papers of 100 marks each (2 hours). Paper I: History of India,
 4. Revise each topic 1, 3, 7, 14 and 30 days after first study (spaced repetition). The schedule below does this for you.
 5. Every 5th day, write timed answers to mixed past questions (interleaving + exam rehearsal).
 See [METHOD.md](../../METHOD.md) for the science behind this.
+
+## Official syllabus coverage
+
+The PSC publishes a syllabus for this post (9 units). All 9 units have appeared in a past paper; nothing in the syllabus is untested.
+
+| # | Syllabus unit | Past questions | Notes in this guide |
+|---|---|---|---|
+| 1 | Paper I (A): History of India and Kerala | 52 | Ancient and medieval India, Modern India and the freedom movement, Kerala history and social reform |
+| 2 | Paper I (B): History of the World from the mid 18th century | 8 | World history |
+| 3 | Paper I (C): Cultural Heritage of Kerala | 7 | Kerala art, culture and literature |
+| 4 | Paper II (A): Indian Constitution, Public Administration, Political System, Governance, Social Justice and International Relations | 39 | Indian Constitution and polity, Governance, rights bodies and administrative law, International relations |
+| 5 | Paper II (B): Science and Technology | 37 | Science and technology, Energy, environment and climate |
+| 6 | Paper II (C): Current Issues in the given topics | 31 | Science and technology, Governance, rights bodies and administrative law |
+| 7 | Paper III (A): Economy and Planning | 32 | Indian economy and planning, Kerala economy and development |
+| 8 | Paper III (B): Geography | 21 | Physical geography and disasters |
+| 9 | Paper III (C): Current Issues in Economy, Planning and Geography | 53 | Indian economy and planning, Kerala economy and development, Physical geography and disasters |
 
 ## Topics ranked by past-paper weight
 
@@ -664,6 +680,10 @@ mindmap
 - Ramu Kariat's *Nellu* (1974): adaptation of P. Vatsala's novel on Wayanad's Adivasi (Adiya) life; uses real landscapes, folk song, condensed narrative and visual symbolism (paddy, forest) instead of the novel's interior monologue.
 - Kerala's classical and folk forms: Kathakali, Koodiyattam (UNESCO 2001), Mohiniyattam, Theyyam, Ottan Thullal (Kunchan Nambiar), Chakyar Koothu.
 
+### Mnemonic
+
+> Kerala's performing arts by type - ritual (Theyyam, Mudiyettu, Padayani, Thira), classical (Kathakali, Koodiyattam, Mohiniyattam, Thullal), martial and folk (Kalaripayattu, Margamkali, Oppana, Thiruvathira): 'Ritual, Classical, Folk'. Koodiyattam is Kerala's UNESCO-listed Sanskrit theatre, Mudiyettu the second listing.
+
 ### Mind map
 
 ```mermaid
@@ -706,6 +726,10 @@ mindmap
 - Demographic transition: Kerala TFR ~1.5, elderly share ~17% and rising; challenges – pension burden, care economy, labour shortage, brain drain. Policy: geriatric care, silver economy, skill-based migration, retaining youth via start-ups.
 - Disasters (2018 flood, Kavalappara and Mundakkai landslides, coastal erosion): livelihood loss in agriculture, fisheries, tourism. Rebuild Kerala Initiative, risk-sensitive land use, early warning, insurance, nature-based solutions.
 
+### Mnemonic
+
+> The Kerala model paradox in one line - high human development on low production, financed by remittances: 'good at living, weak at earning'. The three standing challenges are jobless growth for the educated, an ageing population, and a fiscal squeeze from the salary and pension bill.
+
 ### Mind map
 
 ```mermaid
@@ -742,6 +766,10 @@ mindmap
 
 - BRICS: Brazil, Russia, India, China (2009) + South Africa (2010); expanded 2024–25 with Egypt, Ethiopia, Iran, UAE, Indonesia. Objectives: reform of global governance (IMF, UNSC), South–South cooperation, trade in local currencies. Institutions: New Development Bank (2014, Shanghai), Contingent Reserve Arrangement.
 - For India: platform for multipolarity and Global South voice, NDB finance; concerns: China's dominance, anti-West tilt of new members, India's balance with Quad/US.
+
+### Mnemonic
+
+> India's multilateral memberships grouped - global (UN and its bodies, WTO, IMF, World Bank), plurilateral (BRICS, G20, SCO, Quad, IBSA), regional (SAARC, BIMSTEC, IORA, ASEAN dialogue): 'Global, Plural, Regional'. Name the year of joining and India's specific interest in each; that is what separates a KAS answer from a newspaper one.
 
 ### Mind map
 

@@ -239,6 +239,10 @@ mindmap
 - First Speaker of the Kerala Legislative Assembly: R. Sankaranarayanan Thampi (1957).
 - Thrissur Pooram: started by Sakthan Thampuran (1798); Vadakkunnathan temple; elephants, kudamattam, ilanjithara melam.
 
+### Mnemonic
+
+> Kerala's reform movements by leader - Sree Narayana Guru (Ezhava, SNDP 1903), Ayyankali (Pulaya, Sadhu Jana Paripalana Sangham 1907), Vakkom Moulavi (Muslim reform), Chattampi Swamikal, Pandit Karuppan, Vaikunda Swami: 'One Guru, One Ayyankali, One Moulavi'.
+
 ### Mind map
 
 ```mermaid
@@ -302,6 +306,10 @@ mindmap
 - Red Cross neutrality: impartial humanitarian aid, does not take sides, to keep access to all victims (Geneva Conventions).
 - South Africa's three capitals: Pretoria (executive), Cape Town (legislative), Bloemfontein (judicial).
 - TOPS (Target Olympic Podium Scheme, 2014): financial and training support to medal prospects.
+
+### Mnemonic
+
+> For a general science question, answer in three slots - the principle, the unit, one everyday example. For a world affairs question, three slots again - the body, the year it was founded, its headquarters. Facts in slots survive exam pressure; loose facts do not.
 
 ### Mind map
 
@@ -483,6 +491,10 @@ mindmap
 - Income & Expenditure account (non-profit, accrual basis, revenue items only) vs Receipts & Payments (cash basis).
 - Self-balancing ledgers: sectional/adjustment accounts; easy location of errors, internal check.
 
+### Mnemonic
+
+> The accounting equation is the whole subject in one line: Assets = Liabilities + Capital, so every debit has its credit. The golden rules - debit the receiver and credit the giver for personal accounts, debit what comes in and credit what goes out for real accounts, debit expenses and losses and credit incomes and gains for nominal accounts.
+
 ### Mind map
 
 ```mermaid
@@ -579,6 +591,10 @@ mindmap
 - Liquidator's remuneration: % on assets realised + % on amount paid to unsecured creditors.
 - Dissenting shareholders (s. 235): transferee holding 90% may acquire remaining shares on same terms.
 - Fund flow sources: issue of shares/debentures, long-term loans, sale of fixed assets, funds from operations.
+
+### Mnemonic
+
+> The liquidator's order of payment - secured creditors out of their security, then liquidation costs and the liquidator's remuneration, then preferential creditors, then unsecured creditors, then preference shareholders, then equity: 'Secured, Costs, Preferential, Unsecured, Preference, Equity'. Equity is last in and last out.
 
 ### Mind map
 
@@ -745,6 +761,10 @@ mindmap
 - Voyage account: records revenue (freight, passage money) and expenses (bunker/fuel, port dues, stevedoring – loading/unloading, crew wages, address commission – commission to charterer's agent deducted from freight) of one voyage; voyage in progress carried forward proportionately.
 - Royalty: minimum rent (dead rent); shortworkings = minimum rent − actual royalty, recoverable from future excess if allowed.
 
+### Mnemonic
+
+> Royalty in one line: royalty payable is the higher of the actual royalty and the minimum rent, and the excess of minimum rent over actual royalty is shortworkings, recoupable only within the term the agreement allows. In a voyage account, the receipts are freight and passage money, the charges are port dues, bunkers, stores, insurance and depreciation.
+
 ### Mind map
 
 ```mermaid
@@ -902,6 +922,10 @@ mindmap
 - Section formula (m:n internal): ((mx2 + nx1)/(m+n), (my2 + ny1)/(m+n)).
 - Trig identities: sin²A + cos²A = 1; 1 + tan²A = sec²A; (1 − tan²A)/(1 + tan²A) = cos²A − sin²A.
 - Heights and distances: similar triangles of shadows; broken tree – Pythagoras.
+
+### Mnemonic
+
+> The three identities everything else follows from - sin²θ + cos²θ = 1, 1 + tan²θ = sec²θ, 1 + cot²θ = cosec²θ. For mensuration, remember that surface area scales with the square of the length and volume with the cube, which answers most 'if the radius doubles' questions at once.
 
 ### Mind map
 

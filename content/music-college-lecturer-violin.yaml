@@ -6,6 +6,7 @@ exam_pattern: >-
 include: [_shared/carnatic-music.yaml]
 topics:
   - name: "Violin in Carnatic music"
+    mnemonic: "The Carnatic violin's tuning is in fifths and fourths across the four strings at sa-pa-sa-pa, the instrument sits on the ankle with the scroll on the shoulder so the left hand slides freely, and it entered Carnatic music about 1800 through Baluswami Dikshitar and Vadivelu of the Thanjavur quartet."
     keywords: [violin, gopalakrishnan, electrif, posture, duo, baluswami, muthaia, muthiah, l muthaiaha]
     points:
       - "Introduced by Baluswami Dikshitar (Dikshitar's brother) c. 1800s; tuned Sa–Pa–Sa–Pa; played seated with scroll on the foot – frees the left hand for gamakas."

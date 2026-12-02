@@ -20,6 +20,7 @@ topics:
       Quantum and statistical: [operators, MB, BE, FD]
       Solid state and electronics: [BCC, op-amps]
   - name: "Chemistry content"
+    mnemonic: "Huckel's rule in one line: planar, cyclic, fully conjugated and 4n + 2 pi electrons means aromatic; 4n means antiaromatic and unstable. For any spectroscopy question, say first what each technique sees - IR sees bonds, NMR sees the hydrogen's neighbourhood, mass spectrometry sees the mass, UV sees conjugation."
     keywords: [iodine value, sodium benzoate, degrees of freedom, vibrational, preservative, fats]
     points:
       - "Iodine value = grams of iodine absorbed by 100 g of fat; measures unsaturation (high in drying oils)."
@@ -29,6 +30,7 @@ topics:
       Food chemistry: [iodine value, preservatives]
       Spectroscopy: [degrees of freedom]
   - name: "Science education pedagogy and research"
+    mnemonic: "The 5E instructional model - Engage, Explore, Explain, Elaborate, Evaluate - and Bloom's revised levels: Remember, Understand, Apply, Analyse, Evaluate, Create. A science objective written without an action verb from that list cannot be tested, which is the usual mark-losing mistake."
     keywords: [bloom, ict pedagogy, standardi, achievement test, triangulation, cross validation, reflective, multiple intelligence]
     points:
       - "Triangulation: use several data sources, methods or investigators to confirm findings; cross-validation tests a model on a separate sample."

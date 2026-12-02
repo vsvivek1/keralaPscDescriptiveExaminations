@@ -68,6 +68,10 @@ mindmap
 - Render idioms by equivalent meaning, not literally; keep cultural words with a brief gloss (e.g. 'thiruvathira').
 - Choose tense carefully – Malayalam narrative past ('-ആണ്‌' constructions) often becomes simple past.
 
+### Mnemonic
+
+> The structural shift to watch - Malayalam is subject-object-verb with postpositions, English is subject-verb-object with prepositions, so the verb must travel forward and every vibhakti becomes a preposition: 'move the verb, open the case'. Malayalam's long attributive chains usually need splitting into two English sentences.
+
 ### Mind map
 
 ```mermaid

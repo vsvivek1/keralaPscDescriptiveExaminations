@@ -19,6 +19,7 @@ topics:
       Media: [print, TV, internet, outdoor]
       Society: [economic role, ethics, ASCI]
   - name: Branding and packaging
+    mnemonic: "Packaging has four jobs - Protect, Preserve, Promote, Provide information: 'Protect, Preserve, Promote, Print it'. A brand is built of the name, mark, logotype, trade dress and positioning statement, and the last is the only one that lives in the customer's head rather than on the pack."
     keywords: [brand, logo, packag, symbol, colour, color, fmcg]
     points:
       - "Brand equity (Aaker): awareness, perceived quality, associations, loyalty – value added by the name."
@@ -29,6 +30,7 @@ topics:
       Brand: [equity, identity, logo]
       Packaging: [protection, shelf appeal, information]
   - name: Typography and graphic design
+    mnemonic: "Type anatomy - baseline, x-height, cap height, ascender, descender, counter, serif, stem. The classification order is Old Style, Transitional, Modern, Slab serif, Sans serif, Display: 'Old Times Make Slabs Sans Display'. In layout the four principles are proximity, alignment, repetition and contrast."
     keywords: [leading, kerning, tracking, type, calligraph, saturation, infographic, publication, layout, vector, raster, interaction design]
     points:
       - "Leading = space between lines; kerning = space between a pair of letters; tracking = uniform spacing over a range of text."
@@ -53,6 +55,7 @@ topics:
       History: [daguerreotype, film, digital]
       Genres: [press, advertising, portrait]
   - name: Illustration, animation and new media
+    mnemonic: "Animation's twelve principles reduce to four you can always name - squash and stretch, anticipation, timing and spacing, follow-through. The production pipeline is pre-production, production, post-production: script, storyboard, animatic, animation, composite, sound, edit."
     keywords: [illustrat, 'story ?board', animation, digital illustration, new media, picture, visual publicity, applied art, evaluation]
     points:
       - "Storyboard: sequence of panels with shots, action and dialogue – plans ads and films, saves cost, aligns team."

@@ -42,6 +42,7 @@ topics:
       Kerala: [Swathi Thirunal, Irayimman Thampi]
       Forms: [varnam, kriti, ragamalika, group kritis]
   - name: "Kerala music traditions"
+    mnemonic: "Kerala's temple and theatre music by its ensemble - Panchavadyam (timila, maddalam, ilathalam, idakka, kombu), Thayambaka (chenda solo), Pandi and Panchari melam for the elephant processions, Sopanam sung at the shrine steps with the idakka, and the Koodiyattam and Kathakali ensembles with mizhavu and chenda-maddalam respectively."
     keywords: [sopana, kathakali sangeet, kathakali music, panchavadya, thayambaka, chenda, kerala, chengila]
     points:
       - "Sopana sangeetham: temple music sung at the sopanam steps with edakka; slow, devotional; Ashtapadi (Gita Govinda); artist Njeralathu Rama Poduval."
@@ -52,6 +53,7 @@ topics:
       Theatre: [Kathakali music]
       Ensembles: [panchavadyam, thayambaka, melam]
   - name: "Music history, instruments and treatises"
+    mnemonic: "The treatise chain - Natyasastra, Dattilam, Brihaddesi (Matanga, who first names raga), Sangita Ratnakara (Sarangadeva, the 264 ragas), Chaturdandi Prakasika (Venkatamakhin, the 72 mela scheme), Sangraha Chudamani (Govinda, the 72 melakartas as used today): 'Bharata, Matanga, Sarangadeva, Venkatamakhin, Govinda'."
     keywords: [instrument, classif, brihad, matanga, chaturdandi, treatise, tevaram, tevalam, dhrupad, kathakalakshepam, tanpura, wind, stone pillar, panchamukha, nagara, prosody, chennai, history]
     points:
       - "Instrument classification (Natyashastra): tata (string – veena, violin), sushira (wind – flute, nadaswaram), avanaddha (skin – mridangam, chenda), ghana (solid – ghatam, cymbals)."
@@ -66,6 +68,7 @@ topics:
       Texts: [Natyashastra, Brihaddeshi, Sangita Ratnakara, Chaturdandi]
       Forms: [Tevaram, Dhrupad, Harikatha]
   - name: "Music education, research and concerts"
+    mnemonic: "The kutcheri paddhati that Ariyakudi fixed - varnam to open, a few kritis, the main raga with alapana, niraval and swarakalpana, the tani avartanam for the percussion, then the tukkada pieces and a mangalam: 'Open, Build, Main, Percussion, Light, Close'."
     keywords: [education, research, concert, contemporary, acoustic, recent trend, sangeetha kalanidhi, appreciation]
     points:
       - "Music in education: discipline, memory, emotional health, cultural identity, creativity; NEP 2020 integrates arts."

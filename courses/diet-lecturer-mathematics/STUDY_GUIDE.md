@@ -41,6 +41,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - Normal distribution: z = (x − μ)/σ; 68–95–99.7 rule.
 - Pearson's r = cov(x,y)/(σx σy); Spearman's rank ρ = 1 − 6Σd²/(n(n²−1)).
 
+### Mnemonic
+
+> The three averages and when each is right - Mean for symmetric data, Median when there are outliers or the data are skewed, Mode for categories. Their relation in a moderately skewed distribution: Mode = 3 Median − 2 Mean.
+
 ### Mind map
 
 ```mermaid
@@ -72,6 +76,10 @@ mindmap
 - Composite fog(x) = f(g(x)); f = g needs same domain, codomain and rule.
 - Equivalence relation: reflexive, symmetric, transitive.
 - Word problems: set up equations from conditions (ages, numbers).
+
+### Mnemonic
+
+> A relation is an equivalence relation only if it is Reflexive, Symmetric and Transitive: 'RST'. A function is one-one (injective), onto (surjective) or both (bijective), and only a bijection has an inverse - the single fact most function questions turn on.
 
 ### Mind map
 
@@ -294,6 +302,10 @@ mindmap
 - Formative (for learning, continuous, feedback) vs summative (of learning, end of term).
 - Characteristics of a good test: validity, reliability, objectivity, usability, discrimination.
 - CCE: scholastic + co-scholastic, continuous and comprehensive; tools – portfolio, rubric, anecdotal record, checklist.
+
+### Mnemonic
+
+> Assessment of, for and as learning - of learning judges at the end, for learning guides while teaching, as learning has the pupil judge their own work: 'Judge, Guide, Reflect'. A tool must be valid, reliable, objective, usable and comprehensive, and validity is the one quality you cannot trade away.
 
 ### Mind map
 

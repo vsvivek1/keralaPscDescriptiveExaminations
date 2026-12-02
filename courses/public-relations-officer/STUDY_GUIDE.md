@@ -38,6 +38,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - Media literacy: ability to access, analyse, evaluate and create media – counters misinformation and strengthens democracy.
 - Technical communication (instructions for users) vs science communication (explaining science to the public; challenges – jargon, uncertainty, misinformation).
 
+### Mnemonic
+
+> The normative theories of the press - Authoritarian, Libertarian, Social responsibility, Soviet communist, plus development and democratic participant for the global south: 'Authority, Liberty, Responsibility, State, Development, Participation'. Effect theories in date order: magic bullet, two-step flow, agenda setting, spiral of silence, cultivation, uses and gratifications.
+
 ### Mind map
 
 ```mermaid
@@ -72,6 +76,10 @@ mindmap
 - Radio news: short sentences, conversational, attribution first, numbers rounded, no visuals.
 - Explainer: what happened, why it matters, background data, what next – e.g. human–wildlife conflict in Kerala.
 - SLAPP (Strategic Lawsuit Against Public Participation): suits to silence journalists; chilling effect on investigative reporting.
+
+### Mnemonic
+
+> Every news lead answers the 5 Ws and H - Who, What, When, Where, Why, How - and the inverted pyramid puts the most important first so an editor can cut from the bottom. News value in one line: timeliness, proximity, prominence, conflict, consequence, human interest.
 
 ### Mind map
 
@@ -109,6 +117,10 @@ mindmap
 - Spot ad plan: idea, target audience, key message, synopsis/script, duration, visuals/sound, call to action, media slot.
 - STP: segmentation, target market selection, positioning; online ad trends – programmatic, influencer, short video, retargeting.
 
+### Mnemonic
+
+> The advertising response ladder AIDA - Attention, Interest, Desire, Action - and the campaign process: situation analysis, objectives, target audience, message, media plan, budget, execution, evaluation. A public service announcement differs on one point only: the payoff is behaviour change, not sales, so measure behaviour.
+
 ### Mind map
 
 ```mermaid
@@ -136,6 +148,10 @@ mindmap
 ### Key points
 
 - Translate meaning, preserve tone and facts; use standard Malayalam journalistic terms.
+
+### Mnemonic
+
+> Translation's standing choice after Nida - formal equivalence keeps the words, dynamic equivalence keeps the effect. For a press release in Malayalam, prefer dynamic equivalence and short sentences, because a government phrase translated word for word reads as officialese and gets dropped by the desk.
 
 ### Mind map
 
@@ -192,6 +208,10 @@ mindmap
 
 - Web design principles: clear navigation, visual hierarchy, consistency, readability, responsiveness, accessibility, fast loading.
 - Applets: small Java programs run inside a browser (now obsolete).
+
+### Mnemonic
+
+> Digital PR measurement in four steps - Reach, Engagement, Conversion, Sentiment: 'Who saw, Who acted, Who converted, How they felt'. And the crisis rule online: respond within the first hour on the platform where it started, with one named spokesperson and one updating link.
 
 ### Mind map
 

@@ -5,6 +5,7 @@ exam_pattern: >-
   banis, music and tala for dance, folk and world theatre.
 topics:
   - name: Dance history and patronage
+    mnemonic: "Bharatanatyam's chain of transmission - Natyasastra, the devadasi and sadir tradition, the Thanjavur quartet who fixed the margam about 1800, Rukmini Devi Arundale and Kalakshetra from 1936 after the anti-nautch and devadasi abolition laws: 'Text, Temple, Quartet, Revival'."
     keywords: [history, 'pre-?historic', temple dancer, devadasi, chola, mahabharat, ramayan, malavik, 'anti-?nautch', rukmini, balasaraswati, vazhuvoor, ramaiah, bani]
     points:
       - "Prehistoric: Bhimbetka rock paintings, Mohenjo-daro 'dancing girl' bronze."
@@ -42,6 +43,7 @@ topics:
       Repertoire: [alarippu to tillana]
       Rhythm: [sapta talas, jatis]
   - name: Folk dance and world theatre
+    mnemonic: "World theatre's three systems to compare with Indian dance - Stanislavski's inner realism, Brecht's epic theatre with its alienation effect, Artaud's theatre of cruelty, with Grotowski's poor theatre and Brook's empty space after them: 'Feel it, Judge it, Shock it, Strip it'."
     keywords: [chau, folk, tribal, japanese, noh, kabuki, stanislavsk, stainslavsk, stanislav, theatre]
     points:
       - "Chau (Odisha–Jharkhand–Bengal): masked martial dance (Purulia, Seraikela; Mayurbhanj unmasked); UNESCO intangible heritage 2010."

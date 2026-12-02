@@ -41,6 +41,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - Pyridine from acetylene + HCN (red-hot tube); no Friedel–Crafts – N lone pair complexes the Lewis acid and ring is electron-poor.
 - Retrosynthesis: disconnect target into synthons (Corey); convergent synthesis joins separately made fragments – higher overall yield.
 
+### Mnemonic
+
+> Huckel's rule for aromaticity - planar, cyclic, fully conjugated, 4n + 2 pi electrons; 4n means antiaromatic. For retrosynthesis, work backwards from the target by breaking the bond that a known reaction makes, and name the reaction as you break it.
+
 ### Mind map
 
 ```mermaid
@@ -74,6 +78,10 @@ mindmap
 - [NiCl4]²⁻ tetrahedral (sp³, paramagnetic, weak-field Cl⁻) vs [Ni(CO)4] tetrahedral but diamagnetic (Ni(0), d¹⁰).
 - CD/ORD: Cotton effect sign relates to absolute configuration (Δ/Λ) of chiral complexes.
 - Supramolecular chemistry: non-covalent interactions (H-bond, π-stacking, host–guest – crown ethers, cyclodextrins), self-assembly, molecular recognition.
+
+### Mnemonic
+
+> The 18-electron rule for organometallics, and the spectrochemical series for the ligand field: weak-field halides give high spin, strong-field cyanide and carbonyl give low spin. Crystal field splitting energy is bigger for a 4d or 5d metal than a 3d one, and bigger for a higher oxidation state.
 
 ### Mind map
 
@@ -146,6 +154,10 @@ mindmap
 - Transport number: fraction of current carried by an ion; Hittorf method – concentration change near electrodes.
 - Haber process: exothermic, Δn < 0 → low temperature and high pressure favour NH3 (Le Chatelier); compromise 450 °C, 200 atm, Fe catalyst.
 - Dulong–Petit law: atomic mass × specific heat ≈ 6.4 cal/mol·K → approximate atomic mass.
+
+### Mnemonic
+
+> Order from the rate law, never from the equation: a first order reaction has a half life independent of concentration, a zero order one falls by a fixed amount each second. Le Chatelier in one line: the system shifts to undo whatever you did to it.
 
 ### Mind map
 
@@ -331,6 +343,10 @@ mindmap
 - Formative (for learning, continuous, feedback) vs summative (of learning, end of term).
 - Characteristics of a good test: validity, reliability, objectivity, usability, discrimination.
 - CCE: scholastic + co-scholastic, continuous and comprehensive; tools – portfolio, rubric, anecdotal record, checklist.
+
+### Mnemonic
+
+> Assessment of, for and as learning - of learning judges at the end, for learning guides while teaching, as learning has the pupil judge their own work: 'Judge, Guide, Reflect'. A tool must be valid, reliable, objective, usable and comprehensive, and validity is the one quality you cannot trade away.
 
 ### Mind map
 

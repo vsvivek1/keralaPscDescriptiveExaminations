@@ -1,7 +1,7 @@
 # Music/Fine Arts Lecturer - Kathakali Chenda: study guide
 
 - **Past papers analysed:** 1 (2023)
-- **Past questions extracted:** 18
+- **Past questions extracted:** 20
 - **Syllabus:** not published separately; topics are taken from past papers
 
 ## Exam pattern
@@ -21,9 +21,9 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 
 | Rank | Topic | Questions | Marks |
 |---|---|---|---|
-| 1 | Kathakali: attakkathas and characters | 8 | 44 |
-| 2 | Kathakali: technique, tala and rasa | 7 | 30 |
-| 3 | Kathakali: percussion (melam) | 3 | 18 |
+| 1 | Kathakali: attakkathas and characters | 9 | 46 |
+| 2 | Kathakali: technique, tala and rasa | 9 | 42 |
+| 3 | Kathakali: percussion (melam) | 2 | 12 |
 | 4 | Kathakali: history and reforms | 0 | 0 |
 
 ## 1. Kathakali: attakkathas and characters
@@ -34,6 +34,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - Unnayi Warrier's Nalacharitham (four days): literary and dramatic excellence – rich in natya (acting) rather than nritta; Kali is a kathi/special character.
 - Character types (vesham): pacha (noble – Nala, Arjuna), kathi (proud villains – Ravana, Duryodhana), thadi (chuvanna, vella, karutha – Bali, Hanuman, Kali), kari (demonesses), minukku (women, sages).
 - Randamoozham (M. T. Vasudevan Nair, 1984) retells the Mahabharata from Bhima's view – compare with Kathakali's epic treatment.
+
+### Mnemonic
+
+> The vesham categories by colour and nature - Pacha (green, noble), Kathi (knife mark, arrogant anti-hero), Thadi in three (red for the violent, white for Hanuman, black for the hunter), Kari (black, demoness), Minukku (shining, sages and women), Teppu (special): 'Green noble, Knife proud, Beard fierce, Black demonic, Shining gentle'.
 
 ### Mind map
 
@@ -59,14 +63,15 @@ mindmap
 
 ### Past questions (practice)
 
-- [2023] കാര്‍ത്തവീരാര്‍ജ്ജൂന വിജയം ആട്ടക്കഥയിലെ 'കമലദളലോചനോ' എന്ന പദത്തിന്റെ അരങ്ങ്‌ പ്രത്യേകതകള്‍ എഴുതുക (4 marks)
-- [2023] ബാലിവധം രാവണന്‍ അരങ്ങു സവിശേഷതകള്‍ വ്ൃക്തമാക്കയക.  ഒ. ഉത്തരാസ്വയംവരം ഉത്തരന്‍ മൂതല്‍ പോരിമ വിളി കഴിയും വരെയുള്ള ഭാധങ്ങളുടെ രംഗസരന്ദര്യം വ്യക്തമാക്കുക (4 marks)
-- [2023] ഹനുമാന്‍, ചെറിയ നരകാസുരന്‍ എന്നി കഥാപാത്രങ്ങളുടെ ശബ്ദവര്‍ണ്ണനാമേള പ്രയോഗത്തിന്റെ സവിശേഷതകള്‍ വിശദമാക്കുക (6 marks)
-- [2023] കോട്ടയത്തു തമ്പൂരാന്റെയും., മന്ത്രേടത്തു നമ്പൂതിരിയുടെയും ആടുക്കഥകളിലെ പ്രധാനപ്പെട്ട വലന്തലമേളങ്ങളുടെ സന്ദര്‍ഭവ്യം. മേളപ്രയോഗവും വിശദീകരിയ്ക്കുക (6 marks)
-- [2023] നളചരിതത്തിലെ കലി എന്ന കഥാപാത്രത്തിന്റെ അവതരണരീതി വിശദമാക്കുക (6 marks)
-- [2023] നിവാതകവച കാലകേയവധം ആട്ടക്കഥയെ ഇത്ത കോട്ടയം കഥകളില്‍ നിന്നും വ്ൃതൃസ്തമാക്കുന്ന ഘടകങ്ങള്‍ വിശദമാക്കൂക (6 marks)
-- [2023] ' സൃത്തത്തില്‍ ഒതുങ്ങി നില്ലാതെ നാടൃത്തില്‍ നിറഞ്ഞു നില്ലുന്ന രചനയാണ്‌ നളചരിതം. വിശദമാക്കുക (6 marks)
-- [2023] കോട്ടയം കഥകളേയും ദുര്യോധനവധം കഥയേയും കോര്‍ത്തിണക്കി മഹാഭാരത കഥ വിവരിക്കൂക (6 marks)
+- [2023] കാർത്തവീരാർജ്ജുന വിജയം ആട്ടക്കഥയിലെ “കമലദളലോചനേ” എന്ന പദത്തിന്റെ അരങ്ങ് പ്രത്യേകതകൾ എഴുതുക. (4 marks)
+- [2023] ബാലിവധം രാവണൻ അരങ്ങു സവിശേഷതകൾ വ്യക്തമാക്കുക. (4 marks)
+- [2023] ഉത്തരാസ്വയംവരം ഉത്തരൻ മുതൽ പോരിനു വിളി കഴിയും വരെയുള്ള ഭാഗങ്ങളുടെ രംഗസൗന്ദര്യം വ്യക്തമാക്കുക. (4 marks)
+- [2023] കുചേലവൃത്തം കഥയുടെ ആട്ടക്കഥാസാരം തയ്യാറാക്കുക. (4 marks)
+- [2023] ഹനുമാൻ, ചെറിയ നരകാസുരൻ എന്നീ കഥാപാത്രങ്ങളുടെ ശബ്ദവർണ്ണനാമേള പ്രയോഗത്തിന്റെ സവിശേഷതകൾ വിശദമാക്കുക. (6 marks)
+- [2023] കോട്ടയത്തു തമ്പുരാന്റെയും, മന്ത്രേടത്തു നമ്പൂതിരിയുടെയും ആട്ടക്കഥകളിലെ പ്രധാനപ്പെട്ട വലന്തലമേളങ്ങളുടെ സന്ദർഭവും, മേളപ്രയോഗവും വിശദീകരിയ്ക്കുക. (6 marks)
+- [2023] നളചരിതത്തിലെ കലി എന്ന കഥാപാത്രത്തിന്റെ അവതരണരീതി വിശദമാക്കുക. (6 marks)
+- [2023] നിവാതകവച കാലകേയവധം ആട്ടക്കഥയെ ഇതര കോട്ടയം കഥകളിൽ നിന്നും വ്യത്യസ്തമാക്കുന്ന ഘടകങ്ങൾ വിശദമാക്കുക. (6 marks)
+- [2023] കോട്ടയം കഥകളേയും ദുര്യോധനവധം കഥയേയും കോർത്തിണക്കി മഹാഭാരത കഥ വിവരിക്കുക. (6 marks)
 
 ## 2. Kathakali: technique, tala and rasa
 
@@ -107,13 +112,15 @@ mindmap
 
 ### Past questions (practice)
 
-- [2023] കല്ലുവഴി സ്്രദായത്തില്‍ ചെമ്പട ഒന്നാം കാലം കലാശം, ഇരട്ടി, വട്ടംവെച്ചു കലാശം തുടങ്ങിയവ ഒരുമിച്ച്‌ എട്യക്കുന്ന കഥാപാത്രം ഏത്‌ 7 ആട്ടക്കഥ, സന്ദര്‍ഭം, AAT പദം തുടങ്ങിയവ എഴ്യതുക.  2, ഇടക്കലാശങ്ങള്‍ എത്ര തരം ? അവ തമ്മിലുള്ള വ്യത്യാസങ്ങള്‍ എന്തെല്ലാം ? ഉദാഹരണ സഹിതം എഴുതുക. ‘ "ny, (4 marks)
-- [2023] കഥകളിയില്‍ കഥാപാത്രങ്ങളുടെ രംഗപ്രവേശനം എത്ര തരത്തിലുണ്ട്‌ ? ഓരോന്നിനും ഉദാഹരണസഹിതം എഴുതുക (4 marks)
-- [2023] ചെമ്പയുദ്ധവട്ടം എത്ര ത്രത്തിലൂണ്ട്‌ ? ഓരോന്നിന്റെയും വൃത്യാസങ്ങള്‍ ഹഴൂതൂക (4 marks)
-- [2023] ലക്ഷണയ്യക്തങ്ങളായ വാദ്യങ്ങള്‍ എത്ര തരം ? ഗ്ലോകസഹിതം വ്യക്തമാക്കുക (4 marks)
-- [2023] കിര്‍മ്മീരവധം കിര്‍മ്മീരന്‍ കളരിപാഠവും അവതരണ സ്മ്രദായവും വ്യക്തമാക്കൂക (4 marks)
-- [2023] em QEIU YO Mo (4 marks)
-- [2023] ചെമ്പ ഒന്നാം കാലത്തിലുള്ള വട്ടംവെച്ചുകലാശത്തിന്റെ ഘടന, ആട്ടക്കഥ. കഥാപാത്രം, സന്ദര്‍ഭം, പദം എന്നിവ സഹിതം വ്ൃക്തമാക്കൃക.  10, (6 marks)
+- [2023] കല്ലുവഴി സമ്പ്രദായത്തിൽ ചെമ്പട ഒന്നാം കാലം കലാശം, ഇരട്ടി, വട്ടംവെച്ചു കലാശം തുടങ്ങിയവ ഒരുമിച്ച് എടുക്കുന്ന കഥാപാത്രം ഏത് ? ആട്ടക്കഥ, സന്ദർഭം, ഏത് പദം തുടങ്ങിയവ എഴുതുക. (4 marks)
+- [2023] ഇടക്കലാശങ്ങൾ എത്ര തരം ? അവ തമ്മിലുള്ള വ്യത്യാസങ്ങൾ എന്തെല്ലാം ? ഉദാഹരണ സഹിതം എഴുതുക. (4 marks)
+- [2023] കഥകളിയിൽ കഥാപാത്രങ്ങളുടെ രംഗപ്രവേശനം എത്ര തരത്തിലുണ്ട് ? ഓരോന്നിനും ഉദാഹരണസഹിതം എഴുതുക. (4 marks)
+- [2023] ചെമ്പയുദ്ധവട്ടം എത്ര തരത്തിലുണ്ട് ? ഓരോന്നിന്റെയും വ്യത്യാസങ്ങൾ എഴുതുക. (4 marks)
+- [2023] ലക്ഷണയുക്തങ്ങളായ വാദ്യങ്ങൾ എത്ര തരം ? ശ്ലോകസഹിതം വ്യക്തമാക്കുക. (4 marks)
+- [2023] കിർമ്മീരവധം കിർമ്മീരൻ കളരിപാഠവും അവതരണ സമ്പ്രദായവും വ്യക്തമാക്കുക. (4 marks)
+- [2023] കഥകളിയിൽ തേർക്കൂട്ടിക്കെട്ടൽ എടുക്കുന്ന കഥാപാത്രങ്ങൾ സന്ദർഭസഹിതം വിവരിയ്ക്കുക. (6 marks)
+- [2023] ചെമ്പ ഒന്നാം കാലത്തിലുള്ള വട്ടംവെച്ചുകലാശത്തിന്റെ ഘടന, ആട്ടക്കഥ, കഥാപാത്രം, സന്ദർഭം, പദം എന്നിവ സഹിതം വ്യക്തമാക്കുക. (6 marks)
+- [2023] “നൃത്തത്തിൽ ഒതുങ്ങി നില്ലാതെ നാട്യത്തിൽ നിറഞ്ഞു നില്ലുന്ന രചനയാണ് നളചരിതം”. വിശദമാക്കുക. (6 marks)
 
 ## 3. Kathakali: percussion (melam)
 
@@ -124,6 +131,10 @@ mindmap
 - Sabdavarnana melam: percussion depicting sounds – Hanuman's leap, Narakasura's roar.
 - Chempa yuddha vattam: battle sequences in chempa tala with set drumming patterns.
 - Thayambaka structure: pathikaalam → kooru → idavattam → idanila → irikita – gradual increase in tempo; schools – Malamakkavu and Palakkad.
+
+### Mnemonic
+
+> Kathakali's melam in four - Chenda (struck with a stick, carries the male and the vigorous), Maddalam (hands, carries the lyrical and the female), Chengila (gong, held by the lead singer and keeps the tala), Ilathalam (cymbals, held by the second singer): 'Stick, Hands, Gong, Cymbals'.
 
 ### Mind map
 
@@ -146,9 +157,8 @@ mindmap
 
 ### Past questions (practice)
 
-- [2023] തായന്പകയുടെ അടിസ്ഥാന ഘടനശൈലികളെ ആസ്തദമാക്കി വിശദീകരിയ്ക്കുക (6 marks)
-- [2023] ഥകളിയില്‍ തേരകൂട്ടികക്കെട്ടല്‍ എടുക്കുന്ന കഥാപാത്രങ്ങള്‍ സന്ദര്‍ഭസഹിതം വിവരിയ്ക്കുക (6 marks)
-- [2023] കഥകളിയിലെ അവനദ്ധവാദ്യങ്ങള്‍ കഥാപാത്രങ്ങളുടെ സ്വഭാവരൂപീകരണത്തിന്‌ വഹിക്കുന്ന പടം വിശദമാക്കുക (6 marks)
+- [2023] തായമ്പകയുടെ അടിസ്ഥാന ഘടനശൈലികളെ ആസ്പദമാക്കി വിശദീകരിയ്ക്കുക. (6 marks)
+- [2023] കഥകളിയിലെ അവനദ്ധവാദ്യങ്ങൾ കഥാപാത്രങ്ങളുടെ സ്വഭാവരൂപീകരണത്തിന് വഹിക്കുന്ന പങ്ക് വിശദമാക്കുക. (6 marks)
 
 ## 4. Kathakali: history and reforms
 

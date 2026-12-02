@@ -2,7 +2,7 @@
 
 - **Past papers analysed:** 1 (2021)
 - **Past questions extracted:** 17
-- **Syllabus:** not published separately; topics are taken from past papers
+- **Syllabus:** http://www.keralapsc.gov.in/sites/default/files/2020-12/ba.pdf
 
 ## Exam pattern
 
@@ -16,6 +16,23 @@ Assistant Professor (Collegiate Education) descriptive paper: about 20 questions
 4. Revise each topic 1, 3, 7, 14 and 30 days after first study (spaced repetition). The schedule below does this for you.
 5. Every 5th day, write timed answers to mixed past questions (interleaving + exam rehearsal).
 See [METHOD.md](../../METHOD.md) for the science behind this.
+
+## Official syllabus coverage
+
+The PSC publishes a syllabus for this post (10 units). All 10 units have appeared in a past paper; nothing in the syllabus is untested.
+
+| # | Syllabus unit | Past questions | Notes in this guide |
+|---|---|---|---|
+| 1 | Principles of Management and Organisational Behaviour | 5 | Management, HR and organisational behaviour |
+| 2 | Business Research Methods | 8 | Finance, marketing, IT and research |
+| 3 | Operations Management | 4 | Operations and quality |
+| 4 | Human Resource Management | 5 | Management, HR and organisational behaviour |
+| 5 | Marketing Management | 8 | Finance, marketing, IT and research |
+| 6 | Business Accounting and Financial Management | 8 | Finance, marketing, IT and research |
+| 7 | Management Information Systems | 8 | Finance, marketing, IT and research |
+| 8 | Strategic Management | 5 | Management, HR and organisational behaviour |
+| 9 | Quantitative Techniques and Operations Research | 4 | Operations and quality |
+| 10 | Managerial Economics and Business Laws | 5 | Management, HR and organisational behaviour |
 
 ## Topics ranked by past-paper weight
 
@@ -34,6 +51,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - SDLC: planning, analysis, design, development, testing, implementation, maintenance.
 - Tests of sound measurement: validity, reliability, practicality.
 - APA journal reference: Author, A. A. (Year). Title of article. Journal Name, volume(issue), pages. https://doi.org/...
+
+### Mnemonic
+
+> Marketing's 4 Ps became 7 for services by adding People, Process and Physical evidence: 'Product, Price, Place, Promotion, People, Process, Proof'. In finance, remember that value comes from discounted future cash flow, so every valuation question is really a question about the discount rate.
 
 ### Mind map
 
@@ -71,6 +92,10 @@ mindmap
 - MRP inputs: master production schedule, bill of materials, inventory status file; needs accurate data, lead times, computer system.
 - TQM elements: customer focus, continuous improvement (kaizen), employee involvement, process approach, fact-based decisions, supplier partnership.
 - Simulation steps: define problem → build model → validate → design experiments → run → analyse → implement.
+
+### Mnemonic
+
+> Deming's improvement loop is PDCA - Plan, Do, Check, Act - and his quality chain reads 'improve quality, costs fall, productivity rises, market grows, you stay in business'. Six Sigma's own loop is DMAIC: Define, Measure, Analyse, Improve, Control.
 
 ### Mind map
 
