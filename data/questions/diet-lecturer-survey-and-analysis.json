@@ -11,6 +11,17 @@
   "exam_date": "26.10.2023"
  },
  {
+  "n": 2,
+  "marks": 4,
+  "text": "What kind of challenges do a teacher face in VLE's (Virtual Learning Environment) ?",
+  "id": "2023-097-q2",
+  "ml": "",
+  "paper": "2023-097-lecturer-in-survey-and-analysis-diet",
+  "year": "2023",
+  "exam": "Lecturer in Survey and Analysis (DIET)",
+  "exam_date": "26.10.2023"
+ },
+ {
   "n": 3,
   "marks": 4,
   "text": "List the main Educational Philosophical contributions of Mahatma Gandhi and Socrates",
@@ -57,7 +68,7 @@
  {
   "n": 7,
   "marks": 6,
-  "text": "How cana teacher make use of ICT for inclusive education ?",
+  "text": "How can a teacher make use of ICT for inclusive education ?",
   "ml": "",
   "id": "2023-097-q7",
   "paper": "2023-097-lecturer-in-survey-and-analysis-diet",
@@ -68,7 +79,7 @@
  {
   "n": 8,
   "marks": 6,
-  "text": "List the barriers on Social change in india in the present context",
+  "text": "List the barriers on Social change in India in the present context.",
   "ml": "",
   "id": "2023-097-q8",
   "paper": "2023-097-lecturer-in-survey-and-analysis-diet",
@@ -101,7 +112,7 @@
  {
   "n": 11,
   "marks": 4,
-  "text": "What challenges might arise in implementing continuous and comprehensive evaluation ¢",
+  "text": "What challenges might arise in implementing continuous and comprehensive evaluation ?",
   "ml": "",
   "id": "2023-097-q11",
   "paper": "2023-097-lecturer-in-survey-and-analysis-diet",
@@ -134,7 +145,7 @@
  {
   "n": 14,
   "marks": 4,
-  "text": "What are the characteristics of good assessment tool 7",
+  "text": "What are the characteristics of good assessment tool ?",
   "ml": "",
   "id": "2023-097-q14",
   "paper": "2023-097-lecturer-in-survey-and-analysis-diet",
@@ -189,7 +200,7 @@
  {
   "n": 19,
   "marks": 6,
-  "text": "Explain the formula used to calculate the standard error for the mean and discuss how sample size influences the magnitude of the standard errar",
+  "text": "Explain the formula used to calculate the standard error for the mean and discuss how sample size influences the magnitude of the standard error.",
   "ml": "",
   "id": "2023-097-q19",
   "paper": "2023-097-lecturer-in-survey-and-analysis-diet",
