@@ -54,6 +54,10 @@ The PSC publishes a syllabus for this post (10 units). 9 of the 10 units have ap
 - Differential amplifier gain: Vo = (Rf/R1)(V2 − V1) with matched resistors.
 - Legendre expansion: P0 = 1, P1 = x, P2 = (3x² − 1)/2.
 
+### Mnemonic
+
+> Laser action needs three things - a population inversion, a pump, and an optical resonator - and the output is Monochromatic, Coherent, Collimated and Intense: 'Monks Can Climb Inside'. In fibre optics, light stays in because the core's refractive index exceeds the cladding's, giving total internal reflection.
+
 ### Mind map
 
 ```mermaid
@@ -96,6 +100,10 @@ mindmap
 - Mössbauer: recoil-free emission/absorption of γ-rays in solids.
 - Gyromagnetic ratio γ = μ/L; for electron spin μ = −g(e/2m)S.
 
+### Mnemonic
+
+> Three statistics and who obeys them - Maxwell-Boltzmann for classical distinguishable particles, Bose-Einstein for integer-spin bosons (any number per state), Fermi-Dirac for half-integer-spin fermions (one per state): 'Classical crowds, Bosons bunch, Fermions forbid'.
+
 ### Mind map
 
 ```mermaid
@@ -130,6 +138,10 @@ mindmap
 - Canonical transformation test: Poisson bracket {Q, P} = 1.
 - Conservative force: ∇ × F = 0.
 - Infinite well: En = n²π²ℏ²/(2ma²); ⟨E⟩ = Σ |cn|² En.
+
+### Mnemonic
+
+> The three formulations of mechanics - Newtonian (forces), Lagrangian (L = T − V, energy and coordinates), Hamiltonian (H = T + V, phase space): 'Force, Difference, Sum'. In quantum mechanics the whole subject is one equation plus one interpretation: Schrodinger gives the amplitude, Born's rule makes its square the probability.
 
 ### Mind map
 

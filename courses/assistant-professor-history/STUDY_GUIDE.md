@@ -53,6 +53,10 @@ The PSC publishes a syllabus for this post (10 units). all 10 units have appeare
 - Glorious Revolution 1688: bloodless replacement of James II by William and Mary; Bill of Rights 1689; parliamentary supremacy – 'glorious' for Protestants and Parliament, not for Irish Catholics or Jacobites.
 - NAM (1961 Belgrade; Nehru, Nasser, Tito, Sukarno, Nkrumah): independence of foreign policy; relevance today – Global South voice, multipolarity.
 
+### Mnemonic
+
+> The Gandhian mass movements in order - Champaran 1917, Kheda and Ahmedabad 1918, Rowlatt and Jallianwala 1919, Non-cooperation 1920-22, Civil disobedience and Dandi 1930, Quit India 1942: 'Champaran Khedа Rowlatt, Non-cooperation Dandi Quit'.
+
 ### Mind map
 
 ```mermaid
@@ -86,6 +90,10 @@ mindmap
 - Vijayanagar land tenure: amaram (nayaka grants for military service), brahmadeya, devadana, bhandaravada (crown lands).
 - Chalukyan polity: monarchical with feudatories (samantas) – not highly centralised.
 
+### Mnemonic
+
+> Delhi's five dynasties in order - Slave, Khilji, Tughlaq, Sayyid, Lodi: 'Slaves Killed Tughlaq's Sayyid Lodge'. Mughals - Babur, Humayun, Akbar, Jahangir, Shah Jahan, Aurangzeb: 'Baboons Hunt And Jump Showing Ability'.
+
 ### Mind map
 
 ```mermaid
@@ -118,6 +126,10 @@ mindmap
 - Kerala socio-religious reform: caste, untouchability, temple entry, education, women's rights – SNDP, NSS, Yogakshema Sabha, SJPS, Vakkom Moulavi.
 - Kerala model of development: high social indicators; sustainability concerns – fiscal stress, unemployment, ageing, environmental limits.
 
+### Mnemonic
+
+> Kerala's big dates - Perumal era ends about 1124, Vasco da Gama 1498, Kunjali Marakkar's resistance through the 1500s, Dutch take Kochi 1663, Mysore invasion 1766, Channar revolt 1822-59, temple entry at Vaikom 1924-25 and the Proclamation 1936, Punnapra-Vayalar 1946, state formed 1 November 1956.
+
 ### Mind map
 
 ```mermaid
@@ -148,6 +160,10 @@ mindmap
 - St Augustine: providential, linear history (City of God); Ibn Khaldun (Muqaddimah): asabiyyah, cyclical rise and fall of dynasties, critical method.
 - Colonial historians (Mill, Elliot & Dowson): Orientalist bias, justify rule, 'despotic' India.
 - Frankfurt School (Adorno, Horkheimer, Habermas): critical theory, culture industry, critique of instrumental reason – influenced social history.
+
+### Mnemonic
+
+> Schools of Indian history in order of appearance - Colonial or imperialist, Nationalist, Marxist, Cambridge, Subaltern, Postcolonial: 'Colonists Nationalised Marx, Cambridge Spoke Post'. Each school is identified by what it treats as the engine: race, nation, class, patronage, the people, discourse.
 
 ### Mind map
 

@@ -77,6 +77,10 @@ mindmap
 - Koeppen dry climates (B): BWh, BWk (desert), BSh, BSk (steppe).
 - Pelagic deposits: terrigenous vs pelagic – red clay, oozes (calcareous: globigerina, pteropod; siliceous: diatom, radiolarian).
 
+### Mnemonic
+
+> Atmosphere upwards - Troposphere, Stratosphere, Mesosphere, Thermosphere, Exosphere: 'The Stars Must Through Expand', and only the lowest makes weather. Rock cycle in three families: igneous from melt, sedimentary from deposition, metamorphic from heat and pressure.
+
 ### Mind map
 
 ```mermaid
@@ -295,6 +299,10 @@ mindmap
 - Formative (for learning, continuous, feedback) vs summative (of learning, end of term).
 - Characteristics of a good test: validity, reliability, objectivity, usability, discrimination.
 - CCE: scholastic + co-scholastic, continuous and comprehensive; tools – portfolio, rubric, anecdotal record, checklist.
+
+### Mnemonic
+
+> Assessment of, for and as learning - of learning judges at the end, for learning guides while teaching, as learning has the pupil judge their own work: 'Judge, Guide, Reflect'. A tool must be valid, reliable, objective, usable and comprehensive, and validity is the one quality you cannot trade away.
 
 ### Mind map
 

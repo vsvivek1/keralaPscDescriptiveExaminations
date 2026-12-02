@@ -15,6 +15,7 @@ topics:
       Sources: [chemical, organic, bio, nano]
       Methods: [STCR, soil health card, SSNM]
   - name: Cropping systems and integrated farming
+    mnemonic: "Intensity in one line: multiple cropping is more crops a year on the same land, intercropping is more crops at the same time in the same field, and relay cropping overlaps the two. Kerala's own answer is the homestead: coconut above, pepper climbing it, banana and tuber below."
     keywords: [multi-tier, multitier, intercrop, farming system, integrated farming, pokkali, crop]
     points:
       - "Multi-tier cropping (homesteads, coconut gardens): crops of different heights, rooting depths and light needs (coconut + pepper + banana + ginger)."
@@ -25,12 +26,14 @@ topics:
       Systems: [intercropping, multi-tier, IFS]
       Kerala: [Pokkali, homesteads, Kole lands]
   - name: Weed and pest management
+    mnemonic: "Five ways to fight a weed or pest - Cultural, Mechanical, Biological, Chemical, Legal: 'Can My Bullock Cart Legally?'. And the rule that decides when to act: spray at the economic threshold, not at the first insect."
     keywords: [weed, biological, ipm, pest]
     points:
       - "Biological weed control: Zygogramma bicolorata (Parthenium), Neochetina weevils (water hyacinth), Cyrtobagous salviniae (Salvinia), Cactoblastis (Opuntia)."
     mindmap:
       Methods: [cultural, mechanical, chemical, biological]
   - name: Water, soil and irrigation management
+    mnemonic: "Soil water from wet to dry: Saturation, Field capacity, Permanent wilting point, Hygroscopic - 'Soaked, Full, Parched, Hard'. Only the gap between field capacity and wilting point is available to the plant."
     keywords: [irrigation, water, soil, alkalin, acidity, salt, conservation]
     points:
       - "Irrigation scheduling approaches: soil moisture depletion (tensiometer), climatological (IW/CPE ratio), plant indices (critical stages, leaf water potential), sensor-based."
@@ -40,6 +43,7 @@ topics:
       Water: [scheduling, micro-irrigation, harvesting]
       Soil: [acidity, salinity, sodicity, conservation]
   - name: Climate, carbon farming and agro-meteorology
+    mnemonic: "Four greenhouse culprits of farming - Carbon dioxide from tillage, Methane from paddy and cattle, Nitrous oxide from urea, and black carbon from residue burning: 'Cultivate, Moo, Nitrogen, Burn'."
     keywords: [climate, global warming, carbon, weather]
     points:
       - "Carbon farming: practices that capture carbon in soil and biomass – agroforestry, cover crops, minimum tillage, biochar, organic manures; Kerala's carbon-neutral farm initiative (Aluva State Seed Farm, 2022)."
@@ -48,6 +52,7 @@ topics:
       Climate risk: [heat, drought, floods]
       Responses: [carbon farming, advisories, insurance]
   - name: Biodiversity, forest and environmental laws
+    mnemonic: "India's green statutes in date order - Wildlife 1972, Forest Conservation 1980, Environment Protection 1986, Biological Diversity 2002, Forest Rights 2006: 'Wild Forests Explode Before Rights' (72, 80, 86, 02, 06)."
     keywords: [biodiversity, conservation, forest conservation, national biodiversity, solid waste, in-situ, ex-situ]
     points:
       - "In-situ (national parks, biosphere reserves, sacred groves) vs ex-situ (gene banks, botanical gardens, seed banks)."

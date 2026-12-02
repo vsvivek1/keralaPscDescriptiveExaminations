@@ -20,6 +20,7 @@ topics:
       Structural Marxism: [Althusser]
       Contemporary: [Giddens]
   - name: "Indian society, family and caste"
+    mnemonic: "Caste's defining features after Ghurye - segmental division, hierarchy, restrictions on food and social intercourse, civil and religious disabilities, lack of free choice of occupation, endogamy: six marks, and endogamy is the one that keeps the system reproducing itself. Srinivas adds the moving parts: sanskritisation, westernisation, dominant caste."
     keywords: [joint family, collateral, karve, clan exogamy, nuclear family, parsons, caste, scheduled caste, mobility, higher education]
     points:
       - "Collateral joint family: brothers and their families living together."
@@ -31,6 +32,7 @@ topics:
       Caste: [mobility, dominant caste, modern reality]
       Education: [higher education issues]
   - name: "Research methods"
+    mnemonic: "The research sequence - Problem, Review, Hypothesis, Design, Sampling, Data collection, Analysis, Report: 'Proper Research Has Definite Steps, Data, Analysis, Report'. Reliability is consistency, validity is accuracy; a bathroom scale three kilos out is perfectly reliable and entirely invalid."
     keywords: ['ex-?post', 't-?test', survey, measurement, reliability, kirk, discourse, research design, longitudinal]
     points:
       - "Ex post facto research: studies effect after it occurred; no manipulation of independent variable."

@@ -11,6 +11,7 @@ topics:
       Ancient: [Egypt, Mesopotamia, China]
       Greece: [Archaic, Classical, Hellenistic]
   - name: "Art history: medieval to Rococo (Western)"
+    mnemonic: "Western periods in order - Early Christian and Byzantine, Romanesque, Gothic, Renaissance (Early, High, Mannerist), Baroque, Rococo, Neoclassical: 'Byzantine Romans Go Renaissance, Baroque Rococo Neoclassical'. The pivot to remember is linear perspective, codified by Brunelleschi and Alberti in the early 1400s."
     keywords: [byzantine, roman, medieval, dark age, gothic, renaissance, fresco, northern renaissance, michelangelo, bernini, baroque, rococo, david]
     points:
       - "Byzantine vs Roman architecture: domes on pendentives (Hagia Sophia), mosaics, centralised plan, spiritual interior vs Roman arches, concrete, basilicas, civic buildings."
@@ -37,6 +38,7 @@ topics:
       Avant-garde: [Cubism, Futurism, Dada]
       Contemporary: [Pop, Conceptual, installation, performance]
   - name: "Indian art: ancient and medieval sculpture and painting"
+    mnemonic: "The temple styles by shape of the superstructure - Nagara in the north with a curvilinear sikhara, Dravida in the south with a stepped pyramidal vimana, Vesara a blend in the Deccan: 'North curves, South steps, Deccan blends'. The schools of early sculpture: Gandhara (Greco-Roman, grey schist), Mathura (red sandstone, indigenous), Amaravati (white limestone, narrative)."
     keywords: [sanchi, torana, sarnath, buddha, elephanta, ellora, kailash, nataraja, chola, pallava, khajuraho, konark, mughal, pahari, miniature, mural, kerala, pallav, chalukya, ajanta]
     points:
       - "Sanchi toranas (Satavahana, 1st c. BCE): Jataka tales, aniconic Buddha (tree, wheel, stupa)."
@@ -50,6 +52,7 @@ topics:
       Temples: [Ellora, Pallava, Chola, Khajuraho, Konark]
       Painting: [Mughal, Pahari, Kerala murals]
   - name: "Indian art: modern and contemporary"
+    mnemonic: "Modern Indian art in sequence - company painting, the colonial art schools, Ravi Varma's academic realism, the Bengal School's revivalism under Abanindranath, the Santiniketan group, the Progressive Artists' Group of 1947, the Baroda narrative school, then contemporary installation and new media: 'Company, School, Varma, Bengal, Progressives, Baroda, Now'."
     keywords: [ravi varma, company painting, progressive, collective, 'k\.?g\.? subramanyan', nilima, sheikh, mrinalini, contemporary indian, radical, 1980, 1940, bengal school]
     points:
       - "Raja Ravi Varma: oil painting, academic realism, Puranic themes, oleograph press (1894) – first professional modern artist."

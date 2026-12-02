@@ -61,6 +61,10 @@ The PSC publishes a syllabus for this post (10 units). 7 of the 10 units have ap
 - Weierstrass approximation: if ∫ f(x)xⁿ dx = 0 for all n then f ≡ 0.
 - Picard's theorem gives uniqueness for IVPs with Lipschitz right-hand side.
 
+### Mnemonic
+
+> The three big consequences of compactness and completeness - Heine-Borel, Bolzano-Weierstrass, Cauchy convergence - all say the same thing in different clothes: 'closed and bounded means no escape'. In complex analysis, analytic means infinitely differentiable, which is why Cauchy's theorem makes every contour integral of an analytic function on a simply connected domain zero.
+
 ### Mind map
 
 ```mermaid
@@ -109,6 +113,10 @@ mindmap
 - ℤ[i] is a UFD; 10 = (3+i)(3−i) = 2×5 is not non-unique factorisation (associates of the same Gaussian primes).
 - Linear congruence ax ≡ b (mod m) solvable iff gcd(a,m) | b; number of solutions = gcd.
 
+### Mnemonic
+
+> The algebraic ladder, each step adding one axiom - Group, Ring, Integral domain, Field: 'Groups Ring In Fields'. Lagrange's theorem is the one to reach for first in any finite group question: the order of a subgroup divides the order of the group.
+
 ### Mind map
 
 ```mermaid
@@ -150,6 +158,10 @@ mindmap
 - Maths knowledge a priori (Kant): known independently of experience through reason; contrast empiricist view.
 - Spiral curriculum: revisit concepts with increasing depth (Bruner – any subject can be taught in some honest form to any child).
 - Process abilities: problem solving, reasoning, communication, connections, representation.
+
+### Mnemonic
+
+> Three philosophies of mathematics - Logicism (Frege and Russell, maths is logic), Formalism (Hilbert, maths is a game of symbols), Intuitionism (Brouwer, maths is a mental construction): 'Logic, Letters, Thought'. Bloom's revised levels for setting questions - Remember, Understand, Apply, Analyse, Evaluate, Create.
 
 ### Mind map
 
@@ -454,6 +466,10 @@ mindmap
 - Formative (for learning, continuous, feedback) vs summative (of learning, end of term).
 - Characteristics of a good test: validity, reliability, objectivity, usability, discrimination.
 - CCE: scholastic + co-scholastic, continuous and comprehensive; tools – portfolio, rubric, anecdotal record, checklist.
+
+### Mnemonic
+
+> Assessment of, for and as learning - of learning judges at the end, for learning guides while teaching, as learning has the pupil judge their own work: 'Judge, Guide, Reflect'. A tool must be valid, reliable, objective, usable and comprehensive, and validity is the one quality you cannot trade away.
 
 ### Mind map
 

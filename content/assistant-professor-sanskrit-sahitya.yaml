@@ -5,6 +5,7 @@ exam_pattern: >-
   sometimes with research methodology and higher-education pedagogy.
 topics:
   - name: "Sahitya: kavya and rupaka"
+    mnemonic: "रूपकस्य दश भेदाः (दशरूपकम्) - नाटकं प्रकरणं भाणः प्रहसनं डिमः व्यायोगः समवकारः वीथी अङ्कः ईहामृगः. नाटकस्य पञ्च सन्धयः - मुखं प्रतिमुखं गर्भो विमर्शो निर्वहणम्."
     keywords: [रघुवंश, शिशुपाल, मेघदूत, कुमारसम्भव, नायक, रूपक, दशरूपक, प्रकृति, शृङ्गार, swat, '.']
     points:
       - "रघुवंशे चतुर्दशसर्गे सीतापरित्यागः, सीतायाः रामं प्रति सन्देशः।"
@@ -17,6 +18,7 @@ topics:
       खण्डकाव्यम्: [मेघदूतम्]
       रूपकम्: [दशरूपकम्, नायकप्रकृतयः]
   - name: "Sahitya: poetics (alankara sastra)"
+    mnemonic: "काव्यात्मविषये षट् सम्प्रदायाः - रसः अलङ्कारः रीतिः ध्वनिः वक्रोक्तिः औचित्यम्: 'रस अलङ्कार रीति, ध्वनि वक्रोक्ति औचित्य'. भरतस्य रससूत्रम् - विभावानुभावव्यभिचारिसंयोगाद् रसनिष्पत्तिः."
     keywords: [विभाव, अनुभाव, रस, रसगङ्गाधर, रसगंगाधर, काव्यस्य, विश्वनाथ, मम्मट, गुणीभूत, व्यङ्ग्य, काव्यफल]
     points:
       - "रससूत्रम् (भरतः): विभावानुभावव्यभिचारिसंयोगाद्रसनिष्पत्तिः।"
@@ -28,6 +30,7 @@ topics:
       ध्वनिः: [आनन्दवर्धनः, मम्मटः]
       लक्षणानि: [विश्वनाथः, जगन्नाथः]
   - name: "Sahitya: linguistics, Vedic and philosophy"
+    mnemonic: "षड् वेदाङ्गानि - शिक्षा कल्पो व्याकरणं निरुक्तं छन्दो ज्योतिषम्: 'Sound, Sacrifice, Structure, Sense, Song, Sky'. षड् दर्शनानि जोडीषु - सांख्य-योग, न्याय-वैशेषिक, मीमांसा-वेदान्त."
     keywords: [semantic, fortunatov, patyuh, deep structure, brahmana, textual criticism, कठोपनिषद, श्रेय, सांख्य, शासक, आङ्मर्यादा, सूत्र]
     points:
       - "Semantic change types: widening, narrowing, amelioration, pejoration, metaphor (shift)."

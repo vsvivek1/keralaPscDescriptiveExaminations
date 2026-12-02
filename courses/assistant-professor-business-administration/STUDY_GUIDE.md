@@ -52,6 +52,10 @@ The PSC publishes a syllabus for this post (10 units). all 10 units have appeare
 - Tests of sound measurement: validity, reliability, practicality.
 - APA journal reference: Author, A. A. (Year). Title of article. Journal Name, volume(issue), pages. https://doi.org/...
 
+### Mnemonic
+
+> Marketing's 4 Ps became 7 for services by adding People, Process and Physical evidence: 'Product, Price, Place, Promotion, People, Process, Proof'. In finance, remember that value comes from discounted future cash flow, so every valuation question is really a question about the discount rate.
+
 ### Mind map
 
 ```mermaid
@@ -88,6 +92,10 @@ mindmap
 - MRP inputs: master production schedule, bill of materials, inventory status file; needs accurate data, lead times, computer system.
 - TQM elements: customer focus, continuous improvement (kaizen), employee involvement, process approach, fact-based decisions, supplier partnership.
 - Simulation steps: define problem → build model → validate → design experiments → run → analyse → implement.
+
+### Mnemonic
+
+> Deming's improvement loop is PDCA - Plan, Do, Check, Act - and his quality chain reads 'improve quality, costs fall, productivity rises, market grows, you stay in business'. Six Sigma's own loop is DMAIC: Define, Measure, Analyse, Improve, Control.
 
 ### Mind map
 

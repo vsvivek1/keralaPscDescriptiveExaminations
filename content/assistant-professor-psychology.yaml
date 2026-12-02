@@ -20,6 +20,7 @@ topics:
       Intelligence: [PASS, emotional intelligence]
       Learning and memory: [reinforcement, memory systems]
   - name: "Personality, social and clinical psychology"
+    mnemonic: "The Big Five personality factors spell OCEAN - Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism. In clinical work the diagnostic manuals are DSM-5-TR (American, categorical) and ICD-11 (WHO, used in India), and the exam asks you to name which one you are citing."
     keywords: [personal construct, kelly, hierarchy of needs, maslow, psychoanalys, freud, milgram, prejudice, discrimination, psychotherap, neurotic, psychotic, neurodevelopmental]
     points:
       - "Kelly's personal construct theory: people as scientists, bipolar constructs, Rep test; critique – neglects emotion."
@@ -32,6 +33,7 @@ topics:
       Social: [Milgram, prejudice]
       Clinical: [disorders, psychotherapies]
   - name: "Psychological research and measurement"
+    mnemonic: "A test must be Reliable, Valid, Standardised and have Norms: 'Really Valid Students Need Norms'. And the order matters - a test can be reliable without being valid, but never valid without being reliable."
     keywords: [validity, reliability, 'non-?experimental', design, research]
     points:
       - "Validity types: content, criterion (concurrent, predictive), construct (convergent, discriminant), face; reliability is necessary but not sufficient for validity."

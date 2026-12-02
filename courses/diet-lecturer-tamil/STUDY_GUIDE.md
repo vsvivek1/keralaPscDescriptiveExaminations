@@ -38,6 +38,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - நாட்டுப்புறக் கதைப்பாடல் அமைப்பு: காப்பு, வரலாறு, நிகழ்ச்சி, முடிவு, வாழி.
 - கணினி வழித் தமிழ் கற்றல்: தமிழ் இணையக் கல்விக்கழகம், மின்னூல்கள், செயலிகள்.
 
+### Mnemonic
+
+> மொழித் திறன்கள் நான்கு, கற்றல் வரிசையில் - கேட்டல், பேசுதல், படித்தல், எழுதுதல்: 'கேள், பேசு, படி, எழுது'. முதல் இரண்டு இயல்பாக வருகின்றன, பின் இரண்டே கற்பிக்கப்பட வேண்டியவை.
+
 ### Mind map
 
 ```mermaid
@@ -297,6 +301,10 @@ mindmap
 - Formative (for learning, continuous, feedback) vs summative (of learning, end of term).
 - Characteristics of a good test: validity, reliability, objectivity, usability, discrimination.
 - CCE: scholastic + co-scholastic, continuous and comprehensive; tools – portfolio, rubric, anecdotal record, checklist.
+
+### Mnemonic
+
+> Assessment of, for and as learning - of learning judges at the end, for learning guides while teaching, as learning has the pupil judge their own work: 'Judge, Guide, Reflect'. A tool must be valid, reliable, objective, usable and comprehensive, and validity is the one quality you cannot trade away.
 
 ### Mind map
 

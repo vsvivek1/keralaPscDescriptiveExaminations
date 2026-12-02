@@ -6,6 +6,7 @@ exam_pattern: >-
 include: [_shared/carnatic-music.yaml]
 topics:
   - name: "Vocal music: forms, prosody and voice"
+    mnemonic: "A kriti's three parts - Pallavi, Anupallavi, Charanam - and the decorations that may be added: chittaswara, swarasahitya, sangati, madhyamakala. The concert order (kutcheri paddhati) runs varnam, kritis, the main raga with alapana, niraval and swarakalpana, then tani avartanam, then the tukkada pieces."
     keywords: [prosody, prasa, yati, vocal, voice, sahitya, appropriateness, rare janya]
     points:
       - "Musical prosody (dhatu–mathu): prasa (dvitiyakshara prasa), anuprasa, yati, antyaprasa; sahitya fits the tala and syllables."

@@ -6,6 +6,7 @@ exam_pattern: >-
 include: [_shared/teacher-education.yaml]
 topics:
   - name: "Geography: geomorphology and climatology"
+    mnemonic: "Davis's cycle of erosion runs Youth, Maturity, Old age, with Penck and King as the rival models. Atmosphere upwards - Troposphere, Stratosphere, Mesosphere, Thermosphere, Exosphere: 'The Stars Must Through Expand', and only the troposphere makes weather."
     keywords: [caldera, basalt, davis, cycle of erosion, cave, swinnerton, gardner, alluvi, arid, wind, homer, orographic, cyclone, lapse rate, atmosphere, monsoon, climate]
     points:
       - "Davis' normal cycle of erosion: structure, process, stage; youth, maturity, old age → peneplain."
@@ -19,6 +20,7 @@ topics:
       Atmosphere: [structure, lapse rate, cyclones]
       Monsoon: [orographic rain, climate change]
   - name: "Geography: oceanography, hydrology and environment"
+    mnemonic: "Ocean floor in four steps out from land - Continental shelf, slope, rise, abyssal plain, then the trench: 'Shelf, Slope, Rise, Abyss, Trench'. Salinity averages 35 parts per thousand, highest in the enclosed hot seas, lowest where great rivers or ice dilute it."
     keywords: [salinity, ocean, aquifer, acquifer, watershed, ecosystem, western ghats, eia]
     points:
       - "Ocean salinity controls: evaporation, precipitation, river inflow, ice melt/freeze, ocean currents, mixing."
@@ -30,6 +32,7 @@ topics:
       Water: [aquifers, watershed]
       Environment: [ecosystems, Western Ghats, EIA]
   - name: "Geography: human, economic and urban geography"
+    mnemonic: "Demographic transition in four stages - high birth high death, high birth falling death, falling birth low death, low both: 'Both high, Death falls, Birth falls, Both low'. Kerala is in stage four or five, most of north India in stage three."
     keywords: [central place, k7, urban fringe, whittlesey, agricultur, von thunen, intensity, unbalanced growth, quantitative revolution, nature of geography]
     points:
       - "Christaller's central place theory: K3 marketing, K4 traffic, K7 administrative principle (each higher centre controls 6 lower + itself)."
@@ -43,6 +46,7 @@ topics:
       Development: [unbalanced growth]
       Thought: [quantitative revolution]
   - name: "Geography: cartography, remote sensing and GIS"
+    mnemonic: "Remote sensing's chain - Energy source, Interaction with the target, Sensor, Transmission, Processing, Interpretation, Application: 'Every Image Should Take Proper Interpretation Always'. And the trade-off to quote: higher spatial resolution usually means lower temporal resolution."
     keywords: [projection, gnomonic, geostationary, remote sens, raster, vector, 'pre-?process', land use survey, mapping, gis, research design, citation, bibliography, tools]
     points:
       - "Gnomonic projection: azimuthal, from centre; all great circles straight lines – navigation route planning; heavy distortion away from centre."

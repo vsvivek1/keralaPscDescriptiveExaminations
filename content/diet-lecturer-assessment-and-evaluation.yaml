@@ -6,6 +6,7 @@ exam_pattern: >-
 include: [_shared/teacher-education.yaml]
 topics:
   - name: "Assessment: principles, tools and grading"
+    mnemonic: "Assessment of, for and as learning - of learning is summative and judges, for learning is formative and guides, as learning is the pupil assessing their own work: 'Judge, Guide, Reflect'. A good tool must be valid, reliable, objective, usable and comprehensive, and validity is the one you cannot trade away."
     keywords: [assess, standard score, essay question, likert, objectivity, grading, marking, rubric, behavioural outcome, revised bloom]
     points:
       - "Principles: aligned to objectives, continuous, comprehensive, valid, reliable, fair, feedback-oriented, learner involvement."

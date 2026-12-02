@@ -54,6 +54,10 @@ The PSC publishes a syllabus for this post (10 units). all 10 units have appeare
 - Metal carbonyl CO stretching frequency falls as π-back-donation rises (better σ-donor co-ligands, e.g. phosphines > arsines).
 - Character tables: identify symmetry elements → point group (PH3 is C3v).
 
+### Mnemonic
+
+> Crystal field splitting order for the common ligands (the spectrochemical series) - I⁻ < Br⁻ < Cl⁻ < F⁻ < OH⁻ < H₂O < NH₃ < en < NO₂⁻ < CN⁻ < CO: weak field halides give high spin, strong field cyanide and carbonyl give low spin. 'Iodide Barely Cracks Fields, Only Water, Ammonia, Ethylenediamine, Nitrite, Cyanide, Carbonyl Can'.
+
 ### Mind map
 
 ```mermaid
@@ -92,6 +96,10 @@ mindmap
 - HMO for 1,3-butadiene: E = α ± 1.618β, α ± 0.618β; delocalisation energy 0.472β.
 - Hydroboration–oxidation of terminal alkynes gives aldehydes (anti-Markovnikov).
 
+### Mnemonic
+
+> Which substitution wins: SN1 likes a tertiary carbon, a polar protic solvent and a weak nucleophile and racemises; SN2 likes a primary carbon, a polar aprotic solvent and a strong nucleophile and inverts. 'One is lonely, so it waits for a carbocation; Two is crowded, so it attacks from behind'.
+
 ### Mind map
 
 ```mermaid
@@ -123,6 +131,10 @@ mindmap
 
 - BET isotherm: multilayer adsorption; surface area from monolayer volume.
 - Gibbs–Duhem: Σ ni dμi = 0 at constant T and P.
+
+### Mnemonic
+
+> The four laws of thermodynamics in a line - Zeroth gives temperature, First gives energy, Second gives direction, Third gives an absolute zero: 'Thermometer, Energy, Entropy, Zero'. Gibbs decides everything else: ΔG = ΔH − TΔS, and a reaction is spontaneous only when ΔG is negative.
 
 ### Mind map
 

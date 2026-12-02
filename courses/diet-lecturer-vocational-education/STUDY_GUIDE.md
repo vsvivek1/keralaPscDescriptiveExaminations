@@ -39,6 +39,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - Competency-based curriculum: defined outcomes, modular, practical, industry-linked, flexible pacing.
 - Institution-based vs industry-based (apprenticeship, dual system) models.
 
+### Mnemonic
+
+> India's skilling architecture - National Skills Qualifications Framework with its ten levels, Sector Skill Councils writing the Qualification Packs and National Occupational Standards, assessment by a third-party agency: 'Level, Council, Standard, Assessor'. NEP 2020's target is vocational exposure for every learner from class six.
+
 ### Mind map
 
 ```mermaid
@@ -270,6 +274,10 @@ mindmap
 - Formative (for learning, continuous, feedback) vs summative (of learning, end of term).
 - Characteristics of a good test: validity, reliability, objectivity, usability, discrimination.
 - CCE: scholastic + co-scholastic, continuous and comprehensive; tools – portfolio, rubric, anecdotal record, checklist.
+
+### Mnemonic
+
+> Assessment of, for and as learning - of learning judges at the end, for learning guides while teaching, as learning has the pupil judge their own work: 'Judge, Guide, Reflect'. A tool must be valid, reliable, objective, usable and comprehensive, and validity is the one quality you cannot trade away.
 
 ### Mind map
 

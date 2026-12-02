@@ -48,6 +48,10 @@ The PSC publishes a syllabus for this post (7 units). all 7 units have appeared 
 - BoP disequilibrium remedies: devaluation, deflationary policy, exchange control, import restrictions, export promotion.
 - Indian corporate governance moved from insider (German/Japanese) to Anglo-American outsider model – independent directors, SEBI LODR, Companies Act 2013.
 
+### Mnemonic
+
+> Fayol's five functions of management - Planning, Organising, Staffing (commanding), Coordinating, Controlling: 'POSCC', with his fourteen principles behind them. Research method in one line: a hypothesis is only useful if it is falsifiable and the sampling frame matches the population you claim to describe.
+
 ### Mind map
 
 ```mermaid
@@ -86,6 +90,10 @@ mindmap
 - Behavioural biases: overconfidence, anchoring, herding, loss aversion, mental accounting, disposition effect.
 - Aggressive working-capital financing: short-term funds finance part of permanent current assets – higher return, higher risk.
 
+### Mnemonic
+
+> Risk splits in two - unsystematic risk you can diversify away, systematic risk you cannot, and beta measures only the second. That is why CAPM pays you for beta alone: expected return = risk free rate + beta times the market premium.
+
 ### Mind map
 
 ```mermaid
@@ -118,6 +126,10 @@ mindmap
 - Consolidated balance sheet: mutual owings (inter-company debts, bills) are cancelled; unrealised profit on stock eliminated.
 - Current Cost Accounting: assets at current replacement cost; adjustments – depreciation, cost of sales, monetary working capital, gearing.
 - Transfer pricing bases: market price, cost-based (full, variable, cost-plus), negotiated, dual pricing.
+
+### Mnemonic
+
+> Five heads of income under the Income Tax Act - Salary, House property, Business or profession, Capital gains, Other sources: 'Serving House Businesses Creates Opportunity'. GST in three parts: CGST plus SGST within a state, IGST across states.
 
 ### Mind map
 

@@ -75,6 +75,10 @@ mindmap
 - ಕಂದಪದ್ಯ: ನಾಲ್ಕು ಪಾದ, ಮಾತ್ರಾಗಣ (4 ಮಾತ್ರೆ), ಪೂರ್ವಾರ್ಧ-ಉತ್ತರಾರ್ಧ, ಆದಿಪ್ರಾಸ.
 - ಲಿಂಗ ನಿರ್ಣಯ: ಪುಲ್ಲಿಂಗ, ಸ್ತ್ರೀಲಿಂಗ, ನಪುಂಸಕಲಿಂಗ – ಅರ್ಥಾಧಾರಿತ.
 
+### Mnemonic
+
+> ಕನ್ನಡ ವ್ಯಾಕರಣದ ಮುಖ್ಯ ಭಾಗಗಳು - ವರ್ಣಮಾಲೆ, ಸಂಧಿ, ಸಮಾಸ, ವಿಭಕ್ತಿ, ಕ್ರಿಯಾಪದ, ಅಲಂಕಾರ, ಛಂದಸ್ಸು. ಛಂದಸ್ಸು ಮೂರು - ಅಕ್ಷರಗಣ, ಮಾತ್ರಾಗಣ, ಅಂಶಗಣ; ಸಂಧಿ ಕನ್ನಡದಲ್ಲಿ ಮೂರು - ಲೋಪ, ಆಗಮ, ಆದೇಶ.
+
 ### Mind map
 
 ```mermaid
@@ -296,6 +300,10 @@ mindmap
 - Formative (for learning, continuous, feedback) vs summative (of learning, end of term).
 - Characteristics of a good test: validity, reliability, objectivity, usability, discrimination.
 - CCE: scholastic + co-scholastic, continuous and comprehensive; tools – portfolio, rubric, anecdotal record, checklist.
+
+### Mnemonic
+
+> Assessment of, for and as learning - of learning judges at the end, for learning guides while teaching, as learning has the pupil judge their own work: 'Judge, Guide, Reflect'. A tool must be valid, reliable, objective, usable and comprehensive, and validity is the one quality you cannot trade away.
 
 ### Mind map
 

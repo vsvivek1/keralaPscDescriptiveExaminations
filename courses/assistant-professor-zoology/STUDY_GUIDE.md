@@ -90,6 +90,10 @@ mindmap
 - Mean deviation = Σ|x − x̄|/n; SD = √(Σ(x − x̄)²/n).
 - Biological databases: primary (GenBank, EMBL, DDBJ – sequences), secondary (PROSITE, Pfam), structural (PDB).
 
+### Mnemonic
+
+> Which test to use - t test for two means, ANOVA for more than two, chi-square for counts and categories, correlation for association, regression for prediction: 'Two means t, Many means F, Counts chi, Link r, Predict b'. And p is the probability of the data given the null, never the probability that the null is true.
+
 ### Mind map
 
 ```mermaid
@@ -124,6 +128,10 @@ mindmap
 - Instinctive behaviour: innate, stereotyped, species-specific (fixed action pattern) – e.g. nest building.
 - Wildlife Protection Act 1972: schedules of species, sanctuaries and national parks, hunting ban, NBWL; amended 2022.
 
+### Mnemonic
+
+> The ten per cent law of Lindeman - only about a tenth of the energy at one trophic level reaches the next, which is why food chains rarely run past four or five links and why pyramids of energy are never inverted. Species interactions by who gains: mutualism both, commensalism one and neutral, predation and parasitism one at the other's cost, competition both lose.
+
 ### Mind map
 
 ```mermaid
@@ -153,6 +161,10 @@ mindmap
 
 - Ribosomes: rRNA + protein; 70S (50S + 30S) in prokaryotes, 80S (60S + 40S) in eukaryotes; site of protein synthesis.
 - D-glucose and D-mannose are C-2 epimers; D-galactose is the C-4 epimer of glucose; fructose is a ketohexose.
+
+### Mnemonic
+
+> The four biomolecule families and their monomers - carbohydrates from monosaccharides, proteins from amino acids, lipids from fatty acids and glycerol, nucleic acids from nucleotides: 'Sugars, Acids, Fats, Bases'. Only the last three are true polymers made by condensation with water released.
 
 ### Mind map
 
@@ -209,6 +221,10 @@ mindmap
 - Whittaker's five kingdoms (1969): Monera, Protista, Fungi, Plantae, Animalia; merits – cell type, nutrition; demerits – viruses left out, Monera/Protista mixed.
 - Flight adaptations of birds: streamlined body, feathers, hollow pneumatic bones, keeled sternum, air sacs, no urinary bladder, single ovary.
 
+### Mnemonic
+
+> The taxonomic hierarchy downwards - Kingdom, Phylum, Class, Order, Family, Genus, Species: 'King Philip Came Over For Good Soup'. Binomial nomenclature follows the ICZN: genus capitalised, species not, both italicised, and the law of priority settles every dispute.
+
 ### Mind map
 
 ```mermaid
@@ -233,6 +249,10 @@ mindmap
 
 - Muscle twitch: single contraction after one stimulus – latent, contraction and relaxation periods.
 - Thyroid: T3, T4 (metabolism) and calcitonin (lowers blood Ca); hypo – cretinism, myxoedema; hyper – Graves' disease; iodine lack – goitre.
+
+### Mnemonic
+
+> Muscle contraction in one chain - action potential, calcium out of the sarcoplasmic reticulum, calcium binds troponin, tropomyosin moves, myosin heads grip actin, ATP powers the stroke: 'Signal, Calcium, Troponin, Tropomyosin, Grip, Glide'. The sliding filament theory is Huxley's, and the sarcomere shortens without the filaments themselves shortening.
 
 ### Mind map
 

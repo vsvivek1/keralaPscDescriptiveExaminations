@@ -7,6 +7,7 @@ exam_pattern: >-
 include: [_shared/teacher-education.yaml]
 topics:
   - name: "Ed-tech: philosophy and sociology of education"
+    mnemonic: "Five philosophies and what each makes the curriculum - Idealism (ideas and the classics), Naturalism (the child and nature), Pragmatism (problems and activity), Realism (facts and science), Existentialism (choice): 'Ideas, Nature, Problems, Facts, Choice'. Indian thinkers to pair with them: Tagore naturalism, Gandhi pragmatism through Nai Talim, Aurobindo integral idealism, Krishnamurti freedom."
     keywords: [vedant, philosoph, sree narayana, gandhi, cultural lag, liberalisation, nep]
     points:
       - "Vedanta: unity of self, inner knowledge, guru–shishya dialogue, meditation and self-realisation → reflective, learner-centred pedagogy."
@@ -29,6 +30,7 @@ topics:
       Media: [chalkboard, multimedia, blended]
       Agencies: [CIET, SIET, CEMCA, NMEICT]
   - name: "Ed-tech: digital learning, AI and cyber law"
+    mnemonic: "The levels of technology integration in teaching spell SAMR - Substitution, Augmentation, Modification, Redefinition - and the design frame is ADDIE: Analyse, Design, Develop, Implement, Evaluate. The IT Act 2000 sections to quote are 43A, 66, 66C, 66D, 66E, 67 and 72."
     keywords: [cyber, it act, virtual librar, web resource, ai, artificial, robot, 'e-?learning', mooc, swayam]
     points:
       - "IT Act 2000: legal recognition of e-records and digital signatures, cyber offences, CERT-In; 2008 amendment added Sec 66A (struck down 2015, Shreya Singhal), 66C identity theft, 66E privacy, 66F cyber terrorism."

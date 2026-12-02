@@ -6,6 +6,7 @@ exam_pattern: >-
 include: [_shared/teacher-education.yaml]
 topics:
   - name: "Maths: algebra, functions and relations"
+    mnemonic: "A relation is an equivalence relation only if it is Reflexive, Symmetric and Transitive: 'RST'. A function is one-one (injective), onto (surjective) or both (bijective), and only a bijection has an inverse - the single fact most function questions turn on."
     keywords: [function, fog, relation, reflexive, symmetric, number, reciprocal, ages, equation]
     points:
       - "Composite fog(x) = f(g(x)); f = g needs same domain, codomain and rule."
@@ -16,6 +17,7 @@ topics:
       Relations: [equivalence]
       Equations: [linear, quadratic word problems]
   - name: "Maths: arithmetic, geometry and statistics"
+    mnemonic: "The three averages and when each is right - Mean for symmetric data, Median when there are outliers or the data are skewed, Mode for categories. Their relation in a moderately skewed distribution: Mode = 3 Median − 2 Mean."
     keywords: [percent, '%', increase, triangle, area, pyramid, volume, mean, standard deviation, normal, correlation, marks]
     points:
       - "Successive +10% then −10% → net −1%."

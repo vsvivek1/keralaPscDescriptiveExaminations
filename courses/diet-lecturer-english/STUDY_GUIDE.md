@@ -41,6 +41,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - Byron's 'She Walks in Beauty': balanced antithesis (dark and bright), soft musical diction, harmony of inner and outer beauty.
 - Kamala Das's 'An Old Playhouse': marriage as confinement; the husband's ego and lust kill the speaker's selfhood; 'you' is the husband.
 
+### Mnemonic
+
+> The metres by their foot - Iamb (weak-STRONG), Trochee (STRONG-weak), Anapest (weak-weak-STRONG), Dactyl (STRONG-weak-weak), Spondee (STRONG-STRONG): 'I Trod An Dusty Spot'. Scan the line first, name the figure second; a poetry answer that does both is already a pass.
+
 ### Mind map
 
 ```mermaid
@@ -71,6 +75,10 @@ mindmap
 - Wilde's *The Importance of Being Earnest* (1895): satire of Victorian hypocrisy – double lives (Bunburying), marriage as social contract, obsession with appearance and class; epigrams and paradox.
 - Chaucer's *Canterbury Tales*: narrator meets 29 pilgrims at the Tabard Inn, Southwark, on the way to Becket's shrine at Canterbury; General Prologue as a portrait gallery of 14th-century society.
 - Emily Brontë's *Wuthering Heights*: nature (Heights, Heathcliff, wild moors, passion) vs culture (Thrushcross Grange, Lintons, civility); Catherine torn between them.
+
+### Mnemonic
+
+> Aristotle's six parts of tragedy in his own order - Plot, Character, Thought, Diction, Spectacle, Song: 'Plots Can Think Despite Spectacular Songs'. For the novel, name the point of view and the narrative time scheme first; they carry the cheapest marks on any fiction question.
 
 ### Mind map
 
@@ -254,6 +262,10 @@ mindmap
 
 - IC analysis (Bloomfield): split a sentence into its two immediate constituents repeatedly ('The old man | walked slowly'); limits – ambiguity, discontinuous constituents, no labels, fails for some structures (→ phrase-structure and TG grammar).
 
+### Mnemonic
+
+> The method sequence in language teaching - Grammar translation, Direct, Audio-lingual, Situational, Communicative, Task-based, Post-method: 'Grammar, Direct, Audio, Situation, Communicate, Task'. The shift across them is from knowing about the language to doing something with it.
+
 ### Mind map
 
 ```mermaid
@@ -315,6 +327,10 @@ mindmap
 - Formative (for learning, continuous, feedback) vs summative (of learning, end of term).
 - Characteristics of a good test: validity, reliability, objectivity, usability, discrimination.
 - CCE: scholastic + co-scholastic, continuous and comprehensive; tools – portfolio, rubric, anecdotal record, checklist.
+
+### Mnemonic
+
+> Assessment of, for and as learning - of learning judges at the end, for learning guides while teaching, as learning has the pupil judge their own work: 'Judge, Guide, Reflect'. A tool must be valid, reliable, objective, usable and comprehensive, and validity is the one quality you cannot trade away.
 
 ### Mind map
 

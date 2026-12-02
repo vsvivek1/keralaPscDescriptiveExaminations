@@ -55,6 +55,10 @@ The PSC publishes a syllabus for this post (10 units). all 10 units have appeare
 - Wittgenstein (Philosophical Investigations §133): no single method but methods, like therapies.
 - Embodiment (Merleau-Ponty, Butler): one 'does' one's body – lived body, performativity.
 
+### Mnemonic
+
+> The modern line in order - Descartes, Spinoza, Leibniz (rationalists), then Locke, Berkeley, Hume (empiricists), then Kant who joins them: 'Doubt, Substance, Monads; Ideas, Perception, Scepticism; then Synthesis'. Kant's one-line answer: concepts without intuitions are empty, intuitions without concepts are blind.
+
 ### Mind map
 
 ```mermaid
@@ -94,6 +98,10 @@ mindmap
 - Feminist ethics: care ethics (Gilligan, Noddings), critique of male-biased universalism, relational autonomy.
 - Contraposition by limitation: 'All S is P' → 'Some non-P is not S'.
 - Quantification (∀, ∃) allows analysis of internal structure of propositions, relations and multiple generality.
+
+### Mnemonic
+
+> Three families of normative ethics - Consequentialism (judge the outcome), Deontology (judge the act), Virtue ethics (judge the agent): 'Outcome, Act, Agent'. In logic, remember that validity is about form and truth is about content, so a valid argument can have a false conclusion if a premise is false.
 
 ### Mind map
 

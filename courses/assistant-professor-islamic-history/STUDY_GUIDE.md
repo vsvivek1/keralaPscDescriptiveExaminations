@@ -38,6 +38,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - Sanusi movement (Libya, 1837): reformist Sufi order, resisted Italian colonialism (Omar Mukhtar).
 - Operation Ajax (1953): CIA–MI6 coup against Mossadegh after oil nationalisation; restored the Shah.
 
+### Mnemonic
+
+> Four Sunni schools of law by founder - Hanafi, Maliki, Shafi'i, Hanbali, with Hanafi dominant in India; and the Sufi silsilas that mattered here - Chishti, Suhrawardi, Qadiri, Naqshbandi: 'Chishti Came, Suhrawardi Settled, Qadiri Quietly, Naqshbandi Narrowly'.
+
 ### Mind map
 
 ```mermaid
@@ -74,6 +78,10 @@ mindmap
 - Al-Ma'mun's Bayt al-Hikma: translation of Greek works → transmitted to Europe via Spain/Sicily.
 - Ibn al-Haytham's Kitab al-Manazir (Book of Optics): experimental method, vision theory.
 
+### Mnemonic
+
+> The four rightly guided caliphs in order - Abu Bakr, Umar, Uthman, Ali: 'A U U A'. The five pillars - Shahada, Salat, Zakat, Sawm, Hajj: 'Say, Pray, Pay, Fast, Travel'.
+
 ### Mind map
 
 ```mermaid
@@ -109,6 +117,10 @@ mindmap
 - Al-Islam (1918, Vakkom Moulavi): reformist Arabi-Malayalam journal; Muslim renaissance in Kerala.
 - Mayinkutty Elaya: Tarjamathu Tafsiril Quran – first Malayalam (Arabi-Malayalam) Quran translation with commentary.
 - Sir Syed Ahmad Khan as historian: Asar-us-Sanadid, editions of Ain-i-Akbari, Tuzuk-i-Jahangiri; Causes of the Indian Revolt.
+
+### Mnemonic
+
+> Kerala's Muslim history in four turning points - Malik Dinar's early mosques, the Zamorin and the Marakkar naval resistance to the Portuguese, the Mappila outbreaks ending in Malabar 1921, and the reform movement from Vakkom Moulavi and Makti Thangal onward: 'Trade, Resistance, Revolt, Reform'.
 
 ### Mind map
 

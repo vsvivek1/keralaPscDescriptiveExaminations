@@ -35,6 +35,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - Character types (vesham): pacha (noble – Nala, Arjuna), kathi (proud villains – Ravana, Duryodhana), thadi (chuvanna, vella, karutha – Bali, Hanuman, Kali), kari (demonesses), minukku (women, sages).
 - Randamoozham (M. T. Vasudevan Nair, 1984) retells the Mahabharata from Bhima's view – compare with Kathakali's epic treatment.
 
+### Mnemonic
+
+> The vesham categories by colour and nature - Pacha (green, noble), Kathi (knife mark, arrogant anti-hero), Thadi in three (red for the violent, white for Hanuman, black for the hunter), Kari (black, demoness), Minukku (shining, sages and women), Teppu (special): 'Green noble, Knife proud, Beard fierce, Black demonic, Shining gentle'.
+
 ### Mind map
 
 ```mermaid
@@ -127,6 +131,10 @@ mindmap
 - Sabdavarnana melam: percussion depicting sounds – Hanuman's leap, Narakasura's roar.
 - Chempa yuddha vattam: battle sequences in chempa tala with set drumming patterns.
 - Thayambaka structure: pathikaalam → kooru → idavattam → idanila → irikita – gradual increase in tempo; schools – Malamakkavu and Palakkad.
+
+### Mnemonic
+
+> Kathakali's melam in four - Chenda (struck with a stick, carries the male and the vigorous), Maddalam (hands, carries the lyrical and the female), Chengila (gong, held by the lead singer and keeps the tala), Ilathalam (cymbals, held by the second singer): 'Stick, Hands, Gong, Cymbals'.
 
 ### Mind map
 

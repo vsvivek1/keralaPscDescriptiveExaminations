@@ -46,6 +46,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - നവചരിത്രവാദം (Greenblatt): സാഹിത്യവും ചരിത്രവും പരസ്പരം രൂപപ്പെടുത്തുന്നു.
 - താരതമ്യസാഹിത്യം: സ്വാധീനപഠനം, സമാന്തരപഠനം.
 
+### Mnemonic
+
+> കാവ്യാത്മാവിനെക്കുറിച്ചുള്ള ആറ് സിദ്ധാന്തങ്ങൾ - രസം, അലങ്കാരം, രീതി, ധ്വനി, വക്രോക്തി, ഔചിത്യം: 'രസം അലങ്കാരം രീതി, ധ്വനി വക്രോക്തി ഔചിത്യം'. പാശ്ചാത്യ ക്രമം - ഫോർമലിസം, നവവിമർശനം, ഘടനാവാദം, ഉത്തരഘടനാവാദം, മാർക്സിസം, സ്ത്രീവാദം, അപകോളനീകരണം.
+
 ### Mind map
 
 ```mermaid
@@ -86,6 +90,10 @@ mindmap
 - ഫോക്ലോർ നശിക്കുകയല്ല, പരിണമിക്കുന്നു: പുതിയ മാധ്യമങ്ങളിൽ പുനർജനി; മെറ്റാഫോക്ലോർ – ഫോക്ലോറിനെക്കുറിച്ചുള്ള ഫോക്ലോർ.
 - ഗ്രിഫിത്ത് (Birth of a Nation 1915): ക്രോസ്-കട്ടിംഗ്, ക്ലോസപ്പ് – ചലച്ചിത്രഭാഷയുടെ പിതാവ്.
 
+### Mnemonic
+
+> മലയാള കവിതയുടെ ഘട്ടങ്ങൾ - പാട്ട്, മണിപ്രവാളം, ഭക്തി, കിളിപ്പാട്ട്, വെണ്മണി, കാളിദാസ-കാലം, കാല്പനികത (കവിത്രയം), ആധുനികത, ഉത്തരാധുനികത: 'പാട്ട് മണി ഭക്തി കിളി വെണ്മണി, കാല്പനികം ആധുനികം'. കവിത്രയം - ആശാൻ, ഉള്ളൂർ, വള്ളത്തോൾ.
+
 ### Mind map
 
 ```mermaid
@@ -124,6 +132,10 @@ mindmap
 - കേരളപാണിനീയം (1896, എ.ആർ.): വർണ്ണവ്യവസ്ഥ; ലീലാതിലകം (14-ാം നൂ.): മണിപ്രവാള ലക്ഷണഗ്രന്ഥം – 'ഭാഷാസംസ്കൃതയോഗോ മണിപ്രവാളം'.
 - സമഭാഷാംശരേഖ (isogloss): ഭാഷാഭേദങ്ങളുടെ അതിർത്തി.
 - ഭരണഭാഷയും അധ്യയനഭാഷയും മാതൃഭാഷ: ജനാധിപത്യം, ഗ്രഹണം, സാംസ്കാരിക സ്വത്വം.
+
+### Mnemonic
+
+> വ്യാകരണ ഗ്രന്ഥങ്ങൾ കാലക്രമത്തിൽ - ലീലാതിലകം (14-ാം നൂറ്റാണ്ട്), കേരളപാണിനീയം (എ.ആർ. രാജരാജവർമ്മ), ഭാഷാഭൂഷണം: 'ലീലാതിലകം ആദ്യം, കേരളപാണിനീയം ആധുനികം'. ആറ് നയങ്ങൾ (കേരളപാണിനീയം) - അനുനാസികാതിപ്രസരം, തവർഗ്ഗോപമർദ്ദം, ആദേശം, സ്വരഭക്തി, സമാസം, ഖിലോപസംഗ്രഹം.
 
 ### Mind map
 
@@ -326,6 +338,10 @@ mindmap
 - Formative (for learning, continuous, feedback) vs summative (of learning, end of term).
 - Characteristics of a good test: validity, reliability, objectivity, usability, discrimination.
 - CCE: scholastic + co-scholastic, continuous and comprehensive; tools – portfolio, rubric, anecdotal record, checklist.
+
+### Mnemonic
+
+> Assessment of, for and as learning - of learning judges at the end, for learning guides while teaching, as learning has the pupil judge their own work: 'Judge, Guide, Reflect'. A tool must be valid, reliable, objective, usable and comprehensive, and validity is the one quality you cannot trade away.
 
 ### Mind map
 

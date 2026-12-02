@@ -37,6 +37,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - Forms: ghazal, nazm, marsiya, rubai, qasida, masnavi, dastan, afsana.
 - Ilm-e-Arooz: Urdu prosody (bahr, rukn).
 
+### Mnemonic
+
+> Urdu adab ki tehreekein tarteeb se - Fort William aur Delhi College, Aligarh (Sir Syed), Romani, Taraqqi Pasand 1936, Halqa-e-Arbab-e-Zauq, Jadeediyat. Shairi ki asnaf - Ghazal, Qasida, Marsiya, Masnavi, Rubai, Nazm; ghazal ka matla pehla sher, maqta aakhri jis mein takhallus.
+
 ### Mind map
 
 ```mermaid
@@ -269,6 +273,10 @@ mindmap
 - Formative (for learning, continuous, feedback) vs summative (of learning, end of term).
 - Characteristics of a good test: validity, reliability, objectivity, usability, discrimination.
 - CCE: scholastic + co-scholastic, continuous and comprehensive; tools – portfolio, rubric, anecdotal record, checklist.
+
+### Mnemonic
+
+> Assessment of, for and as learning - of learning judges at the end, for learning guides while teaching, as learning has the pupil judge their own work: 'Judge, Guide, Reflect'. A tool must be valid, reliable, objective, usable and comprehensive, and validity is the one quality you cannot trade away.
 
 ### Mind map
 

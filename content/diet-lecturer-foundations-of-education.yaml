@@ -6,6 +6,7 @@ exam_pattern: >-
 include: [_shared/teacher-education.yaml]
 topics:
   - name: "Foundations: philosophy and agencies of education"
+    mnemonic: "Five philosophies and the curriculum each gives - Idealism (classics), Naturalism (the child), Pragmatism (activity), Realism (science), Existentialism (choice): 'Ideas, Nature, Problems, Facts, Choice'. The agencies of education are the family, the school, the state, religion, the peer group and the media, formal and informal between them."
     keywords: [pragmatism, tagore, agenc, national integration, humanistic, guidance, philosoph]
     points:
       - "Pragmatism (Dewey, James): truth is what works; learning by doing, child-centred, problem/project method, experience-based curriculum."

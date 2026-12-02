@@ -37,6 +37,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - Carry look-ahead: Pi = Ai⊕Bi, Gi = AiBi, Ci+1 = Gi + PiCi.
 - DAC: full scale = step × (2ⁿ − 1); resolution % = 1/(2ⁿ − 1) × 100.
 
+### Mnemonic
+
+> A transistor's three regions - Cut-off (off), Active or saturation (amplifier), Saturation or triode (switch): BJT amplifies in active, switches in saturation; MOSFET amplifies in saturation, switches in triode. The names swap between the two devices, which is the standard exam trap.
+
 ### Mind map
 
 ```mermaid
@@ -75,6 +79,10 @@ mindmap
 - PCM bit rate = n × fs (fs ≥ 2fm); SQNR ≈ 6.02n + 1.76 dB.
 - LTI output = convolution x[n] * h[n].
 
+### Mnemonic
+
+> Nyquist in one line: sample at more than twice the highest frequency or you get aliasing. Stability in one line: all poles in the left half plane for a continuous system, all poles inside the unit circle for a discrete one.
+
 ### Mind map
 
 ```mermaid
@@ -105,6 +113,10 @@ mindmap
 
 - Maxwell added displacement current ε0 ∂E/∂t to Ampère's law to satisfy continuity (capacitor charging paradox).
 - 8051 external interrupts INT0/INT1: edge or level triggered (TCON IT0/IT1), enabled via IE, vector addresses 0003H, 0013H.
+
+### Mnemonic
+
+> Maxwell's four equations by what each says - Gauss for charge, Gauss for magnetism (no monopoles), Faraday for a changing field making a voltage, Ampere-Maxwell for a current making a field: 'Charge, No monopole, Change makes voltage, Current makes field'.
 
 ### Mind map
 

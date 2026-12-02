@@ -37,6 +37,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - Copyright Act s.31D: statutory licence for broadcasting literary/musical works and sound recordings.
 - NGT (2010): exclusive jurisdiction over environmental cases under seven Acts; polluter pays, precautionary, sustainable development principles.
 
+### Mnemonic
+
+> A crime needs actus reus and mens rea together - 'the guilty act and the guilty mind'. Environmental law's four doctrines: polluter pays, precautionary principle, public trust, sustainable development, all read into Article 21 by the Supreme Court.
+
 ### Mind map
 
 ```mermaid
@@ -76,6 +80,10 @@ mindmap
 - Post-Gopalan: R.C. Cooper (1970), Maneka Gandhi (1978) – procedure must be just, fair, reasonable; Art. 14-19-21 golden triangle; expansion – privacy (Puttaswamy 2017), livelihood, environment, dignity.
 - Delegated legislation: necessary (volume, technicality, flexibility, emergency) but evil (excessive delegation, weak scrutiny); controls – parliamentary, judicial, procedural.
 - FRs and DPSPs harmonious (Minerva Mills 1980; Kesavananda).
+
+### Mnemonic
+
+> The basic structure doctrine comes from Kesavananda Bharati (1973), the case a Kerala mathadhipathi brought over land reform. Fundamental rights in six groups - Equality 14-18, Freedom 19-22, Against exploitation 23-24, Religion 25-28, Cultural and educational 29-30, Constitutional remedies 32: 'Equal Freedom from Exploitation, Religion, Culture, Courts'.
 
 ### Mind map
 

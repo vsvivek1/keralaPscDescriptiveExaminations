@@ -89,6 +89,10 @@ mindmap
 - Publication design factors: audience, format, grid, typography hierarchy, images, white space, printing method.
 - Interaction design: designing user behaviour with digital products – usability, feedback, affordance.
 
+### Mnemonic
+
+> Type anatomy - baseline, x-height, cap height, ascender, descender, counter, serif, stem. The classification order is Old Style, Transitional, Modern, Slab serif, Sans serif, Display: 'Old Times Make Slabs Sans Display'. In layout the four principles are proximity, alignment, repetition and contrast.
+
 ### Mind map
 
 ```mermaid
@@ -129,6 +133,10 @@ mindmap
 - Brand identity is the whole system (name, colours, type, tone, values); the logo is one mark within it.
 - Colour psychology: red energy, blue trust, green nature; consistency raises recognition.
 - FMCG packaging: protect, inform, attract on shelf, convenience, brand cue – the 'silent salesman'.
+
+### Mnemonic
+
+> Packaging has four jobs - Protect, Preserve, Promote, Provide information: 'Protect, Preserve, Promote, Print it'. A brand is built of the name, mark, logotype, trade dress and positioning statement, and the last is the only one that lives in the customer's head rather than on the pack.
 
 ### Mind map
 
@@ -202,6 +210,10 @@ mindmap
 - Animation types: traditional (cel), stop-motion, 2D vector, 3D CGI, motion graphics.
 - New media art: interactive, digital, networked works (net art, VR, AI art) – shape daily visual culture.
 - Pictures in ads: stop attention, show the product, evoke emotion, cross language barriers.
+
+### Mnemonic
+
+> Animation's twelve principles reduce to four you can always name - squash and stretch, anticipation, timing and spacing, follow-through. The production pipeline is pre-production, production, post-production: script, storyboard, animatic, animation, composite, sound, edit.
 
 ### Mind map
 

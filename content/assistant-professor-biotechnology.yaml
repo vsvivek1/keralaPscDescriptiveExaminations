@@ -32,6 +32,7 @@ topics:
       Kinetics: [Michaelis-Menten]
       Immunity: [antibody classes, structure]
   - name: "Cell culture, environment, genetics and IPR"
+    mnemonic: "A patent needs three things - Novelty, Non-obviousness (inventive step), Utility (industrial application): 'New, Not obvious, Needed'. And Section 3(j) of the Indian Act bars plants, animals and seeds, which is why Indian biotech patents are processes and constructs, not organisms."
     keywords: [stem cell, preservation, hardy, composting, waste, patent, infringement, catabolic]
     points:
       - "Hardy–Weinberg: p² + 2pq + q² = 1; deviations by mutation, selection, migration, drift, non-random mating."

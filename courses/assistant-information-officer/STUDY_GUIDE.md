@@ -194,6 +194,10 @@ mindmap
 - Digital convergence: one device/network carries text, audio, video (McLuhan's global village).
 - Virtual reality: computer-generated immersive environment; uses – training, education, journalism (immersive stories), tourism.
 
+### Mnemonic
+
+> Indian broadcasting milestones - Radio 1927, AIR 1936, TV 1959, colour and SITE 1982, private satellite 1991, Prasar Bharati 1997: 'Radio first, Air next, Television late, Colour with the Asiad, Cable with liberalisation, Autonomy last'.
+
 ### Mind map
 
 ```mermaid
@@ -234,6 +238,10 @@ mindmap
 - Public service broadcasting (Prasar Bharati – AIR, Doordarshan) vs private media: public interest vs profit, universal access vs target audience, accountability to Parliament vs to shareholders.
 - ASCI (Advertising Standards Council of India, 1985): self-regulatory body; code for honest, decent, fair advertising; Consumer Complaints Council.
 - News agencies: PTI, UNI, Reuters, AP, AFP – supply news to subscribers.
+
+### Mnemonic
+
+> Article 19(1)(a) gives the freedom and 19(2) takes back eight things - Security, Friendly relations, Public order, Decency and morality, Contempt of court, Defamation, Incitement to an offence, Sovereignty and integrity: 'Some Friends Prefer Decent Courts, Don't Incite Secession'.
 
 ### Mind map
 
@@ -310,6 +318,10 @@ mindmap
 
 - LPG reforms 1991; Green Revolution (HYV, irrigation, fertiliser); Skill India, Kerala's ASAP and KASE for youth skills.
 - Write explainers/press notes on government schemes: what, who benefits, how to apply, contact.
+
+### Mnemonic
+
+> For any government scheme question, answer in four slots - Year, Ministry, Target group, One headline number. A scheme you can date and cost sounds learnt; one you only praise sounds guessed.
 
 ### Mind map
 

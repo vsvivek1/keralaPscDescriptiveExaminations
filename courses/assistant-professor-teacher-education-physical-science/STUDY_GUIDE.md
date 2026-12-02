@@ -120,6 +120,10 @@ mindmap
 - Standardising an achievement test: plan (blueprint) → write items → try-out → item analysis → final form → reliability, validity, norms.
 - Gardner's intelligences: linguistic, logical-mathematical, spatial, musical, bodily-kinaesthetic, interpersonal, intrapersonal, naturalist.
 
+### Mnemonic
+
+> The 5E instructional model - Engage, Explore, Explain, Elaborate, Evaluate - and Bloom's revised levels: Remember, Understand, Apply, Analyse, Evaluate, Create. A science objective written without an action verb from that list cannot be tested, which is the usual mark-losing mistake.
+
 ### Mind map
 
 ```mermaid
@@ -148,6 +152,10 @@ mindmap
 - Iodine value = grams of iodine absorbed by 100 g of fat; measures unsaturation (high in drying oils).
 - Sodium benzoate preserves food in acidic conditions as benzoic acid, which inhibits microbes.
 - Degrees of freedom: 3N total; non-linear molecule 3 translational + 3 rotational + (3N−6) vibrational; linear 3 + 2 + (3N−5).
+
+### Mnemonic
+
+> Huckel's rule in one line: planar, cyclic, fully conjugated and 4n + 2 pi electrons means aromatic; 4n means antiaromatic and unstable. For any spectroscopy question, say first what each technique sees - IR sees bonds, NMR sees the hydrogen's neighbourhood, mass spectrometry sees the mass, UV sees conjugation.
 
 ### Mind map
 
@@ -309,6 +317,10 @@ mindmap
 - Formative (for learning, continuous, feedback) vs summative (of learning, end of term).
 - Characteristics of a good test: validity, reliability, objectivity, usability, discrimination.
 - CCE: scholastic + co-scholastic, continuous and comprehensive; tools – portfolio, rubric, anecdotal record, checklist.
+
+### Mnemonic
+
+> Assessment of, for and as learning - of learning judges at the end, for learning guides while teaching, as learning has the pupil judge their own work: 'Judge, Guide, Reflect'. A tool must be valid, reliable, objective, usable and comprehensive, and validity is the one quality you cannot trade away.
 
 ### Mind map
 

@@ -11,6 +11,7 @@ subjects:
   - {name: "Paper III: Arithmetic and mathematics", exams: ["Paper III", "Paper - III"]}
 topics:
   - name: "GK: History, culture and Kerala"
+    mnemonic: "Kerala's reform movements by leader - Sree Narayana Guru (Ezhava, SNDP 1903), Ayyankali (Pulaya, Sadhu Jana Paripalana Sangham 1907), Vakkom Moulavi (Muslim reform), Chattampi Swamikal, Pandit Karuppan, Vaikunda Swami: 'One Guru, One Ayyankali, One Moulavi'."
     subject: "Paper I: General knowledge and English"
     keywords: [akbar, kanishka, dhamma, celts, history, kerala, land reform, keshavdev, aadujeevitham, benyamin, pooram, yakshagana, kathakali, speaker, silent valley, river, viceroy, famine, buddhism, andrabhoja, culture, novel]
     points:
@@ -40,6 +41,7 @@ topics:
       Social laws: [Domestic Violence Act 2005, rights covenants]
       Economy: [gender budgeting, Kerala model, union budget]
   - name: "GK: Science, world and current affairs"
+    mnemonic: "For a general science question, answer in three slots - the principle, the unit, one everyday example. For a world affairs question, three slots again - the body, the year it was founded, its headquarters. Facts in slots survive exam pressure; loose facts do not."
     subject: "Paper I: General knowledge and English"
     keywords: [corbevax, nisar, fleming, antibiotic, nuclear, energy, carlson, science, red cross, zelensky, south africa, tokyo, blue helmet, 'peace ?building', booker, award, olympic, tops, japan, united nations, international]
     points:
@@ -68,6 +70,7 @@ topics:
       Words: [nouns, adverbs, idioms]
       Sentences: [correction, transformation]
   - name: "Accounts: fundamentals and final accounts"
+    mnemonic: "The accounting equation is the whole subject in one line: Assets = Liabilities + Capital, so every debit has its credit. The golden rules - debit the receiver and credit the giver for personal accounts, debit what comes in and credit what goes out for real accounts, debit expenses and losses and credit incomes and gains for nominal accounts."
     subject: "Paper II: Accountancy"
     keywords: [journal, ledger, trial balance, trading, profit and loss, balance sheet, 'book.?keeping', gaap, error, depreciation, sinking fund, reserve, bill of exchange, promis, 'bills?', crossing, cheque, deferred revenue, capital and revenue, income and expenditure, self balancing, purchase day book, adjust]
     points:
@@ -85,6 +88,7 @@ topics:
       Final accounts: [trading, P&L, balance sheet, adjustments]
       Instruments: [bills, cheques, crossing]
   - name: "Accounts: company accounts and liquidation"
+    mnemonic: "The liquidator's order of payment - secured creditors out of their security, then liquidation costs and the liquidator's remuneration, then preferential creditors, then unsecured creditors, then preference shareholders, then equity: 'Secured, Costs, Preferential, Unsecured, Preference, Equity'. Equity is last in and last out."
     subject: "Paper II: Accountancy"
     keywords: [company, share, debenture, bonus, liquidat, 'buy-?back', dissenting, holding, subsidiary, fund flow, cash flow, schedule iii, amalgamat]
     points:
@@ -127,6 +131,7 @@ topics:
       Methods: [cost sheet, FIFO-LIFO, apportionment]
       Management: [target costing, ABC, budgets]
   - name: "Accounts: voyage, royalty and special accounts"
+    mnemonic: "Royalty in one line: royalty payable is the higher of the actual royalty and the minimum rent, and the excess of minimum rent over actual royalty is shortworkings, recoupable only within the term the agreement allows. In a voyage account, the receipts are freight and passage money, the charges are port dues, bunkers, stores, insurance and depreciation."
     subject: "Paper II: Accountancy"
     keywords: [voyage, address commission, passage money, bunker, stevedor, royalty, dead rent, 'short.?working', honorarium, joint venture, consignment, branch, hire purchase, insurance claim]
     points:
@@ -167,6 +172,7 @@ topics:
       Investment: [shares, stock, yield]
       Averages: [mean, speed, mixtures]
   - name: "Maths: geometry, mensuration and trigonometry"
+    mnemonic: "The three identities everything else follows from - sin²θ + cos²θ = 1, 1 + tan²θ = sec²θ, 1 + cot²θ = cosec²θ. For mensuration, remember that surface area scales with the square of the length and volume with the cube, which answers most 'if the radius doubles' questions at once."
     subject: "Paper III: Arithmetic and mathematics"
     keywords: [triangle, circle, tangent, area, perimeter, cube, cuboid, surface, volume, trapezium, angle, sin, cos, tan, cot, height, shadow, coordinate, line segment, ratio, centre, center, length, point]
     points:

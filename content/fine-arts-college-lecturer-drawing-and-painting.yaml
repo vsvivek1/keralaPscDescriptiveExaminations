@@ -6,6 +6,7 @@ exam_pattern: >-
 include: [_shared/art-history.yaml]
 topics:
   - name: "Painting techniques and materials"
+    mnemonic: "Every paint is pigment plus binder, and the binder names the medium - egg yolk makes tempera, linseed oil makes oil paint, gum arabic makes watercolour, acrylic polymer makes acrylic, lime plaster makes fresco: 'Yolk, Oil, Gum, Polymer, Lime'. Fat over lean, and thick over thin, is the rule that stops oil paint cracking."
     keywords: [perspective, pigment, fresco, natural, tempera, medium, technique]
     points:
       - "Perspective: linear (one-, two-, three-point), aerial/atmospheric (colours fade with distance), reverse and isometric."
@@ -16,6 +17,7 @@ topics:
       Materials: [pigments, binders, grounds]
       Methods: [fresco, tempera, oil]
   - name: "Art education"
+    mnemonic: "Lowenfeld's stages of children's drawing - Scribble (2-4), Pre-schematic (4-7), Schematic (7-9), Dawning realism (9-11), Pseudo-naturalistic (11-13): 'Scribble, Shapes, Schema, Realism, Naturalism'. The teaching rule that follows: judge the work against the child's stage, never against adult naturalism."
     keywords: [art education, necessity, society, curriculum, evaluation]
     points:
       - "Art education builds creativity, observation, cultural literacy, emotional expression and problem-solving; NEP 2020 integrates arts across subjects."

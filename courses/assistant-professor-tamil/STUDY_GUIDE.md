@@ -55,6 +55,10 @@ The PSC publishes a syllabus for this post (10 units). all 10 units have appeare
 - Dandi Alankaram: uvamai ani as the chief figure of speech, with its varieties.
 - Irattaikilavi vs adukkuthodar: double words that lose meaning when split vs repeated words for emphasis.
 
+### Mnemonic
+
+> தமிழ் இலக்கணம் ஐந்து - எழுத்து, சொல், பொருள், யாப்பு, அணி: 'எழுத்து சொல் பொருள் யாப்பு அணி'. தொல்காப்பியம் மூன்று அதிகாரம், ஒவ்வொன்றும் ஒன்பது இயல், மொத்தம் 1,610 நூற்பா.
+
 ### Mind map
 
 ```mermaid
@@ -89,6 +93,10 @@ mindmap
 - Freud's three levels of personality: id, ego, superego – used in psychoanalytic criticism.
 - Tamilannal's four-way literary approach; Mu. Varadarasanar on pattini worship in Silambu.
 
+### Mnemonic
+
+> நவீன தமிழ் இலக்கிய வரிசை - பாரதி, பாரதிதாசன், புதுமைப்பித்தன், மௌனி, ஜெயகாந்தன், சுந்தர ராமசாமி, அசோகமித்திரன்: 'பாரதியில் தொடங்கி, புதுமைப்பித்தனில் சிறுகதை, ஜெயகாந்தனில் சமூகம்'.
+
 ### Mind map
 
 ```mermaid
@@ -118,6 +126,10 @@ mindmap
 - Madhavi was skilled in dance, music (yazh) and the 64 arts.
 - Kalingathu Parani (Jayamkondar) on Kulothunga I's Kalinga war; parani genre of war poetry.
 
+### Mnemonic
+
+> ஐம்பெருங்காப்பியங்கள் - சிலப்பதிகாரம், மணிமேகலை, சீவக சிந்தாமணி, வளையாபதி, குண்டலகேசி: 'சிலம்பு மணி சீவகன் வளை குண்டலம்'. ஐஞ்சிறுகாப்பியங்கள் - யசோதர காவியம், சூளாமணி, பெருங்கதை, நாககுமார காவியம், நீலகேசி.
+
 ### Mind map
 
 ```mermaid
@@ -142,6 +154,10 @@ mindmap
 
 - Kerala's contribution to Indian folklore studies: collections of folk songs, theyyam and padayani research.
 - Malayalam among Dravidian languages: loss of personal endings in verbs, strong Sanskrit influence, nasal assimilation.
+
+### Mnemonic
+
+> திராவிட மொழிக் குடும்பம் நான்கு பிரிவு - தென் திராவிடம் (தமிழ், மலையாளம், கன்னடம்), தென்மத்திய (தெலுங்கு, கோண்டி), மத்திய (கோலாமி), வட திராவிடம் (பிராகுய், குருக்): காலுடுவெல் 1856-ல் இக்குடும்பத்தை நிறுவினார்.
 
 ### Mind map
 
@@ -168,6 +184,10 @@ mindmap
 
 - Thirukkural: 1330 couplets in three books – Aram (virtue), Porul (wealth), Inbam (love).
 - Valluvar insists on self-restraint (நிறை) for men as well as women – a gender-equal ethic.
+
+### Mnemonic
+
+> திருக்குறள் அமைப்பு - 3 பால், 133 அதிகாரம், 1330 குறள்: அறத்துப்பால் 38, பொருட்பால் 70, காமத்துப்பால் 25 அதிகாரங்கள். 'மூன்று பால், நூற்று முப்பத்து மூன்று அதிகாரம், ஆயிரத்து முந்நூற்று முப்பது குறள்'.
 
 ### Mind map
 

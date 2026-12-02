@@ -17,6 +17,7 @@ topics:
       Analytical: [Hohfeld]
       Judicial role: [creativity, interpretation]
   - name: "Constitutional and administrative law"
+    mnemonic: "The basic structure doctrine comes from Kesavananda Bharati (1973), the case a Kerala mathadhipathi brought over land reform. Fundamental rights in six groups - Equality 14-18, Freedom 19-22, Against exploitation 23-24, Religion 25-28, Cultural and educational 29-30, Constitutional remedies 32: 'Equal Freedom from Exploitation, Religion, Culture, Courts'."
     keywords: [constitutionalism, gopalan, right to life, delegated legislation, fundamental rights, directive, natural justice, part iii, part iv]
     points:
       - "Constitutionalism: limited government, rule of law, separation of powers, judicial review, rights."
@@ -28,6 +29,7 @@ topics:
       Rights: [Art 21 expansion, FR vs DPSP]
       Administration: [delegated legislation, natural justice]
   - name: "Criminal, corporate, IP and environmental law"
+    mnemonic: "A crime needs actus reus and mens rea together - 'the guilty act and the guilty mind'. Environmental law's four doctrines: polluter pays, precautionary principle, public trust, sustainable development, all read into Article 21 by the Supreme Court."
     keywords: [ipc, 's\.34', common intention, reverse onus, presumption, board of directors, loan, annual general meeting, trademark, copyright, broadcasting, kyoto, green tribunal, ngt, human rights, environment]
     points:
       - "S.34 IPC (now s.3(5) BNS): acts done by several persons in furtherance of common intention – prior meeting of minds; 'in furtherance of' requires participation."

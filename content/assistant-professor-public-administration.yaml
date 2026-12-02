@@ -5,6 +5,7 @@ exam_pattern: >-
   sometimes with research methodology and higher-education pedagogy.
 topics:
   - name: "Administrative theory"
+    mnemonic: "Gulick's seven functions of the executive spell POSDCORB - Planning, Organising, Staffing, Directing, Coordinating, Reporting, Budgeting. The theory sequence to quote: classical (Wilson, Weber, Taylor, Fayol), human relations (Hawthorne, Mayo), behavioural (Simon's bounded rationality), then new public administration and new public management."
     keywords: [new public administration, npa, taylor, scientific management, new institutional, goodnow, dichotomy, meaning of public administration]
     points:
       - "New Public Administration (Minnowbrook 1968): relevance, values, social equity, change, client focus."
@@ -15,6 +16,7 @@ topics:
       Classical: [Taylor, Goodnow, Wilson]
       Modern: [NPA, new institutionalism, NPM]
   - name: "Indian administration, governance and development"
+    mnemonic: "The 73rd and 74th amendments of 1992 gave local government constitutional status - 73rd for panchayats (three tiers, Eleventh Schedule, 29 subjects), 74th for municipalities (Twelfth Schedule, 18 subjects): 'Seventy-three for the village, Seventy-four for the town'. Kerala's People's Plan Campaign of 1996 is the standard Indian example of real devolution."
     keywords: [directive, judiciary, judicial activism, pil, sdg, kudumbashree, gender, performance budget, akshaya, good governance, mgnrega, people's plan, panchayat development, social capital, digital india]
     points:
       - "Performance budgeting: links funds to activities and outcomes; better accountability than line-item budgets."

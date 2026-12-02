@@ -6,6 +6,7 @@ exam_pattern: >-
 include: [_shared/teacher-education.yaml]
 topics:
   - name: "English: poetry (Renaissance to Victorian)"
+    mnemonic: "Periods in order - Renaissance, Metaphysical, Neo-classical, Romantic, Victorian: 'Really Making New Romantic Verse'. And the shift to carry through them: wit gives way to reason, reason gives way to feeling, feeling gives way to doubt."
     keywords: [marvell, coy mistress, donne, canonization, lycidas, milton, keats, nightingale, shelley, west wind, arnold, dover, scholar gypsy, mac flecknoe, dryden, poem]
     points:
       - "Marvell's 'To His Coy Mistress': carpe diem; three-part syllogism (if – but – therefore); hyperbole, metaphysical conceits, 'Time's wingèd chariot'."
@@ -20,6 +21,7 @@ topics:
       Romantic: [Keats, Shelley, Coleridge]
       Victorian: [Arnold]
   - name: "English: drama"
+    mnemonic: "Freytag's five-part dramatic structure - Exposition, Rising action, Climax, Falling action, Denouement - and Aristotle's six parts of tragedy in his own order of importance: Plot, Character, Thought, Diction, Spectacle, Song: 'Plots Can Think Despite Spectacular Songs'."
     keywords: [godot, faustus, mephist, murder in the cathedral, school for scandal, birthday party, pinter, top girls, emperor jones, o'neil, karnad, hayavadana, hoyovodena, drama, play]
     points:
       - "Waiting for Godot: Theatre of the Absurd – circular structure, waiting, meaninglessness, tragicomedy."
@@ -35,6 +37,7 @@ topics:
       Modern: [Eliot, Beckett, Pinter, Churchill, O'Neill]
       Indian: [Karnad]
   - name: "English: fiction and prose"
+    mnemonic: "Point of view in four - First person, Third person limited, Third person omniscient, Second person; and narrative time in three - chronology, flashback, stream of consciousness. Name the point of view first in any fiction answer; it is the cheapest mark on the paper."
     keywords: [bluest eye, nineteen eighty, orwell, ivanhoe, scott, anita desai, clear light, wuthering, old man and the sea, lamb, more, utopia, emerson, thoreau, novel]
     points:
       - "The Bluest Eye (Morrison): Pecola's longing for blue eyes – internalised white beauty standards and racism."
@@ -48,6 +51,7 @@ topics:
       American: [Hemingway, Morrison, Emerson, Thoreau]
       Indian: [Anita Desai, Ezekiel, Sarojini Naidu]
   - name: "English: literary theory and criticism"
+    mnemonic: "Theory in rough date order - Formalism, New Criticism, Structuralism, Post-structuralism, Marxism, Feminism, Postcolonialism, Ecocriticism: 'Form Nearly Structures Post Marxist Feminist Postcolonial Earth'. The movement across them is from the text alone, to the system, to the reader, to power."
     keywords: [coleridge, fancy, imagination, biographia, mulvey, rasa, archetyp, tradition and individual, deconstruct, cixous, medusa, stuart hall, decoding, said, orientalism, criticism, theory]
     points:
       - "Coleridge: primary imagination (perception), secondary imagination (creative, 'esemplastic'), fancy (mechanical association of fixed images)."

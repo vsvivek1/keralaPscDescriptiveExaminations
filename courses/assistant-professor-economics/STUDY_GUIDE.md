@@ -44,6 +44,10 @@ The PSC publishes a syllabus for this post (3 units). all 3 units have appeared 
 - Principles of federal finance: independence, adequacy, elasticity, equity, administrative economy, accountability.
 - Kerala model: high HDI with low per capita income (earlier), via land reform, public health, education, decentralisation, remittances.
 
+### Mnemonic
+
+> The Kerala model in four facts - high literacy, high life expectancy, low infant mortality, low per capita production: 'good at living, weak at earning', financed historically by remittances. Public finance's three functions after Musgrave: Allocation, Distribution, Stabilisation.
+
 ### Mind map
 
 ```mermaid
@@ -76,6 +80,10 @@ mindmap
 - Euler's theorem: with constant returns, paying factors their marginal products exhausts total product (adding-up problem solved, Wicksteed).
 - Stackelberg: leader moves first anticipating follower's reaction function; leader earns more than in Cournot.
 - Pareto optimality: efficiency in exchange (equal MRS), production (equal MRTS), and product mix (MRS = MRT).
+
+### Mnemonic
+
+> Market forms by number of sellers - Perfect competition many, Monopolistic competition many but differentiated, Oligopoly few, Monopoly one: 'Many, Many-but-branded, Few, One'. Welfare's two theorems: a competitive equilibrium is Pareto efficient, and any efficient allocation can be reached by competition after the right transfers.
 
 ### Mind map
 
@@ -113,6 +121,10 @@ mindmap
 - Efficiency wages: higher wages raise productivity (less shirking, turnover) → wage rigidity and unemployment.
 - IS-LM: classical – fiscal policy ineffective (vertical LM); Keynesian liquidity trap – monetary policy ineffective (horizontal LM).
 
+### Mnemonic
+
+> Four motives for holding money across the theories - Transactions, Precautionary, Speculative (Keynes), plus the asset motive (Tobin, Baumol): 'Trade, Trouble, Trading profits, Treasure'. Policy rule to remember: fiscal policy moves the IS curve, monetary policy moves the LM curve.
+
 ### Mind map
 
 ```mermaid
@@ -144,6 +156,10 @@ mindmap
 
 - LPP assumptions: linearity, additivity, divisibility, certainty, non-negativity.
 - ANOVA: compares group means using F = between-group variance / within-group variance.
+
+### Mnemonic
+
+> The five Gauss-Markov assumptions give BLUE estimates - linearity, zero mean error, homoscedasticity, no autocorrelation, no correlation between regressor and error. Break homoscedasticity and you lose efficiency, not unbiasedness; break the last one and you lose both.
 
 ### Mind map
 

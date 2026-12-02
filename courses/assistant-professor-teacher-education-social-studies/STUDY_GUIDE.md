@@ -89,6 +89,10 @@ mindmap
 - TV telecast ban → Art. 19(1)(a) free speech (includes broadcast, Cricket Association of Bengal 1995); restriction only under 19(2).
 - Fiscal policy stabilises: deficit spending and tax cuts in recession; surplus and cuts in boom (Keynes); criticisms – lags, crowding out, debt.
 
+### Mnemonic
+
+> Keep the three strands separate in an answer - History asks when and why it changed, Geography asks where and why there, Civics and Economics ask who decides and who pays: 'When, Where, Who'. A social studies answer that mixes all three without labelling them reads as vague.
+
 ### Mind map
 
 ```mermaid
@@ -162,6 +166,10 @@ mindmap
 - Formative (for learning, continuous, feedback) vs summative (of learning, end of term).
 - Characteristics of a good test: validity, reliability, objectivity, usability, discrimination.
 - CCE: scholastic + co-scholastic, continuous and comprehensive; tools – portfolio, rubric, anecdotal record, checklist.
+
+### Mnemonic
+
+> Assessment of, for and as learning - of learning judges at the end, for learning guides while teaching, as learning has the pupil judge their own work: 'Judge, Guide, Reflect'. A tool must be valid, reliable, objective, usable and comprehensive, and validity is the one quality you cannot trade away.
 
 ### Mind map
 

@@ -101,6 +101,10 @@ mindmap
 - Satyagraha techniques: non-cooperation, civil disobedience, fasting, hartal, picketing, hijrat.
 - M.N. Roy's Radical/New Humanism: freedom of the individual, rationalism, cooperative economy, partyless democracy.
 
+### Mnemonic
+
+> The social contract trio by what the state of nature is like - Hobbes brutal so the sovereign is absolute, Locke inconvenient so government is limited and revocable, Rousseau innocent so sovereignty is the general will: 'Hobbes fears, Locke limits, Rousseau trusts'.
+
 ### Mind map
 
 ```mermaid
@@ -309,6 +313,10 @@ mindmap
 - Formative (for learning, continuous, feedback) vs summative (of learning, end of term).
 - Characteristics of a good test: validity, reliability, objectivity, usability, discrimination.
 - CCE: scholastic + co-scholastic, continuous and comprehensive; tools – portfolio, rubric, anecdotal record, checklist.
+
+### Mnemonic
+
+> Assessment of, for and as learning - of learning judges at the end, for learning guides while teaching, as learning has the pupil judge their own work: 'Judge, Guide, Reflect'. A tool must be valid, reliable, objective, usable and comprehensive, and validity is the one quality you cannot trade away.
 
 ### Mind map
 

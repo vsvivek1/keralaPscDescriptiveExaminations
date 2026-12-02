@@ -128,6 +128,10 @@ mindmap
 - Kathakalakshepam (Harikatha): narration with music; needs voice, scholarship, humour; Nirupanam and Panchapadi structure.
 - Musical stone pillars (Hampi, Madurai, Suchindram) – sruti, gana and laya pillars.
 
+### Mnemonic
+
+> The treatise chain - Natyasastra, Dattilam, Brihaddesi (Matanga, who first names raga), Sangita Ratnakara (Sarangadeva, the 264 ragas), Chaturdandi Prakasika (Venkatamakhin, the 72 mela scheme), Sangraha Chudamani (Govinda, the 72 melakartas as used today): 'Bharata, Matanga, Sarangadeva, Venkatamakhin, Govinda'.
+
 ### Mind map
 
 ```mermaid
@@ -207,6 +211,10 @@ mindmap
 - Raga–bhava fit: a kriti's raga matches its mood and meaning (e.g. Saranga in 'Arunachalanatham' for the fire element at Tiruvannamalai).
 - Voice culture: breath control, akaram practice, sruti alignment, mandra-to-tara range.
 
+### Mnemonic
+
+> A kriti's three parts - Pallavi, Anupallavi, Charanam - and the decorations that may be added: chittaswara, swarasahitya, sangati, madhyamakala. The concert order (kutcheri paddhati) runs varnam, kritis, the main raga with alapana, niraval and swarakalpana, then tani avartanam, then the tukkada pieces.
+
 ### Mind map
 
 ```mermaid
@@ -234,6 +242,10 @@ mindmap
 - Sopana sangeetham: temple music sung at the sopanam steps with edakka; slow, devotional; Ashtapadi (Gita Govinda); artist Njeralathu Rama Poduval.
 - Kathakali music: sopana style, two singers (ponnani and singidi), chenda, maddalam, chengila, elathalam; padams in ragas like Kamodari, Puraneera.
 - Panchavadya (timila, maddalam, ilathalam, idakka, kombu) vs thayambaka (chenda solo with accompaniment); both build through kalams (tempo stages).
+
+### Mnemonic
+
+> Kerala's temple and theatre music by its ensemble - Panchavadyam (timila, maddalam, ilathalam, idakka, kombu), Thayambaka (chenda solo), Pandi and Panchari melam for the elephant processions, Sopanam sung at the shrine steps with the idakka, and the Koodiyattam and Kathakali ensembles with mizhavu and chenda-maddalam respectively.
 
 ### Mind map
 
@@ -265,6 +277,10 @@ mindmap
 - Research problems: oral tradition, few authentic manuscripts, varying patantharas, lack of funding and archives.
 - Concert trends: shorter concerts, thematic and fusion programmes, online streaming (since Covid), sabha season (Chennai Music Academy, December season).
 - Ideal concert hall acoustics: reverberation time ~1.5–2 s for music, diffusion, no echoes, low noise.
+
+### Mnemonic
+
+> The kutcheri paddhati that Ariyakudi fixed - varnam to open, a few kritis, the main raga with alapana, niraval and swarakalpana, the tani avartanam for the percussion, then the tukkada pieces and a mangalam: 'Open, Build, Main, Percussion, Light, Close'.
 
 ### Mind map
 

@@ -6,6 +6,7 @@ exam_pattern: >-
   Progressive writing.
 topics:
   - name: Urdu poetry and prosody
+    mnemonic: "Urdu shairi ki asnaf - Ghazal, Qasida, Marsiya, Masnavi, Rubai, Qita, Nazm: 'Ghazal Qasida Marsiya, Masnavi Rubai Qita Nazm'. Ghazal ka pehla sher matla, aakhri maqta jis mein takhallus aata hai, aur har sher apne aap mein mukammal."
     keywords: [".", عروض, ربا, غزل, شاعر, نظم, اقبال, میر, غالب]
     points:
       - "Ilm-e-Arooz (prosody): bahr (metre), arkan, taqti (scansion)."
@@ -16,6 +17,7 @@ topics:
       Forms: [ghazal, rubai, nazm, marsiya]
       Poets: [Mir, Ghalib, Iqbal, Amjad Hyderabadi]
   - name: Urdu prose and literary movements
+    mnemonic: "Urdu nasr ki tehreekein tarteeb se - Fort William aur Delhi College, Sir Syed ki Aligarh tehreek, Romani tehreek, Taraqqi Pasand 1936, Halqa-e-Arbab-e-Zauq, Jadeediyat: 'Fort William, Aligarh, Romani, Taraqqi Pasand, Halqa, Jadeed'."
     keywords: [سرسید, سید, نثر, افسانہ, ناول, ترقی, داستان, باغ و بہار, ادب]
     points:
       - "Sir Syed Ahmad Khan: Aligarh movement, Tahzeeb-ul-Akhlaq, simple purposeful prose."

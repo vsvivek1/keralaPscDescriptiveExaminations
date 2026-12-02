@@ -54,6 +54,10 @@ The PSC publishes a syllabus for this post (10 units). 9 of the 10 units have ap
 - Distribution: producer → tour operator → travel agent → tourist; disintermediation by OTAs and direct online booking; GDS (Amadeus, Sabre, Travelport).
 - During Covid-19, firms used virtual tours, 360° video and webinars to keep demand alive.
 
+### Mnemonic
+
+> The tour operator's cost sheet in order - Transport, Accommodation, Meals, Entrance fees, Guide, Taxes, Markup: 'Travel And Meals Earn Guides Their Money'. And the distinction examiners want: a travel agent retails, a tour operator assembles the package, and a destination management company handles the ground.
+
 ### Mind map
 
 ```mermaid
@@ -121,6 +125,10 @@ mindmap
 - Sustainability concern arose from mass-tourism damage (Brundtland 1987, Rio 1992); triple bottom line – economic, social, environmental.
 - MICE (Meetings, Incentives, Conferences, Exhibitions) in Kerala: Kochi convention centres; post-Covid hybrid events, need for air links and venues.
 - UNESCO natural heritage: criteria vii–x; examples Western Ghats, Sundarbans, Kaziranga, Great Barrier Reef.
+
+### Mnemonic
+
+> Sustainability's three pillars - Environmental, Economic, Socio-cultural: 'Planet, Profit, People'. MICE stands for Meetings, Incentives, Conferences and Exhibitions, and it matters because it fills the off season midweek, which is exactly when leisure tourism cannot.
 
 ### Mind map
 
@@ -191,6 +199,10 @@ mindmap
 
 - Freedoms of the air (Chicago Convention 1944): 1 overfly, 2 technical stop, 3 carry out from home, 4 bring back home, 5 beyond rights, 6–9 further cabotage-type rights.
 - Immigration = entering a country (visa, check at arrival); emigration = leaving one's country (emigration clearance, ECR passports in India).
+
+### Mnemonic
+
+> The five freedoms of the air from the Chicago Convention 1944 - overfly, technical stop, carry out, carry in, carry between two foreign countries. Travel documents in one line: a passport is permission to leave, a visa is permission to enter, and health certificates are permission to arrive.
 
 ### Mind map
 

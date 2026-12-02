@@ -37,6 +37,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - T. Balasaraswati: hereditary tradition, unmatched abhinaya, music-dance unity.
 - Vazhuvoor Ramaiah Pillai: Vazhuvoor bani – graceful, lyrical, film dancers; other banis – Pandanallur (Meenakshisundaram Pillai), Kalakshetra.
 
+### Mnemonic
+
+> Bharatanatyam's chain of transmission - Natyasastra, the devadasi and sadir tradition, the Thanjavur quartet who fixed the margam about 1800, Rukmini Devi Arundale and Kalakshetra from 1936 after the anti-nautch and devadasi abolition laws: 'Text, Temple, Quartet, Revival'.
+
 ### Mind map
 
 ```mermaid
@@ -150,6 +154,10 @@ mindmap
 - Chau (Odisha–Jharkhand–Bengal): masked martial dance (Purulia, Seraikela; Mayurbhanj unmasked); UNESCO intangible heritage 2010.
 - Japanese theatre: Noh (masked, Zen, slow, supernatural themes), Kabuki (popular, stylised make-up, onnagata), Bunraku (puppets).
 - Stanislavski's system: given circumstances, emotional memory, 'magic if', objectives – realistic acting.
+
+### Mnemonic
+
+> World theatre's three systems to compare with Indian dance - Stanislavski's inner realism, Brecht's epic theatre with its alienation effect, Artaud's theatre of cruelty, with Grotowski's poor theatre and Brook's empty space after them: 'Feel it, Judge it, Shock it, Strip it'.
 
 ### Mind map
 

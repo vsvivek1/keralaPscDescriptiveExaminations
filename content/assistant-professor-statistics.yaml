@@ -18,6 +18,7 @@ topics:
       Tools: [PGF, MGF, characteristic function]
       Limits: [Chebyshev, WLLN, CLT, convergence modes]
   - name: Probability distributions
+    mnemonic: "Which distribution to reach for - Binomial for a fixed number of trials, Poisson for rare events in a fixed interval (mean equals variance), Normal for sums and averages by the central limit theorem, Exponential for waiting times (memoryless), Geometric for the trial of the first success."
     keywords: [binomial, poisson, normal, weibull, exponential family, distribution, 'p\.d\.f', pdf, gamma, beta, uniform, joint, marginal, conditional]
     points:
       - "Binomial: mean np, variance npq; Poisson: mean = variance = λ; Normal: symmetric, mean = median = mode."
@@ -53,6 +54,7 @@ topics:
       Sequential: [SPRT, OC and ASN]
       Non-parametric: [sign, Wilcoxon, Mann–Whitney]
   - name: Sampling theory
+    mnemonic: "Probability sampling in four - Simple random, Systematic, Stratified, Cluster: 'Simple Systems Stratify Clusters'. Stratify to reduce variance by making groups internally alike; cluster to reduce cost by sampling whole groups, which raises variance. That trade-off is the whole subject."
     keywords: [sampling, sample, stratif, systematic, srs, simple random, cluster, non-random, population of]
     points:
       - "SRSWOR: Var(ȳ) = (1−f)S²/n with f = n/N; proportion p̂ has Var = (N−n)PQ/((N−1)n)."
@@ -74,6 +76,7 @@ topics:
       Principles: [randomisation, replication, local control]
       Designs: [CRD, RBD, LSD, BIBD, factorial]
   - name: Multivariate analysis and linear models
+    mnemonic: "Which multivariate method - Principal components to reduce dimensions, Factor analysis to find latent constructs, Discriminant analysis to classify into known groups, Cluster analysis to discover unknown groups, Canonical correlation to relate two sets: 'Reduce, Explain, Classify, Discover, Relate'."
     keywords: [multivariate, hotelling, n_p, wishart, quadratic form, matrix, idempotent, rank, linear model, regression, 'auto-?correlation', principal]
     points:
       - "Hotelling's T² = n(x̄−μ0)'S⁻¹(x̄−μ0); multivariate analogue of the t-test."
@@ -85,6 +88,7 @@ topics:
       Linear models: [OLS, Gauss–Markov, GLS]
       Problems: [autocorrelation, multicollinearity, heteroscedasticity]
   - name: Stochastic processes
+    mnemonic: "The Markov property in one line: the future depends on the present alone, not on how you got here. A chain's states are classified as recurrent or transient, periodic or aperiodic, and a finite irreducible aperiodic chain always has a unique stationary distribution."
     keywords: [markov, transition, ergodic, stochastic, chain, queue, poisson process]
     points:
       - "Markov chain: future depends only on present; transition matrix P with rows summing to 1."

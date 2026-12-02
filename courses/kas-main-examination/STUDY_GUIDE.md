@@ -668,6 +668,10 @@ mindmap
 - Ramu Kariat's *Nellu* (1974): adaptation of P. Vatsala's novel on Wayanad's Adivasi (Adiya) life; uses real landscapes, folk song, condensed narrative and visual symbolism (paddy, forest) instead of the novel's interior monologue.
 - Kerala's classical and folk forms: Kathakali, Koodiyattam (UNESCO 2001), Mohiniyattam, Theyyam, Ottan Thullal (Kunchan Nambiar), Chakyar Koothu.
 
+### Mnemonic
+
+> Kerala's performing arts by type - ritual (Theyyam, Mudiyettu, Padayani, Thira), classical (Kathakali, Koodiyattam, Mohiniyattam, Thullal), martial and folk (Kalaripayattu, Margamkali, Oppana, Thiruvathira): 'Ritual, Classical, Folk'. Koodiyattam is Kerala's UNESCO-listed Sanskrit theatre, Mudiyettu the second listing.
+
 ### Mind map
 
 ```mermaid
@@ -710,6 +714,10 @@ mindmap
 - Demographic transition: Kerala TFR ~1.5, elderly share ~17% and rising; challenges – pension burden, care economy, labour shortage, brain drain. Policy: geriatric care, silver economy, skill-based migration, retaining youth via start-ups.
 - Disasters (2018 flood, Kavalappara and Mundakkai landslides, coastal erosion): livelihood loss in agriculture, fisheries, tourism. Rebuild Kerala Initiative, risk-sensitive land use, early warning, insurance, nature-based solutions.
 
+### Mnemonic
+
+> The Kerala model paradox in one line - high human development on low production, financed by remittances: 'good at living, weak at earning'. The three standing challenges are jobless growth for the educated, an ageing population, and a fiscal squeeze from the salary and pension bill.
+
 ### Mind map
 
 ```mermaid
@@ -746,6 +754,10 @@ mindmap
 
 - BRICS: Brazil, Russia, India, China (2009) + South Africa (2010); expanded 2024–25 with Egypt, Ethiopia, Iran, UAE, Indonesia. Objectives: reform of global governance (IMF, UNSC), South–South cooperation, trade in local currencies. Institutions: New Development Bank (2014, Shanghai), Contingent Reserve Arrangement.
 - For India: platform for multipolarity and Global South voice, NDB finance; concerns: China's dominance, anti-West tilt of new members, India's balance with Quad/US.
+
+### Mnemonic
+
+> India's multilateral memberships grouped - global (UN and its bodies, WTO, IMF, World Bank), plurilateral (BRICS, G20, SCO, Quad, IBSA), regional (SAARC, BIMSTEC, IORA, ASEAN dialogue): 'Global, Plural, Regional'. Name the year of joining and India's specific interest in each; that is what separates a KAS answer from a newspaper one.
 
 ### Mind map
 

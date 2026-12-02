@@ -61,6 +61,10 @@ The PSC publishes a syllabus for this post (10 units). all 10 units have appeare
 - Negative lapse rate (inversion): temperature rises with height – calm, clear nights, valleys.
 - Climate change and monsoon: more extreme rainfall events, more erratic onset/breaks, Arabian Sea warming.
 
+### Mnemonic
+
+> Davis's cycle of erosion runs Youth, Maturity, Old age, with Penck and King as the rival models. Atmosphere upwards - Troposphere, Stratosphere, Mesosphere, Thermosphere, Exosphere: 'The Stars Must Through Expand', and only the troposphere makes weather.
+
 ### Mind map
 
 ```mermaid
@@ -103,6 +107,10 @@ mindmap
 - Raster (cells; good for continuous data, overlay, simple) vs vector (points, lines, polygons; precise, compact).
 - Pre-processing: radiometric correction, geometric correction, atmospheric correction, noise removal.
 
+### Mnemonic
+
+> Remote sensing's chain - Energy source, Interaction with the target, Sensor, Transmission, Processing, Interpretation, Application: 'Every Image Should Take Proper Interpretation Always'. And the trade-off to quote: higher spatial resolution usually means lower temporal resolution.
+
 ### Mind map
 
 ```mermaid
@@ -140,6 +148,10 @@ mindmap
 - Unbalanced growth (Hirschman): invest in key sectors with strong linkages to create pressures that induce other investments.
 - Quantitative revolution (1950s–60s): scientific, statistical, model-building, spatial science.
 
+### Mnemonic
+
+> Demographic transition in four stages - high birth high death, high birth falling death, falling birth low death, low both: 'Both high, Death falls, Birth falls, Both low'. Kerala is in stage four or five, most of north India in stage three.
+
 ### Mind map
 
 ```mermaid
@@ -175,6 +187,10 @@ mindmap
 - Aquifers: confined, unconfined, perched; porosity and permeability.
 - Watershed management components: soil and water conservation, afforestation, water harvesting, livelihood, people's participation.
 - Western Ghats: biodiversity hotspot, water tower of peninsular India, endemic species, Gadgil report.
+
+### Mnemonic
+
+> Ocean floor in four steps out from land - Continental shelf, slope, rise, abyssal plain, then the trench: 'Shelf, Slope, Rise, Abyss, Trench'. Salinity averages 35 parts per thousand, highest in the enclosed hot seas, lowest where great rivers or ice dilute it.
 
 ### Mind map
 
@@ -394,6 +410,10 @@ mindmap
 - Formative (for learning, continuous, feedback) vs summative (of learning, end of term).
 - Characteristics of a good test: validity, reliability, objectivity, usability, discrimination.
 - CCE: scholastic + co-scholastic, continuous and comprehensive; tools – portfolio, rubric, anecdotal record, checklist.
+
+### Mnemonic
+
+> Assessment of, for and as learning - of learning judges at the end, for learning guides while teaching, as learning has the pupil judge their own work: 'Judge, Guide, Reflect'. A tool must be valid, reliable, objective, usable and comprehensive, and validity is the one quality you cannot trade away.
 
 ### Mind map
 

@@ -81,6 +81,10 @@ mindmap
 - AI and robotics: personalised tutoring, analytics, automated assessment; the teacher becomes mentor, facilitator and ethics guide.
 - Virtual libraries (NDLI, Shodhganga, INFLIBNET) support collaborative and interdisciplinary research.
 
+### Mnemonic
+
+> The levels of technology integration in teaching spell SAMR - Substitution, Augmentation, Modification, Redefinition - and the design frame is ADDIE: Analyse, Design, Develop, Implement, Evaluate. The IT Act 2000 sections to quote are 43A, 66, 66C, 66D, 66E, 67 and 72.
+
 ### Mind map
 
 ```mermaid
@@ -154,6 +158,10 @@ mindmap
 - Gandhi (Nai Talim, 1937): craft-centred, mother tongue, self-reliance; Sree Narayana Guru: 'Educate to be free, organise to be strong', education for social equality.
 - Cultural lag (Ogburn): material culture changes faster than non-material values – teachers bridge the gap, e.g. digital ethics.
 - NEP 2020: 5+3+3+4 structure, mother tongue till Grade 5, multidisciplinary, ABC credits, 4-year ITEP for teachers.
+
+### Mnemonic
+
+> Five philosophies and what each makes the curriculum - Idealism (ideas and the classics), Naturalism (the child and nature), Pragmatism (problems and activity), Realism (facts and science), Existentialism (choice): 'Ideas, Nature, Problems, Facts, Choice'. Indian thinkers to pair with them: Tagore naturalism, Gandhi pragmatism through Nai Talim, Aurobindo integral idealism, Krishnamurti freedom.
 
 ### Mind map
 
@@ -300,6 +308,10 @@ mindmap
 - Formative (for learning, continuous, feedback) vs summative (of learning, end of term).
 - Characteristics of a good test: validity, reliability, objectivity, usability, discrimination.
 - CCE: scholastic + co-scholastic, continuous and comprehensive; tools – portfolio, rubric, anecdotal record, checklist.
+
+### Mnemonic
+
+> Assessment of, for and as learning - of learning judges at the end, for learning guides while teaching, as learning has the pupil judge their own work: 'Judge, Guide, Reflect'. A tool must be valid, reliable, objective, usable and comprehensive, and validity is the one quality you cannot trade away.
 
 ### Mind map
 

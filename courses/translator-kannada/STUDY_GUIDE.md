@@ -32,6 +32,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - Translate meaning, keep tone and register; Kannada and Malayalam share Dravidian SOV grammar.
 - Gandhi's 'Why was India lost?' (Hind Swaraj): English did not take India, Indians gave it – keep rhetorical style in translation.
 
+### Mnemonic
+
+> Translation's standing choice after Nida - formal equivalence keeps the form, dynamic equivalence keeps the effect. Check every translation on four counts: accuracy, naturalness, register, and consistency of terms; the fourth is what distinguishes official translation from literary.
+
 ### Mind map
 
 ```mermaid
@@ -59,6 +63,10 @@ mindmap
 
 - Precis: one-third length, own words, title.
 - Know Kannada culture topics: Basavanna and Vachana movement (12th c., Anubhava Mantapa), Yakshagana.
+
+### Mnemonic
+
+> A precis has four rules - about a third of the original, third person, your own words, no new matter and no comment: 'One third, Third person, Own words, Nothing added'. Read twice, underline the thesis of each paragraph, then write from the underlines rather than the text.
 
 ### Mind map
 

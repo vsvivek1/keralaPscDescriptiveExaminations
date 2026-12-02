@@ -116,6 +116,10 @@ mindmap
 - संस्कृताध्यापने डिजिटल्-स्रोतांसि: e-pathshala, Sanskrit Wikipedia, apps, audio of recitation.
 - भारतीयभाषासु संस्कृतस्य स्थानम्: शब्दसम्पत्, व्याकरणम्, साहित्यप्रेरणा।
 
+### Mnemonic
+
+> संस्कृताध्यापने चत्वारः कौशलाः क्रमेण - श्रवणं भाषणं पठनं लेखनम्: 'शृणु, वद, पठ, लिख'. पाठयोजनायाः पञ्चाङ्गानि - उद्देश्यम्, पूर्वज्ञानम्, प्रस्तुतीकरणम्, अभ्यासः, मूल्यांकनम्.
+
 ### Mind map
 
 ```mermaid
@@ -297,6 +301,10 @@ mindmap
 - Formative (for learning, continuous, feedback) vs summative (of learning, end of term).
 - Characteristics of a good test: validity, reliability, objectivity, usability, discrimination.
 - CCE: scholastic + co-scholastic, continuous and comprehensive; tools – portfolio, rubric, anecdotal record, checklist.
+
+### Mnemonic
+
+> Assessment of, for and as learning - of learning judges at the end, for learning guides while teaching, as learning has the pupil judge their own work: 'Judge, Guide, Reflect'. A tool must be valid, reliable, objective, usable and comprehensive, and validity is the one quality you cannot trade away.
 
 ### Mind map
 

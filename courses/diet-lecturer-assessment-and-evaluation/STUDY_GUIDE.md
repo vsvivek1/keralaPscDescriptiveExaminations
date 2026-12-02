@@ -41,6 +41,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - Grading vs marking: less pressure, reduces misclassification; types – absolute (direct), relative (curve), direct vs indirect grading.
 - Rubrics: holistic vs analytic; general vs task-specific – transparency and consistency.
 
+### Mnemonic
+
+> Assessment of, for and as learning - of learning is summative and judges, for learning is formative and guides, as learning is the pupil assessing their own work: 'Judge, Guide, Reflect'. A good tool must be valid, reliable, objective, usable and comprehensive, and validity is the one you cannot trade away.
+
 ### Mind map
 
 ```mermaid
@@ -271,6 +275,10 @@ mindmap
 - Formative (for learning, continuous, feedback) vs summative (of learning, end of term).
 - Characteristics of a good test: validity, reliability, objectivity, usability, discrimination.
 - CCE: scholastic + co-scholastic, continuous and comprehensive; tools – portfolio, rubric, anecdotal record, checklist.
+
+### Mnemonic
+
+> Assessment of, for and as learning - of learning judges at the end, for learning guides while teaching, as learning has the pupil judge their own work: 'Judge, Guide, Reflect'. A tool must be valid, reliable, objective, usable and comprehensive, and validity is the one quality you cannot trade away.
 
 ### Mind map
 

@@ -16,6 +16,7 @@ topics:
       Decisions: [rational model, bounded rationality]
       HR: [job analysis, safety]
   - name: "Operations and quality"
+    mnemonic: "Deming's improvement loop is PDCA - Plan, Do, Check, Act - and his quality chain reads 'improve quality, costs fall, productivity rises, market grows, you stay in business'. Six Sigma's own loop is DMAIC: Define, Measure, Analyse, Improve, Control."
     keywords: [control chart, mrp, material requirement, tqm, total quality, simulation]
     points:
       - "Control charts: X̄ and R (variables), p, np, c (attributes); UCL/LCL = mean ± 3σ."
@@ -26,6 +27,7 @@ topics:
       Quality: [control charts, TQM]
       Planning: [MRP, simulation]
   - name: "Finance, marketing, IT and research"
+    mnemonic: "Marketing's 4 Ps became 7 for services by adding People, Process and Physical evidence: 'Product, Price, Place, Promotion, People, Process, Proof'. In finance, remember that value comes from discounted future cash flow, so every valuation question is really a question about the discount rate."
     keywords: [time value, covariance, correlation, information system, systems development, sdlc, security, public relations, marketing, apa, bibliography, measurement]
     points:
       - "Time value of money: PV = FV/(1+r)ⁿ; basis for NPV, IRR."

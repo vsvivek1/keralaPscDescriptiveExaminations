@@ -6,6 +6,7 @@ exam_pattern: >-
 include: [_shared/teacher-education.yaml]
 topics:
   - name: "Urdu language and literature"
+    mnemonic: "Urdu adab ki tehreekein tarteeb se - Fort William aur Delhi College, Aligarh (Sir Syed), Romani, Taraqqi Pasand 1936, Halqa-e-Arbab-e-Zauq, Jadeediyat. Shairi ki asnaf - Ghazal, Qasida, Marsiya, Masnavi, Rubai, Nazm; ghazal ka matla pehla sher, maqta aakhri jis mein takhallus."
     keywords: ['.']
     points:
       - "Urdu literature landmarks: Mir and Ghalib (ghazal), Sir Syed and Aligarh movement (prose reform), Hali (Musaddas, Muqaddama-e-Sher-o-Shairi), Iqbal, Premchand (fiction), Progressive Writers' Movement (1936)."

@@ -6,6 +6,7 @@ exam_pattern: >-
 include: [_shared/carnatic-music.yaml]
 topics:
   - name: "Mridangam: instrument, technique and banis"
+    mnemonic: "The mridangam's two faces - the valanthalai or right head with the karanai black patch tuned to the sruti, and the thoppi or left head loaded with wheat paste for the bass: 'right sings, left thunders'. The banis to name are Pudukkottai and Thanjavur, with Palani Subramania Pillai and Palghat Mani Iyer as the two twentieth-century poles."
     keywords: [mridangam, karanai, pudukkottai, bani, trinity, accompaniment, dance, playing, procedure]
     points:
       - "Origin: mythologically Nandi's instrument; Natyashastra's pushkara vadyas; jackwood shell, valanthalai (right, with karanai/soru – black paste of iron filings and rice) and thoppi (left)."

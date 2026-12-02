@@ -83,6 +83,10 @@ mindmap
 - Composting: aerobic (windrow, in-vessel), anaerobic, vermicomposting.
 - Patent infringement: making, using, selling patented invention without consent (Patents Act 1970, s.48); remedies – injunction, damages/account of profits, seizure.
 
+### Mnemonic
+
+> A patent needs three things - Novelty, Non-obviousness (inventive step), Utility (industrial application): 'New, Not obvious, Needed'. And Section 3(j) of the Indian Act bars plants, animals and seeds, which is why Indian biotech patents are processes and constructs, not organisms.
+
 ### Mind map
 
 ```mermaid

@@ -104,6 +104,10 @@ mindmap
 - MBO (Drucker): jointly set objectives, periodic review, performance appraisal against objectives.
 - Waste 5 R's: refuse, reduce, reuse, repurpose, recycle.
 
+### Mnemonic
+
+> Piaget's four stages - Sensorimotor (0-2), Preoperational (2-7), Concrete operational (7-11), Formal operational (11 and up): 'Some People Can Fly'. Erikson adds the crisis at each age; Vygotsky adds that the adult's scaffolding is what moves the child through the zone of proximal development.
+
 ### Mind map
 
 ```mermaid
@@ -177,6 +181,10 @@ mindmap
 - Traditional embroideries: Phulkari (Punjab, darning stitch), Kashida (Kashmir, chain/satin stitch), Chikankari (Lucknow, white on muslin), Kantha (Bengal, running stitch).
 - Fashion cycle: introduction, rise, peak (culmination), decline, obsolescence.
 - Elements of design: line, shape/form, colour, texture, space, pattern.
+
+### Mnemonic
+
+> The elements of design are Line, Form, Colour, Texture and Space; the principles that arrange them are Balance, Proportion, Rhythm, Emphasis and Harmony: 'Big Projects Reach Every Home'. Fibre families: natural (cellulose, protein, mineral) against manufactured (regenerated, synthetic).
 
 ### Mind map
 

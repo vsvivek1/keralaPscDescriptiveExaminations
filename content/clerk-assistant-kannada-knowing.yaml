@@ -26,6 +26,7 @@ topics:
       Essay: [intro, body, conclusion]
       Precis: [one-third, title, own words]
   - name: English grammar and comprehension
+    mnemonic: "The eight parts of speech - Noun, Pronoun, Verb, Adverb, Adjective, Preposition, Conjunction, Interjection: 'No Pronoun Verb Adverb, Adjective Prepares Conjunctions Instantly'. The three concord rules that carry most marks: subject with verb, pronoun with antecedent, tense with time."
     keywords: [fill, question tag, appropriate, narrator, passage, meaning, sentence, word, tense, comparative]
     points:
       - "Question tags: positive statement → negative tag ('She lives here, doesn't she?')."
@@ -35,6 +36,7 @@ topics:
       Grammar: [tags, comparatives, pronouns, infinitives]
       Reading: [comprehension, vocabulary in context]
   - name: General knowledge
+    mnemonic: "For any GK date question, anchor it to a known neighbour - 1857 revolt, 1885 Congress, 1905 partition of Bengal, 1919 Jallianwala, 1930 Dandi, 1942 Quit India, 1947 independence, 1950 Republic, 1956 states reorganisation and Kerala. Most asked dates sit within five years of one of those."
     keywords: [east india, bengal, plassey, buxar, himalaya, india, history, geography, constitution]
     points:
       - "East India Company became masters of Bengal–Bihar–Orissa after Battle of Buxar (1764) and Treaty of Allahabad (1765) – Diwani rights; Plassey (1757) began it."

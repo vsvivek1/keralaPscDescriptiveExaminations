@@ -78,6 +78,10 @@ mindmap
 - Hand gestures: Hastalakshana Deepika (24 basic mudras, used in Kerala arts) and Balaramabharatam (Karthika Thirunal Balarama Varma).
 - Nayika: ashta nayikas (vasakasajja, virahotkhandita, svadhinabhartruka, kalahantarita, khandita, vipralabdha, proshitabhartruka, abhisarika).
 
+### Mnemonic
+
+> The Mohiniyattam margam in order - Cholkettu, Jatiswaram, Varnam, Padam, Thillana, Slokam: 'Cholkettu Begins, Thillana Ends'. The signature of the style is the lasya of the ardhachandra sway and the adavu groups taught in the Kalamandalam syllabus after Vallathol's revival.
+
 ### Mind map
 
 ```mermaid
@@ -114,6 +118,10 @@ mindmap
 
 - Eight classical dances (Sangeet Natak Akademi): Bharatanatyam, Kathak, Kathakali, Kuchipudi, Odissi, Sattriya, Manipuri, Mohiniyattam (+ Chhau recognised by Ministry of Culture).
 - National movement and arts: Santiniketan (Tagore) and Kerala Kalamandalam (Vallathol) revived traditional arts as part of cultural nationalism.
+
+### Mnemonic
+
+> Eight classical forms and their states - Bharatanatyam (Tamil Nadu), Kathak (north India), Kathakali and Mohiniyattam (Kerala), Kuchipudi (Andhra), Odissi (Odisha), Manipuri (Manipur), Sattriya (Assam): 'Bharat Kathak Kathakali Mohini, Kuchipudi Odissi Manipuri Sattriya'.
 
 ### Mind map
 

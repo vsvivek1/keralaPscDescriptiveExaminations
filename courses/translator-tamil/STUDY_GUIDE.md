@@ -85,6 +85,10 @@ Breathing exercises helps to keep the lungs clean. Diseases like asthma, sinus, 
 - Watch false friends between Tamil and Malayalam (same word, different meaning).
 - Malayalam uses many Sanskrit loans; Tamil prefers pure Tamil words in formal prose.
 
+### Mnemonic
+
+> Both are South Dravidian and share word order, case and much vocabulary, so the traps are the small differences - Malayalam has aspirated and voiced stops as distinct letters while Tamil writes one letter for a whole series, Malayalam keeps Sanskrit loans in their original form where Tamil nativises them, and Tamil lacks Malayalam's distinct വ/ബ and ശ/ഷ/സ contrasts in spelling.
+
 ### Mind map
 
 ```mermaid

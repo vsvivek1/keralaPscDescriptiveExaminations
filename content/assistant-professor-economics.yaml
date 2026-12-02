@@ -5,6 +5,7 @@ exam_pattern: >-
   sometimes with research methodology and higher-education pedagogy.
 topics:
   - name: "Microeconomics and welfare"
+    mnemonic: "Market forms by number of sellers - Perfect competition many, Monopolistic competition many but differentiated, Oligopoly few, Monopoly one: 'Many, Many-but-branded, Few, One'. Welfare's two theorems: a competitive equilibrium is Pareto efficient, and any efficient allocation can be reached by competition after the right transfers."
     keywords: [snob, veblen, euler, adding up, stackelberg, duopoly, pareto, marginal productivity, distribution]
     points:
       - "Snob effect: demand falls as others buy (exclusivity); Veblen effect: demand rises with price (conspicuous consumption)."
@@ -16,6 +17,7 @@ topics:
       Markets: [Stackelberg, Cournot]
       Welfare: [Pareto conditions, distribution]
   - name: "Macroeconomics and monetary economics"
+    mnemonic: "Four motives for holding money across the theories - Transactions, Precautionary, Speculative (Keynes), plus the asset motive (Tobin, Baumol): 'Trade, Trouble, Trading profits, Treasure'. Policy rule to remember: fiscal policy moves the IS curve, monetary policy moves the LM curve."
     keywords: [consumption puzzle, natural rate, real balance, efficiency wage, fiscal and monetary, classical, keynes]
     points:
       - "Consumption puzzle (Kuznets): short-run APC falls with income, long-run APC constant → life-cycle (Modigliani), permanent income (Friedman)."
@@ -28,6 +30,7 @@ topics:
       Labour: [natural rate, efficiency wages]
       Policy: [IS-LM, fiscal vs monetary]
   - name: "Indian and Kerala economy, public finance"
+    mnemonic: "The Kerala model in four facts - high literacy, high life expectancy, low infant mortality, low per capita production: 'good at living, weak at earning', financed historically by remittances. Public finance's three functions after Musgrave: Allocation, Distribution, Stabilisation."
     keywords: [planning, banking, federal finance, agriculture, kerala model, structural change, india]
     points:
       - "Banking reforms (Narasimham Committees 1991, 1998): lower CRR/SLR, deregulated interest, prudential norms, NPAs recognition, private banks, SARFAESI, IBC."
@@ -38,6 +41,7 @@ topics:
       Sectors: [agriculture, banking]
       Kerala: [Kerala model]
   - name: "Quantitative economics"
+    mnemonic: "The five Gauss-Markov assumptions give BLUE estimates - linearity, zero mean error, homoscedasticity, no autocorrelation, no correlation between regressor and error. Break homoscedasticity and you lose efficiency, not unbiasedness; break the last one and you lose both."
     keywords: [normal distribution, probability, linear programming, lpp, anova]
     points:
       - "LPP assumptions: linearity, additivity, divisibility, certainty, non-negativity."

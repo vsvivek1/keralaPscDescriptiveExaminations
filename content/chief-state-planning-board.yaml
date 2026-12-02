@@ -35,6 +35,7 @@ topics:
 
           **Conclusion:** the approach shifts planning from GDP targets to people's freedoms.
   - name: Indian economy, fiscal and monetary policy
+    mnemonic: "RBI's instruments - quantitative are the repo and reverse repo rate, bank rate, CRR, SLR and open market operations; qualitative are margin requirements, moral suasion, credit rationing and direct action: 'Price, Reserve, Market, then Persuasion'. The fiscal counterpart: revenue deficit, fiscal deficit, primary deficit, with the FRBM Act setting the targets."
     keywords: [fiscal, monetary, consumer price, cpi, inflation, public expenditure, digital payment, cashless, demonet, 1991, frbm, tax, budget, finance]
     points:
       - "Monetary policy framework (2016): flexible inflation targeting – CPI 4% ±2%; six-member MPC; repo rate the main tool."
@@ -46,6 +47,7 @@ topics:
       Fiscal: [FRBM, deficits, public expenditure]
       Payments: [UPI, demonetisation, digital divide]
   - name: Kerala economy and development issues
+    mnemonic: "Kerala's economy in four facts - services dominate the state income, remittances fund consumption, agriculture is cash crops not food grain, and the state leads India on social indicators while lagging on manufacturing: 'Services earn, Gulf sends, Cash crops grow, Factories lag'."
     keywords: [kerala, migration, demographic, traditional industr, msme, tourism, agriculture, it industr, e-governance, waste, 3 r]
     points:
       - "Kerala demography: TFR ~1.5, ageing (60+ about 17%), sex ratio favourable to women, high literacy; implications – care economy, pensions, labour shortage, in-migrant workers."
@@ -100,6 +102,7 @@ topics:
       Statistics: [sampling, tests, non-parametric]
       Multivariate: [PCA, factor analysis]
   - name: Engineering and infrastructure (Industry and Infrastructure division)
+    mnemonic: "Reynolds number decides the flow regime - below about 2,000 laminar, above about 4,000 turbulent, between the two transitional. For any infrastructure appraisal question the four tests are technical feasibility, financial viability, economic return and environmental and social clearance."
     keywords: [weir, concrete, solar, entropy, bernoulli, machine, salvage, house construction, depreciation, structure, steel, hardness, spring]
     points:
       - "Bernoulli's equation: p/ρg + v²/2g + z = constant along a streamline; assumptions – steady, incompressible, non-viscous, irrotational flow along a streamline."

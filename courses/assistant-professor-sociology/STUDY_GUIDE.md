@@ -95,6 +95,10 @@ mindmap
 - Kirk & Miller's reliability: quixotic, diachronic, synchronic.
 - Longitudinal (same sample over time) vs cross-sectional (one point in time) designs.
 
+### Mnemonic
+
+> The research sequence - Problem, Review, Hypothesis, Design, Sampling, Data collection, Analysis, Report: 'Proper Research Has Definite Steps, Data, Analysis, Report'. Reliability is consistency, validity is accuracy; a bathroom scale three kilos out is perfectly reliable and entirely invalid.
+
 ### Mind map
 
 ```mermaid
@@ -129,6 +133,10 @@ mindmap
 - Iravati Karve: kinship zones of India; north – clan exogamy, village exogamy; south – cross-cousin marriage.
 - Parsons' isolated nuclear family: fits industrial society – mobility, specialised functions (socialisation, personality stabilisation).
 - Caste today: weakened ritually, persists in marriage, politics (caste associations), discrimination; Srinivas' Sanskritisation and dominant caste.
+
+### Mnemonic
+
+> Caste's defining features after Ghurye - segmental division, hierarchy, restrictions on food and social intercourse, civil and religious disabilities, lack of free choice of occupation, endogamy: six marks, and endogamy is the one that keeps the system reproducing itself. Srinivas adds the moving parts: sanskritisation, westernisation, dominant caste.
 
 ### Mind map
 

@@ -6,6 +6,7 @@ exam_pattern: >-
 include: [_shared/teacher-education.yaml]
 topics:
   - name: "Maths: algebra"
+    mnemonic: "The algebraic ladder, each step adding one axiom - Group, Ring, Integral domain, Field: 'Groups Ring In Fields'. Lagrange's theorem is the one to reach for first in any finite group question: the order of a subgroup divides the order of the group."
     keywords: [field, extension, characteristic, matri, idempotent, solvable, 's_?5', prime ideal, ring, factori, linear transformation, null space, vector space, congruence, mod]
     points:
       - "A field of characteristic 0 contains a copy of ℚ, hence is infinite."
@@ -21,6 +22,7 @@ topics:
       Rings and fields: [characteristic, extensions, ideals, UFD]
       Linear algebra: [centre, idempotents, rank-nullity]
   - name: "Maths: analysis, topology and complex analysis"
+    mnemonic: "The three big consequences of compactness and completeness - Heine-Borel, Bolzano-Weierstrass, Cauchy convergence - all say the same thing in different clothes: 'closed and bounded means no escape'. In complex analysis, analytic means infinitely differentiable, which is why Cauchy's theorem makes every contour integral of an analytic function on a simply connected domain zero."
     keywords: [integral, improper, sequence, converge, directional derivative, entire, liouville, normed, topolog, metric, connected, continuous, open, complex function, cardinality, differential equation, 'initial-?value']
     points:
       - "Liouville: bounded entire function is constant; |f| ≤ |g| with g non-vanishing ⇒ f = cg."
@@ -33,6 +35,7 @@ topics:
       Topology: [continuity, connectedness, discrete topology]
       Complex: [entire functions, Liouville]
   - name: "Maths: philosophy and pedagogy of mathematics"
+    mnemonic: "Three philosophies of mathematics - Logicism (Frege and Russell, maths is logic), Formalism (Hilbert, maths is a game of symbols), Intuitionism (Brouwer, maths is a mental construction): 'Logic, Letters, Thought'. Bloom's revised levels for setting questions - Remember, Understand, Apply, Analyse, Evaluate, Create."
     keywords: [programmed instruction, tpck, a priori, spiral, 20th century, link practice, process abilities, bruner]
     points:
       - "Programmed instruction (Skinner): small steps, active response, immediate feedback, self-pacing, student testing."

@@ -53,6 +53,10 @@ The PSC publishes a syllabus for this post (10 units). 9 of the 10 units have ap
 - Neurotic spectrum (anxiety, insight retained, reality contact) vs psychotic (hallucinations, delusions, loss of reality contact).
 - Neurodevelopmental disorders (DSM-5): early onset, developmental deficits – intellectual disability, ASD, ADHD, learning and communication disorders.
 
+### Mnemonic
+
+> The Big Five personality factors spell OCEAN - Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism. In clinical work the diagnostic manuals are DSM-5-TR (American, categorical) and ICD-11 (WHO, used in India), and the exam asks you to name which one you are citing.
+
 ### Mind map
 
 ```mermaid
@@ -132,6 +136,10 @@ mindmap
 
 - Validity types: content, criterion (concurrent, predictive), construct (convergent, discriminant), face; reliability is necessary but not sufficient for validity.
 - Non-experimental designs: correlational, survey, case study, naturalistic observation, ex post facto.
+
+### Mnemonic
+
+> A test must be Reliable, Valid, Standardised and have Norms: 'Really Valid Students Need Norms'. And the order matters - a test can be reliable without being valid, but never valid without being reliable.
 
 ### Mind map
 

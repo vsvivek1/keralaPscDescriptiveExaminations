@@ -49,6 +49,10 @@ The PSC publishes a syllabus for this post (8 units). 3 of the 8 units have appe
 - Ghazal masters: Wali Dakani, Mir, Ghalib; nazm: Nazir Akbarabadi, Iqbal, Josh.
 - Iqbal: khudi (selfhood), Bang-e-Dara, Bal-e-Jibril.
 
+### Mnemonic
+
+> Urdu shairi ki asnaf - Ghazal, Qasida, Marsiya, Masnavi, Rubai, Qita, Nazm: 'Ghazal Qasida Marsiya, Masnavi Rubai Qita Nazm'. Ghazal ka pehla sher matla, aakhri maqta jis mein takhallus aata hai, aur har sher apne aap mein mukammal.
+
 ### Mind map
 
 ```mermaid
@@ -96,6 +100,10 @@ mindmap
 - Sir Syed Ahmad Khan: Aligarh movement, Tahzeeb-ul-Akhlaq, simple purposeful prose.
 - Bagh-o-Bahar (Mir Amman, Fort William College 1801) – milestone of simple prose.
 - Progressive Writers' Movement (1936): Premchand presided; realism and social change.
+
+### Mnemonic
+
+> Urdu nasr ki tehreekein tarteeb se - Fort William aur Delhi College, Sir Syed ki Aligarh tehreek, Romani tehreek, Taraqqi Pasand 1936, Halqa-e-Arbab-e-Zauq, Jadeediyat: 'Fort William, Aligarh, Romani, Taraqqi Pasand, Halqa, Jadeed'.
 
 ### Mind map
 

@@ -5,6 +5,7 @@ exam_pattern: >-
   sometimes with research methodology and higher-education pedagogy.
 topics:
   - name: "Carnatic theory: ragas, melas and sruti"
+    mnemonic: "The 72 melakartas come from 12 chakras of 6 ragas each, and the chakra names count themselves - Indu 1, Netra 2, Agni 3, Veda 4, Bana 5, Rutu 6, Rishi 7, Vasu 8, Brahma 9, Disi 10, Rudra 11, Aditya 12. Katapayadi gives the number from the name's first two consonants."
     keywords: [raga, swara, graha, jiva, sampoorna, murchana, mela, sruti, sruthi, yati, pitch, kalpanasvara, pallavi, notate]
     points:
       - "Murchanakaraka melas: melas whose swaras on graha bhedam yield other melas (e.g. Sankarabharanam, Kharaharapriya); Mayamalavagaula is amurchanakaraka."
@@ -15,6 +16,7 @@ topics:
       Sruti: [22 srutis, pitch]
       Creative music: [kalpanasvara, pallavi]
   - name: "Composers, compositions and history"
+    mnemonic: "The Trinity by signature - Tyagaraja wrote mostly kritis in Telugu with the mudra 'Tyagaraja', Dikshitar Sanskrit kritis in the vibhakti groups with 'Guruguha', Syama Sastri the fewest works with 'Syamakrishna' and a mastery of Anandabhairavi: 'Tyagaraja's volume, Dikshitar's Sanskrit, Syama Sastri's swarajati'."
     keywords: [krithi, kriti, trinity, tyagaraja, pancharatnam, shyama, svarajati, dikshitar, samudaya, vaggeyakara, irayimman, treatise, venkatamakhi, matanga, bharata, narada, medieval, tevaram, composer]
     points:
       - "Treatises in order: Bharata (Natyasastra) → Matanga (Brihaddesi) → Narada (Sangita Makaranda) → Sarngadeva (Sangita Ratnakara) → Venkatamakhi (Chaturdandi Prakasika, 72 melas)."
@@ -27,6 +29,7 @@ topics:
       Trinity: [Tyagaraja, Dikshitar, Shyama Sastri]
       Kerala: [Swathi Thirunal, Irayimman Thampi]
   - name: "Instruments, forms and music in society"
+    mnemonic: "Bharata's four instrument classes - Tata (strings), Avanaddha (membrane), Sushira (wind), Ghana (solid, struck): 'Tight, Attached, Hollow, Solid'. The modern labels match them: chordophone, membranophone, aerophone, idiophone."
     keywords: [khayal, yazh, gottuvadyam, thiruvathira, geographical, electronic media, instrument]
     points:
       - "Khayal: Hindustani vocal form – bada (vilambit) and chhota (drut) khayal, sthayi–antara, improvisation."

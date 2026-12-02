@@ -132,6 +132,10 @@ mindmap
 - C.V. Raman: Raman effect (28 Feb 1928, Nobel 1930) – National Science Day.
 - AQI: 8 pollutants (PM10, PM2.5, NO2, SO2, CO, O3, NH3, Pb); six categories good to severe.
 
+### Mnemonic
+
+> Atmosphere upwards - Troposphere, Stratosphere, Mesosphere, Thermosphere, Exosphere: 'The Stars Must Through Expand'. India's biodiversity hotspots are four - the Western Ghats and Sri Lanka, the Himalaya, Indo-Burma, and Sundaland in the Nicobars.
+
 ### Mind map
 
 ```mermaid
@@ -280,6 +284,10 @@ mindmap
 - Industrial Revolution began in England: coal and iron, capital from colonies, agricultural revolution and enclosures freed labour, inventions (spinning jenny, steam engine), navy and markets, stable government.
 - Decolonisation after 1945: weakened Europe, nationalist movements, UN Charter, US–USSR pressure; India 1947, Indonesia 1949, Ghana 1957, 'Year of Africa' 1960.
 
+### Mnemonic
+
+> Anchor dates to work outwards from - 1857 revolt, 1885 Congress, 1905 Bengal partition, 1919 Jallianwala, 1930 Dandi, 1942 Quit India, 1947 independence, 1950 Republic, 1956 Kerala: 'Revolt, Congress, Partition, Massacre, Salt, Quit, Free, Republic, Kerala'.
+
 ### Mind map
 
 ```mermaid
@@ -313,6 +321,10 @@ mindmap
 - O.N.V. Kurup: phases – revolutionary (Porattathinte Kavitha), romantic-lyrical, humanist-ecological (Bhoomikkoru Charamageetham); Jnanpith 2007.
 - Raja Ravi Varma at the 1893 Chicago World's Columbian Exposition: won medals for ten paintings; realism with Indian themes.
 - Dronacharya Award (coaches), Arjuna Award (sportspersons, consistent performance over 4 years).
+
+### Mnemonic
+
+> For an awards question, answer in three slots - the award, the year it began, the field it covers. Kerala's literary chain to name: Jnanpith winners from the state are G. Sankara Kurup (the first ever, 1965), S. K. Pottekkatt, Thakazhi, M. T. Vasudevan Nair, O. N. V. Kurup and Akkitham.
 
 ### Mind map
 
@@ -518,6 +530,10 @@ mindmap
 - Micropropagation stages: 0 stock plant prep, I initiation, II multiplication, III rooting, IV hardening.
 - Exotics (eucalyptus, acacia, pines): fast growth, industrial wood; cons – water use, invasiveness, biodiversity loss, pests.
 
+### Mnemonic
+
+> Seed handling in order - Collection, Extraction, Cleaning, Drying, Storage, Testing, Pre-treatment, Sowing: 'Collect, Clean, Dry, Store, Test, Treat, Sow'. Orthodox seeds dry and store for years; recalcitrant seeds (most tropical hardwoods such as mahogany and jackfruit) cannot be dried and must be sown fresh.
+
 ### Mind map
 
 ```mermaid
@@ -568,6 +584,10 @@ mindmap
 - Yield regulation: by area, by volume (Von Mantel, Austrian), by area and volume; sustained yield (equal annual output) vs progressive yield (increasing).
 - Inventory sampling: simple random, systematic, stratified, multistage (successive units) vs multiphase (different variables on subsamples).
 
+### Mnemonic
+
+> Tree volume is always basal area times height times a form factor, and diameter is measured at breast height, 1.37 m in India. The silvicultural systems - clear felling, shelterwood, selection, coppice - and the rule of a sustained yield: fell no more than the increment, which is the whole idea of a working plan.
+
 ### Mind map
 
 ```mermaid
@@ -612,6 +632,10 @@ mindmap
 - Natural wood defects: knots, shakes (cup, ring, star), reaction wood, spiral grain, rot.
 - Resin tapping: rill method in chir pine (Pinus roxburghii) – shallow V channels, sulphuric acid paste.
 - Gums: karaya (Sterculia urens), ghatti (Anogeissus latifolia), babul (Acacia nilotica).
+
+### Mnemonic
+
+> Wood in one line: heartwood is dead and durable, sapwood is alive and perishable, and the fibre saturation point near 30 per cent moisture is where shrinkage begins. Seasoning before use, then preservation by pressure treatment; shrinkage is greatest tangentially, least longitudinally.
 
 ### Mind map
 
@@ -708,6 +732,10 @@ mindmap
 - Agroforestry systems: agrisilvicultural (taungya, alley cropping), silvopastoral, agrisilvopastoral, homegardens (Kerala), windbreaks.
 - Benefits: carbon sequestration (biomass + soil), soil fertility, diversified income, wood for industry (poplar, eucalyptus, melia).
 - Land capability classes I–VIII: I–IV arable, V–VIII for pasture, forest, wildlife.
+
+### Mnemonic
+
+> Agroforestry's three basic systems - Agrisilviculture (crops with trees), Silvopasture (trees with livestock), Agrosilvopasture (all three), with the specialised ones being alley cropping, shelterbelts, homegardens and taungya: 'Crops, Cattle, Both'. Kerala's homestead is the classic agrosilvopastoral system.
 
 ### Mind map
 
@@ -856,6 +884,10 @@ mindmap
 - Biomagnification: concentration rises up the food chain (DDT in birds); bioaccumulation: build-up in an organism over time.
 - POPs: Stockholm Convention 2001; long-range transport by 'grasshopper effect'.
 
+### Mnemonic
+
+> Dose makes the poison: LD50 is the dose killing half the test animals, and the lower the LD50 the more toxic the substance. Bioaccumulation is within one organism over time, biomagnification is up the food chain, which is why DDT harmed raptors and mercury harmed Minamata's people, not the plankton.
+
 ### Mind map
 
 ```mermaid
@@ -907,6 +939,10 @@ mindmap
 - Clouds: high (cirrus), middle (alto-), low (stratus, nimbostratus), vertical (cumulus, cumulonimbus).
 - Good fuel: high calorific value, moderate ignition temperature, low moisture/ash, low pollution, cheap.
 - Solar collectors: flat plate, evacuated tube, concentrating (parabolic trough, dish).
+
+### Mnemonic
+
+> The greenhouse gases by share of forcing - carbon dioxide, methane, nitrous oxide, halocarbons, water vapour as a feedback: 'CO2 the bulk, methane the fast one, N2O the long one'. Methane is roughly 28 times as potent as CO2 over a century but lasts about a decade, which is why cutting it buys quick time.
 
 ### Mind map
 
@@ -1037,6 +1073,10 @@ mindmap
 - Plant hormones: auxin, gibberellin, cytokinin, ethylene, ABA – roles and uses.
 - Tissue culture: totipotency; callus, organogenesis, somatic embryogenesis; applications in forestry clones.
 
+### Mnemonic
+
+> Photosynthesis in three pathways - C3 (Calvin, most plants, photorespires), C4 (Hatch-Slack, maize and sugarcane, concentrates CO2 in bundle sheath cells), CAM (succulents, fixes at night): 'Cool C3, Hot C4, Dry CAM'. Mendel's three laws: dominance, segregation, independent assortment.
+
 ### Mind map
 
 ```mermaid
@@ -1081,6 +1121,10 @@ mindmap
 - Classification systems: Bentham & Hooker (natural), Engler & Prantl, APG IV (phylogenetic).
 - Life cycles: haplontic (algae), diplontic, haplo-diplontic (bryophytes, pteridophytes).
 
+### Mnemonic
+
+> The plant kingdom in ascending order - Algae, Bryophytes, Pteridophytes, Gymnosperms, Angiosperms: 'All Bryophytes Produce Green Angiosperms'. The landmark at each step: bryophytes first on land but tied to water, pteridophytes first with vascular tissue, gymnosperms first with seeds, angiosperms first with flowers and fruit.
+
 ### Mind map
 
 ```mermaid
@@ -1118,6 +1162,10 @@ mindmap
 
 - Vegetation types of Kerala: tropical wet evergreen, semi-evergreen, moist deciduous, shola–grassland.
 - Economic plants: timber, fibre, oil, spices, medicinal (Rauvolfia, Withania, Saraca).
+
+### Mnemonic
+
+> Ecological succession in order - Nudation, Invasion, Competition and coaction, Reaction, Stabilisation at the climax: 'Nude Invaders Compete, React, Settle'. Primary succession starts on bare rock or new land, secondary on land already disturbed, and the latter is far faster because soil survives.
 
 ### Mind map
 
@@ -1280,6 +1328,10 @@ mindmap
 - Plasmodium life cycle: sporozoite (mosquito bite) → liver schizogony → RBC cycle (merozoites) → gametocytes → sexual cycle in Anopheles.
 - Erythroblastosis fetalis: Rh-negative mother with Rh-positive foetus; anti-D prevents it.
 
+### Mnemonic
+
+> The non-chordate phyla in order of complexity - Porifera, Cnidaria, Platyhelminthes, Nematoda, Annelida, Arthropoda, Mollusca, Echinodermata: 'Please Come, Plain Nematodes Are Always Most Everywhere'. Evolution's evidence in four: fossils, homology, embryology, biogeography, now joined by molecular phylogeny.
+
 ### Mind map
 
 ```mermaid
@@ -1323,6 +1375,10 @@ mindmap
 
 - Biosphere reserve zones: core, buffer, transition; vs national park (no human use) and sanctuary (limited).
 - Barriers to animal distribution: physical (sea, mountains), climatic, ecological, biological.
+
+### Mnemonic
+
+> India's protected area categories - National Park (no rights), Wildlife Sanctuary (some rights allowed), Conservation Reserve, Community Reserve, Biosphere Reserve with its core, buffer and transition zones, Tiger Reserve, Ramsar wetland: 'Park strictest, Sanctuary next, Reserves negotiated'.
 
 ### Mind map
 
@@ -1423,6 +1479,10 @@ mindmap
 - Soil fertility: 16/17 essential elements; NPK; soil pH; organic matter; INM.
 - Irrigation methods: surface, sprinkler, drip; scheduling by IW/CPE ratio.
 
+### Mnemonic
+
+> Soil water from wet to dry - Saturation, Field capacity, Permanent wilting point, Hygroscopic: only the gap between field capacity and wilting point is available to the plant. The 17 essential nutrients split into macro (N, P, K, Ca, Mg, S) and micro (Fe, Mn, Zn, Cu, B, Mo, Cl, Ni), with nitrogen the one most often limiting.
+
 ### Mind map
 
 ```mermaid
@@ -1479,6 +1539,10 @@ mindmap
 
 - IPM components: cultural, mechanical, biological (Trichogramma, NPV), chemical as last resort, ETL-based decisions.
 - Plant breeding methods: selection, hybridisation, mutation, polyploidy, biotechnology.
+
+### Mnemonic
+
+> Plant breeding's sequence - choose the objective, assemble variation, select, evaluate, release, multiply seed: 'Aim, Collect, Select, Test, Release, Multiply'. Control measures in five families - cultural, mechanical, biological, chemical, legal - and spray only at the economic threshold.
 
 ### Mind map
 
@@ -1586,6 +1650,10 @@ mindmap
 
 - Propagation: seed, cutting, layering (air layering), grafting (approach, veneer, softwood), budding (T, patch).
 - Post-harvest: pre-cooling, grading, packaging, cold chain, ripening (ethylene), value addition.
+
+### Mnemonic
+
+> Propagation splits in two - sexual by seed, which gives variation, and vegetative by cutting, layering, grafting, budding and tissue culture, which gives a clone true to the parent: 'seed varies, clone repeats'. Which is why every commercial mango, rubber and coconut improvement goes through vegetative propagation.
 
 ### Mind map
 
@@ -1720,6 +1788,10 @@ mindmap
 - Organic: reaction mechanisms (SN1/SN2, E1/E2), named reactions, stereochemistry, polymers.
 - Analytical: spectroscopy (UV, IR, NMR), chromatography.
 
+### Mnemonic
+
+> Gibbs decides spontaneity: ΔG = ΔH − TΔS, negative means spontaneous. Periodic trends across a period - atomic radius falls, ionisation energy and electronegativity rise; down a group the opposite. Organic reactions in four families: substitution, addition, elimination, rearrangement.
+
 ### Mind map
 
 ```mermaid
@@ -1851,6 +1923,10 @@ mindmap
 - Mechanics: projectile (at max range angle 45°, KE at top = E/2), rotational motion, gravitation, SHM.
 - Thermodynamics, optics (interference, diffraction, polarisation), electromagnetism (Maxwell's equations).
 - Modern: semiconductors (band gap Si 1.1 eV, Ge 0.7 eV), photoelectric effect, nuclear physics, lasers.
+
+### Mnemonic
+
+> The conservation laws that solve most problems without equations of motion - energy, linear momentum, angular momentum, charge: 'Energy, Momentum, Spin, Charge'. Modern physics in three results: the photoelectric effect gives the photon, the Bohr model gives quantised orbits, and mass-energy equivalence gives nuclear binding energy.
 
 ### Mind map
 
@@ -1985,6 +2061,10 @@ mindmap
 - Complex analysis: analytic functions, Cauchy–Riemann, Cauchy's integral formula, residues.
 - Differential equations: linear ODE, series solutions (Hermite), PDE formation.
 
+### Mnemonic
+
+> The mean value theorem family in order of generality - Rolle, Lagrange, Cauchy, then Taylor as the extension: 'Rolle first, Lagrange general, Cauchy ratio, Taylor expands'. For any series, test convergence by comparison, ratio or root, in that order of ease.
+
 ### Mind map
 
 ```mermaid
@@ -2116,6 +2196,10 @@ mindmap
 - Inference: unbiased estimators (s² with n−1), confidence intervals, tests (z, t, chi-square, F), ANOVA, regression.
 - Sampling: SRS, stratified (more precise when strata homogeneous), systematic, cluster.
 
+### Mnemonic
+
+> Which test - t for two means, F or ANOVA for more than two, chi-square for counts, r for association, regression for prediction: 'Two means t, Many means F, Counts chi, Link r, Predict b'. Type I error rejects a true null (the alpha you set), Type II accepts a false one.
+
 ### Mind map
 
 ```mermaid
@@ -2215,6 +2299,10 @@ mindmap
 - Rock cycle: igneous → weathering → sediment → sedimentary → metamorphic → melting.
 - Minerals: physical properties, silicate structures; Kerala minerals – ilmenite, monazite (Chavara), china clay.
 - Structural geology: folds, faults, joints; plate tectonics; stratigraphy of India.
+
+### Mnemonic
+
+> The rock cycle in three families - igneous from melt, sedimentary from deposition and cementing, metamorphic from heat and pressure - and Mohs' hardness scale from talc to diamond: 'Talc Gypsum Calcite Fluorite Apatite Feldspar Quartz Topaz Corundum Diamond'.
 
 ### Mind map
 
@@ -2341,6 +2429,10 @@ mindmap
 
 - Strength of materials: Euler's column theory assumptions – initially straight, axial load, homogeneous, elastic, long column fails by buckling.
 - Structural, geotechnical (soil classification, bearing capacity), fluid mechanics, surveying, transportation, environmental engineering.
+
+### Mnemonic
+
+> The design chain for any structure - loads, analysis, member design, detailing, foundation, construction: 'Load, Analyse, Design, Detail, Found, Build'. Terzaghi's effective stress principle is the one idea behind all of soil mechanics: it is the effective stress, not the total, that carries the load.
 
 ### Mind map
 
@@ -2475,6 +2567,10 @@ mindmap
 
 - Thermodynamics (laws, cycles – Otto, Diesel, Rankine), heat transfer, fluid machines, theory of machines, manufacturing, design.
 
+### Mnemonic
+
+> Thermodynamics' four laws - Zeroth gives temperature, First gives energy conservation, Second gives direction and entropy, Third gives absolute zero: 'Thermometer, Energy, Entropy, Zero'. Carnot efficiency 1 − T_cold/T_hot is the ceiling no real engine beats.
+
 ### Mind map
 
 ```mermaid
@@ -2574,6 +2670,10 @@ mindmap
 
 - Unit operations (distillation, absorption, filtration), heat and mass transfer, reaction engineering, process control, thermodynamics.
 
+### Mnemonic
+
+> The three transport phenomena are analogous - momentum by Newton's law of viscosity, heat by Fourier's law, mass by Fick's law, each a flux equal to a coefficient times a gradient: 'Momentum, Heat, Mass; Newton, Fourier, Fick'. That analogy is what makes dimensionless numbers transferable between them.
+
 ### Mind map
 
 ```mermaid
@@ -2644,6 +2744,10 @@ mindmap
 - Transformers: max efficiency when copper loss = iron loss; separation of hysteresis and eddy losses.
 - Power systems: corona, string efficiency, load factor, plant capacity factor.
 - Power electronics: freewheeling diode, snubber circuits; control systems – stability (Routh), compensators.
+
+### Mnemonic
+
+> The machines by what they need - a DC machine needs a commutator, an induction motor needs slip, a synchronous machine needs excitation and runs at exactly synchronous speed, a transformer needs no rotation at all: 'Commutator, Slip, Excitation, None'. Per unit values are used so that a transformer's impedance looks the same from either side.
 
 ### Mind map
 
@@ -2746,6 +2850,10 @@ mindmap
 - Digital: gates (NAND universal), flip-flops (race-around in JK), adders.
 - Communication: AM (modulation index), sampling theorem (fs ≥ 2fm), BPSK, superheterodyne receiver, cellular frequency reuse, optical fibre.
 
+### Mnemonic
+
+> Nyquist's rule: sample above twice the highest frequency or get aliasing. Modulation families - analog AM, FM, PM; digital ASK, FSK, PSK, QAM; pulse PAM, PWM, PPM, PCM: 'Amplitude, Frequency, Phase, in analog, digital and pulse form'.
+
 ### Mind map
 
 ```mermaid
@@ -2839,6 +2947,10 @@ mindmap
 - Networks: OSI/TCP-IP, TCP vs UDP, routing (link state), DNS, ALOHA.
 - Security: ciphers (shift, stream vs block), Diffie–Hellman, digital signatures.
 - Theory: regular languages, CFGs, Turing machines, NP-completeness.
+
+### Mnemonic
+
+> Complexity in ascending order - O(1), O(log n), O(n), O(n log n), O(n²), O(2ⁿ), O(n!): 'Constant, Log, Linear, Linearithmic, Quadratic, Exponential, Factorial'. The OSI layers upward - Physical, Data link, Network, Transport, Session, Presentation, Application: 'Please Do Not Throw Sausage Pizza Away'.
 
 ### Mind map
 

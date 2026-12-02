@@ -15,6 +15,7 @@ topics:
       Product: [4 A's, characteristics]
       Tourist: [types, motivation]
   - name: Travel agency and tour operations
+    mnemonic: "The tour operator's cost sheet in order - Transport, Accommodation, Meals, Entrance fees, Guide, Taxes, Markup: 'Travel And Meals Earn Guides Their Money'. And the distinction examiners want: a travel agent retails, a tour operator assembles the package, and a destination management company handles the ground."
     keywords: [travel agen, tour operator, intermediar, distribution channel, itinerar, package, ticketing, gds, virtual tour, entrepreneur]
     points:
       - "Travel agent sells others' products for commission (retail); tour operator assembles and markets packages (wholesale, bears risk)."
@@ -35,6 +36,7 @@ topics:
       India: [Ministry of Tourism, ITDC, TAAI, FHRAI]
       Kerala: [KTDC, DTPC, Responsible Tourism Mission]
   - name: Aviation and travel formalities
+    mnemonic: "The five freedoms of the air from the Chicago Convention 1944 - overfly, technical stop, carry out, carry in, carry between two foreign countries. Travel documents in one line: a passport is permission to leave, a visa is permission to enter, and health certificates are permission to arrive."
     keywords: [freedom, aviation, air, immigration, emigration, passport, visa, customs]
     points:
       - "Freedoms of the air (Chicago Convention 1944): 1 overfly, 2 technical stop, 3 carry out from home, 4 bring back home, 5 beyond rights, 6–9 further cabotage-type rights."
@@ -54,6 +56,7 @@ topics:
       Image: [organic, induced, branding]
       Circuits: [Golden Triangle, Buddhist, Swadesh Darshan]
   - name: Sustainable, MICE and heritage tourism
+    mnemonic: "Sustainability's three pillars - Environmental, Economic, Socio-cultural: 'Planet, Profit, People'. MICE stands for Meetings, Incentives, Conferences and Exhibitions, and it matters because it fills the off season midweek, which is exactly when leisure tourism cannot."
     keywords: [sustainab, mice, unesco, heritage, eco, responsible, kerala, covid]
     points:
       - "Sustainability concern arose from mass-tourism damage (Brundtland 1987, Rio 1992); triple bottom line – economic, social, environmental."

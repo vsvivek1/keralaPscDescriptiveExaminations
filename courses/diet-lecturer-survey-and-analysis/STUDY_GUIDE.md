@@ -40,6 +40,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 - ANOVA compares means of 3+ groups; ANCOVA adjusts for a covariate (e.g. pre-test).
 - Standard error of mean = σ/√n; larger sample → smaller SE.
 
+### Mnemonic
+
+> The survey chain - Objective, Population, Sampling frame, Sample, Instrument, Pilot, Field work, Editing and coding, Analysis, Report: 'Objectives Pick Frames, Samples Instrument Pilots, Fields Edit, Analyse, Report'. Non-response, not sample size, is what usually ruins a survey.
+
 ### Mind map
 
 ```mermaid
@@ -193,6 +197,10 @@ mindmap
 - Formative (for learning, continuous, feedback) vs summative (of learning, end of term).
 - Characteristics of a good test: validity, reliability, objectivity, usability, discrimination.
 - CCE: scholastic + co-scholastic, continuous and comprehensive; tools – portfolio, rubric, anecdotal record, checklist.
+
+### Mnemonic
+
+> Assessment of, for and as learning - of learning judges at the end, for learning guides while teaching, as learning has the pupil judge their own work: 'Judge, Guide, Reflect'. A tool must be valid, reliable, objective, usable and comprehensive, and validity is the one quality you cannot trade away.
 
 ### Mind map
 

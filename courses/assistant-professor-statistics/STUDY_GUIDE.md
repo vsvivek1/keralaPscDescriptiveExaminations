@@ -58,6 +58,10 @@ The PSC publishes a syllabus for this post (10 units). 9 of the 10 units have ap
 - Weibull f(x)=(k/λ)(x/λ)^{k−1}e^{−(x/λ)^k}; mean λΓ(1+1/k); used in reliability.
 - A valid pdf: f(x) ≥ 0 and ∫f = 1 – check both for 'is this a pdf' questions.
 
+### Mnemonic
+
+> Which distribution to reach for - Binomial for a fixed number of trials, Poisson for rare events in a fixed interval (mean equals variance), Normal for sums and averages by the central limit theorem, Exponential for waiting times (memoryless), Geometric for the trial of the first success.
+
 ### Mind map
 
 ```mermaid
@@ -223,6 +227,10 @@ mindmap
 - Systematic sampling (N = nk): pick a random start then every k-th unit; efficient when ordering is linear but bad with periodicity.
 - Random (probability) sampling allows error estimation; non-random (judgement, quota, convenience) does not.
 
+### Mnemonic
+
+> Probability sampling in four - Simple random, Systematic, Stratified, Cluster: 'Simple Systems Stratify Clusters'. Stratify to reduce variance by making groups internally alike; cluster to reduce cost by sampling whole groups, which raises variance. That trade-off is the whole subject.
+
 ### Mind map
 
 ```mermaid
@@ -294,6 +302,10 @@ mindmap
 - Linear model Y = Xβ + U: OLS β̂ = (X'X)⁻¹X'Y; BLUE under Gauss–Markov.
 - Autocorrelation: OLS stays unbiased but inefficient, standard errors are biased; detect with Durbin–Watson, remedy with GLS.
 
+### Mnemonic
+
+> Which multivariate method - Principal components to reduce dimensions, Factor analysis to find latent constructs, Discriminant analysis to classify into known groups, Cluster analysis to discover unknown groups, Canonical correlation to relate two sets: 'Reduce, Explain, Classify, Discover, Relate'.
+
 ### Mind map
 
 ```mermaid
@@ -325,6 +337,10 @@ mindmap
 
 - Markov chain: future depends only on present; transition matrix P with rows summing to 1.
 - Ergodic theorem: an irreducible aperiodic positive-recurrent chain has a unique stationary π = πP with limiting probabilities π.
+
+### Mnemonic
+
+> The Markov property in one line: the future depends on the present alone, not on how you got here. A chain's states are classified as recurrent or transient, periodic or aperiodic, and a finite irreducible aperiodic chain always has a unique stationary distribution.
 
 ### Mind map
 

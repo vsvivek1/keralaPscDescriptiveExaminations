@@ -68,6 +68,10 @@ The PSC publishes a syllabus for this post (14 units). 13 of the 14 units have a
 - Stuart Hall's encoding/decoding: dominant-hegemonic, negotiated, oppositional readings.
 - Said's Orientalism: the West's discourse constructs the Orient as Other to dominate it (Foucault's power-knowledge).
 
+### Mnemonic
+
+> Theory in rough date order - Formalism, New Criticism, Structuralism, Post-structuralism, Marxism, Feminism, Postcolonialism, Ecocriticism: 'Form Nearly Structures Post Marxist Feminist Postcolonial Earth'. The movement across them is from the text alone, to the system, to the reader, to power.
+
 ### Mind map
 
 ```mermaid
@@ -162,6 +166,10 @@ mindmap
 - Lamb's essays: personal, whimsical, autobiographical, archaic style, pathos (Dream Children).
 - Emerson (self-reliance, transcendental idealism) vs Thoreau (practical withdrawal – Walden, civil disobedience).
 
+### Mnemonic
+
+> Point of view in four - First person, Third person limited, Third person omniscient, Second person; and narrative time in three - chronology, flashback, stream of consciousness. Name the point of view first in any fiction answer; it is the cheapest mark on the paper.
+
 ### Mind map
 
 ```mermaid
@@ -205,6 +213,10 @@ mindmap
 - Arnold: 'Dover Beach' (sea of faith withdrawing), 'The Scholar-Gipsy' (single purpose vs 'this strange disease of modern life').
 - Mac Flecknoe: mock-epic – Flecknoe crowns Shadwell king of dullness; epic devices for trivial subject.
 
+### Mnemonic
+
+> Periods in order - Renaissance, Metaphysical, Neo-classical, Romantic, Victorian: 'Really Making New Romantic Verse'. And the shift to carry through them: wit gives way to reason, reason gives way to feeling, feeling gives way to doubt.
+
 ### Mind map
 
 ```mermaid
@@ -246,6 +258,10 @@ mindmap
 - The Birthday Party: comedy of menace – ordinary room invaded by threatening outsiders (Goldberg, McCann).
 - Top Girls (Churchill): critique of Thatcherite feminism – success at the cost of other women.
 - Hayavadana (Karnad): sources – Kathasaritsagara (Vetala tale) via Thomas Mann's The Transposed Heads; theme of incompleteness and identity.
+
+### Mnemonic
+
+> Freytag's five-part dramatic structure - Exposition, Rising action, Climax, Falling action, Denouement - and Aristotle's six parts of tragedy in his own order of importance: Plot, Character, Thought, Diction, Spectacle, Song: 'Plots Can Think Despite Spectacular Songs'.
 
 ### Mind map
 
@@ -360,6 +376,10 @@ mindmap
 - Formative (for learning, continuous, feedback) vs summative (of learning, end of term).
 - Characteristics of a good test: validity, reliability, objectivity, usability, discrimination.
 - CCE: scholastic + co-scholastic, continuous and comprehensive; tools – portfolio, rubric, anecdotal record, checklist.
+
+### Mnemonic
+
+> Assessment of, for and as learning - of learning judges at the end, for learning guides while teaching, as learning has the pupil judge their own work: 'Judge, Guide, Reflect'. A tool must be valid, reliable, objective, usable and comprehensive, and validity is the one quality you cannot trade away.
 
 ### Mind map
 
