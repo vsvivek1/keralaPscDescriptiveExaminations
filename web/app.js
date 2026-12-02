@@ -195,6 +195,22 @@ new MutationObserver(() => { clearTimeout(window._gt); window._gt = setTimeout((
 const ansBox = q => (q.a || q.steps) ? `<details class="qa"><summary>👀 ${q.steps ? "Solve step by step" : "Show answer"}</summary><div class="ans">${ansBody(q)}</div></details>` : "";
 const qli = q => `<li><span class="y">${esc(q.y)}</span>${q.m ? `<span class="y t">${q.m} marks</span>` : ""} ${esc(q.t)}${ansBox(q)}</li>`;
 
+/* ---------- official syllabus coverage: every unit PSC lists, and what teaches it ---------- */
+function sylBox(c) {
+  const u = c.syllabus_units || [];
+  if (!u.length) return "";
+  const cold = u.filter(r => !r.questions).length;
+  const head = cold
+    ? `<b>${cold}</b> of the <b>${u.length}</b> units have never been asked in a past paper. An unasked unit is overdue, not exempt.`
+    : `All <b>${u.length}</b> units have appeared in a past paper at least once.`;
+  return `<details class="syl"><summary>📑 Official syllabus coverage <span class="r">${u.length - cold}/${u.length} units already asked</span></summary>
+    <div class="in"><p class="muted">${head}</p>
+    ${c.syllabus_note ? `<p class="muted">${esc(c.syllabus_note)}</p>` : ""}
+    <ol class="sylu">${u.map(r => `<li class="${r.questions ? "" : "cold"}"><b>${esc(r.unit)}</b>
+      <span class="r">${r.questions ? r.questions + " past question" + (r.questions > 1 ? "s" : "") : "not yet asked"}</span>
+      ${r.topics.length ? `<span class="st">${r.topics.map(t => `<a href="#/c/${c.slug}/topics">${esc(t)}</a>`).join(" · ")}</span>` : ""}</li>`).join("")}</ol></div></details>`;
+}
+
 function tTopics(el, c, maxM) {
   const key = "done:" + c.slug, done = store.get(key, {});
   const n = c.topics.length, H = 96, nextI = c.topics.findIndex(t => !done[t.name]);
@@ -204,7 +220,7 @@ function tTopics(el, c, maxM) {
   const map = `<div class="map" style="height:${n * H + 30}px"><svg viewBox="0 0 560 ${n * H + 30}" preserveAspectRatio="none"><path d="${d(n)}"/>${nd > 1 ? `<path class="go" d="${d(Math.max(nd, 1))}"/>` : ""}</svg>
     ${c.topics.map((t, i) => `<button class="node ${done[t.name] ? "done" : i === nextI ? "next" : ""}" data-n="${i}" style="left:${pos[i].x}%;top:${pos[i].y}px;--hue:${HUES[i % 6]}" aria-label="${esc(t.name)}">${done[t.name] ? "✓" : i + 1}</button>
       <div class="nlab ${pos[i].x > 50 ? "l" : ""}" style="top:${pos[i].y}px;${pos[i].x > 50 ? `right:${100 - pos[i].x + 9}%` : `left:${pos[i].x + 9}%`}">${esc(t.name)}<small>${t.marks} marks asked</small></div>`).join("")}</div>`;
-  el.innerHTML = `<p class="muted">Your level map. Level 1 is the topic PSC asks most. Tap a level to open it, then tap <b>I learned this</b> to earn ⭐ 15.</p>${map}<h2>All levels</h2>` + c.topics.map((t, i) => `
+  el.innerHTML = `<p class="muted">Your level map. Level 1 is the topic PSC asks most. Tap a level to open it, then tap <b>I learned this</b> to earn ⭐ 15.</p>${map}${sylBox(c)}<h2>All levels</h2>` + c.topics.map((t, i) => `
   <details class="topic ${done[t.name] ? "done" : ""}" style="--hue:${HUES[i % 6]};scroll-margin-top:70px">
     <summary><span class="num">${done[t.name] ? "✓" : i + 1}</span><span class="tt"><b>${esc(t.name)}</b>
       <span class="r">${t.questions} past questions · ${t.marks} marks</span><div class="bar"><i style="width:${(100 * t.marks / maxM).toFixed(0)}%"></i></div></span></summary>
