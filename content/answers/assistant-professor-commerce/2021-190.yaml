@@ -1,0 +1,649 @@
+"2021-190-q1":
+  "a": |
+    A **cross sectional design** collects data from a sample of units **at a single point of time**, on two or more variables, to describe the population or to find patterns of association.
+
+    A **survey** is the standard example because it has every mark of that design:
+
+    1. **One-time data collection:** a questionnaire or interview schedule is given once; there is no follow-up of the same respondents (unlike a longitudinal or panel study).
+    2. **Many cases:** a sample of people, firms or households is covered, so variation between cases can be studied.
+    3. **A "snapshot" of a cross section** of the population: different age, income, region or gender groups are captured at the same moment and compared.
+    4. **Quantifiable, standardised data:** the same questions for all, so responses can be coded and analysed statistically.
+    5. **Association, not causation:** variables are measured together without manipulation, so only relationships can be reported; cause and effect cannot be firmly established.
+
+    *Example:* a 2021 survey of 500 investors in Kerala on age and risk appetite.
+
+    **Merits:** quick, cheap, generalisable. **Limits:** cannot track change over time; weak on causality.
+  "more":
+  - |
+    **In simple words:** **In simple words:** A survey is like one group photo of many different people on one day. You can compare them, but you cannot see how any one of them changes later.
+  - |
+    **Hook:** **Hook:** Cross sectional = **snapshot**. Longitudinal = **video**. A survey is the camera click.
+"2021-190-q2":
+  "a": |
+    The social systems approach sees an organisation as a **system of cultural relationships and cooperation** among people, not just a structure of jobs.
+
+    **Origin:** Vilfredo Pareto is called its father; **Chester Barnard** ("The Functions of the Executive", 1938) developed it. The Hawthorne studies (Elton Mayo) support it.
+
+    **Main ideas**
+
+    1. An organisation is a **cooperative system**: people join because alone they cannot achieve what a group can.
+    2. It needs three things (Barnard): **common purpose, willingness to cooperate, communication**.
+    3. **Formal and informal organisations** exist together; the informal one strongly shapes behaviour.
+    4. Organisational goals and individual or group goals must be **harmonised**; the manager's main job is to maintain cooperation.
+    5. **Acceptance theory of authority:** authority works only when subordinates accept it.
+    6. The organisation interacts with its social and cultural environment.
+
+    **Merits:** brought out the human and social side of management. **Limits:** too sociological; neglects technology, planning and control techniques; treats all cooperative groups as "organisations".
+  "more":
+  - |
+    **In simple words:** **In simple words:** A company is a group of people who agree to work together. The manager's job is to keep that cooperation alive.
+  - |
+    **Hook:** **Hook:** Barnard's three: **Purpose, Willingness, Communication**. Authority flows up from acceptance.
+"2021-190-q3":
+  "a": |
+    **Mutual owings** are amounts that the holding company and its subsidiary owe **to each other** (inter-company balances).
+
+    **Treatment:** the group is one economic entity, and a group cannot owe money to itself. So mutual owings are **eliminated (cancelled)**: the same amount is deducted from the asset side and from the liability side of the Consolidated Balance Sheet.
+
+    **Common items**
+
+    | Item | In one company's books | In the other's books | Treatment |
+    |---|---|---|---|
+    | Goods sold on credit | Debtors | Creditors | Deduct from both |
+    | Bills of exchange | Bills receivable | Bills payable | Deduct from both, only to the extent still **held** within the group |
+    | Loans and advances | Loan given (asset) | Loan taken (liability) | Cancel |
+    | Debentures held | Investment | Debentures | Cancel |
+    | Unpaid dividend or interest | Receivable | Payable | Cancel |
+
+    **Special points**
+
+    - **Bills discounted** with an outside bank are not cancelled; they remain a liability to outsiders (bills payable shown, and no contingent liability for that part).
+    - **Cash or goods in transit** between the two: show as "cash in transit" or "stock in transit" on the asset side, then cancel the balance.
+    - Elimination is **in full**, even if there is a minority interest.
+    - Unrealised profit in stock from such sales is removed separately.
+  "more":
+  - |
+    **In simple words:** **In simple words:** If the father owes the son 100 rupees, the family as a whole owes nothing to anyone. So in the family's combined account both entries are struck off.
+  - |
+    **Hook:** **Hook:** "Left pocket to right pocket": **cancel on both sides, in full**. Exception: bills already discounted with outsiders.
+"2021-190-q4":
+  "a": |
+    Portfolio beta measures market (systematic) risk. Index futures have a beta of about 1 and need little cash, so they are used to raise or lower beta without selling the shares.
+
+    **Formula**
+
+    Number of futures contracts = (Target beta - Current beta) x Portfolio value / Value of one futures contract
+
+    where value of one contract = futures price x lot size (multiplier).
+
+    **Rules**
+
+    - **To reduce beta:** the answer is negative, so **sell (short)** index futures. Used when a fall in the market is expected.
+    - **To increase beta:** the answer is positive, so **buy (long)** index futures. Used when a rise is expected.
+    - **Full hedge (target beta = 0):** sell (Current beta x Portfolio value / Contract value) contracts.
+
+    **Advantages:** low transaction cost, speed, no disturbance to stock selection, easy to reverse. **Limits:** basis risk, rounding of contracts, beta is an estimate, margin calls.
+  "steps":
+  - "**Step 1.** Example: portfolio value Rs. 5 crore, beta 1.4. Nifty futures at 20,000, lot size 50, so one contract = Rs. 10,00,000."
+  - "**Step 2.** Target beta 0.8. N = (0.8 - 1.4) x 5,00,00,000 / 10,00,000 = -0.6 x 50 = -30."
+  - "**Step 3.** Sell 30 Nifty futures contracts."
+  - "**Step 4.** For a full hedge (target 0): N = -1.4 x 50 = -70, so sell 70 contracts."
+  - "**Step 5.** To raise beta to 1.8: N = (1.8 - 1.4) x 50 = +20, so buy 20 contracts."
+  "more":
+  - |
+    **In simple words:** **In simple words:** Your basket of shares swings too much with the market. Instead of selling shares, you sell some index futures to calm the swing, or buy some to make it swing more.
+  - |
+    **Hook:** **Hook:** **N = (Target - Present) x Portfolio / Contract.** Minus sign means sell, plus means buy.
+"2021-190-q5":
+  "a": |
+    The **GST Council** is a constitutional body under **Article 279A** (101st Amendment, 2016). Chairperson: Union Finance Minister. Members: Union Minister of State for Finance and the Finance Ministers of all States and Union Territories with legislatures.
+
+    **Functions: it makes recommendations to the Union and the States on**
+
+    1. Taxes, cesses and surcharges of the Centre, States and local bodies to be **subsumed** in GST.
+    2. Goods and services that may be **subjected to or exempted** from GST.
+    3. **Model GST laws**, principles of levy, apportionment of IGST and principles for **place of supply**.
+    4. **Threshold limit** of turnover below which GST is exempt.
+    5. **Rates**, including floor rates with bands.
+    6. Any **special rate** for a period to raise resources during a natural calamity or disaster.
+    7. **Special provisions** for the north-eastern and hill States.
+    8. The date from which GST will apply to **petroleum crude, diesel, petrol, natural gas and aviation fuel**.
+    9. Any other matter relating to GST; and setting up a mechanism to **settle disputes** between governments.
+
+    **Voting:** decisions need three-fourths of weighted votes; Centre has one-third weight, States together two-thirds. Quorum is half the members.
+
+    *Note:* the Supreme Court in Mohit Minerals (2022) held that its recommendations are persuasive, not binding.
+  "more":
+  - |
+    **In simple words:** **In simple words:** It is the common table where the Centre and all States sit and decide what is taxed under GST, at what rate, and what is let off.
+  - |
+    **Hook:** **Hook:** **Article 279A.** Centre 1/3 vote, States 2/3, pass mark 3/4. It decides **R-E-T**: Rates, Exemptions, Thresholds.
+"2021-190-q6":
+  "a": |
+    Current Cost Accounting (CCA) adjusts accounts for **specific price changes** of the firm's own assets, using current (replacement) cost in place of historical cost. It was recommended by the **Sandilands Committee (UK, 1975)**.
+
+    **Features**
+
+    1. **Assets at current value:** fixed assets and stock are shown at their "value to the business" (usually net replacement cost; otherwise the lower of replacement cost and recoverable amount).
+    2. **Specific price indices** are used, not a general price index (that is the difference from Current Purchasing Power accounting).
+    3. **Depreciation on current cost** of fixed assets, with **backlog depreciation** charged to the revaluation reserve.
+    4. **Cost of Sales Adjustment (COSA):** cost of goods sold is charged at the current cost on the date of sale.
+    5. **Monetary Working Capital Adjustment (MWCA):** extra finance needed for debtors less creditors because of price rise.
+    6. **Gearing adjustment:** part of the above adjustments is credited back because some assets are financed by borrowings, and lenders bear that part.
+    7. **Current Cost Reserve (revaluation reserve):** holding gains go here and are **not distributed** as profit.
+    8. **Operating profit is separated from holding gains**, so the profit shown is what can be paid out while keeping **operating (physical) capital intact**.
+    9. No separate purchasing power gain or loss on monetary items is computed.
+
+    **Merit:** realistic profit and asset values. **Limits:** subjective replacement costs, complex, not accepted for tax.
+  "more":
+  - |
+    **In simple words:** **In simple words:** Value the machine and the stock at what they would cost to buy today, not at the old bill price. Then profit is what is left after you can still replace them.
+  - |
+    **Hook:** **Hook:** Sandilands 1975. Four adjustments: **D-C-M-G** = Depreciation, COSA, MWCA, Gearing.
+"2021-190-q7":
+  "a": |
+    **Organisational culture** is the set of shared values, beliefs, norms and assumptions that guide how members behave (Edgar Schein: artefacts, espoused values, basic assumptions). It is not created by an order; it **evolves over time** as the organisation learns what works.
+
+    **Factors that shape it**
+
+    1. **Founders' values and vision:** the philosophy of the founders is the first source (e.g. the Tata ethic).
+    2. **History and critical incidents:** how past crises and successes were handled becomes "the way we do things".
+    3. **Leadership and top management behaviour:** what leaders attend to, reward and punish.
+    4. **Selection:** hiring people who fit the values.
+    5. **Socialisation:** induction, training, mentoring; newcomers learn the norms.
+    6. **Reward and control systems:** what gets measured and rewarded gets repeated.
+    7. **Stories, rituals, symbols and language** that carry the culture from one batch to the next.
+    8. **Structure, size and technology:** a start-up differs from a bureaucracy.
+    9. **Nature of business and industry:** risk and speed of feedback (Deal and Kennedy).
+    10. **External environment and national culture** (Hofstede): customers, competition, law, society.
+    11. **Members themselves:** their education, values and group interactions; subcultures emerge.
+
+    **Process:** founders' philosophy leads to selection criteria; top management and socialisation then sustain it (Robbins).
+
+    **Conclusion.** Because it is the product of many interacting forces working over years, culture is stable, hard to copy and slow to change, and that is also why it can be a lasting competitive advantage.
+  "more":
+  - |
+    **In simple words:** **In simple words:** A company's character grows like a family's habits: from what the elders believed, what troubles it faced, who was welcomed in, and what was praised or scolded, year after year.
+  - |
+    **Hook:** **Hook:** Robbins's chain: **Founders, Selection, Top management, Socialisation**, then Culture. Kept alive by stories, rituals, symbols.
+"2021-190-q8":
+  "a": |
+    **Econometrics** applies statistical and mathematical methods to economic data to give numerical content to economic theory. The traditional (classical) methodology has **eight steps** (as in Gujarati):
+
+    1. **Statement of theory or hypothesis.** Example: Keynes's law that consumption rises with income, but by less (0 less than MPC less than 1).
+    2. **Specification of the mathematical model.** C = b1 + b2 Y. This is exact or deterministic.
+    3. **Specification of the econometric model.** C = b1 + b2 Y + u, where u is the random **disturbance term** capturing omitted factors and measurement error.
+    4. **Obtaining data.** Time series, cross section or panel data; quality of data limits the results.
+    5. **Estimation of parameters.** Usually by regression (OLS), giving for instance C = 20 + 0.75 Y.
+    6. **Hypothesis testing.** Are the estimates in line with theory and statistically significant? t and F tests, R squared, and diagnostic checks for multicollinearity, heteroscedasticity and autocorrelation.
+    7. **Forecasting or prediction.** Use the fitted model to predict the dependent variable for given values of the explanatory variable.
+    8. **Use for control or policy.** Find the value of the policy variable needed to reach a target.
+
+    **Three kinds of criteria** judge the estimates: economic (a priori signs and sizes), statistical (first order tests) and econometric (second order tests).
+  "more":
+  - |
+    **In simple words:** **In simple words:** Start with an idea, write it as an equation, add an error term, collect numbers, fit the line, test it, then use it to forecast and to guide policy.
+  - |
+    **Hook:** **Hook:** **T-M-E-D-E-T-F-P**: Theory, Maths model, Econometric model, Data, Estimate, Test, Forecast, Policy.
+"2021-190-q9":
+  "a": |
+    The **Insolvency and Bankruptcy Code, 2016** consolidated scattered laws (SICA, RDDBFI, parts of the Companies Act, Presidency Towns and Provincial Insolvency Acts) into one time-bound code.
+
+    **Salient features**
+
+    1. **Coverage:** companies, LLPs, partnership firms and individuals.
+    2. **Time-bound resolution:** Corporate Insolvency Resolution Process (CIRP) to be completed in **180 days**, extendable by 90; overall outer limit of **330 days** including litigation (2019 amendment).
+    3. **Trigger:** default of the prescribed minimum (Rs. 1 lakh at first, raised to **Rs. 1 crore** in March 2020). Application by financial creditor (section 7), operational creditor (section 9) or the corporate debtor itself (section 10).
+    4. **Creditor in control:** on admission the board is suspended and an **Insolvency Resolution Professional** runs the company. A shift from "debtor in possession" to "creditor in control".
+    5. **Moratorium** (section 14) on suits and recovery during CIRP.
+    6. **Committee of Creditors** of financial creditors decides; a resolution plan needs **66 percent** voting share.
+    7. **Liquidation** if no plan is approved, with the **waterfall** of priority under section 53: process costs, then workmen's dues (24 months) and secured creditors, employees, unsecured creditors, government dues, then shareholders.
+    8. **Institutional pillars:** Insolvency and Bankruptcy Board of India (regulator), Insolvency Professionals and their agencies, Information Utilities, and Adjudicating Authorities: **NCLT** for companies and LLPs, **DRT** for individuals and firms; appeals to NCLAT and Supreme Court.
+    9. **Section 29A:** wilful defaulters and related promoters barred from bidding.
+    10. Fast track process, voluntary liquidation, pre-packaged process for MSMEs (2021), cross-border provisions, penalties for fraud.
+
+    **Aim:** maximise asset value, promote entrepreneurship and credit, balance the interests of all stakeholders.
+  "more":
+  - |
+    **In simple words:** **In simple words:** When a company cannot pay, lenders take charge through a professional, and within a fixed number of days either a buyer revives it or it is sold off and the money shared in a set order.
+  - |
+    **Hook:** **Hook:** **180 + 90, cap 330. Vote 66 percent. Default 1 crore. Four pillars: IBBI, IPs, IUs, NCLT.**
+"2021-190-q10":
+  "a": |
+    **Equity theory (J. Stacy Adams, 1963).** An employee compares the ratio of own **outcomes to inputs** with that of a "referent other". Equal ratios give satisfaction; unequal ratios create tension, and the person acts to restore equity (cut effort, ask for more, distort perceptions, change the referent, quit).
+
+    **Link with organisational justice**
+
+    Equity theory at first dealt only with **distributive justice**: is the *amount* I get fair? Later research (Thibaut and Walker; Leventhal; Greenberg) showed that people also judge the **process** used to decide the outcome. That is **procedural justice**.
+
+    - Employees accept even an unfavourable outcome if the procedure was fair.
+    - When distributive justice is low, procedural justice becomes all the more important: a fair process softens the reaction to a poor outcome.
+    - Procedural justice predicts trust in management, commitment and citizenship behaviour; distributive justice predicts satisfaction with pay.
+    - A third strand is **interactional justice**: dignity and honest explanation.
+
+    **Leventhal's rules of fair procedure:** consistency, freedom from bias, accuracy of information, correctability (appeal), representation (voice), ethicality.
+
+    **Why it matters to today's employees**
+
+    1. **Pay transparency and social media** make comparisons easy.
+    2. **Performance linked pay, appraisals, promotions and layoffs** are frequent; workers want clear criteria and a voice.
+    3. An **educated, diverse workforce** expects participation and equal treatment (gender, caste, contract and regular staff).
+    4. **Remote and gig work** and algorithmic decisions raise doubts about how decisions are made.
+    5. Perceived unfairness quickly leads to **disengagement, quiet quitting, attrition and litigation**.
+
+    **For managers:** share how decisions are made, apply rules consistently, give a hearing and an appeal, explain outcomes.
+  "more":
+  - |
+    **In simple words:** **In simple words:** People do not only ask "did I get a fair share?" They also ask "was the decision made in a fair way?" If the way is fair, they accept even a smaller share.
+  - |
+    **Hook:** **Hook:** Adams = **fair share** (distributive). Leventhal = **fair way** (procedural). Fair way matters most when the share disappoints.
+"2021-190-q11":
+  "a": |
+    Behavioural finance (Kahneman and Tversky, Thaler, Shiller) shows that investors are not fully rational; they use mental shortcuts and are moved by emotion.
+
+    **A. Cognitive (heuristic) biases**
+
+    1. **Overconfidence:** overrating one's own skill and information; leads to excess trading and poor diversification.
+    2. **Representativeness:** judging by stereotypes, e.g. "a good company is a good stock"; chasing recent winners.
+    3. **Anchoring:** fixing on a reference number such as the purchase price or the 52-week high.
+    4. **Availability:** giving weight to information that is recent or vivid.
+    5. **Confirmation bias:** seeking only information that supports one's view.
+    6. **Hindsight bias:** "I knew it all along".
+    7. **Gambler's fallacy:** expecting a reversal just because a run has lasted.
+    8. **Conservatism:** slow updating of beliefs after new information.
+
+    **B. Emotional and framing biases (prospect theory)**
+
+    9. **Loss aversion:** a loss hurts about twice as much as an equal gain pleases.
+    10. **Disposition effect:** selling winners too early and holding losers too long.
+    11. **Mental accounting:** treating money differently by its source or purpose.
+    12. **Framing:** the choice changes with how it is presented.
+    13. **Regret aversion** and **status quo bias:** avoiding decisions for fear of regret.
+    14. **Endowment effect:** valuing what one owns more than the market does.
+
+    **C. Social biases**
+
+    15. **Herding:** following the crowd, leading to bubbles and crashes.
+    16. **Home bias** and **familiarity bias:** preferring domestic or known companies.
+
+    **Implication:** these create anomalies (momentum, overreaction, bubbles). Remedies are written investment rules, diversification, systematic plans and professional advice.
+  "more":
+  - |
+    **In simple words:** **In simple words:** Investors are human. They are too sure of themselves, hate losses more than they love gains, cling to old prices, and copy the crowd. These habits cost money.
+  - |
+    **Hook:** **Hook:** **O-L-A-H**: Overconfidence, Loss aversion, Anchoring, Herding are the big four. Kahneman and Tversky's prospect theory sits at the centre.
+"2021-190-q12":
+  "a": |
+    **How MNCs can help development**
+
+    1. **Capital:** FDI fills the saving-investment gap and the foreign exchange gap without adding to debt.
+    2. **Technology transfer:** modern machinery, processes, R and D, with spillovers to local firms.
+    3. **Managerial and marketing skills:** professional management and training of local staff.
+    4. **Employment and income:** direct jobs and indirect jobs through suppliers and dealers (linkages).
+    5. **Exports and global market access:** integration into global value chains (e.g. automobiles and mobile phones from India).
+    6. **Competition and efficiency:** break local monopolies; better quality and wider choice.
+    7. **Infrastructure and tax revenue** for the host government.
+
+    **Why direction and control are needed (the dangers)**
+
+    - **Repatriation** of profits, royalties and fees; **transfer pricing** to shift profits and avoid tax.
+    - **Inappropriate, capital intensive technology** and little local R and D.
+    - **Crowding out** of domestic and small firms; monopoly power.
+    - Production of luxury goods; neglect of priority sectors and backward regions.
+    - **Environmental damage** and low safety standards (Bhopal, 1984).
+    - **Political interference** and threat to economic sovereignty.
+
+    **Measures of proper direction and control**
+
+    - Sectoral FDI policy and caps; channel FDI to priority and export sectors.
+    - Local content, technology transfer and export conditions; joint ventures.
+    - Transfer pricing rules, GAAR, tax treaties.
+    - Competition law (Competition Act 2002), FEMA, environmental and labour laws.
+    - Corporate social responsibility norms and international codes (OECD guidelines, UN Global Compact).
+
+    **Conclusion.** MNCs are neither angels nor demons. With a clear regulatory framework (as China and India after 1991 show), their capital, technology and markets can be turned to national development. The statement is valid.
+  "more":
+  - |
+    **In simple words:** **In simple words:** Big foreign companies bring money, machines, know-how and jobs. Left free they may also take profits away and harm local firms. With good rules, the country keeps the gains and limits the harm.
+  - |
+    **Hook:** **Hook:** They bring **C-T-M-E** (Capital, Technology, Management, Exports). Control with **F-T-C** (FDI policy, Transfer pricing rules, Competition law).
+"2021-190-q13":
+  "a": |
+    **Rule (section 5 of the Income Tax Act):**
+
+    - **ROR:** taxed on world income.
+    - **RNOR:** Indian income, plus foreign income only if from a business controlled in or a profession set up in India.
+    - **Non-resident:** only income received, accruing or deemed to accrue in India.
+
+    **Treatment of each item**
+
+    | Item | Nature | ROR | RNOR | NR |
+    |---|---|---|---|---|
+    | (a) Agricultural income from Punjab, 50,000 | Exempt under section 10(1) | Nil | Nil | Nil |
+    | (b) Dividend from German company received in Germany, 20,000 | Foreign income | 20,000 | Nil | Nil |
+    | (c) STCG on shares of Indian company, received in Japan, 30,000 | Deemed to accrue in India (section 9), since the asset is in India | 30,000 | 30,000 | 30,000 |
+    | (d) Dividend from PK Ltd., Indian company, 12,000 | Exempt under section 10(34) for AY 2020-21 | Nil | Nil | Nil |
+    | (e) Rent from property in China, 1,50,000 | Foreign income; house property, less 30 percent standard deduction = 1,05,000 | 1,05,000 | Nil | Nil |
+    | **Total income** | | **Rs. 1,55,000** | **Rs. 30,000** | **Rs. 30,000** |
+
+    *Note: if the rent is taken at the gross figure without the 30 percent deduction under section 24(a), as some textbook solutions do, the ROR total is Rs. 2,00,000. The other two answers do not change.*
+  "steps":
+  - "**Step 1.** Strike off exempt items for everyone: agricultural income (section 10(1)) and, for AY 2020-21, dividend from an Indian company (section 10(34))."
+  - "**Step 2.** Find income with an Indian link: capital gain on shares of an Indian company is deemed to accrue in India even if received in Japan. So Rs. 30,000 is taxable for all three."
+  - "**Step 3.** Find purely foreign income: German dividend Rs. 20,000 and Chinese rent. These are taxable only for ROR."
+  - "**Step 4.** Rent of Rs. 1,50,000 is income from house property: less 30 percent (Rs. 45,000) = Rs. 1,05,000."
+  - "**Step 5.** ROR = 20,000 + 30,000 + 1,05,000 = Rs. 1,55,000. RNOR = Rs. 30,000. NR = Rs. 30,000."
+  "more":
+  - |
+    **In simple words:** **In simple words:** A full resident pays tax on income from anywhere in the world. The other two pay only on income that has an Indian link. Here only the gain on Indian shares has that link.
+  - |
+    **Hook:** **Hook:** **ROR = world. RNOR = India + foreign income of an India-run business. NR = India only.** Agricultural income is exempt for all.
+"2021-190-q14":
+  "a": |
+    **Statement showing EPS under the three options** (EBIT = Rs. 40,00,000, tax 50 percent)
+
+    | Particulars | Option A | Option B | Option C |
+    |---|---|---|---|
+    | Equity (Rs. 10 shares) | 1,00,00,000 | 80,00,000 | 40,00,000 |
+    | 15% Debt | Nil | 20,00,000 | 60,00,000 |
+    | Number of shares | 10,00,000 | 8,00,000 | 4,00,000 |
+    | EBIT | 40,00,000 | 40,00,000 | 40,00,000 |
+    | Less: interest at 15% | Nil | 3,00,000 | 9,00,000 |
+    | EBT | 40,00,000 | 37,00,000 | 31,00,000 |
+    | Less: tax at 50% | 20,00,000 | 18,50,000 | 15,50,000 |
+    | Earnings for equity | 20,00,000 | 18,50,000 | 15,50,000 |
+    | **EPS (Rs.)** | **2.00** | **2.31** | **3.88** |
+    | Debt to equity | 0 | 0.25 | 1.5 |
+    | Financial leverage (EBIT / EBT) | 1.00 | 1.08 | 1.29 |
+
+    **Impact of gearing**
+
+    - As debt rises, EPS rises from Rs. 2.00 to Rs. 2.31 to Rs. 3.88. Option C gives the highest EPS.
+    - Reason: return on investment before tax is 40 percent (40 lakh on 1 crore), far above the 15 percent cost of debt, and interest is tax deductible. The surplus goes to fewer shares. This is **trading on equity** (favourable financial leverage).
+    - Caution: higher gearing also raises **financial risk**. If EBIT falls below the indifference level, EPS in Option C falls fastest.
+  "steps":
+  - "**Step 1.** Number of shares = equity / 10: A 10,00,000; B 8,00,000; C 4,00,000."
+  - "**Step 2.** Interest at 15 percent: A nil; B 15% of 20,00,000 = 3,00,000; C 15% of 60,00,000 = 9,00,000."
+  - "**Step 3.** EBT = 40,00,000 less interest: A 40,00,000; B 37,00,000; C 31,00,000."
+  - "**Step 4.** Tax at 50 percent leaves: A 20,00,000; B 18,50,000; C 15,50,000."
+  - "**Step 5.** EPS: A 20,00,000 / 10,00,000 = 2.00; B 18,50,000 / 8,00,000 = 2.3125; C 15,50,000 / 4,00,000 = 3.875."
+  - "**Step 6.** Conclusion: EPS rises with gearing because ROI (40 percent) exceeds the cost of debt (15 percent). Option C is best on EPS, but carries the highest financial risk."
+  "more":
+  - |
+    **In simple words:** **In simple words:** The project earns 40 percent but borrowed money costs only 15 percent. The more you borrow, the more of that gap goes to each owner's share. But the fixed interest also makes bad years hurt more.
+  - |
+    **Hook:** **Hook:** **ROI greater than interest rate, so more debt means more EPS.** 2.00, 2.31, 3.88.
+"2021-190-q15":
+  "a": |
+    Working capital has a **permanent** part (the minimum always needed) and a **temporary or fluctuating** part (seasonal).
+
+    **Aggressive approach.** The firm finances **all temporary current assets and also a part of permanent current assets** (in the extreme, even part of fixed assets) with **short-term funds** such as bank overdraft, cash credit, trade credit and commercial paper. Long-term funds are kept to the minimum.
+
+    Compare:
+
+    - **Matching (hedging) approach:** permanent needs with long-term funds, temporary needs with short-term funds.
+    - **Conservative approach:** long-term funds finance even part of temporary needs.
+
+    **Why firms use it:** short-term funds are usually **cheaper** (normal yield curve) and flexible, and no idle funds are carried in slack seasons.
+
+    **Consequences**
+
+    *Favourable*
+    1. **Lower financing cost**, hence **higher profitability** and return on equity.
+    2. No surplus idle funds.
+
+    *Unfavourable*
+    1. **Low net working capital and liquidity**; current ratio falls.
+    2. **Refinancing (renewal) risk:** loans must be rolled over often; lenders may refuse in a credit squeeze.
+    3. **Interest rate risk:** short-term rates change frequently, so cost is uncertain.
+    4. Higher **risk of technical insolvency** and distress sale of assets.
+    5. Damage to credit rating; pressure from suppliers; loss of cash discounts.
+    6. More management time spent arranging finance.
+
+    **Conclusion:** it is a **high risk, high return** policy, suitable only for firms with stable cash flows and ready access to credit. Most firms choose a moderate mix.
+  "more":
+  - |
+    **In simple words:** **In simple words:** The firm runs even its regular, year-round needs on short loans because they are cheap. Profits look better, but if the bank says no at renewal time, the firm is stuck.
+  - |
+    **Hook:** **Hook:** **Aggressive = short money for long needs.** Cheap but risky. Conservative is the reverse: safe but costly.
+"2021-190-q16":
+  "a": |
+    **JIT** (Toyota, Taiichi Ohno) is a **demand-pull** system: materials are bought and units produced only when needed for the next stage or the customer. Aim: zero inventory, zero defects, zero waiting.
+
+    **Impact on waste costs**
+
+    JIT treats anything that does not add value as waste (the seven wastes: overproduction, waiting, transport, over-processing, inventory, motion, defects).
+
+    1. **Inventory holding costs fall:** less storage space, insurance, interest on locked-up capital, handling, obsolescence and pilferage.
+    2. **Scrap and rework fall:** small lots and "quality at source" expose defects at once; total quality control is a precondition.
+    3. **Set-up time and cost fall** (SMED), making small batches economical.
+    4. **Material handling and movement fall:** cellular layout places machines close together.
+    5. **Waiting and lead time fall:** manufacturing cycle efficiency (value-added time / total cycle time) rises.
+    6. **Fewer, reliable suppliers** on long-term contracts cut ordering and inspection cost.
+    7. **Overhead falls and becomes more traceable:** many indirect costs become direct to a cell; accounting is simplified by **backflush costing**.
+
+    *Costs that may rise:* frequent deliveries, supplier development, training, and the risk of **stock-outs** if supply is disrupted.
+
+    **Impact on product prices**
+
+    - **Lower unit cost** allows a lower price or a higher margin at the same price.
+    - **More accurate product costs** (less arbitrary overhead allocation) lead to better pricing decisions.
+    - Supports **target costing:** price is set by the market, and JIT helps bring cost down to the target.
+    - Better quality and faster delivery may even support a **premium** price.
+    - Long-term supplier contracts give stable input prices, hence stable selling prices.
+
+    **Conclusion:** JIT lowers waste costs, sharpens cost information and so gives the firm room to price competitively.
+  "more":
+  - |
+    **In simple words:** **In simple words:** Make only what is ordered, when it is ordered. No piles of stock, no hidden defects, no wasted steps. With less waste, each item costs less, so it can be sold cheaper.
+  - |
+    **Hook:** **Hook:** **Pull, not push.** Seven wastes = **TIM WOOD** (Transport, Inventory, Motion, Waiting, Overproduction, Over-processing, Defects).
+"2021-190-q17":
+  "a": |
+    **Portfolio risk** is the variability of portfolio return. It is **not** the simple weighted average of the risks of the securities; it also depends on how the securities move together. This is the core of **Markowitz's portfolio theory (1952)**.
+
+    **Two-security formula**
+
+    Portfolio variance = w1^2 s1^2 + w2^2 s2^2 + 2 w1 w2 r12 s1 s2
+
+    where w = weights, s = standard deviations and r12 = correlation coefficient.
+
+    **Role of correlation**
+
+    | Correlation | Effect |
+    |---|---|
+    | r = +1 | No benefit; portfolio risk is the weighted average |
+    | r between 0 and +1 | Some reduction; lower the correlation, greater the benefit |
+    | r = 0 | Sizeable reduction |
+    | r = -1 | Risk can be brought to **zero** with weights w1 = s2 / (s1 + s2) |
+
+    Since most shares are less than perfectly correlated, combining them always cuts risk below the weighted average while the **return stays at the weighted average**.
+
+    **Systematic and unsystematic risk**
+
+    - **Unsystematic (diversifiable, unique) risk:** from firm or industry factors such as strikes, management or a product failure. It is cancelled out as securities are added.
+    - **Systematic (market, non-diversifiable) risk:** from economy-wide factors such as interest rates, inflation, war or recession. It remains however many securities are held, and is measured by **beta**.
+
+    As the number of securities rises, total risk falls quickly at first and then flattens near the market risk level. Studies (Evans and Archer) show that about **15 to 20** well-chosen stocks remove most unsystematic risk.
+
+    **Kinds of diversification**
+
+    1. **Simple (naive):** holding many randomly chosen securities.
+    2. **Markowitz (efficient):** choosing securities with low or negative covariance to reach the **efficient frontier** (highest return for each level of risk).
+    3. Across **industries, asset classes** (shares, bonds, gold, real estate), **countries** and **time** (systematic investment).
+
+    **Limits**
+
+    - Market risk cannot be diversified away; it needs hedging with derivatives or asset allocation.
+    - Correlations tend to rise in a crisis, just when protection is needed.
+    - **Over-diversification** adds cost and dilutes return.
+
+    **Conclusion.** Diversification reduces risk because imperfectly correlated returns offset each other. A rational investor holds a well-diversified portfolio and is rewarded only for bearing systematic risk (the message of CAPM).
+  "steps":
+  - "**Step 1.** Take two shares: A with SD 20 percent, B with SD 10 percent, equal weights of 0.5 each."
+  - "**Step 2.** If r = +1: portfolio SD = 0.5 x 20 + 0.5 x 10 = 15 percent. No gain."
+  - "**Step 3.** If r = 0: variance = 0.25 x 400 + 0.25 x 100 = 125, so SD is about 11.2 percent."
+  - "**Step 4.** If r = -1: SD = 0.5 x 20 - 0.5 x 10 = 5 percent."
+  - "**Step 5.** With r = -1 and weights of 1/3 in A and 2/3 in B: SD = (1/3) x 20 - (2/3) x 10 = 0. Risk is fully removed."
+  - "**Step 6.** Return in every case stays the weighted average. So lower correlation means lower risk for the same return."
+  "more":
+  - |
+    **In simple words:** **In simple words:** Do not put all eggs in one basket. If you sell both umbrellas and ice cream, rain or sun, one of them sells. Bad luck of one company is balanced by others, though a storm that hits the whole market still hurts.
+  - |
+    **Hook:** **Hook:** Markowitz 1952: **"it is the covariance that counts."** Diversification kills unique risk, not market risk. About 15 to 20 stocks do most of the job.
+"2021-190-q18":
+  "a": |
+    **BOP disequilibrium** means a persistent deficit or surplus in autonomous transactions. A deficit is the usual problem. Measures are grouped as follows.
+
+    **A. Automatic measures**
+
+    - Under the gold standard: price-specie flow mechanism. Under flexible exchange rates: the currency depreciates and corrects the deficit by itself.
+
+    **B. Deliberate measures**
+
+    **I. Monetary measures**
+
+    1. **Deflation (monetary contraction):** dear money reduces demand, prices and imports; higher interest rates attract capital. Cost: unemployment.
+    2. **Exchange depreciation:** market-driven fall in the currency under a floating rate.
+    3. **Devaluation:** official lowering of the currency's value under a fixed rate (India 1949, 1966, 1991). Exports become cheaper, imports dearer. It works only if the **Marshall-Lerner condition** holds (sum of export and import demand elasticities greater than one). There may be an initial worsening: the **J-curve**.
+    4. **Exchange control:** rationing of foreign exchange, multiple exchange rates, restrictions on capital movements.
+
+    **II. Fiscal measures**
+
+    5. Reducing the fiscal deficit (expenditure reducing policy) to cut absorption.
+    6. Taxes on imports and subsidies or tax concessions for exports.
+
+    **III. Trade (commercial policy) measures**
+
+    7. **Import restriction:** tariffs, quotas, licensing, import substitution.
+    8. **Export promotion:** subsidies, duty drawback, SEZs, export credit, marketing support, quality improvement.
+
+    **IV. Non-monetary and other measures**
+
+    9. Encouraging **foreign investment** (FDI, FPI) and NRI deposits.
+    10. **Tourism** promotion and services exports; remittances.
+    11. **Foreign borrowing and IMF assistance** for temporary deficits; use of reserves and SDRs.
+    12. Structural measures: raising productivity, energy saving and import-saving technology, diversification of exports and markets.
+
+    **Analytical frame (Harry Johnson):**
+
+    - **Expenditure reducing** policies (monetary and fiscal contraction) lower total demand.
+    - **Expenditure switching** policies (devaluation, tariffs) shift demand from foreign to home goods.
+
+    Both are usually needed together (Swan diagram; Mundell's assignment rule).
+
+    **Indian experience:** in the 1991 crisis India devalued the rupee by about 18 to 19 percent, borrowed from the IMF, pledged gold, cut the fiscal deficit, liberalised trade and FDI, and moved to a market-determined exchange rate (LERMS 1992, unified 1993).
+
+    **Conclusion.** The choice depends on the cause: cyclical deficits need demand management, structural ones need supply side and export measures, and monetary ones need exchange rate adjustment.
+  "more":
+  - |
+    **In simple words:** **In simple words:** A country is paying foreigners more than it earns from them. It can spend less, make its money cheaper so its goods sell abroad, block some imports, push exports, or invite foreign capital.
+  - |
+    **Hook:** **Hook:** Two levers: **Reduce** spending and **Switch** spending. Devaluation works only if **Marshall-Lerner** holds, and first dips like a **J**.
+"2021-190-q19":
+  "a": |
+    **The two models**
+
+    | Point | Anglo-American (outsider, market based) | German / Japanese (insider, relationship based) |
+    |---|---|---|
+    | Ownership | Dispersed shareholders, institutional investors | Concentrated: banks, families, cross-holdings (keiretsu) |
+    | Goal | **Shareholder value** | **Stakeholders:** employees, banks, suppliers |
+    | Board | Single tier with independent directors | Germany: two-tier (supervisory and management boards) with employee co-determination. Japan: insider board, main bank |
+    | Finance | Stock market | Banks |
+    | Discipline | Market for corporate control (takeovers), disclosure | Monitoring by banks and block-holders |
+
+    **India before the 1990s: closer to the German / Japanese (bank-based, insider) model**
+
+    - Finance came mainly from public financial institutions (IDBI, IFCI, ICICI, UTI, LIC) and banks, who held large stakes and placed **nominee directors** on boards.
+    - Promoter families controlled companies with small shareholdings, through cross-holdings and managing agencies.
+    - Capital markets were thin; the Controller of Capital Issues fixed issue prices; takeovers were rare; disclosure was poor.
+
+    **The shift after 1991**
+
+    1. **SEBI Act 1992:** a market regulator on the lines of the US SEC; free pricing of issues.
+    2. **CII Desirable Code (1998)**, modelled on the UK **Cadbury Report**.
+    3. **Kumar Mangalam Birla Committee (1999)**, leading to **Clause 49** of the Listing Agreement (2000): independent directors, audit committee, CEO/CFO certification.
+    4. **Naresh Chandra Committee (2002)** on auditor independence and **Narayana Murthy Committee (2003)**, echoing the US **Sarbanes-Oxley Act**.
+    5. **Takeover Code (1997, 2011)** creating a market for corporate control; entry of FIIs and mutual funds.
+    6. After the Satyam scandal (2009): **Companies Act 2013** with independent directors, woman director, audit and nomination committees, auditor rotation, class action suits, SFIO, CSR.
+    7. **SEBI (LODR) Regulations 2015**; **Uday Kotak Committee (2017):** separation of Chairman and CEO roles, more independent directors, stricter related party rules.
+    8. Accounting moved to **Ind AS**, converged with IFRS; stewardship codes for institutional investors; proxy advisers.
+    9. Development financial institutions withdrew from the nominee director role.
+
+    All of these stress **shareholder protection, board independence, disclosure and market discipline**, the marks of the Anglo-American model.
+
+    **Critical view**
+
+    - The shift is mainly in **form**. Ownership in India is still concentrated in promoter families and the state, so the real conflict is between **controlling and minority shareholders**, not between managers and dispersed owners as in the US or UK.
+    - Independent directors are often chosen by promoters.
+    - India also keeps stakeholder features: section 166 duties to employees and community, and mandatory CSR (section 135).
+
+    **Conclusion.** Indian governance rules have moved decisively towards the Anglo-American model, but they work in an insider-dominated setting, giving a **hybrid** model.
+  "more":
+  - |
+    **In simple words:** **In simple words:** Earlier, Indian companies were watched from inside by lending banks and promoter families. After 1991 the rules changed to the American and British style: independent directors, full disclosure, and a strong stock market regulator protecting small shareholders.
+  - |
+    **Hook:** **Hook:** Timeline: **CII 1998, Birla 1999 (Clause 49), Chandra 2002, Murthy 2003, Companies Act 2013, LODR 2015, Kotak 2017.** From nominee directors to independent directors.
+"2021-190-q20":
+  "a": |
+    **Transfer price** is the price charged when one division or group company supplies goods or services to another. It affects divisional profit, performance evaluation, goal congruence and, across borders, tax.
+
+    **Objectives of a good transfer price:** goal congruence, fair performance evaluation, divisional autonomy, and (for MNCs) tax and tariff planning within the law.
+
+    **Bases (methods)**
+
+    **A. Market based**
+
+    1. **Market price:** the price at which the product is sold in the open market, sometimes less selling costs saved. Best when a **competitive external market** exists; it keeps divisions like independent firms. Problem: no market for many intermediate goods; prices fluctuate.
+
+    **B. Cost based**
+
+    2. **Variable (marginal) cost:** leads to the right short-run decisions, but the supplying division shows a loss equal to fixed cost.
+    3. **Full (absorption) cost:** simple, but passes inefficiencies on and gives no profit to the supplier; fixed costs of one division look variable to the next.
+    4. **Cost plus mark-up:** full or variable cost plus a profit percentage. Common in practice; mark-up is arbitrary.
+    5. **Standard cost** (variable or full): prevents passing on inefficiency.
+    6. **Opportunity cost approach (general rule):**
+       Minimum transfer price = variable cost per unit + contribution lost on outside sales.
+       With spare capacity the minimum is variable cost; at full capacity it equals market price.
+
+    **C. Negotiated**
+
+    7. **Negotiated price:** agreed between buying and selling managers, between the supplier's minimum and the buyer's maximum (outside price). Preserves autonomy; outcome depends on bargaining skill and takes time.
+
+    **D. Other systems**
+
+    8. **Dual pricing:** supplier is credited at market or cost plus, buyer is charged at variable cost; the difference is removed on consolidation.
+    9. **Two-part tariff:** transfers at variable cost plus a periodic lump sum for fixed costs and profit.
+    10. **Shadow prices** from linear programming where resources are scarce.
+
+    **E. International (tax) methods: arm's length price**
+
+    Under sections 92 to 92F of the Income Tax Act and OECD guidelines:
+
+    - Comparable Uncontrolled Price (CUP) method
+    - Resale Price method
+    - Cost Plus method
+    - Profit Split method
+    - Transactional Net Margin Method (TNMM)
+
+    **Choice of method**
+
+    | Situation | Suitable base |
+    |---|---|
+    | Perfect external market | Market price |
+    | Spare capacity, no market | Variable cost, or two-part / dual pricing |
+    | Imperfect market | Negotiated price |
+    | Cross-border related parties | Arm's length methods |
+
+    **Conclusion.** No single base suits all cases. The guiding rule is variable cost plus opportunity cost, tempered by the need for autonomy and by tax law.
+  "steps":
+  - "**Step 1.** Example: Division A makes a part. Variable cost Rs. 60, outside market price Rs. 100. Division B can buy outside at Rs. 100."
+  - "**Step 2.** If A has spare capacity: contribution lost is nil, so minimum transfer price = Rs. 60. Any price from 60 to 100 benefits both."
+  - "**Step 3.** If A is at full capacity: selling inside loses 100 - 60 = Rs. 40 of contribution. Minimum = 60 + 40 = Rs. 100, the market price."
+  - "**Step 4.** Maximum B will pay = its outside buying price, Rs. 100."
+  - "**Step 5.** So with spare capacity negotiate between 60 and 100; at full capacity transfer at market price."
+  "more":
+  - |
+    **In simple words:** **In simple words:** When one unit of a company "sells" to a sister unit, a price must be fixed. It can be the market price, the cost, cost plus a margin, or whatever the two managers agree.
+  - |
+    **Hook:** **Hook:** **M-C-N-D**: Market, Cost, Negotiated, Dual. Golden rule: **minimum price = variable cost + contribution lost**.
