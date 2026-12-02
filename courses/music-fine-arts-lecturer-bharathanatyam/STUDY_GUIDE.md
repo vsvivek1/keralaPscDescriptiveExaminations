@@ -1,7 +1,7 @@
 # Music/Fine Arts Lecturer - Bharathanatyam: study guide
 
 - **Past papers analysed:** 1 (2023)
-- **Past questions extracted:** 19
+- **Past questions extracted:** 20
 - **Syllabus:** not published separately; topics are taken from past papers
 
 ## Exam pattern
@@ -23,8 +23,8 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 |---|---|---|---|
 | 1 | Dance history and patronage | 8 | 42 |
 | 2 | Dance theory and lakshana granthas | 5 | 22 |
-| 3 | Folk dance and world theatre | 3 | 16 |
-| 4 | Hastas, compositions, music and tala | 3 | 14 |
+| 3 | Hastas, compositions, music and tala | 4 | 20 |
+| 4 | Folk dance and world theatre | 3 | 16 |
 
 ## 1. Dance history and patronage
 
@@ -64,8 +64,8 @@ mindmap
 - [2023] Explain the contribution of Vazhavur Ramaiah Pillai (4 marks)
 - [2023] What are the dance references found in Mahabharatha, Ramayana and Malavikignimitram ? (6 marks)
 - [2023] Explain the role of Chola Kings in promotion of classical dance (6 marks)
-- [2023] Explain the concept of ‘Bani’ and how it interrelates in present scenario.  24. Explain the usages of following Hasta’s with the help of sloka and its meaning :  (a) Alapadmam (b) Sichi [0 Kangilam (6 marks)
-- [2023] Analyze how Balasaraswati created a new level of visual and auditory beauty for the Bharathanatyam repertoire by culturalizing the performance sequence of Bharathanatyam ina completely different way (6 marks)
+- [2023] Explain the concept of ‘Bani’ and how it interrelates in present scenario. (6 marks)
+- [2023] Analyze how Balasaraswati created a new level of visual and auditory beauty for the Bharathanatyam repertoire by culturalizing the performance sequence of Bharathanatyam in a completely different way. (6 marks)
 - [2023] Analyse the growth of Bharathanatyam during the Anti-Nautch Movement of colonial era through Legendary Gurus and Institutions (6 marks)
 
 ## 2. Dance theory and lakshana granthas
@@ -102,41 +102,13 @@ mindmap
 
 ### Past questions (practice)
 
-- [2023] Explain the concept of ‘Meyppadu’ and its basic division according to the “Tolkappium’, (4 marks)
+- [2023] Explain the concept of ‘Meyppadu’ and its basic division according to the ‘Tolkappiam’. (4 marks)
 - [2023] Explain the concept of ‘Sadharaneekaranam’ (4 marks)
 - [2023] Check out how Triads, the basic concept of dance is explained in different Natyasastra text (4 marks)
 - [2023] Vritti and Pravritti are the important elements of drama and how they differ from each other (4 marks)
 - [2023] Find out how Lakshana Grantas approaches the concept of Nayika as the Pinnacle of literary beauty and explain it with the sloka of Natyasastra (6 marks)
 
-## 3. Folk dance and world theatre
-
-### Key points
-
-- Chau (Odisha–Jharkhand–Bengal): masked martial dance (Purulia, Seraikela; Mayurbhanj unmasked); UNESCO intangible heritage 2010.
-- Japanese theatre: Noh (masked, Zen, slow, supernatural themes), Kabuki (popular, stylised make-up, onnagata), Bunraku (puppets).
-- Stanislavski's system: given circumstances, emotional memory, 'magic if', objectives – realistic acting.
-
-### Mind map
-
-```mermaid
-mindmap
-  root((Folk dance and world theatre))
-    India
-      Chau
-      folk forms
-    World
-      Noh
-      Kabuki
-      Stanislavski
-```
-
-### Past questions (practice)
-
-- [2023] Chau dance is one of the most renowned tribal, martial, folk dances of India. - Explain (4 marks)
-- [2023] Explain the acting concept of Stainslavski, (6 marks)
-- [2023] Japanese theatre is known for its intense style of themes and performance. Identify the themes and types of play in Kabuki theatre (6 marks)
-
-## 4. Hastas, compositions, music and tala
+## 3. Hastas, compositions, music and tala
 
 ### Key points
 
@@ -166,27 +138,56 @@ mindmap
 
 ### Past questions (practice)
 
-- [2023] Clarify with two examples, the characteristics of compositions used in Bharathanatyam by . Vaggeyakaras Gopalakrishna Bharati and Ksherajna (4 marks)
+- [2023] Clarify with two examples, the characteristics of compositions used in Bharathanatyam by Vaggeyakaras Gopalakrishna Bharati and Ksherajna. (4 marks)
 - [2023] Define Samyutta and Asamyuta Viniyoga and give the Viniyoga and meaning of Kapita Hastha (4 marks)
+- [2023] Explain the usages of following Hasta’s with the help of sloka and its meaning : (a) Alapadmam (b) Sūchi (c) Kāngūlam. (6 marks)
 - [2023] Rhythm and Music are inseparably intertwined with Bharathanatyam. List the saptathalas and the 35 thalas of the Carnatic Rhythm Scheme used in Bharathanatyam (6 marks)
+
+## 4. Folk dance and world theatre
+
+### Key points
+
+- Chau (Odisha–Jharkhand–Bengal): masked martial dance (Purulia, Seraikela; Mayurbhanj unmasked); UNESCO intangible heritage 2010.
+- Japanese theatre: Noh (masked, Zen, slow, supernatural themes), Kabuki (popular, stylised make-up, onnagata), Bunraku (puppets).
+- Stanislavski's system: given circumstances, emotional memory, 'magic if', objectives – realistic acting.
+
+### Mind map
+
+```mermaid
+mindmap
+  root((Folk dance and world theatre))
+    India
+      Chau
+      folk forms
+    World
+      Noh
+      Kabuki
+      Stanislavski
+```
+
+### Past questions (practice)
+
+- [2023] Chau dance is one of the most renowned tribal, martial, folk dances of India. - Explain (4 marks)
+- [2023] Explain the acting concept of Stainslavski. (6 marks)
+- [2023] Japanese theatre is known for its intense style of themes and performance. Identify the themes and types of play in Kabuki theatre (6 marks)
 
 ## 30-day spaced-repetition schedule
 
 - **Day 1:** LEARN: Dance history and patronage (read notes, draw the mind map from memory, write 1 answer)
 - **Day 2:** LEARN: Dance theory and lakshana granthas (read notes, draw the mind map from memory, write 1 answer); REVISE: Dance history and patronage (recall points blank-page, then check; flashcards)
-- **Day 3:** LEARN: Folk dance and world theatre (read notes, draw the mind map from memory, write 1 answer); REVISE: Dance theory and lakshana granthas (recall points blank-page, then check; flashcards)
-- **Day 4:** LEARN: Hastas, compositions, music and tala (read notes, draw the mind map from memory, write 1 answer); REVISE: Dance history and patronage (recall points blank-page, then check; flashcards); REVISE: Folk dance and world theatre (recall points blank-page, then check; flashcards)
-- **Day 5:** REVISE: Dance theory and lakshana granthas (recall points blank-page, then check; flashcards); REVISE: Hastas, compositions, music and tala (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
-- **Day 6:** REVISE: Folk dance and world theatre (recall points blank-page, then check; flashcards)
-- **Day 7:** REVISE: Hastas, compositions, music and tala (recall points blank-page, then check; flashcards)
+- **Day 3:** LEARN: Hastas, compositions, music and tala (read notes, draw the mind map from memory, write 1 answer); REVISE: Dance theory and lakshana granthas (recall points blank-page, then check; flashcards)
+- **Day 4:** LEARN: Folk dance and world theatre (read notes, draw the mind map from memory, write 1 answer); REVISE: Dance history and patronage (recall points blank-page, then check; flashcards); REVISE: Hastas, compositions, music and tala (recall points blank-page, then check; flashcards)
+- **Day 5:** REVISE: Dance theory and lakshana granthas (recall points blank-page, then check; flashcards); REVISE: Folk dance and world theatre (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
+- **Day 6:** REVISE: Hastas, compositions, music and tala (recall points blank-page, then check; flashcards)
+- **Day 7:** REVISE: Folk dance and world theatre (recall points blank-page, then check; flashcards)
 - **Day 8:** REVISE: Dance history and patronage (recall points blank-page, then check; flashcards)
 - **Day 9:** REVISE: Dance theory and lakshana granthas (recall points blank-page, then check; flashcards)
-- **Day 10:** REVISE: Folk dance and world theatre (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
-- **Day 11:** REVISE: Hastas, compositions, music and tala (recall points blank-page, then check; flashcards)
+- **Day 10:** REVISE: Hastas, compositions, music and tala (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
+- **Day 11:** REVISE: Folk dance and world theatre (recall points blank-page, then check; flashcards)
 - **Day 15:** REVISE: Dance history and patronage (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
 - **Day 16:** REVISE: Dance theory and lakshana granthas (recall points blank-page, then check; flashcards)
-- **Day 17:** REVISE: Folk dance and world theatre (recall points blank-page, then check; flashcards)
-- **Day 18:** REVISE: Hastas, compositions, music and tala (recall points blank-page, then check; flashcards)
+- **Day 17:** REVISE: Hastas, compositions, music and tala (recall points blank-page, then check; flashcards)
+- **Day 18:** REVISE: Folk dance and world theatre (recall points blank-page, then check; flashcards)
 - **Day 20:** MOCK: timed answer-writing, 5 past questions mixed from all topics
 - **Day 25:** MOCK: timed answer-writing, 5 past questions mixed from all topics
 - **Day 30:** MOCK: timed answer-writing, 5 past questions mixed from all topics

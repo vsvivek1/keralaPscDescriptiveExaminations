@@ -1,7 +1,7 @@
 # DIET Lecturer - Arabic: study guide
 
 - **Past papers analysed:** 1 (2023)
-- **Past questions extracted:** 16
+- **Past questions extracted:** 20
 - **Syllabus:** not published separately; topics are taken from past papers
 
 ## Exam pattern
@@ -21,9 +21,9 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 
 | Rank | Topic | Questions | Marks |
 |---|---|---|---|
-| 1 | Arabic grammar, literature and translation | 9 | 46 |
-| 2 | Education: ICT and educational technology | 2 | 10 |
-| 3 | Education: learner development and psychology | 2 | 8 |
+| 1 | Arabic grammar, literature and translation | 12 | 62 |
+| 2 | Education: learner development and psychology | 3 | 14 |
+| 3 | Education: ICT and educational technology | 2 | 10 |
 | 4 | Education: teaching, curriculum and teacher development | 1 | 6 |
 | 5 | Education: research methods | 1 | 4 |
 | 6 | Education: society, community and inclusion | 1 | 4 |
@@ -56,17 +56,61 @@ mindmap
 
 ### Past questions (practice)
 
-- [2023] Explain the factors affecting implementation of rural develapment projects (6 marks)
-- [2023] Detcribe the techniques and strategies for student centric learning (6 marks)
+- [2023] Describe the techniques and strategies for student centric learning (6 marks)
 - [2023] Briefly explain four advantages of writing a discussion section, in the chapter on review of related literature, in a thesis (6 marks)
-- [2023] Marks) ‏أوضح اتواع الحال.‎
-- [2023] Marks) i പ്‌ ‏ماهو الخير‎ 13
-- [2023] Marks) : ‏هذا البيت‎
-- [2023] به ‎ill‏ يعوى كالخليع المعّل ‎ (6 marks)
-- [2023] Marks) : ‏العربيك‎ hea 4?
-- [2023] a) | looked after my young brother while my mother was out. b) Despite her poor financial situation, she quit her job.  ‏ود "يوجد بين الأدب والبيئة علاقة" برر.‎ (6 marks)
+- [2023] أوضِح أنواع الحال. (4 marks)
+- [2023] بَيِّن أقسام التَّشبيه. (4 marks)
+- [2023] ما هو الخبر والإنشاء؟ (4 marks)
+- [2023] فَسِّر هذا البيت : ووادٍ كجوف العير قفرٍ قطعتُه ، به الذِّئب يعوي كالخليع المُعيِّل (4 marks)
+- [2023] أوضِح المعايير للحكم على جودة الخطّ. (4 marks)
+- [2023] يُمنع العَلَم من الصرف — متى؟ (6 marks)
+- [2023] تَرجِم إلى العربيّة : (a) I looked after my young brother while my mother was out. (b) Despite her poor financial situation, she quit her job. (6 marks)
+- [2023] "يوجد بين الأدب والبيئة علاقة" بَرِّر. (6 marks)
+- [2023] فارِق بين مصدر المرَّة ومصدر الهيئة. (6 marks)
+- [2023] ما هو الإستماع وما أهمِيته في تعلُّم اللُّغة؟ (6 marks)
 
-## 2. Education: ICT and educational technology
+## 2. Education: learner development and psychology
+
+### Key points
+
+- Piaget's stages: sensorimotor (0–2), pre-operational (2–7), concrete operational (7–11), formal operational (11+); schema, assimilation, accommodation, equilibration.
+- Vygotsky: social constructivism, Zone of Proximal Development, scaffolding, language as a tool of thought.
+- Bruner: enactive, iconic, symbolic modes; discovery learning; spiral curriculum.
+- Pre-primary to secondary: thinking moves from concrete to abstract, attention span rises, peer influence grows, identity formation (Erikson).
+- Language acquisition: behaviourist (Skinner), nativist (Chomsky's LAD), interactionist; stages – cooing, babbling, one-word, two-word, telegraphic, complex.
+
+### Mnemonic
+
+> Piaget 'SPCF' = Sensorimotor, Pre-operational, Concrete, Formal.
+
+### Mind map
+
+```mermaid
+mindmap
+  root((Education: learner development and psychology))
+    Cognitive
+      Piaget
+      Bruner
+    Social
+      Vygotsky
+      ZPD
+      scaffolding
+    Personality
+      Erikson
+      motivation
+    Language
+      Skinner
+      Chomsky
+      stages
+```
+
+### Past questions (practice)
+
+- [2023] What are the main factors determining People’s Participation in Rural Development Projects ? (4 marks)
+- [2023] Analyse the characteristics of learners for designing effective teaching strategies (4 marks)
+- [2023] Explain the factors affecting implementation of rural development projects (6 marks)
+
+## 3. Education: ICT and educational technology
 
 ### Key points
 
@@ -104,47 +148,7 @@ mindmap
 ### Past questions (practice)
 
 - [2023] Give a short note on virtual learning environment. Describe any two benefits and challenges that can come in a virtual classroom (4 marks)
-- [2023] What is curriculum transaction ? List any four reasons for integrating ICT in curriculum transaction (6 marks)
-
-## 3. Education: learner development and psychology
-
-### Key points
-
-- Piaget's stages: sensorimotor (0–2), pre-operational (2–7), concrete operational (7–11), formal operational (11+); schema, assimilation, accommodation, equilibration.
-- Vygotsky: social constructivism, Zone of Proximal Development, scaffolding, language as a tool of thought.
-- Bruner: enactive, iconic, symbolic modes; discovery learning; spiral curriculum.
-- Pre-primary to secondary: thinking moves from concrete to abstract, attention span rises, peer influence grows, identity formation (Erikson).
-- Language acquisition: behaviourist (Skinner), nativist (Chomsky's LAD), interactionist; stages – cooing, babbling, one-word, two-word, telegraphic, complex.
-
-### Mnemonic
-
-> Piaget 'SPCF' = Sensorimotor, Pre-operational, Concrete, Formal.
-
-### Mind map
-
-```mermaid
-mindmap
-  root((Education: learner development and psychology))
-    Cognitive
-      Piaget
-      Bruner
-    Social
-      Vygotsky
-      ZPD
-      scaffolding
-    Personality
-      Erikson
-      motivation
-    Language
-      Skinner
-      Chomsky
-      stages
-```
-
-### Past questions (practice)
-
-- [2023] What are the main factors determining People's Participation in Rural Development Projects ? (4 marks)
-- [2023] Analyse the characteristics of learners for designing effective teaching strategies (4 marks)
+- [2023] What is curriculum transaction ? List any four reasons for integrating ICT in curriculum transaction, (6 marks)
 
 ## 4. Education: teaching, curriculum and teacher development
 
@@ -287,21 +291,21 @@ mindmap
 ## 30-day spaced-repetition schedule
 
 - **Day 1:** LEARN: Arabic grammar, literature and translation (read notes, draw the mind map from memory, write 1 answer)
-- **Day 2:** LEARN: Education: ICT and educational technology (read notes, draw the mind map from memory, write 1 answer); REVISE: Arabic grammar, literature and translation (recall points blank-page, then check; flashcards)
-- **Day 3:** LEARN: Education: learner development and psychology (read notes, draw the mind map from memory, write 1 answer); REVISE: Education: ICT and educational technology (recall points blank-page, then check; flashcards)
-- **Day 4:** LEARN: Education: teaching, curriculum and teacher development (read notes, draw the mind map from memory, write 1 answer); REVISE: Arabic grammar, literature and translation (recall points blank-page, then check; flashcards); REVISE: Education: learner development and psychology (recall points blank-page, then check; flashcards)
-- **Day 5:** MOCK: timed answer-writing, 5 past questions mixed from all topics studied so far; REVISE: Education: ICT and educational technology (recall points blank-page, then check; flashcards); REVISE: Education: teaching, curriculum and teacher development (recall points blank-page, then check; flashcards)
-- **Day 6:** LEARN: Education: research methods (read notes, draw the mind map from memory, write 1 answer); REVISE: Education: learner development and psychology (recall points blank-page, then check; flashcards)
+- **Day 2:** LEARN: Education: learner development and psychology (read notes, draw the mind map from memory, write 1 answer); REVISE: Arabic grammar, literature and translation (recall points blank-page, then check; flashcards)
+- **Day 3:** LEARN: Education: ICT and educational technology (read notes, draw the mind map from memory, write 1 answer); REVISE: Education: learner development and psychology (recall points blank-page, then check; flashcards)
+- **Day 4:** LEARN: Education: teaching, curriculum and teacher development (read notes, draw the mind map from memory, write 1 answer); REVISE: Arabic grammar, literature and translation (recall points blank-page, then check; flashcards); REVISE: Education: ICT and educational technology (recall points blank-page, then check; flashcards)
+- **Day 5:** MOCK: timed answer-writing, 5 past questions mixed from all topics studied so far; REVISE: Education: learner development and psychology (recall points blank-page, then check; flashcards); REVISE: Education: teaching, curriculum and teacher development (recall points blank-page, then check; flashcards)
+- **Day 6:** LEARN: Education: research methods (read notes, draw the mind map from memory, write 1 answer); REVISE: Education: ICT and educational technology (recall points blank-page, then check; flashcards)
 - **Day 7:** LEARN: Education: society, community and inclusion (read notes, draw the mind map from memory, write 1 answer); REVISE: Education: teaching, curriculum and teacher development (recall points blank-page, then check; flashcards); REVISE: Education: research methods (recall points blank-page, then check; flashcards)
 - **Day 8:** LEARN: Education: assessment and evaluation (read notes, draw the mind map from memory, write 1 answer); REVISE: Arabic grammar, literature and translation (recall points blank-page, then check; flashcards); REVISE: Education: society, community and inclusion (recall points blank-page, then check; flashcards)
-- **Day 9:** REVISE: Education: ICT and educational technology (recall points blank-page, then check; flashcards); REVISE: Education: research methods (recall points blank-page, then check; flashcards); REVISE: Education: assessment and evaluation (recall points blank-page, then check; flashcards)
-- **Day 10:** REVISE: Education: learner development and psychology (recall points blank-page, then check; flashcards); REVISE: Education: society, community and inclusion (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
+- **Day 9:** REVISE: Education: learner development and psychology (recall points blank-page, then check; flashcards); REVISE: Education: research methods (recall points blank-page, then check; flashcards); REVISE: Education: assessment and evaluation (recall points blank-page, then check; flashcards)
+- **Day 10:** REVISE: Education: ICT and educational technology (recall points blank-page, then check; flashcards); REVISE: Education: society, community and inclusion (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
 - **Day 11:** REVISE: Education: teaching, curriculum and teacher development (recall points blank-page, then check; flashcards); REVISE: Education: assessment and evaluation (recall points blank-page, then check; flashcards)
 - **Day 13:** REVISE: Education: research methods (recall points blank-page, then check; flashcards)
 - **Day 14:** REVISE: Education: society, community and inclusion (recall points blank-page, then check; flashcards)
 - **Day 15:** REVISE: Arabic grammar, literature and translation (recall points blank-page, then check; flashcards); REVISE: Education: assessment and evaluation (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
-- **Day 16:** REVISE: Education: ICT and educational technology (recall points blank-page, then check; flashcards)
-- **Day 17:** REVISE: Education: learner development and psychology (recall points blank-page, then check; flashcards)
+- **Day 16:** REVISE: Education: learner development and psychology (recall points blank-page, then check; flashcards)
+- **Day 17:** REVISE: Education: ICT and educational technology (recall points blank-page, then check; flashcards)
 - **Day 18:** REVISE: Education: teaching, curriculum and teacher development (recall points blank-page, then check; flashcards)
 - **Day 20:** REVISE: Education: research methods (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
 - **Day 21:** REVISE: Education: society, community and inclusion (recall points blank-page, then check; flashcards)

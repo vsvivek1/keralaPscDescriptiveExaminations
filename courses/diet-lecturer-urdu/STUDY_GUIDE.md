@@ -1,7 +1,7 @@
 # DIET Lecturer - Urdu: study guide
 
 - **Past papers analysed:** 1 (2023)
-- **Past questions extracted:** 17
+- **Past questions extracted:** 19
 - **Syllabus:** not published separately; topics are taken from past papers
 
 ## Exam pattern
@@ -21,11 +21,11 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 
 | Rank | Topic | Questions | Marks |
 |---|---|---|---|
-| 1 | Urdu language and literature | 8 | 44 |
+| 1 | Urdu language and literature | 9 | 50 |
 | 2 | Education: teaching, curriculum and teacher development | 3 | 16 |
-| 3 | Education: research methods | 2 | 10 |
-| 4 | Education: society, community and inclusion | 2 | 10 |
-| 5 | Education: ICT and educational technology | 1 | 6 |
+| 3 | Education: ICT and educational technology | 2 | 10 |
+| 4 | Education: research methods | 2 | 10 |
+| 5 | Education: society, community and inclusion | 2 | 10 |
 | 6 | Education: learner development and psychology | 1 | 4 |
 | 7 | Education: assessment and evaluation | 0 | 0 |
 
@@ -58,14 +58,15 @@ mindmap
 
 ### Past questions (practice)
 
-- [2023] oo, aft  wy ച്‌ പിയ SL! ല്ല ‏گا‎ ( .11 (4 marks)
-- [2023] کے لگ ٴ‎ 4 a ۶۲ (4 marks)
-- [2023] a  eee ie ‏نو‎ lle el ‏دشوٹی کے آغاز وا‎ thy | 3 (6 marks)
-- [2023] ج-‎ ‎ Ee te ‏جزت طراڑی کا‎ UA ‏بد عرزا غال بک‎ (6 marks)
-- [2023] rd as ത്ത a  ക ‏تام‎ 5 ek! s lh az fie ‏و ارات گیا‎ ad te Co പി 85 .15 (6 marks)
-- [2023] i ‏کے‎ net ‏وو' تھا رواۓ‎ let ‏ڈرایا”ورواڑے‎ (6 marks)
-- [2023] ھ2 | اع‎ ۶ ia © ۶ ‏گی یی‎ :  2 as eel Cb ‏مگاری‎ OP ‏کرت ہجو تۓ اس‎ oe La (6 marks)
-- [2023] ate  = ര്‌ ‏ایک چا لوٹ‎ 4 ധ്‌. en ജി ലില്‍ .8 (6 marks)
+- [2023] دکنی زبان کی لسانی خصوصیات پر مختصر نوٹ لکھئے۔ (4 marks)
+- [2023] محاورے کی تعریف کرتے ہوئے اپنے پسندیدہ کسی چار محاورے لکھئے۔ (4 marks)
+- [2023] اُردو مثنوی کے آغاز و ارتقاء پر ایک نوٹ تیار کیجئے۔ (6 marks)
+- [2023] مرزا غالب کی غزل گوئی میں جدت طرازی کا جائزہ مع امثلہ پیش کیجئے۔ (6 marks)
+- [2023] اُردو ادب میں ترقی پسند تحریک کے اثرات کیا ہیں؟ چند شعراء و ادباء کے نام گنائیے۔ (6 marks)
+- [2023] 'بھائی چارگی اور میل ملاپ کو بڑھاوا دینے میں ڈراما "دروازے کھول دو" کا رول بہت بڑا ہے'۔ اس قول سے آپ کہاں تک متفق ہیں؟ بیان کیجئے۔ (6 marks)
+- [2023] افسانے کی تعریف کرتے ہوئے اس میں کردار نگاری کی اہمیت پر روشنی ڈالئے۔ (6 marks)
+- [2023] ابوالکلام آزاد کی مکتوب نگاری پر ایک جامع نوٹ تحریر کیجئے۔ (6 marks)
+- [2023] آپ کے خیال میں کیرلا میں اُردو زبان کی تعلیم و تدریس کے مقاصد کیا ہو سکتے ہیں؟ (6 marks)
 
 ## 2. Education: teaching, curriculum and teacher development
 
@@ -102,87 +103,11 @@ mindmap
 
 ### Past questions (practice)
 
-- [2023] illustrate the different maxims of teaching (4 marks)
-- [2023] Describe eclecticism in educational philosophy and enumerate its advantages (6 marks)
-- [2023] Write the significance of ethics and professional development of teachers (6 marks)
+- [2023] Illustrate the different maxims of teaching. (4 marks)
+- [2023] Describe eclecticism in educational philosophy and enumerate its advantages. (6 marks)
+- [2023] Write the significance of ethics and professional development of teachers. (6 marks)
 
-## 3. Education: research methods
-
-### Key points
-
-- Types: fundamental, applied (solves practical problems, generalisable), action research (teacher studies own classroom problem – plan, act, observe, reflect cycle; Stephen Corey).
-- Experimental error: systematic and random; control by randomisation, matching, control group, blinding, reliable tools.
-- Research ethics: informed consent, confidentiality, no harm, honesty, avoiding plagiarism, approval of ethics committee; special care with minors.
-- Historical research: external criticism (authenticity of the source – genuine?) vs internal criticism (credibility of content – true?).
-- Case study: in-depth study of one unit; researcher needs objectivity, patience, observation and interview skills.
-
-### Mnemonic
-
-> Action research cycle 'PAOR' = Plan, Act, Observe, Reflect.
-
-### Mind map
-
-```mermaid
-mindmap
-  root((Education: research methods))
-    Types
-      fundamental
-      applied
-      action
-    Design
-      experimental
-      survey
-      case study
-      historical
-    Quality
-      validity
-      reliability
-      ethics
-```
-
-### Past questions (practice)
-
-- [2023] What are the process and product of research ? Which are the different types of research reports ? (4 marks)
-- [2023] What do you mean by a ‘Case' in case study method ? What are the qualities of a researcher who follows case study method ? (6 marks)
-
-## 4. Education: society, community and inclusion
-
-### Key points
-
-- Education and social change: transmits culture, socialises, creates new knowledge and values, promotes mobility and equality; can reduce cultural lag (Ogburn – material culture changes faster than non-material).
-- Community resources: people, places, institutions, natural and cultural assets used for learning; forms of engagement – PTA/SMC, field trips, experts in class, service learning.
-- Inclusive education: RPwD Act 2016, NEP 2020; UDL, differentiated instruction, resource teachers.
-- Parent involvement: communication, volunteering, learning at home, decision making (Epstein's six types).
-
-### Mnemonic
-
-> Epstein's six: 'PCV-LDC' = Parenting, Communicating, Volunteering, Learning at home, Decision making, Collaborating with community.
-
-### Mind map
-
-```mermaid
-mindmap
-  root((Education: society, community and inclusion))
-    Society
-      social change
-      cultural lag
-      mobility
-    Community
-      resources
-      engagement
-      SMC
-    Inclusion
-      RPwD Act
-      UDL
-      equity
-```
-
-### Past questions (practice)
-
-- [2023] How can educators effectively invalve parents and caregivers in the learning pracess ta support student success ? (4 Miarks) 2, Discuss any four digital learning initiatives taken by Indian Government for educational purpase (4 marks)
-- [2023] What role does community play in promoting diversity, equity and inclusion in educational enviranments ? (6 marks)
-
-## 5. Education: ICT and educational technology
+## 3. Education: ICT and educational technology
 
 ### Key points
 
@@ -219,7 +144,84 @@ mindmap
 
 ### Past questions (practice)
 
-- [2023] What is ICT ? Explain the potentials and disadvantages of using ICT in education (6 marks)
+- [2023] Discuss any four digital learning initiatives taken by Indian Government for educational purpose. (4 marks)
+- [2023] What is ICT ? Explain the potentials and disadvantages of using ICT in education. (6 marks)
+
+## 4. Education: research methods
+
+### Key points
+
+- Types: fundamental, applied (solves practical problems, generalisable), action research (teacher studies own classroom problem – plan, act, observe, reflect cycle; Stephen Corey).
+- Experimental error: systematic and random; control by randomisation, matching, control group, blinding, reliable tools.
+- Research ethics: informed consent, confidentiality, no harm, honesty, avoiding plagiarism, approval of ethics committee; special care with minors.
+- Historical research: external criticism (authenticity of the source – genuine?) vs internal criticism (credibility of content – true?).
+- Case study: in-depth study of one unit; researcher needs objectivity, patience, observation and interview skills.
+
+### Mnemonic
+
+> Action research cycle 'PAOR' = Plan, Act, Observe, Reflect.
+
+### Mind map
+
+```mermaid
+mindmap
+  root((Education: research methods))
+    Types
+      fundamental
+      applied
+      action
+    Design
+      experimental
+      survey
+      case study
+      historical
+    Quality
+      validity
+      reliability
+      ethics
+```
+
+### Past questions (practice)
+
+- [2023] What are the process and product of research ? Which are the different types of research reports ? (4 marks)
+- [2023] What do you mean by a 'Case' in case study method ? What are the qualities of a researcher who follows case study method ? (6 marks)
+
+## 5. Education: society, community and inclusion
+
+### Key points
+
+- Education and social change: transmits culture, socialises, creates new knowledge and values, promotes mobility and equality; can reduce cultural lag (Ogburn – material culture changes faster than non-material).
+- Community resources: people, places, institutions, natural and cultural assets used for learning; forms of engagement – PTA/SMC, field trips, experts in class, service learning.
+- Inclusive education: RPwD Act 2016, NEP 2020; UDL, differentiated instruction, resource teachers.
+- Parent involvement: communication, volunteering, learning at home, decision making (Epstein's six types).
+
+### Mnemonic
+
+> Epstein's six: 'PCV-LDC' = Parenting, Communicating, Volunteering, Learning at home, Decision making, Collaborating with community.
+
+### Mind map
+
+```mermaid
+mindmap
+  root((Education: society, community and inclusion))
+    Society
+      social change
+      cultural lag
+      mobility
+    Community
+      resources
+      engagement
+      SMC
+    Inclusion
+      RPwD Act
+      UDL
+      equity
+```
+
+### Past questions (practice)
+
+- [2023] How can educators effectively involve parents and caregivers in the learning process to support student success ? (4 marks)
+- [2023] What role does community play in promoting diversity, equity and inclusion in educational environments ? (6 marks)
 
 ## 6. Education: learner development and psychology
 
@@ -258,7 +260,7 @@ mindmap
 
 ### Past questions (practice)
 
-- [2023] Discuss the role of mental imagery in the process of thinking (4 marks)
+- [2023] Discuss the role of mental imagery in the process of thinking. (4 marks)
 
 ## 7. Education: assessment and evaluation
 
@@ -291,22 +293,22 @@ mindmap
 
 - **Day 1:** LEARN: Urdu language and literature (read notes, draw the mind map from memory, write 1 answer)
 - **Day 2:** LEARN: Education: teaching, curriculum and teacher development (read notes, draw the mind map from memory, write 1 answer); REVISE: Urdu language and literature (recall points blank-page, then check; flashcards)
-- **Day 3:** LEARN: Education: research methods (read notes, draw the mind map from memory, write 1 answer); REVISE: Education: teaching, curriculum and teacher development (recall points blank-page, then check; flashcards)
-- **Day 4:** LEARN: Education: society, community and inclusion (read notes, draw the mind map from memory, write 1 answer); REVISE: Urdu language and literature (recall points blank-page, then check; flashcards); REVISE: Education: research methods (recall points blank-page, then check; flashcards)
-- **Day 5:** MOCK: timed answer-writing, 5 past questions mixed from all topics studied so far; REVISE: Education: teaching, curriculum and teacher development (recall points blank-page, then check; flashcards); REVISE: Education: society, community and inclusion (recall points blank-page, then check; flashcards)
-- **Day 6:** LEARN: Education: ICT and educational technology (read notes, draw the mind map from memory, write 1 answer); REVISE: Education: research methods (recall points blank-page, then check; flashcards)
-- **Day 7:** LEARN: Education: learner development and psychology (read notes, draw the mind map from memory, write 1 answer); REVISE: Education: society, community and inclusion (recall points blank-page, then check; flashcards); REVISE: Education: ICT and educational technology (recall points blank-page, then check; flashcards)
+- **Day 3:** LEARN: Education: ICT and educational technology (read notes, draw the mind map from memory, write 1 answer); REVISE: Education: teaching, curriculum and teacher development (recall points blank-page, then check; flashcards)
+- **Day 4:** LEARN: Education: research methods (read notes, draw the mind map from memory, write 1 answer); REVISE: Urdu language and literature (recall points blank-page, then check; flashcards); REVISE: Education: ICT and educational technology (recall points blank-page, then check; flashcards)
+- **Day 5:** MOCK: timed answer-writing, 5 past questions mixed from all topics studied so far; REVISE: Education: teaching, curriculum and teacher development (recall points blank-page, then check; flashcards); REVISE: Education: research methods (recall points blank-page, then check; flashcards)
+- **Day 6:** LEARN: Education: society, community and inclusion (read notes, draw the mind map from memory, write 1 answer); REVISE: Education: ICT and educational technology (recall points blank-page, then check; flashcards)
+- **Day 7:** LEARN: Education: learner development and psychology (read notes, draw the mind map from memory, write 1 answer); REVISE: Education: research methods (recall points blank-page, then check; flashcards); REVISE: Education: society, community and inclusion (recall points blank-page, then check; flashcards)
 - **Day 8:** LEARN: Education: assessment and evaluation (read notes, draw the mind map from memory, write 1 answer); REVISE: Urdu language and literature (recall points blank-page, then check; flashcards); REVISE: Education: learner development and psychology (recall points blank-page, then check; flashcards)
-- **Day 9:** REVISE: Education: teaching, curriculum and teacher development (recall points blank-page, then check; flashcards); REVISE: Education: ICT and educational technology (recall points blank-page, then check; flashcards); REVISE: Education: assessment and evaluation (recall points blank-page, then check; flashcards)
-- **Day 10:** REVISE: Education: research methods (recall points blank-page, then check; flashcards); REVISE: Education: learner development and psychology (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
-- **Day 11:** REVISE: Education: society, community and inclusion (recall points blank-page, then check; flashcards); REVISE: Education: assessment and evaluation (recall points blank-page, then check; flashcards)
-- **Day 13:** REVISE: Education: ICT and educational technology (recall points blank-page, then check; flashcards)
+- **Day 9:** REVISE: Education: teaching, curriculum and teacher development (recall points blank-page, then check; flashcards); REVISE: Education: society, community and inclusion (recall points blank-page, then check; flashcards); REVISE: Education: assessment and evaluation (recall points blank-page, then check; flashcards)
+- **Day 10:** REVISE: Education: ICT and educational technology (recall points blank-page, then check; flashcards); REVISE: Education: learner development and psychology (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
+- **Day 11:** REVISE: Education: research methods (recall points blank-page, then check; flashcards); REVISE: Education: assessment and evaluation (recall points blank-page, then check; flashcards)
+- **Day 13:** REVISE: Education: society, community and inclusion (recall points blank-page, then check; flashcards)
 - **Day 14:** REVISE: Education: learner development and psychology (recall points blank-page, then check; flashcards)
 - **Day 15:** REVISE: Urdu language and literature (recall points blank-page, then check; flashcards); REVISE: Education: assessment and evaluation (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
 - **Day 16:** REVISE: Education: teaching, curriculum and teacher development (recall points blank-page, then check; flashcards)
-- **Day 17:** REVISE: Education: research methods (recall points blank-page, then check; flashcards)
-- **Day 18:** REVISE: Education: society, community and inclusion (recall points blank-page, then check; flashcards)
-- **Day 20:** REVISE: Education: ICT and educational technology (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
+- **Day 17:** REVISE: Education: ICT and educational technology (recall points blank-page, then check; flashcards)
+- **Day 18:** REVISE: Education: research methods (recall points blank-page, then check; flashcards)
+- **Day 20:** REVISE: Education: society, community and inclusion (recall points blank-page, then check; flashcards); MOCK: timed answer-writing, 5 past questions mixed from all topics
 - **Day 21:** REVISE: Education: learner development and psychology (recall points blank-page, then check; flashcards)
 - **Day 22:** REVISE: Education: assessment and evaluation (recall points blank-page, then check; flashcards)
 - **Day 25:** MOCK: timed answer-writing, 5 past questions mixed from all topics

@@ -1,7 +1,7 @@
 # Music College Lecturer - Veena: study guide
 
 - **Past papers analysed:** 1 (2025)
-- **Past questions extracted:** 18
+- **Past questions extracted:** 20
 - **Syllabus:** not published separately; topics are taken from past papers
 
 ## Exam pattern
@@ -21,14 +21,14 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 
 | Rank | Topic | Questions | Marks |
 |---|---|---|---|
-| 1 | Music history, instruments and treatises | 4 | 22 |
+| 1 | Music history, instruments and treatises | 5 | 26 |
 | 2 | Veena: instrument, banis and artists | 4 | 20 |
 | 3 | Music theory: raga, swara and scale | 4 | 20 |
 | 4 | Composers and compositions | 3 | 16 |
 | 5 | Music education, research and concerts | 1 | 6 |
 | 6 | Music theory: tala | 1 | 4 |
 | 7 | Kerala music traditions | 0 | 0 |
-| 8 | Other / unmapped | 1 | 4 |
+| 8 | Other / unmapped | 2 | 8 |
 
 ## 1. Music history, instruments and treatises
 
@@ -66,7 +66,8 @@ mindmap
 ### Past questions (practice)
 
 - [2025] Explain how Matanga gives bhava rasa colour and God in each Swara in Brihadesi (4 marks)
-- [2025] Define the first Chapter of Chaturdandi Prakasika (6 marks)
+- [2025] Describe Sruthi sthambas and Gana sthambas of musical stone pillars in detail. (4 marks)
+- [2025] Define the first Chapter of Chaturdandi Prakasika. (6 marks)
 - [2025] Give a note on Tevaram and explain its significance in Tamil music (6 marks)
 - [2025] Give a brief description about the historical roots and special features of Dhrupad. What are the main parts of this musical form ? (6 marks)
 
@@ -99,9 +100,9 @@ mindmap
 
 ### Past questions (practice)
 
-- [2025] Write a brief note on different Dice of Veena Vadana (4 marks)
-- [2025] Write the names of four Tharangas (4 marks)
-- [2025] Life history of S. Balachandar (6 marks)
+- [2025] Write a brief note on different schools of Veena Vadana. (4 marks)
+- [2025] Write the names of four Tharangas. (4 marks)
+- [2025] Life history of S. Balachandar. (6 marks)
 - [2025] Write an essay on Viralimalaikkuravanji Natakam (6 marks)
 
 ## 3. Music theory: raga, swara and scale
@@ -144,8 +145,8 @@ mindmap
 ### Past questions (practice)
 
 - [2025] Ragalakshana of the Raga Thodi. (4 marks)
-- [2025] What is Ragamalika ? Write the difference between Ragamalika and Talamalika.  9 What are the importance of Padachcheda in Music ?  D note on Nandanar Charitam (4 marks)
-- [2025] Explain causation of Nada (6 marks)
+- [2025] What is Ragamalika ? Write the difference between Ragamalika and Talamalika. (4 marks)
+- [2025] Explain causation of Nada. (6 marks)
 - [2025] Differentiate the Raga surutty and Kedara gowla (6 marks)
 
 ## 4. Composers and compositions
@@ -184,7 +185,7 @@ mindmap
 
 ### Past questions (practice)
 
-- [2025] Samudaya Krithies composed by Veena Kuppayyar (4 marks)
+- [2025] Samudaya Krithies composed by Veena Kuppayyar. (4 marks)
 - [2025] List out the Navavidha Bhakthi Keerthanas of Swathi Thirunal (6 marks)
 - [2025] Group Krithies in the concept of ‘Navam’ in South Indian Classical Music (6 marks)
 
@@ -258,7 +259,7 @@ mindmap
 
 ### Past questions (practice)
 
-- [2025] Write the names, symbol and mode of counting of shadangas (4 marks)
+- [2025] Write the names, symbol and mode of counting of shadangas. (4 marks)
 
 ## 7. Kerala music traditions
 
@@ -289,7 +290,8 @@ mindmap
 
 ### Past questions (practice)
 
-- [2025] Describe Sruthi sthambas and Gana (4 marks)
+- [2025] What are the importance of Padachcheda in Music ? (4 marks)
+- [2025] Write a short note on Nandanar Charitam. (4 marks)
 
 ## 30-day spaced-repetition schedule
 

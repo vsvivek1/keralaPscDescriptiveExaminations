@@ -1,7 +1,7 @@
 # Assistant Professor - Hindi: study guide
 
 - **Past papers analysed:** 1 (2020)
-- **Past questions extracted:** 18
+- **Past questions extracted:** 20
 - **Syllabus:** not published separately; topics are taken from past papers
 
 ## Exam pattern
@@ -21,10 +21,10 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 
 | Rank | Topic | Questions | Marks |
 |---|---|---|---|
-| 1 | Hindi: linguistics, grammar and poetics | 7 | 41 |
-| 2 | Hindi: history of literature | 6 | 32 |
+| 1 | Hindi: linguistics, grammar and poetics | 8 | 44 |
+| 2 | Hindi: history of literature | 7 | 35 |
 | 3 | Hindi: authors and genres | 3 | 13 |
-| 4 | Other / unmapped | 2 | 6 |
+| 4 | Other / unmapped | 2 | 8 |
 
 ## 1. Hindi: linguistics, grammar and poetics
 
@@ -61,12 +61,13 @@ mindmap
 
 ### Past questions (practice)
 
+- [2020] भाववाचक संज्ञायें । (3 marks)
 - [2020] ध्वनि परिवर्तन की किन्हीं पाँच दिशायें | (5 marks)
 - [2020] रस निष्पत्ति सम्बन्धी विभिन्न मत | (5 marks)
-- [2020] यमक और YAY अलंकार का अन्तर | (5 marks)
+- [2020] यमक और श्लेष अलंकार का अन्तर । (5 marks)
 - [2020] राजभाषा एवं राजभाषा आयोग | (5 marks)
 - [2020] “ने” कारक के प्रयोग सम्बन्धी नियम | (5 marks)
-- [2020] प्लेटों के काव्य सम्बन्धी विचार | (8 marks)
+- [2020] प्लेटो के काव्य सम्बन्धी विचार । (8 marks)
 - [2020] पूर्वी और पश्चिमी हिन्दी की बोलियाँ | (8 marks)
 
 ## 2. Hindi: history of literature
@@ -103,7 +104,8 @@ mindmap
 
 - [2020] आदिकाल के नामकरण सम्बन्धी विभिन्न मत | (3 marks)
 - [2020] सरस्वती पत्रिका | (3 marks)
-- [2020] നഞ്ഞ की प्रवृत्तियाँ | (5 marks)
+- [2020] छायावाद के आधार स्तंभ कवि और उनकी दो-दो रचनायें । (3 marks)
+- [2020] रीतिकाल की प्रवृत्तियाँ । (5 marks)
 - [2020] समकालीन हिन्दी कहानी की विशेषतायें | (5 marks)
 - [2020] 'भक्तिकाल हिन्दी साहित्य का सुवर्णकाल है” - समर्थन कीजिए | (8 marks)
 - [2020] समकालीन हिन्दी कविता की मुख्य प्रवृत्तियाँ | (8 marks)
@@ -137,8 +139,8 @@ mindmap
 
 ### Past questions (practice)
 
-- [2020] छायाबाद के आधार स्तंभ कवि और उनकी दो-दो रचनायें । (3 marks)
-- [2020] भावबाचक ഞ്ഞി | (3 marks)
+- [2020] दोहा छन्द । (3 marks)
+- [2020] तार सप्तक । (5 marks)
 
 ## 30-day spaced-repetition schedule
 
