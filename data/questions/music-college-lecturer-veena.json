@@ -2,7 +2,7 @@
  {
   "n": 1,
   "marks": 4,
-  "text": "Write the names, symbol and mode of counting of shadangas",
+  "text": "Write the names, symbol and mode of counting of shadangas.",
   "ml": "",
   "id": "2025-058-q1",
   "paper": "2025-058-lecturer-in-veena-collegiate-education-music-colle",
@@ -13,7 +13,7 @@
  {
   "n": 2,
   "marks": 4,
-  "text": "Write a brief note on different Dice of Veena Vadana",
+  "text": "Write a brief note on different schools of Veena Vadana.",
   "ml": "",
   "id": "2025-058-q2",
   "paper": "2025-058-lecturer-in-veena-collegiate-education-music-colle",
@@ -35,7 +35,7 @@
  {
   "n": 4,
   "marks": 4,
-  "text": "Write the names of four Tharangas",
+  "text": "Write the names of four Tharangas.",
   "ml": "",
   "id": "2025-058-q4",
   "paper": "2025-058-lecturer-in-veena-collegiate-education-music-colle",
@@ -57,7 +57,7 @@
  {
   "n": 6,
   "marks": 4,
-  "text": "Samudaya Krithies composed by Veena Kuppayyar",
+  "text": "Samudaya Krithies composed by Veena Kuppayyar.",
   "ml": "",
   "id": "2025-058-q6",
   "paper": "2025-058-lecturer-in-veena-collegiate-education-music-colle",
@@ -68,7 +68,7 @@
  {
   "n": 7,
   "marks": 4,
-  "text": "Describe Sruthi sthambas and Gana",
+  "text": "Describe Sruthi sthambas and Gana sthambas of musical stone pillars in detail.",
   "ml": "",
   "id": "2025-058-q7",
   "paper": "2025-058-lecturer-in-veena-collegiate-education-music-colle",
@@ -79,7 +79,7 @@
  {
   "n": 8,
   "marks": 4,
-  "text": "What is Ragamalika ? Write the difference between Ragamalika and Talamalika.  9 What are the importance of Padachcheda in Music ?  D note on Nandanar Charitam",
+  "text": "What is Ragamalika ? Write the difference between Ragamalika and Talamalika.",
   "ml": "",
   "id": "2025-058-q8",
   "paper": "2025-058-lecturer-in-veena-collegiate-education-music-colle",
@@ -88,9 +88,31 @@
   "exam_date": "11.02.2025"
  },
  {
+  "ml": "",
+  "paper": "2025-058-lecturer-in-veena-collegiate-education-music-colle",
+  "year": "2025",
+  "exam": "Lecturer in Veena - Collegiate Education (Music Colleges)",
+  "exam_date": "11.02.2025",
+  "n": 9,
+  "marks": 4,
+  "text": "What are the importance of Padachcheda in Music ?",
+  "id": "2025-058-q9"
+ },
+ {
+  "ml": "",
+  "paper": "2025-058-lecturer-in-veena-collegiate-education-music-colle",
+  "year": "2025",
+  "exam": "Lecturer in Veena - Collegiate Education (Music Colleges)",
+  "exam_date": "11.02.2025",
+  "n": 10,
+  "marks": 4,
+  "text": "Write a short note on Nandanar Charitam.",
+  "id": "2025-058-q10"
+ },
+ {
   "n": 11,
   "marks": 6,
-  "text": "Explain causation of Nada",
+  "text": "Explain causation of Nada.",
   "ml": "",
   "id": "2025-058-q11",
   "paper": "2025-058-lecturer-in-veena-collegiate-education-music-colle",
@@ -101,7 +123,7 @@
  {
   "n": 12,
   "marks": 6,
-  "text": "Life history of S. Balachandar",
+  "text": "Life history of S. Balachandar.",
   "ml": "",
   "id": "2025-058-q12",
   "paper": "2025-058-lecturer-in-veena-collegiate-education-music-colle",
@@ -112,7 +134,7 @@
  {
   "n": 13,
   "marks": 6,
-  "text": "Define the first Chapter of Chaturdandi Prakasika",
+  "text": "Define the first Chapter of Chaturdandi Prakasika.",
   "ml": "",
   "id": "2025-058-q13",
   "paper": "2025-058-lecturer-in-veena-collegiate-education-music-colle",
