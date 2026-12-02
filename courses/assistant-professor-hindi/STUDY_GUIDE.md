@@ -19,7 +19,20 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 
 ## Official syllabus coverage
 
-> Syllabus PDF is published but its text could not be extracted (scanned image, or a legacy non-Unicode font). Topics below are taken from the past papers; read the official PDF linked above alongside them.
+The PSC publishes a syllabus for this post (10 units). All 10 units have appeared in a past paper; nothing in the syllabus is untested.
+
+| # | Syllabus unit | Past questions | Notes in this guide |
+|---|---|---|---|
+| 1 | हिंदी साहित्य का इतिहास - अपभ्रंशकाल एवं आदिकाल | 7 | Hindi: history of literature |
+| 2 | हिंदी साहित्य का इतिहास - भक्तिकाल | 7 | Hindi: history of literature |
+| 3 | हिंदी साहित्य का रीतिकाल और भारतेंदु युग | 7 | Hindi: history of literature |
+| 4 | बीसवीं सदी का गद्य साहित्य - स्वतंत्रता प्राप्ति तक | 3 | Hindi: authors and genres |
+| 5 | स्वातंत्र्योत्तर गद्य साहित्य - सन् 2000 तक | 3 | Hindi: authors and genres |
+| 6 | बीसवीं सदी की हिंदी कविता - स्वतंत्रता प्राप्ति तक | 10 | Hindi: history of literature, Hindi: authors and genres |
+| 7 | स्वातंत्र्योत्तर हिंदी कविता - सन् 2000 तक | 3 | Hindi: authors and genres |
+| 8 | 21 वीं सदी का हिंदी साहित्य - गद्य और पद्य | 3 | Hindi: authors and genres |
+| 9 | भारतीय एवं पाश्चात्य काव्यशास्त्र - छंद - अलंकार - प्रयोजनमूलक हिंदी | 8 | Hindi: linguistics, grammar and poetics |
+| 10 | भाषा का इतिहास - भाषा विज्ञान - हिंदी व्याकरण | 8 | Hindi: linguistics, grammar and poetics |
 
 ## Topics ranked by past-paper weight
 

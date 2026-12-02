@@ -281,7 +281,7 @@ def build_course(name, meta):
     cov = syllabus_coverage(syl.get("units") or [], topics, by_topic, syllabus_map(s))
     if cov:
         nq0 = sum(1 for r in cov if r["questions"] == 0)
-        asked = f"all {len(cov)} units have" if nq0 == 0 else (
+        asked = f"All {len(cov)} units have" if nq0 == 0 else (
             f"{len(cov) - nq0} of the {len(cov)} units have")
         tail = ("" if nq0 == 0 else
                 f" **{'1 has' if nq0 == 1 else str(nq0) + ' have'} not**, and {'is' if nq0 == 1 else 'are'}"

@@ -19,7 +19,20 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 
 ## Official syllabus coverage
 
-> Syllabus PDF is published but its text could not be extracted (scanned image, or a legacy non-Unicode font). Topics below are taken from the past papers; read the official PDF linked above alongside them.
+The PSC publishes a syllabus for this post (10 units). All 10 units have appeared in a past paper; nothing in the syllabus is untested.
+
+| # | Syllabus unit | Past questions | Notes in this guide |
+|---|---|---|---|
+| 1 | Communication | 11 | Communication theory and development communication |
+| 2 | Reporting | 11 | Journalism - reporting, editing and news values |
+| 3 | Editing and Media Law | 16 | Journalism - reporting, editing and news values, Press laws, ethics and media institutions |
+| 4 | History | 13 | Broadcast, cinema and new media, Press laws, ethics and media institutions |
+| 5 | Public Relations | 6 | Public relations and crisis communication |
+| 6 | Advertising | 5 | Advertising and marketing |
+| 7 | Radio, T.V. and Cinema | 8 | Broadcast, cinema and new media |
+| 8 | Magazine Journalism | 11 | Journalism - reporting, editing and news values |
+| 9 | Business Journalism | 13 | General awareness for information officers, Journalism - reporting, editing and news values |
+| 10 | Research and New Media | 8 | Broadcast, cinema and new media |
 
 ## Topics ranked by past-paper weight
 

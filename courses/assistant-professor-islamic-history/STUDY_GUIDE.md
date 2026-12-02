@@ -19,7 +19,20 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 
 ## Official syllabus coverage
 
-> Syllabus PDF is published but its text could not be extracted (scanned image, or a legacy non-Unicode font). Topics below are taken from the past papers; read the official PDF linked above alongside them.
+The PSC publishes a syllabus for this post (10 units). All 10 units have appeared in a past paper; nothing in the syllabus is untested.
+
+| # | Syllabus unit | Past questions | Notes in this guide |
+|---|---|---|---|
+| 1 | Advent, early spread and principles of Islam | 7 | Early Islam and Islamic thought |
+| 2 | Umayyad and Abbasid Dynasties | 7 | Early Islam and Islamic thought |
+| 3 | Dynasties in West and East | 7 | Medieval India and the Muslim world |
+| 4 | Muslim Historiography and Research Methodology | 5 | Kerala Muslims and historiography |
+| 5 | Muslim rule in medieval India | 7 | Medieval India and the Muslim world |
+| 6 | The history of Muslim heritage in Kerala | 5 | Kerala Muslims and historiography |
+| 7 | Religious sciences and philosophical tendencies in Islam | 7 | Early Islam and Islamic thought |
+| 8 | Political history of West Asia: The Modern Era | 7 | Medieval India and the Muslim world |
+| 9 | Modern reformist thought in the Muslim world | 12 | Medieval India and the Muslim world, Kerala Muslims and historiography |
+| 10 | Contemporary Debates on Islam | 7 | Early Islam and Islamic thought |
 
 ## Topics ranked by past-paper weight
 

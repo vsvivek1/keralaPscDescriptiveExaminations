@@ -19,7 +19,20 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 
 ## Official syllabus coverage
 
-> Syllabus PDF is published but its text could not be extracted (scanned image, or a legacy non-Unicode font). Topics below are taken from the past papers; read the official PDF linked above alongside them.
+The PSC publishes a syllabus for this post (10 units). All 10 units have appeared in a past paper; nothing in the syllabus is untested.
+
+| # | Syllabus unit | Past questions | Notes in this guide |
+|---|---|---|---|
+| 1 | മലയാള ഭാഷാചരിത്രം / വ്യാകരണം | 6 | Malayalam: language and grammar |
+| 2 | കേരള സംസ്കാരം / ഫോക്‌ലോർ | 10 | Malayalam: literature, drama, cinema and folklore |
+| 3 | ഭാഷാശാസ്ത്രം | 6 | Malayalam: language and grammar |
+| 4 | പൗരസ്ത്യ സാഹിത്യ സിദ്ധാന്തങ്ങൾ | 11 | Malayalam: literary theory and criticism |
+| 5 | പാശ്ചാത്യ സാഹിത്യ സിദ്ധാന്തങ്ങൾ | 11 | Malayalam: literary theory and criticism |
+| 6 | മലയാള കവിതാസാഹിത്യം | 10 | Malayalam: literature, drama, cinema and folklore |
+| 7 | മലയാള ഗദ്യസാഹിത്യം | 10 | Malayalam: literature, drama, cinema and folklore |
+| 8 | ദൃശ്യകലാസാഹിത്യം | 10 | Malayalam: literature, drama, cinema and folklore |
+| 9 | മലയാള സാഹിത്യവിമർശനം | 11 | Malayalam: literary theory and criticism |
+| 10 | താരതമ്യസാഹിത്യം / വിവർത്തനം / മാധ്യമപഠനം | 17 | Malayalam: literary theory and criticism, Malayalam: language and grammar |
 
 ## Topics ranked by past-paper weight
 

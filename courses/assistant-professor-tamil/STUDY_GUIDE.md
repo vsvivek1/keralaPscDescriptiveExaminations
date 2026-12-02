@@ -19,7 +19,7 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 
 ## Official syllabus coverage
 
-The PSC publishes a syllabus for this post (10 units). all 10 units have appeared in a past paper; nothing in the syllabus is untested.
+The PSC publishes a syllabus for this post (10 units). All 10 units have appeared in a past paper; nothing in the syllabus is untested.
 
 | # | Syllabus unit | Past questions | Notes in this guide |
 |---|---|---|---|

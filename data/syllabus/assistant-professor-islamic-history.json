@@ -1,6 +1,16 @@
 {
  "slug": "assistant-professor-islamic-history",
  "source": "http://www.keralapsc.gov.in/sites/default/files/2020-03/Syllabus%20for%20Assistant%20Professor%20Ismalic%20History_0.pdf",
- "units": [],
- "note": "Syllabus PDF is published but its text could not be extracted (scanned image, or a legacy non-Unicode font). Topics below are taken from the past papers; read the official PDF linked above alongside them."
+ "units": [
+  "Advent, early spread and principles of Islam",
+  "Umayyad and Abbasid Dynasties",
+  "Dynasties in West and East",
+  "Muslim Historiography and Research Methodology",
+  "Muslim rule in medieval India",
+  "The history of Muslim heritage in Kerala",
+  "Religious sciences and philosophical tendencies in Islam",
+  "Political history of West Asia: The Modern Era",
+  "Modern reformist thought in the Muslim world",
+  "Contemporary Debates on Islam"
+ ]
 }

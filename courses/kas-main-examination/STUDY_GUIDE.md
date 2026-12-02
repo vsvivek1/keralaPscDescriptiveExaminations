@@ -19,7 +19,19 @@ See [METHOD.md](../../METHOD.md) for the science behind this.
 
 ## Official syllabus coverage
 
-> Syllabus PDF is published but its text could not be extracted (scanned image, or a legacy non-Unicode font). Topics below are taken from the past papers; read the official PDF linked above alongside them.
+The PSC publishes a syllabus for this post (9 units). All 9 units have appeared in a past paper; nothing in the syllabus is untested.
+
+| # | Syllabus unit | Past questions | Notes in this guide |
+|---|---|---|---|
+| 1 | Paper I (A): History of India and Kerala | 52 | Ancient and medieval India, Modern India and the freedom movement, Kerala history and social reform |
+| 2 | Paper I (B): History of the World from the mid 18th century | 8 | World history |
+| 3 | Paper I (C): Cultural Heritage of Kerala | 7 | Kerala art, culture and literature |
+| 4 | Paper II (A): Indian Constitution, Public Administration, Political System, Governance, Social Justice and International Relations | 39 | Indian Constitution and polity, Governance, rights bodies and administrative law, International relations |
+| 5 | Paper II (B): Science and Technology | 37 | Science and technology, Energy, environment and climate |
+| 6 | Paper II (C): Current Issues in the given topics | 31 | Science and technology, Governance, rights bodies and administrative law |
+| 7 | Paper III (A): Economy and Planning | 32 | Indian economy and planning, Kerala economy and development |
+| 8 | Paper III (B): Geography | 21 | Physical geography and disasters |
+| 9 | Paper III (C): Current Issues in Economy, Planning and Geography | 53 | Indian economy and planning, Kerala economy and development, Physical geography and disasters |
 
 ## Topics ranked by past-paper weight
 
