@@ -1,0 +1,742 @@
+"2021-180-q1":
+  "a": |
+    The fundamental act of philosophising in both is **questioning directed at the ultimate ground of reality**, moving from the many to the One, and from the outer to the inner.
+
+    **In the Vedas**
+
+    - It begins with **wonder at nature**: hymns to Agni, Indra, Varuna, Ushas.
+    - It then seeks the **order behind events (Rta)** and the unity behind the many gods: *"Ekam sat vipra bahudha vadanti"* (Truth is one, the wise call it by many names; Rig Veda 1.164.46).
+    - It reaches radical **doubt and inquiry** in the **Nasadiya Sukta** (10.129): "Who truly knows? Whence this creation?"
+    - Movement: polytheism, henotheism (Max Muller), monotheism, monism.
+
+    **In the Upanishads**
+
+    - The inquiry **turns inward**: from sacrifice (karma kanda) to knowledge (jnana kanda).
+    - The act is **atma-vichara**, self-inquiry: "What is that, by knowing which everything is known?" (Mundaka).
+    - Method: dialogue between teacher and student, **sravana, manana, nididhyasana**, and negation (*neti neti*).
+    - Result: the identity of **Atman and Brahman** (*Tat tvam asi*, *Aham Brahmasmi*).
+
+    **So:** the Vedic act is wondering and asking about the cosmos; the Upanishadic act is reflective inquiry into the self that leads to direct realisation (darsana, "seeing"), aimed at liberation.
+  "more":
+  - |
+    **In simple words:** **In simple words:** The Vedic poets looked at the sky and asked "who made all this?" The Upanishadic teachers looked within and asked "who am I?" Both found the same single answer.
+  - |
+    **Hook:** **Hook:** Vedas: **"Who knows?"** (Nasadiya). Upanishads: **"Who am I?"** (Tat tvam asi). Outward wonder, then inward search.
+"2021-180-q2":
+  "a": |
+    Aristotle did not use the word "metaphysics"; the title (*ta meta ta physika*, "the books after the Physics") came from his editor Andronicus of Rhodes. Aristotle called the subject **First Philosophy**, wisdom (sophia) or theology.
+
+    **His definitions**
+
+    1. **The science of being qua being** (*on he on*): it studies being simply as being, and its essential attributes, while the special sciences cut off a part of being (mathematics studies being as quantity, physics as changing).
+    2. **The science of first principles and causes:** the highest knowledge is knowledge of the ultimate "why". Hence the four causes: material, formal, efficient, final.
+    3. **The study of substance (ousia):** since "being" is said in many ways but always with reference to substance, the question "what is being?" becomes "what is substance?". Substance is analysed through matter and form, potentiality and actuality.
+    4. **Theology:** the study of the highest, unchanging, separate substance, the **Unmoved Mover**, pure actuality and "thought thinking itself".
+
+    It also examines the basic axioms of all reasoning, above all the **principle of non-contradiction**.
+
+    **Character:** it is the most universal, most exact and most "divine" science, pursued for its own sake and not for utility. "All men by nature desire to know."
+
+    Against Plato, Aristotle holds that forms do not exist apart; form exists in the individual thing.
+  "more":
+  - |
+    **In simple words:** **In simple words:** Other sciences study one kind of thing: plants, numbers, stars. Metaphysics asks the widest question: what does it mean for anything at all to exist, and what is the first cause of everything?
+  - |
+    **Hook:** **Hook:** **"Being qua being"**, First Philosophy. Four names: **Wisdom, First philosophy, Science of being, Theology.**
+"2021-180-q3":
+  "a": |
+    The statement gives the core of **emotivism**, especially **C. L. Stevenson's** version (*Ethics and Language*, 1944), which built on **A. J. Ayer** (*Language, Truth and Logic*, 1936).
+
+    **What it says**
+
+    - Ethical sentences are **not statements of fact**; they are neither true nor false (non-cognitivism).
+    - Their primary meaning is **emotive**: to **express** the speaker's attitude and to **influence** the hearer's attitude.
+    - Stevenson's working model: "This is good" = **"I approve of this; do so as well."** The first part is expressive, the second is persuasive or "magnetic".
+    - Ayer's cruder "Boo-Hurrah" theory: "Stealing is wrong" = "Stealing!!" said in a tone of horror.
+
+    **Points in its favour**
+
+    - Explains the **action-guiding, motivating** force of moral words.
+    - Explains why moral disputes persist even when the facts are agreed: Stevenson's distinction between **disagreement in belief** and **disagreement in attitude**.
+    - Fits the logical positivist verification principle; avoids Moore's "queer" non-natural properties.
+
+    **Criticisms**
+
+    1. It reduces moral argument to **persuasion or propaganda**; it cannot tell good reasons from merely effective ones.
+    2. **Frege-Geach problem:** moral sentences keep their meaning in unasserted contexts ("If lying is wrong, then...") where no approval is expressed.
+    3. Moral judgements seem to claim **universality and rational support** (Hare's prescriptivism improved on this: moral language guides, it does not merely goad).
+    4. One can sincerely judge something wrong without feeling any emotion.
+
+    **Comment:** the statement is right that ethical language is practical and not purely descriptive, but wrong to treat expression and influence as its whole function. Reason-giving is essential to morality.
+  "more":
+  - |
+    **In simple words:** **In simple words:** On this view, saying "stealing is wrong" is not reporting a fact. It is like saying "I dislike stealing, and you should dislike it too".
+  - |
+    **Hook:** **Hook:** Ayer: **"Boo! Hurrah!"** Stevenson: **"I approve; do so as well."** Killer objection: Frege-Geach.
+"2021-180-q4":
+  "a": |
+    **Contraposition** is an immediate inference in which the subject is replaced by the complement of the predicate and the predicate by the complement of the subject. (It equals obversion, then conversion, then obversion.)
+
+    | Proposition | Contrapositive | Validity |
+    |---|---|---|
+    | A: All S is P | All non-P is non-S | Valid, equivalent |
+    | O: Some S is not P | Some non-P is not non-S | Valid, equivalent |
+    | I: Some S is P | none | Not valid |
+    | **E: No S is P** | **Some non-P is not non-S** | Valid only **by limitation** |
+
+    **Contraposition by limitation (per accidens)** applies to the **E proposition**. The quantity is reduced from universal to particular.
+
+    Example: "No poets are soldiers" gives "Some non-soldiers are not non-poets."
+
+    **Significance**
+
+    1. **It respects the rule of distribution.** The full contrapositive of E ("No non-P is non-S") is invalid because the middle step requires converting an A proposition, which can only be done by limitation (All S is non-P gives Some non-P is S). A term undistributed in the premise cannot be distributed in the conclusion.
+    2. **It lets every universal proposition yield some contrapositive**, so E is not left without one.
+    3. **The inference is one way, not an equivalence.** The original E cannot be recovered from the result; information is lost.
+    4. **It shows the role of existential import.** The move from universal to particular is valid only on the traditional (Aristotelian) assumption that the classes have members. On the modern Boolean reading it commits the **existential fallacy**. So it marks a key point of difference between traditional and modern logic.
+  "steps":
+  - "**Step 1.** Start: No S is P (E)."
+  - "**Step 2.** Obvert: All S is non-P (A)."
+  - "**Step 3.** Convert. An A proposition converts only by limitation: Some non-P is S (I)."
+  - "**Step 4.** Obvert again: Some non-P is not non-S (O)."
+  - "**Step 5.** The universal became particular at step 3. That is why E has a contrapositive only by limitation."
+  "more":
+  - |
+    **In simple words:** **In simple words:** For "No S is P", you cannot swap and negate the terms and keep "all". You can only safely claim "some". The claim has been limited from all to some.
+  - |
+    **Hook:** **Hook:** Contraposition is **full for A and O, limited for E, nil for I.** Limitation = universal shrinks to particular.
+"2021-180-q5":
+  "a": |
+    **Truth as a value.** Truth-telling (accuracy, honesty, completeness, verification) is the first principle of every media code, e.g. the SPJ Code: "Seek truth and report it". The public's right to know and the watchdog role of the press rest on it.
+
+    **Why it is "problematised"**
+
+    **1. Truth itself is not simple**
+    - Fact versus interpretation; selection and **framing** shape what counts as "the truth".
+    - Objectivity versus "false balance"; speed versus verification; post-truth, fake news and deepfakes.
+
+    **2. Truth conflicts with other values**
+
+    | Competing value | Typical dilemma |
+    |---|---|
+    | **Privacy** | Naming a rape survivor or a juvenile; private lives of public figures; sting operations |
+    | **Harm minimisation** | Graphic images of victims; reporting suicides; communal riots where naming communities may fuel violence |
+    | **National security and public order** | Live coverage of terror attacks (26/11), leaks of official secrets (Pentagon Papers, WikiLeaks) |
+    | **Fair trial and reputation** | Media trial versus presumption of innocence; defamation |
+    | **Loyalty and confidentiality** | Protecting sources; pressure from owners and advertisers |
+    | **Compassion and decency** | Intruding on grief |
+    | **Means of getting truth** | Deception, hidden cameras, paying sources: can a lie be used to find a truth? |
+
+    **How ethics handles it**
+
+    - **Kantian** view: truth is a duty that admits no exception.
+    - **Utilitarian** view (Mill): publish if overall benefit outweighs harm.
+    - **Ross:** truth-telling is a prima facie duty that may be overridden by non-maleficence.
+    - **Practical tests:** the "public interest" test (not mere public curiosity), proportionality, and the **Potter Box** (facts, values, principles, loyalties).
+
+    **Conclusion:** truth is the central but not an absolute value; media ethics is largely the reasoned weighing of truth against harm, privacy and justice.
+  "more":
+  - |
+    **In simple words:** **In simple words:** A reporter must tell the truth. But should the truth be told if it reveals a victim's name, helps terrorists, or spoils a fair trial? Media ethics is about deciding that.
+  - |
+    **Hook:** **Hook:** SPJ's pair: **"Seek truth" versus "Minimise harm".** Test: public interest is not the same as what interests the public.
+"2021-180-q6":
+  "a": |
+    **Category mistake** is **Gilbert Ryle's** term (*The Concept of Mind*, 1949): presenting something as belonging to one logical type or category when it belongs to another.
+
+    Ryle's examples:
+
+    - A visitor sees the colleges, libraries and offices of Oxford and then asks, "But where is the **University**?" The University is not one more building; it is the way the buildings are organised.
+    - A child watches battalions march past and asks when the **division** will come.
+    - "She came home in a flood of tears and a sedan chair."
+
+    **Applying it to the statement**
+
+    1. **"Nation" and "head of state" belong to different categories.** The nation is a collective, historical and constitutional entity: people, territory, institutions, culture. The head of state is an individual **office-holder**. To treat them as the same kind of thing, so that predicates pass from one to the other, is like looking for the University alongside the colleges.
+    2. **Equivocation on "represents".** To represent is a symbolic or legal relation, not identity. A flag represents the nation, a lawyer represents a client, a map represents land; a remark on the lawyer's manners is not a remark on the client.
+    3. **Office versus person versus conduct.** Even within the individual, three things differ: the office (institution), the person, and particular acts or policies. Criticism of an act is not criticism of the office, still less of the nation.
+    4. **Fallacy of composition / division.** What is true of a part or a symbol is carried over to the whole.
+
+    **Consequences of the mistake**
+
+    - All criticism becomes "anti-national"; dissent is equated with sedition.
+    - It contradicts democracy, where the head of state is accountable to the nation, which presupposes that the two are distinct.
+
+    **Fair qualification:** an insult aimed at the head *as symbol* of the nation (in a diplomatic setting, say) may be meant as an insult to the nation. But that is a matter of the speaker's intention, not a logical entailment.
+
+    **Conclusion:** the "therefore" does not follow; the statement commits a category mistake.
+  "more":
+  - |
+    **In simple words:** **In simple words:** A school captain represents the school. But if you say the captain is late, you have not said the whole school is late. A person and the thing the person stands for are different kinds of things.
+  - |
+    **Hook:** **Hook:** Ryle: **"But where is the University?"** Represent is not the same as identical. Office, person, nation: three categories.
+"2021-180-q7":
+  "a": |
+    **Avasthatraya** = the three states of experience: waking, dream, deep sleep. The analysis is given in the **Mandukya Upanishad** (with Gaudapada's Karika and Sankara's commentary) and in the Brihadaranyaka and Chandogya (Prajapati's teaching to Indra).
+
+    | State | Name of self | Field | Body | Experience |
+    |---|---|---|---|---|
+    | Waking (jagrat) | **Visva** (Vaisvanara) | Outward, gross objects | Gross (sthula) | Enjoys gross things through the senses |
+    | Dream (svapna) | **Taijasa** | Inward, subtle objects made by mind | Subtle (sukshma) | Enjoys impressions |
+    | Deep sleep (sushupti) | **Prajna** | No objects, no desire; undifferentiated mass of consciousness | Causal (karana) | Bliss; ignorance persists in seed form |
+    | The Fourth (**Turiya**) | **Atman** | Neither inward nor outward | none | Pure consciousness: *santam, sivam, advaitam* |
+
+    **The method (anvaya-vyatireka)**
+
+    - The waking world and body are absent in dream.
+    - The dream world and mind are absent in deep sleep.
+    - Yet "I" continue: on waking one says, **"I slept happily, I knew nothing."** This memory proves that consciousness was present as witness even when there were no objects.
+    - What **changes** (the states and their contents) cannot be the Self. What **persists** through all three is the Self.
+
+    **Definition of Atman that follows**
+
+    1. **Witness (sakshi)** of the three states, itself unaffected by them.
+    2. **Self-luminous pure consciousness (chit)**: it reveals the states and needs nothing else to reveal it.
+    3. **Unchanging and continuous (nitya)**, the same in all states.
+    4. **Distinct from the three bodies and five sheaths.**
+    5. **Turiya** is not really a fourth state beside the others; it is the reality underlying all three, like the screen behind the pictures.
+    6. This Atman is **Brahman**: *"Ayam atma brahma"* (Mandukya 2). It is symbolised by **AUM**: A, U, M for the three states and the silence after for Turiya.
+
+    **Significance:** it grounds Advaita's claim that consciousness is not a product of body or mind and that the world of each state is relative (Gaudapada compares waking to dream).
+  "more":
+  - |
+    **In simple words:** **In simple words:** You are awake, you dream, you sleep deeply. All three come and go, but there is one "you" who knows all three. That steady knower is the Atman.
+  - |
+    **Hook:** **Hook:** **A-U-M + silence** = Visva, Taijasa, Prajna + Turiya. "I slept well, I knew nothing" is the proof.
+"2021-180-q8":
+  "a": |
+    Both are **khyativadas**, theories of perceptual error, such as taking a shell for silver ("This is silver") or a rope for a snake. Both are **realist** theories of the **Mimamsa** school and both oppose the Advaita view that the false silver is indescribable (anirvacaniya).
+
+    **Akhyati (Prabhakara Mimamsa)**
+
+    - "Akhyati" = non-apprehension. There is **no error in knowledge as such**; all cognition is valid (svatah pramanya).
+    - "This is silver" is not one cognition but **two**: a perception of "this" (the shell, seen only as a bright something) and a **memory** of silver seen before.
+    - Because of a defect, the memory loses its "pastness" (*smriti-pramosha*) and the mind **fails to grasp the difference** (*bhedagraha, vivekakhyati*) between the two.
+    - So error is **negative**: an omission, a lack of discrimination. The so-called error shows up only in failed action.
+
+    **Viparitakhyati (Kumarila Bhatta Mimamsa)**
+
+    - "Viparita" = contrary. Error is a **positive misapprehension**: one thing appears as what it is not.
+    - The "this" and the remembered silver, both real but in different places, are **wrongly synthesised into one unitary judgement**. The relation (samsarga) between them is false.
+    - So error is a **single, positively false cognition**, an act of commission.
+
+    **Relationship**
+
+    1. Both come from Mimamsa and accept the intrinsic validity of knowledge.
+    2. Both are realist: shell and silver are both real; nothing unreal is perceived.
+    3. Both admit two elements, a presented "this" and a represented "silver", and a defect that triggers the confusion.
+    4. Viparitakhyati **contains** akhyati and goes beyond it: non-discrimination is the first stage, false identification the second.
+
+    **Differences**
+
+    | Point | Akhyati | Viparitakhyati |
+    |---|---|---|
+    | School | Prabhakara | Kumarila Bhatta |
+    | Nature of error | Non-apprehension of difference (negative) | Misapprehension, false identification (positive) |
+    | Number of cognitions | Two, not distinguished | One unitary false cognition |
+    | Is cognition ever false? | No | Yes; validity is intrinsic but can be set aside by a later sublating cognition |
+    | Fault | Omission | Commission |
+
+    **Bhatta's criticism of Prabhakara:** mere absence of knowledge cannot explain why a person actively **reaches out** for the silver; action needs a positive belief "this is silver".
+
+    *Note:* the Nyaya theory, **anyathakhyati**, is very close to viparitakhyati; it adds that the silver existing elsewhere is presented through an extraordinary contact (jnanalakshana).
+  "more":
+  - |
+    **In simple words:** **In simple words:** You see a shiny shell and think "silver". Prabhakara says you only failed to notice that seeing and remembering are two things. Kumarila says you actually joined them into one wrong belief.
+  - |
+    **Hook:** **Hook:** **A-khyati = Absence** (failed to tell apart). **Viparita = Violation** (wrongly joined). Prabhakara omits, Kumarila commits.
+"2021-180-q9":
+  "a": |
+    **Dialectic** in both: reality develops through **contradiction** (thesis, antithesis, synthesis is the popular formula; Hegel's own terms are abstract, negative, concrete), by the laws of unity of opposites, quantity into quality, and negation of negation.
+
+    Marx took the method from Hegel but "turned it right side up": *"With him it is standing on its head. It must be turned right side up again, if you would discover the rational kernel within the mystical shell"* (Afterword to Capital).
+
+    | Point | Hegel | Marx |
+    |---|---|---|
+    | Basis | **Idealism:** reality is the self-unfolding of the Absolute Idea or Spirit (Geist) | **Materialism:** matter and material production are primary |
+    | Relation of thought and being | The real world is the outer form of the Idea | "The ideal is nothing else than the material world reflected by the human mind" |
+    | Subject of history | World Spirit realising freedom | Human beings engaged in production; classes |
+    | Driving contradiction | Between concepts or forms of consciousness | Between **forces and relations of production**, expressed in **class struggle** |
+    | Motor of change | Logic of ideas | Economic base; revolution |
+    | Consciousness | Consciousness determines being | "Social being determines consciousness" |
+    | State | The State is the "march of God on earth", the highest ethical reality | The State is an instrument of the ruling class and will wither away |
+    | End point | Absolute knowledge; tends to justify the present ("the real is rational") | Classless communist society; still to be made |
+    | Role of philosophy | To **understand**: "the owl of Minerva flies at dusk" | To **change** the world (11th thesis on Feuerbach) |
+    | Alienation | Spirit estranged from itself, overcome in thought | Worker estranged from product, labour, species-being and others; overcome by abolishing private property |
+
+    **What Marx retained:** the dynamic, historical view; change through inner contradiction; qualitative leaps.
+
+    **Sources of the shift:** Feuerbach's materialism plus British political economy.
+
+    **Result:** Hegel's dialectical idealism becomes Marx's **historical materialism** (and, in Engels, dialectical materialism).
+  "more":
+  - |
+    **In simple words:** **In simple words:** Both say the world moves forward through clashes of opposites. For Hegel the clash is between ideas. For Marx it is between classes of people over how goods are made and shared.
+  - |
+    **Hook:** **Hook:** **Hegel: Idea makes world. Marx: world makes idea.** Marx stood Hegel "on his feet". Hegel interprets; Marx changes.
+"2021-180-q10":
+  "a": |
+    **W. D. Ross** (*The Right and the Good*, 1930) is an **intuitionist deontologist**. His theory is called **ethical pluralism** because it holds that there are **several irreducible moral principles**, not one.
+
+    **Against monism**
+
+    - **Utilitarianism** has one principle: maximise good. It ignores the personal character of duty; we stand to others not only as possible beneficiaries but as promisee, creditor, spouse, friend.
+    - **Kant** has one supreme principle, the categorical imperative, with absolute duties that can never yield, even to prevent disaster.
+
+    Ross says moral life is more complex than either.
+
+    **The plurality of prima facie duties**
+
+    1. **Fidelity:** keep promises, tell the truth.
+    2. **Reparation:** make good the wrongs one has done.
+    3. **Gratitude:** return benefits received.
+    4. **Justice:** distribute happiness according to merit.
+    5. **Beneficence:** improve the lot of others.
+    6. **Self-improvement:** develop one's own virtue and intelligence.
+    7. **Non-maleficence:** do not injure others (more stringent than beneficence).
+
+    **Why this is pluralism**
+
+    1. **Irreducibility:** none of these can be derived from another or from a master principle.
+    2. **No fixed ranking:** there is no lexical order among them. In a conflict, the **actual duty** (duty proper) is decided by judgement in the situation; "the decision rests with perception" (Aristotle).
+    3. **Plural grounds of rightness:** many different features make acts right: that it is a promise, that it repays a kindness, that it prevents harm.
+    4. **Plural goods too:** virtue, pleasure, knowledge, and the just apportionment of pleasure to virtue.
+    5. Each duty is **self-evident** to a mature mind, like axioms of mathematics, yet each is only **prima facie** (conditional), binding unless outweighed. An overridden duty leaves a moral residue such as regret or a need to apologise.
+
+    **Assessment**
+
+    - *Merit:* fits ordinary moral experience and explains moral conflict.
+    - *Criticism:* "an unconnected heap of duties" (Joseph); no decision procedure for conflicts; appeal to intuition is hard to verify.
+  "more":
+  - |
+    **In simple words:** **In simple words:** Ross says there is no single golden rule. There are several basic duties, like keeping promises, being grateful and not harming. When they clash, you must judge which one weighs more this time.
+  - |
+    **Hook:** **Hook:** Seven duties: **F-R-G-J-B-S-N** (Fidelity, Reparation, Gratitude, Justice, Beneficence, Self-improvement, Non-maleficence). Many duties, no master rule = pluralism.
+"2021-180-q11":
+  "a": |
+    For **Jiddu Krishnamurti (1895 to 1986)**, the conditioned mind is the central human problem; almost all his teaching is a diagnosis of it and an invitation to be free of it.
+
+    **What is conditioning?**
+
+    - The mind is shaped by **the past**: race, nation, religion, family, education, language, tradition, experience and memory.
+    - **Thought is the response of memory**; so thought is always old, limited and mechanical. "The observer is the observed": the thinker who tries to change thought is himself a product of the same thought.
+    - Knowledge is useful in the technical field, but as **psychological memory** (hurts, images, beliefs, ideals) it distorts perception.
+
+    **Why the concept is important**
+
+    1. **Root of conflict:** identification as Hindu, Muslim, Indian, communist divides human beings and breeds violence and war. "When you call yourself an Indian or a Muslim... you are being violent."
+    2. **Root of fear and sorrow:** psychological time, the movement from "what is" to "what should be", is created by thought.
+    3. **Blocks perception of truth:** a conditioned mind sees only through the screen of its images. Hence "**Truth is a pathless land**" (1929, dissolving the Order of the Star): no guru, method, religion or organisation can lead to it, since each is further conditioning.
+    4. **Critique of authority and gradual methods:** disciplines, ideals and systems of meditation only modify conditioning; they do not end it.
+    5. **Basis of his philosophy of education:** right education should awaken intelligence and help the child see conditioning, not conform (schools at Rishi Valley, Brockwood Park).
+    6. **Social change:** "You are the world." Society changes only through a radical inner **mutation** in the individual, not through political revolution.
+
+    **The way out**
+
+    - Not effort or analysis, but **choiceless awareness**: observing thought and feeling without condemnation, justification or naming.
+    - In such attention the mind becomes silent; there is **insight** and "freedom from the known". Freedom is "at the beginning, not at the end".
+
+    **Criticism:** if all thought is conditioned, his own teaching seems so too; he offers no method, which many find impractical.
+  "more":
+  - |
+    **In simple words:** **In simple words:** Our minds are like computers programmed by family, religion and country. We see everything through that program, and that causes fights and fear. Krishnamurti asks us to simply watch the program at work, without judging, and it loosens.
+  - |
+    **Hook:** **Hook:** **"Truth is a pathless land."** Problem: conditioned mind. Cure: choiceless awareness. Result: freedom from the known.
+"2021-180-q12":
+  "a": |
+    **Background.** In *The Life Divine*, Sri Aurobindo holds that evolution is the progressive self-manifestation of Spirit: Matter, Life, Mind, and next **Supermind**. Unlike Sankara, he affirms the world as real; the goal is not escape but **transformation of earthly life**.
+
+    **The perfect individual: the Gnostic Being (Superman)**
+
+    - The perfect individual is one in whom the **supramental Truth-Consciousness** has descended and transformed mind, life and body.
+    - Reached through the **triple transformation**:
+      1. **Psychic:** the inmost soul (psychic being) comes forward and governs the nature.
+      2. **Spiritual:** opening to the higher planes: Higher Mind, Illumined Mind, Intuition, Overmind.
+      3. **Supramental:** descent of Supermind into the whole being, even into matter.
+    - Marks of the gnostic being:
+      - Lives in **knowledge by identity**, not in ignorance and division.
+      - Ego is replaced by the true individual, who is at once **individual, universal and transcendent**.
+      - Acts from spontaneous unity, so is beyond conventional good and evil, yet is incapable of wrong.
+      - Perfect freedom with perfect harmony; **Sachchidananda** (existence, consciousness, bliss) lived in the body.
+    - Different from Nietzsche's superman, who is an enlarged ego seeking power; Aurobindo's is egoless and divine.
+
+    **The perfect life on earth: the Divine Life**
+
+    - Not individual liberation alone but a **collective gnostic life**, a "kingdom of heaven on earth".
+    - Unity in diversity: each gnostic being is unique, yet all share one consciousness, so there is no conflict between individual and collective.
+    - Institutions will express inner unity, not outer compulsion: a **spiritualised society** (*The Human Cycle*) and a free world union (*The Ideal of Human Unity*).
+    - Matter itself is divinised; ignorance, falsehood, suffering and, ultimately, death are overcome.
+
+    **Means: Integral Yoga (Purna Yoga)**
+
+    - Combines works, knowledge and devotion; needs **aspiration from below and Grace from above**, with surrender to the Divine Shakti. "All life is yoga."
+
+    **Evaluation**
+
+    - *Strength:* a world-affirming synthesis of spirituality and evolution, East and West.
+    - *Weakness:* rests on mystical experience; not empirically testable; the supramental descent remains a hope.
+  "more":
+  - |
+    **In simple words:** **In simple words:** Aurobindo says humans are not the last step. A higher, divine consciousness will come down into people and change mind, life and even the body. Such people living together would make a heaven on this earth.
+  - |
+    **Hook:** **Hook:** Three changes: **Psychic, Spiritual, Supramental.** Goal is not flight from the world but a **Life Divine** here. "All life is yoga."
+"2021-180-q13":
+  "a": |
+    The sentence is from *Being and Time* (1927), section 12. Heidegger is clarifying the basic constitution of **Dasein** (the human being, "being-there"), namely **Being-in-the-world** (*In-der-Welt-sein*).
+
+    **What "Being-in" does not mean**
+
+    - It is not spatial containment, like water "in" a glass or a dress "in" a cupboard. That is a relation between two **present-at-hand** things and is a *categorial* feature.
+    - It is not a property that can be added or removed, as if Dasein first existed by itself and then now and again took up a relation to a world.
+
+    **What it means**
+
+    - Being-in is an **existentiale**: a structure of Dasein's very being. "In" derives from *innan*, to dwell, to reside; "I am" (*bin*) connects with *bei*: **to dwell alongside, to be familiar with**.
+    - Dasein is always already involved with things (as **ready-to-hand** equipment, through concern, *Besorgen*) and with others (**Being-with**, *Mitsein*, through solicitude).
+    - Hence the hyphens: Being-in-the-world is a **unitary phenomenon**. Dasein and world are not two things later joined. The sentence continues: without it Dasein could be just as well as with it; taking up relations to the world is possible only **because** Dasein is as it is, as Being-in-the-world.
+
+    **Its structure**
+
+    Being-in as such is disclosed through **state-of-mind or mood** (Befindlichkeit), **understanding** (Verstehen) and **discourse** (Rede), together with **falling**; their unity is **Care** (Sorge).
+
+    **Philosophical significance**
+
+    1. **Rejection of the Cartesian picture** of a worldless subject (res cogitans) facing an object and needing to "prove" the external world. The "scandal of philosophy" is that such proofs are sought at all.
+    2. **Knowing is a founded mode** of Being-in: theoretical knowledge is derived from prior practical involvement (the hammer is first used, only later stared at).
+    3. **World** is not the sum of objects but a web of significance in which Dasein dwells.
+    4. Even being alone, or indifferent, are modes of Being-in and Being-with, not their absence.
+
+    **Comment:** the statement shows that for Heidegger relation to the world is constitutive and not accidental; it grounds the later analyses of care, anxiety and temporality.
+  "more":
+  - |
+    **In simple words:** **In simple words:** A fish is not first a fish and then, sometimes, in water. In the same way a human being is never first alone and then enters a world. To be human is already to be at home among things and people.
+  - |
+    **Hook:** **Hook:** "In" = **dwelling**, not containing. Water is in a glass (category); Dasein is in the world (existentiale). No world-less subject, so goodbye Descartes.
+"2021-180-q14":
+  "a": |
+    Feminist ethics claims that traditional moral philosophy is not gender-neutral; gender works in it **both in theory and in practice**. Alison Jaggar lists how the tradition has let women down: it gives less weight to women's interests, neglects the "private" sphere, treats women as morally less mature, overrates "masculine" traits and favours "male" ways of reasoning.
+
+    **How gender operates**
+
+    **1. In the picture of the moral agent**
+    - The ideal agent is autonomous, independent, detached and rational, which reflects the social position of men. Dependence, embodiment and relationships are ignored.
+    - Philosophers such as Aristotle, Rousseau and Kant held women to be deficient in reason or fit for different virtues.
+
+    **2. In the model of moral reasoning**
+    - **Carol Gilligan** (*In a Different Voice*, 1982) criticised Kohlberg's scale, built on boys, where girls scored lower. She found a different voice: an **ethic of care** (responsibility, relationship, context) beside the **ethic of justice** (rights, rules, impartiality).
+    - **Nel Noddings**, **Virginia Held** and **Sara Ruddick** ("maternal thinking") developed care ethics.
+
+    **3. In the public / private divide**
+    - Morality and justice were applied to the public world of men; the family was treated as "natural" and outside justice. **Susan Okin** showed that injustice in the family (unpaid work, violence) was thus hidden. "The personal is political."
+
+    **4. In gendered virtues and double standards**
+    - Obedience, chastity, modesty and self-sacrifice are praised in women; courage and ambition in men. Sexual morality judges women more harshly. Care work is expected of women but not valued.
+
+    **5. In moral knowledge**
+    - Women's testimony and experience are discounted: **epistemic injustice** (Miranda Fricker). Emotion is dismissed as bias, though it can be a source of moral insight.
+
+    **6. In power**
+    - Moral norms are produced within patriarchy and help to sustain subordination; intersectional thinkers (bell hooks, Crenshaw) add race, class and caste.
+
+    **What feminist ethicists propose**
+
+    - A **relational** view of the self and autonomy.
+    - Care and justice as complementary.
+    - Attention to context, particular others, vulnerability and dependence (Eva Kittay).
+    - Critique of every practice that sustains oppression.
+
+    **Caution raised within feminism:** celebrating "women's care" may itself reinforce a stereotype (the "slave morality" objection).
+  "more":
+  - |
+    **In simple words:** **In simple words:** The rule books of right and wrong were mostly written by men, about men's public lives. So qualities linked with women, like caring, and places linked with women, like the home, were left out or ranked lower. Feminist thinkers point this out and correct it.
+  - |
+    **Hook:** **Hook:** Gilligan versus Kohlberg: **Care versus Justice.** Okin: justice must enter the family. Slogan: the personal is political.
+"2021-180-q15":
+  "a": |
+    **Thomas Kuhn**, *The Structure of Scientific Revolutions* (1962).
+
+    **Meaning of paradigm**
+
+    A paradigm is the set of **universally recognised scientific achievements that, for a time, provide model problems and solutions to a community of practitioners**. It is the framework within which a scientific community works.
+
+    In the 1969 Postscript Kuhn separated two senses:
+
+    1. **Disciplinary matrix** (broad sense): the whole constellation shared by a community:
+       - symbolic generalisations (e.g. F = ma),
+       - metaphysical commitments and models (e.g. heat is motion of particles),
+       - values (accuracy, simplicity, consistency, fruitfulness),
+       - exemplars.
+    2. **Exemplar** (narrow sense): concrete problem solutions that students learn from textbooks and labs and then imitate (e.g. the inclined plane, the pendulum).
+
+    (Margaret Masterman counted 21 uses of the word in the book.)
+
+    **Role of the paradigm in science**
+
+    - **Pre-science:** many competing schools, no paradigm.
+    - **Normal science:** research under a paradigm is **puzzle-solving**; the paradigm says which problems are worth solving and what counts as a solution. It is not questioned.
+    - **Anomalies** pile up and lead to **crisis**.
+    - **Scientific revolution:** a **paradigm shift**, e.g. Ptolemy to Copernicus, phlogiston to Lavoisier's oxygen, Newton to Einstein.
+    - Then a new normal science.
+
+    **Key features**
+
+    - **Incommensurability:** rival paradigms have no common measure; terms change meaning ("mass" in Newton and Einstein) and standards differ.
+    - **Theory-ladenness of observation:** the shift is like a **gestalt switch** (duck-rabbit); scientists "work in a different world".
+    - Choice between paradigms is not settled by logic and experiment alone; persuasion and community agreement matter.
+    - Progress is not a steady accumulation towards truth.
+
+    **Significance and criticism**
+
+    - Brought history and sociology into philosophy of science, against Popper's falsificationism and logical positivism.
+    - Criticised for vagueness, relativism and "mob psychology" (Lakatos); Kuhn replied that shared values still guide choice.
+  "more":
+  - |
+    **In simple words:** **In simple words:** A paradigm is the shared rule book and set of worked examples that tells scientists of a period what to study and how. Now and then the rule book itself is thrown out and replaced, as when people stopped saying the Sun goes round the Earth.
+  - |
+    **Hook:** **Hook:** Cycle: **Pre-science, Normal science, Anomaly, Crisis, Revolution.** Paradigm = disciplinary matrix + exemplars. Duck-rabbit switch.
+"2021-180-q16":
+  "a": |
+    **Descartes's dualism.** In the *Meditations* (1641) Descartes holds that there are two created substances with wholly different essences:
+
+    | Mind (res cogitans) | Body (res extensa) |
+    |---|---|
+    | Essence: thought | Essence: extension |
+    | Unextended, indivisible | Extended, divisible |
+    | Free | Governed by mechanical laws |
+    | Known directly and with certainty (cogito) | Known through the senses, can be doubted |
+
+    **Arguments for the distinction:** the doubt argument (I can doubt body, not mind), the conceivability argument (I clearly and distinctly conceive mind apart from body, and God can create what I so conceive), and the divisibility argument.
+
+    **The problem**
+
+    Experience shows that mind and body **act on each other**: a decision moves my arm; a wound causes pain; hunger and thirst. Descartes himself says, "I am not lodged in my body as a pilot in a ship, but am very closely joined and, as it were, intermingled with it."
+
+    But **how can an unextended, non-spatial thinking thing push or be pushed by an extended, mechanical thing?** Causation by contact needs extension. This is the mind-body problem.
+
+    **Descartes's answer: interactionism**
+
+    - Mind and body interact at the **pineal gland** (conarium) in the brain, the "seat of the soul", through the movement of fine **animal spirits** (*Passions of the Soul*, 1649).
+    - To **Princess Elisabeth of Bohemia**, who pressed the objection in 1643, he appealed to a third "primitive notion" of the **union** of mind and body, known by lived experience and not by intellect.
+
+    **Difficulties**
+
+    1. The pineal gland only **locates** the interaction; it does not explain it. If the mind acts at a place, it seems to be extended.
+    2. Violates the conservation of motion, as Leibniz argued.
+    3. Makes the human being two things, not one: Ryle's "**ghost in the machine**" and a category mistake.
+    4. Problem of other minds and of animals (mere machines for Descartes).
+
+    **Later solutions it provoked**
+
+    - **Occasionalism** (Geulincx, Malebranche): God causes the correspondence on each occasion.
+    - **Parallelism / double aspect** (Spinoza): one substance, two attributes.
+    - **Pre-established harmony** (Leibniz): two clocks set by God.
+    - Materialism, idealism, and modern identity theory and functionalism.
+  "more":
+  - |
+    **In simple words:** **In simple words:** Descartes said mind and body are two totally different things: one thinks and takes no space, the other takes space and does not think. Then how does a thought lift your hand, or a pinprick cause pain? He had no good answer.
+  - |
+    **Hook:** **Hook:** **Res cogitans + res extensa, meeting at the pineal gland.** Elisabeth asked the killer question; Ryle named the "ghost in the machine".
+"2021-180-q17":
+  "a": |
+    In the *Critique of Pure Reason* (1781/1787) Kant separates three faculties: **Sensibility** (receives intuitions in space and time), **Understanding** (*Verstand*) and **Reason** (*Vernunft*). The Transcendental Analytic treats Understanding; the Transcendental Dialectic treats Reason.
+
+    **Understanding**
+
+    - The **faculty of rules** and of **judgement**; it thinks the objects given by sensibility.
+    - Its a priori concepts are the **twelve categories** (unity, plurality, totality; reality, negation, limitation; substance, causality, community; possibility, existence, necessity), derived from the forms of judgement.
+    - It **synthesises** the manifold of intuition under the transcendental unity of apperception ("I think").
+    - Its use is **constitutive**: the categories make objects of experience possible. Hence synthetic a priori knowledge in mathematics and physics.
+    - Its limit: valid only for **phenomena**. "Thoughts without content are empty, intuitions without concepts are blind."
+
+    **Reason**
+
+    - The **faculty of principles**; it draws mediate inferences (syllogisms) and seeks, for every conditioned thing, the **unconditioned** totality of its conditions.
+    - Its a priori concepts are the three **transcendental Ideas**, from the three forms of syllogism:
+      - **Soul** (categorical): absolute unity of the thinking subject.
+      - **World** (hypothetical): totality of the series of appearances.
+      - **God** (disjunctive): the ground of all possibility.
+    - No object in experience can correspond to an Idea.
+    - When Reason treats Ideas as knowledge of things in themselves, it falls into **transcendental illusion**:
+      - **Paralogisms** (rational psychology),
+      - **Antinomies** (rational cosmology: four pairs of thesis and antithesis),
+      - **Ideal of pure reason** (rational theology: ontological, cosmological and physico-theological proofs all fail).
+    - Its legitimate use is **regulative**: Ideas guide inquiry "as if" nature were a systematic unity, pushing the understanding towards completeness.
+
+    **Table of differences**
+
+    | Point | Understanding | Reason |
+    |---|---|---|
+    | Faculty of | Rules, concepts, judgement | Principles, inference |
+    | Works on | Intuitions of sensibility | Judgements of the understanding |
+    | A priori forms | 12 categories | 3 Ideas |
+    | Unifies | Appearances into objects | The understanding's knowledge into a system |
+    | Relation to experience | Immanent; needs intuition | Transcendent; goes beyond all possible experience |
+    | Function | Constitutive | Regulative only |
+    | Result | Science of nature (knowledge) | Metaphysical illusion if misused |
+    | Seeks | The conditioned | The unconditioned |
+    | Part of the Critique | Analytic ("logic of truth") | Dialectic ("logic of illusion") |
+
+    **Practical reason.** Although theoretical reason cannot know God, freedom and immortality, **practical reason** establishes them as **postulates** of morality (*Critique of Practical Reason*). "I had to deny knowledge in order to make room for faith."
+
+    **Significance.** The distinction lets Kant justify science against Hume's scepticism and at the same time limit dogmatic metaphysics. Hegel later reversed the valuation: Verstand is fixed and abstract, Vernunft dialectical and concrete.
+  "more":
+  - |
+    **In simple words:** **In simple words:** Understanding is the worker who sorts what the senses bring into orderly knowledge. Reason is the dreamer who wants the whole and final picture: soul, universe, God. The worker gives real knowledge; the dreamer gives useful direction but no knowledge.
+  - |
+    **Hook:** **Hook:** **Understanding: 12 categories, constitutive, phenomena. Reason: 3 Ideas (Soul, World, God), regulative, illusion.** Analytic versus Dialectic.
+"2021-180-q18":
+  "a": |
+    **The limits of earlier logics**
+
+    - **Propositional logic** treats simple statements as unanalysed units (p, q). It cannot see inside them.
+    - So the classic argument "All men are mortal; Socrates is a man; therefore Socrates is mortal" becomes p, q, therefore r, which is **invalid** in form although plainly valid.
+    - **Aristotelian syllogistic** looks inside, but only handles four forms (A, E, I, O) with one-place terms; it cannot handle relations or multiple generality.
+
+    **Quantification theory (predicate logic)**, founded by **Frege** (*Begriffsschrift*, 1879), with Peirce and Russell, analyses a statement into **individuals, predicates, variables and quantifiers**.
+
+    **The two quantifiers**
+
+    | | Universal quantifier | Existential quantifier |
+    |---|---|---|
+    | Symbol | (x) or the inverted A | (Ex) or the reversed E |
+    | Reads | "For all x", "given any x" | "There exists at least one x such that" |
+    | Typical form | (x)(Mx > Dx): All men are mortal | (Ex)(Mx . Dx): Some men are mortal |
+    | Connective that goes with it | Implication | Conjunction |
+    | Existential import | None: true even if nothing is M | Asserts existence |
+    | True when | Every substitution instance is true | At least one instance is true |
+
+    (Here > stands for "if... then" and . for "and".)
+
+    **The four categorical forms**
+
+    - A: (x)(Sx > Px)
+    - E: (x)(Sx > not Px)
+    - I: (Ex)(Sx . Px)
+    - O: (Ex)(Sx . not Px)
+
+    **Quantifier negation (equivalence) rules**
+
+    - not (x)Fx is equivalent to (Ex) not Fx
+    - not (Ex)Fx is equivalent to (x) not Fx
+
+    Hence A and O, and E and I, are contradictories.
+
+    **Rules of inference**
+
+    - **UI** (universal instantiation), **UG** (universal generalisation), **EI** (existential instantiation, with a new name), **EG** (existential generalisation).
+
+    **How quantification increases analytical power**
+
+    1. **Reveals inner structure**, so arguments invalid in propositional form are proved valid.
+    2. **Singular statements** are separated from general ones: "Socrates is mortal" is Ms, not a disguised universal.
+    3. **Relations and multiple generality:** "Everyone loves someone" is (x)(Ey)Lxy, different from "Someone is loved by everyone", (Ey)(x)Lxy. Traditional logic could not show this difference of **scope**.
+    4. **Settles existential import:** universals do not assert existence, so subalternation and conversion by limitation fail in the modern square; only contradiction survives.
+    5. **Dissolves puzzles:** Russell's **theory of descriptions** analyses "The present King of France is bald" with quantifiers; **Kant's point that existence is not a predicate** becomes precise, since existence is expressed by the quantifier. Quine: "To be is to be the value of a bound variable."
+    6. **Language of mathematics and science:** definitions of limit, continuity and number, and the whole logicist programme, need nested quantifiers.
+    7. Includes syllogistic and propositional logic as special cases; basis of computer science and databases.
+
+    **Limits:** first-order logic is complete (Godel 1930) but undecidable (Church 1936); modal and higher-order notions need extensions.
+  "steps":
+  - "**Step 1.** Symbolise: All men are mortal = (x)(Mx > Dx). Socrates is a man = Ms."
+  - "**Step 2.** Universal instantiation (UI) on line 1: Ms > Ds."
+  - "**Step 3.** Modus ponens with Ms: Ds. Socrates is mortal. The argument is proved valid."
+  - "**Step 4.** Second example: All humans are mortal, (x)(Hx > Dx); Some Greeks are humans, (Ex)(Gx . Hx)."
+  - "**Step 5.** Existential instantiation (EI) with a new name a: Ga . Ha. UI: Ha > Da. So Da, and hence Ga . Da."
+  - "**Step 6.** Existential generalisation (EG): (Ex)(Gx . Dx). Some Greeks are mortal."
+  "more":
+  - |
+    **In simple words:** **In simple words:** Old logic could only treat a sentence as one block. Quantifiers open the block: they let us say exactly whether we mean "all" or "at least one" and of what. With that, many more arguments can be tested.
+  - |
+    **Hook:** **Hook:** **All goes with if-then; Some goes with and.** Negation flips the quantifier. Four rules: **UI, UG, EI, EG.**
+"2021-180-q19":
+  "a": |
+    The quotation is from *Philosophical Investigations* (1953), section 133. It expresses the later Wittgenstein's view that philosophy is a **plurality of therapies**, in contrast with the single method of the *Tractatus Logico-Philosophicus* (1921).
+
+    **I. Early Wittgenstein: the Tractatus**
+
+    - **Language:** the **picture theory** of meaning. A proposition is a logical picture of a possible state of affairs; names stand for simple objects; all meaningful propositions are **truth-functions of elementary propositions**. Language has one essence, one hidden **logical form**.
+    - **Limits:** what can be said is the totality of natural science. Ethics, aesthetics, the mystical and logical form itself cannot be said; they **show** themselves. "Whereof one cannot speak, thereof one must be silent" (7).
+    - **Role of philosophy:**
+      - "Philosophy is not a body of doctrine but an **activity**" (4.112); its aim is "the logical clarification of thoughts".
+      - It has **one method**: logical analysis that reveals the real form behind surface grammar and demonstrates that metaphysical statements give no meaning to some signs (6.53).
+      - The book's own propositions are a **ladder** to be thrown away (6.54).
+    - He believed the problems had been solved "in essentials" finally.
+
+    **II. Later Wittgenstein: the Investigations**
+
+    - **Critique of his earlier self:** the picture of language as naming (the "Augustinian picture") and the craving for an essence are rejected. "A picture held us captive."
+    - **Meaning as use:** "the meaning of a word is its use in the language" (43).
+    - **Language-games:** language is a motley of activities (ordering, describing, joking, praying), woven into **forms of life**. They share no single essence, only **family resemblances**.
+    - **Rule-following** is a public practice; hence the **private language argument**.
+    - **Source of philosophical problems:** they arise "when **language goes on holiday**", when words are torn from their ordinary use and we are misled by surface grammar. A philosophical problem has the form "I don't know my way about".
+    - **Role of philosophy:**
+      - Purely **descriptive**: "Philosophy may in no way interfere with the actual use of language; it can in the end only describe it... It **leaves everything as it is**" (124). No theses, no explanations, no theories.
+      - **Therapeutic**: "The philosopher treats a question; like an illness" (255). "Philosophy is a battle against the bewitchment of our intelligence by means of language" (109).
+      - Aim: complete clarity, which means the problems **completely disappear**; "to show the fly the way out of the fly-bottle" (309).
+      - Tools: assembling reminders, inventing language-games, giving a **perspicuous representation** (overview) of grammar.
+
+    **III. Why "methods, different therapies"**
+
+    Since language has no single essence, confusions are of many kinds, and each needs its own treatment, as different illnesses need different cures. There is no master key such as logical analysis. The "real discovery is the one that enables me to stop doing philosophy when I want to".
+
+    **IV. Continuity and change**
+
+    | Point | Tractatus | Investigations |
+    |---|---|---|
+    | Language | One logical essence; picture | Many language-games; use |
+    | Meaning | Reference to objects | Use in a form of life |
+    | Philosophy is | Activity of clarification (same) | Activity of clarification (same) |
+    | Method | One: logical analysis | Many: therapies |
+    | Standard | Ideal logical language | Ordinary language is in order as it is |
+    | Nonsense | Violation of logical syntax | Idle use outside a language-game |
+    | Tone | Dogmatic, final | Piecemeal, open-ended |
+
+    **Assessment.** In both phases philosophy is not a science and yields no doctrines. What changes is the diagnosis and the cure: from a single logical surgery to patient, plural therapy. Critics (Russell, Popper) said this trivialises philosophy; followers (Ryle, Austin, the "ordinary language" school) saw it as liberating.
+  "more":
+  - |
+    **In simple words:** **In simple words:** The young Wittgenstein thought there was one tool, logic, that would fix all philosophical puzzles. The older Wittgenstein thought puzzles are like many different knots made by misusing words, and each knot must be untied in its own way, like different treatments for different illnesses.
+  - |
+    **Hook:** **Hook:** Early: **picture, one method, silence.** Later: **use, language-games, many therapies, fly out of the fly-bottle.** Section 133.
+"2021-180-q20":
+  "a": |
+    *The words quoted come from Butler's 1988 essay "Performative Acts and Gender Constitution"; the idea is developed in "Gender Trouble" (1990) and "Bodies That Matter" (1993).*
+
+    **Meaning of the statement**
+
+    The body is not a fixed natural fact that we merely *have* or *are*. It is something continually **done**: enacted, styled and dramatised through gestures, movements, dress, speech and desire. And one does one's body **differently** from one's contemporaries and from those before and after. Gender is the form this doing takes.
+
+    **Gender performativity**
+
+    1. **Gender is a doing, not a being.** "Gender is the **repeated stylisation of the body**, a set of repeated acts within a highly rigid regulatory frame that congeal over time to produce the appearance of substance, of a natural sort of being."
+    2. **No doer behind the deed.** Borrowing Nietzsche: there is no inner gender identity that the acts express; "identity is performatively constituted by the very 'expressions' that are said to be its results."
+    3. **Performative, not performance.** It is not a role an actor freely puts on in the morning. From J. L. Austin's speech-act theory: a performative brings about what it names ("I pronounce you..."). "It's a girl!" begins a lifelong process of "girling".
+    4. **Repetition and citation** (from Derrida's iterability): gender works by citing existing norms again and again. It is compelled, with punishments for doing it "wrong".
+    5. **The heterosexual matrix:** norms demand a line from sex to gender to desire (male, masculine, desires women). Bodies that fit are intelligible; others are "abject".
+    6. **Sex is also constructed.** Against the usual sex / gender split, Butler argues that "sex" is not a pre-cultural base; it is materialised through the same regulatory norms. "Sex was always already gender."
+
+    **Sources:** Simone de Beauvoir ("One is not born, but rather becomes, a woman"), Merleau-Ponty's lived body, Foucault on discourse and power, Austin, Derrida, Althusser's interpellation.
+
+    **Subversion and agency**
+
+    - Because gender depends on repetition, there are gaps: it can be repeated **differently**.
+    - **Drag and parody** expose that all gender is imitation without an original.
+    - Agency is not outside the norms but in their **resignification**.
+
+    **Significance**
+
+    - Undermines essentialism, including the feminist assumption of a unified category "woman".
+    - Foundational for **queer theory** and for thinking about trans and non-binary lives.
+
+    **Criticisms**
+
+    - **Martha Nussbaum** ("The Professor of Parody"): obscure, politically quietist, symbolic gestures in place of real reform.
+    - Neglects the material body: pain, reproduction, biology. Butler answered in *Bodies That Matter* that matter itself is a process of materialisation.
+    - Some trans theorists feel it understates the felt reality of gender identity.
+    - Tension between determination by norms and the possibility of agency.
+
+    **Comment.** The statement captures Butler's shift from body as given to body as enacted: gender is real, but as a sustained social accomplishment, not as nature's fact.
+  "more":
+  - |
+    **In simple words:** **In simple words:** Nobody is just handed a ready-made "boy body" or "girl body" with behaviour included. Each day we walk, dress, sit and speak in ways society has taught as boyish or girlish. Doing this again and again makes gender look natural.
+  - |
+    **Hook:** **Hook:** **Gender is a verb.** No doer behind the deed. Beauvoir: one *becomes* a woman; Butler: one *does* gender. Drag shows the copy has no original.
