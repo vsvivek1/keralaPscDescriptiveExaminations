@@ -1,6 +1,6 @@
 {
   "cleanUrls": true,
-  "functions": { "api/**/*.js": { "includeFiles": "data/**" } },
+  "functions": { "api/**/*.js": { "includeFiles": "data/*.json" } },
   "redirects": [{ "source": "/data/:file((?!index\\.json$).*)", "destination": "/", "permanent": false }],
   "headers": [{ "source": "/data/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=300" }] }]
 }

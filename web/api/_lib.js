@@ -11,6 +11,7 @@
 import { createHmac, timingSafeEqual } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 import pg from "pg";
 
 export const TIERS = ["basic", "standard", "premium"];
@@ -38,7 +39,9 @@ export const FREE_TOPICS = 2;
 
 /* ---------- data ---------- */
 
-const DATA = path.join(process.cwd(), "data");
+// Course files sit in ../data next to api/. Resolve from this file, not the working
+// directory: on Vercel the function's cwd is not the project root.
+const DATA = fileURLToPath(new URL("../data/", import.meta.url));
 let index = null;
 export async function courseIndex() {
   if (!index) index = JSON.parse(await readFile(path.join(DATA, "index.json"), "utf8"));
