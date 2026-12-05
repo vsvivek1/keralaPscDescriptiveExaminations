@@ -1,0 +1,1173 @@
+2021-157-q1:
+  a: |
+    **Shift (Caesar) cipher:** C = (P + k) mod 26, with A = 0, B = 1, …, Z = 25. Here k = 10.
+
+    | Plain | Value | + 10 | mod 26 | Cipher |
+    |---|---|---|---|---|
+    | C | 2 | 12 | 12 | **M** |
+    | R | 17 | 27 | 1 | **B** |
+    | Y | 24 | 34 | 8 | **I** |
+    | P | 15 | 25 | 25 | **Z** |
+    | T | 19 | 29 | 3 | **D** |
+
+    **Ciphertext: MBIZD**
+  steps:
+    - "**Step 1. Number the letters.** A = 0 up to Z = 25. C = 2, R = 17, Y = 24, P = 15, T = 19."
+    - "**Step 2. Add the key 10.** 12, 27, 34, 25, 29."
+    - "**Step 3. Wrap round with mod 26.** 12, 1, 8, 25, 3."
+    - "**Step 4. Convert back to letters.** M, B, I, Z, D."
+    - "**Step 5. Answer.** CRYPT becomes MBIZD. To decrypt, subtract 10."
+  more:
+    - |
+      **In simple words:** Slide every letter 10 places forward in the alphabet. If you fall off the end at Z, continue from A.
+    - |
+      **Hook:** "Shift cipher = alphabet on a wheel." With only 25 possible keys it is broken by simply trying them all, so it is a teaching cipher, not a secure one.
+
+2021-157-q2:
+  a: |
+    *The scan merges Questions 2 and 3. Both are answered.*
+
+    **Q2. Minimax versus alpha–beta**
+
+    | Minimax | Alpha–beta pruning |
+    |---|---|
+    | Explores the **entire game tree** to the given depth | **Prunes (skips)** branches that cannot affect the final decision |
+    | Uses only backed-up min and max values | Keeps two bounds: **α** (best value for MAX so far) and **β** (best for MIN); cuts off when α ≥ β |
+    | Time O(bᵈ) | Best case O(b^(d/2)): can search about twice as deep in the same time |
+    | — | Gives **exactly the same move** as minimax; it is an optimisation, not a different result |
+
+    **Q3. Heap with seven distinct elements whose pre-order traversal is sorted** *(question read as: construct a heap …)*
+
+    Take a **min-heap** with elements 1 to 7 and fill the nodes in pre-order (root, left subtree, right subtree):
+
+    ```
+              1
+            /   \
+           2     5
+          / \   / \
+         3   4 6   7
+    ```
+
+    - Heap property holds: every parent is smaller than its children (1 < 2, 5; 2 < 3, 4; 5 < 6, 7), and the tree is complete.
+    - **Pre-order traversal: 1, 2, 3, 4, 5, 6, 7** (sorted). Array form: [1, 2, 5, 3, 4, 6, 7].
+
+    (For a max-heap, use 7, 6, 3, 5, 4, 2, 1 as the array: pre-order gives 7, 6, 5, 4, 3, 2, 1, sorted in descending order.)
+  more:
+    - |
+      **In simple words:** Minimax looks at every possible game position. Alpha–beta gets the same answer but stops looking down a path as soon as it is clear that path is worse than one already found. For the heap, just write 1 to 7 into the tree in the order pre-order visits the nodes.
+    - |
+      **Hook:** "Alpha–beta = minimax with common sense." A chess player does not finish analysing a move once it is seen to lose the queen. Heap trick: "fill in the order you will read".
+
+2021-157-q4:
+  a: |
+    **Postfix expression: 9 5 2 + − 3 +**
+
+    Rule: scan left to right; push operands on a stack; on an operator, pop two operands (second popped is the left operand), apply, and push the result.
+
+    | Symbol | Action | Stack |
+    |---|---|---|
+    | 9 | push | 9 |
+    | 5 | push | 9, 5 |
+    | 2 | push | 9, 5, 2 |
+    | + | 5 + 2 = 7 | 9, 7 |
+    | − | 9 − 7 = 2 | 2 |
+    | 3 | push | 2, 3 |
+    | + | 2 + 3 = 5 | 5 |
+
+    **Result = 5** (infix form: (9 − (5 + 2)) + 3).
+  steps:
+    - "**Step 1. Push the operands.** 9, 5 and 2 go on the stack."
+    - "**Step 2. First operator +.** Pop 2 and 5, compute 5 + 2 = 7, push 7. Stack: 9, 7."
+    - "**Step 3. Operator −.** Pop 7 and 9, compute 9 − 7 = 2, push 2."
+    - "**Step 4. Push 3.** Stack: 2, 3."
+    - "**Step 5. Operator +.** Pop 3 and 2, compute 2 + 3 = 5. Final answer 5."
+  more:
+    - |
+      **In simple words:** In postfix the operator comes after its two numbers. Keep stacking numbers; each time you meet an operator, use it on the top two and put the answer back.
+    - |
+      **Hook:** "Operand → push. Operator → pop two, push one." Watch the order for minus and divide: the number popped second goes on the left.
+
+2021-157-q5:
+  a: |
+    *The scan merges Questions 5 and 6. Both are answered.*
+
+    **Q5. Hamming distance** = number of bit positions in which two code words differ = number of 1s in their XOR.
+
+    ```
+      10101010
+    ⊕ 11001100
+      --------
+      01100110
+    ```
+
+    The XOR has four 1s. **Hamming distance = 4.**
+
+    **Q6. Pure ALOHA versus slotted ALOHA**
+
+    | Feature | Pure ALOHA | Slotted ALOHA |
+    |---|---|---|
+    | Transmission time | A station sends **whenever it has a frame** | Time is divided into **slots** equal to one frame time; a station may send **only at the start of a slot** |
+    | Time | Continuous; no synchronisation | Discrete; needs global clock synchronisation |
+    | Vulnerable period | **2 × frame time** | **1 × frame time** |
+    | Throughput | S = G·e^(−2G) | S = G·e^(−G) |
+    | Maximum throughput | **18.4%** (at G = 0.5) | **36.8%** (at G = 1) |
+    | Collisions | Partial or full overlap possible | Only full collisions in the same slot |
+    | Introduced by | Abramson (1970) | Roberts (1972) |
+  steps:
+    - "**Step 1. Write the two words one under the other.** 10101010 and 11001100."
+    - "**Step 2. Compare bit by bit (XOR).** Same bits give 0, different bits give 1: 01100110."
+    - "**Step 3. Count the 1s.** Four."
+    - "**Step 4. Answer.** Hamming distance = 4."
+    - "**Step 5. Meaning.** A code with minimum distance d detects d − 1 errors and corrects (d − 1)/2 errors."
+  more:
+    - |
+      **In simple words:** Hamming distance is just "how many bits are different". Pure ALOHA is "talk whenever you like"; slotted ALOHA is "talk only when the clock ticks", which halves the chance of clashing.
+    - |
+      **Hook:** "Slotting doubles ALOHA: 18% → 37%." The vulnerable window shrinks from two frame times to one.
+
+2021-157-q7:
+  a: |
+    **Cyclomatic complexity** (Thomas McCabe, 1976) is a software metric that measures the **logical complexity of a program** as the **number of linearly independent paths** through its control flow graph. It gives the upper bound on the number of test cases needed for basis path testing (to execute every statement and branch at least once).
+
+    **Formulae** (for a flow graph G):
+    1. **V(G) = E − N + 2P**, where E = edges, N = nodes, P = number of connected components (P = 1 for a single program, so V(G) = E − N + 2)
+    2. **V(G) = number of predicate (decision) nodes + 1**
+    3. **V(G) = number of regions** of the planar flow graph (bounded regions + the outer region)
+
+    *The flow graph of this question is not legible in the scanned paper; apply any of the three formulae to it. Worked illustration:*
+
+    For a flow graph with **9 edges and 7 nodes**, containing **3 decision nodes**:
+    - V(G) = 9 − 7 + 2 = **4**
+    - V(G) = 3 + 1 = **4**
+    - Regions = 3 enclosed + 1 outer = **4**
+
+    So there are 4 independent paths and at least 4 test cases are needed.
+
+    **Interpretation:** 1–10 simple, low risk; 11–20 moderate; 21–50 complex; above 50 untestable. Lower values mean easier testing and maintenance.
+  steps:
+    - "**Step 1. Count the nodes N** (each statement block or decision is a node)."
+    - "**Step 2. Count the edges E** (each arrow showing flow of control)."
+    - "**Step 3. Apply V(G) = E − N + 2.** Example: 9 − 7 + 2 = 4."
+    - "**Step 4. Cross-check with decisions.** Count the nodes with two outgoing edges and add 1. Example: 3 + 1 = 4."
+    - "**Step 5. Cross-check with regions.** Count the closed areas in the drawing and add 1 for the outside. All three must agree."
+  more:
+    - |
+      **In simple words:** It counts how many separate routes there are through the code. Every "if" or loop adds one more route. More routes mean more tests and more chances for bugs.
+    - |
+      **Hook:** "Decisions + 1." A program with no ifs has complexity 1; each if, while, for or case adds 1. Keep a function under 10.
+
+2021-157-q8:
+  a: |
+    *The scan merges Questions 8 and 9. Both are answered.*
+
+    **Q8. Requirement elicitation techniques** (ways of gathering requirements from stakeholders):
+
+    1. **Interviews:** structured (fixed questions) or unstructured (open-ended) discussions with users and clients.
+    2. **Questionnaires and surveys:** for many, widely spread users.
+    3. **Brainstorming:** group idea generation without criticism.
+    4. **Facilitated Application Specification Technique (FAST) / Joint Application Development (JAD) workshops:** developers and customers work together in structured meetings.
+    5. **Quality Function Deployment (QFD):** translates customer needs into technical requirements (normal, expected, exciting).
+    6. **Use case and scenario analysis:** describing how actors interact with the system; user stories.
+    7. **Prototyping:** a quick working model to get feedback.
+    8. **Observation / ethnography:** watching users at work.
+    9. **Document analysis:** studying existing forms, reports, manuals and the present system.
+    10. **Focus groups**, Delphi technique, viewpoint analysis, interface analysis.
+
+    **Q9. Factors that influence the cost of query evaluation** (in a DBMS):
+
+    1. **Number of disk accesses (block transfers and seeks):** the dominant cost.
+    2. **CPU time:** for comparisons, sorting, hashing, computing joins.
+    3. **Communication cost** in distributed or parallel databases.
+    4. **Memory (buffer) available:** more buffer means fewer disk reads.
+    5. **Size of relations and of intermediate results:** number of tuples and blocks, tuple size.
+    6. **Availability and type of indexes:** primary/clustering or secondary, B+-tree or hash; height of the index.
+    7. **Selectivity of predicates and distribution of data values** (statistics in the catalogue).
+    8. **Access method and algorithm chosen:** linear scan or index scan; nested-loop, merge or hash join; join order.
+    9. **Physical organisation of the file:** sorted or heap, clustering of tuples.
+    10. Whether results must be written to disk; degree of concurrency.
+  more:
+    - |
+      **In simple words:** To find out what the customer wants you ask (interviews, surveys), discuss (workshops, brainstorming), watch (observation), read (documents) and show (prototypes). A database query costs mostly disk reads; how many depends on table size, indexes, memory and the method chosen.
+    - |
+      **Hook:** Elicitation: "**Ask, Meet, Watch, Read, Show**." Query cost: "**Disk dominates**": count the block transfers and seeks first.
+
+2021-157-q10:
+  a: |
+    **Reference string:** 7, 2, 3, 1, 2, 5, 3, 6, 7, 7, 1 with **3 frames** (demand paging: all frames empty at the start).
+
+    **FIFO** (replace the page that entered first):
+
+    | Ref | 7 | 2 | 3 | 1 | 2 | 5 | 3 | 6 | 7 | 7 | 1 |
+    |---|---|---|---|---|---|---|---|---|---|---|---|
+    | Frames | 7 | 7 2 | 7 2 3 | 2 3 1 | 2 3 1 | 3 1 5 | 3 1 5 | 1 5 6 | 5 6 7 | 5 6 7 | 6 7 1 |
+    | Fault? | F | F | F | F | – | F | – | F | F | – | F |
+
+    **FIFO page faults = 8**
+
+    **LRU** (replace the page not used for the longest time):
+
+    | Ref | 7 | 2 | 3 | 1 | 2 | 5 | 3 | 6 | 7 | 7 | 1 |
+    |---|---|---|---|---|---|---|---|---|---|---|---|
+    | Frames | 7 | 7 2 | 7 2 3 | 2 3 1 | 2 3 1 | 1 2 5 | 2 5 3 | 5 3 6 | 3 6 7 | 3 6 7 | 6 7 1 |
+    | Fault? | F | F | F | F | – | F | F | F | F | – | F |
+
+    **LRU page faults = 9**
+
+    For this string FIFO gives 8 faults and LRU gives 9.
+  steps:
+    - "**Step 1. Fill the empty frames.** 7, 2, 3 cause three faults under both policies."
+    - "**Step 2. Page 1 arrives.** Both policies remove 7 (oldest and also least recently used). Then 2 is a hit. Faults so far: 4."
+    - "**Step 3. FIFO continues.** 5 replaces 2 (oldest); 3 is a hit; 6 replaces 3; 7 replaces 1; 7 is a hit; 1 replaces 5. FIFO total = 8."
+    - "**Step 4. LRU continues.** 5 replaces 3 (least recently used, since 2 was just used); 3 is now a fault and replaces 1; 6 replaces 2; 7 replaces 5; 7 is a hit; 1 replaces 3. LRU total = 9."
+    - "**Step 5. Answer.** FIFO = 8 page faults, LRU = 9 page faults."
+  more:
+    - |
+      **In simple words:** With only three slots in memory, each new page must push one out. FIFO pushes out the page that has been there longest; LRU pushes out the page that has gone unused longest. Count how many times the wanted page is missing.
+    - |
+      **Hook:** "FIFO looks at arrival time; LRU looks at last-used time." LRU usually wins, but not always, as this string shows. The hit on page 2 saved it under LRU, which then cost page 3.
+
+2021-157-q11:
+  a: |
+    An **optical fibre** carries data as pulses of light through a thin glass or plastic core by **total internal reflection**. Advantages over copper cables:
+
+    1. **Very high bandwidth and data rate:** light has a very high frequency, so a fibre carries gigabits to terabits per second (with wavelength division multiplexing).
+    2. **Low attenuation:** signal loss is very small (about 0.2 dB/km), so **repeaters are needed only every 50–100 km**, compared with a few km for copper.
+    3. **Immunity to electromagnetic interference:** not affected by electrical noise, lightning, radio signals or crosstalk.
+    4. **High security:** does not radiate signals and is very difficult to tap without being detected.
+    5. **Small size and light weight:** thinner and lighter than copper cables of the same capacity; easy to install in crowded ducts.
+    6. **Electrical isolation:** glass is an insulator, so there are no ground loops, short circuits or spark hazards; safe in explosive environments.
+    7. **Resistance to corrosion** and harsh conditions; long life.
+    8. **Low error rate** and high reliability.
+    9. **Abundant raw material:** silica (sand) is cheap and plentiful; cost per bit is low.
+    10. **Future-proof:** capacity can be upgraded by changing the end equipment only.
+
+    **Limitations:** higher installation and equipment cost, fragile, splicing needs skill, signal is unidirectional per fibre.
+  more:
+    - |
+      **In simple words:** Fibre sends light instead of electricity. Light carries far more data, goes much farther without boosting, ignores electrical noise and cannot easily be tapped.
+    - |
+      **Hook: "BLISS"** → **B**andwidth high, **L**oss low, **I**nterference immune, **S**ecure, **S**mall and light.
+
+2021-157-q12:
+  a: |
+    **Fixed-point numbers** are numbers in which the **position of the radix (binary or decimal) point is fixed** by convention and is not stored; the computer stores only the digits and the sign.
+
+    **1. Position of the point**
+    - Assumed at the **extreme right** of the register → the number is an **integer**.
+    - Assumed at the **extreme left** → the number is a **fraction**.
+
+    **2. Sign representation**
+    - The **leftmost bit is the sign bit**: 0 for positive, 1 for negative.
+
+    **3. Binary fixed-point representation of signed numbers** (example: 8 bits, ±14)
+    - **Signed magnitude:** sign bit + magnitude. +14 = 0 0001110; −14 = 1 0001110.
+    - **Signed 1's complement:** negative number = complement of all bits. −14 = 1 1110001.
+    - **Signed 2's complement:** 1's complement + 1. −14 = 1 1110010. Used in almost all computers because it has a **single zero** and addition and subtraction use the same circuit. Range for n bits: −2ⁿ⁻¹ to 2ⁿ⁻¹ − 1.
+
+    **4. Decimal (BCD) representation of fixed-point decimal numbers**
+    - Each decimal digit is stored as a **4-bit binary coded decimal (BCD)** code (0000 to 1001). Example: 4385 = 0100 0011 1000 0101.
+    - **Zoned (unpacked) decimal:** one digit per byte; the upper four bits are a zone, the lower four the digit; the zone of the last byte holds the sign.
+    - **Packed decimal:** **two digits per byte**; the **last nibble holds the sign** (commonly 1100 (C) for + and 1101 (D) for −). Example: +123 is stored as 0001 0010 0011 1100 (12 3C).
+    - Negative decimal numbers may be kept in signed magnitude or in **10's complement** form (9's complement + 1); a sign nibble of 0000 means plus and 1001 means minus in signed-10's-complement arithmetic.
+    - The decimal point is again **implied**: the program keeps track of the scale (e.g. two digits after the point for currency).
+
+    **5. Why decimal representation**
+    - Avoids binary–decimal conversion and rounding errors for fractions like 0.1; preferred in **business data processing** (COBOL, calculators, banking). It uses more storage and slower arithmetic than binary.
+  more:
+    - |
+      **In simple words:** The computer stores only digits; everybody agrees beforehand where the point sits. Numbers can be kept in pure binary (with 2's complement for negatives) or digit by digit in four-bit codes, with a special code at the end for plus or minus.
+    - |
+      **Hook:** "Fixed point = point by agreement, not by storage." Packed decimal: "two digits a byte, sign rides in the last nibble (C = credit +, D = debit −)."
+
+2021-157-q13:
+  a: |
+    *Question read as: explain how dynamic memory allocation is implemented in C.*
+
+    **Dynamic memory allocation** is the allocation of memory **at run time**, from the **heap**, when the amount needed is not known at compile time. In C it is done with library functions declared in **`<stdlib.h>`**, accessed through **pointers**.
+
+    **1. malloc(): memory allocation**
+    - `ptr = (type *) malloc(size_in_bytes);`
+    - Allocates a **single block** of the given size; contents are **uninitialised (garbage)**. Returns a `void *` to the first byte, or **NULL** on failure.
+    - Example: `int *p = (int *) malloc(10 * sizeof(int));`
+
+    **2. calloc(): contiguous allocation**
+    - `ptr = (type *) calloc(n, size_of_each);`
+    - Allocates **n blocks** of the given size and **initialises all bytes to zero**. Used for arrays.
+    - Example: `int *p = (int *) calloc(10, sizeof(int));`
+
+    **3. realloc(): re-allocation**
+    - `ptr = realloc(ptr, new_size);`
+    - **Changes the size** of a previously allocated block, preserving its contents; may move the block to a new address.
+
+    **4. free(): release**
+    - `free(ptr);`
+    - Returns the block to the heap. Memory not freed causes a **memory leak**; using a pointer after free gives a **dangling pointer**.
+
+    **Example:**
+
+    ```c
+    #include <stdio.h>
+    #include <stdlib.h>
+    int main() {
+        int n, i, *a;
+        scanf("%d", &n);
+        a = (int *) malloc(n * sizeof(int));
+        if (a == NULL) { printf("No memory"); return 1; }
+        for (i = 0; i < n; i++) a[i] = i * i;
+        a = (int *) realloc(a, 2 * n * sizeof(int));
+        free(a);
+        return 0;
+    }
+    ```
+
+    **How it works internally:** the C library maintains the heap as a **free list** of blocks. malloc searches the list (first fit / best fit), splits a block and records its size in a hidden header; free returns the block and merges (coalesces) adjacent free blocks; when the heap is exhausted the library asks the operating system for more memory (brk / mmap).
+
+    **Uses:** variable-sized arrays, linked lists, trees, graphs.
+  more:
+    - |
+      **In simple words:** Instead of fixing an array size while writing the program, C lets you ask for memory while the program runs, use it through a pointer, resize it, and hand it back when done.
+    - |
+      **Hook:** "**m**alloc = **m**essy (garbage), **c**alloc = **c**lean (zeros), **re**alloc = **re**size, **free** = give back." Every malloc needs a matching free.
+
+2021-157-q14:
+  a: |
+    The **Banker's algorithm** (Dijkstra, 1965) is a **deadlock avoidance** algorithm. The operating system behaves like a banker who grants a loan only if the bank can still satisfy all customers afterwards.
+
+    **Idea (single resource type):**
+    - Each process declares its **maximum need** in advance.
+    - For each process: **Has** (currently allocated), **Max**, and **Need = Max − Has**. The system has **Free** units.
+    - A state is **safe** if there is some order in which every process can obtain its maximum and finish.
+    - A request is granted **only if the resulting state is safe**; otherwise the process waits.
+
+    **Safety check:**
+    1. Find a process whose Need ≤ Free.
+    2. Assume it runs to completion and returns all it holds: Free = Free + Has.
+    3. Repeat until all processes are marked finished (**safe**) or none can proceed (**unsafe**).
+
+    **Example:** total resource = 10 units.
+
+    | Process | Has | Max | Need |
+    |---|---|---|---|
+    | A | 1 | 6 | 5 |
+    | B | 1 | 5 | 4 |
+    | C | 2 | 4 | 2 |
+    | D | 4 | 7 | 3 |
+
+    Allocated = 8, so **Free = 2**.
+
+    - C needs 2 ≤ 2 → C finishes, Free = 2 + 2 = **4**
+    - B needs 4 ≤ 4 (or D needs 3 ≤ 4) → B finishes, Free = 4 + 1 = **5**
+    - A needs 5 ≤ 5 → A finishes, Free = **6**
+    - D needs 3 ≤ 6 → D finishes, Free = **10**
+
+    Safe sequence **C, B, A, D** exists, so the state is **safe**.
+
+    **A request that must be refused:** suppose B now asks for 1 more unit. The state would be A 1, B 2, C 2, D 4 with Free = 1. No process has Need ≤ 1 (needs are 5, 3, 2, 3), so the state is **unsafe**; the banker **postpones** B's request.
+
+    **Limitations:** maximum needs must be known in advance, the number of processes and resources must be fixed, and the check has overhead; so it is rarely used in practice.
+  steps:
+    - "**Step 1. Compute Need and Free.** Need = Max − Has for each process. Free = total − sum of Has = 10 − 8 = 2."
+    - "**Step 2. Find a process that can finish.** C needs 2 and 2 are free. Let C finish; it returns 2. Free = 4."
+    - "**Step 3. Repeat.** B needs 4: finish, Free = 5. A needs 5: finish, Free = 6. D needs 3: finish, Free = 10."
+    - "**Step 4. Conclude.** Everyone can finish in the order C, B, A, D, so the state is safe."
+    - "**Step 5. Test a new request.** If B is given 1 more, Free becomes 1 and nobody's need fits. Unsafe, so the request is delayed."
+  more:
+    - |
+      **In simple words:** A careful banker never lends out so much cash that the bank could get stuck. Before giving a loan the banker checks: "can I still let every customer finish, one after another?" If not, the customer waits.
+    - |
+      **Hook:** "Grant only if safe." Safe = at least one finishing order exists. Unsafe does not mean deadlock has happened, only that it could.
+
+2021-157-q15:
+  a: |
+    The **Domain Name System (DNS)** is a **hierarchical, distributed database** and an application-layer protocol that **translates domain names (www.keralapsc.gov.in) into IP addresses**. It uses **UDP port 53** (TCP for large replies and zone transfers).
+
+    **Organisation**
+
+    **1. Domain name space:** an inverted **tree** with the root at the top.
+    - **Root** (written as a dot).
+    - **Top-level domains (TLDs):** generic (.com, .org, .edu, .gov, .net) and country-code (.in, .uk, .jp).
+    - **Second-level domains:** gov.in, google.com.
+    - **Sub-domains and hosts:** www.keralapsc.gov.in. Each node has a label (up to 63 characters); the full name is read from the leaf to the root.
+
+    **2. Name servers:** the name space is divided into **zones**, each managed by name servers.
+    - **Root name servers** (13 logical servers, A to M).
+    - **TLD servers.**
+    - **Authoritative name servers:** hold the actual records of a zone (primary and secondary servers).
+    - **Local (recursive) resolver:** the ISP's or organisation's DNS server that queries on behalf of clients and caches replies.
+
+    **3. Resource records:** type A (IPv4 address), AAAA (IPv6), NS (name server), CNAME (alias), MX (mail exchanger), PTR (reverse lookup), SOA (start of authority), TXT.
+
+    **Working (name resolution)**
+    1. The application calls the **resolver**, which first checks the local cache and hosts file.
+    2. The query goes to the **local DNS server**. If the answer is cached, it replies at once.
+    3. Otherwise the local server asks a **root server**, which refers it to the **.in TLD server**.
+    4. The TLD server refers it to the **authoritative server** for gov.in / keralapsc.gov.in.
+    5. The authoritative server returns the **IP address**.
+    6. The local server **caches** the answer for its **time-to-live (TTL)** and returns it to the client, which then opens the connection.
+
+    **Types of query**
+    - **Recursive:** the server contacted does all the work and returns the final answer (client to local server).
+    - **Iterative:** the server returns the best referral it has, and the querier contacts the next server (local server to root, TLD and authoritative servers).
+
+    **Features:** caching for speed, replication for reliability, no single point of failure, delegation of administration.
+  more:
+    - |
+      **In simple words:** DNS is the internet's phone book. You type a name; a chain of servers, from the root down to the one that owns the name, finds the number (IP address), and the answer is remembered for a while so the next lookup is instant.
+    - |
+      **Hook:** Lookup path "**R-T-A**": **R**oot → **T**LD → **A**uthoritative. "Root knows who knows .in; .in knows who knows gov.in; that server knows the address."
+
+2021-157-q16:
+  a: |
+    Both are **non-contiguous memory management** schemes used to implement virtual memory.
+
+    **Paging**
+    - Physical memory is divided into fixed-size blocks called **frames**; logical memory into blocks of the same size called **pages** (e.g. 4 KB).
+    - A logical address = **(page number p, offset d)**. The **page table** maps p to a frame number f; physical address = (f, d).
+    - A **TLB** (translation look-aside buffer) speeds up translation; large address spaces use multilevel or inverted page tables.
+    - **Advantages:** no external fragmentation; simple allocation; easy swapping; supports demand paging.
+    - **Disadvantages:** **internal fragmentation** (last page partly unused); page-table memory overhead; a page has no logical meaning, so sharing and protection are less natural.
+
+    **Segmentation**
+    - A program is divided into **variable-sized logical units called segments**: main program, functions, stack, heap, data, symbol table.
+    - A logical address = **(segment number s, offset d)**. The **segment table** gives each segment's **base** and **limit**; if d < limit, physical address = base + d, otherwise a trap (addressing error).
+    - **Advantages:** matches the programmer's view; easy **sharing and protection** per segment (read-only code, etc.); no internal fragmentation; segments can grow.
+    - **Disadvantages:** **external fragmentation**; needs compaction; allocation of variable-sized holes is harder (first fit, best fit).
+
+    **Comparison**
+
+    | Feature | Paging | Segmentation |
+    |---|---|---|
+    | Unit size | Fixed | Variable |
+    | Division decided by | Operating system / hardware | Programmer / compiler (logical) |
+    | Visible to the user | No | Yes |
+    | Fragmentation | Internal | External |
+    | Table entry | Frame number | Base and limit |
+    | Sharing and protection | Harder | Easier |
+    | Address | Page no. + offset | Segment no. + offset |
+
+    **Segmentation with paging (paged segmentation):** each segment is itself paged, combining the benefits of both (used in Intel x86 and MULTICS).
+  more:
+    - |
+      **In simple words:** Paging chops memory into equal-sized tiles, with no regard to what the program means. Segmentation chops the program into meaningful chunks of different sizes, like chapters. Tiles waste a little space inside the last tile; chunks leave awkward gaps between them.
+    - |
+      **Hook:** "**P**aging = **P**hysical, fixed, internal fragmentation. **S**egmentation = **S**ense-making (logical), variable, external fragmentation."
+
+2021-157-q17:
+  a: |
+    If the input is already **sorted** and the pivot is chosen as the **first or last element** (the usual simple scheme), quick sort takes **O(n²)** time. This is its **worst case**.
+
+    **Justification:**
+    - With a sorted array, the pivot (say the last element) is the largest element. Partitioning puts **all the other n − 1 elements on one side** and **none on the other**.
+    - So each call reduces the problem size by only one: the partitions are (n − 1) and 0.
+    - Partitioning n elements takes about n comparisons (cn).
+
+    **Recurrence:**
+
+    T(n) = T(n − 1) + T(0) + cn = T(n − 1) + cn
+
+    Expanding: T(n) = c[n + (n − 1) + (n − 2) + … + 1] = c·n(n + 1)/2
+
+    **T(n) = O(n²)**
+
+    The recursion tree is **n levels deep** instead of log n, so recursion stack space is also O(n).
+
+    **Contrast:** when the pivot splits the array into two nearly equal halves, T(n) = 2T(n/2) + cn = **O(n log n)** (best and average case).
+
+    **Remedies:** choose a **random pivot**, the **median of three** (first, middle, last), or the middle element; then sorted input is handled in O(n log n).
+  steps:
+    - "**Step 1. See what the pivot does.** In sorted input the last (or first) element is the extreme value, so nothing lands on one side of it."
+    - "**Step 2. Sizes of sub-problems.** n − 1 and 0."
+    - "**Step 3. Write the recurrence.** T(n) = T(n − 1) + cn, since partitioning costs about n comparisons."
+    - "**Step 4. Solve.** n + (n − 1) + … + 1 = n(n + 1)/2 comparisons."
+    - "**Step 5. Conclude.** Time is O(n²). A random or median-of-three pivot restores O(n log n)."
+  more:
+    - |
+      **In simple words:** Quick sort is fast when each pivot cuts the list in half. On an already sorted list a naive pivot cuts off just one item each time, so the work piles up: n, then n − 1, then n − 2, and so on.
+    - |
+      **Hook:** "Sorted input is quick sort's enemy." Balanced split → n log n; lopsided split → n². Fix: pick the pivot at random.
+
+2021-157-q18:
+  a: |
+    Both are **traffic shaping** algorithms used for **congestion control and quality of service**: they regulate the rate at which a host sends data into the network.
+
+    **Leaky bucket**
+    - Packets enter a **finite queue (bucket)** and are sent out at a **constant rate**, like water leaking from a hole at the bottom, no matter how bursty the input.
+    - If the bucket is full, arriving **packets are discarded**.
+    - It converts bursty traffic into a smooth, uniform stream.
+
+    **Token bucket**
+    - The bucket holds **tokens**, generated at a fixed rate **r** (tokens/second), up to the bucket capacity **C**.
+    - To send a packet (or byte), the host must **remove a token**. If there are no tokens, the packet **waits** (it is not discarded).
+    - An idle host **saves up tokens** and can later send a **burst** of up to C packets at once.
+    - Maximum burst duration S: C + rS = MS, so **S = C/(M − r)**, where M is the maximum output rate.
+
+    **Comparison**
+
+    | Feature | Leaky bucket | Token bucket |
+    |---|---|---|
+    | Output rate | **Constant (rigid)** | **Variable**: bursts allowed up to a limit |
+    | Bursty traffic | Smoothed completely; no bursts | Bursts permitted while tokens last |
+    | What the bucket holds | Packets | Tokens |
+    | When the bucket is full | **Packets are lost** | **Tokens are lost**, packets are not |
+    | Idle periods | No credit gained | Credit (tokens) accumulates |
+    | Parameters | Bucket size, output rate | Token rate r, bucket capacity C |
+    | Flexibility | Less | More; suits real bursty applications |
+
+    They are often combined: a token bucket followed by a leaky bucket limits both the average rate and the peak rate.
+  more:
+    - |
+      **In simple words:** A leaky bucket is a funnel: however fast you pour, it drips out at one steady rate, and overflow is spilled. A token bucket is a prepaid card: you earn credit steadily and can spend saved credit in a quick burst.
+    - |
+      **Hook:** "Leaky = steady drip, drops packets. Token = saved credits, allows bursts, drops only tokens."
+
+2021-157-q19:
+  a: |
+    A **constraint satisfaction problem (CSP)** is a problem defined by:
+
+    1. **Variables:** X = {X₁, X₂, …, Xₙ}
+    2. **Domains:** D = {D₁, …, Dₙ}, the set of allowed values for each variable
+    3. **Constraints:** C, restrictions on the combinations of values that variables may take together
+
+    A **state** is an assignment of values to some or all variables. A **consistent** assignment violates no constraint; a **complete** assignment gives a value to every variable. A **solution** is a complete, consistent assignment.
+
+    **Types of constraints:** unary (one variable), binary (two variables; shown as a **constraint graph**), higher-order/global (e.g. Alldiff), and soft constraints (preferences).
+
+    **Example 1: map colouring.** Colour the regions of Australia (WA, NT, SA, Q, NSW, V, T) with three colours so that no two neighbours have the same colour.
+    - Variables: the seven regions.
+    - Domains: {red, green, blue}.
+    - Constraints: adjacent regions differ, e.g. WA ≠ NT, WA ≠ SA, NT ≠ SA, NT ≠ Q, SA ≠ Q, SA ≠ NSW, SA ≠ V, Q ≠ NSW, NSW ≠ V.
+    - One solution: WA = red, NT = green, SA = blue, Q = red, NSW = green, V = red, T = any colour.
+
+    **Example 2: 8-queens.** Variables: the queen in each column; domain: rows 1–8; constraints: no two queens in the same row or diagonal.
+
+    **Other examples:** Sudoku, cryptarithmetic (SEND + MORE = MONEY), timetabling, job-shop scheduling.
+
+    **Solving CSPs:**
+    - **Backtracking search:** depth-first search assigning one variable at a time and backtracking when a constraint is violated.
+    - **Heuristics:** **minimum remaining values (MRV)** to choose the most constrained variable; **degree heuristic**; **least constraining value** to order values.
+    - **Constraint propagation:** **forward checking** (remove inconsistent values from neighbours' domains) and **arc consistency (AC-3)** to prune domains early.
+    - **Local search:** min-conflicts heuristic (solves million-queens quickly).
+    - Intelligent backtracking (back-jumping) and exploiting tree-structured constraint graphs.
+
+    **Advantage:** a standard representation lets general-purpose algorithms and heuristics solve many different problems without problem-specific code.
+  more:
+    - |
+      **In simple words:** A CSP is a puzzle with slots to fill, a list of choices for each slot, and rules about which choices can go together. Solving it means filling every slot without breaking a rule, like Sudoku or colouring a map.
+    - |
+      **Hook:** "**V-D-C**: Variables, Domains, Constraints." Solve by "try, check, backtrack", and be smart: fill the tightest slot first (MRV).
+
+2021-157-q20:
+  a: |
+    A **bitmap index** is a special type of database index in which, for **each distinct value** of the indexed attribute, a **bit vector (bitmap)** is stored with **one bit per record** of the table. Bit i is **1** if record i has that value, otherwise **0**.
+
+    **Example:** table EMPLOYEE with 6 records.
+
+    | Record | Gender | Grade |
+    |---|---|---|
+    | 0 | M | A |
+    | 1 | F | B |
+    | 2 | F | A |
+    | 3 | M | C |
+    | 4 | F | B |
+    | 5 | M | A |
+
+    Bitmaps on Gender: **M = 100101**, **F = 011010**
+    Bitmaps on Grade: **A = 101001**, **B = 010010**, **C = 000100**
+
+    **Query:** female employees with grade A → F AND A = 011010 AND 101001 = **001000** → record 2.
+    Count = number of 1s in the result; no need to read the table.
+
+    **Situations where they are most useful:**
+    1. Attributes with **low cardinality** (few distinct values): gender, marital status, grade, state, yes/no flags, income band.
+    2. Queries with **several conditions combined by AND, OR, NOT** on such attributes: answered by fast bit-wise operations.
+    3. **Counting and aggregate queries** (COUNT with conditions).
+    4. **Data warehouses, OLAP and decision-support systems**, where tables are very large, **mostly read-only** and updated in batches; star-schema joins (bitmap join indexes).
+
+    **Advantages:**
+    - Very **compact** for low-cardinality columns (one bit per row per value), and compress well (run-length encoding).
+    - Bit-wise operations are extremely fast; several bitmap indexes can be combined.
+    - Handle NULLs and existence (an existence bitmap) easily.
+
+    **Disadvantages (when not suitable):**
+    - **High-cardinality** attributes (names, IDs): too many bitmaps; B+-trees are better.
+    - **Frequently updated (OLTP) tables:** an update changes many bitmaps and locks large portions; concurrency suffers.
+    - Deletions need an existence bitmap; row positions must be stable.
+  more:
+    - |
+      **In simple words:** For each possible answer (say "male", "female") keep a row of ticks and blanks, one per record. To find "female AND grade A", line up the two rows and keep the positions ticked in both. Computers do this at lightning speed.
+    - |
+      **Hook:** "Few values, many rows, mostly reading → bitmap." Think of an attendance register: one column of ticks per category.
+
+2021-157-q21:
+  a: |
+    In **user-level threads**, the thread library (thread table, scheduler, context switch routines) lives entirely in **user space**. The kernel knows nothing about the threads and sees the process as single-threaded. Example: early POSIX Pthreads libraries, GNU Portable Threads, green threads.
+
+    **Pros (advantages):**
+    1. **Can be implemented on any operating system**, even one that does not support threads; only a library is needed.
+    2. **Fast thread switching:** no trap to the kernel, no mode switch, no flushing of the memory cache; it is just a local procedure call. Creation and destruction are also cheap.
+    3. **Customised scheduling:** each process can have its own scheduling algorithm suited to the application (e.g. no worry about a garbage-collector thread being stopped at the wrong moment).
+    4. **Scales well:** the kernel needs no table or stack space per thread, so thousands of threads are possible.
+    5. Thread management needs no kernel privileges; portable.
+
+    **Cons (disadvantages):**
+    1. **Blocking system calls block the whole process:** if one thread makes a blocking call (read from keyboard), the kernel suspends the entire process, including runnable threads. Work-arounds (non-blocking calls, select-based wrappers or "jackets") are clumsy.
+    2. **Page faults:** a page fault in one thread blocks the whole process until the page is brought in.
+    3. **No true parallelism on multiprocessors:** the kernel schedules the process on one CPU, so threads of one process cannot run on different cores simultaneously.
+    4. **No clock-driven pre-emption within the process:** a thread runs until it voluntarily yields; a greedy or looping thread starves the others, since there are no clock interrupts inside the run-time system (unless signals are used, at a cost).
+    5. **Least useful where threads are most wanted:** applications in which threads block often (e.g. a multithreaded web server) make many system calls anyway.
+    6. The kernel may de-schedule a process holding a lock; lack of coordination between the kernel scheduler and the user-level scheduler.
+
+    **Alternatives:** **kernel-level threads** (the kernel manages threads; blocking and multiprocessors are handled, but switching is slower), and **hybrid** schemes (many-to-many, scheduler activations).
+  more:
+    - |
+      **In simple words:** With user-space threads, the program juggles its own threads and the operating system does not even know they exist. That makes juggling very fast and flexible. But if one thread gets stuck waiting for the system, the whole program freezes, and the threads cannot spread across several processor cores.
+    - |
+      **Hook:** "Fast but blind." Fast because no kernel is involved; blind because the kernel sees one process: one blocks, all block; many cores, still one used.
+
+2021-157-q22:
+  a: |
+    A **context-free grammar (CFG)** is a formal grammar that generates a **context-free language**. It is a **Type-2** grammar in the Chomsky hierarchy.
+
+    **Definition:** G = **(V, T, P, S)** where
+    - **V** = finite set of **variables (non-terminals)**
+    - **T** = finite set of **terminals** (symbols of the language), V ∩ T = ∅
+    - **P** = finite set of **productions** of the form **A → α**, where A ∈ V (a single non-terminal) and α ∈ (V ∪ T)*
+    - **S** ∈ V = **start symbol**
+
+    "Context-free" means a non-terminal A can be replaced by α **regardless of the symbols around it**.
+
+    **Example 1:** L = {aⁿbⁿ | n ≥ 1}: **S → aSb | ab**
+    Derivation of aaabbb: S ⇒ aSb ⇒ aaSbb ⇒ aaabbb.
+
+    **Example 2 (arithmetic expressions):**
+    E → E + T | T
+    T → T * F | F
+    F → (E) | id
+
+    **Related concepts:**
+    - **Derivation:** leftmost and rightmost; **sentential forms**.
+    - **Parse (derivation) tree:** root S, interior nodes are variables, leaves give the string.
+    - **Ambiguity:** a grammar is ambiguous if some string has two different parse trees (e.g. E → E + E | E * E | id).
+    - **Normal forms:** **Chomsky Normal Form** (A → BC | a) and **Greibach Normal Form** (A → aα).
+    - **Recognised by pushdown automata (PDA)**: CFLs are exactly the languages accepted by PDAs. They properly include regular languages (which cannot count matching pairs).
+    - **Closure:** closed under union, concatenation and Kleene star; not under intersection and complement.
+    - **Pumping lemma for CFLs** proves that languages like aⁿbⁿcⁿ are not context-free.
+
+    **Where they are used:**
+    1. **Compilers: syntax analysis (parsing).** The syntax of programming languages (nested brackets, if–else, expressions) is specified by a CFG, usually written in **BNF/EBNF**; parsers (LL, LR) are built from it.
+    2. **Parser generators:** YACC, Bison, ANTLR take a CFG as input.
+    3. **Markup and data languages:** HTML, **XML document type definitions (DTD)**, JSON.
+    4. **Natural language processing:** describing sentence structure (phrase-structure grammars).
+    5. Describing protocols and file formats, expression evaluators, syntax-directed editors; modelling RNA secondary structure in bioinformatics.
+  more:
+    - |
+      **In simple words:** A CFG is a set of rewriting rules: start with one symbol and keep replacing symbols according to the rules until only real characters are left. It can describe nested, balanced structures like brackets inside brackets, which simpler patterns (regular expressions) cannot.
+    - |
+      **Hook:** "**V-T-P-S**" for the four parts. "Regular expressions can't count brackets; CFGs can." Every compiler's parser is a CFG at work.
+
+2021-157-q23:
+  a: |
+    The **Transmission Control Protocol (TCP)** is a connection-oriented, reliable, byte-stream transport protocol. Its unit of data is the **segment** = **header (20 to 60 bytes)** + data.
+
+    **Block diagram of the TCP segment header:**
+
+    ```
+     0               15 16              31
+    +------------------+-----------------+
+    |  Source port (16) | Dest. port (16) |
+    +------------------+-----------------+
+    |        Sequence number (32)        |
+    +------------------------------------+
+    |     Acknowledgement number (32)    |
+    +-----+------+------+----------------+
+    |HLEN |Resvd | Flags|  Window size   |
+    | (4) | (6)  | (6)  |     (16)       |
+    +-----+------+------+----------------+
+    |  Checksum (16)   | Urgent ptr (16) |
+    +------------------+-----------------+
+    |   Options and padding (0-40 bytes) |
+    +------------------------------------+
+    |               Data                 |
+    +------------------------------------+
+    ```
+
+    **Fields:**
+    1. **Source port (16 bits):** port number of the sending application.
+    2. **Destination port (16 bits):** port of the receiving application (80 HTTP, 25 SMTP, 443 HTTPS).
+    3. **Sequence number (32 bits):** number of the **first data byte** in this segment; with SYN, it carries the initial sequence number (ISN). Used for ordering and reassembly.
+    4. **Acknowledgement number (32 bits):** the **next byte expected** from the other side (cumulative acknowledgement); valid when ACK = 1.
+    5. **Header length / data offset (4 bits):** header size in 32-bit words (5 to 15, i.e. 20 to 60 bytes).
+    6. **Reserved (6 bits):** for future use (modern TCP uses some as ECN bits).
+    7. **Control flags (6 bits):**
+       - **URG:** urgent pointer field is valid.
+       - **ACK:** acknowledgement field is valid.
+       - **PSH:** push the data to the application at once.
+       - **RST:** reset the connection.
+       - **SYN:** synchronise sequence numbers (connection set-up).
+       - **FIN:** sender has finished sending (connection release).
+    8. **Window size (16 bits):** number of bytes the receiver is willing to accept (**flow control**, sliding window).
+    9. **Checksum (16 bits):** error check over the header, data and a pseudo-header (source and destination IP, protocol, TCP length); mandatory.
+    10. **Urgent pointer (16 bits):** offset to the last byte of urgent data (when URG = 1).
+    11. **Options (up to 40 bytes):** maximum segment size (MSS), window scale, timestamp, selective acknowledgement (SACK); padded to a multiple of 32 bits.
+    12. **Data:** the application's bytes (may be empty).
+
+    **How the fields are used:**
+    - **Connection set-up (three-way handshake):** SYN → SYN + ACK → ACK.
+    - **Reliable transfer:** sequence and acknowledgement numbers, checksum, retransmission on timeout.
+    - **Flow control:** window size. **Congestion control:** slow start, congestion avoidance.
+    - **Termination:** FIN, ACK in each direction (four segments).
+  more:
+    - |
+      **In simple words:** Every chunk TCP sends carries a label: which program sent it and which should receive it (ports), where the chunk fits in the stream (sequence number), what has been received so far (acknowledgement), how much more the receiver can take (window), six one-bit signals, and an error check.
+    - |
+      **Hook:** Flags "**U A P R S F**" → "**U**nskilled **A**ttackers **P**ester **R**eal **S**ecurity **F**olks". Header = 20 bytes minimum, five 32-bit rows. Handshake: SYN, SYN-ACK, ACK.
+
+2021-157-q24:
+  a: |
+    **0/1 knapsack problem:** given n items with weights w₁…wₙ and profits (values) p₁…pₙ and a knapsack of capacity W, choose a subset of items (each item is either taken or left: xᵢ ∈ {0, 1}) to **maximise Σpᵢxᵢ subject to Σwᵢxᵢ ≤ W**.
+
+    **Divide-and-conquer idea:** divide on the last item. An optimal solution either **excludes** item n or **includes** it. So the problem for (n, W) is divided into two smaller sub-problems, which are solved recursively, and their answers are **combined by taking the maximum**.
+
+    **Recurrence:**
+
+    K(i, c) = 0, if i = 0 or c = 0
+    K(i, c) = K(i − 1, c), if wᵢ > c
+    K(i, c) = max{ K(i − 1, c), pᵢ + K(i − 1, c − wᵢ) }, otherwise
+
+    **Algorithm:**
+
+    ```
+    Algorithm Knapsack(i, c)
+    // returns the maximum profit using items 1..i with capacity c
+    {
+        if (i == 0 or c == 0) then return 0;          // base case
+        if (w[i] > c) then
+            return Knapsack(i - 1, c);                 // item i cannot fit
+        else
+        {
+            exclude := Knapsack(i - 1, c);             // divide: sub-problem 1
+            include := p[i] + Knapsack(i - 1, c - w[i]); // sub-problem 2
+            return max(exclude, include);              // combine
+        }
+    }
+    // initial call: Knapsack(n, W)
+    ```
+
+    **Example:** p = (60, 100, 120), w = (10, 20, 30), W = 50.
+    - K(3, 50) = max{K(2, 50), 120 + K(2, 20)}
+    - K(2, 50) = max{K(1, 50), 100 + K(1, 30)} = max{60, 160} = 160
+    - K(2, 20) = max{K(1, 20), 100 + K(1, 0)} = max{60, 100} = 100
+    - K(3, 50) = max{160, 220} = **220** (items 2 and 3)
+
+    **Analysis:**
+    - T(n) = 2T(n − 1) + c ⇒ **O(2ⁿ)** time in the worst case; space O(n) for the recursion stack.
+    - The sub-problems **overlap**, so pure divide and conquer repeats work. Storing results (memoisation / **dynamic programming**) reduces the time to **O(nW)**.
+
+    **A more efficient divide-and-conquer (Horowitz–Sahni, "meet in the middle"):**
+    1. **Divide** the n items into two halves A and B of n/2 items each.
+    2. **Conquer:** generate all 2^(n/2) subsets of each half with their (weight, profit) totals; sort B's list by weight and discard dominated pairs.
+    3. **Combine:** for each subset of A with weight w_a, find by binary search the best subset of B with weight ≤ W − w_a; keep the best total profit.
+    - Time **O(2^(n/2) · n)** instead of O(2ⁿ).
+  steps:
+    - "**Step 1. Divide.** Look at the last item i. Either leave it or take it."
+    - "**Step 2. Sub-problem if left.** Best profit from the first i − 1 items with the same capacity c."
+    - "**Step 3. Sub-problem if taken (only if it fits).** Its profit plus the best profit from the first i − 1 items with capacity c − wᵢ."
+    - "**Step 4. Combine.** Take the larger of the two. Base case: no items or no capacity gives 0."
+    - "**Step 5. Example.** Profits 60, 100, 120; weights 10, 20, 30; capacity 50. K(3, 50) = max(160, 120 + 100) = 220."
+  more:
+    - |
+      **In simple words:** For each item ask one question: "take it or leave it?" Work out the best you can do in both cases with the remaining items and space, and keep the better one.
+    - |
+      **Hook:** "Take or leave, then take the max." It doubles the work with every item (2ⁿ), which is why we add a memory table (dynamic programming) or split the items into two halves (meet in the middle).
+
+2021-157-q25:
+  a: |
+    **Link state routing** is a dynamic routing method in which **every router learns the complete topology of the network** and computes the shortest paths itself using **Dijkstra's algorithm**. Protocols: **OSPF** (Open Shortest Path First) and **IS-IS**. It replaced distance vector routing in the ARPANET (1979).
+
+    **Five steps performed by each router:**
+
+    1. **Discover its neighbours and learn their network addresses**
+       - Sends **HELLO packets** on each link; neighbours reply with their identities.
+
+    2. **Measure the cost (delay/metric) to each neighbour**
+       - Using ECHO packets (round-trip time ÷ 2), or cost set from bandwidth (OSPF cost = reference bandwidth ÷ link bandwidth).
+
+    3. **Construct a link state packet (LSP / LSA)**
+       - Contains: **identity of the sender, sequence number, age**, and the **list of neighbours with the cost to each**.
+       - Built periodically or when a significant event occurs (a link or neighbour goes down or comes up, cost changes).
+
+    4. **Distribute the packet to all other routers: flooding**
+       - Each LSP is sent on all lines except the one it arrived on.
+       - **Sequence numbers** stop duplicates and old packets: a router forwards a packet only if it is newer than the one it holds.
+       - The **age** field is decremented every second; the packet is discarded when it reaches zero, so stale or corrupted information dies out.
+       - LSPs are acknowledged for reliability.
+
+    5. **Compute the shortest path to every other router**
+       - All routers now hold the same **link state database** (the full graph). Each runs **Dijkstra's shortest path first (SPF)** algorithm with itself as the root and builds its **routing table** (next hop for each destination).
+
+    **Features and advantages:**
+    - **Fast convergence**; no count-to-infinity problem and no routing loops once databases agree.
+    - Each router has a complete, consistent map; supports multiple metrics and **equal-cost multipath**.
+    - Updates are sent **only when something changes** (event-triggered), and they contain only the sender's own links.
+    - Scales to large networks using **hierarchy (areas)** in OSPF, with a backbone area 0.
+
+    **Disadvantages:**
+    - Needs more **memory** (database) and **CPU** (Dijkstra) than distance vector.
+    - Flooding uses bandwidth, especially at start-up.
+    - More complex to configure; errors (wrong sequence numbers, a router lying about its links) can cause trouble.
+
+    **Comparison with distance vector:** distance vector routers tell **neighbours** about the **whole network** ("routing by rumour"); link state routers tell the **whole network** about their **neighbours**.
+  more:
+    - |
+      **In simple words:** Every router greets its neighbours, measures the distance to each, writes that on a small note and sends copies of the note to every router in the network. With everyone's notes each router draws the full map and works out the shortest route to every place.
+    - |
+      **Hook:** Five steps: "**H**ello, **M**easure, **B**uild packet, **F**lood, **D**ijkstra" → "**H**ave **M**y **B**ig **F**at **D**osa". "Distance vector: tell neighbours everything. Link state: tell everyone about neighbours."
+
+2021-157-q26:
+  a: |
+    **Problem:** design a Turing machine over Σ = {0, 1} that **remembers the first symbol** of the input and **accepts only if that symbol does not appear again** in the rest of the input.
+
+    **Language:** L = 01* + 10* (a 0 followed by only 1s, or a 1 followed by only 0s).
+
+    **Idea: storage in the finite control.** The state is a pair **[q, a]**, where the first component is the control state and the second component stores the remembered symbol (a ∈ {0, 1, B}).
+
+    **Formal description:** M = (Q, Σ, Γ, δ, [q₀, B], B, F)
+
+    - Q = {[q₀, B], [q₁, 0], [q₁, 1], [q₁, B]}
+    - Σ = {0, 1}; Γ = {0, 1, B} (B = blank)
+    - Start state: [q₀, B]
+    - F = {[q₁, B]} (accepting state)
+
+    **Transition function δ:**
+
+    | Current state | Symbol read | New state | Write | Move |
+    |---|---|---|---|---|
+    | [q₀, B] | 0 | [q₁, 0] | 0 | R |
+    | [q₀, B] | 1 | [q₁, 1] | 1 | R |
+    | [q₁, 0] | 1 | [q₁, 0] | 1 | R |
+    | [q₁, 1] | 0 | [q₁, 1] | 0 | R |
+    | [q₁, 0] | B | [q₁, B] | B | R |
+    | [q₁, 1] | B | [q₁, B] | B | R |
+
+    **No move is defined for ([q₁, 0], 0) or ([q₁, 1], 1).** If the remembered symbol is seen again, the machine **halts without accepting** (rejects).
+
+    **Working:**
+    1. In [q₀, B] the machine reads the first symbol a, copies it into the second component of the state and moves right.
+    2. In [q₁, a] it moves right over every symbol **different from a**.
+    3. If it meets **a** again, there is no transition: it halts and rejects.
+    4. If it reaches the **blank** at the end of the input, it enters the accepting state [q₁, B].
+
+    **Traces:**
+    - Input **011**: [q₀,B]011 ⊢ 0[q₁,0]11 ⊢ 01[q₁,0]1 ⊢ 011[q₁,0]B ⊢ 011B[q₁,B] → **accept**.
+    - Input **010**: [q₀,B]010 ⊢ 0[q₁,0]10 ⊢ 01[q₁,0]0 → no move → **reject**.
+
+    (The same machine with plain state names: q₀ = start, q_a = "saw 0 first", q_b = "saw 1 first", q_f = accept.)
+  steps:
+    - "**Step 1. Decide how to remember.** Keep the first symbol inside the state itself: state [q₁, 0] means the first symbol was 0, state [q₁, 1] means it was 1."
+    - "**Step 2. Start move.** From [q₀, B], on reading 0 go to [q₁, 0]; on reading 1 go to [q₁, 1]. Move right."
+    - "**Step 3. Scanning moves.** In [q₁, 0] skip over 1s; in [q₁, 1] skip over 0s, always moving right."
+    - "**Step 4. Reject case.** If the remembered symbol turns up again there is no transition, so the machine halts in a non-accepting state."
+    - "**Step 5. Accept case.** On reaching the blank after the input, go to the final state [q₁, B]. Example: 011 is accepted, 010 is rejected."
+  more:
+    - |
+      **In simple words:** The machine looks at the first character and "keeps it in its pocket" by switching to a state named after it. Then it walks right. If it ever sees the same character again it stops and says no; if it reaches the end without seeing it, it says yes.
+    - |
+      **Hook:** "A state can be a pocket." This trick of storing a symbol in the finite control (states as pairs) is the standard example from Hopcroft and Ullman.
+
+2021-157-q27:
+  a: |
+    **Problem:** input is a 2-bit number **A₁A₀** (0 to 3); output is its **cube** in binary.
+
+    The largest output is 3³ = 27 = 11011₂, so **5 output bits** Y₄Y₃Y₂Y₁Y₀ are needed.
+
+    **Truth table:**
+
+    | A₁ | A₀ | Decimal | Cube | Y₄ | Y₃ | Y₂ | Y₁ | Y₀ |
+    |---|---|---|---|---|---|---|---|---|
+    | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+    | 0 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 1 |
+    | 1 | 0 | 2 | 8 | 0 | 1 | 0 | 0 | 0 |
+    | 1 | 1 | 3 | 27 | 1 | 1 | 0 | 1 | 1 |
+
+    **Output equations** (read each column):
+    - **Y₄ = A₁A₀** (1 only for input 11)
+    - **Y₃ = A₁** (1 for inputs 10 and 11)
+    - **Y₂ = 0** (always 0; connect to ground)
+    - **Y₁ = A₁A₀** (same as Y₄)
+    - **Y₀ = A₀** (1 for inputs 01 and 11)
+
+    **Circuit:** only **one 2-input AND gate** is needed.
+
+    ```
+    A1 ----+------------------------ Y3
+           |
+           +----\
+                 AND ----+---------- Y4
+           +----/        |
+           |             +---------- Y1
+    A0 ----+------------------------ Y0
+
+    GND (logic 0) ------------------ Y2
+    ```
+
+    **Verification:** input 11 → Y = 1 1 0 1 1 = 27 ✓; input 10 → 0 1 0 0 0 = 8 ✓; input 01 → 0 0 0 0 1 = 1 ✓; input 00 → 0 ✓.
+  steps:
+    - "**Step 1. Fix the number of outputs.** Largest cube is 27, which needs 5 bits."
+    - "**Step 2. Write the truth table.** 00 → 00000, 01 → 00001, 10 → 01000, 11 → 11011."
+    - "**Step 3. Read each output column.** Y4 is 1 only for 11, so Y4 = A1 AND A0. Y3 is 1 for 10 and 11, so Y3 = A1."
+    - "**Step 4. Remaining outputs.** Y2 is always 0. Y1 = A1 AND A0. Y0 is 1 for 01 and 11, so Y0 = A0."
+    - "**Step 5. Draw.** One AND gate feeds Y4 and Y1; A1 goes straight to Y3; A0 goes straight to Y0; Y2 is tied to ground."
+  more:
+    - |
+      **In simple words:** List the four possible inputs and their cubes in binary, then for each output bit ask "for which inputs is this bit 1?" The answers turn out to be so simple that one AND gate and a few wires do the whole job.
+    - |
+      **Hook:** "Truth table → read columns → simplify → draw." Always check the largest output first to know how many output wires you need: 3³ = 27 needs 5.
+
+2021-157-q28:
+  a: |
+    **Disk scheduling** decides the **order in which pending disk I/O requests are served**, to minimise **seek time** (head movement), raise throughput and keep response times fair.
+
+    **Illustration used below:** request queue (cylinders) **98, 183, 37, 122, 14, 124, 65, 67**; head starts at **53**; cylinders 0–199.
+
+    **1. FCFS (First Come, First Served)**
+    - Requests are served in arrival order: 53 → 98 → 183 → 37 → 122 → 14 → 124 → 65 → 67.
+    - **Total head movement = 640 cylinders.**
+    - Fair and simple, no starvation; but wild swings of the head give poor performance.
+
+    **2. SSTF (Shortest Seek Time First)**
+    - Serves the request **closest to the current head position**: 53 → 65 → 67 → 37 → 14 → 98 → 122 → 124 → 183.
+    - **Total = 236 cylinders.**
+    - Much better than FCFS, but may cause **starvation** of far-away requests; not optimal.
+
+    **3. SCAN (elevator algorithm)**
+    - The head moves in one direction to the **end of the disk**, serving requests on the way, then reverses.
+    - Moving towards 0: 53 → 37 → 14 → 0 → 65 → 67 → 98 → 122 → 124 → 183.
+    - **Total = 53 + 183 = 236 cylinders.**
+    - No starvation; but cylinders just visited wait longest, and the middle is favoured.
+
+    **4. C-SCAN (Circular SCAN)**
+    - The head serves requests in **one direction only**; on reaching the end it **returns to the other end without serving**, then continues.
+    - Moving towards 199: 53 → 65 → 67 → 98 → 122 → 124 → 183 → 199 → 0 → 14 → 37.
+    - **Total = 146 + 199 + 37 = 382 cylinders.**
+    - Gives a more **uniform waiting time**.
+
+    **5. LOOK**
+    - Like SCAN, but the head goes only **as far as the last request** in each direction, not to the end of the disk.
+    - Towards 0 first: 53 → 37 → 14 → 65 → 67 → 98 → 122 → 124 → 183.
+    - **Total = 39 + 169 = 208 cylinders.**
+
+    **6. C-LOOK**
+    - Like C-SCAN, but goes only as far as the last request, then jumps to the first request at the other end.
+    - Towards 199: 53 → 65 → 67 → 98 → 122 → 124 → 183 → 14 → 37.
+    - **Total = 130 + 169 + 23 = 322 cylinders.**
+
+    **Comparison**
+
+    | Algorithm | Head movement (example) | Starvation | Remarks |
+    |---|---|---|---|
+    | FCFS | 640 | No | Simple, slow |
+    | SSTF | 236 | Possible | Good throughput |
+    | SCAN | 236 | No | Elevator; ends reached needlessly |
+    | C-SCAN | 382 | No | Uniform wait |
+    | LOOK | 208 | No | Efficient SCAN |
+    | C-LOOK | 322 | No | Efficient C-SCAN |
+
+    **Choice:** **SSTF or LOOK** is a common default; **SCAN/C-SCAN (or C-LOOK)** for heavily loaded systems. For solid-state drives, with no moving head, FCFS (NOOP) is adequate.
+  steps:
+    - "**Step 1. FCFS.** Follow the queue as given from 53: moves of 45, 85, 146, 85, 108, 110, 59, 2. Total 640."
+    - "**Step 2. SSTF.** Always jump to the nearest request: 65, 67, 37, 14, 98, 122, 124, 183. Moves 12, 2, 30, 23, 84, 24, 2, 59. Total 236."
+    - "**Step 3. SCAN towards 0.** Go down to 0 (53 cylinders), then sweep up to 183 (183 cylinders). Total 236."
+    - "**Step 4. C-SCAN towards 199.** Up to 199 (146), jump back to 0 (199), then up to 37 (37). Total 382."
+    - "**Step 5. LOOK and C-LOOK.** LOOK: down to 14 (39) then up to 183 (169) = 208. C-LOOK: up to 183 (130), jump to 14 (169), up to 37 (23) = 322."
+  more:
+    - |
+      **In simple words:** Requests ask the disk arm to visit different tracks. Serving them in arrival order makes the arm rush back and forth. Smarter methods go to the nearest request, or sweep across like a lift that stops at every floor on the way.
+    - |
+      **Hook:** "FCFS = queue at a counter; SSTF = nearest first (unfair to far ones); SCAN = lift going to the top and bottom floors; LOOK = lift that turns back at the last call; C = circular, one-way only."
+
+2021-157-q29:
+  a: |
+    Mobile applications differ from desktop software: **many devices and screen sizes, several OS versions, touch input, limited battery, memory and CPU, varying networks, interruptions (calls, notifications), sensors and app-store rules**. A testing strategy must cover all of these.
+
+    **1. Decide the test levels and scope**
+    - **Unit testing** of components and business logic (JUnit, XCTest).
+    - **Integration testing** of modules, APIs and back-end services.
+    - **System testing** of the complete app; **user acceptance and beta testing** (TestFlight, Play Console beta tracks).
+    - Know the app type: **native, web or hybrid**, since tools and risks differ.
+
+    **2. Functional testing**
+    - Verify every feature against requirements: installation, sign-up/login, navigation, forms, payments, push notifications, offline behaviour, updates.
+
+    **3. Usability and UI testing**
+    - Ease of use on a small touch screen: button size, gestures (tap, swipe, pinch), readability, orientation change (portrait/landscape), platform design guidelines, **accessibility** (screen readers, font scaling), localisation.
+
+    **4. Compatibility (device and platform) testing**
+    - Across **devices, screen sizes and resolutions, OS versions (Android/iOS), manufacturers' skins, browsers** (for web apps). Select a **device matrix** from market-share data.
+
+    **5. Performance testing**
+    - App launch time, response time, memory and CPU use, **battery drain**, heating, behaviour with large data; **load and stress** testing of the server side.
+
+    **6. Network testing**
+    - Behaviour on **2G/3G/4G/5G/Wi-Fi**, weak signal, switching networks, airplane mode, no network; data usage; time-outs and retries; synchronisation after reconnection.
+
+    **7. Interruption testing**
+    - Incoming calls, SMS, notifications, alarms, low-battery warnings, plugging in a charger, app sent to background and resumed, screen lock, device restart.
+
+    **8. Security testing**
+    - Secure storage of data on the device, encryption in transit (HTTPS), authentication and session handling, permissions requested, protection against reverse engineering and insecure APIs (OWASP Mobile Top 10).
+
+    **9. Installation, upgrade and uninstallation testing**
+    - Install from the store, upgrade from older versions with data kept intact, uninstall cleanly, behaviour with low storage.
+
+    **10. Recovery and reliability testing**
+    - Crash recovery, handling of forced stops, data integrity after failure; **monkey testing** with random events.
+
+    **11. Localisation, certification and compliance testing**
+    - Languages, date/currency formats; store guidelines (App Store, Google Play); privacy laws.
+
+    **Where to test: real devices, emulators and cloud**
+    - **Emulators/simulators:** cheap and fast, good for early functional checks.
+    - **Real devices:** essential for performance, sensors, battery, network and gestures.
+    - **Cloud device farms** (Firebase Test Lab, AWS Device Farm, BrowserStack): access to hundreds of real devices.
+    - A sound strategy uses a **mix of all three**.
+
+    **Manual versus automated testing**
+    - **Automate** regression, smoke and repetitive compatibility tests (Appium, Espresso, XCUITest, Selenium for web); integrate with **CI/CD**.
+    - **Manual/exploratory** testing for usability, look-and-feel and new features.
+
+    **Field testing and monitoring:** test in real conditions (while travelling), and after release use crash analytics and user feedback.
+  more:
+    - |
+      **In simple words:** A phone app must work on hundreds of different phones, on weak networks, with calls and messages butting in, without eating the battery or leaking private data. So you test what it does, how it feels, how fast it is, how safe it is, and how it copes with interruptions, on a sensible mix of real phones, simulators and cloud phone labs.
+    - |
+      **Hook: "FUN-CIPS"** → **F**unctional, **U**sability, **N**etwork, **C**ompatibility, **I**nterruption, **P**erformance, **S**ecurity. The three that are special to mobile: **network, interruption, battery**.
+
+2021-157-q30:
+  a: |
+    **E. F. Codd (1985)** proposed **12 rules (numbered 0 to 12, so 13 in all)** that a database management system must satisfy to be called truly **relational**.
+
+    **Rule 0: Foundation rule**
+    - A system must manage its databases **entirely through its relational capabilities**.
+
+    **Rule 1: Information rule**
+    - All information is represented logically in **exactly one way: by values in tables** (rows and columns).
+
+    **Rule 2: Guaranteed access rule**
+    - Every single data item (atomic value) is accessible by a combination of **table name, primary key value and column name**.
+
+    **Rule 3: Systematic treatment of null values**
+    - **NULLs** (distinct from zero or blank) are supported in a systematic way to represent missing or inapplicable information, independent of data type.
+
+    **Rule 4: Dynamic on-line catalogue based on the relational model**
+    - The database description (**data dictionary / metadata**) is stored in tables and can be queried with the same relational language as ordinary data.
+
+    **Rule 5: Comprehensive data sub-language rule**
+    - At least one language with a well-defined syntax must support **data definition, view definition, data manipulation, integrity constraints, authorisation and transaction control** (e.g. SQL).
+
+    **Rule 6: View updating rule**
+    - All views that are **theoretically updatable** must be updatable by the system.
+
+    **Rule 7: High-level insert, update and delete**
+    - The system must support **set-at-a-time** insert, update and delete operations, not just retrieval, on whole relations.
+
+    **Rule 8: Physical data independence**
+    - Application programs are unaffected by changes in **storage structures or access methods**.
+
+    **Rule 9: Logical data independence**
+    - Application programs are unaffected by **information-preserving changes to the base tables** (e.g. adding a column, splitting a table).
+
+    **Rule 10: Integrity independence**
+    - **Integrity constraints** (entity integrity: no null primary key; referential integrity) are defined in the relational language and **stored in the catalogue**, not in application programs.
+
+    **Rule 11: Distribution independence**
+    - Users and applications are unaffected by whether data is **centralised or distributed** over several locations.
+
+    **Rule 12: Non-subversion rule**
+    - If the system has a low-level (record-at-a-time) interface, it **cannot be used to bypass** the integrity rules and constraints expressed in the higher-level relational language.
+
+    **Significance:** no commercial DBMS satisfies all the rules fully (view updating and logical data independence are the hardest), but they remain the yardstick for judging how "relational" a product is.
+  more:
+    - |
+      **In simple words:** Codd wrote a checklist for a true relational database: everything, even the description of the database, lives in tables; any value can be reached by table, key and column; one language does everything; rules about valid data are kept in the database itself; and programs do not break when storage, table design or location changes.
+    - |
+      **Hook:** Group the 13 rules: **Foundation (0)**; **structure (1, 2, 3, 4)**: tables, access, nulls, catalogue; **language (5, 6, 7)**: sub-language, views, set operations; **independence (8, 9, 10, 11)**: physical, logical, integrity, distribution; **guard (12)**: non-subversion. "Four structure, three language, four independence, one guard."
+
+2021-157-q31:
+  a: |
+    **Evolutionary process models** are **iterative** software process models in which the software is developed as a series of **increasingly complete versions**. They suit projects where requirements are not fully known at the start, change with time, or where a limited version must be delivered early. (Pressman lists prototyping, the spiral model and concurrent development; incremental and RAD models are closely related.)
+
+    **1. Prototyping model**
+    - **Steps:** communication (rough requirements) → **quick plan and quick design** of the visible aspects → **construction of a prototype** → deployment, **customer evaluation and feedback** → refinement; repeated until requirements are clear. The prototype is then **thrown away** (throw-away prototyping) or evolved into the product (evolutionary prototyping).
+    - **Advantages:** users see something early; unclear requirements are clarified; fewer misunderstandings; missing functions found early.
+    - **Disadvantages:** the customer may insist on turning the rough prototype into the product; developers may keep poor quick-fix choices; iterations can be hard to manage; documentation may suffer.
+
+    **2. Spiral model (Barry Boehm, 1988)**
+    - Combines the iterative nature of prototyping with the systematic aspects of the waterfall model, and adds **risk analysis**. Development proceeds in **loops of a spiral**; each loop is a phase. Radius = cumulative cost; angle = progress.
+    - **Each loop has four quadrants:**
+      1. **Determine objectives, alternatives and constraints.**
+      2. **Evaluate alternatives; identify and resolve risks** (prototyping, simulation).
+      3. **Develop and verify** the next-level product.
+      4. **Plan the next phase**, with customer review.
+    - **Advantages:** risk-driven, so problems are found early; suits **large, complex, high-risk** projects; customer involved throughout; works across the whole life cycle (concept, development, enhancement, maintenance).
+    - **Disadvantages:** costly; needs **risk-assessment expertise**; hard to convince customers it is controllable; not for small projects; no fixed end.
+
+    **3. Concurrent development model (concurrent engineering)**
+    - All framework activities (modelling, analysis, design, coding, testing) exist **at the same time**, each in some **state** (inactive, under development, awaiting changes, under review, baselined, done). **Events** trigger transitions between states.
+    - Suits **all types of development**, especially client/server and component-based systems; gives an accurate picture of the project's current state.
+
+    **4. Incremental model** (often grouped here)
+    - The product is delivered in **increments**: the first is the **core product**; each later increment adds functions. Each increment follows a mini-waterfall. Useful when staffing is short or an early release is needed.
+
+    **5. Related evolutionary approaches**
+    - **RAD (Rapid Application Development):** very short cycles (60–90 days) using component-based construction and parallel teams.
+    - **Unified Process** (iterative, use-case driven, architecture-centric) and **agile methods** (Scrum, XP) carry the evolutionary idea further, with short time-boxed iterations.
+
+    **General merits:** accommodate changing requirements; early and continual user feedback; early delivery of partial functionality; risks reduced step by step.
+
+    **General concerns:** planning and estimation are uncertain (number of cycles unknown); the process may not converge if evolution is too fast or too slow; emphasis on flexibility may compromise quality, architecture and documentation unless controlled.
+  more:
+    - |
+      **In simple words:** Instead of building the whole software in one go, you build a rough version, show it, learn, and improve it round after round. Prototyping does this to pin down what the user wants; the spiral model adds a careful "what could go wrong?" check on every round; the concurrent model lets all activities run side by side.
+    - |
+      **Hook:** "**P-S-C**: Prototype, Spiral, Concurrent." Prototyping = "show and refine"; spiral = "loop + risk analysis (Boehm)"; concurrent = "everything at once, tracked by states".
+
+2021-157-q32:
+  a: |
+    A **conventional (handwritten) signature** is a person's mark on a paper document. A **digital signature** is a cryptographic value computed from the message and the signer's **private key**, which anyone can verify with the signer's **public key**. Both aim to prove **who signed** and that the signer **agreed** to the document.
+
+    **How a digital signature works:**
+    1. The sender computes a **hash (message digest)** of the document (SHA-256).
+    2. The digest is **encrypted with the sender's private key**: this is the signature (RSA, DSA, ECDSA).
+    3. The document and signature are sent.
+    4. The receiver **decrypts the signature with the sender's public key** and compares it with a freshly computed hash. If they match, the signature is valid.
+    5. A **digital certificate** issued by a **Certifying Authority (CA)** binds the public key to the signer's identity.
+
+    **Similarities:**
+    - Both **authenticate** the signer and express consent.
+    - Both are legally recognised (digital signatures under the **Information Technology Act, 2000** in India).
+    - Both are meant to be hard to forge and to prevent later denial.
+
+    **Differences:**
+
+    | Feature | Conventional signature | Digital signature |
+    |---|---|---|
+    | Nature | A physical mark, **part of the document** | A separate bit string, **sent along with the document** |
+    | Relation to content | The **same signature** for every document | **Different for every document**: it depends on the message digest |
+    | Verification | By **comparing with a specimen** on file; visual, subjective, needs an expert | By a **mathematical algorithm** using the public key; exact and automatic |
+    | Integrity | **Not ensured**: pages can be altered or replaced after signing | **Ensured**: any change to the document invalidates the signature |
+    | Forgery | Can be copied or traced by a skilled forger | Computationally infeasible without the private key |
+    | Non-repudiation | Weak; signer can claim forgery | Strong; only the holder of the private key could sign (a trusted third party / CA backs it) |
+    | Copies | A photocopy is distinguishable from the original | Copies are identical; a **timestamp** is needed to prevent replay (duplicate use) |
+    | Medium | Paper | Electronic documents, e-mail, software, transactions |
+    | Requirements | Pen and paper | Key pair, hash function, certificate, PKI |
+    | Time and place | Must be physically present, or post the paper | Instant, from anywhere |
+    | Risk | Forgery, tampering | Theft or compromise of the private key; depends on trust in the CA |
+
+    **Services provided by a digital signature:** **message authentication, message integrity and non-repudiation** (not confidentiality, unless the message is also encrypted).
+
+    **Uses:** e-filing of income tax, e-tendering, GST, company filings (MCA), e-mail (S/MIME), software distribution, e-governance (Aadhaar eSign).
+  more:
+    - |
+      **In simple words:** A pen signature looks the same on every paper and only shows who signed. A digital signature is a code worked out from the document itself with a secret key, so it proves both who signed and that not a single letter has been changed since.
+    - |
+      **Hook:** "Pen signature: same for all documents, checked by eye. Digital signature: unique to each document, checked by maths." Sign with the **private** key, verify with the **public** key; gives **A-I-N**: Authentication, Integrity, Non-repudiation.

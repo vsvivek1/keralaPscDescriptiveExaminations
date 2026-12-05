@@ -1,0 +1,53 @@
+course: Assistant Professor - History
+exam_pattern: >-
+  Assistant Professor (Collegiate Education) descriptive paper: about 20
+  questions of 3, 5 and 8 marks on the subject at postgraduate (NET) level,
+  sometimes with research methodology and higher-education pedagogy.
+topics:
+  - name: "History: ancient and medieval India"
+    mnemonic: "Delhi's five dynasties in order - Slave, Khilji, Tughlaq, Sayyid, Lodi: 'Slaves Killed Tughlaq's Sayyid Lodge'. Mughals - Babur, Humayun, Akbar, Jahangir, Shah Jahan, Aurangzeb: 'Baboons Hunt And Jump Showing Ability'."
+    keywords: [gupta, chalukya, sultanate, sulthanate, khilji, khalji, market, vijayanagar, golden, dynastic, mughal]
+    points:
+      - "Gupta 'Golden Age': political unity, Sanskrit literature (Kalidasa), science (Aryabhata), art (Ajanta, Deogarh); critique – feudalisation, decline of trade, caste rigidity – 'golden' for elites."
+      - "Sultanate dynastic instability (5 dynasties in 320 years): no law of succession, Turkish nobility rivalries, military coups; Mughals more stable through mansabdari, Rajput alliances, centralised administration."
+      - "Alauddin Khalji's market regulations: price control, shahna-i-mandi, grain stores, strict punishment – to pay large army cheaply; 'wonder of the age' (Barani) but harsh."
+      - "Vijayanagar land tenure: amaram (nayaka grants for military service), brahmadeya, devadana, bhandaravada (crown lands)."
+      - "Chalukyan polity: monarchical with feudatories (samantas) – not highly centralised."
+    mindmap:
+      Ancient: [Guptas, Chalukyas]
+      Sultanate: [instability, Khalji reforms]
+      South: [Vijayanagar tenures]
+  - name: "History: Kerala history"
+    mnemonic: "Kerala's big dates - Perumal era ends about 1124, Vasco da Gama 1498, Kunjali Marakkar's resistance through the 1500s, Dutch take Kochi 1663, Mysore invasion 1766, Channar revolt 1822-59, temple entry at Vaikom 1924-25 and the Proclamation 1936, Punnapra-Vayalar 1946, state formed 1 November 1956."
+    keywords: [malabar, mysore, brahmin migration, kerala, 'socio-?religious', reform]
+    points:
+      - "Mysorean invasions (1766–92): end of feudal privileges, land revenue survey, roads, cash crops, flight of Nair/upper-caste chiefs to Travancore, Mappila tenancy changes."
+      - "Brahmin migration to Kerala: gradual from c. 3rd–8th c. CE; 32 gramams; temple-centred agrarian settlements; Parasurama legend."
+      - "Kerala socio-religious reform: caste, untouchability, temple entry, education, women's rights – SNDP, NSS, Yogakshema Sabha, SJPS, Vakkom Moulavi."
+      - "Kerala model of development: high social indicators; sustainability concerns – fiscal stress, unemployment, ageing, environmental limits."
+    mindmap:
+      Early: [Brahmin migration, Cheras]
+      Colonial: [Mysorean invasions, British Malabar]
+      Modern: [reform movements, Kerala model]
+  - name: "History: modern India and world"
+    mnemonic: "The Gandhian mass movements in order - Champaran 1917, Kheda and Ahmedabad 1918, Rowlatt and Jallianwala 1919, Non-cooperation 1920-22, Civil disobedience and Dandi 1930, Quit India 1942: 'Champaran Khedа Rowlatt, Non-cooperation Dandi Quit'."
+    keywords: [bose, freedom, british government, transfer, nam, 'non-?align', glorious revolution, five year]
+    points:
+      - "Subhas Chandra Bose: Congress president (Haripura 1938, Tripuri 1939), Forward Bloc, INA (Azad Hind Fauj), provisional government 1943, 'Delhi Chalo'."
+      - "British change of attitude to transfer of power: WW II exhaustion, INA trials, RIN mutiny 1946, Labour government, US pressure → Cabinet Mission, Mountbatten plan."
+      - "Glorious Revolution 1688: bloodless replacement of James II by William and Mary; Bill of Rights 1689; parliamentary supremacy – 'glorious' for Protestants and Parliament, not for Irish Catholics or Jacobites."
+      - "NAM (1961 Belgrade; Nehru, Nasser, Tito, Sukarno, Nkrumah): independence of foreign policy; relevance today – Global South voice, multipolarity."
+    mindmap:
+      Freedom struggle: [Bose, INA, transfer of power]
+      World: [Glorious Revolution, NAM]
+  - name: "History: historiography"
+    mnemonic: "Schools of Indian history in order of appearance - Colonial or imperialist, Nationalist, Marxist, Cambridge, Subaltern, Postcolonial: 'Colonists Nationalised Marx, Cambridge Spoke Post'. Each school is identified by what it treats as the engine: race, nation, class, patronage, the people, discourse."
+    keywords: [augustine, ibn khaldun, colonial historian, frankfurt, critical theory, historiograph]
+    points:
+      - "St Augustine: providential, linear history (City of God); Ibn Khaldun (Muqaddimah): asabiyyah, cyclical rise and fall of dynasties, critical method."
+      - "Colonial historians (Mill, Elliot & Dowson): Orientalist bias, justify rule, 'despotic' India."
+      - "Frankfurt School (Adorno, Horkheimer, Habermas): critical theory, culture industry, critique of instrumental reason – influenced social history."
+    mindmap:
+      Pre-modern: [Augustine, Ibn Khaldun]
+      Colonial: [Mill, Orientalism]
+      Modern: [Frankfurt School, Annales, subaltern]

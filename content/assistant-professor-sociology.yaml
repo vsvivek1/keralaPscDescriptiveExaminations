@@ -1,0 +1,86 @@
+course: Assistant Professor - Sociology
+exam_pattern: >-
+  Assistant Professor (Collegiate Education) descriptive paper: about 20
+  questions of 3, 5 and 8 marks on the subject at postgraduate (NET) level,
+  sometimes with research methodology and higher-education pedagogy.
+topics:
+  - name: "Sociological theory"
+    keywords: [cultural dupe, garfinkel, social construction, berger, simmel, money, weber, stratification, giddens, institution, ideological state, althusser, schutz, stock knowledge]
+    points:
+      - "'Cultural dupe' (Garfinkel's critique of Parsons): actors portrayed as merely following norms; ethnomethodology shows active meaning-making."
+      - "Social construction of reality (Berger & Luckmann 1966): externalisation, objectivation, internalisation."
+      - "Simmel's Philosophy of Money (1900): money as abstraction, enabling freedom and impersonality; quantification of life."
+      - "Weber's stratification: class (economic), status (honour), party (power) – multidimensional."
+      - "Althusser's ISA: school, family, religion, media reproduce ideology vs repressive state apparatus (police, army)."
+      - "Schutz: stock of knowledge at hand – typifications, recipes, taken for granted."
+    mnemonic: "Weber 'CSP' = Class, Status, Party."
+    mindmap:
+      Classical: [Weber, Simmel]
+      Phenomenology: [Schutz, Berger-Luckmann, Garfinkel]
+      Structural Marxism: [Althusser]
+      Contemporary: [Giddens]
+  - name: "Indian society, family and caste"
+    mnemonic: "Caste's defining features after Ghurye - segmental division, hierarchy, restrictions on food and social intercourse, civil and religious disabilities, lack of free choice of occupation, endogamy: six marks, and endogamy is the one that keeps the system reproducing itself. Srinivas adds the moving parts: sanskritisation, westernisation, dominant caste."
+    keywords: [joint family, collateral, karve, clan exogamy, nuclear family, parsons, caste, scheduled caste, mobility, higher education]
+    points:
+      - "Collateral joint family: brothers and their families living together."
+      - "Iravati Karve: kinship zones of India; north – clan exogamy, village exogamy; south – cross-cousin marriage."
+      - "Parsons' isolated nuclear family: fits industrial society – mobility, specialised functions (socialisation, personality stabilisation)."
+      - "Caste today: weakened ritually, persists in marriage, politics (caste associations), discrimination; Srinivas' Sanskritisation and dominant caste."
+    mindmap:
+      Family: [joint, nuclear, kinship]
+      Caste: [mobility, dominant caste, modern reality]
+      Education: [higher education issues]
+  - name: "Research methods"
+    mnemonic: "The research sequence - Problem, Review, Hypothesis, Design, Sampling, Data collection, Analysis, Report: 'Proper Research Has Definite Steps, Data, Analysis, Report'. Reliability is consistency, validity is accuracy; a bathroom scale three kilos out is perfectly reliable and entirely invalid."
+    keywords: ['ex-?post', 't-?test', survey, measurement, reliability, kirk, discourse, research design, longitudinal]
+    points:
+      - "Ex post facto research: studies effect after it occurred; no manipulation of independent variable."
+      - "Kirk & Miller's reliability: quixotic, diachronic, synchronic."
+      - "Longitudinal (same sample over time) vs cross-sectional (one point in time) designs."
+    mindmap:
+      Designs: [ex post facto, longitudinal, survey]
+      Measurement: [reliability, validity]
+      Qualitative: [discourse analysis]
+  - name: "Sociology: the discipline and its basic concepts"
+    keywords: [sociology discipline, comte, sociological imagination, social structure, social institution, status, role, norm, value, culture, socialisation, group, community, association, association and institution, social control, stratification, mobility, social change]
+    covers: ["Sociology, the discipline", "Basic Concepts in Sociology"]
+    points:
+      - "Auguste Comte coined 'sociology' in 1838 (after first calling it social physics) and divided it into social statics and social dynamics; his law of three stages runs theological, metaphysical, positive. Sociology is the systematic study of society, social relationships and social institutions, and its distinctive claim is that social facts are explained by social causes, not by individual psychology."
+      - "C. Wright Mills's sociological imagination is the capacity to see private troubles as public issues: one person unemployed is a trouble, mass unemployment is an issue in the structure of the economy. This is the standard answer to 'what is sociological about sociology'."
+      - "Sociology and the other social sciences: it differs from psychology in unit of analysis, from history in its interest in the general rather than the particular, from economics in refusing to isolate economic behaviour from its social context, and from anthropology mainly by convention, anthropology having studied small simple societies and sociology large complex ones."
+      - "Society, community and association: community has locality and a we-feeling (MacIver), association is organised for a specific purpose, institution is an established procedure or set of norms (marriage is an institution, a family is an association or group). The standing exam trap is institution versus association, so remember 'an association is a group of people, an institution is a way of doing things'."
+      - "Status and role (Linton): ascribed versus achieved status, role set, role conflict and role strain; master status; Merton's role set as the complement of roles attached to one status."
+      - "Norms, values, folkways and mores (Sumner), taboo and law; culture as the whole way of life, with the material and non-material distinction, cultural lag (Ogburn), ethnocentrism and cultural relativism, subculture and counterculture."
+      - "Socialisation as the process by which the biological individual becomes a social person: agencies (family, peer group, school, media), Mead's I and me and the generalised other, Cooley's looking-glass self, Freud's id-ego-superego, and anticipatory and re-socialisation."
+      - "Groups: primary and secondary (Cooley), in-group and out-group (Sumner), reference group (Hyman), formal and informal, and the distinction between a group, a category and an aggregate. Social control is formal and informal; social stratification is hierarchical inequality, with mobility (vertical, horizontal, intergenerational) measuring its openness."
+    mnemonic: "Comte's three stages: Theological, Metaphysical, Positive - 'The Mind Progresses'. For status and role: 'status is the position, role is the performance'."
+    mindmap:
+      Discipline: [Comte 1838, social statics and dynamics, social facts]
+      Sociological imagination: [private troubles, public issues, Mills]
+      Collectivities: [society, community, association, institution]
+      Position: [ascribed and achieved status, role set, role conflict]
+      Culture: [norms, values, folkways and mores, cultural lag, relativism]
+      Becoming social: [socialisation, Mead I and me, looking-glass self]
+      Groups: [primary and secondary, in-group, reference group]
+  - name: "Sociology of development"
+    keywords: [development, modernisation, rostow, dependency, frank, world systems, wallerstein, underdevelopment, sustainable development, human development, sen, capability, globalisation, gender and development, post-development, growth, planning, sdg]
+    covers: ["Sociology of Development"]
+    points:
+      - "Growth is an increase in output; development adds distribution, institutions and welfare. The sequence of ideas: growth economics after 1945, then modernisation theory, then dependency, then world systems, then the basic needs and human development turn, then sustainability."
+      - "Modernisation theory treats development as a transition from traditional to modern along a single path. Rostow's five stages: traditional society, preconditions for take-off, take-off, drive to maturity, age of high mass consumption. Parsons's pattern variables and McClelland's need for achievement supply the cultural version; the standard criticism is that it is ethnocentric, unilinear and blames internal culture while ignoring colonial history."
+      - "Dependency theory inverts this: underdevelopment is not an original condition but a product. A. G. Frank's 'development of underdevelopment' and his metropolis-satellite chain; Baran on the surplus drained from the periphery; Cardoso and Faletto on associated dependent development; Samir Amin on unequal exchange. ECLA and the Prebisch-Singer thesis on declining terms of trade for primary exporters are its economic ground."
+      - "Wallerstein's world systems analysis: the unit of analysis is the capitalist world economy since the long sixteenth century, structured into core, semi-periphery and periphery, with unequal exchange and hegemonic cycles. The semi-periphery is the theoretically important addition, because it explains political stability and allows mobility."
+      - "Amartya Sen's capability approach shifts the question from income to what a person is actually able to do and be: functionings, capabilities and agency, with development as the expansion of freedom. The Human Development Index (UNDP 1990, Mahbub ul Haq with Sen) operationalises it as life expectancy, education and income."
+      - "Sustainable development: the Brundtland Report *Our Common Future* (1987) defines it as meeting present needs without compromising the ability of future generations to meet theirs; Rio 1992, Agenda 21, Kyoto, the Paris Agreement 2015, and the 17 Sustainable Development Goals for 2015-2030, which replaced the eight Millennium Development Goals."
+      - "Gender and development: the shift from welfare to Women in Development (efficiency and anti-poverty), then Gender and Development, which treats gender as a relation rather than a category, then empowerment; Ester Boserup's *Woman's Role in Economic Development* (1970) showed that mechanisation displaced women's labour."
+      - "Indian debates: Nehruvian planning and the mixed economy, the Mahalanobis model, Green Revolution and its regional and class selectivity, displacement by big projects and the right to rehabilitation, liberalisation after 1991, and post-development critiques (Escobar, Esteva) which reject development as a discourse rather than arguing about its means."
+    mnemonic: "Rostow's five stages - Traditional, Preconditions, Take-off, Maturity, Mass consumption: 'The Plane Takes off, Matures, Masses in'. Theory order: Modernisation, Dependency, World systems, Human development, Sustainability - 'My Dear Watson, Here's Sustainability'."
+    mindmap:
+      Modernisation: [Rostow five stages, Parsons, McClelland, ethnocentric critique]
+      Dependency: [Frank metropolis-satellite, Prebisch-Singer, Amin, Cardoso]
+      World systems: [Wallerstein, core semi-periphery periphery, hegemonic cycles]
+      Human development: [Sen capabilities, HDI 1990, basic needs]
+      Sustainability: [Brundtland 1987, Rio 1992, Paris 2015, SDGs]
+      Gender: [WID, GAD, empowerment, Boserup]
+      India: [planning, Green Revolution, displacement, 1991, post-development]

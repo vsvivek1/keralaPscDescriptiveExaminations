@@ -1,0 +1,968 @@
+2021-152-q2:
+  a: |
+    *The scan merges Questions 1 and 2 here. Both are answered.*
+
+    **Q2. Differentiate ∫ cos t dt (upper limit x², read from the scan) with respect to x.**
+
+    By the Leibniz rule (Fundamental Theorem of Calculus with chain rule):
+
+    d/dx ∫ₐ^(g(x)) f(t) dt = f(g(x)) · g′(x)
+
+    Here f(t) = cos t and g(x) = x², so
+
+    **d/dx ∫₀^(x²) cos t dt = cos(x²) · 2x = 2x cos(x²)**
+
+    (If the upper limit is simply x, the answer is cos x.)
+
+    **Q1. Expand f(x) in powers of (x − 1).** The function is unreadable in the scan. The method is Taylor's series about x = 1:
+
+    **f(x) = f(1) + (x − 1)f′(1) + (x − 1)²f″(1)/2! + (x − 1)³f‴(1)/3! + …**
+
+    Illustration with f(x) = log x: f(1) = 0, f′(1) = 1, f″(1) = −1, f‴(1) = 2, so
+    log x = (x − 1) − (x − 1)²/2 + (x − 1)³/3 − …
+  steps:
+    - "**Step 1. Spot the form.** The integral has a variable upper limit g(x) = x² and the integrand cos t has no x in it."
+    - "**Step 2. Recall the rule.** Derivative of the integral from a to g(x) of f(t) dt is f(g(x)) times g′(x)."
+    - "**Step 3. Substitute the upper limit.** f(g(x)) = cos(x²)."
+    - "**Step 4. Multiply by the derivative of the limit.** g′(x) = 2x."
+    - "**Step 5. Answer.** 2x cos(x²). Check by integrating first: the integral is sin(x²), and its derivative is 2x cos(x²)."
+  more:
+    - |
+      **In simple words:** Differentiation undoes integration, so you get the integrand back with the upper limit plugged in. Because the limit is x² and not x, the chain rule adds the factor 2x.
+    - |
+      **Hook:** "Plug the top, times derivative of the top."
+
+      **For Q1:** Taylor's series about x = 1 is just "value, slope, bend, …" all measured at x = 1, each multiplied by the matching power of (x − 1) over the factorial.
+
+2021-152-q3:
+  a: |
+    For the parabola y² = 4ax, take points P(at₁², 2at₁) and Q(at₂², 2at₂).
+
+    **Known result:** if the normals at t₁ and t₂ meet again **on the parabola** (at t₃), then **t₁t₂ = 2**.
+
+    *Reason:* the normal at t meets the curve again at t′ = −t − 2/t. So −t₁ − 2/t₁ = −t₂ − 2/t₂ ⇒ (t₁ − t₂) = 2(t₁ − t₂)/(t₁t₂) ⇒ t₁t₂ = 2 (as t₁ ≠ t₂).
+
+    **Product of ordinates** = (2at₁)(2at₂) = 4a²·t₁t₂ = **8a²**.
+
+    Here y² = 4x, so a = 1:
+
+    **Product of the ordinates = 8.**
+  steps:
+    - "**Step 1. Parametrise.** On y² = 4x (a = 1) a point is (t², 2t). Its ordinate is 2t."
+    - "**Step 2. Where does a normal meet the curve again?** The normal at t cuts the parabola again at the point with parameter −t − 2/t."
+    - "**Step 3. Use the common point.** Both normals pass through the same third point, so −t₁ − 2/t₁ = −t₂ − 2/t₂."
+    - "**Step 4. Simplify.** t₁ − t₂ = 2(t₁ − t₂)/(t₁t₂). Since the points are different, t₁t₂ = 2."
+    - "**Step 5. Multiply the ordinates.** (2t₁)(2t₂) = 4 t₁t₂ = 8."
+  more:
+    - |
+      **In simple words:** There is a fixed rule linking two points of a parabola whose normals cross on the curve itself: the product of their parameters is 2. The ordinates are just 2 times the parameters.
+    - |
+      **Hook:** "Normals meet on the curve → t₁t₂ = 2 → y₁y₂ = 8a²."
+
+      Compare: tangents at the ends of a focal chord give t₁t₂ = −1. Keep the two results apart.
+
+2021-152-q4:
+  a: |
+    *Reading from the scan: line l/r = 3cos θ + sin θ, conic l/r = 1 + e cos θ.*
+
+    **Tangent to the conic** l/r = 1 + e cos θ at the point with vectorial angle α is
+
+    **l/r = e cos θ + cos(θ − α)** = (e + cos α) cos θ + sin α · sin θ
+
+    Comparing with l/r = 3 cos θ + sin θ:
+
+    - sin α = 1 ⇒ α = π/2, so cos α = 0
+    - e + cos α = 3 ⇒ **e = 3**
+
+    Since e > 1, the conic is a **hyperbola**. The line touches it at the point θ = π/2 (an end of the latus rectum).
+  steps:
+    - "**Step 1. Write the tangent in polar form.** For l/r = 1 + e cos θ, the tangent at θ = α is l/r = e cos θ + cos(θ − α)."
+    - "**Step 2. Expand.** cos(θ − α) = cos θ cos α + sin θ sin α, so l/r = (e + cos α) cos θ + sin α sin θ."
+    - "**Step 3. Compare coefficients** with l/r = 3 cos θ + sin θ: sin α = 1 and e + cos α = 3."
+    - "**Step 4. Solve.** sin α = 1 gives α = π/2 and cos α = 0. So e = 3."
+    - "**Step 5. Identify.** e greater than 1 means the conic is a hyperbola."
+  more:
+    - |
+      **In simple words:** Write the general tangent of the conic, then match it term by term with the given line. The matching fixes both the touching point and e.
+    - |
+      **Hook for eccentricity:** e = 0 circle, e < 1 ellipse, e = 1 parabola, e > 1 hyperbola. "Bigger e, more open curve."
+
+2021-152-q5:
+  a: |
+    *Read as: find the values of log(−1) (general value) and Log(−1) (principal value).*
+
+    For a complex number z = re^(iθ): **log z = ln r + i(θ + 2nπ)**, n any integer.
+
+    For z = −1: r = 1, θ = π.
+
+    - **log(−1) = ln 1 + i(π + 2nπ) = (2n + 1)πi**, n = 0, ±1, ±2, … (that is ±πi, ±3πi, …)
+    - **Principal value Log(−1) = πi** (taking n = 0, argument in (−π, π]).
+  more:
+    - |
+      **In simple words:** A real log of a negative number does not exist, but in complex numbers it does. Since e^(iπ) = −1, the log of −1 is iπ, plus any number of full turns 2πi.
+    - |
+      **Hook:** Euler's identity e^(iπ) + 1 = 0 read backwards gives Log(−1) = iπ. Every extra lap round the origin adds 2πi, which is why there are infinitely many values.
+
+2021-152-q6:
+  a: |
+    *The scan merges Questions 6 and 7. Both are answered.*
+
+    **Q6.** *Read as: velocity v = 8 − cosec²t, path passes through (π/2, 0). (At t = π, cot t is undefined, so the point is taken as π/2.)*
+
+    Position s = ∫ v dt = ∫ (8 − cosec²t) dt = **8t + cot t + C**
+
+    At t = π/2, s = 0: 8(π/2) + cot(π/2) + C = 0 ⇒ 4π + 0 + C = 0 ⇒ C = −4π
+
+    **Path C: s = 8t + cot t − 4π**
+
+    (If the velocity is read as t − cosec²t, then s = t²/2 + cot t − π²/8 by the same method.)
+
+    **Q7. Area between y = sin 2x and the x-axis from x = 0 to x = 2π.**
+
+    sin 2x has period π; it is positive on (0, π/2) and negative on (π/2, π), and this repeats. Area means |y| is integrated:
+
+    Area = 4 × ∫₀^(π/2) sin 2x dx = 4 × [−cos 2x / 2]₀^(π/2) = 4 × [(1/2) + (1/2)] = **4 square units**
+
+    (The plain integral ∫₀^(2π) sin 2x dx is 0, because areas above and below cancel.)
+  steps:
+    - "**Step 1 (Q6). Integrate the velocity.** Position = integral of (8 − cosec²t) dt = 8t + cot t + C, since the integral of cosec²t is −cot t."
+    - "**Step 2 (Q6). Use the given point.** At t = π/2 the position is 0: 4π + 0 + C = 0, so C = −4π. Path: s = 8t + cot t − 4π."
+    - "**Step 3 (Q7). Find where the curve crosses the axis.** sin 2x = 0 at x = 0, π/2, π, 3π/2, 2π. That makes four equal loops."
+    - "**Step 4 (Q7). Area of one loop.** Integral of sin 2x from 0 to π/2 = [−cos 2x / 2] = 1/2 + 1/2 = 1."
+    - "**Step 5 (Q7). Total.** Four loops, each of area 1, give 4 square units."
+  more:
+    - |
+      **In simple words:** Velocity is the rate of change of position, so integrate it and fix the constant with the known point. For area, add up each hump as a positive quantity; do not let the humps below the axis cancel those above.
+    - |
+      **Hook:** "Integral can cancel, area cannot."
+
+      One arch of sin kx always has area 2/k. Here k = 2, so each arch is 1, and there are 4 arches between 0 and 2π.
+
+2021-152-q8:
+  a: |
+    *The integrand of this question is unreadable in the scanned paper (it appears to be a double integral). The standard method is given with a worked example of the type usually asked.*
+
+    **Method for double integrals:**
+    1. Sketch the region and fix the limits.
+    2. Integrate the inner integral treating the other variable as constant.
+    3. If the inner integral is hard, **change the order of integration** or **change to polar coordinates** (x = r cos θ, y = r sin θ, dx dy = r dr dθ).
+
+    **Worked example:** I = ∫₀^∞ ∫₀^∞ e^(−(x² + y²)) dx dy
+
+    The region is the first quadrant: r from 0 to ∞, θ from 0 to π/2.
+
+    I = ∫₀^(π/2) ∫₀^∞ e^(−r²) r dr dθ = (π/2) × [−e^(−r²)/2]₀^∞ = (π/2)(1/2) = **π/4**
+
+    Hence ∫₀^∞ e^(−x²) dx = √π / 2.
+  steps:
+    - "**Step 1. Identify the region.** x and y both run from 0 to infinity: the first quadrant."
+    - "**Step 2. Switch to polar.** x² + y² = r² and dx dy = r dr dθ. Limits: r from 0 to infinity, θ from 0 to π/2."
+    - "**Step 3. Inner integral.** Integral of r e^(−r²) dr from 0 to infinity = 1/2 (put u = r²)."
+    - "**Step 4. Outer integral.** Integral of 1/2 dθ from 0 to π/2 = π/4."
+    - "**Step 5. Use.** The double integral is the square of the single integral of e^(−x²), so that single integral is the square root of π/4."
+  more:
+    - |
+      **In simple words:** A double integral is done one variable at a time. When the region or the integrand has x² + y² in it, polar coordinates usually make it a one-line job.
+    - |
+      **Exam tip:** check the PDF for the exact integrand. Whatever it is, first draw the region; nine out of ten errors in double integrals are wrong limits, not wrong integration.
+
+      **Hook:** "Circle in the problem → polar in the solution; never forget the extra r."
+
+2021-152-q9:
+  a: |
+    **Property:** for the ellipse x²/a² + y²/b² = 1 (or any ellipse with axes parallel to the coordinate axes), two diameters with slopes m₁ and m₂ are **conjugate** if
+
+    **m₁ m₂ = −b²/a²**
+
+    The given diameters:
+    - y = x + 3 → m₁ = 1
+    - 3y + 2x + 5 = 0 → m₂ = −2/3
+
+    (They meet at the centre of the ellipse; only the slopes matter.)
+
+    m₁m₂ = −2/3 = −b²/a² ⇒ **b²/a² = 2/3**
+
+    e² = 1 − b²/a² = 1 − 2/3 = 1/3
+
+    **e = 1/√3 ≈ 0.577**
+  steps:
+    - "**Step 1. Recall the condition.** Conjugate diameters of an ellipse have slopes whose product is −b²/a²."
+    - "**Step 2. Read the slopes.** y = x + 3 has slope 1. 3y + 2x + 5 = 0 has slope −2/3."
+    - "**Step 3. Multiply.** 1 × (−2/3) = −2/3, so b²/a² = 2/3."
+    - "**Step 4. Eccentricity formula.** e² = 1 − b²/a² = 1/3."
+    - "**Step 5. Answer.** e = 1/√3, about 0.577."
+  more:
+    - |
+      **In simple words:** Conjugate diameters are a pair where each one bisects all chords parallel to the other. Their slopes carry the ratio b²/a², and that ratio is all you need for e.
+    - |
+      **Hook:** For a circle, conjugate diameters are perpendicular (product −1, since a = b). For an ellipse the product is "−1 squashed" to −b²/a².
+
+2021-152-q10:
+  a: |
+    *Region read as R: 0 ≤ x ≤ π, 0 ≤ y ≤ 1.*
+
+    With z = x + iy: sin z = sin x cosh y + i cos x sinh y, so
+
+    **|sin z|² = sin²x + sinh²y**
+
+    - sin²x is largest (= 1) at **x = π/2**.
+    - sinh²y increases with y, largest at **y = 1**.
+
+    Both are maximised together at **z = π/2 + i**.
+
+    **Maximum value:** |sin z| = √(1 + sinh²1) = **cosh 1 ≈ 1.543**
+
+    This agrees with the **maximum modulus principle**: sin z is analytic and not constant, so its maximum modulus over a closed region occurs on the boundary (here on the top edge y = 1), never inside.
+  steps:
+    - "**Step 1. Split sin z.** sin(x + iy) = sin x cosh y + i cos x sinh y."
+    - "**Step 2. Find the modulus squared.** sin²x cosh²y + cos²x sinh²y. Using cosh²y = 1 + sinh²y this becomes sin²x + sinh²y."
+    - "**Step 3. Maximise each part.** sin²x is at most 1, at x = π/2. sinh²y grows with y, so take y = 1."
+    - "**Step 4. Point.** z = π/2 + i, on the top boundary."
+    - "**Step 5. Value.** Square root of (1 + sinh²1) = cosh 1 = 1.543."
+  more:
+    - |
+      **In simple words:** On the real line sin never exceeds 1, but off the real line it grows with height. So the biggest value sits at the top edge, directly above x = π/2.
+    - |
+      **Hook: "Analytic functions peak on the fence, not in the field."** That is the maximum modulus principle. It lets you search only the boundary.
+
+2021-152-q11:
+  a: |
+    *Read as T: R³ → R³, T(x, y, z) = (x + z, x + y + 2z, 2x + y + 3z).*
+
+    **Matrix of T:**
+
+    | | | |
+    |---|---|---|
+    | 1 | 0 | 1 |
+    | 1 | 1 | 2 |
+    | 2 | 1 | 3 |
+
+    Row 3 = Row 1 + Row 2, so **rank = 2**.
+
+    **Kernel:** solve T(x, y, z) = 0.
+    - x + z = 0 ⇒ x = −z
+    - x + y + 2z = 0 ⇒ y = −z
+
+    Kernel = {(−z, −z, z)} = **span{(1, 1, −1)}**, a line through the origin; **nullity = 1**.
+
+    **Range:** spanned by the columns (1, 1, 2), (0, 1, 1), (1, 2, 3); the third = first + second. So
+
+    Range = **span{(1, 1, 2), (0, 1, 1)}** = the plane **{(u, v, w) : w = u + v}**; **rank = 2**.
+
+    **Check (rank–nullity):** 2 + 1 = 3 = dim R³.
+  steps:
+    - "**Step 1. Kernel equations.** Set each component to zero: x + z = 0, x + y + 2z = 0, 2x + y + 3z = 0."
+    - "**Step 2. Solve.** From the first, x = −z. Put in the second: y = −z. The third is then automatically satisfied."
+    - "**Step 3. Write the kernel.** All multiples of (1, 1, −1). Dimension 1."
+    - "**Step 4. Range.** Images of the basis vectors are (1, 1, 2), (0, 1, 1), (1, 2, 3). The third is the sum of the first two, so two independent vectors remain."
+    - "**Step 5. Describe and check.** Range is the plane w = u + v, dimension 2. Rank 2 + nullity 1 = 3."
+  more:
+    - |
+      **In simple words:** The kernel is everything T crushes to zero; the range is everything T can produce. Here T flattens 3-D space onto a plane, and one whole line gets crushed to the origin.
+    - |
+      **Hook: Rank + Nullity = Dimension.** "What survives + what dies = what you started with." Always finish with this check; it catches arithmetic slips.
+
+2021-152-q12:
+  a: |
+    *Read as: the "ice-cream cone" cut from the solid unit sphere ρ ≤ 1 by the cone φ = π/3 (spherical coordinates ρ, φ, θ). For a general semi-vertical angle α, replace π/3 by α.*
+
+    Volume element: **dV = ρ² sin φ dρ dφ dθ**
+
+    Limits: ρ from 0 to 1, φ from 0 to π/3, θ from 0 to 2π.
+
+    V = ∫₀^(2π) ∫₀^(π/3) ∫₀¹ ρ² sin φ dρ dφ dθ
+
+    = ∫₀^(2π) dθ · ∫₀^(π/3) sin φ dφ · ∫₀¹ ρ² dρ
+
+    = 2π × [−cos φ]₀^(π/3) × (1/3)
+
+    = 2π × (1 − 1/2) × (1/3)
+
+    **V = π/3 cubic units**
+
+    General formula: V = (2π/3)(1 − cos α).
+  steps:
+    - "**Step 1. Set the limits.** Inside the unit sphere: ρ from 0 to 1. Inside the cone: φ from 0 to π/3. All the way round: θ from 0 to 2π."
+    - "**Step 2. Write the integral.** V = triple integral of ρ² sin φ dρ dφ dθ."
+    - "**Step 3. ρ integral.** Integral of ρ² from 0 to 1 = 1/3."
+    - "**Step 4. φ integral.** Integral of sin φ from 0 to π/3 = 1 − cos(π/3) = 1/2."
+    - "**Step 5. θ integral and product.** 2π × 1/2 × 1/3 = π/3."
+  more:
+    - |
+      **In simple words:** In spherical coordinates this solid is just a box: fixed limits on all three variables. So the triple integral splits into three easy single integrals multiplied together.
+    - |
+      **Check:** with α = π/2 the formula gives 2π/3, the volume of a hemisphere of radius 1. Correct, so the formula can be trusted.
+
+      **Hook:** "Ice-cream cone = sphere limits × cone limits."
+
+2021-152-q13:
+  a: |
+    A sphere of radius r with centre (a, b, 0) on the xy-plane:
+
+    **(x − a)² + (y − b)² + z² = r²** … (1)
+
+    a and b are the arbitrary constants. Let p = ∂z/∂x and q = ∂z/∂y.
+
+    Differentiating (1) partially with respect to x: 2(x − a) + 2zp = 0 ⇒ **x − a = −zp**
+
+    With respect to y: 2(y − b) + 2zq = 0 ⇒ **y − b = −zq**
+
+    Substituting in (1): z²p² + z²q² + z² = r²
+
+    **z²(p² + q² + 1) = r²**
+
+    This is the required partial differential equation (first order, non-linear).
+  steps:
+    - "**Step 1. Write the family.** Centre (a, b, 0), radius r: (x − a)² + (y − b)² + z² = r². Two arbitrary constants a and b."
+    - "**Step 2. Differentiate with respect to x.** 2(x − a) + 2z p = 0, so x − a = −z p."
+    - "**Step 3. Differentiate with respect to y.** 2(y − b) + 2z q = 0, so y − b = −z q."
+    - "**Step 4. Eliminate a and b.** Put these into the sphere equation: z²p² + z²q² + z² = r²."
+    - "**Step 5. Answer.** z²(p² + q² + 1) = r²."
+  more:
+    - |
+      **In simple words:** A PDE for a family of surfaces is found by differentiating until you have enough equations to throw away the arbitrary constants. Two constants need two derivatives, p and q.
+    - |
+      **Hook:** "Count the constants, take that many derivatives, eliminate."
+
+      r is fixed (the same for every sphere), so it stays in the answer; only a and b disappear.
+
+2021-152-q14:
+  a: |
+    A group of order 4 is either **cyclic (Z₄)** or the **Klein four-group (V₄)**. On the set G = {e, a, b, c} with e as identity this gives **four distinct composition tables**.
+
+    **Table 1: Klein four-group** (every element is its own inverse: a² = b² = c² = e)
+
+    | ∘ | e | a | b | c |
+    |---|---|---|---|---|
+    | **e** | e | a | b | c |
+    | **a** | a | e | c | b |
+    | **b** | b | c | e | a |
+    | **c** | c | b | a | e |
+
+    **Table 2: cyclic, b of order 2** (a² = b, a³ = c)
+
+    | ∘ | e | a | b | c |
+    |---|---|---|---|---|
+    | **e** | e | a | b | c |
+    | **a** | a | b | c | e |
+    | **b** | b | c | e | a |
+    | **c** | c | e | a | b |
+
+    **Table 3: cyclic, a of order 2** (b² = a, b³ = c)
+
+    | ∘ | e | a | b | c |
+    |---|---|---|---|---|
+    | **e** | e | a | b | c |
+    | **a** | a | e | c | b |
+    | **b** | b | c | a | e |
+    | **c** | c | b | e | a |
+
+    **Table 4: cyclic, c of order 2** (a² = c, a³ = b)
+
+    | ∘ | e | a | b | c |
+    |---|---|---|---|---|
+    | **e** | e | a | b | c |
+    | **a** | a | c | e | b |
+    | **b** | b | e | c | a |
+    | **c** | c | b | a | e |
+
+    Tables 2, 3 and 4 are isomorphic to each other (all Z₄). So there are 4 tables but only **2 non-isomorphic groups**. All are abelian.
+  more:
+    - |
+      **In simple words:** Fill a 4 × 4 grid so that every row and column contains each element exactly once (the Latin-square rule). Only four fillings work, and three of them are the same group with the letters renamed.
+    - |
+      **How to count:** look at the diagonal. If a·a = b·b = c·c = e, it is Klein. Otherwise exactly one of a, b, c squares to e (the element of order 2), giving three cyclic tables.
+
+      **Hook:** "Order 4: one Klein + three cyclic costumes."
+
+2021-152-q15:
+  a: |
+    *Read as: prove that all the values of iⁱ are real.*
+
+    By definition, **z^w = e^(w log z)**.
+
+    log i = ln|i| + i(arg i + 2nπ) = 0 + i(π/2 + 2nπ), n = 0, ±1, ±2, …
+
+    So
+
+    iⁱ = e^(i log i) = e^(i · i(π/2 + 2nπ)) = **e^(−(π/2 + 2nπ)) = e^(−(4n + 1)π/2)**
+
+    For every integer n, the exponent is a real number, and e raised to a real number is real (and positive).
+
+    Hence **all values of iⁱ are real**. The principal value (n = 0) is e^(−π/2) ≈ 0.2079.
+  steps:
+    - "**Step 1. Use the definition of a complex power.** i to the power i = e^(i log i)."
+    - "**Step 2. Find log i.** Modulus of i is 1 and its argument is π/2 + 2nπ. So log i = i(π/2 + 2nπ)."
+    - "**Step 3. Multiply by i.** i × i(π/2 + 2nπ) = −(π/2 + 2nπ), because i² = −1."
+    - "**Step 4. Exponentiate.** i to the power i = e^(−(4n + 1)π/2)."
+    - "**Step 5. Conclude.** The exponent is real for every integer n, so every value is a positive real number. Principal value = e^(−π/2) = 0.2079."
+  more:
+    - |
+      **In simple words:** The log of i is purely imaginary. Multiplying it by i turns it into a real number, and e to a real number is real. So an imaginary number raised to an imaginary power comes out real.
+    - |
+      **Hook:** "i to the i is about one-fifth" (0.2079). A favourite surprise result: two imaginaries make a real.
+
+2021-152-q16:
+  a: |
+    *The integrand is cut off in the scan. It is read as the standard problem: C is a positively oriented simple closed contour, z is a point inside C, and g(z) = ∮_C (s³ + 2s)/(s − z)³ ds.*
+
+    **Cauchy's integral formula for derivatives:** if f is analytic inside and on C and z is inside C,
+
+    **∮_C f(s)/(s − z)^(n+1) ds = 2πi · f⁽ⁿ⁾(z)/n!**
+
+    Here f(s) = s³ + 2s (a polynomial, analytic everywhere) and n = 2.
+
+    f′(s) = 3s² + 2, f″(s) = 6s ⇒ f″(z) = 6z
+
+    g(z) = 2πi × 6z / 2! = **6πi z**
+
+    (If z were outside C, the integrand would be analytic inside C and g(z) = 0 by Cauchy's theorem.)
+  steps:
+    - "**Step 1. Recognise the pattern.** The denominator is (s − z) cubed, so this is the Cauchy formula for the second derivative (n = 2)."
+    - "**Step 2. Name the numerator.** f(s) = s³ + 2s, analytic everywhere."
+    - "**Step 3. Differentiate twice.** f′(s) = 3s² + 2 and f″(s) = 6s. At s = z: 6z."
+    - "**Step 4. Apply the formula.** Integral = 2πi × f″(z) / 2! = 2πi × 6z / 2."
+    - "**Step 5. Answer.** g(z) = 6πi z for z inside C, and 0 for z outside C."
+  more:
+    - |
+      **In simple words:** A contour integral with (s − z) to a power in the denominator is not really integrated at all. You just differentiate the numerator the right number of times and multiply by 2πi over a factorial.
+    - |
+      **Hook:** "Power in the denominator minus one = number of derivatives."
+
+      Check the PDF for the exact numerator; whatever polynomial is there, the same three lines give the answer.
+
+2021-152-q19:
+  a: |
+    *Read as: S₂ = set of all symmetric matrices in M(2, R). Show that S₂ is a subspace of M(2, R) over R and find its dimension.*
+
+    A matrix A is symmetric if **Aᵀ = A**.
+
+    **Subspace test:**
+    1. **Non-empty:** the zero matrix is symmetric, so 0 ∈ S₂.
+    2. **Closed under addition:** if A, B ∈ S₂ then (A + B)ᵀ = Aᵀ + Bᵀ = A + B, so A + B ∈ S₂.
+    3. **Closed under scalar multiplication:** for k ∈ R, (kA)ᵀ = kAᵀ = kA, so kA ∈ S₂.
+
+    Hence S₂ is a vector subspace of M(2, R).
+
+    **Dimension:** a general symmetric 2 × 2 matrix has rows (a, b) and (b, c). It can be written as
+
+    a·E₁ + b·E₂ + c·E₃, where
+    - E₁ = rows (1, 0), (0, 0)
+    - E₂ = rows (0, 1), (1, 0)
+    - E₃ = rows (0, 0), (0, 1)
+
+    E₁, E₂, E₃ span S₂, and aE₁ + bE₂ + cE₃ = 0 forces a = b = c = 0, so they are linearly independent. They form a basis.
+
+    **dim S₂ = 3** (while dim M(2, R) = 4). In general, n × n symmetric matrices have dimension n(n + 1)/2.
+  steps:
+    - "**Step 1. Zero check.** The zero matrix equals its transpose, so it is in the set."
+    - "**Step 2. Addition check.** Transpose of a sum is the sum of transposes, so the sum of two symmetric matrices is symmetric."
+    - "**Step 3. Scalar check.** Transpose of kA is k times the transpose of A, so kA is symmetric."
+    - "**Step 4. Write a general element.** Rows (a, b) and (b, c): three free numbers a, b, c."
+    - "**Step 5. Basis and dimension.** The three matrices with a single free entry switched on are independent and span the set. Dimension = 3."
+  more:
+    - |
+      **In simple words:** A symmetric 2 × 2 matrix is fixed by three numbers: the two diagonal entries and the one shared off-diagonal entry. Three free choices means dimension three.
+    - |
+      **Hook:** count the entries on and above the diagonal: n(n + 1)/2. For 2 × 2 that is 3, for 3 × 3 it is 6.
+
+      Subspace test in three words: "Zero, sum, scale."
+
+2021-152-q20:
+  a: |
+    *Read as f(z) = 1/z.*
+
+    f(z) = 1/z = z̄/|z|² = (x − iy)/(x² + y²)
+
+    **Real part: u(x, y) = x/(x² + y²)**, defined wherever (x, y) ≠ (0, 0).
+
+    u is harmonic if **u_xx + u_yy = 0** (Laplace's equation).
+
+    First derivatives:
+    - u_x = (y² − x²)/(x² + y²)²
+    - u_y = −2xy/(x² + y²)²
+
+    Second derivatives:
+    - u_xx = (2x³ − 6xy²)/(x² + y²)³
+    - u_yy = (−2x³ + 6xy²)/(x² + y²)³
+
+    Adding: **u_xx + u_yy = 0** for all (x, y) ≠ (0, 0).
+
+    The second partial derivatives are continuous away from the origin, so u is harmonic in any domain of the xy-plane that does not contain the origin.
+
+    **Shorter argument:** 1/z is analytic for z ≠ 0, and the real part of an analytic function is always harmonic.
+  steps:
+    - "**Step 1. Find the real part.** 1/z = (x − iy)/(x² + y²), so u = x/(x² + y²)."
+    - "**Step 2. First derivatives.** u_x = (y² − x²)/(x² + y²)² and u_y = −2xy/(x² + y²)²."
+    - "**Step 3. u_xx.** Differentiate u_x again with respect to x: (2x³ − 6xy²)/(x² + y²)³."
+    - "**Step 4. u_yy.** Differentiate u_y with respect to y: (−2x³ + 6xy²)/(x² + y²)³."
+    - "**Step 5. Add.** The two cancel exactly, so Laplace's equation holds everywhere except the origin. u is harmonic there."
+  more:
+    - |
+      **In simple words:** Harmonic means the function satisfies Laplace's equation: its curvature in the x direction exactly cancels its curvature in the y direction. For x/(x² + y²) the two second derivatives are equal and opposite.
+    - |
+      **Hook:** "Analytic ⇒ real and imaginary parts are both harmonic." The origin is excluded because 1/z blows up there.
+
+      The imaginary part, v = −y/(x² + y²), is the harmonic conjugate of u.
+
+2021-152-q21:
+  a: |
+    *Read as the standard problem: f(z) = −1/[(z − 1)(z − 2)], domains D₁: 1 < |z| < 2 and D₂: |z| > 2.*
+
+    **Partial fractions:** f(z) = 1/(z − 1) − 1/(z − 2)
+
+    **In D₁: 1 < |z| < 2** (so |1/z| < 1 and |z/2| < 1)
+
+    - 1/(z − 1) = (1/z) · 1/(1 − 1/z) = Σ 1/zⁿ⁺¹ (n = 0 to ∞)
+    - −1/(z − 2) = (1/2) · 1/(1 − z/2) = Σ zⁿ/2ⁿ⁺¹ (n = 0 to ∞)
+
+    **f(z) = Σₙ₌₀^∞ zⁿ/2ⁿ⁺¹ + Σₙ₌₁^∞ 1/zⁿ**
+
+    **In D₂: |z| > 2** (so |1/z| < 1 and |2/z| < 1)
+
+    - 1/(z − 1) = Σ 1/zⁿ⁺¹
+    - −1/(z − 2) = −(1/z) · 1/(1 − 2/z) = −Σ 2ⁿ/zⁿ⁺¹
+
+    **f(z) = Σₙ₌₀^∞ (1 − 2ⁿ)/zⁿ⁺¹ = Σₙ₌₁^∞ (1 − 2ⁿ⁻¹)/zⁿ** = −1/z² − 3/z³ − 7/z⁴ − …
+  steps:
+    - "**Step 1. Partial fractions.** −1/[(z − 1)(z − 2)] = 1/(z − 1) − 1/(z − 2)."
+    - "**Step 2. Rule for expanding.** Always arrange the term as 1/(1 − w) with the modulus of w less than 1 in the given region, then use the geometric series 1 + w + w² + …"
+    - "**Step 3. Region 1 < |z| < 2.** For 1/(z − 1) take out z (w = 1/z): negative powers. For −1/(z − 2) take out 2 (w = z/2): positive powers."
+    - "**Step 4. Region |z| > 2.** Take out z from both terms (w = 1/z and w = 2/z): only negative powers."
+    - "**Step 5. Collect.** D₁: sum of zⁿ/2ⁿ⁺¹ plus sum of 1/zⁿ. D₂: sum of (1 − 2ⁿ⁻¹)/zⁿ from n = 1."
+  more:
+    - |
+      **In simple words:** The same function has different series in different rings, because each geometric series only works where its ratio is smaller than 1. Being outside a pole means expand in 1/z; being inside means expand in z.
+    - |
+      **Hook:** "Outside the pole's circle → negative powers. Inside → positive powers." In the ring 1 < |z| < 2 you are outside z = 1 and inside z = 2, so you get both kinds.
+
+2021-152-q22:
+  a: |
+    *Read as the standard problem: f(z) = (z̄)²/z for z ≠ 0, and f(0) = 0.*
+
+    Write f = u + iv.
+
+    **Values on the axes:**
+    - On the x-axis (z = x): f = x²/x = x, so u(x, 0) = x, v(x, 0) = 0.
+    - On the y-axis (z = iy): f = (−iy)²/(iy) = −y²/(iy) = iy, so u(0, y) = 0, v(0, y) = y.
+
+    **Partial derivatives at (0, 0)** (from the definition as limits):
+    - u_x = lim [u(h, 0) − 0]/h = 1
+    - u_y = lim [u(0, k) − 0]/k = 0
+    - v_x = lim [v(h, 0) − 0]/h = 0
+    - v_y = lim [v(0, k) − 0]/k = 1
+
+    So **u_x = v_y = 1 and u_y = −v_x = 0**: the Cauchy–Riemann equations are satisfied at the origin.
+
+    **Differentiability at 0:** f′(0) = lim (z → 0) f(z)/z = lim (z̄/z)².
+
+    - Along the real axis (z = x): (z̄/z)² = 1.
+    - Along the line y = x (z = x(1 + i)): z̄/z = (1 − i)/(1 + i) = −i, so (z̄/z)² = −1.
+
+    The limit depends on the path, so it does not exist. **f is not differentiable at z = 0**, although the C–R equations hold there.
+
+    **Conclusion:** the C–R equations are necessary but not sufficient for differentiability (the partial derivatives must also be continuous).
+  steps:
+    - "**Step 1. Evaluate f on the two axes.** On the real axis f = x. On the imaginary axis f = iy. So u(x, 0) = x, v(x, 0) = 0, u(0, y) = 0, v(0, y) = y."
+    - "**Step 2. Partial derivatives at the origin.** u_x = 1, u_y = 0, v_x = 0, v_y = 1."
+    - "**Step 3. Check C–R.** u_x = v_y (1 = 1) and u_y = −v_x (0 = 0). Satisfied."
+    - "**Step 4. Difference quotient.** f(z)/z = (z̄/z)². Along the real axis this is 1."
+    - "**Step 5. Another path.** Along y = x, z̄/z = −i and its square is −1. Two paths, two limits, so f′(0) does not exist."
+  more:
+    - |
+      **In simple words:** The C–R equations only look at the function along the two axes. This function behaves well on the axes but badly along the diagonal, so it passes the C–R test and still fails to be differentiable.
+    - |
+      **Hook:** "C–R is the entry ticket, not the degree." Necessary, not sufficient. For sufficiency you also need continuous first partial derivatives near the point.
+
+2021-152-q23:
+  a: |
+    **To evaluate:** ∮_C F · dr, F = (x + y) i + (2x − z) j + (y + z) k, C = boundary of the triangle with vertices (2, 0, 0), (0, 3, 0), (0, 0, 6).
+
+    Use **Stokes' theorem:** ∮_C F · dr = ∬_S (curl F) · n dS, where S is the triangle.
+
+    **curl F:**
+    - i component: ∂(y + z)/∂y − ∂(2x − z)/∂z = 1 − (−1) = 2
+    - j component: ∂(x + y)/∂z − ∂(y + z)/∂x = 0 − 0 = 0
+    - k component: ∂(2x − z)/∂x − ∂(x + y)/∂y = 2 − 1 = 1
+
+    **curl F = 2i + k**
+
+    **Plane of the triangle:** x/2 + y/3 + z/6 = 1, that is **3x + 2y + z = 6**. Normal vector N = 3i + 2j + k.
+
+    Projecting S on the xy-plane (z = 6 − 3x − 2y): n dS = (3i + 2j + k) dx dy.
+
+    (curl F) · (3i + 2j + k) = 6 + 0 + 1 = **7**
+
+    The projection R is the triangle with vertices (0, 0), (2, 0), (0, 3), of area ½ × 2 × 3 = **3**.
+
+    ∮_C F · dr = ∬_R 7 dx dy = 7 × 3 = **21**
+
+    (C taken anticlockwise as seen from above. The answer is the same if the k-component is read as y + 2z, since that term does not affect the curl.)
+  steps:
+    - "**Step 1. Choose Stokes' theorem.** A line integral round a closed triangle becomes a surface integral of curl F over the triangle."
+    - "**Step 2. Compute curl F.** Components: 2, 0, 1. So curl F = 2i + k, a constant vector."
+    - "**Step 3. Equation of the plane.** Intercepts 2, 3, 6 give x/2 + y/3 + z/6 = 1, that is 3x + 2y + z = 6. Normal direction (3, 2, 1)."
+    - "**Step 4. Dot product.** Projecting on the xy-plane, n dS = (3, 2, 1) dx dy. curl F · (3, 2, 1) = 6 + 1 = 7."
+    - "**Step 5. Integrate.** The shadow on the xy-plane is a triangle of area 3. Answer = 7 × 3 = 21."
+  more:
+    - |
+      **In simple words:** Instead of walking round the three sides and doing three line integrals, Stokes' theorem lets you measure the total "swirl" of the field passing through the triangle. Here the swirl is constant, so it is just a number times an area.
+    - |
+      **Hook:** "Circulation round the edge = curl through the surface."
+
+      **Why the shadow trick works:** for a plane z = g(x, y), n dS = (−g_x, −g_y, 1) dx dy. With z = 6 − 3x − 2y this gives (3, 2, 1) dx dy directly, with no square roots.
+
+2021-152-q24:
+  a: |
+    *Read as the standard problem:*
+    **F = (ln x + sec²(x + y)) i + (sec²(x + y) + y/(y² + z²)) j + (z/(y² + z²)) k**
+
+    Let F = P i + Q j + R k. F is conservative if curl F = 0, that is
+
+    **∂P/∂y = ∂Q/∂x, ∂Q/∂z = ∂R/∂y, ∂P/∂z = ∂R/∂x**
+
+    **Test:**
+    - ∂P/∂y = 2 sec²(x + y) tan(x + y) = ∂Q/∂x ✓
+    - ∂Q/∂z = −2yz/(y² + z²)² = ∂R/∂y ✓
+    - ∂P/∂z = 0 = ∂R/∂x ✓
+
+    So **F is conservative** (on a suitable domain with x > 0 and (y, z) ≠ (0, 0)).
+
+    **Potential function f (with ∇f = F):**
+
+    ∂f/∂x = ln x + sec²(x + y) ⇒ f = x ln x − x + tan(x + y) + g(y, z)
+
+    ∂f/∂y = sec²(x + y) + ∂g/∂y = sec²(x + y) + y/(y² + z²) ⇒ ∂g/∂y = y/(y² + z²) ⇒ g = ½ ln(y² + z²) + h(z)
+
+    ∂f/∂z = z/(y² + z²) + h′(z) = z/(y² + z²) ⇒ h′(z) = 0 ⇒ h = C
+
+    **f(x, y, z) = x ln x − x + tan(x + y) + ½ ln(y² + z²) + C**
+  steps:
+    - "**Step 1. Name the components.** P = ln x + sec²(x + y), Q = sec²(x + y) + y/(y² + z²), R = z/(y² + z²)."
+    - "**Step 2. Run the three cross-derivative checks.** P_y = Q_x = 2 sec²(x + y) tan(x + y). Q_z = R_y = −2yz/(y² + z²)². P_z = R_x = 0. All equal, so F is conservative."
+    - "**Step 3. Integrate P with respect to x.** f = x ln x − x + tan(x + y) + g(y, z)."
+    - "**Step 4. Match Q.** Differentiate f with respect to y and compare: g_y = y/(y² + z²), so g = ½ ln(y² + z²) + h(z)."
+    - "**Step 5. Match R.** Differentiating with respect to z already gives z/(y² + z²), so h is a constant. f = x ln x − x + tan(x + y) + ½ ln(y² + z²) + C."
+  more:
+    - |
+      **In simple words:** A conservative field is the slope (gradient) of some height function. First test whether such a function can exist (curl zero), then rebuild it by integrating one component at a time and fixing the leftover pieces.
+    - |
+      **Hook:** "Curl zero → path does not matter → potential exists."
+
+      **Check:** differentiate the final f with respect to x, y and z; you should get back P, Q and R exactly. This check takes 30 seconds and guarantees full marks.
+
+2021-152-q25:
+  a: |
+    *The second row of the permutation is damaged in the scan. It is read as p = (a b c d e → c d e a b), that is a → c, b → d, c → e, d → a, e → b. The same method applies to any other reading.*
+
+    **Cycle form:** a → c → e → b → d → a, so **p = (a c e b d)**, a 5-cycle. Its order is 5.
+
+    **Powers of p** (second rows; first row is a b c d e):
+
+    | Element | a | b | c | d | e | Cycle form |
+    |---|---|---|---|---|---|---|
+    | p | c | d | e | a | b | (a c e b d) |
+    | p² | e | a | b | c | d | (a e d c b) |
+    | p³ | b | c | d | e | a | (a b c d e) |
+    | p⁴ | d | e | a | b | c | (a d b e c) |
+    | p⁵ = I | a | b | c | d | e | identity |
+
+    **Cyclic group generated by p:** ⟨p⟩ = **{I, p, p², p³, p⁴}**, of order 5, isomorphic to Z₅.
+
+    **Inverses** (since pᵏ · p⁵⁻ᵏ = I):
+    - I⁻¹ = I
+    - **p⁻¹ = p⁴**
+    - **(p²)⁻¹ = p³**
+    - (p³)⁻¹ = p²
+    - (p⁴)⁻¹ = p
+  steps:
+    - "**Step 1. Write p as a cycle.** Follow a: a goes to c, c to e, e to b, b to d, d back to a. So p = (a c e b d), length 5."
+    - "**Step 2. Order of p.** A cycle of length 5 has order 5, so the group has 5 elements."
+    - "**Step 3. Compute p².** Apply p twice: a → c → e, b → d → a, c → e → b, d → a → c, e → b → d."
+    - "**Step 4. Compute p³ and p⁴** the same way, and confirm p⁵ returns every letter to itself."
+    - "**Step 5. Pair the inverses.** Powers that add to 5 undo each other: p with p⁴, p² with p³."
+  more:
+    - |
+      **In simple words:** Keep applying the same shuffle. After 5 goes everything is back where it started. The 5 different arrangements met on the way form the cyclic group.
+    - |
+      **Hook:** "In a cyclic group of order n, the inverse of pᵏ is pⁿ⁻ᵏ."
+
+      Because 5 is prime, every element other than the identity is a generator, and the group has no subgroups except {I} and itself.
+
+2021-152-q26:
+  a: |
+    *The subscript is unclear in the scan; it is read as Z₁₂. The same method (one subgroup for each divisor of n) works for any Zₙ.*
+
+    **The group Z₁₂:** Z₁₂ = {0, 1, 2, …, 11} under **addition modulo 12**.
+    - Identity 0; inverse of a is 12 − a.
+    - Abelian and **cyclic** of order 12, generated by 1.
+    - Generators: numbers coprime to 12, namely **1, 5, 7, 11** (φ(12) = 4).
+
+    **Subgroups:** every subgroup of a cyclic group is cyclic, and there is **exactly one subgroup for each divisor** of 12. Divisors: 1, 2, 3, 4, 6, 12.
+
+    | Subgroup | Elements | Order |
+    |---|---|---|
+    | ⟨1⟩ = Z₁₂ | 0, 1, 2, …, 11 | 12 |
+    | ⟨2⟩ | 0, 2, 4, 6, 8, 10 | 6 |
+    | ⟨3⟩ | 0, 3, 6, 9 | 4 |
+    | ⟨4⟩ | 0, 4, 8 | 3 |
+    | ⟨6⟩ | 0, 6 | 2 |
+    | ⟨0⟩ | 0 | 1 |
+
+    **Subgroup (lattice) diagram:**
+
+    ```
+              Z12 = <1>
+              /       \
+           <2>         <3>
+          /    \      /
+       <4>      <6>--
+          \     /
+           <0>
+    ```
+
+    Inclusions: ⟨4⟩ ⊂ ⟨2⟩; ⟨6⟩ ⊂ ⟨2⟩ and ⟨6⟩ ⊂ ⟨3⟩; ⟨2⟩ and ⟨3⟩ ⊂ Z₁₂; ⟨0⟩ lies in all. (⟨a⟩ ⊂ ⟨b⟩ exactly when b divides a.)
+  more:
+    - |
+      **In simple words:** Z₁₂ is clock arithmetic. Its subgroups are the sets of hours you land on when you jump in steps of 1, 2, 3, 4, 6 or 12. Each divisor of 12 gives one subgroup, and no others exist.
+    - |
+      **Hook:** "Divisors of n = subgroups of Zₙ." The subgroup diagram is the same picture as the divisor diagram of 12, turned upside down.
+
+      If the paper says Z₁₈: divisors 1, 2, 3, 6, 9, 18 give ⟨0⟩, ⟨9⟩, ⟨6⟩, ⟨3⟩, ⟨2⟩, Z₁₈.
+
+2021-152-q27:
+  a: |
+    *The expression is damaged in the scan. It is read as the standard limit **lim (x → 0) (tan x / x)^(1/x²)**. The alternative with sin x is given at the end.*
+
+    This is of the form 1^∞. Let L be the limit; take logs:
+
+    ln L = lim (x → 0) [ln(tan x / x)] / x²
+
+    Using the series tan x = x + x³/3 + …:
+
+    tan x / x = 1 + x²/3 + …
+
+    ln(tan x / x) = x²/3 + (higher powers of x)
+
+    ln L = lim (x²/3)/x² = 1/3
+
+    **L = e^(1/3)**
+
+    **Alternative:** lim (x → 0) (sin x / x)^(1/x²): sin x / x = 1 − x²/6 + …, so ln L = −1/6 and **L = e^(−1/6)**.
+  steps:
+    - "**Step 1. Identify the form.** tan x / x tends to 1 and 1/x² tends to infinity: the form 1 to the power infinity."
+    - "**Step 2. Take logarithms.** ln L = limit of ln(tan x / x) divided by x². This is now 0/0."
+    - "**Step 3. Expand.** tan x = x + x³/3 + …, so tan x / x = 1 + x²/3 + …"
+    - "**Step 4. Use ln(1 + u) ≈ u for small u.** ln(tan x / x) ≈ x²/3. Dividing by x² gives 1/3."
+    - "**Step 5. Undo the log.** L = e^(1/3), about 1.396."
+  more:
+    - |
+      **In simple words:** A base creeping towards 1 and a power racing to infinity fight each other. Taking logs turns the fight into an ordinary fraction that series (or L'Hospital's rule) can settle.
+    - |
+      **Shortcut:** for the form 1^∞, lim f^g = e^(lim g·(f − 1)). Here g(f − 1) = (1/x²)(x²/3) = 1/3 at once.
+
+      **Hook:** "1^∞ → take log, or use e^(g(f − 1))."
+
+2021-152-q28:
+  a: |
+    *The integrand is unclear in the scan. It is read as ∫₁³ (eˣ + 1) dx; the working for ∫₁³ (2x + 1) dx is also given.*
+
+    **Definition:** ∫ₐᵇ f(x) dx = lim (n → ∞) h Σᵢ₌₁ⁿ f(a + ih), where h = (b − a)/n.
+
+    Here a = 1, b = 3, so **h = 2/n** and nh = 2.
+
+    **For f(x) = eˣ + 1:**
+
+    Sum = h Σ [e^(1 + ih) + 1] = h·e·(eʰ + e²ʰ + … + eⁿʰ) + nh
+
+    The bracket is a GP: eʰ(eⁿʰ − 1)/(eʰ − 1). With nh = 2:
+
+    Sum = e(e² − 1) · eʰ · [h/(eʰ − 1)] + 2
+
+    As n → ∞, h → 0: eʰ → 1 and h/(eʰ − 1) → 1.
+
+    **∫₁³ (eˣ + 1) dx = e(e² − 1) + 2 = e³ − e + 2 ≈ 19.37**
+
+    **For f(x) = 2x + 1:**
+
+    Sum = h Σ [2(1 + ih) + 1] = h[3n + 2h · n(n + 1)/2] = 3nh + h²n(n + 1) = 6 + 4(1 + 1/n)
+
+    As n → ∞: **∫₁³ (2x + 1) dx = 6 + 4 = 10**
+
+    Both agree with direct integration.
+  steps:
+    - "**Step 1. Partition.** Divide the interval from 1 to 3 into n equal parts of width h = 2/n. Points: 1 + h, 1 + 2h, …, 1 + nh = 3."
+    - "**Step 2. Form the sum.** h times the sum of f(1 + ih) for i = 1 to n."
+    - "**Step 3. Sum the series.** For e to the x the terms form a geometric progression with ratio e to the h. For 2x + 1 use the sum of the first n numbers, n(n + 1)/2."
+    - "**Step 4. Replace nh by 2.** Exponential case: e(e² − 1) × e^h × h/(e^h − 1) + 2. Linear case: 6 + 4(1 + 1/n)."
+    - "**Step 5. Take the limit.** h/(e^h − 1) tends to 1, giving e³ − e + 2. In the linear case 1/n tends to 0, giving 10."
+  more:
+    - |
+      **In simple words:** Cut the area into n thin rectangles, add their areas, and let the rectangles get thinner and thinner. The limit of that total is the integral.
+    - |
+      **Two limits to remember:** lim (h → 0) (eʰ − 1)/h = 1 and Σ i = n(n + 1)/2. Almost every "limit of sums" question uses one of them.
+
+      **Hook:** "h Σ f(a + ih), then nh = b − a."
+
+2021-152-q29:
+  a: |
+    *The numerator is unreadable in the scan; the denominator is read as z(z² + 1). The answer is given for a general analytic numerator N(z), then for two likely cases.*
+
+    **I = ∮_C N(z) / [z(z² + 1)] dz, C: |z| = 2, anticlockwise.**
+
+    **Singularities:** z = 0, z = i, z = −i (simple poles). All three lie inside |z| = 2.
+
+    **Residues:**
+    - at z = 0: N(0)/(0 + 1) = **N(0)**
+    - at z = i: N(i)/[i · 2i] = **−N(i)/2**
+    - at z = −i: N(−i)/[(−i)(−2i)] = **−N(−i)/2**
+
+    **Cauchy's residue theorem:** I = 2πi × (sum of residues inside C)
+
+    **I = 2πi [N(0) − ½N(i) − ½N(−i)]**
+
+    **Cases:**
+    - N(z) = 1: I = 2πi [1 − ½ − ½] = **0**
+    - N(z) = eᶻ: I = 2πi [1 − (eⁱ + e⁻ⁱ)/2] = **2πi (1 − cos 1)**
+  steps:
+    - "**Step 1. Find the poles.** z(z² + 1) = 0 gives z = 0, i and −i."
+    - "**Step 2. Check which lie inside.** Each has modulus 0 or 1, less than the radius 2. All three are inside."
+    - "**Step 3. Residue at a simple pole.** Multiply by (z − pole) and substitute. At 0: N(0). At i: N(i)/(i × 2i) = −N(i)/2. At −i: −N(−i)/2."
+    - "**Step 4. Apply the residue theorem.** Integral = 2πi times the sum of the residues."
+    - "**Step 5. Substitute the numerator.** For N = 1 the sum is 1 − 1/2 − 1/2 = 0, so the integral is 0. For N = e^z it is 2πi(1 − cos 1)."
+  more:
+    - |
+      **In simple words:** A closed contour integral only "feels" the poles trapped inside it. Find each pole's residue, add them, multiply by 2πi.
+    - |
+      **Hook:** "Integral = 2πi × sum of residues inside."
+
+      **Shortcut for simple poles:** residue of N(z)/D(z) at a simple zero z₀ of D is N(z₀)/D′(z₀). Here D′(z) = 3z² + 1, giving 1, −½, −½ times N at each pole, as above.
+
+2021-152-q30:
+  a: |
+    *Read as: x³y‴ + x²y″ − 2xy′ + 2y = 0 (a Cauchy–Euler equation).*
+
+    Try **y = xᵐ**:
+    - xy′ = m xᵐ
+    - x²y″ = m(m − 1) xᵐ
+    - x³y‴ = m(m − 1)(m − 2) xᵐ
+
+    **Auxiliary equation:**
+
+    m(m − 1)(m − 2) + m(m − 1) − 2m + 2 = 0
+
+    (m − 1)[m(m − 2) + m − 2] = 0
+
+    (m − 1)(m² − m − 2) = 0
+
+    **(m − 1)(m − 2)(m + 1) = 0 ⇒ m = 1, 2, −1**
+
+    **General solution:**
+
+    **y = c₁x + c₂x² + c₃/x**
+
+    (Equivalent method: put x = eᵗ, D = d/dt; the equation becomes [D(D − 1)(D − 2) + D(D − 1) − 2D + 2]y = 0 with the same roots.)
+
+    **Check with y = x²:** 0 + x²(2) − 2x(2x) + 2x² = 0 ✓
+  steps:
+    - "**Step 1. Recognise the type.** Each derivative is multiplied by the same power of x as its order: a Cauchy–Euler (homogeneous linear) equation."
+    - "**Step 2. Substitute y = x to the power m.** The three derivative terms become m(m − 1)(m − 2), m(m − 1) and m, each times x to the m."
+    - "**Step 3. Form the auxiliary equation.** m(m − 1)(m − 2) + m(m − 1) − 2m + 2 = 0."
+    - "**Step 4. Factorise.** Take (m − 1) common: (m − 1)(m² − m − 2) = (m − 1)(m − 2)(m + 1). Roots 1, 2 and −1."
+    - "**Step 5. Write the solution.** y = c₁x + c₂x² + c₃/x."
+  more:
+    - |
+      **In simple words:** When every term has matching powers of x and orders of derivative, powers of x are the natural solutions. Guess y = xᵐ and the differential equation collapses to an ordinary polynomial in m.
+    - |
+      **Hook:** "Constant coefficients → try e^(mx). Cauchy–Euler → try xᵐ."
+
+      If a root repeats, multiply by log x (for example xᵐ and xᵐ log x), just as repeated roots give x·e^(mx) in the constant-coefficient case.
+
+2021-152-q31:
+  a: |
+    **Equation (Hermite's equation):** y″ − 2xy′ + 2py = 0. x = 0 is an ordinary point, so assume
+
+    **y = Σ aₙxⁿ** (n = 0 to ∞)
+
+    y′ = Σ n aₙxⁿ⁻¹, y″ = Σ n(n − 1)aₙxⁿ⁻²
+
+    Substituting and collecting the coefficient of xⁿ:
+
+    (n + 2)(n + 1)aₙ₊₂ − 2n aₙ + 2p aₙ = 0
+
+    **Recurrence relation: aₙ₊₂ = −2(p − n) aₙ / [(n + 1)(n + 2)]**
+
+    **Even coefficients (from a₀):**
+    - a₂ = −(2p/2!) a₀
+    - a₄ = (2² p(p − 2)/4!) a₀
+    - a₆ = −(2³ p(p − 2)(p − 4)/6!) a₀
+
+    **Odd coefficients (from a₁):**
+    - a₃ = −(2(p − 1)/3!) a₁
+    - a₅ = (2² (p − 1)(p − 3)/5!) a₁
+    - a₇ = −(2³ (p − 1)(p − 3)(p − 5)/7!) a₁
+
+    **Two linearly independent solutions:**
+
+    **y₁ = 1 − (2p/2!)x² + (2²p(p − 2)/4!)x⁴ − (2³p(p − 2)(p − 4)/6!)x⁶ + …**
+
+    **y₂ = x − (2(p − 1)/3!)x³ + (2²(p − 1)(p − 3)/5!)x⁵ − (2³(p − 1)(p − 3)(p − 5)/7!)x⁷ + …**
+
+    General solution: y = a₀y₁ + a₁y₂. They are independent because y₁ is even (starts with 1) and y₂ is odd (starts with x). Both converge for all x.
+
+    **Note:** if p is a non-negative integer, one of the series terminates and gives the **Hermite polynomial** of degree p.
+  steps:
+    - "**Step 1. Assume a power series.** y = sum of aₙ xⁿ, valid because x = 0 is an ordinary point."
+    - "**Step 2. Differentiate and substitute.** Put the series for y, y′ and y″ into the equation and shift indices so that every term carries xⁿ."
+    - "**Step 3. Equate the coefficient of xⁿ to zero.** (n + 2)(n + 1) aₙ₊₂ − 2n aₙ + 2p aₙ = 0."
+    - "**Step 4. Recurrence.** aₙ₊₂ = −2(p − n) aₙ / [(n + 1)(n + 2)]. It links every coefficient to the one two places before."
+    - "**Step 5. Build two series.** Start from a₀ for the even series y₁ and from a₁ for the odd series y₂. y = a₀ y₁ + a₁ y₂."
+  more:
+    - |
+      **In simple words:** Pretend the answer is an endless polynomial, plug it in, and make each power of x balance. This gives a rule that hands you each coefficient from an earlier one. Two free starting numbers (a₀ and a₁) give two independent solutions.
+    - |
+      **Example:** with p = 2, a₄ contains the factor (p − 2) = 0, so y₁ stops at 1 − 2x². Multiplying by −2 gives the Hermite polynomial H₂(x) = 4x² − 2.
+
+      **Hook:** "Recurrence jumps by two → one even series, one odd series."
+
+2021-152-q32:
+  a: |
+    *The integrand is cut off in the scan. It is read as the standard problem: **P.V. ∫ (−∞ to ∞) x sin x / (x² + 2x + 2) dx**. The result for x² + a² is given at the end.*
+
+    **Consider** f(z) = z e^(iz) / (z² + 2z + 2), and integrate round the contour made of the real axis from −R to R and the upper semicircle C_R.
+
+    **Poles:** z² + 2z + 2 = 0 ⇒ z = −1 ± i. Only **z₁ = −1 + i** lies in the upper half plane (a simple pole).
+
+    **Residue at z₁:**
+
+    Res = z₁ e^(iz₁) / (z₁ − z̄₁) = (−1 + i) e^(i(−1 + i)) / (2i) = (−1 + i) e^(−1) e^(−i) / (2i)
+
+    **By the residue theorem:**
+
+    ∫₋ᴿᴿ f(x) dx + ∫_(C_R) f(z) dz = 2πi × Res = π (−1 + i) e^(−1) e^(−i)
+
+    **Semicircle:** z/(z² + 2z + 2) → 0 uniformly as R → ∞, so by **Jordan's lemma** the integral over C_R → 0.
+
+    **Hence:** P.V. ∫ x e^(ix)/(x² + 2x + 2) dx = (π/e)(−1 + i)(cos 1 − i sin 1)
+    = (π/e)[(sin 1 − cos 1) + i(sin 1 + cos 1)]
+
+    **Equating imaginary parts:**
+
+    **P.V. ∫ (−∞ to ∞) x sin x / (x² + 2x + 2) dx = (π/e)(sin 1 + cos 1) ≈ 1.597**
+
+    (Real parts give ∫ x cos x/(x² + 2x + 2) dx = (π/e)(sin 1 − cos 1).)
+
+    **If the denominator is x² + a² (a > 0):** pole at ia, residue e^(−a)/2, and ∫ x sin x/(x² + a²) dx = **π e^(−a)**.
+  steps:
+    - "**Step 1. Replace sin x by the exponential.** Work with f(z) = z e^(iz)/(z² + 2z + 2); the wanted integral is the imaginary part."
+    - "**Step 2. Find the poles.** z = −1 + i and z = −1 − i. Only −1 + i is in the upper half plane."
+    - "**Step 3. Residue.** Value of z e^(iz) at the pole divided by the derivative of the denominator (2z + 2 = 2i): (−1 + i) e^(−1 − i)/(2i)."
+    - "**Step 4. Close the contour.** By Jordan's lemma the big semicircle contributes nothing as R grows. So the real-line integral equals 2πi × residue = (π/e)(−1 + i)(cos 1 − i sin 1)."
+    - "**Step 5. Take the imaginary part.** (π/e)(sin 1 + cos 1), about 1.597."
+  more:
+    - |
+      **In simple words:** A hard real integral is turned into a loop in the complex plane. The curved part of the loop dies away, so the straight part (the integral you want) equals 2πi times the residue at the single pole inside.
+    - |
+      **Why "principal value"?** x sin x/(x² + 2x + 2) falls off only like 1/x, so the integral is taken symmetrically from −R to R before letting R → ∞.
+
+      **Hook:** "sin or cos on the real line → use e^(iz), close upstairs, Jordan kills the arc."

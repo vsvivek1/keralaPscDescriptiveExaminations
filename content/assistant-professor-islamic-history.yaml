@@ -1,0 +1,41 @@
+course: Assistant Professor - Islamic History
+exam_pattern: >-
+  Assistant Professor (Collegiate Education) descriptive paper: about 20
+  questions of 3, 5 and 8 marks on the subject at postgraduate (NET) level,
+  sometimes with research methodology and higher-education pedagogy.
+topics:
+  - name: "Early Islam and Islamic thought"
+    mnemonic: "The four rightly guided caliphs in order - Abu Bakr, Umar, Uthman, Ali: 'A U U A'. The five pillars - Shahada, Salat, Zakat, Sawm, Hajj: 'Say, Pray, Pay, Fast, Travel'."
+    keywords: [hudaybiyah, hadith, ahadith, shura, umar, umer, 'mu''?tazal', ashar, gazzali, ghazali, ibn sina, 'ma''?mun', manazir, maarif]
+    points:
+      - "Treaty of Hudaybiyah (628): truce of 10 years; seemed unfavourable but gave recognition, peace for preaching → conquest of Mecca (630) – 'clear victory' (Quran 48:1)."
+      - "Hadith by authenticity: Sahih (sound), Hasan (good), Da'if (weak)."
+      - "Shura under Umar: consultative council of senior companions; Majlis-ash-Shura for policy, election of successor (six-member committee)."
+      - "Mu'tazila (reason, created Quran, free will) vs Ash'ari (middle path, divine will, uncreated Quran); al-Ghazali reconciled orthodoxy and Sufism (Ihya), critiqued philosophers (Tahafut)."
+      - "Al-Ma'mun's Bayt al-Hikma: translation of Greek works → transmitted to Europe via Spain/Sicily."
+      - "Ibn al-Haytham's Kitab al-Manazir (Book of Optics): experimental method, vision theory."
+    mindmap:
+      Prophet's era: [Hudaybiyah, Hadith]
+      Caliphate: [Shura, Abbasid renaissance]
+      Thought: [Mu'tazila, Ash'ari, Ghazali, Ibn Sina]
+  - name: "Medieval India and the Muslim world"
+    mnemonic: "Four Sunni schools of law by founder - Hanafi, Maliki, Shafi'i, Hanbali, with Hanafi dominant in India; and the Sufi silsilas that mattered here - Chishti, Suhrawardi, Qadiri, Naqshbandi: 'Chishti Came, Suhrawardi Settled, Qadiri Quietly, Naqshbandi Narrowly'."
+    keywords: [musamman burj, humayun nama, aurangazeb, aurangzeb, shahanshah, buyid, sanusi, iran, ajax, israel]
+    points:
+      - "Humayun Nama (Gulbadan Begum): first-hand account of Babur and Humayun's court and women's lives."
+      - "Musamman Burj (Agra Fort): octagonal tower built by Shah Jahan; jharokha darshan; Shah Jahan's captivity and death."
+      - "Sanusi movement (Libya, 1837): reformist Sufi order, resisted Italian colonialism (Omar Mukhtar)."
+      - "Operation Ajax (1953): CIA–MI6 coup against Mossadegh after oil nationalisation; restored the Shah."
+    mindmap:
+      Mughals: [Humayun Nama, Shah Jahan, Aurangzeb]
+      Modern Muslim world: [Sanusi, Iran 1953, Israel's formation]
+  - name: "Kerala Muslims and historiography"
+    mnemonic: "Kerala's Muslim history in four turning points - Malik Dinar's early mosques, the Zamorin and the Marakkar naval resistance to the Portuguese, the Mappila outbreaks ending in Malabar 1921, and the reform movement from Vakkom Moulavi and Makti Thangal onward: 'Trade, Resistance, Revolt, Reform'."
+    keywords: [kerala, renaissance, 'al-?islam', mayinkutty, thafseer, sayyid, sir syed, research design]
+    points:
+      - "Al-Islam (1918, Vakkom Moulavi): reformist Arabi-Malayalam journal; Muslim renaissance in Kerala."
+      - "Mayinkutty Elaya: Tarjamathu Tafsiril Quran – first Malayalam (Arabi-Malayalam) Quran translation with commentary."
+      - "Sir Syed Ahmad Khan as historian: Asar-us-Sanadid, editions of Ain-i-Akbari, Tuzuk-i-Jahangiri; Causes of the Indian Revolt."
+    mindmap:
+      Kerala: [Vakkom Moulavi, Al-Islam, Arabi-Malayalam]
+      Historians: [Sir Syed]

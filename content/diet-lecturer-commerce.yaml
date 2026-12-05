@@ -1,0 +1,21 @@
+course: DIET Lecturer - Commerce
+exam_pattern: >-
+  DIET Lecturer paper (about 20 questions, 3-8 marks): questions 1-10 on
+  education (psychology, ICT, research, society, teaching, assessment) common
+  to all DIET subjects, then subject content and its pedagogy.
+include: [_shared/teacher-education.yaml]
+topics:
+  - name: "Commerce pedagogy and curriculum"
+    keywords: [commerce, item analysis, outcome based, cipp, group investigation, jigsaw, peer assessment, entrepreneur, blended, four quadrant, e-content]
+    points:
+      - "Item analysis: difficulty index (p = R/N), discrimination index (D = (RU − RL)/n); retain items with p 0.25–0.75 and D > 0.3."
+      - "CIPP model (Stufflebeam): Context, Input, Process, Product evaluation – decision-oriented."
+      - "Group investigation (Thelen; Sharan): identify topic and form groups → plan → investigate → prepare report → present → evaluate."
+      - "Jigsaw (Aronson): home groups → expert groups study one part → return and teach."
+      - "Four-quadrant e-content (UGC/SWAYAM): e-tutorial (video), e-content (text), web resources, self-assessment."
+      - "Entrepreneurial competencies (McClelland): initiative, opportunity seeking, persistence, risk-taking, planning, information seeking, persuasion, self-confidence."
+    mnemonic: "CIPP = Context, Input, Process, Product."
+    mindmap:
+      Curriculum: [OBE, CIPP]
+      Strategies: [jigsaw, group investigation, blended]
+      Assessment: [item analysis, peer assessment]

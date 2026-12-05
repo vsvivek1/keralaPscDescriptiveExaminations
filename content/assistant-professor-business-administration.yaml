@@ -1,0 +1,41 @@
+course: Assistant Professor - Business Administration
+exam_pattern: >-
+  Assistant Professor (Collegiate Education) descriptive paper: about 20
+  questions of 3, 5 and 8 marks on the subject at postgraduate (NET) level,
+  sometimes with research methodology and higher-education pedagogy.
+topics:
+  - name: "Management, HR and organisational behaviour"
+    keywords: [vroom, expectancy, motivation, decision making, job analysis, recruitment, workplace accident, ethic]
+    points:
+      - "Vroom's expectancy theory: Motivation = Expectancy (effort→performance) × Instrumentality (performance→reward) × Valence (value of reward)."
+      - "Rational decision model: define problem → identify criteria → weigh criteria → generate alternatives → evaluate → choose → implement → review."
+      - "Job analysis: job description + job specification; methods – observation, interview, questionnaire, critical incidents; base for recruitment, selection, appraisal."
+    mnemonic: "Vroom 'E × I × V'."
+    mindmap:
+      Motivation: [Vroom, Maslow, Herzberg]
+      Decisions: [rational model, bounded rationality]
+      HR: [job analysis, safety]
+  - name: "Operations and quality"
+    mnemonic: "Deming's improvement loop is PDCA - Plan, Do, Check, Act - and his quality chain reads 'improve quality, costs fall, productivity rises, market grows, you stay in business'. Six Sigma's own loop is DMAIC: Define, Measure, Analyse, Improve, Control."
+    keywords: [control chart, mrp, material requirement, tqm, total quality, simulation]
+    points:
+      - "Control charts: X̄ and R (variables), p, np, c (attributes); UCL/LCL = mean ± 3σ."
+      - "MRP inputs: master production schedule, bill of materials, inventory status file; needs accurate data, lead times, computer system."
+      - "TQM elements: customer focus, continuous improvement (kaizen), employee involvement, process approach, fact-based decisions, supplier partnership."
+      - "Simulation steps: define problem → build model → validate → design experiments → run → analyse → implement."
+    mindmap:
+      Quality: [control charts, TQM]
+      Planning: [MRP, simulation]
+  - name: "Finance, marketing, IT and research"
+    mnemonic: "Marketing's 4 Ps became 7 for services by adding People, Process and Physical evidence: 'Product, Price, Place, Promotion, People, Process, Proof'. In finance, remember that value comes from discounted future cash flow, so every valuation question is really a question about the discount rate."
+    keywords: [time value, covariance, correlation, information system, systems development, sdlc, security, public relations, marketing, apa, bibliography, measurement]
+    points:
+      - "Time value of money: PV = FV/(1+r)ⁿ; basis for NPV, IRR."
+      - "Covariance (direction, unit-dependent) vs correlation (standardised, −1 to +1)."
+      - "SDLC: planning, analysis, design, development, testing, implementation, maintenance."
+      - "Tests of sound measurement: validity, reliability, practicality."
+      - "APA journal reference: Author, A. A. (Year). Title of article. Journal Name, volume(issue), pages. https://doi.org/..."
+    mindmap:
+      Finance: [time value, risk]
+      IT: [MIS roles, SDLC, security]
+      Research: [measurement, APA]

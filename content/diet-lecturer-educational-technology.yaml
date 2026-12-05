@@ -1,0 +1,20 @@
+course: DIET Lecturer - Educational Technology
+exam_pattern: >-
+  DIET Lecturer paper (about 20 questions, 3-8 marks): questions 1-10 on
+  education (psychology, ICT, research, society, teaching, assessment) common
+  to all DIET subjects, then subject content and its pedagogy.
+include: [_shared/teacher-education.yaml]
+topics:
+  - name: "Educational technology: concepts and approaches"
+    keywords: [instructional technology, teaching technology, hardware approach, software approach, keller, teleconferenc, edgar dale, cone, systems approach, addie, blog, scope]
+    points:
+      - "Hardware approach (machines – projectors, computers; Silverman's 'relative ET') vs software approach (psychology-based instructional design – programmed learning)."
+      - "Keller Plan (PSI, 1968): self-paced units, mastery requirement, proctors, lectures for motivation, written materials."
+      - "Edgar Dale's Cone of Experience: enactive (direct experience), iconic (pictures, films), symbolic (words) – from concrete to abstract."
+      - "Systems approach: input–process–output with feedback; advantages – clear objectives, efficient resources, continuous improvement."
+      - "ADDIE: Analysis, Design, Development, Implementation, Evaluation."
+    mnemonic: "ADDIE = Analyse, Design, Develop, Implement, Evaluate."
+    mindmap:
+      Approaches: [hardware, software, systems]
+      Models: [ADDIE, Keller plan, Dale's cone]
+      Media: [teleconferencing, blogs]

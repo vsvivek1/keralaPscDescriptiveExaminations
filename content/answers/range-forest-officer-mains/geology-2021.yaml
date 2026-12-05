@@ -1,0 +1,1267 @@
+2021-158-q1:
+  a: |
+    The **rock cycle** is the continuous process by which the three types of rocks, **igneous, sedimentary and metamorphic**, are **transformed from one type into another** through geological processes over time.
+
+    - **Magma** cools and crystallises → **igneous rocks**.
+    - Weathering, erosion, transport, deposition and lithification of any rock → **sedimentary rocks**.
+    - Heat and pressure on any rock → **metamorphic rocks**.
+    - Melting of any rock → magma again.
+
+    The concept was first put forward by **James Hutton**. It is driven by the Earth's internal heat and by solar energy (through the water cycle).
+  more:
+    - |
+      **In simple words:** Rocks are recycled. Molten rock hardens, breaks down into sand and mud, gets pressed into new rock, is cooked and squeezed deep underground, and may melt again. No rock stays the same for ever.
+    - |
+      **Hook:** "**M**elt → **I**gneous → **S**ediment → **M**etamorphic → **M**elt." Any rock can become any other rock: there are short cuts in every direction.
+
+2021-158-q2:
+  a: |
+    **Artesian aquifers** are **confined aquifers** in which groundwater is held **under pressure** between two impermeable layers (aquicludes), so that when a well is drilled into them the **water rises above the top of the aquifer** on its own.
+
+    - Conditions: an inclined or basin-shaped permeable bed (e.g. sandstone) **sandwiched between impermeable beds** (clay, shale), exposed to rainfall at a higher **recharge area**.
+    - The level to which water rises is the **piezometric (potentiometric) surface**.
+    - If this surface is above ground level, water flows out without pumping: a **flowing artesian well**.
+
+    Named after Artois in France. Example: the Great Artesian Basin of Australia; in Kerala, the Tertiary (Warkalli, Vaikom) aquifers of Alappuzha.
+  more:
+    - |
+      **In simple words:** It is underground water trapped between two watertight layers, with its intake on higher ground. The weight of water behind it pushes, so when you bore a hole the water climbs up by itself, sometimes gushing out like a fountain.
+    - |
+      **Hook:** Think of a tilted, squeezed water pipe: punch a hole at the low end and water squirts out. "Confined + pressure = artesian."
+
+2021-158-q3:
+  a: |
+    **Normal class of the isometric (cubic) system** = **galena type** (hexoctahedral class, 4/m 3̄ 2/m). It has the **highest symmetry** of all crystal classes.
+
+    **Crystallographic axes:** three equal axes at right angles (a₁ = a₂ = a₃; α = β = γ = 90°).
+
+    **Symmetry elements:**
+    - **Axes of symmetry: 13** → 3 of four-fold (tetrad, the crystallographic axes), 4 of three-fold (triad, through opposite corners of the cube), 6 of two-fold (diad, through mid-points of opposite edges).
+    - **Planes of symmetry: 9** → 3 axial (principal) planes + 6 diagonal planes.
+    - **Centre of symmetry:** present.
+
+    **Forms (seven):**
+
+    | Form | Faces | Symbol |
+    |---|---|---|
+    | Cube (hexahedron) | 6 | {100} |
+    | Octahedron | 8 | {111} |
+    | Rhombdodecahedron | 12 | {110} |
+    | Tetrahexahedron | 24 | {hk0} e.g. {210} |
+    | Trisoctahedron | 24 | {hhl} e.g. {221} |
+    | Trapezohedron | 24 | {hll} e.g. {211} |
+    | Hexoctahedron | 48 | {hkl} e.g. {321} |
+
+    **Minerals:** galena, halite, fluorite, garnet, magnetite, spinel, diamond.
+  more:
+    - |
+      **In simple words:** This is the most symmetrical crystal group: the cube and its relatives. You can turn it or mirror it in many ways (13 axes, 9 planes, a centre) and it looks the same. Its seven shapes range from the 6-faced cube to a 48-faced form.
+    - |
+      **Hook:** Symmetry "**13-9-1**" (axes 3 + 4 + 6, planes 3 + 6, centre). Face counts: **6, 8, 12, 24, 24, 24, 48**. Galena cubes, garnet dodecahedra and magnetite octahedra are the classic examples.
+
+2021-158-q4:
+  a: |
+    *The scan merges Questions 4 and 5. Both are answered.*
+
+    **Q4. Syngenetic and epigenetic mineral deposits**
+
+    | Syngenetic deposits | Epigenetic deposits |
+    |---|---|
+    | Formed **at the same time as the enclosing (host) rock**, by the same process | Formed **later than the host rock**, introduced into it from outside |
+    | Usually layered and conformable with the host rock | Usually cut across the host rock as veins, lodes and replacement bodies |
+    | Examples: **magmatic segregations** (chromite), **sedimentary deposits** (banded iron formation, limestone, coal, placers) | Examples: **hydrothermal veins** (gold–quartz veins of Kolar, lead–zinc veins), contact metasomatic (skarn) deposits |
+
+    **Q5. Anticline and syncline**
+
+    | Anticline | Syncline |
+    |---|---|
+    | An **up-fold** (arch): convex upwards | A **down-fold** (trough): concave upwards |
+    | Limbs **dip away from** the axial plane (hinge) | Limbs **dip towards** the axial plane |
+    | **Oldest rocks in the core** (centre) | **Youngest rocks in the core** |
+    | After erosion, older beds are exposed at the centre | After erosion, younger beds are at the centre |
+    | Traps petroleum and gas at the crest | Often holds groundwater; forms basins |
+  more:
+    - |
+      **In simple words:** "Syn" means together: ore born with the rock. "Epi" means upon or after: ore that came in later through cracks. An anticline is a rock arch; a syncline is a rock trough.
+    - |
+      **Hook:** "**A**nticline = **A**rch, shaped like the letter **A**, old rocks inside. **S**yncline = **S**ink, shaped like a **S**mile, young rocks inside."
+
+2021-158-q6:
+  a: |
+    The **hypothesis of sea-floor spreading** was proposed by **Harry H. Hess (1960–62)**; the name was coined by **Robert Dietz (1961)**.
+
+    **Main ideas:**
+    1. **New oceanic crust is created at mid-oceanic ridges.** Hot mantle material rises beneath the ridge (rising limbs of **convection currents**), and basaltic magma erupts along the central rift.
+    2. The new crust **moves away on both sides** of the ridge, like a conveyor belt, at a few centimetres per year.
+    3. The older crust is **destroyed at deep-sea trenches**, where it sinks back into the mantle (**subduction**). So the Earth does not expand.
+    4. The continents are carried passively on the moving material.
+
+    **Evidence:**
+    - **Age of ocean-floor rocks:** youngest at the ridge crest and progressively older away from it, symmetrical on both sides; nowhere older than about 180–200 million years.
+    - **Magnetic anomalies (Vine and Matthews, 1963; Morley):** symmetrical **stripes of normal and reversed magnetism** parallel to the ridge, recording reversals of the Earth's field as crust formed.
+    - **Sediment thickness:** almost none at the ridge, thickening away from it.
+    - **High heat flow** and shallow earthquakes at ridges; deep earthquakes at trenches (Benioff zone).
+    - Deep-sea drilling results (Glomar Challenger).
+
+    **Significance:** it supplied the mechanism that Wegener's continental drift lacked, and led to the theory of **plate tectonics**.
+  more:
+    - |
+      **In simple words:** The ocean floor is made like a two-way conveyor belt. Lava wells up along a crack in the middle of the ocean, hardens into new floor, and is pushed aside as more lava comes up. Far away, the old floor dives back into the Earth at the trenches.
+    - |
+      **Hook:** "Born at ridges, dies at trenches." Proof in three words: **age, stripes, sediment** (all symmetrical about the ridge). Hess called his paper "geopoetry".
+
+2021-158-q7:
+  a: |
+    The material carried by a stream is its **load**. Streams transport sediment in the following ways:
+
+    **1. Solution (dissolved load)**
+    - Soluble minerals (carbonates, chlorides, sulphates of Ca, Na, Mg, K) are carried **dissolved in the water**, invisible; derived mostly from chemical weathering and groundwater.
+
+    **2. Suspension (suspended load)**
+    - Fine particles of **silt and clay** are carried **within the body of the water**, held up by turbulence. It makes the water muddy and usually forms the **largest part** of the load.
+
+    **3. Saltation**
+    - **Sand-sized** grains move by **jumping or bouncing** along the bed in short leaps; they are lifted by turbulence and fall back.
+
+    **4. Traction (bed load)**
+    - **Coarse material (gravel, pebbles, boulders)** is **rolled, pushed or dragged** along the stream bed by the force of the water. Saltation and traction together make the **bed load**.
+
+    (Light material may also be carried by **flotation**.)
+
+    **Related terms:**
+    - **Competence:** the largest particle size a stream can move; rises steeply with velocity.
+    - **Capacity:** the total load a stream can carry; depends on discharge and velocity.
+    - Hjulström's curve relates velocity to erosion, transport and deposition of different grain sizes.
+  more:
+    - |
+      **In simple words:** A river carries its cargo in four ways: dissolved like sugar in tea, floating in the water as mud, hopping along the bottom as sand, and rolling along the bottom as pebbles.
+    - |
+      **Hook: "S-S-S-T"** → **S**olution (dissolved), **S**uspension (floating fines), **S**altation (jumping sand), **T**raction (rolling stones). From lightest to heaviest.
+
+2021-158-q8:
+  a: |
+    **Seismic waves** are elastic waves produced by earthquakes (or explosions) that travel through the Earth. Two groups:
+
+    **A. Body waves** (travel through the interior)
+
+    **1. P-waves (primary, longitudinal, compressional, "push–pull")**
+    - Particles vibrate **parallel to the direction of travel**, like sound.
+    - **Fastest** (about 5.5–7 km/s in the crust; up to 13 km/s in the lower mantle); arrive first.
+    - Travel through **solids, liquids and gases**.
+
+    **2. S-waves (secondary, transverse, shear, "shake")**
+    - Particles vibrate **at right angles to the direction of travel**.
+    - Slower (about 3–4 km/s in the crust); arrive second.
+    - Travel **only through solids**; they cannot pass through the liquid outer core.
+
+    **B. Surface waves (L-waves, long waves)** (travel along the surface; slowest, largest amplitude, **most destructive**)
+
+    **3. Love waves**
+    - Horizontal, side-to-side shearing motion at right angles to the direction of travel; faster of the two.
+
+    **4. Rayleigh waves**
+    - Ground particles move in a **backward (retrograde) elliptical orbit** in a vertical plane, like an ocean roll; slowest.
+
+    ```
+    Direction of travel  ------------------------>
+    P wave :  |||  | | |  |||  | | |   (push-pull along path)
+    S wave :  ~~~~/\~~~~/\~~~~         (up-down or side-to-side)
+    Love   :  <-> <-> <->  sideways shear at the surface
+    Rayleigh: ( ) ( ) ( )  rolling ellipses at the surface
+    ```
+
+    **Use:** the time gap between P and S arrivals gives the distance to the epicentre. The **S-wave shadow zone** (beyond 103°) shows the outer core is liquid; the **P-wave shadow zone** (103°–142°) shows refraction at the core.
+  more:
+    - |
+      **In simple words:** An earthquake sends out fast "push" waves and slower "shake" waves through the Earth, and then rolling and swaying waves along the ground. The surface waves come last but do the most damage.
+    - |
+      **Hook:** "**P** = **P**rimary, **P**ush, **P**asses through everything. **S** = **S**econdary, **S**hake, **S**olids only. **L** = **L**ast, **L**arge, **L**ethal."
+
+2021-158-q9:
+  a: |
+    The **Tertiary formations of Kerala** are sedimentary rocks of **Mio-Pliocene** age (Neogene) lying unconformably over the Precambrian crystalline basement, along the coastal belt. They occur in two main basins: the **south Kerala basin** between Thiruvananthapuram and Ponnani (best developed between **Varkala and Kollam, and at Alappuzha in the subsurface**) and the **north Kerala basin** between Kannur and Kasaragod.
+
+    **Succession (oldest to youngest):**
+
+    **1. Vaikom Formation**
+    - Coarse sandstones, gravels and clays with thin **lignite** seams; mostly subsurface; a good aquifer.
+
+    **2. Quilon Formation** (Lower Miocene; **marine**)
+    - **Fossiliferous limestone**, calcareous and sandy clays, with marine fossils (foraminifera, corals, molluscs, echinoids).
+    - Type area: **Padappakkara** near Kollam; also at Paravur, Edava.
+
+    **3. Warkalli (Varkala) Formation** (Upper Miocene to Pliocene; **continental/lagoonal**)
+    - **Variegated sandstones and clays**, white plastic and **china clay (kaolin)**, **carbonaceous clays with lignite seams**, with **pyrite/marcasite** nodules, capped by laterite.
+    - Type section: the sea **cliff at Varkala**; also Kundara (china clay), Kannur (Pazhayangadi).
+
+    (Some schemes add the Alleppey Formation at the base in the subsurface.)
+
+    **Laterite** caps the sequence; Quaternary sands and alluvium lie above.
+
+    **Economic importance:**
+    - **China clay** of Kundara and Thonnakkal (ceramics, paper).
+    - **Lignite** (minor), limestone of the Quilon beds, glass sands.
+    - **Groundwater:** the Warkalli and Vaikom sandstones are the main **confined aquifers** of the coastal belt.
+    - The **Varkala cliff** is a National Geological Monument and a geo-heritage site.
+  more:
+    - |
+      **In simple words:** Along the Kerala coast, on top of the very old hard rocks, lie younger soft layers of sand, clay, a little brown coal and shelly limestone. The limestone (Quilon beds) was laid down in the sea; the coloured sands and clays above (Warkalli beds) were laid down near the shore. You can see them in the red cliffs at Varkala.
+    - |
+      **Hook:** Bottom to top "**V-Q-W**": **V**aikom (sand, water), **Q**uilon (sea limestone with fossils, Padappakkara), **W**arkalli (cliff, clay, lignite). "Quilon = marine, Warkalli = land-derived."
+
+2021-158-q10:
+  a: |
+    **Trilobites** are extinct **marine arthropods** (class Trilobita) of the **Palaeozoic** era (Cambrian to Permian); excellent index fossils of the Cambrian and Ordovician. The body is covered by a chitinous, calcified **dorsal exoskeleton (carapace)**.
+
+    The name means **"three-lobed"**: the body is divided **lengthwise** by two axial furrows into a central **axial lobe** and two side **pleural lobes**. It is also divided **crosswise** into three parts:
+
+    **1. Cephalon (head shield)**
+    - Semicircular. The raised central part is the **glabella**, usually with glabellar furrows.
+    - On either side lie the **cheeks (genae)**, divided by the **facial suture** into the **fixed cheek** (fixigena) and the **free cheek** (librigena).
+    - **Compound eyes** (holochroal or schizochroal) lie on the free cheeks beside the suture.
+    - The outer corners (genal angles) may be drawn out into **genal spines**.
+    - Glabella + fixed cheeks = **cranidium**. On the underside is a plate, the hypostome.
+    - Facial sutures (along which the shell split during moulting) are classified as **proparian, opisthoparian and gonatoparian**.
+
+    **2. Thorax**
+    - The middle part, made of **2 to over 40 movable, articulated segments**.
+    - Each segment has a central **axial ring** and two side **pleurae**, often ending in spines.
+    - The flexible thorax allowed many trilobites to **enrol** into a ball for protection.
+
+    **3. Pygidium (tail shield)**
+    - A plate formed of **fused segments**, with an axis and pleural fields; may bear a spine (telson).
+    - By relative size: micropygous (small), isopygous (equal to the cephalon), macropygous (larger).
+
+    **Appendages (rarely preserved):** a pair of antennae and many pairs of **biramous** (two-branched) limbs for walking and breathing.
+
+    **Examples:** *Paradoxides*, *Olenellus*, *Redlichia* (Cambrian); *Calymene*, *Phacops*, *Trinucleus*, *Agnostus*.
+  more:
+    - |
+      **In simple words:** A trilobite looked like a flattened woodlouse with a hard shell. Along its length it has three strips (a raised middle and two sides), and from front to back three parts: a head shield with eyes, a jointed middle, and a tail plate.
+    - |
+      **Hook:** "Three lobes side by side, three parts end to end." **C-T-P**: **C**ephalon, **T**horax, **P**ygidium. Head details: "**G**labella in the middle, **G**enae (cheeks) at the sides, split by the facial suture".
+
+2021-158-q11:
+  a: |
+    Mining removes minerals from the Earth by **opencast** or **underground** methods. It is essential for the economy but damages the environment at every stage: exploration, excavation, processing and waste disposal.
+
+    **1. Land degradation and loss of landscape**
+    - Removal of topsoil and overburden, deep pits, **overburden dumps and tailings**; loss of farmland and scenic value.
+    - **Land subsidence** over underground mines; landslides on unstable dumps and quarry faces.
+
+    **2. Deforestation and loss of biodiversity**
+    - Clearing of forests for mines, roads and townships; habitat fragmentation; disturbance to wildlife (e.g. iron ore mining in the Western Ghats, Kudremukh).
+
+    **3. Water pollution**
+    - **Acid mine drainage:** oxidation of pyrite produces sulphuric acid, which dissolves **heavy metals** (As, Cd, Pb, Hg, Cu).
+    - Siltation of streams and reservoirs; tailings and process chemicals (**cyanide**, mercury in gold mining) contaminate surface and groundwater.
+
+    **4. Depletion and disturbance of groundwater**
+    - Pumping out mine water lowers the **water table**; wells and springs dry up; drainage patterns are altered.
+
+    **5. Air pollution**
+    - **Dust** from blasting, drilling, crushing and transport; gases from blasting and from smelters (SO₂, NOx, CO); **methane** from coal mines; mine fires (Jharia).
+
+    **6. Noise and ground vibration**
+    - From blasting and heavy machinery; cracks in nearby buildings; fly-rock hazards.
+
+    **7. Soil degradation**
+    - Loss of fertile topsoil, contamination with metals, erosion from bare surfaces.
+
+    **8. Health and social impacts**
+    - **Silicosis, pneumoconiosis (black lung), asbestosis**; accidents; radiation exposure in uranium and beach-sand mining.
+    - **Displacement of people**, especially tribal communities; loss of livelihood; pressure on local resources.
+
+    **9. Coastal and river-bed mining**
+    - Beach-sand mining (Chavara, Kerala) can cause **coastal erosion**; river sand mining lowers river beds, damages bridges and lowers the water table (Bharathapuzha, Periyar).
+
+    **10. Climate and waste**
+    - Greenhouse gas emissions; large volumes of solid waste and abandoned mines.
+
+    **Mitigation:** environmental impact assessment and clearance, scientific mine planning, storing and re-spreading topsoil, **progressive reclamation and afforestation**, backfilling, treatment of effluents and tailings dams, dust suppression (water sprinkling, green belts), controlled blasting, rehabilitation of affected people, mine-closure plans, and strict enforcement of the law.
+  more:
+    - |
+      **In simple words:** Mining digs up land, cuts forests, dirties water and air, makes noise, harms the health of workers and neighbours and can force people to move. Careful planning, cleaning up and replanting can reduce, though not remove, the damage.
+    - |
+      **Hook: "LAWN-H"** → **L**and, **A**ir, **W**ater, **N**oise, **H**ealth and habitat. Key phrase for water: **acid mine drainage**. Kerala examples: river sand mining and quarrying in the Western Ghats.
+
+2021-158-q12:
+  a: |
+    **Physical properties** are used to identify minerals in hand specimen. They depend on chemical composition and atomic structure.
+
+    **1. Colour**
+    - Due to absorption of light. **Idiochromatic** minerals have a constant colour (malachite green, azurite blue, sulphur yellow); **allochromatic** minerals vary because of impurities (quartz: colourless, rose, smoky, amethyst).
+
+    **2. Streak**
+    - Colour of the **powder** on an unglazed porcelain plate; more reliable than colour. **Hematite: cherry red**; magnetite: black; limonite: yellowish brown; chromite: brown; pyrite: greenish black.
+
+    **3. Lustre**
+    - The way the surface reflects light. **Metallic** (galena, pyrite) and **non-metallic**: vitreous (quartz), pearly (talc, muscovite), silky (asbestos, satin spar), resinous (sphalerite), adamantine (diamond), greasy (nepheline), earthy/dull (kaolin).
+
+    **4. Hardness**
+    - Resistance to scratching, measured on **Mohs' scale**: 1 talc, 2 gypsum, 3 calcite, 4 fluorite, 5 apatite, 6 orthoclase, 7 quartz, 8 topaz, 9 corundum, 10 diamond. (Fingernail 2.5, copper coin 3.5, knife 5.5, glass 5.5–6.)
+
+    **5. Cleavage**
+    - Tendency to **split along definite smooth planes** of weak bonding. One direction: **mica** (perfect basal); two: feldspar, pyroxene (about 90°), amphibole (124°); three: **calcite** (rhombohedral), **galena, halite** (cubic); four: **fluorite** (octahedral). Quartz has none.
+
+    **6. Fracture**
+    - Nature of the broken surface when there is no cleavage: **conchoidal** (quartz, flint), even, uneven, hackly (native copper), earthy, splintery.
+
+    **7. Specific gravity (density)**
+    - Ratio of the mineral's weight to that of an equal volume of water. Quartz 2.65, calcite 2.71, **barite 4.5** ("heavy spar"), magnetite 5.2, **galena 7.5**, gold 19.3.
+
+    **8. Form and habit**
+    - Characteristic shape: **crystallised** (cubic pyrite, prismatic quartz), tabular (barite), **fibrous** (asbestos), acicular (natrolite), bladed (kyanite), foliated (mica), botryoidal (hematite), reniform, oolitic, massive, granular.
+
+    **9. Transparency (diaphaneity)**
+    - Transparent (rock crystal), translucent (chalcedony), opaque (magnetite).
+
+    **10. Tenacity**
+    - Brittle (quartz), malleable (gold), sectile (gypsum), flexible (talc, chlorite), elastic (mica).
+
+    **11. Special properties**
+    - **Magnetism** (magnetite), **taste** (halite, saline), **feel** (talc, soapy), **odour** (clay: earthy when breathed on; sulphides on heating), reaction with **dilute HCl** (calcite effervesces), **fluorescence** (fluorite, scheelite), **double refraction** (Iceland spar), radioactivity (uraninite, monazite), piezoelectricity (quartz).
+  more:
+    - |
+      **In simple words:** You can recognise a mineral with simple tests: look at its colour and shine, rub it on a tile to see its powder colour, try to scratch it, see how it breaks, feel how heavy it is, and note its shape.
+    - |
+      **Hook:** Mohs' scale: "**T**all **G**irls **C**an **F**lirt **A**nd **O**ther **Q**ueer **T**hings **C**an **D**o" → Talc, Gypsum, Calcite, Fluorite, Apatite, Orthoclase, Quartz, Topaz, Corundum, Diamond. Pair to remember: hematite looks black but streaks **red**.
+
+2021-158-q13:
+  a: |
+    An **unconformity** is a **surface of erosion or non-deposition** separating younger strata from older rocks, representing a **gap (hiatus) in the geological record**. It records uplift, erosion and renewed deposition. Types:
+
+    **1. Angular unconformity**
+    - The older beds below are **tilted or folded** and the younger beds above lie **across them at an angle**.
+    - History: deposition → folding/tilting and uplift → erosion → subsidence and fresh deposition.
+    - Example: Hutton's unconformity at Siccar Point; the Vindhyans over the folded Aravallis.
+
+    **2. Disconformity**
+    - Beds above and below are **parallel**, but separated by an **uneven erosion surface** (old channels, weathered zone, basal conglomerate). Indicates uplift and erosion without tilting.
+
+    **3. Paraconformity**
+    - Beds are **parallel and the contact is a simple bedding plane** with no visible erosion; the break is recognised only from **missing fossil zones** (a non-depositional gap). Sometimes called a non-sequence when the gap is short.
+
+    **4. Nonconformity**
+    - **Sedimentary strata rest on eroded igneous (plutonic) or metamorphic rocks**.
+    - Example: the **Eparchaean unconformity** in India, where Cuddapah/Purana sediments rest on Archaean gneisses and granites (seen at Tirumala–Tirupati); Tertiary beds of Kerala on the crystalline basement.
+
+    **5. Local unconformity**
+    - Similar to a disconformity but of **small extent and short time gap**; common in river and deltaic deposits.
+
+    **6. Blended unconformity**
+    - No sharp surface; a thick residual soil on the old surface grades into the overlying sediments.
+
+    **Recognition in the field:** difference in dip (discordance), **basal conglomerate** containing pebbles of the lower rock, old weathered surfaces or fossil soils, sudden change in fossils, truncated dykes, folds or faults, and a marked difference in grade of metamorphism.
+
+    **Significance:** unconformities mark major breaks used to **divide the stratigraphic column**, record past earth movements and sea-level changes, and may localise **ores (uranium, placers, bauxite)**, **petroleum traps** and groundwater.
+  more:
+    - |
+      **In simple words:** An unconformity is a missing chapter in the rock record: for a time nothing was laid down, or what was laid down got worn away, and later new layers were put on top. The types differ in how the old rocks below sit relative to the new ones above.
+    - |
+      **Hook:** "**A**ngular = beds at an **a**ngle; **D**isconformity = parallel but **d**ented (eroded); **P**araconformity = parallel and **p**lain (gap seen only by fossils); **N**onconformity = sediments on **n**on-layered rock (granite, gneiss)."
+
+2021-158-q14:
+  a: |
+    **Bowen's reaction series** (N. L. Bowen, 1928) describes the **order in which silicate minerals crystallise from a cooling basaltic magma**, and how early-formed minerals **react with the remaining melt** to form new minerals as temperature falls.
+
+    It has two branches that converge:
+
+    **1. Discontinuous reaction series (ferromagnesian minerals)**
+    - Each mineral reacts with the melt at a definite temperature to form the next mineral, with a **different crystal structure**:
+
+      **Olivine → Pyroxene (augite) → Amphibole (hornblende) → Biotite mica**
+
+    - Structures change from isolated tetrahedra → single chains → double chains → sheets.
+
+    **2. Continuous reaction series (plagioclase feldspars)**
+    - The mineral reacts **continuously** with the melt, changing composition gradually **without change of structure**:
+
+      **Calcium-rich plagioclase (anorthite) → … → Sodium-rich plagioclase (albite)**
+
+    - Incomplete reaction gives **zoned crystals** (calcic core, sodic rim).
+
+    **3. Residual (late-stage) minerals**
+    - The two branches join; the remaining silica-rich melt crystallises at the lowest temperatures:
+
+      **Potash feldspar (orthoclase) → Muscovite → Quartz**
+
+    ```
+     High T (about 1200 C)
+     Olivine                    Ca-plagioclase     ULTRABASIC/BASIC
+        \                           /
+       Pyroxene              (Ca-Na)                (gabbro, basalt)
+          \                       /
+         Amphibole          (Na-Ca)               INTERMEDIATE
+            \                   /                   (diorite, andesite)
+           Biotite      Na-plagioclase
+                 \         /
+               K-feldspar                          ACIDIC
+               Muscovite                            (granite, rhyolite)
+               Quartz
+     Low T (about 600-700 C)
+    ```
+
+    **Significance:**
+    1. Explains the **order of crystallisation** and which minerals occur together: olivine with calcic plagioclase (gabbro), quartz with orthoclase and mica (granite); olivine and quartz do not normally occur together.
+    2. Explains **magmatic differentiation**: removal of early crystals (fractional crystallisation) lets one basaltic magma yield basic, intermediate and acid rocks.
+    3. Explains **reaction rims (corona structures)** and **zoning**.
+    4. **Stability in weathering** (Goldich's series) is the reverse: minerals formed first at high temperature (olivine) weather fastest; quartz, formed last, is the most resistant.
+  more:
+    - |
+      **In simple words:** As molten rock cools, minerals do not all freeze at once. Dark heavy ones like olivine come first, then pyroxene, hornblende and biotite, each one "converting" into the next. Meanwhile the white feldspar slowly changes from lime-rich to soda-rich. Quartz freezes last from the leftover liquid.
+    - |
+      **Hook:** Discontinuous side: "**O**ld **P**eople **A**lways **B**ake" → **O**livine, **P**yroxene, **A**mphibole, **B**iotite. Then "**K**ind **M**others **Q**uietly" → **K**-feldspar, **M**uscovite, **Q**uartz. "First to form, first to rot."
+
+2021-158-q15:
+  a: |
+    **Metamorphism** is the change in the **mineral composition, texture and structure of pre-existing rocks in the solid state**, in response to changes in temperature, pressure and chemical environment, below the zone of weathering and without melting.
+
+    **Factors (agents) of metamorphism:**
+
+    1. **Temperature (heat)**
+       - Sources: geothermal gradient with depth, igneous intrusions, friction along faults. Promotes **recrystallisation** and new minerals; range about 200–800 °C.
+    2. **Pressure**
+       - **Uniform (lithostatic / confining) pressure:** from the load of overlying rocks; equal in all directions; reduces volume, forms dense minerals.
+       - **Directed pressure (stress):** from earth movements; unequal; produces **foliation, schistosity and lineation**, and granulation.
+    3. **Chemically active fluids**
+       - Water, CO₂ and other volatiles from magma or dehydration reactions; they speed up reactions and add or remove material (**metasomatism**).
+    4. **Composition of the parent rock** and **time** also control the result.
+
+    **Types of metamorphism:**
+
+    1. **Contact (thermal) metamorphism**
+       - Dominant agent: **heat** from an igneous intrusion; low pressure; affects a zone (**aureole**) around the intrusion. Rocks are fine-grained and non-foliated: **hornfels**, marble, quartzite.
+    2. **Regional (dynamothermal) metamorphism**
+       - **Heat and directed pressure** together over very large areas in **mountain-building (orogenic) belts**. Produces foliated rocks: **slate → phyllite → schist → gneiss** with increasing grade. Zones are marked by index minerals (chlorite, biotite, garnet, staurolite, kyanite, sillimanite: Barrovian zones).
+    3. **Dynamic (cataclastic / kinetic) metamorphism**
+       - Dominant agent: **directed stress** at low temperature along **fault and thrust zones**; rocks are crushed and sheared: fault breccia, **mylonite**, cataclasite.
+    4. **Burial (load) metamorphism**
+       - In deep sedimentary basins due to the weight of overlying sediments; low grade, without deformation (zeolite facies).
+    5. **Plutonic metamorphism**
+       - At great depth under very high temperature and uniform pressure: **granulites, eclogites** (charnockites and khondalites of Kerala are granulite-facies rocks).
+    6. **Metasomatism (metasomatic metamorphism)**
+       - Change in bulk chemical composition by fluids: skarns, greisen; pneumatolytic and hydrothermal alteration.
+    7. **Others**
+       - **Retrograde metamorphism (diaphthoresis):** high-grade rocks re-adjust to lower temperature (garnet → chlorite).
+       - **Impact (shock) metamorphism:** by meteorite impact (coesite, stishovite; Lonar).
+       - **Ocean-floor metamorphism** at mid-oceanic ridges; **pyrometamorphism** (very high temperature at contacts with lava).
+  more:
+    - |
+      **In simple words:** Metamorphism is rock being "cooked and squeezed" without melting. Heat near hot magma bakes it; squeezing in mountain belts flattens and bands it; grinding along faults crushes it; hot fluids change its chemistry.
+    - |
+      **Hook:** Agents "**H-P-F**": **H**eat, **P**ressure, **F**luids. Types: **C**ontact (heat) → hornfels; **R**egional (heat + pressure) → schist, gneiss; **D**ynamic (stress) → mylonite. Shale's journey: "**S**late, **P**hyllite, **S**chist, **G**neiss".
+
+2021-158-q16:
+  a: |
+    **Oxidation and supergene (secondary) enrichment** is a process by which the upper part of a **sulphide ore body** is altered by **descending surface waters**, and the metals leached from it are **re-deposited lower down**, producing a rich zone. It commonly affects copper and silver deposits.
+
+    **Zones developed (from top to bottom):**
+
+    ```
+    Surface ------------------------------------
+      Gossan (iron hat): limonite, hematite
+      Leached zone: metals removed
+      Oxidised ore zone: carbonates, oxides,
+          sulphates, native metals
+    Water table --------------------------------
+      Supergene sulphide enrichment zone:
+          chalcocite, covellite, bornite
+      Primary (hypogene) zone: chalcopyrite,
+          pyrite (unaltered, lean)
+    ```
+
+    **1. Zone of oxidation (above the water table)**
+    - Rainwater with dissolved oxygen and CO₂ percolates down. **Pyrite** is oxidised first, producing **ferric sulphate and sulphuric acid**, which are powerful solvents:
+      2FeS₂ + 7O₂ + 2H₂O → 2FeSO₄ + 2H₂SO₄
+    - These attack other sulphides (chalcopyrite), taking copper, silver and zinc into solution as **sulphates**.
+    - **Gossan (iron hat):** insoluble iron is left at the surface as a porous, rusty cap of **limonite and hematite** with cellular **box-work**; it is a valuable **guide to hidden ore**.
+    - **Leached zone:** below the gossan, stripped of valuable metals.
+    - **Oxidised ore zone:** part of the dissolved metal is precipitated above the water table as **oxidised minerals**: malachite, azurite (carbonates), cuprite, tenorite (oxides), chrysocolla, native copper, cerargyrite (silver chloride), anglesite, cerussite, smithsonite.
+
+    **2. Zone of supergene sulphide enrichment (at and just below the water table)**
+    - Here oxygen is absent (reducing conditions). The descending **copper sulphate solutions react with primary sulphides** (pyrite, chalcopyrite) and **replace** them, depositing **secondary sulphides much richer in copper**: **chalcocite (Cu₂S), covellite (CuS), bornite**; for silver, argentite.
+    - Replacement follows **Schürmann's series**: a metal in solution replaces the sulphide of any metal lower in the series (Hg, Ag, Cu, Bi, Cd, Pb, Zn, Ni, Co, Fe, Mn).
+    - This zone can be several times richer than the primary ore.
+
+    **3. Primary (hypogene) zone**
+    - Unaltered lean sulphides below.
+
+    **Favourable conditions:** presence of **pyrite** (to generate the acid), permeable rocks, a **deep water table that falls slowly**, a warm climate with moderate rainfall, absence of reactive carbonate wall rocks (which would precipitate copper too early), and slow erosion.
+
+    **Importance:** makes low-grade primary deposits workable (porphyry coppers of the USA and Chile; chalcocite blankets); gossans guide prospecting (seen over Indian sulphide deposits such as Khetri, Malanjkhand and Rajpura–Dariba).
+  more:
+    - |
+      **In simple words:** Rainwater seeping through a sulphide ore turns acid, dissolves the copper near the surface and carries it down. At the water table the copper drops out again and piles up as a rich layer. A rusty iron cap is left on top, like a signboard for the ore below.
+    - |
+      **Hook:** Top to bottom "**G-L-O-S-P**": **G**ossan, **L**eached, **O**xidised, **S**upergene sulphides, **P**rimary. "Rust on top means riches below." Above the water table: carbonates and oxides (malachite). Below it: chalcocite.
+
+2021-158-q17:
+  a: |
+    A **flood** is the overflow of water onto normally dry land, from heavy rain, river overflow, dam releases, cyclones or poor drainage (Kerala floods of 2018 and 2019). **Mitigation** means reducing the loss of life and property. Methods:
+
+    **A. Structural measures**
+
+    1. **Dams and reservoirs:** store flood water and release it gradually; multipurpose reservoirs with a **flood cushion** and rule curves for timely releases.
+    2. **Detention basins and retarding ponds:** temporarily hold peak flows; use of natural depressions and wetlands.
+    3. **Embankments, levees and flood walls:** confine the river to its channel and protect towns and farms.
+    4. **Channel improvement:** deepening, widening, straightening and desilting of river channels and drains to increase their carrying capacity.
+    5. **Diversion channels (floodways) and spillways:** divert excess water around settled areas or to other basins (e.g. Thottappally spillway and Thanneermukkom bund for Kuttanad).
+    6. **Bank protection and river training:** spurs, groynes, revetments.
+    7. **Drainage improvement:** adequate storm-water drains, culverts and pumping stations in towns; removing blockages.
+    8. **Coastal works:** sea walls and tidal regulators against storm surges.
+
+    **B. Non-structural measures**
+
+    9. **Flood forecasting and early warning:** rainfall and river-gauge monitoring, Doppler radar, satellite data and flood models (Central Water Commission, IMD); alerts by SMS, sirens and media.
+    10. **Flood-plain zoning and land-use regulation:** restrict construction in the frequently flooded zone; keep it for parks, farming and wetlands. **Flood hazard mapping** with remote sensing and GIS.
+    11. **Watershed management:** **afforestation**, soil conservation, contour bunding, check dams and rainwater harvesting in catchments to increase infiltration and reduce run-off and siltation.
+    12. **Conservation of wetlands, paddy fields, mangroves and river corridors** that act as natural sponges; preventing encroachment and reclamation ("room for the river").
+    13. **Flood-proofing of buildings:** raised plinths, stilts, flood-resistant materials; raised platforms and shelters; protection of essential services.
+    14. **Disaster preparedness:** evacuation plans and routes, relief camps, trained rescue teams (NDRF, SDRF, community volunteers, fishermen), mock drills, stockpiles of food and medicine.
+    15. **Flood insurance** and relief, compensation and rehabilitation schemes.
+    16. **Public awareness and education**; integrated river-basin management and co-ordinated operation of dams across states.
+    17. **Regulation of sand mining and quarrying**, and urban planning that preserves natural drainage.
+
+    **Approach:** a combination of both groups works best: structural works reduce the flood itself; non-structural measures reduce people's exposure to it. Institutional framework: Disaster Management Act, 2005; NDMA guidelines on floods.
+  more:
+    - |
+      **In simple words:** You cannot stop heavy rain, but you can reduce the harm. Either control the water (dams, embankments, wider channels, spillways) or keep people out of harm's way (warnings, not building on flood plains, protecting forests and wetlands, raised houses, evacuation plans).
+    - |
+      **Hook:** "**Hold it, guide it, warn about it, stay out of it.**" Structural = dams, dykes, drains, diversions (4 D's). Non-structural = forecast, zoning, forests, preparedness. After 2018, Kerala's keyword became "room for the river".
+
+2021-158-q18:
+  a: |
+    Direct observation reaches only a few kilometres; knowledge of the interior comes mainly from **seismic waves** (changes in velocity and the shadow zones), supported by density, gravity, meteorites and high-pressure experiments. The Earth (radius about 6,371 km) has a layered structure:
+
+    **1. Crust** (surface to about 5–70 km; about 1% of volume)
+    - **Continental crust:** average 35 km thick (up to 70 km under mountains); granitic composition, rich in Si and Al (**sial**); density about 2.7 g/cm³; upper granitic and lower basaltic layers separated by the **Conrad discontinuity**.
+    - **Oceanic crust:** 5–10 km thick; basaltic, rich in Si and Mg (**sima**); density about 3.0 g/cm³; young (less than 200 million years).
+    - Base of the crust: **Mohorovičić discontinuity (Moho)**, where P-wave velocity jumps from about 6.5–7 to 8 km/s.
+
+    **2. Mantle** (Moho to 2,900 km; about 83–84% of volume, 67% of mass)
+    - Composition: ultrabasic rocks (**peridotite**, rich in olivine and pyroxene); density 3.3–5.7 g/cm³.
+    - **Upper mantle** (to about 660–700 km): the uppermost rigid part plus the crust forms the **lithosphere** (about 100 km thick). Below it lies the **asthenosphere** (about 100–250 km, to 400 km), a weak, partly molten, plastic layer and **low-velocity zone**, on which the lithospheric plates move; source of basaltic magma.
+    - **Transition zone** (410–660 km): mineral phase changes (olivine → spinel → perovskite structures). The **Repetti discontinuity** separates upper and lower mantle.
+    - **Lower mantle (mesosphere)** (660–2,900 km): solid, dense.
+    - Base of the mantle: **Gutenberg (Wiechert–Gutenberg) discontinuity** at 2,900 km: P-wave velocity drops sharply and **S-waves disappear**.
+
+    **3. Core** (2,900 km to the centre at 6,371 km; about 16% of volume, 32% of mass)
+    - Composition: **iron and nickel (nife)** with some lighter elements (S, O, Si).
+    - **Outer core** (2,900–5,150 km): **liquid** (S-waves do not pass); density 10–12 g/cm³; convection in it generates the **Earth's magnetic field** (geodynamo).
+    - **Lehmann discontinuity** at about 5,150 km.
+    - **Inner core** (5,150–6,371 km): **solid**, because of immense pressure; density about 13 g/cm³; temperature about 5,000–6,000 °C.
+
+    ```
+      0 km  +--------------------------+
+            | Crust (sial / sima)      |
+     ~35 km +--------- Moho -----------+
+            | Upper mantle             |
+            |  (lithosphere,           |
+            |   asthenosphere)         |
+     660 km +--------- Repetti --------+
+            | Lower mantle             |
+    2900 km +--------- Gutenberg ------+
+            | Outer core (liquid Fe-Ni)|
+    5150 km +--------- Lehmann --------+
+            | Inner core (solid Fe-Ni) |
+    6371 km +--------------------------+
+    ```
+
+    **Evidence:** S-wave shadow zone beyond 103° (liquid outer core); P-wave shadow zone 103°–142°; mean density of the Earth (5.5) being double that of surface rocks (2.7), implying a heavy core; iron meteorites.
+
+    Temperature, pressure and density all increase with depth.
+  more:
+    - |
+      **In simple words:** The Earth is built like a boiled egg: a thin brittle shell (crust), a thick layer of hot, slowly flowing rock (mantle), and a metal centre (core) that is liquid outside and solid inside. We know this because earthquake waves bend, speed up, slow down or stop at each boundary.
+    - |
+      **Hook:** Boundaries going down: "**C**an **M**y **R**eal **G**randpa **L**augh?" → **C**onrad, **M**oho, **R**epetti, **G**utenberg, **L**ehmann. Depths: Moho about 35 km, Gutenberg 2,900 km, Lehmann 5,150 km. "S-waves stop at the liquid outer core."
+
+2021-158-q19:
+  a: |
+    **Aeolian landforms** are produced by the **work of wind**, chiefly in arid and semi-arid regions where vegetation is sparse. Wind acts by **deflation** (lifting and removing loose particles), **abrasion** (sand-blasting) and **attrition**, transports by suspension, saltation and surface creep, and deposits when its velocity falls.
+
+    **A. Erosional landforms**
+
+    1. **Deflation basins / blow-outs (deflation hollows):** depressions formed by removal of loose material; when they reach the water table they form **oases** (Qattara depression, Egypt).
+    2. **Desert pavement (reg, lag deposit):** a surface of closely packed pebbles left after fine material is blown away; **desert varnish** coats the stones. (Hamada = bare rock surface.)
+    3. **Ventifacts (dreikanter):** pebbles faceted and polished by sand-blast; three-faced ones are dreikanters.
+    4. **Mushroom rocks (pedestal rocks, gara):** rock pillars undercut near the base, where abrasion is strongest (within about 1 m of the ground).
+    5. **Yardangs:** long, sharp-crested ridges and furrows **parallel to the prevailing wind**, cut in soft rock.
+    6. **Zeugens:** flat-topped, table-like masses of **hard rock overlying soft rock**, separated by furrows; horizontal strata.
+    7. **Inselbergs (bornhardts):** isolated, steep-sided residual hills rising abruptly from a plain (wind and water together).
+    8. **Wind bridges, windows and demoiselles:** holes and rock pillars capped by resistant rock.
+
+    **B. Depositional landforms**
+
+    1. **Sand dunes:** mounds or ridges of wind-blown sand with a gentle windward slope and a steep leeward **slip face** (about 34°).
+       - **Barchans:** **crescent-shaped** dunes with horns pointing **downwind**; form where sand supply is limited and wind direction constant.
+       - **Longitudinal (seif) dunes:** long, narrow ridges **parallel to the wind**.
+       - **Transverse dunes:** ridges **at right angles to the wind**, where sand is abundant.
+       - **Parabolic dunes:** U-shaped, with horns pointing **upwind**, anchored by vegetation; common on coasts.
+       - **Star dunes:** pyramidal with radiating arms, where winds blow from several directions.
+       - Also dome, reversing and coastal dunes; large sand seas are **ergs**.
+    2. **Sand sheets and sand ripples:** flat or gently rippled spreads of sand.
+    3. **Loess:** thick, unstratified, **yellowish, fine silt** carried in suspension and deposited far beyond the desert; fertile and able to stand in vertical cliffs (north China from the Gobi; Europe; Mississippi valley).
+    4. **Sand shadows and sand drifts:** accumulations in the lee of obstacles and gaps.
+
+    **C. Related desert features (wind and occasional water)**
+    - **Pediments, bajadas and playas**; wadis.
+
+    **India:** the Thar desert shows barchans, longitudinal and parabolic dunes; coastal dunes (teris of Tamil Nadu) occur in the south.
+  more:
+    - |
+      **In simple words:** In deserts the wind is a sculptor and a carrier. It scoops out hollows, sand-blasts rocks into mushrooms and ridges, and piles up the sand it carries into dunes of different shapes. The finest dust travels far and settles as fertile loess.
+    - |
+      **Hook:** Erosional "**D-V-M-Y-Z**": Deflation hollow, Ventifact, Mushroom rock, Yardang, Zeugen. Depositional "dunes + loess". Shapes: **B**archan = crescent, horns **downwind**; **P**arabolic = horns **upwind**; **S**eif = along the wind; **T**ransverse = across it.
+
+2021-158-q20:
+  a: |
+    **Normal class of the tetragonal system** = **zircon type** (ditetragonal dipyramidal class, 4/m 2/m 2/m).
+
+    **Crystallographic axes:** three axes at right angles; the two horizontal axes are equal (a₁ = a₂) and the vertical axis c is longer or shorter (a = b ≠ c; α = β = γ = 90°).
+
+    **Symmetry elements:**
+    - **Axes of symmetry: 5** → **1 tetrad (four-fold)** axis (the vertical c-axis) and **4 diad (two-fold)** horizontal axes (two are the crystallographic axes, two are diagonal, bisecting them).
+    - **Planes of symmetry: 5** → **1 horizontal** plane and **4 vertical** planes (two axial and two diagonal).
+    - **Centre of symmetry:** present.
+
+    **Forms present (seven):**
+
+    | Form | Faces | Symbol | Description |
+    |---|---|---|---|
+    | **Basal pinacoid** | 2 | {001} | Two faces cutting only the c-axis; an open form |
+    | **Prism of the first order** | 4 | {110} | Four vertical faces, each cutting both horizontal axes equally |
+    | **Prism of the second order** | 4 | {100} | Four vertical faces, each cutting one horizontal axis and parallel to the other |
+    | **Ditetragonal prism** | 8 | {hk0}, e.g. {210} | Eight vertical faces cutting the two horizontal axes unequally |
+    | **Dipyramid (bipyramid) of the first order** | 8 | {hhl}, e.g. {111} | Eight triangular faces, each cutting all three axes, the horizontals equally |
+    | **Dipyramid of the second order** | 8 | {h0l}, e.g. {101} | Eight faces, each cutting c and one horizontal axis, parallel to the other |
+    | **Ditetragonal dipyramid** | 16 | {hkl}, e.g. {211} | Sixteen faces cutting all three axes at unequal lengths; the **general form** |
+
+    - Prisms and the pinacoid are **open forms** and occur only in combination; dipyramids are **closed forms**.
+    - First- and second-order forms differ only in orientation (45° apart about the c-axis).
+
+    **Minerals of this class:** **zircon, rutile, cassiterite**, vesuvianite (idocrase), apophyllite, anatase. Zircon typically shows a prism terminated by a dipyramid; rutile and cassiterite often form knee-shaped (geniculate) twins.
+  more:
+    - |
+      **In simple words:** A tetragonal crystal is like a cube stretched or squashed along one direction: a square in cross-section. It has one main four-fold spin axis, four two-fold axes across it, five mirror planes and a centre. Its shapes are a pair of end faces, three kinds of four- or eight-sided prisms and three kinds of double pyramids.
+    - |
+      **Hook:** Symmetry "**5-5-1**" (5 axes: 1 tetrad + 4 diads; 5 planes: 1 horizontal + 4 vertical; a centre). Forms "**1 pinacoid + 3 prisms + 3 dipyramids = 7**", with faces 2, 4, 4, 8, 8, 8, 16. Type mineral: zircon.
+
+2021-158-q21:
+  a: |
+    A **petrological (polarising) microscope** is used to study **thin sections** of rocks and minerals (0.03 mm thick) in **polarised light**. It differs from an ordinary microscope by having **two polarising devices (polariser and analyser), a rotating graduated stage** and accessories for optical tests.
+
+    **Parts and functions (from bottom to top):**
+
+    **1. Base (foot) and arm (limb):** support the instrument; the arm is hinged for tilting and carries the tube.
+
+    **2. Light source / mirror:** a plane–concave **mirror** (or built-in lamp) reflects light up through the instrument.
+
+    **3. Polariser (lower nicol)**
+    - A Nicol prism or polaroid fixed **below the stage**. It converts ordinary light into **plane-polarised light** vibrating in one direction (usually N–S or E–W). It can be rotated or swung out.
+
+    **4. Sub-stage assembly**
+    - **Iris diaphragm:** controls the amount (cone) of light; closed to study relief and the Becke line.
+    - **Condenser (convergent lens):** swung in to give strongly convergent light for **interference figures** (conoscopic study).
+
+    **5. Stage**
+    - A **circular, rotating stage graduated in degrees (0–360°) with a vernier**, and clips to hold the slide. Used to rotate the mineral and to **measure angles** (extinction angles, cleavage angles). A mechanical stage may be attached for point counting.
+
+    **6. Objectives**
+    - Lenses on a **revolving nosepiece** or clutch: low (about 3×–5×), medium (10×) and high power (40×–45×). They form the magnified image. Each can be **centred** with screws so that its axis coincides with the axis of stage rotation.
+
+    **7. Tube (body tube)**
+    - Carries the objective below and the eyepiece above; contains slots for the accessories.
+
+    **8. Accessory slot (at 45° to the cross-wires)**
+    - For inserting **compensators**: the **mica (quarter-wave) plate, gypsum (first-order red, sensitive tint) plate and quartz wedge**. Used to find the **fast and slow vibration directions, order of interference colours, optic sign and sign of elongation**.
+
+    **9. Analyser (upper nicol)**
+    - A second polarising prism **above the objective**, with its vibration direction **at right angles to the polariser**. It can be pushed in or out.
+    - Analyser **out**: observation in **plane-polarised light** (colour, pleochroism, form, cleavage, relief).
+    - Analyser **in**: **crossed nicols** (isotropism/anisotropism, interference colours, extinction, twinning).
+
+    **10. Bertrand lens**
+    - A small lens inserted above the analyser to bring the **interference figure** into focus (used with the condenser and high-power objective).
+
+    **11. Eyepiece (ocular)**
+    - Magnifies the image further (5×–10×); fitted with **cross-wires (cross-hairs)** set parallel to the vibration directions of the nicols, used as reference lines for extinction and angle measurement. A micrometer eyepiece measures grain size.
+
+    **12. Focusing screws**
+    - **Coarse** and **fine adjustment** knobs raise or lower the tube (or stage) to focus.
+
+    **Uses:** identification of minerals by their optical properties, study of rock textures and structures, classification of rocks, determination of plagioclase composition, ore microscopy (with reflected light attachments).
+  more:
+    - |
+      **In simple words:** It is a microscope with two "sunglasses" filters, one below the slide and one above, and a turntable for the slide. With one filter you see the mineral's colour and shape; with both crossed, different minerals light up in bright colours and go dark at particular angles, which tells you what they are.
+    - |
+      **Hook:** Path of light, bottom to top: "**M**y **P**et **C**at **S**its **O**n **A**n **A**ncient **B**ig **E**lephant" → **M**irror, **P**olariser, **C**ondenser, **S**tage, **O**bjective, **A**ccessory slot, **A**nalyser, **B**ertrand lens, **E**yepiece. Three things an ordinary microscope lacks: two nicols and a rotating stage.
+
+2021-158-q22:
+  a: |
+    The **Cretaceous rocks of the Trichinopoly (Tiruchirappalli) area**, Tamil Nadu, in the **Cauvery basin**, are the best-developed **marine Cretaceous** succession of peninsular India, famous for their rich fossil fauna. They cover about 800 km² around **Ariyalur**, lying unconformably on Archaean gneisses and charnockites and on Upper Gondwana (plant-bearing) beds, and were deposited during marine transgressions over the east coast. They were classically studied by **H. F. Blanford (1862)**, and their fossils described by Stoliczka.
+
+    **Classification (classical four-fold division, oldest to youngest):**
+
+    | Stage (group) | Age | Lithology | Characteristic fossils |
+    |---|---|---|---|
+    | **Uttattur (Utatur)** | Albian – Cenomanian (to Lower Turonian) | **Coral reef limestone** at the base (Dalmiapuram); fine silts, **calcareous and gypsiferous clays**, sandy clays with **phosphatic nodules** and belemnites | Ammonites: *Schloenbachia*, *Acanthoceras*, *Mammites*, *Turrilites*; belemnites; corals |
+    | **Trichinopoly** | Turonian – Coniacian (Lower Senonian) | **Sandstones, grits, calcareous grits, shell limestone, clays and conglomerates**; shallow marine, littoral; fossil wood. The shell limestone is the ornamental **"Trichinopoly marble"** | Lamellibranchs and gastropods dominant: *Trigonia*, *Protocardium*; ammonites *Kossmaticeras*, *Placenticeras* |
+    | **Ariyalur** | Campanian – Maestrichtian (Upper Senonian) | **Pale grey sands, argillaceous sandstones, white shell limestone and clays**; regular bedding; contains **dinosaur remains** (Kallamedu) | *Pachydiscus*, *Baculites*, *Nautilus*, *Gryphaea*, *Inoceramus*, echinoids *Stigmatopygus*; reptiles (*Megalosaurus*, titanosaurs) |
+    | **Niniyur** | Danian (lowest Palaeocene) | **Brown and grey calcareous sandstones, shales, flints and cherts, arenaceous limestone**; contains algae | *Nautilus danicus*, *Hercoglossa*; *Lyria*; abundant algae; **ammonites absent** |
+
+    - Unconformities (overlaps) separate the stages, showing repeated transgressions and regressions.
+    - The total thickness is about 1,000–2,000 m; beds dip gently east.
+
+    **Modern lithostratigraphic classification** groups them as the **Uttattur, Trichinopoly and Ariyalur Groups** (with formations such as Dalmiapuram, Karai, Garudamangalam, Sillakkudi, Kallankurichchi, Ottakkovil and Kallamedu), followed by the Niniyur Formation.
+
+    **Importance:**
+    - Over **1,000 species** of fossils (ammonites, molluscs, corals, echinoids, foraminifera, reptiles); the fauna has **Indo-Pacific** affinities and helps world-wide correlation; it records the **Cretaceous–Tertiary boundary**.
+    - **Economic:** limestone for **cement** (Dalmiapuram, Ariyalur), phosphatic nodules, gypsum, clays; the subsurface Cretaceous of the Cauvery basin yields **oil and gas**.
+
+    **Other Cretaceous of the Coromandel coast:** Vriddhachalam and Pondicherry (Valudavur) areas.
+  more:
+    - |
+      **In simple words:** About 100 to 65 million years ago the sea advanced several times over the land near Tiruchirappalli and left layer upon layer of clay, sandstone and limestone packed with sea shells, coiled ammonites and even dinosaur bones. Geologists divide the pile into four parts, from bottom to top.
+    - |
+      **Hook:** Bottom to top "**U-T-A-N**": **U**ttattur (clays, coral limestone, phosphate nodules), **T**richinopoly (sandstone, shell "marble"), **A**riyalur (sands, limestone, dinosaurs), **N**iniyur (Danian, no ammonites). Blanford, 1862.
+
+2021-158-q23:
+  a: |
+    Many hypotheses have tried to explain the origin of the Earth and the solar system. They fall into **monistic (evolutionary)** hypotheses, which use a single body, and **dualistic (catastrophic)** hypotheses, which need two stars.
+
+    **1. Nebular hypothesis (Kant, 1755; Laplace, 1796)**
+    - **Idea:** the solar system formed from a vast, hot, slowly **rotating cloud of gas (nebula)**.
+    - As it **cooled and contracted**, it **rotated faster** (conservation of angular momentum) and flattened into a disc.
+    - When centrifugal force at the equator exceeded gravity, **rings of gas were thrown off** one after another. Each ring condensed into a **planet**; the central mass became the **Sun**.
+    - **Merits:** explains why planets revolve in the same direction and nearly in the same plane; simple and evolutionary.
+    - **Objections:** the Sun has 99.9% of the mass but **only about 2% of the angular momentum**, whereas the theory requires a fast-spinning Sun; a gaseous ring would disperse rather than condense into one planet; some satellites revolve in the retrograde direction.
+
+    **2. Planetesimal hypothesis (Chamberlin and Moulton, 1905)**
+    - **Idea:** a **passing star** came close to the Sun. Its gravitational pull, together with the Sun's eruptive activity, drew out **bolts of gaseous matter** from both sides of the Sun.
+    - This matter cooled and **condensed into small solid particles called planetesimals**, revolving round the Sun.
+    - The larger nuclei grew by **accretion** (sweeping up smaller planetesimals) to form the planets. So the Earth was **built cold and solid**, and later heated up inside.
+    - **Merits:** explains the angular momentum of the planets (given by the passing star) and growth by accretion (an idea kept in modern theory).
+    - **Objections:** a close encounter of stars is extremely rare; hot solar gas would **disperse into space** rather than condense; collisions of planetesimals would shatter rather than build.
+
+    **3. Gaseous tidal hypothesis (Jeans, 1919; modified by Jeffreys, 1929)**
+    - **Idea:** a much **larger star approached the Sun** and raised a huge **tide** on it. A long, **cigar-shaped filament of gas** was pulled out, thick in the middle and thin at the ends.
+    - As the star moved away, the filament broke up and **condensed into planets**: the **largest (Jupiter, Saturn) in the middle** and smaller ones at the ends. Satellites formed in the same way by the Sun's tidal pull on the young planets.
+    - **Merits:** neatly explains the **size distribution of the planets** and their common plane and direction.
+    - **Objections:** cannot explain the large **angular momentum** and great distances of the planets; hot gas at about a million degrees would expand and dissipate; stars are too far apart for such encounters; the planets contain heavy elements and deuterium not expected from solar material.
+
+    **4. Dust cloud hypothesis (von Weizsäcker, 1943; Kuiper, 1951; also Whipple; Otto Schmidt's inter-stellar dust idea)**
+    - **Idea:** the Sun and planets formed together from a huge, cold, slowly **rotating cloud of gas and dust**.
+    - The cloud contracted under gravity (helped by light pressure on the dust), flattened into a **disc**, and its centre became the **proto-Sun**.
+    - In the disc, **turbulent eddies (vortices)** formed. Dust collected in them and **accreted into protoplanets**, which swept up material in their orbits.
+    - When the Sun began to shine, **solar radiation and wind blew away the light gases** from the inner planets, leaving small, dense, rocky bodies (Mercury to Mars), while the distant giant planets kept their hydrogen and helium.
+    - **Merits:** explains the **two families of planets**, their regular spacing, the common direction of motion, and transfer of angular momentum from the Sun to the disc (by turbulence and magnetic braking). It needs no rare stellar encounter.
+    - It is the forerunner of the **modern solar nebular (protoplanetary disc) theory**, supported by observations of discs around young stars and by the age of meteorites (about 4.6 billion years).
+
+    **Conclusion:** the dualistic encounter theories have been abandoned. The accepted view is a modified nebular–dust cloud model: collapse of a rotating interstellar cloud, formation of a disc, **accretion of planetesimals** into planets, followed by differentiation of the Earth into core, mantle and crust.
+  more:
+    - |
+      **In simple words:** Four stories of how the Earth was born. (1) A spinning hot gas ball shed rings that became planets. (2) A passing star pulled gas from the Sun, which froze into tiny lumps that clumped into planets. (3) A big passing star pulled out a cigar of gas that broke into planets, fattest in the middle. (4) A cold cloud of dust and gas flattened into a disc; the middle became the Sun and the dust clumped into planets. The fourth is closest to what scientists accept today.
+    - |
+      **Hook:** "**N**ebular = ri**N**gs (Kant–Laplace). **P**lanetesimal = **P**articles that accrete (Chamberlin–Moulton). **T**idal = **T**ide and cigar (Jeans–Jeffreys). **D**ust cloud = **D**isc and eddies (Weizsäcker–Kuiper)." The killer objection to the first three: **angular momentum** and hot gas escaping.
+
+2021-158-q24:
+  a: |
+    **Weathering** is the **breakdown of rocks in place (in situ)** at or near the Earth's surface by physical, chemical and biological agents, without transport. It prepares material for erosion and forms the regolith and soil.
+
+    **A. Physical (mechanical) weathering: disintegration** of rock into smaller fragments **without change in chemical composition**. Dominant in cold and in arid climates.
+
+    1. **Frost action (frost wedging, freeze–thaw)**
+       - Water in cracks freezes and **expands by about 9%**, exerting great pressure and prying the rock apart. Produces angular fragments (scree, talus, block fields) in mountains and high latitudes.
+    2. **Thermal expansion and contraction (insolation weathering)**
+       - Large daily temperature changes in deserts make the outer layer and the different minerals expand and contract unequally, causing **granular disintegration** and flaking.
+    3. **Exfoliation and unloading (pressure release, sheeting)**
+       - Removal of overlying rock releases confining pressure; the rock expands and breaks into **curved sheets parallel to the surface**, forming **exfoliation domes** (common on granite and charnockite hills).
+    4. **Salt crystal growth (haloclasty)**
+       - Salts crystallising from evaporating water in pores exert pressure; produces honeycomb weathering (tafoni) in coastal and arid areas.
+    5. **Wetting and drying (slaking)** of clay-rich rocks, and hydration swelling.
+    6. **Abrasion** by wind, water and ice-carried particles.
+    7. **Biological (physical) action**
+       - **Root wedging**; burrowing animals; human activity (quarrying, construction).
+
+    **B. Chemical weathering: decomposition** of rock by chemical reactions that **change the minerals into new, stable products**. Dominant in **warm, humid** climates (as in Kerala). Water is the main agent.
+
+    1. **Solution (dissolution)**
+       - Soluble minerals (rock salt, gypsum) dissolve directly in water.
+    2. **Carbonation**
+       - Rainwater + CO₂ → carbonic acid, which dissolves limestone:
+         CaCO₃ + H₂O + CO₂ → Ca(HCO₃)₂ (soluble)
+       - Produces **karst** features: caves, sinkholes, stalactites.
+    3. **Hydrolysis**
+       - Reaction of minerals with H⁺ and OH⁻ ions of water; the **most important process for silicates**. Feldspar changes to clay:
+         2KAlSi₃O₈ + 2H₂CO₃ + 9H₂O → Al₂Si₂O₅(OH)₄ (kaolinite) + 4H₄SiO₄ + 2K⁺ + 2HCO₃⁻
+       - Intense hydrolysis and leaching of silica in the tropics gives **laterite and bauxite**.
+    4. **Hydration**
+       - Minerals take up water into their structure and swell: anhydrite → gypsum; hematite → limonite.
+    5. **Oxidation**
+       - Reaction with oxygen, especially of iron-bearing minerals: Fe²⁺ → Fe³⁺, giving red, brown and yellow colours (rusting); pyrite oxidises to sulphuric acid.
+    6. **Reduction**
+       - In waterlogged, oxygen-poor conditions; ferric iron is reduced to ferrous (grey–green colours).
+    7. **Chelation and biochemical weathering**
+       - Organic acids from **lichens**, roots and decaying matter remove metal ions.
+
+    **Special form: spheroidal weathering**
+    - Chemical attack along joints rounds off the corners of blocks, which peel in concentric shells (common in basalt and granite).
+
+    **Factors controlling weathering:**
+    - **Climate** (temperature and rainfall), **rock type and mineral composition** (Goldich stability series: olivine least stable, quartz most stable), **rock structure** (joints, bedding), **topography**, vegetation and **time**.
+
+    **Products:** rock fragments, sand (quartz), **clay minerals**, iron oxides, dissolved ions carried to the sea; residual deposits (laterite, bauxite, kaolin) and soils.
+
+    Physical and chemical weathering work together: breaking a rock increases its surface area, which speeds up chemical attack.
+  more:
+    - |
+      **In simple words:** Rocks at the surface fall apart in two ways. Physical weathering cracks them into smaller pieces, like freezing water splitting a pipe. Chemical weathering changes what they are made of, like iron turning to rust or sugar dissolving. Cold and dry places favour the first; hot and wet places like Kerala favour the second.
+    - |
+      **Hook:** Physical "**F-T-E-S**": **F**rost, **T**emperature, **E**xfoliation, **S**alt. Chemical "**CHOSH**": **C**arbonation, **H**ydrolysis, **O**xidation, **S**olution, **H**ydration. Feldspar + water → clay is the reaction to quote.
+
+2021-158-q25:
+  a: |
+    According to **plate tectonics**, the rigid **lithosphere** is broken into about seven major and many minor **plates** that move over the plastic **asthenosphere** at a few centimetres per year. Earthquakes, volcanoes and mountain building are concentrated along the **plate boundaries (margins)**. There are three types:
+
+    **1. Divergent (constructive / accreting) boundaries**
+    - Plates **move apart**; magma from the mantle rises to fill the gap and forms **new oceanic lithosphere**.
+    - **Stress:** tension. **Faults:** normal.
+    - **Features:** **mid-oceanic ridges** with a central rift valley, basaltic (fissure) volcanism, pillow lavas, **shallow-focus earthquakes**, high heat flow, black smokers.
+    - **Examples:** **Mid-Atlantic Ridge**, East Pacific Rise, Carlsberg Ridge (Indian Ocean).
+    - **On continents:** rifting begins with a **rift valley** (**East African Rift**), which may widen into a narrow sea (**Red Sea**, Gulf of Aden) and finally an ocean.
+
+    **2. Convergent (destructive / consuming) boundaries**
+    - Plates **move towards each other**; lithosphere is **destroyed** by **subduction** or thickened by collision.
+    - **Stress:** compression. **Faults:** reverse and thrust.
+    - Three kinds:
+
+    **(a) Ocean–continent convergence**
+    - The denser oceanic plate sinks beneath the continent along a **subduction (Benioff) zone**.
+    - Features: **deep-sea trench**, **volcanic mountain chain (continental arc)** with andesitic volcanoes, batholiths, shallow to **deep-focus earthquakes**.
+    - Example: Nazca plate under South America: **Peru–Chile trench and the Andes**.
+
+    **(b) Ocean–ocean convergence**
+    - The older, colder, denser oceanic plate subducts under the other.
+    - Features: trench, **volcanic island arc**, back-arc basin, strong earthquakes and tsunamis.
+    - Examples: **Mariana trench and islands**, Japan, Aleutians, Philippines; **Andaman–Nicobar–Sunda arc**.
+
+    **(c) Continent–continent convergence (collision)**
+    - Both plates are too light to subduct; the crust is **crumpled, thickened and uplifted** into **fold mountains**, with a **suture zone** marking the line of collision. Earthquakes are shallow to intermediate; volcanism is rare.
+    - Example: Indian plate with the Eurasian plate: **Himalaya** and Tibetan plateau (Indus–Tsangpo suture); the Alps.
+
+    **3. Transform (conservative / shear) boundaries**
+    - Plates **slide horizontally past each other**; lithosphere is **neither created nor destroyed**.
+    - **Stress:** shear. **Faults:** **transform (strike-slip) faults** (concept by J. Tuzo Wilson, 1965).
+    - **Features:** shallow-focus, often severe earthquakes; no volcanism; offset of ridge segments (fracture zones).
+    - **Examples:** **San Andreas Fault** (California), Alpine Fault (New Zealand), North Anatolian Fault (Turkey), Dead Sea fault; the many transform faults offsetting mid-oceanic ridges.
+
+    **Summary table**
+
+    | Boundary | Motion | Crust | Typical features | Example |
+    |---|---|---|---|---|
+    | Divergent | Apart | Created | Ridge, rift, basalt, shallow quakes | Mid-Atlantic Ridge |
+    | Convergent | Together | Destroyed | Trench, arc, fold mountains, deep quakes | Andes, Japan, Himalaya |
+    | Transform | Side by side | Conserved | Strike-slip fault, shallow quakes | San Andreas Fault |
+
+    **Triple junction:** a point where three plates meet (Afar, Ethiopia).
+
+    **Driving forces:** mantle convection, **ridge push** and **slab pull**.
+  more:
+    - |
+      **In simple words:** The Earth's outer shell is cracked into moving slabs. Where two slabs pull apart, new sea floor is made. Where they push together, one dives under the other or they crumple into mountains. Where they slide past each other, they stick and slip, causing earthquakes.
+    - |
+      **Hook:** "**D**ivergent = **D**ivide (constructive). **C**onvergent = **C**ollide (destructive). **T**ransform = **T**ranslate sideways (conservative)." One example each: Mid-Atlantic Ridge, Himalaya/Andes, San Andreas.
+
+2021-158-q26:
+  a: |
+    **Fossils** are the remains or traces of ancient organisms preserved in rocks. **Fossilisation** is the set of processes by which they are preserved. It is a rare event: most organisms decay or are eaten.
+
+    **Conditions favouring fossilisation:**
+
+    1. **Possession of hard parts:** shells, bones, teeth, chitin and wood resist decay. Soft-bodied organisms are preserved only exceptionally.
+    2. **Rapid burial:** quick covering by sediment protects the remains from **scavengers, bacteria, oxygen and wave action**. Hence most fossils are of **marine** organisms, in areas of continuous sedimentation.
+    3. **Suitable medium of burial:** **fine-grained sediments** (mud, lime mud, volcanic ash) preserve fine detail; coarse sands and gravels destroy it. Special media: amber, tar, ice, peat.
+    4. **Absence of oxygen (anaerobic conditions)** and low bacterial activity: stagnant basins, deep lakes, lagoons.
+    5. **Favourable chemical environment:** mineral-bearing groundwater for petrification; non-acidic water so that shells do not dissolve.
+    6. **Freedom from later destruction:** no intense metamorphism, deformation, weathering, erosion or solution after burial.
+
+    **Modes of fossilisation (preservation):**
+
+    **A. Preservation of unaltered remains**
+
+    1. **Unaltered soft parts (whole-body preservation)**
+       - **Freezing (refrigeration):** woolly mammoths and rhinoceros in Siberian permafrost.
+       - **Amber:** insects and spiders trapped in fossil resin (Baltic amber).
+       - **Tar / asphalt:** sabre-toothed cats at Rancho La Brea.
+       - **Mummification / desiccation** in dry caves and deserts; **peat bogs**.
+    2. **Unaltered hard parts**
+       - Original shell, bone or tooth material preserved (many Cenozoic molluscs, shark teeth).
+
+    **B. Preservation of altered hard parts**
+
+    3. **Permineralisation (petrifaction)**
+       - Minerals from groundwater (**silica, calcite, pyrite**) are deposited in the **pores** of bone, shell or wood, making it heavy and stony while the original material remains. Example: **petrified wood** (Thiruvakkarai fossil wood park, Tamil Nadu).
+    4. **Replacement (mineralisation)**
+       - The original material is **removed molecule by molecule and replaced** by another mineral, often preserving fine structure: **silicification**, calcification, **pyritisation** (pyritised ammonites), hematisation.
+    5. **Recrystallisation**
+       - Unstable minerals change to stable forms without change of composition: **aragonite → calcite**; internal structure is blurred.
+    6. **Carbonisation (distillation)**
+       - Volatile components (H, O, N) are driven off under pressure, leaving a **thin film of carbon**: leaves, graptolites, fish, insects; **coal** is the extreme case (Gondwana plant fossils *Glossopteris*).
+
+    **C. Preservation as impressions (no original material)**
+
+    7. **Moulds and casts**
+       - **Mould:** an impression of the organism in the sediment after the shell dissolves; **external mould** (outer surface) and **internal mould (steinkern)** (inner surface).
+       - **Cast:** a mould later filled with mineral matter or sediment, giving a replica of the original.
+    8. **Imprints (impressions):** of thin objects like leaves, feathers and jellyfish in fine sediment.
+
+    **D. Trace fossils (ichnofossils)**: evidence of activity
+    9. **Tracks, trails and footprints** (dinosaur footprints), **burrows and borings**.
+    10. **Coprolites** (fossil excrement), **gastroliths** (stomach stones), eggs and nests, tooth marks.
+
+    **E. Chemical fossils**: organic molecules (biomarkers) left in rocks.
+
+    (**Pseudofossils**, such as dendrites of manganese oxide, look like fossils but are inorganic.)
+
+    **Uses of fossils:** dating and correlating rocks (index fossils), reconstructing past environments and climates, tracing evolution, and exploration for coal and petroleum (microfossils).
+  more:
+    - |
+      **In simple words:** To become a fossil an organism needs luck: a hard skeleton, quick burial in fine mud, and no oxygen to rot it. Then it may be kept whole (in ice or amber), turned to stone (pores filled or material replaced by minerals), reduced to a carbon film, or leave just its shape as a mould, a cast or a footprint.
+    - |
+      **Hook:** Conditions: "**Hard parts + Hurry burial + Hush (no oxygen)**". Modes: "**F**rozen **P**eople **R**arely **C**ome **M**oving **T**oday" → **F**reezing/amber (unaltered), **P**ermineralisation, **R**eplacement, **C**arbonisation, **M**oulds and casts, **T**race fossils.
+
+2021-158-q27:
+  a: |
+    **Texture** of an igneous rock means the **mutual relationship of its constituents**: the degree of crystallisation, the size and shape of grains, and the way they are arranged. It reflects the **cooling history** of the magma.
+
+    **A. Factors defining texture**
+
+    **1. Crystallinity (degree of crystallisation)**
+    - **Holocrystalline:** made entirely of crystals (granite, gabbro); slow cooling at depth.
+    - **Holohyaline:** made entirely of glass (obsidian, pitchstone); very rapid cooling.
+    - **Hypocrystalline (merocrystalline):** partly crystals, partly glass (many basalts, rhyolites).
+
+    **2. Granularity (grain size)**
+    - **Phaneritic:** grains visible to the naked eye. Coarse (> 5 mm), medium (1–5 mm), fine (< 1 mm). Plutonic rocks.
+    - **Aphanitic:** grains too small to be seen without a microscope: **microcrystalline** (seen under the microscope), **cryptocrystalline** (not resolved), **glassy**. Volcanic rocks.
+
+    **3. Shape of crystals**
+    - **Euhedral (idiomorphic):** bounded by their own crystal faces.
+    - **Subhedral (hypidiomorphic):** partly bounded by faces.
+    - **Anhedral (allotriomorphic, xenomorphic):** no crystal faces.
+
+    **4. Mutual relations (fabric)**
+    - **Equigranular** (grains of nearly the same size) and **inequigranular** (of different sizes).
+
+    **B. Important textures**
+
+    **Equigranular textures**
+    1. **Granitic (hypidiomorphic granular):** most grains subhedral; typical of granite and other plutonic rocks.
+    2. **Panidiomorphic (lamprophyric):** most grains euhedral; lamprophyres.
+    3. **Allotriomorphic (aplitic, saccharoidal):** most grains anhedral; aplites.
+
+    **Inequigranular textures**
+    4. **Porphyritic:** large crystals (**phenocrysts**) set in a finer or glassy **groundmass**; two stages of cooling. (Vitrophyric: glassy groundmass; felsophyric: cryptocrystalline groundmass.) Rocks: porphyries, andesite.
+    5. **Glomeroporphyritic:** phenocrysts gathered in clusters.
+    6. **Poikilitic:** small crystals of one mineral enclosed, without orientation, in a large crystal (**oikocryst**) of another.
+    7. **Ophitic:** a special poikilitic texture in which **plagioclase laths are enclosed in large augite plates**; typical of **dolerite**. **Sub-ophitic** when the laths are only partly enclosed.
+    8. **Seriate:** grain size varies continuously from large to small.
+
+    **Directive (flow) textures**
+    9. **Trachytic:** feldspar laths arranged **sub-parallel** in flow lines around phenocrysts; trachyte.
+    10. **Pilotaxitic and hyalopilitic:** felted microlites without or with glass; trachytoid in coarse rocks.
+
+    **Intergrowth textures** (simultaneous crystallisation or exsolution)
+    11. **Graphic:** regular intergrowth of **quartz in potash feldspar**, resembling ancient writing; graphic granite, pegmatite. **Granophyric / micrographic** is the microscopic equivalent.
+    12. **Perthitic:** thin lamellae of **sodic plagioclase (albite) in potash feldspar** (exsolution); **antiperthite** is the reverse.
+    13. **Myrmekitic:** worm-like quartz in plagioclase at contacts with potash feldspar.
+
+    **Intergranular and related textures (basic lavas)**
+    14. **Intergranular:** granules of augite and olivine fill the spaces between plagioclase laths; basalts.
+    15. **Intersertal:** the spaces are filled with **glass** or its alteration products.
+
+    **Reaction and other textures**
+    16. **Corona (reaction rim, kelyphitic):** a rim of one mineral around another, formed by reaction with the melt (pyroxene around olivine). **Rapakivi:** orthoclase ovoids mantled by plagioclase.
+    17. **Spherulitic:** radiating fibres of quartz and feldspar in glassy acid rocks (devitrification). **Perlitic:** concentric cracks in glass.
+    18. **Vesicular and amygdaloidal:** gas cavities, empty or filled with secondary minerals (strictly structures).
+    19. **Pegmatitic:** very coarse grains; **spinifex:** skeletal olivine blades in komatiite; **cumulate** textures in layered intrusions.
+
+    **Significance:** texture tells the **mode of occurrence and rate of cooling** (coarse = plutonic, fine or glassy = volcanic, porphyritic = hypabyssal or two-stage cooling), the **order of crystallisation**, and is used in **naming and classifying** igneous rocks.
+  more:
+    - |
+      **In simple words:** Texture is how a rock's grains look and fit together. Magma that cools slowly deep down has time to grow big interlocking crystals; lava that cools fast gets tiny crystals or glass. Big crystals floating in a fine background mean it cooled in two stages. Other textures show special patterns: writing-like intergrowths, laths wrapped in big plates, or crystals lined up by flow.
+    - |
+      **Hook:** Four things to describe: "**C-G-S-M**" → **C**rystallinity, **G**ranularity, **S**hape, **M**utual relations. Texture–rock pairs: **ophitic = dolerite, graphic = pegmatite, trachytic = trachyte, porphyritic = porphyry, granitic = granite**.
+
+2021-158-q28:
+  a: |
+    **Sedimentary structures** are the large-scale features of sedimentary rocks, formed during or shortly after deposition. They reveal the **environment of deposition, current direction (palaeocurrents) and the top and bottom of beds** (way-up criteria).
+
+    **A. Primary (mechanical / depositional) structures**
+
+    **1. Stratification (bedding) and lamination**
+    - The most characteristic structure: arrangement in **layers** differing in composition, grain size or colour. Layers thicker than 1 cm are **beds (strata)**; thinner ones are **laminae**. The surface between beds is a **bedding plane**.
+
+    **2. Cross-bedding (current bedding, false bedding)**
+    - Minor layers (**foresets**) are **inclined to the main bedding planes**, deposited on the lee side of ripples and dunes by water or wind. The foresets dip **down-current**, and are **truncated at the top and tangential at the bottom**. Types: tabular, trough, and large-scale **aeolian (dune) bedding**. Common in sandstones.
+
+    ```
+    ----------------------------   top (truncated)
+     \   \   \   \   \   \   \
+      \   \   \   \   \   \   \    foresets dip down-current
+    ___\___\___\___\___\___\___\   bottom (tangential)
+    ```
+
+    **3. Graded bedding**
+    - Within one bed, grain size **grades from coarse at the bottom to fine at the top**, deposited from a waning **turbidity current**. Typical of greywackes and turbidites. A good way-up indicator.
+
+    **4. Ripple marks**
+    - Small wave-like undulations on a bed surface.
+    - **Current (asymmetrical) ripples:** gentle stoss side and steep lee side; show current direction.
+    - **Wave (oscillation, symmetrical) ripples:** sharp crests and rounded troughs; show the top of the bed.
+
+    **5. Mud cracks (sun cracks, desiccation cracks)**
+    - Polygonal cracks formed when wet mud dries and shrinks on exposure to air; **V-shaped, narrowing downwards**, later filled with sand. Indicate periodic exposure (tidal flats, lake margins, flood plains).
+
+    **6. Rain prints and other surface markings**
+    - Small pits of raindrops or hail; **tracks and trails** of animals; swash and rill marks.
+
+    **7. Sole marks** (on the under-surface of sandstone beds over mud)
+    - **Flute casts** (scoured by turbulent currents; bulbous end points up-current), **groove casts** (tool marks), and **load casts** (bulges due to sinking of sand into soft mud).
+
+    **8. Imbrication**
+    - Flat pebbles overlap like roof tiles, dipping **up-current**.
+
+    **9. Massive bedding, lenticular and flaser bedding**, and **varves** (annual pairs of light and dark laminae in glacial lakes).
+
+    **B. Penecontemporaneous deformation structures** (formed in soft sediment)
+    - **Convolute bedding**, **slump structures**, flame structures, ball-and-pillow, dish structures and sandstone dykes.
+
+    **C. Chemical (secondary) structures**
+
+    1. **Concretions:** rounded or irregular bodies formed by precipitation of mineral matter around a nucleus (calcareous kankar, flint, clay-ironstone). **Septaria** are concretions with radiating cracks filled with calcite.
+    2. **Nodules:** irregular bodies with no internal structure (chert and flint in limestone, phosphatic nodules).
+    3. **Geodes:** hollow, rounded bodies lined with inward-pointing crystals (quartz, calcite).
+    4. **Oolitic and pisolitic structure:** small spherical grains with concentric layers (oolitic limestone; pisolitic bauxite/laterite).
+    5. **Stylolites:** irregular, tooth-like, interlocking seams formed by **pressure solution**, common in limestones, marked by insoluble residue.
+    6. **Cone-in-cone structure**, liesegang rings (diffusion banding), dendrites.
+
+    **D. Organic (biogenic) structures**
+    - **Stromatolites:** laminated, domal or columnar structures built by blue-green algae (cyanobacteria); common in Precambrian limestones (Vindhyan, Cuddapah).
+    - **Bioturbation:** burrows, borings, tracks and trails (trace fossils); root casts; reef (bioherm) structures.
+
+    **Importance:**
+    - **Way-up (top and bottom) criteria** in folded or overturned beds: graded bedding, cross-bedding, mud cracks, ripple marks, sole marks.
+    - **Palaeocurrent direction:** cross-bedding, current ripples, flute casts, imbrication.
+    - **Environment:** mud cracks and rain prints (exposure), graded bedding (deep-water turbidites), large cross-beds (deserts), stromatolites (shallow marine).
+  more:
+    - |
+      **In simple words:** Layered rocks keep a diary of how they were laid down. Layers themselves, slanting mini-layers left by currents, beds that are coarse below and fine above, ripples like those on a beach, cracks from drying mud and even raindrop pits are all preserved in stone. Geologists read them to tell which way the water flowed and which side of the bed was up.
+    - |
+      **Hook:** Primary: "**B-C-G-R-M**" → **B**edding, **C**ross-bedding, **G**raded bedding, **R**ipple marks, **M**ud cracks. Chemical: "concretions, nodules, geodes, oolites, stylolites". Way-up rule: "mud cracks point **down**, graded beds are coarse **down**, cross-beds are cut off at the **top**".
+
+2021-158-q29:
+  a: |
+    The **Vindhyan Supergroup** is a thick (over 4,000 m) pile of **unmetamorphosed, almost undeformed sedimentary rocks** of **Proterozoic** age (Palaeo-Mesoproterozoic to Neoproterozoic, roughly 1,700–650 million years; part of the "Purana" formations), named after the **Vindhya Range**.
+
+    **Distribution:** covers over 100,000 km² in a large crescent-shaped basin from **Sasaram and Rohtas (Bihar)** in the east, through **Rewa, Panna and Satna (Madhya Pradesh)** and **Bundelkhand**, to **Chittorgarh, Kota and Bundi (Rajasthan)** in the west, and up to Agra; a large part is hidden under the Deccan Traps and Gangetic alluvium. It lies unconformably on the Bundelkhand granite, Bijawars, Aravallis and Gwalior rocks. The **Great Boundary Fault** separates it from the Aravallis in Rajasthan.
+
+    **Classification and lithology:** divided into a **Lower Vindhyan** (marine, calcareous–argillaceous) and an **Upper Vindhyan** (largely arenaceous, shallow marine to fluvial), separated by an unconformity.
+
+    | Division | Group | Main lithology |
+    |---|---|---|
+    | **Upper Vindhyan** | **Bhander Group** | Sandstones (Upper Bhander sandstone), Sirbu shales, **Bhander limestone** (with stromatolites), Ganurgarh shale; diamond-bearing conglomerate at the base |
+    | | **Rewa Group** | **Rewa sandstones**, Jhiri and Panna shales; **diamond-bearing conglomerates** |
+    | | **Kaimur Group** | Massive, hard **Kaimur sandstones and quartzites**, conglomerates, Bijaigarh shale (pyritiferous), Suket shale |
+    | —— unconformity —— | | |
+    | **Lower Vindhyan** | **Semri Group** | **Limestones** (Rohtas, Kajrahat, Fawn limestones), shales (Rampur, Olive shales), **porcellanites** (silicified volcanic tuffs), glauconitic sandstones and a basal conglomerate; divided into Basal, Porcellanite, Kheinjua and Rohtas stages |
+
+    **Characters:**
+    - Beds are nearly **horizontal** over large areas, forming plateaus and scarps; disturbed only along the margins.
+    - Abundant **ripple marks, cross-bedding, mud cracks and rain prints** indicate shallow-water deposition; red colours indicate oxidising conditions.
+    - Igneous activity: porcellanites (acid tuffs) in the Semri Group and **kimberlite pipes** (Majhgawan, Panna).
+
+    **Life:** poor in fossils. **Stromatolites**, algal structures, acritarchs and carbonaceous discs such as ***Chuaria*** and *Tawuia*; reports of trace fossils and early multicellular forms have made the Vindhyans important for the study of early life.
+
+    **Equivalents:** Kurnool Group (Andhra Pradesh), Bhima Group (Karnataka), Chhattisgarh and Indravati basins; Marwar Supergroup (trans-Aravalli Vindhyans, Jodhpur sandstone).
+
+    **Economic importance:**
+    1. **Building and ornamental stones:** the fine-grained, durable, easily worked **red and buff Vindhyan sandstones** have been used for centuries: **Buddhist stupas at Sanchi and Sarnath, the Red Fort, Jama Masjid, Fatehpur Sikri, Agra Fort**, Rashtrapati Bhavan and Parliament House. Quarried at Karauli, Dholpur, Bharatpur and Mirzapur.
+    2. **Limestone for cement and flux:** Rohtas, Katni, Satna, Maihar, Chittorgarh, Sawai Madhopur, Kota (Kota stone flooring).
+    3. **Diamonds:** from the **Majhgawan kimberlite pipe** and from conglomerates of the Rewa and Bhander Groups and gravels around **Panna** (Madhya Pradesh), India's only producing diamond field.
+    4. **Glass sand:** pure Kaimur and Rewa sandstones (Naini, Shankargarh, Bargarh).
+    5. **Pyrite:** in the Bijaigarh shales at **Amjhore** (Bihar), for sulphuric acid.
+    6. **Flagstones, slabs, millstones and road metal**; lime and decorative stones.
+    7. Minor coal-like shungite, ochres and fire-clay; the sandstones are good **aquifers**; the basin is being explored for **hydrocarbons** (gas shows in the Son valley).
+  more:
+    - |
+      **In simple words:** The Vindhyans are a huge stack of very old but still flat-lying sandstones, shales and limestones across central India. The lower part is mostly limestone and shale laid down in the sea; the upper part is mostly red sandstone. They have almost no fossils except algal mats, but they give India its famous red building stone, cement limestone and the Panna diamonds.
+    - |
+      **Hook:** Bottom to top "**S-K-R-B**": **S**emri, **K**aimur, **R**ewa, **B**hander ("**S**ome **K**ings **R**ule **B**enevolently"). Lower = limy, Upper = sandy. Economic trio: "**Red Fort stone, cement limestone, Panna diamonds**".
+
+2021-158-q30:
+  a: |
+    **Lead and zinc** usually occur together. Chief ore minerals:
+    - **Lead:** **galena (PbS)** (86.6% Pb; often silver-bearing), cerussite (PbCO₃), anglesite (PbSO₄).
+    - **Zinc:** **sphalerite / zinc blende (ZnS)** (67% Zn; carries cadmium), smithsonite (ZnCO₃), calamine/hemimorphite, zincite, willemite.
+    - Common associates: pyrite, pyrrhotite, chalcopyrite, **silver**, cadmium; gangue of quartz, calcite, dolomite, barite and fluorite.
+
+    **Mode of occurrence (types of deposits):**
+
+    1. **Sedimentary exhalative (SEDEX) and stratiform deposits**
+       - Conformable, layered sulphide bodies in shales, carbonaceous schists and dolomites, formed by metal-bearing brines discharged on the sea floor and later metamorphosed. Most Indian deposits (Rampura–Agucha, Rajpura–Dariba, Zawar) belong here. World: Sullivan, Mount Isa, Broken Hill.
+    2. **Mississippi Valley-type (MVT) / stratabound carbonate-hosted deposits**
+       - Cavity-filling and replacement bodies in **limestone and dolomite**, from low-temperature basinal brines (Tri-State district, USA).
+    3. **Hydrothermal veins and lodes (cavity-filling)**
+       - Fissure veins in a variety of rocks, deposited from meso- to epithermal solutions; often with silver.
+    4. **Metasomatic replacement and contact-metasomatic (skarn) deposits** in carbonates near intrusions.
+    5. **Volcanogenic massive sulphide (VMS) deposits** with copper (Kuroko type; Ambaji–Deri).
+    6. **Oxidised (supergene) and residual deposits** of carbonates above the water table (cerussite, smithsonite, with gossan).
+
+    **Distribution in India:**
+
+    **Rajasthan** (about 90% of reserves and nearly all production; mined by Hindustan Zinc Ltd.), in Proterozoic rocks of the **Aravalli and Bhilwara Supergroups**:
+    - **Zawar belt (Udaipur district):** Mochia, Balaria, Zawarmala, Baroi mines; ore in **dolomite** of the Aravalli Supergroup; mining and zinc smelting here are over 2,000 years old.
+    - **Rampura–Agucha (Bhilwara district):** one of the **world's largest and richest zinc–lead mines**, in graphite–mica–sillimanite gneiss.
+    - **Rajpura–Dariba–Bethumni belt (Rajsamand district)** and **Sindesar Khurd:** in calc-silicates and graphite schists; silver-rich.
+    - **Kayad (Ajmer)**, Pur–Banera, **Deri** (Sirohi).
+
+    **Other states:**
+    - **Gujarat:** **Ambaji** (Banaskantha) multi-metal (Zn–Pb–Cu) deposit.
+    - **Andhra Pradesh:** **Agnigundala** (Bandalamottu, Guntur district), lead in Cuddapah dolomites; Zangamrajupalle (Kadapa).
+    - **Odisha:** **Sargipalli** (Sundargarh), lead.
+    - **Sikkim:** Rangpo (Bhotang) polymetallic deposit; **West Bengal:** Gorubathan (Darjeeling).
+    - **Meghalaya:** Umpyrtha; **Uttarakhand:** Tons valley; **Madhya Pradesh, Maharashtra and Tamil Nadu (Mamandur):** minor occurrences; Jammu and Kashmir (Riasi).
+
+    **Smelters:** Chanderiya, Debari and Dariba (Rajasthan); earlier Visakhapatnam and Tundoo.
+
+    **Economic uses:**
+
+    **Lead**
+    1. **Lead–acid storage batteries** (the largest use: vehicles, inverters).
+    2. Cable sheathing, ammunition (shots, bullets), solders and bearing (anti-friction) and type metals.
+    3. **Radiation shielding** against X-rays and gamma rays (hospitals, nuclear plants).
+    4. Lead sheets and pipes for chemical plants (acid resistant); weights and ballast.
+    5. Compounds: red lead and litharge for paints, pigments and glass (lead crystal), glazes; formerly tetraethyl lead in petrol (now phased out because lead is toxic).
+
+    **Zinc**
+    1. **Galvanising** iron and steel against rust (the largest use).
+    2. **Alloys:** **brass** (Cu + Zn), bronze, German silver; **die-casting alloys** for automobile and hardware parts.
+    3. **Dry-cell batteries** (zinc cans) and zinc–air batteries.
+    4. **Zinc oxide** for rubber, paints (zinc white, lithopone), ceramics, cosmetics and medicines; zinc sulphide in luminous paints.
+    5. **Zinc sulphate as a micronutrient fertiliser** and in animal feed; zinc dust for extracting gold and silver (cyanide process); sacrificial anodes.
+
+    **By-products:** silver, cadmium and sulphuric acid.
+  more:
+    - |
+      **In simple words:** Lead and zinc are twins found together as shiny sulphide minerals, galena and sphalerite, mostly in layers and veins in old limestones and schists. In India nearly all of it comes from Rajasthan. Lead mostly goes into batteries; zinc mostly goes into coating steel so that it does not rust.
+    - |
+      **Hook:** Minerals: "**G**alena = **G**rey lead, **S**phalerite = zinc **S**ulphide". Rajasthan trio: "**Z-R-R**" → **Z**awar, **R**ampura–Agucha, **R**ajpura–Dariba. Uses: "**L**ead = **L**ead-acid battery; **Z**inc = galvani**Z**ing".
+
+2021-158-q31:
+  a: |
+    The **geological time scale (GTS)** is the chronological arrangement of the Earth's history (about **4,600 million years**) into named units, based on the succession of rocks, their fossils (law of faunal succession) and radiometric dating.
+
+    **Units:** time is divided into **eons → eras → periods → epochs → ages**; the corresponding rock (chronostratigraphic) units are eonothem, erathem, **system, series and stage**.
+
+    | Eon | Era | Period | Epoch | Began (million years ago) | Main events |
+    |---|---|---|---|---|---|
+    | **Phanerozoic** | **Cenozoic** (age of mammals) | **Quaternary** | Holocene | 0.0117 | Modern man, civilisation |
+    | | | | Pleistocene | 2.58 | Ice ages; *Homo* evolves; large mammals die out |
+    | | | **Neogene** | Pliocene | 5.3 | Early hominins (*Australopithecus*) |
+    | | | | Miocene | 23 | Grasslands and grazing mammals; main Himalayan uplift; Warkalli beds |
+    | | | **Palaeogene** | Oligocene | 34 | Early apes |
+    | | | | Eocene | 56 | Modern mammal orders; India collides with Asia |
+    | | | | Palaeocene | 66 | Mammals diversify after the dinosaurs |
+    | | **Mesozoic** (age of reptiles) | **Cretaceous** | | 145 | Flowering plants appear; **extinction of dinosaurs** at the end; **Deccan Traps** |
+    | | | **Jurassic** | | 201 | Dinosaurs dominate; first birds (*Archaeopteryx*); Gondwana breaks up |
+    | | | **Triassic** | | 252 | First dinosaurs and mammals |
+    | | **Palaeozoic** (age of ancient life) | **Permian** | | 299 | Reptiles spread; Pangaea; Gondwana coal; **greatest mass extinction** at the end |
+    | | | **Carboniferous** | | 359 | Great coal forests; amphibians dominant; first reptiles |
+    | | | **Devonian** | | 419 | **Age of fishes**; first amphibians; first forests |
+    | | | **Silurian** | | 444 | First land plants and jawed fishes |
+    | | | **Ordovician** | | 485 | Marine invertebrates flourish; graptolites; first vertebrates (jawless fish) |
+    | | | **Cambrian** | | 539 | **Cambrian explosion**: trilobites, brachiopods; first shelled animals |
+    | **Proterozoic** | (Precambrian) | | | 2,500 | Oxygen builds up; first eukaryotes; stromatolites; Ediacaran soft-bodied animals; Cuddapah and Vindhyan rocks |
+    | **Archaean** | (Precambrian) | | | 4,000 | Oldest rocks; first life (bacteria, cyanobacteria); Dharwar rocks, peninsular gneiss |
+    | **Hadean** | (Precambrian) | | | 4,600 | Formation of the Earth, Moon, early crust and oceans |
+
+    **Key points:**
+    - The **Precambrian** (Hadean + Archaean + Proterozoic) covers about **88%** of Earth's history.
+    - Era boundaries are marked by **mass extinctions**: end-Permian (Palaeozoic/Mesozoic, 252 Ma) and end-Cretaceous (Mesozoic/Cenozoic, 66 Ma).
+    - Palaeogene + Neogene were formerly called the **Tertiary**.
+    - Period names come from places (Cambria = Wales; Jura Mountains; Perm in Russia), tribes (Ordovices, Silures) or rock character (Carboniferous = coal-bearing; Cretaceous = chalk).
+    - The scale is maintained by the **International Commission on Stratigraphy**; boundaries are fixed at type sections (GSSPs, "golden spikes"). The **Meghalayan Age** (the last 4,200 years) is named after a cave record in Meghalaya, India.
+
+    **Basis:** relative dating (superposition, cross-cutting relations, index fossils) gave the order; **radiometric dating** (U–Pb, K–Ar, Rb–Sr, C-14) gave the ages in years.
+
+    **Indian equivalents:** Archaean (Dharwar), Purana (Cuddapah, Vindhyan), Dravidian (Cambrian to mid-Carboniferous) and Aryan (Upper Carboniferous to Recent: Gondwana, Deccan Traps, Tertiary, Siwalik).
+  more:
+    - |
+      **In simple words:** The time scale is the calendar of the Earth. The 4.6 billion years are cut into big chapters (eons and eras) and smaller ones (periods and epochs), mostly at the points where the kinds of fossils change sharply. For almost nine-tenths of the time there was only simple life; shelled animals, fishes, forests, dinosaurs, mammals and humans all come in the last 540 million years.
+    - |
+      **Hook:** Periods from old to young: "**C**amels **O**ften **S**it **D**own **C**arefully; **P**erhaps **T**heir **J**oints **C**reak; **P**ossibly **N**eeding **Q**uiet" → **C**ambrian, **O**rdovician, **S**ilurian, **D**evonian, **C**arboniferous, **P**ermian, **T**riassic, **J**urassic, **C**retaceous, **P**alaeogene, **N**eogene, **Q**uaternary. Three numbers: **539, 252, 66** million years (start of Palaeozoic, Mesozoic, Cenozoic).
+
+2021-158-q32:
+  a: |
+    **Brachiopods** ("lamp shells") are exclusively **marine, solitary, benthic, bivalved invertebrates** (phylum Brachiopoda) that live attached to the sea floor. They are among the most abundant and useful **Palaeozoic fossils**. The name means "arm-foot", from the internal feeding organ.
+
+    **Morphological features**
+
+    **1. Shell**
+    - Two **unequal valves** (inequivalve), but **each valve is bilaterally symmetrical** (equilateral): the plane of symmetry passes through the middle of both valves. (In bivalve molluscs the plane of symmetry lies between the two valves.)
+    - **Pedicle (ventral) valve:** usually the larger; has the **beak (umbo)** and the **pedicle opening (foramen)**, through which the fleshy stalk (**pedicle**) fixes the animal to the substrate.
+    - **Brachial (dorsal) valve:** usually smaller; carries the supports of the lophophore.
+    - Shell material: **calcite** in articulates; **chitino-phosphatic** in most inarticulates. Shell structure may be **impunctate, punctate or pseudopunctate**.
+
+    **2. External features**
+    - **Hinge line** (straight = strophic, or curved = astrophic), **cardinal area (interarea)** between beak and hinge, **delthyrium** (triangular opening under the beak, closed by deltidial plates or a deltidium) and notothyrium on the brachial valve.
+    - **Commissure:** the line along which the valves meet; anterior, lateral and posterior margins.
+    - **Ornament:** concentric **growth lines**, radial **costae, plicae (ribs)**, striae, spines.
+    - **Fold and sulcus:** a median ridge on one valve and a matching groove on the other, to separate inhalant and exhalant currents.
+    - **Shapes:** biconvex, plano-convex, concavo-convex.
+
+    **3. Internal features**
+    - **Teeth** on the pedicle valve fit into **sockets** on the brachial valve (articulation); **dental plates** support the teeth.
+    - **Lophophore:** a pair of coiled, ciliated arms for feeding and respiration, supported by the **brachidium**: **crura**, **loops** (terebratulids) or **spiralia** (spiriferids, atrypids).
+    - **Cardinal process:** for attachment of the diductor muscles.
+    - **Muscle scars:** **adductors** (close the shell) and **diductors** (open it); **adjustors** move the pedicle. Also the median septum, mantle canal (pallial) markings and spondylium.
+
+    **Classification**
+
+    The traditional scheme has two classes:
+
+    **Class Inarticulata**
+    - Valves **without teeth and sockets**, held only by muscles; shell mostly **chitino-phosphatic**; no internal brachial skeleton; gut ends in an anus.
+    - Orders: **Lingulida** (*Lingula*, *Lingulella*), **Acrotretida**, **Craniida** (*Crania*), Obolellida.
+
+    **Class Articulata**
+    - Valves hinged by **teeth and sockets**; shell **calcareous**; brachial supports often present; gut is blind.
+    - Orders:
+      - **Orthida** (Cambrian–Permian): *Orthis*, *Dalmanella*
+      - **Strophomenida** (Ordovician–Jurassic): *Strophomena*, *Leptaena*, and the spiny productids ***Productus***, *Chonetes*
+      - **Pentamerida** (Cambrian–Devonian): *Pentamerus*, *Conchidium*
+      - **Rhynchonellida** (Ordovician–Recent): ***Rhynchonella***; strongly ribbed, zig-zag commissure
+      - **Spiriferida** (Ordovician–Jurassic): ***Spirifer***, *Atrypa*, *Athyris*; spiral brachidia, wide hinge
+      - **Terebratulida** (Devonian–Recent): ***Terebratula***; smooth, punctate, looped brachidium
+
+    (The modern classification uses three subphyla: **Linguliformea, Craniiformea and Rhynchonelliformea**.)
+
+    **Geological history**
+    - **Range:** Lower **Cambrian to Recent**.
+    - **Cambrian:** mainly inarticulates (lingulids, acrotretids) with early orthids.
+    - **Ordovician:** great radiation of articulates (orthids, strophomenids, pentamerids, rhynchonellids).
+    - **Silurian–Devonian:** climax of diversity; pentamerids and atrypids abundant; **spiriferids** flourish. Many groups were hit by the Late Devonian extinction.
+    - **Carboniferous–Permian:** **productids and spiriferids** dominate; reef-building forms in the Permian (Salt Range *Productus* limestone).
+    - **End-Permian mass extinction:** wiped out most brachiopods (over 90% of genera); they never recovered their dominance, their place being taken by **bivalve molluscs**.
+    - **Mesozoic:** mainly **rhynchonellids and terebratulids** (common in Jurassic and Cretaceous limestones, e.g. Kachchh and Tiruchirappalli).
+    - **Cenozoic–Recent:** a minor group of about **300–400 living species** (over 12,000 fossil species), e.g. *Lingula*, *Terebratulina*, *Crania*. ***Lingula*** has changed little since the Palaeozoic: a **"living fossil"**.
+
+    **Geological importance:** excellent **index fossils** for zoning and correlating Palaeozoic rocks; indicators of **shallow marine** environments and palaeo-salinity; rock builders (shell limestones).
+  more:
+    - |
+      **In simple words:** Brachiopods are sea animals with two shells, like clams, but built differently: one shell sits on top of the other (top and bottom), and each shell is a mirror image left to right. They fix themselves to the sea bed by a stalk and feed with a coiled, hairy arm. They ruled the sea floors 500 to 250 million years ago, were nearly wiped out by the great Permian extinction, and only a few kinds, like *Lingula*, survive.
+    - |
+      **Hook:** Brachiopod versus bivalve: "**Brachiopod: valves unequal, each valve symmetrical. Bivalve: valves equal, each valve lopsided.**" Two classes: "**In**articulata = **no** teeth (*Lingula*); Articulata = teeth and sockets (*Productus*, *Spirifer*, *Rhynchonella*, *Terebratula*)". History in one line: "Cambrian birth, Devonian peak, Permian crash, *Lingula* lives on."

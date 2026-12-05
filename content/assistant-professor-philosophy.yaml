@@ -1,0 +1,49 @@
+course: Assistant Professor - Philosophy
+exam_pattern: >-
+  Assistant Professor (Collegiate Education) descriptive paper: about 20
+  questions of 3, 5 and 8 marks on the subject at postgraduate (NET) level,
+  sometimes with research methodology and higher-education pedagogy.
+topics:
+  - name: "Indian philosophy"
+    keywords: [veda, upanishad, atman, avastha, akhyati, viparita, khyati, aurobindo, krishnamurti, conditioned mind]
+    points:
+      - "Philosophising in Vedas/Upanishads: wonder and inquiry into the One (Nasadiya sukta), self-knowledge (atma-vidya), neti neti."
+      - "Avasthatraya (Mandukya): waking (vishva), dream (taijasa), deep sleep (prajna); Atman is the witness (turiya) beyond all three."
+      - "Theories of error: Akhyati (Prabhakara – non-apprehension of difference between two true cognitions) vs Viparitakhyati (Kumarila – misapprehension, one thing cognised as another)."
+      - "Aurobindo: integral yoga; ascent to supermind and its descent → divine life on earth, gnostic being as perfect individual."
+      - "J. Krishnamurti: conditioned mind (by tradition, thought, fear) – freedom through choiceless awareness."
+    mnemonic: "Three states 'W-D-S → T' = Waking, Dream, Sleep → Turiya."
+    mindmap:
+      Vedic: [Upanishads, avastha traya]
+      Darshanas: [khyativada, Nyaya, Vedanta]
+      Modern: [Aurobindo, Krishnamurti]
+  - name: "Western philosophy"
+    mnemonic: "The modern line in order - Descartes, Spinoza, Leibniz (rationalists), then Locke, Berkeley, Hume (empiricists), then Kant who joins them: 'Doubt, Substance, Monads; Ideas, Perception, Scepticism; then Synthesis'. Kant's one-line answer: concepts without intuitions are empty, intuitions without concepts are blind."
+    keywords: [aristotle, metaphysics, descartes, 'mind-?body', kant, understanding, reason, hegel, marx, dialectic, dasein, heidegger, kuhn, paradigm, wittgenstein, method, body, merleau]
+    points:
+      - "Aristotle: metaphysics = first philosophy, study of being qua being, first causes; four causes."
+      - "Descartes: dualism of res cogitans and res extensa; interaction via pineal gland – problem of interaction."
+      - "Kant: Understanding (Verstand) applies categories to intuitions – knowledge; Reason (Vernunft) seeks the unconditioned – ideas of soul, world, God – antinomies."
+      - "Hegel's dialectic is idealist (Spirit); Marx's is materialist (material conditions, class struggle) – 'standing Hegel on his head'."
+      - "Heidegger: Dasein's being-in-the-world is an existential structure, not a property."
+      - "Kuhn: paradigm = shared exemplars and assumptions of normal science; anomalies → crisis → revolution."
+      - "Wittgenstein (Philosophical Investigations §133): no single method but methods, like therapies."
+      - "Embodiment (Merleau-Ponty, Butler): one 'does' one's body – lived body, performativity."
+    mindmap:
+      Classical: [Aristotle]
+      Modern: [Descartes, Kant, Hegel, Marx]
+      Contemporary: [Heidegger, Wittgenstein, Kuhn, embodiment]
+  - name: "Ethics, logic and applied philosophy"
+    mnemonic: "Three families of normative ethics - Consequentialism (judge the outcome), Deontology (judge the act), Virtue ethics (judge the agent): 'Outcome, Act, Agent'. In logic, remember that validity is about form and truth is about content, so a valid argument can have a false conclusion if a premise is false."
+    keywords: [ethical language, emotiv, stevenson, ross, pluralism, feminist, media ethic, truth, head of the state, contraposition, quantification, logic]
+    points:
+      - "Emotivism (Ayer, Stevenson): ethical statements express approval and invite others to share it."
+      - "W.D. Ross: plurality of prima facie duties (fidelity, reparation, gratitude, justice, beneficence, self-improvement, non-maleficence) – no single principle."
+      - "Feminist ethics: care ethics (Gilligan, Noddings), critique of male-biased universalism, relational autonomy."
+      - "Contraposition by limitation: 'All S is P' → 'Some non-P is not S'."
+      - "Quantification (∀, ∃) allows analysis of internal structure of propositions, relations and multiple generality."
+    mindmap:
+      Meta-ethics: [emotivism]
+      Normative: [Ross, care ethics]
+      Logic: [immediate inference, quantification]
+      Applied: [media ethics]

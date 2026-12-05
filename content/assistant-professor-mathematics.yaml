@@ -1,0 +1,84 @@
+course: Assistant Professor - Mathematics
+exam_pattern: >-
+  Assistant Professor (Collegiate Education) descriptive paper: about 20
+  questions of 3, 5 and 8 marks on the subject at postgraduate (NET) level,
+  sometimes with research methodology and higher-education pedagogy.
+include: [_shared/teacher-education.yaml]
+topics:
+  - name: "Maths: algebra"
+    mnemonic: "The algebraic ladder, each step adding one axiom - Group, Ring, Integral domain, Field: 'Groups Ring In Fields'. Lagrange's theorem is the one to reach for first in any finite group question: the order of a subgroup divides the order of the group."
+    keywords: [field, extension, characteristic, matri, idempotent, solvable, 's_?5', prime ideal, ring, factori, linear transformation, null space, vector space, congruence, mod]
+    points:
+      - "A field of characteristic 0 contains a copy of ℚ, hence is infinite."
+      - "Every field has an infinite extension (e.g. F(x), rational functions)."
+      - "Centre of Mn(F) = scalar matrices ≅ F."
+      - "Idempotent matrices are diagonalisable with eigenvalues 0 and 1; similarity classes determined by rank → n + 1 classes."
+      - "S5 not solvable since A5 is simple and non-abelian."
+      - "In ℤ (non-domain example) a nonzero prime ideal need not be maximal in e.g. ℤ[x]: (x) is prime, not maximal."
+      - "ℤ[i] is a UFD; 10 = (3+i)(3−i) = 2×5 is not non-unique factorisation (associates of the same Gaussian primes)."
+      - "Linear congruence ax ≡ b (mod m) solvable iff gcd(a,m) | b; number of solutions = gcd."
+    mindmap:
+      Groups: [solvable groups, S5]
+      Rings and fields: [characteristic, extensions, ideals, UFD]
+      Linear algebra: [centre, idempotents, rank-nullity]
+  - name: "Maths: analysis, topology and complex analysis"
+    mnemonic: "The three big consequences of compactness and completeness - Heine-Borel, Bolzano-Weierstrass, Cauchy convergence - all say the same thing in different clothes: 'closed and bounded means no escape'. In complex analysis, analytic means infinitely differentiable, which is why Cauchy's theorem makes every contour integral of an analytic function on a simply connected domain zero."
+    keywords: [integral, improper, sequence, converge, directional derivative, entire, liouville, normed, topolog, metric, connected, continuous, open, complex function, cardinality, differential equation, 'initial-?value']
+    points:
+      - "Liouville: bounded entire function is constant; |f| ≤ |g| with g non-vanishing ⇒ f = cg."
+      - "Composition of continuous maps is continuous (preimage of open is open)."
+      - "X connected iff no continuous onto map X → {0,1}; if A ⊂ B ⊂ Ā with A connected, B is connected."
+      - "Weierstrass approximation: if ∫ f(x)xⁿ dx = 0 for all n then f ≡ 0."
+      - "Picard's theorem gives uniqueness for IVPs with Lipschitz right-hand side."
+    mindmap:
+      Real analysis: [sequences, integrals, uniform convergence]
+      Topology: [continuity, connectedness, discrete topology]
+      Complex: [entire functions, Liouville]
+  - name: "Maths: philosophy and pedagogy of mathematics"
+    mnemonic: "Three philosophies of mathematics - Logicism (Frege and Russell, maths is logic), Formalism (Hilbert, maths is a game of symbols), Intuitionism (Brouwer, maths is a mental construction): 'Logic, Letters, Thought'. Bloom's revised levels for setting questions - Remember, Understand, Apply, Analyse, Evaluate, Create."
+    keywords: [programmed instruction, tpck, a priori, spiral, 20th century, link practice, process abilities, bruner]
+    points:
+      - "Programmed instruction (Skinner): small steps, active response, immediate feedback, self-pacing, student testing."
+      - "Maths knowledge a priori (Kant): known independently of experience through reason; contrast empiricist view."
+      - "Spiral curriculum: revisit concepts with increasing depth (Bruner – any subject can be taught in some honest form to any child)."
+      - "Process abilities: problem solving, reasoning, communication, connections, representation."
+    mindmap:
+      Philosophy: [a priori, formalism, intuitionism]
+      Curriculum: [spiral, process skills]
+      Teacher training: [programmed instruction, link practice, TPCK]
+  - name: "Maths: functional analysis"
+    keywords: [banach, hilbert, normed, hahn-banach, open mapping, closed graph, uniform boundedness, baire, bounded operator, dual space, orthonormal, riesz, spectrum, compact operator]
+    covers: ["Functional Analysis"]
+    points:
+      - "Normed space: a vector space with ‖·‖ satisfying positivity, homogeneity and the triangle inequality. A Banach space is a complete normed space; a Hilbert space is a Banach space whose norm comes from an inner product (‖x‖² = ⟨x,x⟩)."
+      - "Parallelogram law ‖x+y‖² + ‖x−y‖² = 2‖x‖² + 2‖y‖² holds iff the norm is induced by an inner product - the standard test for 'is this a Hilbert space'. ℓᵖ and Lᵖ are Hilbert only for p = 2."
+      - "The four big theorems: Hahn-Banach (extension of a bounded functional with the same norm, so the dual is rich), Uniform Boundedness / Banach-Steinhaus (pointwise bounded ⇒ uniformly bounded), Open Mapping (a surjective bounded operator between Banach spaces is open) and Closed Graph. The last three rest on the Baire category theorem, which is why completeness is essential."
+      - "For a linear operator between normed spaces, continuity ⇔ boundedness ⇔ continuity at 0. ‖T‖ = sup{‖Tx‖ : ‖x‖ ≤ 1}."
+      - "Riesz representation: every bounded linear functional on a Hilbert space H is f(x) = ⟨x, y⟩ for a unique y ∈ H, so H is self-dual. Hence weak convergence xₙ ⇀ x means ⟨xₙ, y⟩ → ⟨x, y⟩ for all y."
+      - "Orthonormal bases, Bessel's inequality Σ|⟨x,eᵢ⟩|² ≤ ‖x‖² and Parseval's identity (equality iff the set is complete); the projection theorem H = M ⊕ M⊥ for a closed subspace M."
+      - "Riesz lemma and the theorem that the closed unit ball is compact iff the space is finite-dimensional - the reason infinite-dimensional analysis needs weak topologies."
+      - "Spectrum σ(T) = {λ : T − λI is not invertible}, split into point, continuous and residual spectrum; for a compact self-adjoint operator the spectral theorem gives a countable real eigenvalue sequence tending to 0."
+    mnemonic: "The four pillars: Hahn-Banach, Uniform boundedness, Open mapping, Closed graph - 'HUOC', and three of the four stand on Baire."
+    mindmap:
+      Spaces: [normed, Banach, Hilbert, parallelogram law]
+      Big theorems: [Hahn-Banach, Banach-Steinhaus, open mapping, closed graph, Baire]
+      Hilbert structure: [Riesz representation, orthonormal basis, Parseval, projection theorem]
+      Operators: [bounded = continuous, adjoint, compact, spectrum]
+  - name: "Maths: differential equations and number theory"
+    keywords: [differential equation, wronskian, picard, lipschitz, sturm, green's function, characteristic, heat equation, wave equation, laplace equation, euler phi, fermat, wilson, quadratic residue, legendre symbol, chinese remainder, diophantine, mobius]
+    covers: ["Ordinary and Partial Differential Equations", "Theory of Numbers"]
+    points:
+      - "Picard-Lindelof existence and uniqueness: y' = f(x,y), y(x₀) = y₀ has a unique local solution if f is continuous and Lipschitz in y; Peano's theorem gives existence alone from continuity. Uniqueness fails for y' = y^(2/3), y(0) = 0."
+      - "Linear ODEs: the Wronskian is identically zero or nowhere zero on an interval for solutions of the same linear equation; variation of parameters and Green's functions solve the inhomogeneous problem."
+      - "Sturm-Liouville problem (py')' + (q + λw)y = 0 with separated boundary conditions: eigenvalues are real and simple, form an increasing unbounded sequence, and eigenfunctions are orthogonal with weight w - the basis of eigenfunction expansions."
+      - "Second-order PDEs are classified by B² − 4AC: hyperbolic (wave equation, characteristics real and distinct), parabolic (heat equation, repeated), elliptic (Laplace equation, complex). Solution methods: separation of variables, Fourier series, Laplace and Fourier transforms, Charpit and Lagrange methods for first order."
+      - "Number theory: Euclidean algorithm and Bezout's identity; the Fundamental Theorem of Arithmetic; linear congruence ax ≡ b (mod m) is solvable iff gcd(a,m) | b, with gcd(a,m) solutions."
+      - "Fermat's little theorem a^(p−1) ≡ 1 (mod p) for p ∤ a; Euler's generalisation a^φ(n) ≡ 1 (mod n) for gcd(a,n) = 1; Wilson's theorem (p−1)! ≡ −1 (mod p) iff p is prime."
+      - "Chinese Remainder Theorem: pairwise coprime moduli give a unique solution modulo the product - the standard tool for reducing a problem mod n to problems mod prime powers."
+      - "Multiplicative functions φ, τ, σ and μ; Mobius inversion; Σ_{d|n} φ(d) = n. Quadratic residues, the Legendre symbol and Gauss's law of quadratic reciprocity."
+    mnemonic: "ODE existence needs continuity plus Lipschitz - 'Continuous gives a solution, Lipschitz makes it the only one'."
+    mindmap:
+      ODE: [Picard-Lindelof, Wronskian, Green's function, Sturm-Liouville]
+      PDE: [classification by discriminant, wave, heat, Laplace, separation of variables]
+      Congruences: [Euclid, Fermat, Euler, Wilson, CRT]
+      Arithmetic functions: [phi, tau, sigma, Mobius inversion, quadratic reciprocity]

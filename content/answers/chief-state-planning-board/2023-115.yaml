@@ -1,0 +1,735 @@
+"2023-115-q1":
+  "a": |
+    **Gauss-Markov theorem:** in the classical linear regression model, the **ordinary least squares (OLS) estimator** of the coefficients is the **Best Linear Unbiased Estimator (BLUE)**. Among all estimators that are linear in y and unbiased, OLS has the **smallest variance**.
+
+    For y = Xβ + u, the OLS estimator is b = (X'X)⁻¹X'y, with Var(b) = σ²(X'X)⁻¹.
+
+    **Assumptions needed**
+    1. The model is **linear in parameters**.
+    2. X is non-random (or independent of u) and has **full column rank** (no perfect multicollinearity).
+    3. **Zero mean** errors: E(u) = 0.
+    4. **Homoscedasticity:** Var(uᵢ) = σ² for all i.
+    5. **No autocorrelation:** Cov(uᵢ, uⱼ) = 0 for i ≠ j.
+
+    **Points to note**
+    - **Normality of errors is not required.**
+    - If assumption 4 or 5 fails, OLS stays unbiased but is no longer best; generalised least squares is then BLUE.
+  "more":
+  - |
+    **In simple words:** If the usual regression conditions hold, the simple least squares line is the most precise among all fair (unbiased) straight-line methods. You cannot find another linear unbiased method that wobbles less.
+  - |
+    **Hook:** **OLS is BLUE.** Best = minimum variance, Linear, Unbiased, Estimator. Needs: linearity, full rank, zero mean, equal variance, no autocorrelation. Normality not needed.
+"2023-115-q2":
+  "a": |
+    *The key word of this question is unreadable in the scanned paper. It is answered here as **'causes of inflation'**, the most likely reading in the economics part.*
+
+    **Inflation** is a sustained rise in the general price level.
+
+    **A. Demand-pull causes** (too much money chasing too few goods)
+    - Rapid growth of **money supply** and bank credit.
+    - **Deficit financing** and high government spending.
+    - Rise in disposable income, consumption and exports.
+    - Black money and population growth adding to demand.
+
+    **B. Cost-push causes** (rise in cost of production)
+    - Rise in **wages** above productivity.
+    - Rise in prices of **raw materials and crude oil** (imported inflation), and depreciation of the rupee.
+    - Higher indirect taxes and administered prices.
+    - Profit-push by firms with market power.
+
+    **C. Structural and supply-side causes** (important in India)
+    - Crop failure from poor monsoon; food supply shocks.
+    - Infrastructure bottlenecks, poor storage and supply chains.
+    - Hoarding and speculation.
+
+    **D. Expectations:** if people expect prices to rise, they demand higher wages and buy early, which itself raises prices.
+  "more":
+  - |
+    **In simple words:** Prices rise for two main reasons. Either people have more money and all want to buy (demand pulls prices up), or making things has become costlier, for example dearer petrol or wages (cost pushes prices up). In India a bad monsoon often adds a third push.
+  - |
+    **Hook:** **Demand-pull, cost-push, structural.** Hook: more money, costlier inputs, or fewer goods.
+"2023-115-q3":
+  "a": |
+    The **Prisoner's dilemma** is a two-person, non-zero-sum, non-cooperative game in which each player's **dominant strategy** leads to an outcome that is **worse for both** than cooperation.
+
+    **Story:** two suspects are questioned separately and cannot communicate.
+
+    | | B stays silent | B confesses |
+    |---|---|---|
+    | **A stays silent** | 1 year, 1 year | 10 years, 0 |
+    | **A confesses** | 0, 10 years | 5 years, 5 years |
+
+    - Whatever B does, A is better off confessing (0 instead of 1; 5 instead of 10). The same is true for B.
+    - So **(confess, confess)** is the **dominant strategy equilibrium and the Nash equilibrium**: 5 years each.
+    - But **(silent, silent)** gives only 1 year each and is **Pareto superior**.
+
+    **Lesson:** individual rationality can produce collective irrationality.
+
+    **Applications:** breakdown of **cartels** such as OPEC (each member cheats on its quota), price wars and advertising in oligopoly, arms races, over-use of common resources, and climate negotiations.
+
+    **Way out:** repeated games (tit-for-tat), binding agreements, and penalties for cheating.
+  "more":
+  - |
+    **In simple words:** Two thieves are caught and kept in separate rooms. Each thinks: whatever my friend does, I am safer if I tell on him. Both tell, and both get long sentences. If they had trusted each other and kept quiet, both would have got light sentences.
+  - |
+    **Hook:** **Each does what is best for self; both end up worse.** Nash equilibrium = both confess; best joint result = both silent. Example: cartel cheating.
+"2023-115-q4":
+  "a": |
+    **Amartya Sen's capability approach** sees development as the **expansion of people's real freedoms** to lead lives they value, not merely growth of income.
+
+    **Core ideas**
+    - **Functionings:** valuable 'beings and doings': being nourished, healthy, educated, taking part in society.
+    - **Capabilities:** the real opportunities a person has to achieve those functionings.
+    - **Agency:** people are active participants, not passive beneficiaries.
+    - **Conversion factors:** age, sex, disability, social norms and environment decide how far income becomes well-being. So income is only a **means**.
+
+    **As a human development paradigm**
+    - Mahbub ul Haq and Sen built the **Human Development Report (1990)** on this idea: development means **enlarging people's choices**.
+    - The **Human Development Index** measures three basic capabilities: a long and healthy life, knowledge, and a decent standard of living. Later indices (GDI, GII, MPI) follow the same idea.
+    - Poverty is redefined as **capability deprivation**.
+    - Four pillars of human development: **equity, sustainability, productivity and empowerment**.
+    - *Development as Freedom* (1999) lists five instrumental freedoms: political freedoms, economic facilities, social opportunities, transparency guarantees and protective security.
+
+    **Policy meaning:** invest in health, education, gender equality and social security. Kerala's experience shows high capabilities are possible at modest income.
+
+    **Limitation:** choosing and measuring capabilities is difficult.
+  "more":
+  - |
+    **In simple words:** Sen says: do not ask only how much money people have; ask what they are actually able to do and be. Can they live long, read, find work, speak freely? Human development means widening these real choices.
+  - |
+    **Hook:** **Income is a means; freedom is the end.** Functionings (achieved) and capabilities (possible) led to HDI: health, knowledge, living standard.
+"2023-115-q5":
+  "a": |
+    **Background:** the balance of payments crisis of 1991 led India to replace the state-led, inward-looking strategy with the **New Economic Policy** of **Liberalisation, Privatisation and Globalisation (LPG)**.
+
+    **Main elements of the post-1991 strategy**
+    - **Stabilisation:** fiscal correction, devaluation of the rupee, inflation control.
+    - **Structural reforms:**
+      - Industrial delicensing; MRTP relaxed; public sector reservation reduced to a few areas.
+      - Trade liberalisation: lower tariffs, removal of quantitative restrictions, market-determined exchange rate.
+      - Opening to FDI and foreign portfolio investment.
+      - Financial sector reforms (Narasimham Committee), tax reforms (Chelliah), later GST.
+      - Disinvestment and privatisation.
+    - **Changing role of the state:** from controller to **facilitator and regulator**; market and private sector as the engine of growth; planning became indicative and the Planning Commission gave way to NITI Aayog (2015).
+    - **Later additions:** inclusive growth and rights-based welfare (MGNREGA, RTE, food security), Make in India, digital public infrastructure, Atmanirbhar Bharat.
+
+    **Achievements**
+    - Higher growth (about 6 to 7 per cent on average), large forex reserves, boom in services and IT, sharp fall in poverty, wider consumer choice.
+
+    **Criticism**
+    - **Jobless growth** and informalisation; stagnant manufacturing share.
+    - Neglect of agriculture and rural distress.
+    - **Rising inequality** between persons and regions.
+    - Inadequate public spending on health and education; environmental stress.
+
+    **Comment:** the strategy succeeded in raising growth and external strength, but it has been less successful in creating jobs and spreading gains. The need is growth with employment, human development and sustainability.
+  "more":
+  - |
+    **In simple words:** Before 1991 the government controlled most of the economy with licences and high import walls. After the 1991 crisis India opened the doors: fewer controls, more private business and more foreign trade. Growth became faster, but good jobs and equality did not keep pace.
+  - |
+    **Hook:** **1991 = LPG.** State moves from player to referee. Result: high growth, strong reserves; weak spots: jobs, farms, inequality.
+"2023-115-q6":
+  "a": |
+    **GST (Goods and Services Tax)** was introduced on **1 July 2017** by the **101st Constitution Amendment Act 2016**.
+
+    **Major features**
+    1. **Destination-based consumption tax** on the supply of goods and services; tax accrues to the consuming State.
+    2. **Dual GST:** **CGST** (Centre) and **SGST** (State) on supplies within a State; **IGST** on inter-State supplies and imports.
+    3. **Subsumes many indirect taxes:** excise duty, service tax, VAT, central sales tax, entry tax, octroi, luxury and entertainment taxes.
+    4. **Multi-stage, value-added tax** with **input tax credit** across the supply chain.
+    5. **GST Council (Article 279A):** chaired by the Union Finance Minister with State finance ministers; decides rates and rules.
+    6. **Rate slabs:** 0, 5, 12, 18 and 28 per cent, with a compensation cess on luxury and sin goods (rationalised towards two main slabs of 5 and 18 per cent in 2025).
+    7. **Exclusions:** alcohol for human consumption; petroleum products and electricity kept out for now.
+    8. **Technology-driven:** GSTN portal, online registration, returns and e-way bills; composition scheme for small traders.
+    9. Compensation to States for revenue loss for five years.
+
+    **Advantages**
+    - **Removes cascading** (tax on tax), lowering costs and prices.
+    - **One nation, one tax, one market:** free movement of goods, no check-posts.
+    - **Simpler compliance** and transparency through online systems.
+    - **Wider tax base and less evasion** because input credit needs invoice matching.
+    - Boost to **exports** (zero rated) and **Make in India**; better logistics efficiency.
+    - Higher revenue buoyancy and cooperative federalism through the GST Council.
+
+    **Issues:** multiple rates, compliance burden for small firms, and loss of fiscal autonomy for States.
+  "more":
+  - |
+    **In simple words:** Earlier, goods were taxed again and again by the Centre and each State. GST replaced these with one tax collected at each stage, where every seller gets credit for the tax already paid. So there is no tax on tax, and India becomes one single market.
+  - |
+    **Hook:** **One nation, one tax.** 101st Amendment, 1 July 2017, Article 279A (GST Council). CGST + SGST inside a State, IGST across States. Big gain: no cascading.
+"2023-115-q7":
+  "a": |
+    **Public expenditure** is the spending of the Central, State and local governments.
+
+    **Trends**
+    - **Steady growth in absolute terms**, in line with **Wagner's law** (state activity expands as the economy grows). Combined Centre and State spending is about **26 to 28 per cent of GDP**; the Centre's budget is about 14 to 15 per cent of GDP. (Approximate; see the latest Economic Survey.)
+    - **Sharp jump in 2020-21** during the pandemic, followed by consolidation.
+    - Spending as a share of GDP rose in the 1980s, was compressed after the 1991 reforms and the FRBM Act 2003, and rose again after 2008 and 2020.
+
+    **Pattern (composition)**
+    - **Revenue expenditure dominates** (about three-fourths of the Centre's spending).
+    - **Committed items:** interest payments (the largest single item, around one-fourth of the Centre's revenue receipts), salaries, pensions, defence and subsidies (food, fertiliser, fuel).
+    - **Capital expenditure** was neglected for long, but has risen sharply since 2020-21 (above 3 per cent of GDP) for roads, railways and defence.
+    - **Developmental versus non-developmental:** the share of developmental spending has improved, but health (about 1.5 to 2 per cent of GDP) and education (about 3 to 4 per cent) remain below targets.
+    - **Shift towards States:** after the 14th Finance Commission, States spend about **60 per cent** of total government expenditure.
+    - Plan and non-plan distinction abolished from 2017-18.
+    - More transfers through **direct benefit transfer** and welfare schemes.
+
+    **Concerns:** high interest burden, low quality of expenditure, off-budget borrowing and inadequate social sector spending.
+  "more":
+  - |
+    **In simple words:** Government spending in India keeps growing every year. Most of it goes to running expenses such as interest, salaries, pensions and subsidies. Spending on building assets was small for long but has grown fast in recent years, and States now do most of the spending.
+  - |
+    **Hook:** **Wagner's law in action.** Revenue spending heavy (interest biggest), capital spending rising since 2020, States spend about 60 per cent, social sector still low.
+"2023-115-q8":
+  "a": |
+    The **Cobb-Douglas production function** (Charles Cobb and Paul Douglas, 1928) is
+
+    **Q = A Lᵅ Kᵝ**
+
+    where Q is output, L labour, K capital, A the efficiency (technology) parameter, and α and β are positive constants. In the original form α + β = 1.
+
+    **Properties**
+    1. **Homogeneous of degree (α + β):** if α + β = 1, **constant returns to scale**; more than 1, increasing; less than 1, decreasing.
+    2. **α and β are output elasticities** of labour and capital. Under constant returns and perfect competition they are also the **factor shares** in output.
+    3. **Marginal products are positive and diminishing:** MP of labour = αQ/L; MP of capital = βQ/K.
+    4. **Elasticity of substitution is equal to one.**
+    5. **Both inputs are essential:** if L or K is zero, output is zero.
+    6. **Euler's theorem holds** when α + β = 1: L·MP_L + K·MP_K = Q (product exhaustion).
+    7. It is **linear in logarithms:** log Q = log A + α log L + β log K, so it is easy to estimate by regression.
+    8. MRTS = (α/β)(K/L); isoquants are convex and the expansion path is a straight line through the origin.
+  "more":
+  - |
+    **In simple words:** It is a simple formula that tells how much output you get from workers and machines together. The two powers tell how much output rises when you add 1 per cent more labour or capital. If the powers add up to one, doubling both inputs exactly doubles output.
+  - |
+    **Hook:** **Q = A Lᵅ Kᵝ.** Powers = elasticities = shares; sum of powers = returns to scale; elasticity of substitution = 1; log-linear.
+"2023-115-q9":
+  "a": |
+    **Background:** Kerala has about **21.5 lakh emigrants** (Kerala Migration Survey 2023), mostly in the Gulf, and received remittances of about **Rs 2.16 lakh crore in 2023**. Remittances are roughly one-fifth or more of the State's income. (Figures approximate.)
+
+    **Positive impacts**
+    1. **Higher income and consumption:** per capita consumption above the national average; sharp fall in poverty.
+    2. **Relief from unemployment:** migration absorbed surplus educated labour.
+    3. **Human development:** remittances spent on education, health and housing supported the 'Kerala model'.
+    4. **Savings and banking:** large NRI deposits (about Rs 3 lakh crore) in banks.
+    5. **Growth of services and construction:** trade, transport, real estate, hospitals, education, jewellery.
+    6. **Social change:** better status of formerly poor communities; exposure to skills and new ideas; women managing households.
+    7. **Balance of payments support** for India.
+
+    **Negative impacts**
+    1. **Consumption-led, not production-led growth:** weak agriculture and industry; a 'money order economy' dependent on external factors.
+    2. **Rise in land prices and wages (Dutch disease effect)**, making local production costly.
+    3. **Labour shortage** filled by migrant workers from other States (replacement migration).
+    4. **Conspicuous consumption and inequality** between migrant and non-migrant households.
+    5. **Low credit-deposit ratio:** savings flow out of the State.
+    6. **Social costs:** separated families, 'Gulf wives', lonely elderly parents.
+    7. **Vulnerability:** oil price falls, nationalisation policies (Nitaqat) and the pandemic caused return migration.
+    8. **New trend:** student migration to western countries, causing brain drain and outflow of money.
+
+    **Conclusion:** migration lifted Kerala's living standards, but the State must turn remittances into productive investment and reintegrate returnees (NORKA schemes).
+  "more":
+  - |
+    **In simple words:** Lakhs of Malayalis work abroad and send money home. That money built houses, schools and hospitals and removed much poverty. But Kerala came to depend on this money, spent it more on consumption than on factories, and families pay a price in separation.
+  - |
+    **Hook:** **Gulf money: 21.5 lakh emigrants, about Rs 2.16 lakh crore (2023).** Gains: income, human development. Costs: consumerism, high land prices, dependence, lonely families.
+"2023-115-q10":
+  "a": |
+    **Field experimentation** compares treatments (varieties, fertilisers) on field plots. R. A. Fisher gave three basic principles of design.
+
+    1. **Replication:** repeating each treatment on more than one plot.
+       - Gives an estimate of **experimental error**.
+       - Increases precision: standard error of a treatment mean = σ/√r.
+    2. **Randomisation:** allotting treatments to plots by a chance process.
+       - Removes bias and gives every treatment an equal chance of good or poor plots.
+       - Makes the errors independent, so tests of significance (F and t) are **valid**.
+    3. **Local control (blocking):** grouping similar plots into homogeneous blocks and comparing treatments within blocks.
+       - **Reduces experimental error** by removing soil fertility variation between blocks.
+
+    **Link with designs**
+    - CRD uses replication and randomisation.
+    - RBD adds local control in one direction.
+    - LSD controls variation in two directions (rows and columns).
+
+    Other practical points: proper plot size and shape, border (guard) rows and uniformity trials.
+  "more":
+  - |
+    **In simple words:** To compare two seed types fairly, sow each in several plots (replication), decide which plot gets which seed by lottery (randomisation), and compare them on plots of similar soil (local control).
+  - |
+    **Hook:** **Fisher's three R-R-L:** Replication measures error, Randomisation makes the test valid, Local control reduces error.
+"2023-115-q11":
+  "a": |
+    **Definition:** a time series {Xₜ} is **weakly (covariance, second-order) stationary** if
+    1. E(Xₜ) = μ, a constant for all t;
+    2. Var(Xₜ) = σ² is finite and constant;
+    3. Cov(Xₜ, Xₜ₊ₖ) = γ(k) depends **only on the lag k**, not on t.
+
+    The **autocorrelation function** is ρ(k) = γ(k)/γ(0).
+
+    **To show:** ρ(−k) = ρ(k).
+
+    **Proof**
+    - γ(−k) = Cov(Xₜ, Xₜ₋ₖ).
+    - Since the covariance does not depend on t, replace t by t + k: γ(−k) = Cov(Xₜ₊ₖ, Xₜ).
+    - Covariance is symmetric: Cov(Xₜ₊ₖ, Xₜ) = Cov(Xₜ, Xₜ₊ₖ) = γ(k).
+    - Hence γ(−k) = γ(k), and dividing by γ(0): **ρ(−k) = ρ(k)**.
+
+    So the autocorrelation function is an **even function of the lag**; it is enough to plot it for k ≥ 0. Also ρ(0) = 1 and |ρ(k)| ≤ 1.
+  "steps":
+  - "**Step 1.** Write the three conditions of weak stationarity."
+  - "**Step 2.** Define γ(k) = Cov(Xₜ, Xₜ₊ₖ) and ρ(k) = γ(k)/γ(0)."
+  - "**Step 3.** Write γ(−k) = Cov(Xₜ, Xₜ₋ₖ)."
+  - "**Step 4.** Because of stationarity, shift time by k: γ(−k) = Cov(Xₜ₊ₖ, Xₜ)."
+  - "**Step 5.** Covariance is symmetric, so this equals Cov(Xₜ, Xₜ₊ₖ) = γ(k)."
+  - "**Step 6.** Divide by γ(0): ρ(−k) = ρ(k). Hence ACF is an even function."
+  "more":
+  - |
+    **In simple words:** A series is weakly stationary if its average and spread stay the same over time, and the link between two values depends only on how far apart they are. The link between today and three days ahead equals the link between today and three days back, so the function is symmetric.
+  - |
+    **Hook:** **Constant mean, constant variance, covariance depends only on lag.** Shift time by k and use symmetry of covariance: ρ(−k) = ρ(k).
+"2023-115-q12":
+  "a": |
+    **Definition:** {Xₜ} is an **ARIMA(p, d, q)** process if its d-th difference Wₜ = (1 − B)ᵈXₜ is a stationary and invertible **ARMA(p, q)** process:
+
+    **φ(B)(1 − B)ᵈ Xₜ = θ(B) Zₜ**
+
+    where φ(B) = 1 − φ₁B − … − φ_pBᵖ, θ(B) = 1 + θ₁B + … + θ_qB^q, B is the backward shift operator and {Zₜ} is white noise.
+
+    **Given model** (read from the damaged scan as): **(1 − B)(1 − 0.3B)Xₜ = (1 − 0.5B)Zₜ**, with Zₜ independent N(0, σ²).
+
+    **Check**
+    - Factor (1 − B) appears once: **d = 1**.
+    - AR polynomial φ(B) = 1 − 0.3B, degree 1: **p = 1**. Root B = 1/0.3 = 3.33, outside the unit circle, so the differenced series is **stationary**.
+    - MA polynomial θ(B) = 1 − 0.5B, degree 1: **q = 1**. Root B = 2, outside the unit circle, so it is **invertible**.
+    - φ(B) and θ(B) have no common factor.
+
+    **Answer: Yes. It is an ARIMA(1, 1, 1) process: p = 1, d = 1, q = 1.**
+
+    Expanded form: Xₜ = 1.3Xₜ₋₁ − 0.3Xₜ₋₂ + Zₜ − 0.5Zₜ₋₁.
+  "steps":
+  - "**Step 1.** Write the general form φ(B)(1 − B)ᵈXₜ = θ(B)Zₜ."
+  - "**Step 2.** Spot the differencing factor (1 − B): it occurs once, so d = 1."
+  - "**Step 3.** AR part 1 − 0.3B has degree 1, so p = 1; root 3.33 lies outside the unit circle (stationary)."
+  - "**Step 4.** MA part 1 − 0.5B has degree 1, so q = 1; root 2 lies outside the unit circle (invertible)."
+  - "**Step 5.** Conclude: ARIMA(1, 1, 1)."
+  "more":
+  - |
+    **In simple words:** ARIMA means: first take differences of the series d times to make it steady, then describe it with p of its own past values and q past shocks. Here there is one differencing bracket, one AR bracket and one MA bracket, so it is (1, 1, 1).
+  - |
+    **Hook:** **Count the brackets.** (1 − B) factors = d; degree of the AR part = p; degree of the MA part = q. Here 1, 1, 1.
+"2023-115-q13":
+  "a": |
+    | Parametric test | Non-parametric analog |
+    |---|---|
+    | a) One sample t test | **Wilcoxon signed-rank test** (the **sign test** is a simpler alternative) |
+    | b) t test for independent samples | **Mann-Whitney U test** (same as the Wilcoxon rank-sum test) |
+    | c) Two-way ANOVA | **Friedman test** |
+
+    **Notes**
+    - These tests use **ranks or signs** rather than actual values and do not assume normality.
+    - They test hypotheses about **medians** rather than means.
+    - For comparison: the analog of one-way ANOVA is the **Kruskal-Wallis test**, and of the paired t test is the Wilcoxon signed-rank test.
+  "more":
+  - |
+    **In simple words:** When data are not bell-shaped or are only ranks, the t test and ANOVA cannot be trusted. Each has a rank-based cousin: Wilcoxon signed-rank for one sample, Mann-Whitney for two groups, Friedman for a two-way table.
+  - |
+    **Hook:** **One sample: Wilcoxon signed-rank. Two samples: Mann-Whitney U. Two-way: Friedman.** (One-way: Kruskal-Wallis.)
+"2023-115-q14":
+  "a": |
+    | Point | Simple random sampling (SRS) | Stratified random sampling |
+    |---|---|---|
+    | Method | A sample of n units is drawn from the whole population so that every unit (and every possible sample) has an equal chance | Population is first divided into homogeneous **strata**; an independent random sample is drawn from **each** stratum |
+    | When suitable | Population is fairly **homogeneous** | Population is **heterogeneous** but can be grouped into internally similar strata |
+    | Prior information | Only a list (frame) of units | Needs information to form strata and stratum sizes |
+    | Representation | Some groups may be missed or under-represented by chance | Every stratum is represented |
+    | Precision | Var(ȳ) depends on the total variance S² | Var(ȳ_st) depends only on **within-stratum** variance, so it is usually **more precise** for the same n |
+    | Estimates | Only for the whole population | Also for each stratum separately |
+    | Allocation | Not applicable | Proportional, Neyman (optimum) or equal allocation |
+    | Cost and effort | Simple | More planning and administration |
+    | Example | Choosing 100 students from a college by lottery | Choosing students separately from each class or sex |
+
+    **Result:** V(optimum) ≤ V(proportional) ≤ V(SRS), when strata means differ.
+  "more":
+  - |
+    **In simple words:** In simple random sampling you mix everybody together and draw names by lottery. In stratified sampling you first sort people into similar groups (say men and women) and draw a lottery from each group, so that no group is left out.
+  - |
+    **Hook:** **SRS: one pot, one lottery. Stratified: several pots, a lottery from each.** Strata: alike inside, different from each other. Gain: precision.
+"2023-115-q15":
+  "a": |
+    **Principal Component Analysis (PCA)** is a multivariate technique that **reduces the dimension** of a data set with many correlated variables by transforming them into a smaller number of **uncorrelated variables** called principal components, keeping as much of the total variation as possible.
+
+    **Concept**
+    - Let X = (X₁, …, X_p) have covariance matrix Σ with eigenvalues λ₁ ≥ λ₂ ≥ … ≥ λ_p and eigenvectors e₁, …, e_p.
+    - The **first principal component** Y₁ = e₁'X is the linear combination with **maximum variance** (subject to e₁'e₁ = 1); Var(Y₁) = λ₁.
+    - The **second** Y₂ = e₂'X has the maximum variance among combinations **uncorrelated with Y₁**; and so on.
+    - **Total variance** = λ₁ + … + λ_p; the share explained by the k-th component is λ_k / Σλ.
+
+    **Steps**
+    1. Standardise the variables (use the correlation matrix if units differ).
+    2. Compute the covariance or correlation matrix.
+    3. Find eigenvalues and eigenvectors.
+    4. Keep the first few components: **Kaiser rule** (eigenvalue above 1), **scree plot**, or 70 to 90 per cent cumulative variance.
+    5. Interpret the loadings and compute component scores.
+
+    **Uses:** data reduction, constructing indices (for example a wealth or development index), removing multicollinearity before regression, visualisation and image compression.
+
+    **Limitations:** components may be hard to interpret; captures only linear relations; sensitive to scale.
+  "more":
+  - |
+    **In simple words:** Suppose you have marks in ten subjects for each student. Many of them move together. PCA squeezes these ten into two or three new combined scores that still carry most of the information, like summarising many photos of an object by its best few angles.
+  - |
+    **Hook:** **Many correlated variables into few uncorrelated ones.** Components = eigenvectors; their variances = eigenvalues; keep those with eigenvalue above 1.
+"2023-115-q16":
+  "a": |
+    **Multi-stage sampling** is a method in which the sample is selected in **two or more stages**, using smaller and smaller units at each stage.
+
+    **Procedure**
+    - The population is divided into large **first-stage (primary) units**; a sample of these is selected.
+    - Each selected primary unit is divided into **second-stage units**; a sample of these is selected.
+    - The process continues until the **ultimate units** (households or persons) are reached.
+
+    *Example:* for a household survey in Kerala: select **districts**, then **blocks or panchayats** within them, then **wards**, and finally **households**. NSSO and NFHS use such designs.
+
+    **Features**
+    - A sampling frame is needed **only for the selected units** at each stage.
+    - Different methods (SRS, PPS, systematic, stratified) can be used at different stages.
+    - When all second-stage units of selected clusters are surveyed, it becomes **cluster sampling**; two-stage sampling is also called sub-sampling.
+
+    **Advantages**
+    - Saves cost, time and travel in large-scale surveys.
+    - Flexible and administratively convenient; no complete list of the population needed.
+
+    **Disadvantages**
+    - **Larger sampling error** than single-stage random sampling of the same size.
+    - Estimation of variance is more complex.
+  "more":
+  - |
+    **In simple words:** Instead of listing every house in the State, you pick a few districts, then a few villages in those districts, then a few houses in those villages. You go down step by step, so you need lists only for the places you picked.
+  - |
+    **Hook:** **Sample within a sample within a sample.** District, block, village, household. Cheap and practical; less precise.
+"2023-115-q17":
+  "a": |
+    **Reading used (the scan is damaged):** hardness is N(μ, σ² = 81), n = 9, test **H₀: μ = 177** against **H₁: μ = 183**, and reject H₀ if the sample mean **x̄ > 180**.
+
+    Standard error of the mean = σ/√n = 9/3 = **3**.
+
+    **Type I error**
+    α = P(x̄ > 180 | μ = 177) = P(Z > (180 − 177)/3) = P(Z > 1) = **0.1587**
+
+    **Power**
+    Power = P(x̄ > 180 | μ = 183) = P(Z > (180 − 183)/3) = P(Z > −1) = **0.8413**
+
+    So β = 1 − 0.8413 = 0.1587.
+
+    **Comment**
+    - The cut-off 180 lies midway between 177 and 183, so α = β = 0.1587.
+    - A Type I error of about **16 per cent** is much higher than the usual 5 per cent; the engineer's rule rejects a true H₀ too often.
+    - For α = 0.05 the cut-off should be 177 + 1.645 × 3 = **181.94**, which gives power P(Z > −0.35) = 0.64. To keep both errors small the engineer should **increase the sample size**.
+
+    *If the null value is read as 171 instead of 177:* α = P(Z > 3) = **0.0013**, power stays **0.8413**; then the rule is very safe against Type I error with good power, and the decision rule is sound.
+  "steps":
+  - "**Step 1.** Note σ = 9, n = 9, so standard error = 9/√9 = 3."
+  - "**Step 2.** Write the rejection rule: reject H₀ if x̄ > 180."
+  - "**Step 3.** Type I error: put μ = 177. Z = (180 − 177)/3 = 1. α = P(Z > 1) = 0.1587."
+  - "**Step 4.** Power: put μ = 183. Z = (180 − 183)/3 = −1. Power = P(Z > −1) = 0.8413."
+  - "**Step 5.** Type II error β = 1 − 0.8413 = 0.1587."
+  - "**Step 6.** Comment: α of 16 per cent is too high; move the cut-off to 181.94 for 5 per cent, or take a larger sample."
+  "more":
+  - |
+    **In simple words:** The engineer says: I will believe the steel is harder only if my 9-sample average crosses 180. Type I error is the chance of crossing 180 by luck when the true mean is the lower value. Power is the chance of crossing 180 when the true mean really is the higher value.
+  - |
+    **Hook:** **SE = σ/√n = 3.** α = P(reject when H₀ true); power = P(reject when H₁ true). Convert the cut-off to Z twice, once with each mean.
+"2023-115-q18":
+  "a": |
+    **i) Crosstabs in SPSS**
+    Crosstabs (Analyze > Descriptive Statistics > Crosstabs) produces a **contingency table** showing the joint frequency distribution of two or more **categorical** variables, with row, column and total percentages. It also gives the **chi-square test of independence** and measures of association (phi, Cramer's V, gamma, kappa).
+    Syntax: `CROSSTABS /TABLES=gender BY smoker /STATISTICS=CHISQ /CELLS=COUNT ROW.`
+
+    **ii) Hierarchical agglomerative clustering in R**
+    Syntax: `hclust(d, method = "complete")`, where `d` is a distance matrix from `dist()`; method can be "single", "complete", "average", "ward.D2".
+
+    ```r
+    data(USArrests)
+    x  <- scale(USArrests)                 # standardise
+    d  <- dist(x, method = "euclidean")    # distance matrix
+    hc <- hclust(d, method = "ward.D2")    # agglomerative clustering
+    plot(hc, cex = 0.6)                    # dendrogram
+    rect.hclust(hc, k = 4)                 # mark 4 clusters
+    groups <- cutree(hc, k = 4)            # cluster membership
+    ```
+
+    **Interpreting the dendrogram:** each leaf is an observation; branches join as clusters merge. The **height** of a join shows the dissimilarity at which the two clusters merged: low joins mean very similar items. Cutting the tree with a horizontal line gives the clusters; a long vertical gap without merges suggests a natural number of clusters.
+
+    **iii) DataFrame in Python**
+    A DataFrame is a **two-dimensional, labelled, tabular data structure** of the Pandas library, with rows (index) and columns that can hold different data types, like a spreadsheet or SQL table.
+
+    ```python
+    import pandas as pd
+    data = {'Name': ['Anu', 'Biju', 'Devi'], 'Marks': [78, 85, 91]}
+    df = pd.DataFrame(data)
+    print(df)
+    # also: df = pd.read_csv('file.csv')
+    ```
+
+    **iv) Two data visualisation libraries in Python:** **Matplotlib** and **Seaborn** (others: Plotly, Bokeh).
+  "steps":
+  - "**Step 1.** Crosstabs: say it is a contingency table of categorical variables with chi-square test."
+  - "**Step 2.** R clustering: standardise with scale(), build distances with dist()."
+  - "**Step 3.** Run hclust(d, method = ...), then plot(hc) for the dendrogram."
+  - "**Step 4.** Cut the tree with cutree(hc, k) to get clusters; read height as dissimilarity."
+  - "**Step 5.** Python: import pandas as pd; df = pd.DataFrame(dictionary)."
+  - "**Step 6.** Name Matplotlib and Seaborn."
+  "more":
+  - |
+    **In simple words:** Crosstabs is a two-way count table, for example men and women against smokers and non-smokers. Hierarchical clustering joins the most similar items first, like building a family tree, and the dendrogram is that tree. A DataFrame is simply an Excel-like table inside Python.
+  - |
+    **Hook:** **Crosstabs = contingency table + chi-square. R: dist(), hclust(), plot(), cutree(). Pandas: pd.DataFrame(dict). Plots: Matplotlib, Seaborn.**
+"2023-115-q19":
+  "a": |
+    *The integrand and limits are damaged in the scan. The question is read as* **∫ 3x e^(x²) dx** *(integration by substitution). The method is the same if the exponent is x² plus a constant.*
+
+    Let u = x². Then du = 2x dx, so x dx = du/2.
+
+    ∫ 3x e^(x²) dx = (3/2) ∫ eᵘ du = **(3/2) e^(x²) + C**
+
+    **If limits are given**, say from a to b: value = (3/2)[e^(b²) − e^(a²)].
+    - From 0 to 1: (3/2)(e − 1) = **2.577** (approx.).
+    - From 1 to 2: (3/2)(e⁴ − e) = 77.82 (approx.).
+
+    **Check:** d/dx [(3/2)e^(x²)] = (3/2)(2x)e^(x²) = 3x e^(x²). Correct.
+
+    *If the exponent is x² + k, the answer is (3/2)e^(x² + k) + C. If the paper actually has 3x² e^(x³), then with u = x³ the answer is e^(x³) + C.*
+  "steps":
+  - "**Step 1.** Spot that the derivative of x² is 2x, and x is present outside."
+  - "**Step 2.** Put u = x², so du = 2x dx and x dx = du/2."
+  - "**Step 3.** Rewrite: ∫ 3x e^(x²) dx = (3/2) ∫ eᵘ du."
+  - "**Step 4.** Integrate: (3/2) eᵘ + C = (3/2) e^(x²) + C."
+  - "**Step 5.** For limits a to b, compute (3/2)[e^(b²) − e^(a²)]; for 0 to 1 this is 2.577."
+  - "**Step 6.** Verify by differentiating the answer."
+  "more":
+  - |
+    **In simple words:** When you see e raised to something, and the derivative of that something is sitting outside (here x beside x²), rename the power as u. The messy integral turns into the easy integral of eᵘ.
+  - |
+    **Hook:** **Power's derivative outside? Substitute.** u = x², x dx = du/2, answer (3/2)e^(x²) + C.
+"2023-115-q20":
+  "a": |
+    *Reading used: demand **P = 25 − Q²**, supply **P = 2Q + 1** (the scan shows 'P = 20 + 1').*
+
+    **Equilibrium:** 25 − Q² = 2Q + 1, so Q² + 2Q − 24 = 0, (Q + 6)(Q − 4) = 0. Taking the positive root, **Q₀ = 4** and **P₀ = 9**.
+
+    **Producers' surplus** = revenue received − area under the supply curve
+
+    PS = P₀Q₀ − ∫₀⁴ (2Q + 1) dQ
+    = 36 − [Q² + Q]₀⁴
+    = 36 − 20
+    = **16**
+
+    (For comparison, consumers' surplus = ∫₀⁴ (25 − Q²) dQ − 36 = 100 − 64/3 − 36 = 42.67.)
+  "steps":
+  - "**Step 1.** Set demand = supply: 25 − Q² = 2Q + 1."
+  - "**Step 2.** Solve Q² + 2Q − 24 = 0: Q = 4 (reject −6)."
+  - "**Step 3.** Find price: P = 2(4) + 1 = 9."
+  - "**Step 4.** Revenue rectangle: P₀Q₀ = 9 × 4 = 36."
+  - "**Step 5.** Area under supply: ∫₀⁴ (2Q + 1) dQ = 16 + 4 = 20."
+  - "**Step 6.** PS = 36 − 20 = 16."
+  "more":
+  - |
+    **In simple words:** Sellers would have been willing to sell the early units at low prices, but in the market they get the same price of 9 for every unit. The extra they earn over their minimum is the producers' surplus: here 36 received minus 20 minimum needed, which is 16.
+  - |
+    **Hook:** **PS = P₀Q₀ − area under supply.** Equilibrium (4, 9); 36 − 20 = 16.
+"2023-115-q21":
+  "a": |
+    *The entries of the two matrices are unreadable in the scan. The question gives **A + B** and **A − B** and asks for **A² − B²**. The method and a worked illustration are given.*
+
+    **Method**
+    Let S = A + B and D = A − B.
+    - A = (S + D)/2 and B = (S − D)/2.
+    - Compute A² and B² by matrix multiplication and subtract.
+
+    **Warning:** for matrices, **A² − B² is not (A + B)(A − B)** in general, because AB ≠ BA.
+    - (A + B)(A − B) = A² − AB + BA − B²
+    - (A − B)(A + B) = A² + AB − BA − B²
+    - Adding: **A² − B² = ½ (SD + DS)**. This shortcut avoids finding A and B.
+
+    **Illustration (2 × 2):** let S = [[1, 0], [−6, −1]] and D = [[−3, 1], [4, 0]].
+    - A = (S + D)/2 = [[−1, 0.5], [−1, −0.5]]; B = (S − D)/2 = [[2, −0.5], [−5, −0.5]].
+    - A² = [[0.5, −0.75], [1.5, −0.25]]; B² = [[6.5, −0.75], [−7.5, 2.75]].
+    - **A² − B² = [[−6, 0], [9, −3]]**.
+    - Check by shortcut: SD = [[−3, 1], [14, −6]], DS = [[−9, −1], [4, 0]]; ½(SD + DS) = [[−6, 0], [9, −3]]. Same.
+
+    Apply the same steps to the 3 × 3 matrices printed in the question paper.
+  "steps":
+  - "**Step 1.** Name S = A + B and D = A − B."
+  - "**Step 2.** Find A = (S + D)/2 and B = (S − D)/2, entry by entry."
+  - "**Step 3.** Multiply A by A to get A²; multiply B by B to get B²."
+  - "**Step 4.** Subtract entry by entry: A² − B²."
+  - "**Step 5.** Cross-check with the shortcut ½(SD + DS)."
+  - "**Step 6.** Never write (A + B)(A − B) directly, since AB ≠ BA in general."
+  "more":
+  - |
+    **In simple words:** You know the sum and the difference of two matrices. Add them and halve to get A; subtract and halve to get B. Then square each and subtract. Do not use the school formula (a + b)(a − b), because matrices do not multiply in any order you like.
+  - |
+    **Hook:** **A = (S + D)/2, B = (S − D)/2.** For matrices A² − B² = ½(SD + DS), not simply SD.
+"2023-115-q22":
+  "a": |
+    *Matrix read from the scan as* A = [[1, 4, 2], [3, 5, 4], [2, 3, 2]].
+
+    **Expanding along the first row:**
+
+    |A| = 1·(5×2 − 4×3) − 4·(3×2 − 4×2) + 2·(3×3 − 5×2)
+    = 1·(10 − 12) − 4·(6 − 8) + 2·(9 − 10)
+    = −2 + 8 − 2
+    = **4**
+
+    Since |A| ≠ 0, A is non-singular and has an inverse.
+  "steps":
+  - "**Step 1.** Write the matrix rows: (1, 4, 2), (3, 5, 4), (2, 3, 2)."
+  - "**Step 2.** First element 1: minor = 5×2 − 4×3 = −2; term = +1 × (−2) = −2."
+  - "**Step 3.** Second element 4: minor = 3×2 − 4×2 = −2; term = −4 × (−2) = +8."
+  - "**Step 4.** Third element 2: minor = 3×3 − 5×2 = −1; term = +2 × (−1) = −2."
+  - "**Step 5.** Add: −2 + 8 − 2 = 4."
+  "more":
+  - |
+    **In simple words:** A 3 × 3 determinant is found by taking each number of the top row, multiplying it by the small 2 × 2 determinant left after crossing out its row and column, and using the signs plus, minus, plus.
+  - |
+    **Hook:** **Signs + − +.** Small determinant = ad − bc. Here −2 + 8 − 2 = 4.
+"2023-115-q23":
+  "a": |
+    *This question is unreadable in the scanned paper (only 'Find …' survives). From its place among the matrix questions it most probably asks for the **inverse of a matrix**. The method and a worked example are given so that the same steps can be applied to the printed matrix.*
+
+    **Method: A⁻¹ = adj(A) / |A|**
+    1. Find |A|; the inverse exists only if |A| ≠ 0.
+    2. Find the cofactor of each element: Cᵢⱼ = (−1)^(i+j) × minor.
+    3. Transpose the cofactor matrix to get adj(A).
+    4. Divide by |A|.
+
+    **Worked example:** A = [[1, 4, 2], [3, 5, 4], [2, 3, 2]] (the matrix of the previous question), |A| = 4.
+
+    Cofactors:
+    - Row 1: −2, 2, −1
+    - Row 2: −2, −2, 5
+    - Row 3: 6, 2, −7
+
+    adj(A) = transpose = [[−2, −2, 6], [2, −2, 2], [−1, 5, −7]]
+
+    **A⁻¹ = (1/4) [[−2, −2, 6], [2, −2, 2], [−1, 5, −7]]**
+
+    **Check:** first row of A times first column of adj: 1(−2) + 4(2) + 2(−1) = 4 = |A|. Correct.
+
+    For a 2 × 2 matrix [[a, b], [c, d]]: inverse = (1/(ad − bc)) [[d, −b], [−c, a]].
+  "steps":
+  - "**Step 1.** Compute |A|; if it is zero, stop: no inverse."
+  - "**Step 2.** Find all nine cofactors with signs + − + / − + − / + − +."
+  - "**Step 3.** Write them as a matrix and transpose it: this is adj(A)."
+  - "**Step 4.** Divide every entry by |A|."
+  - "**Step 5.** Check that A × A⁻¹ gives the identity matrix."
+  "more":
+  - |
+    **In simple words:** The inverse of a matrix is the matrix that undoes it, like 1/5 undoes 5. Find the determinant, build the table of signed small determinants, flip it across the diagonal and divide by the determinant.
+  - |
+    **Hook:** **Inverse = adjoint over determinant.** Cofactors, transpose, divide. 2 × 2 shortcut: swap the diagonal, change the signs of the other two, divide by ad − bc.
+"2023-115-q24":
+  "a": |
+    *Reading used (standard textbook problem):* **R = 4000Q − 33Q²**, **C = 2Q³ − 3Q² + 400Q + 5000**, Q > 0.
+
+    **Profit:** π = R − C = −2Q³ − 30Q² + 3600Q − 5000
+
+    **First-order condition:** dπ/dQ = −6Q² − 60Q + 3600 = 0
+    Dividing by −6: Q² + 10Q − 600 = 0, so (Q + 30)(Q − 20) = 0. Since Q > 0, **Q = 20**.
+
+    **Second-order condition:** d²π/dQ² = −12Q − 60 = −300 at Q = 20, which is negative, so profit is a **maximum**.
+
+    **Maximum profit:** π(20) = −2(8000) − 30(400) + 3600(20) − 5000
+    = −16000 − 12000 + 72000 − 5000
+    = **39,000**
+  "steps":
+  - "**Step 1.** Form profit: π = (4000Q − 33Q²) − (2Q³ − 3Q² + 400Q + 5000) = −2Q³ − 30Q² + 3600Q − 5000."
+  - "**Step 2.** Differentiate: π' = −6Q² − 60Q + 3600."
+  - "**Step 3.** Set π' = 0: Q² + 10Q − 600 = 0, so Q = 20 or −30. Take Q = 20."
+  - "**Step 4.** Second derivative: π'' = −12Q − 60 = −300 < 0, so it is a maximum."
+  - "**Step 5.** Substitute: π(20) = −16000 − 12000 + 72000 − 5000 = 39,000."
+  "more":
+  - |
+    **In simple words:** Profit is sales money minus cost. As output rises, profit first climbs and then falls. The top of the hill is where the slope of profit is zero. Find that output (20 units) and put it back to get the profit (39,000).
+  - |
+    **Hook:** **π = R − C; set π' = 0; check π'' < 0.** Q = 20, maximum profit 39,000.
+"2023-115-q25":
+  "a": |
+    *Reading used:* **t (dy/dt) = 2t + 3y** *(the derivative sign is lost in the scan).*
+
+    Write in standard linear form: dy/dt − (3/t) y = 2.
+
+    **Integrating factor:** e^(∫ −3/t dt) = e^(−3 ln t) = **t⁻³**
+
+    Multiply through: d/dt (y t⁻³) = 2t⁻³
+
+    Integrate: y t⁻³ = −t⁻² + C
+
+    **Solution: y = C t³ − t**
+
+    **Check:** dy/dt = 3Ct² − 1, so t·dy/dt = 3Ct³ − t. Right side: 2t + 3(Ct³ − t) = 3Ct³ − t. Equal.
+
+    *Alternative reading, dy/dt = 2t + 3y:* dy/dt − 3y = 2t, integrating factor e^(−3t), giving **y = C e^(3t) − (2/3)t − 2/9**.
+  "steps":
+  - "**Step 1.** Divide by t: dy/dt − (3/t)y = 2. So P = −3/t, Q = 2."
+  - "**Step 2.** Integrating factor = e^(∫ −3/t dt) = t⁻³."
+  - "**Step 3.** Multiply: d/dt (y·t⁻³) = 2t⁻³."
+  - "**Step 4.** Integrate: y·t⁻³ = −t⁻² + C."
+  - "**Step 5.** Multiply by t³: y = Ct³ − t."
+  - "**Step 6.** Verify by substituting back."
+  "more":
+  - |
+    **In simple words:** This is a first-order linear equation. Bring it to the form 'dy/dt plus something times y equals something'. Multiply by a special helper (the integrating factor) so the left side becomes the derivative of one product, then integrate both sides.
+  - |
+    **Hook:** **Linear equation: y' + P y = Q, IF = e^(∫P dt), y·IF = ∫Q·IF dt + C.** Here IF = t⁻³ and y = Ct³ − t.
+"2023-115-q26":
+  "a": |
+    Principal P = Rs 100, rate r = 5 per cent = 0.05, time t = 10 years.
+
+    **(a) Compounded annually:** S = P(1 + r)ᵗ = 100 (1.05)¹⁰ = 100 × 1.62889 = **Rs 162.89**
+
+    **(b) Compounded continuously:** S = P e^(rt) = 100 e^(0.5) = 100 × 1.64872 = **Rs 164.87**
+
+    Continuous compounding gives slightly more (by Rs 1.98) because interest is added at every instant.
+  "steps":
+  - "**Step 1.** Note P = 100, r = 0.05, t = 10."
+  - "**Step 2.** Annual formula: S = 100(1.05)¹⁰."
+  - "**Step 3.** (1.05)¹⁰ = 1.62889, so S = Rs 162.89."
+  - "**Step 4.** Continuous formula: S = 100 e^(0.05 × 10) = 100 e^0.5."
+  - "**Step 5.** e^0.5 = 1.64872, so S = Rs 164.87."
+  "more":
+  - |
+    **In simple words:** With yearly compounding, interest is added once a year and then earns interest itself. With continuous compounding, interest is added every moment, so the money grows a little faster.
+  - |
+    **Hook:** **Annual: P(1 + r)ᵗ. Continuous: P e^(rt).** 162.89 against 164.87.
+"2023-115-q27":
+  "a": |
+    *Both parts are damaged in the scan: g(x) in part (a) and the expression in part (b) cannot be read. The method is shown with the most likely forms.*
+
+    **a) Composition f∘g**, with f(x) = x² − x + 8.
+
+    (f∘g)(x) = f(g(x)) = **[g(x)]² − g(x) + 8**: put g(x) wherever x appears in f.
+
+    - If g(x) = 1/x: f∘g = 1/x² − 1/x + 8.
+    - If g(x) = √x: f∘g = x − √x + 8.
+    - If g(x) = x + 1: f∘g = (x + 1)² − (x + 1) + 8 = x² + x + 8.
+
+    Note that f∘g is generally different from g∘f.
+
+    **b) Evaluating a limit** (the scan shows a limit with 'x − 4' in the denominator).
+
+    *If it is* lim (x → 4) (x² − 16)/(x − 4): direct substitution gives 0/0, so factorise.
+    (x² − 16)/(x − 4) = (x − 4)(x + 4)/(x − 4) = x + 4, and the limit is **8**.
+
+    *If it is a limit as x → ∞ of a ratio of polynomials*, divide the top and bottom by the highest power of x. For example lim (x → ∞) (3x² + 1)/(x² − 4) = 3. If the degree of the top is higher, the limit is infinite; if lower, the limit is 0.
+  "steps":
+  - "**Step 1.** Write f(x) = x² − x + 8."
+  - "**Step 2.** Replace every x by g(x): f(g(x)) = [g(x)]² − g(x) + 8."
+  - "**Step 3.** Simplify for the given g(x)."
+  - "**Step 4.** Limit: try direct substitution first."
+  - "**Step 5.** If 0/0, factorise and cancel, then substitute: (x² − 16)/(x − 4) tends to 8 as x tends to 4."
+  - "**Step 6.** If x tends to infinity, divide by the highest power of x and let the 1/x terms vanish."
+  "more":
+  - |
+    **In simple words:** Composition means feeding one function into another: wherever f has x, write g(x) instead. For a limit that gives 0/0, cancel the common factor first; for a limit at infinity, only the highest powers matter.
+  - |
+    **Hook:** **f∘g: replace x in f by g(x).** 0/0 limit: factor and cancel. Limit at infinity: divide by the highest power.

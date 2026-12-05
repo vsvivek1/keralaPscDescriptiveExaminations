@@ -1,0 +1,1018 @@
+2021-164-q1:
+  a: |
+    **Apical cell theory** was proposed by **Hofmeister (1857)** and supported by **Nägeli (1858)**.
+
+    **Concept**
+    - A **single apical cell** at the tip of the shoot or root is the structural and functional unit of the apical meristem.
+    - This one cell divides regularly and **gives rise to all the tissues** of the plant body.
+    - The apical cell is usually tetrahedral, with three cutting faces (and a fourth in roots, which forms the root cap).
+
+    **Validity:** it holds good for algae, bryophytes and many pteridophytes, but **not for gymnosperms and angiosperms**, where a group of initials is present. It was replaced by the histogen theory (Hanstein) and the tunica–corpus theory (Schmidt).
+  more:
+    - |
+      **In simple words:** the theory says the whole plant grows from one master cell sitting at the very tip, which keeps cutting off daughter cells behind it.
+    - |
+      **Hook:** "**H**ofmeister and Nägeli: one cell rules" (true for ferns). Then **H**anstein: three **h**istogens. Then Schmidt: tunica and corpus.
+2021-164-q2:
+  a: |
+    An **ecotone** is the **zone of transition between two adjacent communities or ecosystems**, for example between forest and grassland, or the estuary and mangrove between river and sea.
+
+    **Major properties**
+    1. It contains species of **both** adjoining communities, and some species found only in the ecotone.
+    2. **Edge effect:** the number of species and the population density of some species are **greater** in the ecotone than in either community. Species mainly found there are **edge species**.
+    3. It is a zone of **tension**, with conditions intermediate between the two communities; it may be narrow or wide, sharp or gradual.
+    4. It acts as a buffer zone and a corridor for the movement of organisms.
+  more:
+    - |
+      **In simple words:** where a forest meets a field, there is a mixed border strip. It has plants and animals from both sides, plus some that love the border itself, so it is often the richest part.
+    - |
+      **Hook:** ecotone = "**eco + tone (tension)**". Remember the **edge effect**: more kinds and more numbers at the edge.
+2021-164-q3:
+  a: |
+    **Resolving power** of a microscope is its ability to show **two closely placed points as separate, distinct points**. It is expressed by the **limit of resolution (d)**, the smallest distance between two points that can still be seen as two.
+
+    **d = 0.61 λ / NA** (Abbe's equation), where λ is the wavelength of light and **NA = n sin θ** is the numerical aperture (n = refractive index of the medium, θ = half the angle of the cone of light entering the objective).
+
+    **Relation with numerical aperture:** the limit of resolution is **inversely proportional** to NA. So **the higher the numerical aperture, the greater the resolving power**. (Resolving power also improves with shorter wavelength.)
+
+    Examples: human eye 0.1 mm; light microscope about 0.2 µm (using oil immersion, n = 1.5, NA about 1.4); electron microscope about 0.1–0.2 nm.
+  more:
+    - |
+      **In simple words:** magnification makes things bigger; resolution makes them clearer. Resolving power is how close two dots can be before they blur into one.
+    - |
+      **Hook:** "**bigger NA, shorter λ, better detail**". That is why oil immersion lenses (higher n) and electron beams (tiny λ) show more.
+2021-164-q4:
+  a: |
+    **Prions** (proteinaceous infectious particles) are **infectious agents made only of protein, with no nucleic acid** (no DNA or RNA). The term was coined by **Stanley Prusiner (1982)**, who received the Nobel Prize in 1997.
+
+    - A prion is a **misfolded form (PrPˢᶜ)** of a normal cell-surface protein (PrPᶜ) found mainly in nerve cells.
+    - The abnormal form is rich in β-sheets. It **converts normal protein molecules into the abnormal form**, so the number increases in a chain reaction.
+    - Prions are very resistant to heat, UV radiation, proteases and ordinary disinfectants.
+    - They collect in the brain and cause holes (**spongiform encephalopathies**), which are fatal.
+
+    **Diseases:** scrapie (sheep), bovine spongiform encephalopathy or mad cow disease (cattle), Creutzfeldt–Jakob disease and kuru (humans).
+  more:
+    - |
+      **In simple words:** a prion is a wrongly folded protein that makes healthy copies of the same protein fold wrongly too, like one bent hanger bending all the others on the rail.
+    - |
+      **Hook:** virus = nucleic acid + protein; **viroid = RNA only; prion = protein only**. Prusiner, mad cow, kuru.
+2021-164-q5:
+  a: |
+    These are kinds of **nomenclatural types** under the International Code of Nomenclature (ICN).
+
+    - **(a) Holotype:** the **one specimen or illustration** used or designated by the author as the nomenclatural type when the name was published. The name is permanently attached to it.
+    - **(b) Lectotype:** a specimen **selected later from the original material** to serve as the type, when no holotype was designated at the time of publication, or when the holotype is lost or destroyed.
+    - **(c) Paratype:** a specimen **cited in the original description (protologue) other than the holotype** or isotypes; any syntype remaining after a lectotype is not a paratype but the term applies to additional cited specimens.
+    - **(d) Syntype:** any one of **two or more specimens cited by the author when no holotype was designated**, or any of two or more specimens designated together as types.
+
+    (Also: isotype = duplicate of the holotype; neotype = a specimen chosen as the type when all the original material is missing.)
+  more:
+    - |
+      **In simple words:** the holotype is the one official specimen. If the author named several without choosing, they are syntypes. If someone later picks one of them as the official one, it is the lectotype. Other specimens the author mentioned are paratypes.
+    - |
+      **Hook:** **Holo** = whole, the one. **Lecto** = se**lect**ed later. **Para** = beside (also cited). **Syn** = together (several, none chosen). **Iso** = duplicate. **Neo** = new replacement.
+2021-164-q6:
+  a: |
+    *("Tylosoides" is read as **tylosoids**; tyloses are noted for comparison.)*
+
+    **Tylosoids** are **tylosis-like outgrowths** that block cavities other than xylem vessels.
+    - In **resin ducts** of conifers (for example *Pinus*), the thin-walled **epithelial cells** lining the duct enlarge and grow into the canal, closing it.
+    - In **sieve tubes**, neighbouring parenchyma cells bulge into old, non-functional sieve elements.
+    - They differ from true **tyloses** because they **do not pass through pits**. (Tyloses are balloon-like ingrowths of xylem parenchyma into vessels or tracheids through the pit membranes.)
+
+    **Significance and functions**
+    1. They **plug** old or injured resin ducts and sieve tubes, sealing off non-functional conducting or secretory channels.
+    2. They **prevent the entry and spread of pathogens** (fungi, bacteria) and insects through the open canals; a defence response to wounding.
+    3. They check the loss of resin and of sap, and stop air and water moving through dead passages.
+    4. Like tyloses, they add to the **durability** of heartwood and affect wood properties, for example permeability to preservatives.
+    5. They are useful anatomical characters in identifying woods.
+  more:
+    - |
+      **In simple words:** when a resin canal or an old food pipe in a plant is no longer in use, the cells lining it swell inward and cork it shut. Tyloses do the same job in water pipes (vessels).
+    - |
+      **Hook:** **tyloses** = in vessels, **through pits**. **Tylosoids** = in resin ducts and sieve tubes, **not through pits**. Both are "plugs".
+2021-164-q7:
+  a: |
+    **Ion exchange chromatography** separates molecules according to their **net electrical charge**.
+
+    **Principle**
+    1. The **stationary phase** is an insoluble matrix (resin, cellulose, agarose or dextran) carrying **fixed charged groups**, with loosely held counter-ions.
+       - **Anion exchanger:** positively charged groups, for example DEAE (diethylaminoethyl)-cellulose; it binds **negatively charged** molecules.
+       - **Cation exchanger:** negatively charged groups, for example CM (carboxymethyl)-cellulose, sulphonated resins; it binds **positively charged** molecules.
+    2. When the sample is applied, charged molecules **exchange reversibly** with the counter-ions and bind to the matrix by electrostatic attraction. Molecules with no charge or the same charge pass straight through.
+    3. The strength of binding depends on the **net charge**, which depends on the **pH** of the buffer relative to the isoelectric point (pI) of the molecule: above its pI a protein is negative, below its pI it is positive.
+    4. **Elution:** bound molecules are released by **increasing the salt concentration** (ionic strength), since salt ions compete for the binding sites, or by **changing the pH**. Weakly bound molecules come out first and strongly bound ones last.
+
+    **Uses:** separation and purification of proteins, amino acids, nucleotides and nucleic acids; water softening and deionisation; separation of lanthanides.
+  more:
+    - |
+      **In simple words:** the column is packed with beads that carry a charge. Molecules with the opposite charge stick to the beads while the rest wash through. Then salt is added to knock the stuck molecules off, the weakest stickers first.
+    - |
+      **Hook:** "**A**nion exchanger is positive and catches **A**nions (DEAE); **C**ation exchanger is negative and catches **C**ations (CM)". Opposites attract; salt sets them free.
+2021-164-q8:
+  a: |
+    **Carnoy's fluid** is a rapidly acting **fixative** used in cytology.
+
+    **Composition**
+    - **Carnoy's fluid I:** absolute ethyl alcohol : glacial acetic acid = **3 : 1**
+    - **Carnoy's fluid II:** absolute ethyl alcohol : chloroform : glacial acetic acid = **6 : 3 : 1**
+
+    **Properties**
+    1. **Very rapid penetration** and quick killing of tissue (fixation in minutes to a few hours).
+    2. **Alcohol** precipitates proteins and dehydrates, but causes shrinkage and hardening; **acetic acid** precipitates nucleoproteins, preserves chromosomes and causes swelling, which **balances the shrinkage** by alcohol.
+    3. **Chloroform** dissolves fats and waxes and speeds up penetration.
+    4. It preserves **nuclei, chromosomes and glycogen** well, but it dissolves lipids and destroys mitochondria and other cytoplasmic details. It lyses red blood cells.
+    5. It must be **prepared fresh** and material should not be left in it for long (transfer to 70 % alcohol for storage).
+
+    **Uses**
+    - Fixing **root tips and flower buds (anthers)** for the study of **mitosis and meiosis** by squash and smear techniques.
+    - Chromosome counts and karyotype studies; cytogenetics.
+    - Fixing material for nucleic acid staining (Feulgen) and for glycogen.
+    - As a pre-treatment to clear and soften tissues.
+  more:
+    - |
+      **In simple words:** it is a fast "freeze-frame" liquid for cells. Alcohol and acetic acid together kill the cell in an instant and lock the chromosomes in place so they can be stained and counted.
+    - |
+      **Hook:** Carnoy = "**3 : 1**, alcohol to acetic acid", or "**6 : 3 : 1**" with chloroform in the middle. Think "**C**arnoy for **C**hromosomes".
+2021-164-q9:
+  a: |
+    | Disease | Causative organism | Type |
+    |---|---|---|
+    | **(a) Mahali (koleroga, fruit rot) of arecanut** | ***Phytophthora meadii*** (earlier reported as *Phytophthora arecae* / *P. palmivora*) | Oomycete ("fungus") |
+    | **(b) Blast of paddy** | ***Magnaporthe oryzae*** (*Magnaporthe grisea*); imperfect stage ***Pyricularia oryzae*** | Fungus |
+    | **(c) Quick wilt (foot rot) of pepper** | ***Phytophthora capsici*** | Oomycete |
+    | **(d) Citrus canker** | ***Xanthomonas axonopodis* pv. *citri*** (*Xanthomonas citri*) | Bacterium |
+  more:
+    - |
+      **In simple words:** three of the four are caused by fungus-like moulds that thrive in the monsoon; citrus canker is the odd one, caused by a bacterium.
+    - |
+      **Hook:** the two Kerala monsoon rots, arecanut and pepper, are both ***Phytophthora*** ("plant destroyer"). Paddy blast = *Pyricularia*. Canker = *Xanthomonas* (a "X" marks the bacterium).
+2021-164-q10:
+  a: |
+    Bryophytes are small, soft plants without lignified tissue, so their **fossil record is poor and fragmentary**. Most fossils are impressions, compressions or spores, and amber inclusions.
+
+    **Liverworts (Hepaticae)**
+    - Oldest evidence: spores and fragments from the **Ordovician–Silurian**.
+    - ***Hepaticites*** (*Pallaviciniites*) ***devonicus***: the oldest well-known liverwort, from the **Upper Devonian** of New York; a thalloid form resembling the Metzgeriales.
+    - *Hepaticites* species (*H. kidstonii*, *H. willsii*, *H. langi*, *H. lobatus*) from the **Carboniferous**; thalloid and leafy forms.
+    - ***Naiadita lanceolata*** from the **Upper Triassic** of England: the best-known fossil bryophyte, studied by Harris; with rhizoids, leaves, archegonia, gemma cups and a sporophyte, placed near the Sphaerocarpales (*Riella*).
+    - *Marchantites*, *Thallites*, *Jungermannites*, *Metzgeriites* from Mesozoic and Tertiary rocks.
+
+    **Mosses (Musci)**
+    - ***Muscites*** (*M. polytrichaceus*, *M. bertrandi*) from the **Carboniferous**.
+    - ***Sporogonites*** (Lower Devonian), sometimes regarded as bryophyte-like.
+    - Permian mosses of Angaraland (Russia), described by Neuburg: *Intia*, *Protosphagnum* (related to *Sphagnum*).
+    - Many modern genera occur in Tertiary deposits and Baltic amber (*Sphagnum*, *Polytrichum*, *Hypnum*).
+
+    **Hornworts:** almost no fossil record; only spores (for example *Notothylites* from India, Deccan Intertrappean beds) and a few Cretaceous and Tertiary remains.
+
+    **In India:** *Hepaticites* and *Thallites* from Gondwana rocks; bryophyte remains from the Deccan Intertrappean cherts.
+
+    **Conclusions**
+    - Bryophytes are an ancient group, present at least since the Devonian, and thalloid liverworts are among the earliest.
+    - The fossils resemble living forms closely, so they give **little evidence of the origin and evolution** of the group or of links with algae or pteridophytes.
+  more:
+    - |
+      **In simple words:** mosses and liverworts are too soft to fossilise well, so only a few prints, spores and amber pieces survive. Those few show that liverworts existed over 370 million years ago and have changed very little.
+    - |
+      **Hook:** three names for the exam: ***Hepaticites devonicus*** (oldest, Devonian), ***Naiadita*** (best known, Triassic), ***Muscites*** (Carboniferous moss).
+2021-164-q11:
+  a: |
+    **Nectaries** are specialised glandular tissues that secrete **nectar**, a sugary fluid (sucrose, glucose and fructose, with amino acids and other substances), usually derived from phloem sap.
+
+    **Types**
+
+    **A. By position**
+    1. **Floral nectaries:** on parts of the flower.
+       - Receptacular (on the thalamus, as a disc: *Citrus*, Rutaceae, mango)
+       - Sepal nectaries (*Hibiscus*, Malvaceae)
+       - Petal nectaries (at the base of petals: *Ranunculus*; in spurs: *Aquilegia*, *Delphinium*)
+       - Staminal nectaries (at the base of filaments: Brassicaceae, Lauraceae)
+       - Ovarian or gynoecial nectaries, including **septal nectaries** in the septa of the ovary of monocots (Liliaceae, Musaceae)
+       - Stylar nectaries (Asteraceae, Apiaceae: stylopodium)
+    2. **Extrafloral nectaries:** on vegetative parts, not concerned with pollination.
+       - On petioles (*Passiflora*, *Prunus*, *Cassia*, *Acacia*), leaf blades and margins (*Ricinus*, *Gossypium*), stipules (*Vicia faba*), pedicels and bracts; in the cyathium of *Euphorbia*.
+
+    **B. By structure**
+    - **Structural nectaries:** with distinct nectariferous tissue (secretory epidermis, sometimes trichomes, and nectary parenchyma supplied by phloem); nectar comes out through modified stomata, the cuticle or hairs.
+    - **Non-structural nectaries:** no special anatomy; ordinary tissue secretes nectar.
+
+    **C. By function (Delpino)**
+    - **Nuptial nectaries:** connected with pollination.
+    - **Extranuptial nectaries:** not connected with pollination.
+
+    **Significance**
+    1. **Pollination:** floral nectar is the main reward that attracts insects, birds and bats.
+    2. **Defence:** extrafloral nectaries attract **ants**, which protect the plant from herbivores (ant–plant mutualism, as in *Acacia*).
+    3. **Honey production:** nectar is the raw material of honey (apiculture).
+    4. **Taxonomy:** the position and type of nectary are useful characters (for example septal nectaries in monocots).
+    5. They may remove surplus sugars and take part in the plant's water balance.
+  more:
+    - |
+      **In simple words:** nectaries are the plant's sweet shops. Those inside flowers pay pollinators for their visit; those on leaves and stalks pay ants to act as bodyguards.
+    - |
+      **Hook:** **floral = for pollinators, extrafloral = for ant guards**. Monocots hide theirs in the ovary walls (septal nectaries).
+2021-164-q12:
+  a: |
+    **Vital stains** are dyes that **colour living cells or tissues without killing them** (at very low concentrations). Staining inside the living body is **intravital**; staining of living cells removed from the body is **supravital**.
+
+    **Properties of some vital stains**
+
+    1. **Janus green B**
+       - A basic dye, blue-green in colour; a supravital stain **specific for mitochondria**.
+       - The cytochrome oxidase system of mitochondria keeps the dye in its oxidised, coloured form, while in the rest of the cytoplasm it is reduced to a colourless form.
+    2. **Neutral red**
+       - A weakly basic dye and pH indicator (red in acid, yellow in alkali, changing around pH 6.8–8).
+       - It accumulates in **vacuoles** of plant cells and in lysosomes; used to test viability and to demonstrate plasmolysis. Dead cells do not retain it.
+    3. **Methylene blue**
+       - A basic thiazine dye, blue when oxidised and **colourless when reduced** (a redox indicator).
+       - Living cells (for example yeast) reduce it and stay colourless; **dead cells stain blue**, so it is used for viability tests. It also stains nuclei, bacteria and nerve fibres.
+    4. **Trypan blue**
+       - An acidic dye that **cannot pass through intact cell membranes**. Living cells exclude it and remain unstained; dead cells turn blue (dye exclusion test of viability). Taken up by macrophages in intravital staining.
+    5. **Evans blue:** similar exclusion dye used for plant cell viability.
+    6. **Brilliant cresyl blue:** supravital stain for reticulocytes and vacuoles.
+    7. **Fluorescein diacetate (FDA):** non-fluorescent, enters living cells, where esterases release fluorescein; living cells fluoresce green.
+    8. **Tetrazolium (TTC):** colourless; reduced by dehydrogenases of living tissue to red formazan; used to test **seed viability**.
+
+    **Uses:** observing organelles in living cells, testing viability of cells, pollen and seeds, and tracing the movement of substances.
+  more:
+    - |
+      **In simple words:** ordinary stains work only on dead, fixed cells. Vital stains are gentle enough to colour a cell while it is still alive, so we can see a particular part at work or tell living cells from dead ones.
+    - |
+      **Hook:** "**J**anus green for the **j**uice-makers (mitochondria), **N**eutral red for vacuoles, **M**ethylene blue and **T**rypan blue for dead-or-alive". Blue cell = dead cell in both tests.
+2021-164-q13:
+  a: |
+    The **rhizosphere** is the **narrow zone of soil immediately surrounding plant roots** (a few millimetres) that is influenced by root activity and **root exudates**. The term was introduced by **Hiltner (1904)**.
+
+    - Roots release sugars, amino acids, organic acids, vitamins, enzymes, mucilage and dead cells into this zone.
+    - As a result the **number and activity of microorganisms** (bacteria, fungi, actinomycetes) are much higher than in the bulk soil: the **rhizosphere effect**, expressed as the R : S ratio (microbes in rhizosphere soil : microbes in non-rhizosphere soil), usually 5–20 or more.
+    - The root surface itself is called the **rhizoplane**.
+
+    **Significance**
+    1. **Nutrient availability:** microbes mineralise organic matter and make N, P, K, Fe and other nutrients available; phosphate-solubilising bacteria and siderophore producers act here.
+    2. **Nitrogen fixation:** symbiotic (*Rhizobium* in legumes) and associative or free-living fixers (*Azospirillum*, *Azotobacter*) work in the rhizosphere.
+    3. **Mycorrhizae:** fungal partners extend the absorbing surface for water and phosphorus.
+    4. **Growth promotion:** plant growth promoting rhizobacteria (PGPR, for example *Pseudomonas fluorescens*, *Bacillus*) produce auxins, gibberellins and cytokinins.
+    5. **Biological control:** rhizosphere microbes suppress soil-borne pathogens by antibiotics, competition and induced resistance (*Trichoderma*, *Pseudomonas*).
+    6. **Soil structure:** mucilage and microbial gums bind soil particles into aggregates.
+    7. **Harmful side:** pathogens and nematodes are also attracted by exudates; some microbes compete for nutrients or cause denitrification.
+    8. **Applications:** biofertilisers, biocontrol agents and **rhizoremediation** of polluted soils; allelopathic effects also act through this zone.
+  more:
+    - |
+      **In simple words:** roots leak food into the soil around them, so that thin layer of soil is crowded with microbes. Many of these microbes pay the plant back by supplying nutrients, growth hormones and protection from disease.
+    - |
+      **Hook:** rhizosphere = "the root's **neighbourhood market**". Hiltner 1904; R : S ratio; rhizoplane is the root's own skin.
+2021-164-q14:
+  a: |
+    Bacteria reproduce asexually, but they exchange genes by three **parasexual** methods. In each, DNA passes one way from a **donor** to a **recipient**, and is integrated by recombination to give a partial diploid (merozygote).
+
+    **1. Transformation**
+    - Uptake of **naked DNA fragments** from the surroundings (released by dead cells) by a **competent** recipient cell.
+    - Discovered by **Griffith (1928)** in *Streptococcus pneumoniae* (rough, non-virulent cells became smooth and virulent). **Avery, MacLeod and McCarty (1944)** showed that the transforming principle is **DNA**.
+    - Steps: binding of DNA to the cell surface, uptake of one strand, pairing with the homologous region and integration.
+
+    **2. Conjugation**
+    - Transfer of DNA by **direct cell-to-cell contact** through a **sex pilus** (conjugation tube).
+    - Discovered by **Lederberg and Tatum (1946)** in *Escherichia coli*.
+    - Donor cells have the **fertility (F) plasmid**:
+      - **F⁺ × F⁻:** only the F plasmid is transferred; the recipient becomes F⁺.
+      - **Hfr × F⁻:** the F factor is integrated in the chromosome (high frequency of recombination). Chromosomal genes are transferred in a linear order; the recipient usually remains F⁻. Used for gene mapping by interrupted mating (Wollman and Jacob).
+      - **F′ (F prime):** an F plasmid carrying some chromosomal genes; transfer is called **sexduction**.
+
+    **3. Transduction**
+    - Transfer of bacterial genes from one cell to another by a **bacteriophage** (virus).
+    - Discovered by **Zinder and Lederberg (1952)** in *Salmonella typhimurium* with phage P22.
+    - **Generalised transduction:** any bacterial gene may be packed by mistake into a phage head during the lytic cycle (P1, P22).
+    - **Specialised (restricted) transduction:** only genes next to the prophage site are carried, when a temperate phage is excised wrongly (lambda phage carries *gal* or *bio* genes).
+
+    **Significance:** creates genetic variation, spreads **antibiotic resistance** (R plasmids), allows gene mapping, and provides the tools of genetic engineering.
+  more:
+    - |
+      **In simple words:** bacteria swap genes in three ways: by picking up loose DNA lying around (transformation), by passing it through a tube between two cells (conjugation), or by having a virus carry it across (transduction).
+    - |
+      **Hook:** "**T**ake it (transformation, Griffith), **C**onnect for it (conjugation, Lederberg and Tatum), **T**ransport by virus (transduction, Zinder and Lederberg)".
+2021-164-q15:
+  a: |
+    **Heterospory** is the production of two kinds of spores: small **microspores** (forming male gametophytes) and large **megaspores** (forming female gametophytes).
+
+    **Heterosporous pteridophytes**
+    - **Lycopsida:** ***Selaginella***, ***Isoetes*** (and fossil *Lepidodendron*, *Lepidocarpon*, *Miadesmia*, *Pleuromeia*)
+    - **Pteropsida (water ferns):** ***Marsilea***, ***Salvinia***, ***Azolla***, *Regnellidium*, *Pilularia*
+    - **Sphenopsida (fossil):** *Calamostachys casheana* and some *Calamites*
+
+    **Significance of heterospory in the development of the seed habit**
+
+    A seed is a fertilised, integumented megasporangium (ovule) containing an embryo. The steps towards it, seen in heterosporous pteridophytes, are:
+
+    1. **Two kinds of spores**, leading to separate male and female gametophytes (dioecism), which promotes cross-fertilisation.
+    2. **Reduction in the number of megaspores** to **one functional megaspore** per megasporangium (as in some species of *Selaginella*, and in *Marsilea*).
+    3. **Retention and germination of the megaspore inside the megasporangium** (in situ germination): the female gametophyte develops within the spore wall (endosporic), protected and nourished by the parent plant (*Selaginella rupestris*, *S. apoda*).
+    4. **Reduction of the gametophytes**, which become dependent on food stored in the megaspore.
+    5. **Fertilisation and embryo development while the megaspore is still on the parent** sporophyte, with a continuous supply of food to the young embryo.
+    6. Development of **protective coverings (integument)** around the megasporangium (seen in fossil *Lepidocarpon* and *Miadesmia*).
+
+    **Why *Selaginella* does not form a true seed:** the megasporangium has **no integument**; the megaspore is finally shed and is not permanently retained; there is no vascular connection or resting period for the embryo; and no pollen tube is formed.
+
+    **Conclusion:** heterospory is the **essential first step (prerequisite)** in the evolution of the seed; it led to the seed habit in gymnosperms and angiosperms.
+  more:
+    - |
+      **In simple words:** some ferns and their relatives make small male spores and big, food-filled female spores. Once the big spore started staying on the mother plant, getting fertilised there and gaining a protective coat, it had more or less become a seed.
+    - |
+      **Hook:** heterosporous five to remember: "**S**elaginella, **I**soetes, **M**arsilea, **S**alvinia, **A**zolla" (**SIMSA**). Seed recipe: **one megaspore, retained, protected, fed**.
+2021-164-q16:
+  a: |
+    *This item in the data also covers the next question of the paper, on speciation.*
+
+    ### (a) Endemism
+    **Endemism** is the condition in which a taxon (species, genus or family) is **restricted to a particular geographical area** and is found nowhere else. Such taxa are **endemics**.
+
+    **Types**
+    1. **Palaeoendemics (epibiotics, relict endemics):** ancient taxa that were once widespread and now survive in a small area as relicts. Examples: *Ginkgo biloba* (China), *Sequoia* (California), *Metasequoia*.
+    2. **Neoendemics:** recently evolved taxa that have not yet spread beyond their place of origin. Many species of *Impatiens* in the Western Ghats.
+    3. **Holoendemics** (broad endemics over a large area), **schizoendemics** (formed by gradual splitting of a parent taxon, same chromosome number), **patroendemics** (diploid endemics that gave rise to widespread polyploids) and **apoendemics** (polyploid endemics derived from widespread diploids).
+    4. By area: local or narrow endemics (one hill or valley), regional endemics, national and continental endemics; **pseudoendemics** arise by mutation and may not persist.
+
+    **Causes:** geographical isolation (islands, mountains), special habitats and soils, climatic change, and limited dispersal ability.
+
+    **Three plants endemic to the Western Ghats**
+    1. ***Gluta travancorica*** (chenkurinji)
+    2. ***Dysoxylum malabaricum*** (white cedar, vellakil)
+    3. ***Paphiopedilum druryi*** (lady's slipper orchid)
+
+    Others: *Vateria indica*, *Cullenia exarillata*, *Hopea parviflora*, *Myristica malabarica*, *Syzygium travancoricum*, *Strobilanthes kunthiana* (neelakurinji), *Nilgirianthus*, *Garcinia gummi-gutta*.
+
+    ### (b) Speciation and its mechanisms
+    **Speciation** is the **formation of one or more new species from an existing species**, through the development of **reproductive isolation** between populations.
+
+    **Mechanisms (modes)**
+    1. **Allopatric (geographic) speciation:** a population is divided by a **physical barrier** (sea, mountain, river). The separated populations evolve independently through mutation, natural selection and genetic drift until they can no longer interbreed. The commonest mode. Example: Darwin's finches of the Galápagos.
+       - **Peripatric speciation:** a small group at the edge of the range becomes isolated (founder effect).
+    2. **Parapatric speciation:** adjacent populations along an environmental gradient diverge, with limited gene flow across a narrow hybrid zone. Example: grasses tolerant of metal-rich mine soils (*Anthoxanthum*, *Agrostis*).
+    3. **Sympatric speciation:** new species arise **within the same area**, without geographical separation.
+       - **Polyploidy:** the main mechanism in plants. **Autopolyploidy** (doubling of the same genome) and **allopolyploidy** (hybridisation followed by chromosome doubling: *Triticum aestivum*, *Raphanobrassica*, *Spartina anglica*, *Gossypium hirsutum*).
+       - Ecological, seasonal or host shifts (apple maggot fly).
+    4. **Quantum (saltational) speciation:** rapid speciation in small populations through genetic drift and chromosomal rearrangements.
+
+    **Evolutionary forces involved:** mutation, recombination, natural selection, genetic drift, hybridisation and isolation.
+
+    **Reproductive isolating mechanisms** that keep species apart:
+    - **Prezygotic:** ecological, seasonal (temporal), behavioural, mechanical and gametic isolation.
+    - **Postzygotic:** hybrid inviability, hybrid sterility (mule) and hybrid breakdown.
+  more:
+    - |
+      **In simple words:** an endemic species has a single home address on Earth. A new species forms when one group of a population stops exchanging genes with the rest, because of a barrier, a change of habit, or a sudden doubling of chromosomes, and slowly becomes different enough that the two can no longer breed.
+    - |
+      **Hook:** **palaeo** = old survivors, **neo** = newborns. Speciation: "**Allo** = other place, **Para** = next door, **Sym** = same place". Plants take the sympatric shortcut through **polyploidy**.
+2021-164-q19:
+  a: |
+    Under the **International Code of Nomenclature for algae, fungi and plants (ICN)**, a name has standing only if it is **effectively published** first and then **validly published**.
+
+    ### (b) Effective publication (Articles 29–31)
+    Publication is effected by:
+    1. **Distribution of printed matter** (by sale, exchange or gift) to the general public, or at least to scientific institutions with **libraries generally accessible** to botanists (Art. 29).
+    2. From **1 January 2012**, also by publication **online in Portable Document Format (PDF)** in a publication with an **ISSN or ISBN** (Art. 29).
+
+    **Not effective:** communication of names at a public meeting; placing names in collections or gardens open to the public; issue of microfilm, manuscripts or typescripts; ordinary web pages (Art. 30). Indelible autograph (handwritten) material is effective only before 1953; trade catalogues and non-scientific newspapers are not effective after 1953; theses are effective only under set conditions.
+
+    The **date** of effective publication is the date on which the printed or electronic matter became available (Art. 31).
+
+    ### (a) Valid publication (Articles 32–45)
+    A name is validly published when it meets all of the following:
+    1. It is **effectively published** (Art. 32).
+    2. It has a form that **complies with the rules** (correct Latin form, rank indicated) (Art. 32).
+    3. It is accompanied by a **description or diagnosis**, or by a reference to a previously and effectively published description or diagnosis (Art. 38).
+       - Between 1935 and 2011 the description or diagnosis had to be in **Latin**; from **1 January 2012** it may be in **Latin or English** (Art. 39). (For algae and fossils the dates differ.)
+    4. For names of new species and lower taxa published on or after **1 January 1958**, the **nomenclatural type must be indicated** (Art. 40). From 1990, the word "typus" or "holotypus" must be used and the **herbarium** where the type is kept must be stated.
+    5. The name must be **accepted by the author** in the original publication; names merely proposed provisionally, or cited only as synonyms, are not valid (Art. 36).
+    6. The **rank** must be clearly indicated (from 1953) (Art. 37).
+    7. For a new combination or new name, a **full and direct reference to the basionym** (author, place and date) is required (Art. 41).
+    8. For fungi, the name must be **registered** in a recognised repository (for example MycoBank), with the identifier cited (from 2013) (Art. F.5).
+
+    A name that is not validly published is a **nomen nudum** (naked name) and has no status.
+
+    **Relationship:** effective publication concerns **how and where** the work is made available; valid publication concerns **whether the name meets the requirements** of the Code. The date of a name is the date of its valid publication, which decides **priority**.
+
+    *(Article numbers follow the recent Melbourne/Shenzhen Codes; older editions number them slightly differently.)*
+  more:
+    - |
+      **In simple words:** "effective" means the work was properly made public, in print or as a PDF with an ISSN or ISBN, so that botanists can get it. "Valid" means the new name itself follows all the rules: a proper form, a description, a named type specimen and so on. A name must pass the first test before it can pass the second.
+    - |
+      **Hook:** **E**ffective = **E**veryone can read it. **V**alid = the name is **V**erified by the rules. Key dates: Latin from **1935**, type from **1958**, Latin or English and e-publication from **2012**.
+2021-164-q20:
+  a: |
+    ***Oedogonium*** (Chlorophyceae, Oedogoniales) is a freshwater, filamentous, unbranched green alga, attached by a basal holdfast cell. Cells have a reticulate chloroplast with pyrenoids; some cells bear **apical caps** from a peculiar type of cell division. The plant is **haploid**; the life cycle is **haplontic**.
+
+    **1. Vegetative reproduction:** by **fragmentation** of the filament, and by akinetes in some species.
+
+    **2. Asexual reproduction:** by **zoospores**.
+    - One zoospore forms in a cap cell. It is large, dark green and **multiflagellate (stephanokont)**, with a ring of flagella around a colourless beak.
+    - It escapes in a vesicle, swims, settles by its colourless end, forms a holdfast and grows into a new filament.
+    - Aplanospores may form in unfavourable conditions.
+
+    **3. Sexual reproduction:** advanced **oogamy**.
+    - **Antheridia:** short, disc-like cells in a row, each forming **two multiflagellate antherozoids** (like small zoospores).
+    - **Oogonium:** a large, swollen, rounded cell with one or more caps, containing a single **egg**. It opens by a pore or a slit.
+
+    Species are of two types:
+
+    **(a) Macrandrous species:** antheridia are borne on **filaments of normal size**.
+    - *Monoecious (homothallic):* antheridia and oogonia on the same filament (*O. fragile*, *O. nodulosum*).
+    - *Dioecious (heterothallic):* on different filaments of similar size (*O. crassum*, *O. cardiacum*).
+
+    **(b) Nannandrous species:** antheridia are borne on special **dwarf male filaments (nannandria)**. All are dioecious.
+    - A cell called the **androsporangium** forms a single multiflagellate **androspore**.
+    - The androspore swims to a female filament and settles on the oogonium or on the **supporting cell** below it.
+    - It germinates into a tiny **dwarf male** of a stalk cell and a few antheridia, each releasing two antherozoids.
+    - *Gynandrosporous:* androsporangia on the same filament as the oogonia (*O. concatenatum*). *Idioandrosporous:* on a different filament (*O. confertum*, *O. iowense*).
+
+    **4. Fertilisation**
+    - Antherozoids are attracted chemically, enter the oogonium through the pore and one fuses with the egg.
+    - The diploid **zygote** secretes a thick, three-layered wall and becomes a red or brown **oospore**, the resting stage. It is the **only diploid cell** in the life cycle.
+
+    **5. Germination of the oospore**
+    - After a rest, the diploid nucleus divides by **meiosis** to form **four haploid zoospores** (meiozoospores).
+    - Each grows into a new haploid filament. In dioecious species, two of the four give male and two give female plants.
+
+    ```
+    Filament (n) → zoospores → new filaments (n)            [asexual]
+    Filament (n) → antherozoids (n) + egg (n) → oospore (2n)
+                 → meiosis → 4 zoospores (n) → filaments (n)  [sexual]
+    ```
+  more:
+    - |
+      **In simple words:** *Oedogonium* is a green thread that can multiply by breaking, or by releasing a swimming spore crowned with a ring of whips. For sexual reproduction it makes big eggs and small swimming sperms; in some species the sperms come from tiny "dwarf male" plants that grow perched on the female thread. The fertilised egg rests, then splits by meiosis into four swimmers that start new threads.
+    - |
+      **Hook:** three trademarks: **cap cells, crown of flagella (stephanokont), dwarf males (nannandria)**. "Macr-androus = big males, nann-androus = dwarf males".
+2021-164-q21:
+  a: |
+    *This item in the data joins two questions of the paper.*
+
+    ### (a) Ovule of *Cycas* and *Gnetum* compared
+
+    | Feature | *Cycas* | *Gnetum* |
+    |---|---|---|
+    | **Position** | Borne on the margins of leaf-like **megasporophylls**, loosely arranged; **no compact female cone** | Borne in whorls at the nodes of a **compact female cone (strobilus)**, above cup-like collars |
+    | **Size** | Very large (up to 6–7 cm); among the largest ovules in the plant kingdom | Small |
+    | **Type** | Orthotropous, sessile or short-stalked, unitegmic | Orthotropous, stalked or sessile |
+    | **Coverings** | **One thick integument**, differentiated into three layers: outer fleshy (sarcotesta), middle stony (sclerotesta) and inner fleshy | **Three envelopes**: outer (perianth), middle (outer integument) and inner (true integument) |
+    | **Micropyle** | Short | The inner integument is drawn out into a long **micropylar tube** (style-like) |
+    | **Vascular supply** | Outer and inner fleshy layers are vascularised | The outer two envelopes are vascularised |
+    | **Nucellus** | Massive, fused with the integument except at the tip, forming a **nucellar beak** | Massive, free from the integument for most of its length |
+    | **Pollen chamber** | A distinct **pollen chamber** is present, with an **archegonial chamber** below | **No** distinct pollen chamber (a shallow one at most) |
+    | **Megaspore** | A linear tetrad; the lowest megaspore functions (monosporic) | All four megaspore nuclei take part (**tetrasporic**) |
+    | **Female gametophyte** | Completely **cellular before fertilisation**; massive, serves as the endosperm | Partly **free-nuclear at fertilisation**; the upper part stays free-nuclear and the lower part becomes cellular |
+    | **Archegonia** | **Present** (2–8), each with a large egg and two neck cells | **Absent**; some free nuclei act as eggs |
+    | **Pollination drop** | Present | Present |
+    | **Male gametes** | Large, **motile, multiciliate sperms** (zoidogamy with a pollen tube) | **Non-motile** male nuclei (siphonogamy) |
+    | **Endosperm** | Haploid, formed **before** fertilisation | Haploid, completed largely **after** fertilisation |
+    | **Affinity shown** | Primitive, pteridophyte-like features | Advanced, **angiosperm-like** features |
+
+    **Similarities:** both are naked (no ovary), orthotropous, with a massive nucellus and a haploid nutritive tissue.
+
+    ### (b) Types of fruits
+    A **fruit** is a ripened ovary; the wall is the **pericarp** (epicarp, mesocarp and endocarp). True fruits develop from the ovary alone; **false fruits (pseudocarps)** include other floral parts (apple, cashew).
+
+    **I. Simple fruits:** from a single ovary of one flower (mono- or syncarpous).
+
+    *A. Dry fruits*
+    1. **Dehiscent** (split open):
+       - **Legume or pod:** monocarpellary, opens along both sutures (pea, bean).
+       - **Follicle:** opens along one suture (*Calotropis*, *Delphinium*).
+       - **Siliqua:** bicarpellary with a replum, opens from below upwards (mustard); silicula is the short form.
+       - **Capsule:** multicarpellary, opens by valves, pores or a lid (cotton, lady's finger, poppy).
+    2. **Indehiscent** (one-seeded, do not open):
+       - **Achene** (*Mirabilis*), **caryopsis** (pericarp fused with seed coat: rice, wheat, maize), **cypsela** (from an inferior ovary: sunflower), **nut** (cashew, oak, litchi), **samara** (winged: *Hiptage*, elm).
+    3. **Schizocarpic** (split into one-seeded parts, mericarps):
+       - **Lomentum** (*Acacia*, groundnut type, *Mimosa*), **cremocarp** (coriander, cumin), **regma** (castor), **carcerulus** (*Ocimum*), **double samara** (maple).
+
+    *B. Fleshy fruits*
+    - **Drupe:** stony endocarp (mango, coconut, plum).
+    - **Berry:** fleshy throughout, many seeds (tomato, grape, brinjal, banana).
+    - **Pepo:** from an inferior ovary with a hard rind (cucumber, melon).
+    - **Pome:** false fruit from the thalamus (apple, pear).
+    - **Hesperidium:** juicy hairs from the endocarp (orange, lemon).
+    - **Balausta** (pomegranate) and **amphisarca** (wood apple).
+
+    **II. Aggregate fruits (etaerio):** from a single flower with **many free carpels** (apocarpous); each carpel forms a fruitlet.
+    - Etaerio of follicles (*Michelia*), achenes (strawberry, lotus), berries (custard apple, *Polyalthia*) and drupes (raspberry).
+
+    **III. Multiple or composite fruits:** from a **whole inflorescence**.
+    - **Sorosis:** from a spike, spadix or catkin (pineapple, jackfruit, mulberry).
+    - **Syconus:** from a hypanthodium (fig, banyan).
+  more:
+    - |
+      **In simple words:** the *Cycas* ovule is big, with one thick coat, a pollen chamber and proper egg-bearing archegonia, which are old-fashioned features. The *Gnetum* ovule is small, wrapped in three coats, has no archegonia and no pollen chamber, which makes it look like a step towards flowering plants. For fruits: one ovary gives a simple fruit, many free ovaries in one flower give an aggregate fruit, and a whole bunch of flowers gives a multiple fruit.
+    - |
+      **Hook:** *Cycas* = "**1 coat, archegonia, swimming sperm**". *Gnetum* = "**3 coats, no archegonia, no swimming sperm**". Fruits: "**S**imple (one ovary), **A**ggregate (one flower, many ovaries), **M**ultiple (many flowers)" – **SAM**.
+2021-164-q23:
+  a: |
+    *(The first word is unreadable; the question is taken as "Describe the patterns of root–stem transition".)*
+
+    **Root–stem transition** is the change in the arrangement of vascular tissues from the **root type** to the **stem type**, which occurs in the **transition zone**, usually in the **hypocotyl** of the seedling.
+
+    | Root | Stem |
+    |---|---|
+    | Vascular bundles **radial**: xylem and phloem on different radii | Bundles **conjoint, collateral**: xylem and phloem on the same radius |
+    | Xylem **exarch** (protoxylem towards the outside) | Xylem **endarch** (protoxylem towards the centre) |
+
+    So the xylem strands must **split, rotate (twist through 180°) and join** with the phloem. **Eames and MacDaniels** recognised four types, described for a diarch root.
+
+    **Type A (*Fumaria* type)**
+    - Each **xylem strand divides radially into two** (forks). The halves swing sideways, turning through **180°**, so that protoxylem faces inwards.
+    - The **phloem strands do not divide or rotate**; they remain in position.
+    - The xylem halves join the phloem on its inner side.
+    - Result: the stem has **as many bundles as the root has phloem strands**.
+    - Examples: *Fumaria*, *Mirabilis*, *Dipsacus*.
+
+    **Type B (*Cucurbita* type)**
+    - **Both xylem and phloem strands divide** into two.
+    - The xylem halves swing laterally and **rotate through 180°**; the phloem halves move sideways (without rotation) and join the xylem halves on their outer side.
+    - Result: the stem has **twice as many bundles as the root has phloem strands**.
+    - Examples: *Cucurbita*, *Phaseolus*, *Acer*, *Tropaeolum*.
+
+    **Type C (*Lathyrus* type)**
+    - The **xylem strands do not divide**; each **rotates through 180°** in its own position.
+    - The **phloem strands divide** into two, and the halves move sideways to the outer side of the xylem.
+    - Result: the stem has **as many bundles as the root has phloem strands** (equal to the number of xylem strands).
+    - Examples: *Lathyrus*, *Medicago*, *Phoenix*.
+
+    **Type D (*Anemarrhena* type)**
+    - **Half of the xylem strands divide** and the other half remain undivided. The branches of the divided strands swing round and **join the undivided strands**, which rotate through 180°.
+    - The **phloem strands do not divide**, but they **unite in pairs**.
+    - Result: the stem has **half as many bundles as the root has phloem strands**.
+    - Rare; found in a few monocots, for example *Anemarrhena*.
+
+    | Type | Xylem | Phloem | Bundles in stem |
+    |---|---|---|---|
+    | A | Divides, rotates | No division | Same as phloem strands |
+    | B | Divides, rotates | Divides | Double |
+    | C | Rotates only | Divides | Same |
+    | D | Half divide; all join | Unite in pairs | Half |
+
+    **Significance:** it gives a continuous conducting system between root and shoot, and the level and pattern of transition are useful in the study of seedling anatomy and plant relationships. In monocots and many dicots the transition is complicated by cotyledonary traces.
+  more:
+    - |
+      **In simple words:** in a root, the water pipes and food pipes sit side by side and "face outwards"; in a stem they sit one behind the other and "face inwards". Somewhere in the seedling's hypocotyl the pipes must split, turn around and pair up. The four types are just four different ways of doing that reshuffle.
+    - |
+      **Hook:** count the bundles the stem ends up with: **A = same (xylem splits), B = double (both split), C = same (phloem splits), D = half (pairs unite)**. Examples "**F**or **C**ool **L**ittle **A**nts": *Fumaria*, *Cucurbita*, *Lathyrus*, *Anemarrhena*.
+2021-164-q24:
+  a: |
+    **Numerical chromosome aberrations** are changes in the **number of chromosomes** from the normal diploid (2n) number. (The basic set is x; n is the gametic number.) They are of two kinds.
+
+    ## I. Aneuploidy
+    Gain or loss of **one or a few chromosomes**; the number is not an exact multiple of the basic set. The main cause is **non-disjunction** (failure of chromosomes to separate) at meiosis or mitosis; also anaphase lag.
+
+    | Type | Formula | Description | Example |
+    |---|---|---|---|
+    | **Monosomy** | 2n − 1 | One chromosome missing | Turner syndrome (45, X); monosomics of wheat and tobacco |
+    | **Double monosomy** | 2n − 1 − 1 | One each of two different pairs missing | |
+    | **Nullisomy** | 2n − 2 | Both members of a pair missing; usually lethal in diploids | Nullisomic lines of hexaploid wheat (Sears) |
+    | **Trisomy** | 2n + 1 | One extra chromosome | Down syndrome (trisomy 21), Patau (13), Edwards (18), Klinefelter (47, XXY); the 12 trisomics of *Datura* (Blakeslee) |
+    | **Double trisomy** | 2n + 1 + 1 | One extra of two different chromosomes | |
+    | **Tetrasomy** | 2n + 2 | Two extra of the same chromosome | |
+
+    - **Hypoploidy** = loss (monosomy, nullisomy); **hyperploidy** = gain (trisomy, tetrasomy).
+    - Trisomics are primary (normal extra chromosome), secondary (extra isochromosome) or tertiary (extra translocated chromosome).
+    - Effects: genic imbalance, reduced vigour and fertility, characteristic syndromes.
+    - Uses: locating genes on particular chromosomes (monosomic and nullisomic analysis in wheat), chromosome substitution.
+
+    ## II. Euploidy
+    Change involving **whole sets** of chromosomes.
+
+    **1. Haploidy (monoploidy), n or x**
+    - Only one set; plants are small and sterile.
+    - Arise by parthenogenesis or by **anther and pollen culture** (Guha and Maheshwari, *Datura*).
+    - Use: doubling gives completely **homozygous diploids** in one step.
+
+    **2. Polyploidy** (three or more sets): triploid 3x, tetraploid 4x, pentaploid 5x, hexaploid 6x and so on.
+
+    **(a) Autopolyploidy:** multiplication of the **same genome** (AAA, AAAA).
+    - Origin: unreduced gametes, or failure of spindle formation. Induced by **colchicine**, which stops the spindle.
+    - **Autotriploids** (3x): sterile and seedless: banana, seedless watermelon, some apples.
+    - **Autotetraploids** (4x): potato, alfalfa, groundnut, coffee; often larger cells and organs (**gigas effect**).
+    - Multivalents form at meiosis, causing partial sterility.
+
+    **(b) Allopolyploidy:** combination of **different genomes** by hybridisation followed by chromosome doubling (AABB). Also called amphidiploids.
+    - Fertile, because each chromosome has one partner, and they behave like diploids.
+    - Examples: **bread wheat *Triticum aestivum*** (6x = 42, AABBDD), ***Raphanobrassica*** (Karpechenko: radish × cabbage), **triticale** (wheat × rye), **cotton *Gossypium hirsutum*** (AADD), *Brassica juncea* and *B. napus* (triangle of U), tobacco.
+
+    **(c) Segmental allopolyploids** (Stebbins): the genomes are partly similar. **Autoallopolyploids**: AAAABB.
+
+    **Significance of polyploidy**
+    - A major force in **plant evolution and speciation**: a large share of angiosperms are polyploid.
+    - **Crop improvement:** larger and seedless fruits, higher yield, wider adaptation, restoring fertility in sterile hybrids, new crops (triticale).
+    - Rare and usually lethal in animals, because it upsets sex determination and development.
+
+    **Other terms:** endopolyploidy (polyteny: chromosome sets multiply inside a cell without division) and mixoploidy or mosaics (cells with different numbers in one individual).
+  more:
+    - |
+      **In simple words:** chromosome number can go wrong in two ways. A cell can gain or lose a single chromosome (aneuploidy), like having one book too many or too few in a set of encyclopaedias. Or it can gain or lose a complete set (euploidy), like owning three or four full sets instead of two.
+    - |
+      **Hook:** "**-somy** = single chromosomes, **-ploidy** = whole sets". 2n − 1 mono, 2n − 2 nulli, 2n + 1 tri, 2n + 2 tetra. **Auto** = same genome (seedless banana), **allo** = different genomes (wheat, triticale).
+2021-164-q25:
+  a: |
+    **Koch's postulates** are the four rules laid down by **Robert Koch (1884)**, building on the ideas of Henle, to **prove that a particular microorganism is the cause of a particular disease**. He developed them while working on anthrax (*Bacillus anthracis*) and tuberculosis. They are the basis of the **germ theory of disease** and of plant and animal pathology.
+
+    **The postulates**
+    1. **Association:** the suspected organism must be **constantly associated with the disease**; it must be found in every diseased individual and not in healthy ones.
+    2. **Isolation:** the organism must be **isolated from the diseased host and grown in pure culture** on a nutrient medium, and its characters described.
+    3. **Inoculation:** when the organism from the pure culture is **inoculated into a healthy, susceptible host** of the same species, it must **reproduce the same disease**, with the same symptoms.
+    4. **Re-isolation:** the organism must be **re-isolated from the experimentally infected host** in pure culture, and must be **identical** with the original organism.
+
+    ```
+    Diseased plant → isolate → pure culture → inoculate healthy plant
+          ↑                                            ↓
+    same organism  ←  re-isolate  ←  same disease develops
+    ```
+
+    **Procedure in plant pathology (example: a fungal leaf spot)**
+    - Observe the symptoms and examine the diseased tissue under the microscope.
+    - Surface-sterilise small pieces of infected tissue (0.1 % mercuric chloride or sodium hypochlorite), wash in sterile water and place on potato dextrose agar.
+    - Purify the fungus by single-spore or hyphal-tip culture.
+    - Spray or wound-inoculate healthy plants, keep them humid, and keep uninoculated controls.
+    - Compare the symptoms, re-isolate the fungus and compare it with the original culture.
+
+    **Limitations and exceptions**
+    1. **Obligate parasites cannot be grown in pure culture**: viruses, viroids, phytoplasmas, rust and powdery mildew fungi, downy mildews, *Mycobacterium leprae*, *Treponema pallidum*. For these the organism is maintained on the living host, and modified postulates are used.
+    2. **Healthy carriers:** the organism may be present without disease (typhoid, cholera, polio).
+    3. Some diseases are caused by **more than one organism** (disease complexes), or one organism causes several diseases.
+    4. Some pathogens lose virulence in culture.
+    5. No suitable experimental host may exist (some human diseases); ethical limits.
+    6. They do not apply to **non-infectious diseases** caused by nutrient deficiency or environmental factors.
+
+    **Modern extension:** **molecular Koch's postulates** (Falkow, 1988) apply the same logic to **genes for virulence**, and detection by PCR and sequencing helps with unculturable pathogens.
+
+    **Importance:** they gave pathology a firm experimental method, led to the discovery of the causes of many diseases, and are still required to establish a new disease.
+  more:
+    - |
+      **In simple words:** to prove a germ guilty you must find it at every crime scene, catch it and grow it alone, show that it commits the same crime again when released on a healthy victim, and then catch the very same germ once more from the new victim.
+    - |
+      **Mnemonic:** "**A**ll **I**nfections **I**nvite **R**echecking" for Association, Isolation, Inoculation, Re-isolation. Main exception: **obligate parasites** (viruses, rusts) cannot be cultured.
+2021-164-q26:
+  a: |
+    The **stele** is the central vascular cylinder of the axis: xylem and phloem, together with the pericycle, and pith and medullary rays when present. The **stelar theory** was proposed by **Van Tieghem and Douliot (1886)**.
+
+    ## Types of steles
+
+    **I. Protostele:** a solid core of xylem surrounded by phloem; **no pith**. The simplest and most primitive type.
+    1. **Haplostele:** a smooth, circular core of xylem (*Rhynia*, *Selaginella kraussiana*, *Lygodium*).
+    2. **Actinostele:** a star-shaped xylem core with radiating arms, phloem in the bays (*Psilotum*, *Lycopodium serratum*).
+    3. **Plectostele:** xylem broken into parallel plates alternating with phloem (*Lycopodium clavatum*).
+    4. **Mixed protostele:** xylem and phloem groups mixed irregularly (*Lycopodium cernuum*).
+
+    **II. Siphonostele:** a hollow cylinder of vascular tissue with a **central pith** (medullated protostele).
+    1. **Ectophloic siphonostele:** phloem only on the outer side of the xylem (*Osmunda*, *Equisetum*).
+    2. **Amphiphloic siphonostele:** phloem on both the outer and inner sides, with inner and outer endodermis (*Marsilea* rhizome, *Adiantum*).
+    - By leaf gaps (Jeffrey): **cladosiphonic** (no leaf gaps; microphyllous plants) and **phyllosiphonic** (with leaf gaps; ferns and seed plants).
+
+    **III. Solenostele:** a siphonostele interrupted by a **single leaf gap** at one level; ectophloic or amphiphloic (*Adiantum pedatum*, *Marsilea*, *Pteris*).
+
+    **IV. Dictyostele:** an amphiphloic siphonostele broken into a network of separate strands by **several overlapping leaf gaps**. Each strand is a **meristele**, a small protostele with its own endodermis (*Dryopteris*, *Pteris*, *Pteridium*). A **polycyclic** stele has two or more concentric rings (*Pteridium aquilinum*, *Marattia*).
+
+    **V. Eustele:** an ectophloic siphonostele split into a ring of separate **collateral or bicollateral vascular bundles** by leaf gaps and interfascicular regions (gymnosperms and dicot stems; *Equisetum*).
+
+    **VI. Atactostele:** numerous vascular bundles **scattered** in the ground tissue (monocot stems). The most advanced type.
+
+    **VII. Polystele:** more than one stele in the axis (*Selaginella*: di- and polystelic species).
+
+    ## Evolution of the stele
+    The series is: **protostele → siphonostele → solenostele → dictyostele → eustele → atactostele**.
+
+    ```
+    Haplostele → Actinostele → Plectostele → Mixed protostele
+        ↓
+    Siphonostele (ectophloic → amphiphloic)
+        ↓  (one leaf gap)
+    Solenostele
+        ↓  (overlapping leaf gaps)
+    Dictyostele
+        ↓
+    Eustele → Atactostele
+    ```
+
+    - The **protostele is the most primitive**: it occurs in the earliest fossil land plants (*Rhynia*) and in the young (juvenile) stems of plants that later have advanced steles.
+    - As plants grew larger, a bigger stele was needed. A solid core has a small surface compared with its volume; lobing (actinostele) and division (plectostele) increased the surface of contact between xylem and living cells.
+    - **Origin of the pith** (how the siphonostele arose):
+      - **Intrastelar (expansion) theory** (Boodle, Gwynne-Vaughan, Bower): the inner xylem elements failed to mature as tracheids and became parenchyma. Evidence: "mixed pith" with tracheids scattered among parenchyma in some fossils and in *Botrychium*, *Osmunda*.
+      - **Extrastelar (invasion) theory** (Jeffrey): cortical parenchyma invaded the stele through the leaf and branch gaps. Evidence: the inner endodermis and the continuity of pith and cortex through gaps.
+    - Large leaves (megaphylls) produce leaf gaps, leading to the solenostele and then, with crowded, overlapping gaps, the dictyostele.
+    - In seed plants the cylinder is dissected into separate bundles (eustele), and in monocots the bundles become scattered (atactostele).
+
+    **Significance:** stelar structure shows the evolutionary level of a plant, helps in classification and phylogeny, and the ontogeny of a fern stem repeats the evolutionary series.
+  more:
+    - |
+      **In simple words:** the earliest land plants had a solid rod of conducting tissue in the middle of the stem. As plants grew bigger, the rod became fluted, then hollow with a soft centre (pith), then pierced by gaps where leaves attach, then broken into a ring of separate bundles, and finally into bundles scattered everywhere, as in monocots.
+    - |
+      **Mnemonic:** "**P**lease **S**ee **S**ome **D**ancing **E**lephants **A**gain" for Protostele, Siphonostele, Solenostele, Dictyostele, Eustele, Atactostele. Protostele kinds: **H**aplo, **A**ctino, **P**lecto ("HAP").
+2021-164-q27:
+  a: |
+    **Continental drift theory** was proposed by the German meteorologist **Alfred Wegener (1912)**, in *The Origin of Continents and Oceans* (1915). (Earlier hints came from Antonio Snider and F. B. Taylor.)
+
+    **The theory**
+    - About **250–300 million years ago** (late Carboniferous to Permian), all the continents were joined in one supercontinent, **Pangaea** ("all land"), surrounded by one ocean, **Panthalassa**.
+    - About **200 million years ago** (Triassic–Jurassic) Pangaea began to break up into a northern part, **Laurasia** (Angaraland: North America, Europe, Asia), and a southern part, **Gondwanaland** (South America, Africa, India, Australia, Antarctica, Madagascar), separated by the **Tethys Sea**.
+    - These masses broke up further and the continents **drifted** to their present positions, and are still moving.
+    - Wegener pictured lighter continental rock (**sial**) floating and moving over denser ocean-floor rock (**sima**).
+    - Directions: equatorward drift ("flight from the poles") and westward drift.
+    - Forces suggested: the **pole-fleeing (centrifugal) force** due to the Earth's rotation, and **tidal force** of the sun and moon.
+
+    **Evidences**
+    1. **Jigsaw fit of the continents:** the east coast of South America fits the west coast of Africa remarkably well, best at the edge of the continental shelf (Bullard's computer fit, 1965).
+    2. **Geological (rock and structure) similarity:** rocks of the same age and type, and the same mountain belts, occur on opposite sides of the Atlantic: the Appalachians continue as the Caledonian mountains of Britain and Scandinavia; ancient rocks of Brazil match those of West Africa; gold-bearing placer deposits of Ghana have their source rocks in Brazil.
+    3. **Palaeoclimatic evidence:**
+       - **Tillite** (glacial deposits) of Permo-Carboniferous age occurs in India, South Africa, South America, Australia and Antarctica, lands now in warm climates. This is explained if they were once joined near the South Pole.
+       - Coal, formed in warm, wet climates, is found in cold lands such as Antarctica and Spitsbergen.
+    4. **Fossil (palaeontological) evidence:**
+       - The seed fern ***Glossopteris*** occurs in all the Gondwana continents.
+       - ***Mesosaurus***, a small freshwater reptile, is found only in South Africa and Brazil; it could not have crossed an ocean.
+       - *Lystrosaurus* and *Cynognathus* (land reptiles) are found in Africa, India, Antarctica and South America.
+       - Lemur fossils in India, Madagascar and Africa (the supposed "Lemuria").
+    5. **Distribution of living organisms:** related groups in the southern continents, such as marsupials, lungfishes, ratite birds and the southern beech *Nothofagus*.
+    6. **Later evidence (after Wegener):**
+       - **Palaeomagnetism:** the "polar wandering" curves of different continents differ, and coincide only if the continents are moved back together.
+       - **Sea-floor spreading** (Hess, 1960): new crust forms at mid-ocean ridges; **magnetic stripes** are symmetrical on either side of a ridge (Vine and Matthews); the ocean floor is young (under 200 million years) and oldest far from the ridges.
+
+    **Criticism**
+    - The forces Wegener proposed are far **too weak** to move continents.
+    - Sial could not plough through rigid sima.
+    - The fit of coastlines is not perfect, and he did not explain why drift began only in the Mesozoic.
+
+    **Present status:** the idea was revived and explained by **plate tectonics** (1960s). The lithosphere is broken into rigid **plates** that move over the plastic asthenosphere, driven by **mantle convection** (Holmes), ridge push and slab pull. Continents move as parts of plates, a few centimetres a year. India's northward drift and collision with Asia raised the **Himalayas**.
+
+    **Biological importance:** explains the discontinuous distribution of plants and animals and many patterns of evolution, such as the isolation of Australian marsupials.
+  more:
+    - |
+      **In simple words:** Wegener said the continents were once one giant landmass that cracked apart, and the pieces slowly slid to where they are today. His proofs were that the coastlines fit like a jigsaw, and that matching rocks, ice scratches and fossils turn up on continents now separated by oceans. He could not say what pushes them; plate tectonics later supplied that answer.
+    - |
+      **Mnemonic:** evidence "**J**ust **R**emember **I**ce and **F**ossils": **J**igsaw fit, **R**ocks, **I**ce (tillite), **F**ossils (*Glossopteris*, *Mesosaurus*). Pangaea → Laurasia + Gondwana, with Tethys in between.
+2021-164-q28:
+  a: |
+    | Feature | C₃ cycle (Calvin cycle) | C₄ cycle (Hatch–Slack pathway) |
+    |---|---|---|
+    | **Discovered by** | Calvin, Benson and Bassham | Kortschak; Hatch and Slack (1966) |
+    | **Plants** | About 85–90 % of plants: rice, wheat, potato, soybean, most trees | Mainly tropical grasses: maize, sugarcane, sorghum, *Amaranthus*, *Cyperus* |
+    | **Leaf anatomy** | Normal; mesophyll differentiated into palisade and spongy tissue; bundle sheath without chloroplasts | **Kranz anatomy**: large bundle sheath cells with chloroplasts, ringed by mesophyll cells |
+    | **Chloroplasts** | One type (granal) | **Dimorphic**: mesophyll granal; bundle sheath large and agranal, with starch |
+    | **Primary CO₂ acceptor** | **RuBP** (ribulose-1,5-bisphosphate), 5 carbons | **PEP** (phosphoenolpyruvate), 3 carbons, in the mesophyll |
+    | **First stable product** | **3-PGA** (3-phosphoglyceric acid), 3 carbons | **OAA** (oxaloacetic acid), 4 carbons |
+    | **Carboxylating enzyme** | **RuBisCO** only | **PEP carboxylase** (mesophyll), then **RuBisCO** (bundle sheath) |
+    | **Number of carboxylations** | One | Two |
+    | **Site** | Mesophyll cells only | Mesophyll (initial fixation) and bundle sheath (Calvin cycle): spatial separation |
+    | **ATP per CO₂** | 3 ATP + 2 NADPH (18 ATP per glucose) | 5 ATP + 2 NADPH (30 ATP per glucose) |
+    | **Photorespiration** | **High** (loses 25–50 % of fixed carbon) | **Negligible** |
+    | **CO₂ compensation point** | High (50–150 ppm) | Low (0–10 ppm) |
+    | **Optimum temperature** | 20–25 °C | 30–45 °C |
+    | **Light saturation** | At about one third of full sunlight | Not saturated even in full sunlight |
+    | **Water use efficiency** | Low | High (about twice) |
+    | **Rate of photosynthesis and productivity** | Lower | Higher |
+    | **Effect of oxygen** | Inhibits (Warburg effect) | Little effect |
+
+    **C₃ cycle in brief** (in the stroma)
+    1. **Carboxylation:** RuBP + CO₂ → 2 molecules of 3-PGA (RuBisCO).
+    2. **Reduction:** 3-PGA → glyceraldehyde-3-phosphate, using ATP and NADPH.
+    3. **Regeneration** of RuBP, using ATP.
+    Six turns give one glucose.
+
+    **C₄ cycle in brief**
+    1. In the **mesophyll**: CO₂ (as HCO₃⁻) + PEP → **OAA** (PEP carboxylase). OAA → **malate** (or aspartate).
+    2. Malate moves to the **bundle sheath** and is **decarboxylated**, releasing CO₂ and forming pyruvate.
+    3. The released CO₂, now at high concentration, enters the **Calvin cycle** through RuBisCO.
+    4. Pyruvate returns to the mesophyll and **regenerates PEP**, using ATP (pyruvate phosphate dikinase).
+
+    Three subtypes by decarboxylating enzyme: NADP-malic enzyme (maize, sugarcane), NAD-malic enzyme (*Amaranthus*), PEP carboxykinase (*Panicum maximum*).
+
+    **Why C₄ is advantageous:** PEP carboxylase has a high affinity for CO₂ and no affinity for O₂. The C₄ cycle acts as a **CO₂ pump**, raising the CO₂ level around RuBisCO in the bundle sheath, so the oxygenase activity (photorespiration) is suppressed. C₄ plants therefore do well in **hot, bright, dry** conditions, although they spend more ATP.
+
+    **Similarities:** both use the Calvin cycle for the final synthesis of sugar, both need ATP and NADPH from the light reaction, and both use RuBisCO.
+  more:
+    - |
+      **In simple words:** C₃ plants fix carbon dioxide in one step, but their fixing enzyme is easily distracted by oxygen and wastes energy. C₄ plants add a first step: they catch CO₂ with a better enzyme in the outer leaf cells and pump it, concentrated, into inner cells, where the normal cycle runs without wastage. It costs more energy but pays off in hot, sunny places.
+    - |
+      **Hook:** the numbers tell the first product: **C₃ = 3-carbon PGA, C₄ = 4-carbon OAA**. C₄ = "**K**ranz, **P**EP carboxylase, **N**o photorespiration" (KPN). Rice and wheat are C₃; maize and sugarcane are C₄.
+2021-164-q29:
+  a: |
+    ### (a) Double fertilisation
+    Discovered by **S. G. Nawaschin (1898)** in *Lilium* and *Fritillaria*; it is found **only in angiosperms**.
+
+    1. The pollen grain germinates on the stigma; the **pollen tube** carries **two male gametes** down the style.
+    2. The tube enters the ovule, usually through the micropyle (**porogamy**; also chalazogamy in *Casuarina*, mesogamy in *Cucurbita*), and then enters one of the **synergids**, guided by the filiform apparatus.
+    3. The tube bursts and releases the two male gametes.
+    4. **Syngamy (true fertilisation):** one male gamete (n) fuses with the **egg** (n) to form the diploid **zygote (2n)**, which develops into the **embryo**.
+    5. **Triple fusion:** the other male gamete (n) fuses with the **two polar nuclei** (or the diploid secondary nucleus) of the central cell to form the triploid **primary endosperm nucleus (3n)**, which develops into the **endosperm**.
+
+    Because two fusions occur in the same embryo sac, the process is called **double fertilisation**.
+
+    ```
+    Male gamete 1 (n) + Egg (n)             → Zygote (2n)      → Embryo
+    Male gamete 2 (n) + 2 polar nuclei (2n) → PEN (3n)         → Endosperm
+    ```
+
+    ### (b) Formation and types of endosperm
+    The endosperm is the **nutritive tissue** for the developing embryo. It develops from the primary endosperm nucleus, **before** the zygote divides, and is generally triploid.
+
+    1. **Nuclear endosperm** (most common, about 56 % of families)
+       - The primary endosperm nucleus divides repeatedly **without wall formation**, giving many free nuclei arranged around a large central vacuole.
+       - Wall formation follows later, from the periphery inwards.
+       - Examples: maize, wheat, rice, *Capsella*, cotton; **coconut** (the water is free-nuclear endosperm and the white kernel is cellular endosperm).
+    2. **Cellular endosperm**
+       - Every nuclear division is **followed by wall formation**, so the endosperm is cellular from the start.
+       - Examples: *Petunia*, *Datura*, *Impatiens*, *Adoxa*, *Balsam*.
+    3. **Helobial endosperm** (intermediate; mainly in monocots of the order Helobiales)
+       - The first division is followed by a wall, forming a large **micropylar chamber** and a small **chalazal chamber**.
+       - Free nuclear divisions then occur in the micropylar chamber, which later becomes cellular; the chalazal chamber usually stays small.
+       - Examples: *Eremurus*, *Asphodelus*, *Vallisneria*.
+
+    **Special forms:** **ruminate** endosperm, with an irregular surface (arecanut, nutmeg, *Annona*); **mosaic** endosperm (maize). Seeds in which the endosperm persists are **albuminous** (castor, cereals, coconut); those in which the embryo uses it up are **exalbuminous** (pea, bean, groundnut).
+
+    ### (c) Significance of double fertilisation
+    1. It is a **unique feature of angiosperms**, and gives them an advantage.
+    2. **Two products from one pollination:** the embryo and its food supply.
+    3. **Economy of resources:** endosperm develops **only after fertilisation is assured**, so the plant does not waste food on unfertilised ovules (in gymnosperms the food tissue forms before fertilisation).
+    4. The triploid endosperm, with genes from **both parents**, shows hybrid vigour and is physiologically very active, giving better nutrition to the embryo.
+    5. It **triggers the further development** of the ovule into a seed and the ovary into a fruit.
+    6. It restores the diploid condition in the zygote and brings about genetic recombination.
+    7. It ensures well-nourished, viable seeds, which contributed to the success of flowering plants. It also explains **xenia**, the direct effect of pollen on the endosperm.
+  more:
+    - |
+      **In simple words:** each pollen tube carries two sperms. One fertilises the egg to make the baby plant; the other joins two more nuclei to make the baby's lunch box, the endosperm. The lunch box is built only if fertilisation actually happens, so nothing is wasted.
+    - |
+      **Hook:** "**one egg, one meal**": syngamy gives 2n embryo, triple fusion gives 3n endosperm. Five nuclei take part in all. Endosperm types "**N**o walls first (nuclear), **C**ell walls always (cellular), **H**alf and half (helobial)". Coconut water = nuclear endosperm.
+2021-164-q30:
+  a: |
+    ### Acetolysis
+    **Acetolysis** is the standard chemical method for **preparing pollen grains and spores for microscopic study**, introduced by **G. Erdtman (1934, 1960)**. The treatment **dissolves the protoplasm, the intine and other cellulose material**, leaving only the acid-resistant **exine** made of **sporopollenin**, so that the wall sculpture and apertures are seen clearly.
+
+    **Chemicals used**
+    - **Acetolysis mixture:** **acetic anhydride and concentrated sulphuric acid in the ratio 9 : 1** (prepared fresh; the acid is added slowly to the anhydride).
+    - **Glacial acetic acid:** for fixing and for washing before and after acetolysis (to remove water, which reacts violently with the mixture).
+    - Distilled water and alcohol for washing; sometimes 10 % **KOH** to remove humic matter, and **HF** for fossil material with silica.
+    - **Glycerine jelly** (with safranin if needed) for mounting; paraffin wax for sealing.
+
+    **Procedure**
+    1. Collect anthers or polliniferous material and fix or soak in **glacial acetic acid**. Crush with a glass rod and sieve to remove debris.
+    2. **Centrifuge** and pour off the liquid.
+    3. Add the **acetolysis mixture (9 : 1)** to the residue.
+    4. Heat the tube in a **water bath from about 70 °C to boiling for 2–5 minutes**, stirring with a glass rod. The material turns brown.
+    5. Cool, centrifuge and decant the mixture carefully.
+    6. Wash with **glacial acetic acid**, centrifuge; then wash two or three times with **distilled water**, centrifuging each time.
+    7. If the grains are too dark, bleach briefly (chlorination with sodium chlorate and HCl).
+    8. Add dilute glycerine (50 %) and leave for some time; centrifuge and drain.
+    9. Mount a small amount of the residue in **glycerine jelly** on a slide, cover and **seal with paraffin wax**.
+
+    **Uses:** study of pollen morphology in taxonomy, melissopalynology (honey analysis), aeropalynology (allergy), palaeopalynology (fossil pollen, oil exploration) and forensic science.
+    **Precaution:** the mixture is highly corrosive and reacts explosively with water; work in a fume hood.
+
+    ### Structure of the pollen wall (sporoderm)
+    The wall has two main layers.
+
+    **1. Exine (outer wall)**
+    - Thick, hard and resistant, made of **sporopollenin**, one of the most resistant organic materials known (it withstands high temperature, strong acids and alkalis, and is not broken down by enzymes). This is why pollen is preserved as fossils.
+    - It is differentiated into:
+      - **Sexine (ektexine):** the outer, sculptured part, made of a roof-like **tectum**, rod-like **columellae (bacula)** and, in Faegri's terms, a **foot layer**.
+      - **Nexine (endexine):** the inner, unsculptured part.
+    - **Tectate** grains have a complete tectum, **semitectate** grains a partial one, and **intectate** grains none.
+    - Surface **ornamentation**: psilate (smooth), reticulate (net-like), echinate (spiny), striate, verrucate (warty), foveolate (pitted), rugulate.
+    - **Apertures (germ pores):** thin areas where sporopollenin is absent, through which the pollen tube emerges. A **colpus** is a furrow, a **pore** is a round opening; a combination is colporate. Monocots are typically **monosulcate** (one furrow); dicots are typically **tricolpate** or tricolporate.
+
+    **2. Intine (inner wall)**
+    - Thin, continuous and elastic, made of **cellulose and pectin**, with proteins.
+    - It surrounds the protoplast and grows out through an aperture as the **pollen tube**. It is destroyed by acetolysis.
+
+    **Pollenkitt:** a sticky, oily, often yellow layer of lipids and carotenoids from the tapetum, covering the exine in insect-pollinated plants. Wall proteins (in the exine cavities from the tapetum and in the intine from the gametophyte) take part in **pollen–stigma recognition** (compatibility) and cause allergy.
+
+    ```
+    outside
+      tectum        ┐
+      columellae    ├ sexine  ┐
+      foot layer    ┘         ├ EXINE (sporopollenin)
+      nexine                  ┘
+      INTINE (cellulose, pectin)
+      cytoplasm
+    inside
+    ```
+  more:
+    - |
+      **In simple words:** acetolysis is an acid bath that eats away everything in a pollen grain except its tough outer shell, so the patterns on the shell can be seen. That shell, the exine, is made of an almost indestructible material; the soft inner wall, the intine, is the part that grows out as the pollen tube.
+    - |
+      **Hook:** Erdtman, "**9 : 1**, acetic anhydride to sulphuric acid". **Ex**ine = **ex**ternal, sporopollenin, sculptured. **In**tine = **in**ternal, cellulose, makes the tube. Monocot = one furrow, dicot = three.
+2021-164-q31:
+  a: |
+    ### Structure of DNA
+    **DNA (deoxyribonucleic acid)** is the genetic material of nearly all organisms. The **double helix model** was proposed by **Watson and Crick (1953)**, using the X-ray diffraction data of **Wilkins and Rosalind Franklin** and **Chargaff's rules**.
+
+    **Chemical components**
+    - DNA is a polymer of **deoxyribonucleotides**. Each nucleotide has:
+      1. a **pentose sugar**, 2′-deoxyribose;
+      2. a **phosphate group**;
+      3. a **nitrogenous base**: purines **adenine (A)** and **guanine (G)**; pyrimidines **cytosine (C)** and **thymine (T)**.
+    - Base + sugar = nucleoside (N-glycosidic bond at C1′). Nucleoside + phosphate = nucleotide.
+    - Nucleotides are joined by **3′–5′ phosphodiester bonds**, forming a sugar–phosphate backbone with a free 5′ phosphate at one end and a free 3′ OH at the other (polarity).
+
+    **Chargaff's rules:** A = T and G = C, so purines = pyrimidines (A + G = T + C). The ratio (A + T)/(G + C) is constant for a species.
+
+    **Features of the Watson–Crick model (B-DNA)**
+    1. DNA consists of **two polynucleotide chains** coiled around a common axis to form a **right-handed double helix**.
+    2. The two strands are **antiparallel**: one runs 5′ → 3′ and the other 3′ → 5′.
+    3. The **sugar–phosphate backbones are on the outside**; the bases are stacked inside, at right angles to the axis.
+    4. The strands are held together by **hydrogen bonds** between **complementary base pairs**: **A = T (two bonds)** and **G ≡ C (three bonds)**. A purine always pairs with a pyrimidine, so the width is uniform.
+    5. **Diameter 20 Å (2 nm)**; distance between adjacent base pairs **3.4 Å**; one complete turn is **34 Å** and has **10 base pairs** (about 10.5 in solution).
+    6. The helix has a wide **major groove** and a narrow **minor groove**, where proteins bind.
+    7. Stability comes from hydrogen bonds and **base stacking** (hydrophobic) interactions.
+    8. The base sequence of one strand fixes that of the other (**complementarity**), which explains **semiconservative replication**.
+
+    ```
+    5'  P─S─P─S─P─S─P─S  3'
+          │   │   │   │
+          A   G   T   C
+          ║   ║║  ║   ║║      (hydrogen bonds)
+          T   C   A   G
+          │   │   │   │
+    3'  S─P─S─P─S─P─S─P  5'
+    ```
+
+    ### Comparison of different forms of DNA
+
+    | Feature | A-DNA | B-DNA | Z-DNA |
+    |---|---|---|---|
+    | **Handedness** | Right-handed | Right-handed | **Left-handed** |
+    | **Shape** | Short and broad | Long and thin (standard form) | Longest and thinnest; zig-zag backbone |
+    | **Diameter** | About 23–26 Å | 20 Å | 18 Å |
+    | **Base pairs per turn** | 11 | 10 (10.5) | 12 |
+    | **Rise per base pair** | 2.6 Å | 3.4 Å | 3.7 Å |
+    | **Pitch (length of one turn)** | 28 Å | 34 Å | 45 Å |
+    | **Tilt of base pairs** | About 20° | Almost perpendicular (about 6°) | About 7° |
+    | **Major groove** | Narrow and deep | Wide and deep | Flat |
+    | **Minor groove** | Wide and shallow | Narrow and deep | Narrow and deep |
+    | **Sugar pucker** | C3′-endo | C2′-endo | Alternating C2′-endo and C3′-endo |
+    | **Glycosidic bond** | Anti | Anti | Anti (pyrimidine) and syn (purine) alternately |
+    | **Conditions** | Low humidity (75 %), high salt; DNA–RNA hybrids and double-stranded RNA | High humidity (92 %), low salt; the form in living cells | High salt; alternating purine–pyrimidine sequences (GCGCGC) |
+    | **Role** | Seen in DNA–RNA hybrids during transcription | Normal genetic material | Possibly gene regulation and recombination |
+
+    - **C-DNA:** right-handed, about 9.3 base pairs per turn, at lower humidity with lithium salts. **D-DNA** and **E-DNA:** rare forms with 8 and 7.5 base pairs per turn, lacking guanine.
+    - Z-DNA was discovered by **Rich and Wang (1979)**.
+
+    **Other types**
+    - **Linear** DNA (eukaryotic chromosomes) and **circular** DNA (bacteria, plasmids, mitochondria, chloroplasts).
+    - **Single-stranded** DNA (phage ΦX174, M13) and double-stranded DNA.
+    - **Supercoiled** and relaxed forms; **palindromic** DNA; **repetitive** and **satellite** DNA; triple-stranded (**H-DNA**) and four-stranded (**G-quadruplex**) structures.
+  more:
+    - |
+      **In simple words:** DNA is a twisted ladder. The side rails are sugar and phosphate; the rungs are pairs of bases, A always with T and G always with C. The two rails run in opposite directions. The usual ladder (B-DNA) twists to the right; squashed and dried it becomes the fatter A-form, and certain sequences can flip into a left-handed zig-zag called Z-DNA.
+    - |
+      **Hook:** B-DNA numbers "**20, 34, 3.4, 10**" (width, pitch, rise, pairs per turn). Base pairs per turn: **A = 11, B = 10, Z = 12**. Z is the only **left-handed** one: "Z for zig-zag, and it turns the other way".
+2021-164-q32:
+  a: |
+    **Ascent of sap** is the **upward movement of water and dissolved minerals from the roots to the aerial parts** of the plant, against gravity. It takes place through the **xylem** (tracheids and vessels), as shown by ringing experiments and by stains such as eosin.
+
+    The theories fall into three groups.
+
+    ## I. Vital force theories
+    These hold that living cells pump the water. They are now rejected.
+    1. **Godlewski's relay pump theory (1884):** xylem parenchyma and ray cells change their osmotic pressure rhythmically, taking water from one vessel and pumping it into the next.
+    2. **Bose's pulsation theory (1923):** the innermost cortical cells pulsate rhythmically, like a heart, and pump water upward (shown with an electric probe on *Desmodium*).
+
+    **Objections:** Strasburger showed that sap rises even in stems whose living cells are **killed** by poison (picric acid) or heat. The rate of sap movement is far greater than pulsation could produce.
+
+    ## II. Root pressure theory
+    - **Root pressure** (term by Stephen Hales; Priestley) is the positive hydrostatic pressure developed in the xylem by the active absorption of ions and water by root cells. It is seen as **bleeding** from cut stumps and as **guttation**.
+    - **Objections:** its magnitude is small (usually 1–2 bars, enough for only a few metres); it is absent in gymnosperms and in many tall trees; it is low or absent in summer, when transpiration is highest; sap rises in cut shoots without roots; xylem sap is normally under tension, not pressure.
+    - It may help in herbs, in refilling vessels at night and in spring.
+
+    ## III. Physical force theories
+    1. **Capillarity theory (Boehm, 1809):** water rises in narrow xylem tubes by capillary action. Objections: a capillary rise of only about a metre is possible in vessels; it needs a free water surface; narrow tracheids of tall conifers should then lift water higher than wide vessels, which is not so.
+    2. **Imbibition theory (Sachs, 1878):** water moves through the cell walls of xylem by imbibition. Objection: water moves through the **lumen**; blocking the lumen with wax or gelatin stops the flow.
+    3. **Atmospheric pressure theory:** atmospheric pressure can support a water column of only 10.3 m.
+    4. **Cohesion–tension (transpiration pull) theory**: the most widely accepted.
+
+    ## Cohesion–tension theory (Dixon and Joly, 1894; supported by Askenasy, Renner, Curtis and Clark)
+
+    It rests on three points.
+
+    **(a) Cohesion and adhesion of water**
+    - Water molecules attract each other strongly by hydrogen bonds (**cohesion**), giving water a very high tensile strength (it can withstand tensions of over 100–300 bars).
+    - Water also sticks to the walls of the xylem elements (**adhesion**).
+
+    **(b) Continuity of the water column**
+    - Water forms an unbroken column from the root hairs, through the xylem, to the mesophyll cells of the leaf.
+
+    **(c) Transpiration pull**
+    - Water evaporates from the wet walls of mesophyll cells into the intercellular spaces and diffuses out through the stomata.
+    - This lowers the water potential of the mesophyll cells, which draw water from neighbouring cells and finally from the xylem of the leaf veins.
+    - A **tension (negative pressure)** is thus created in the xylem. Because of cohesion, this pull is passed down the whole column to the roots, and water is lifted **like a rope being pulled from the top**.
+    - A tension of 10–20 bars is enough to raise water to the top of the tallest trees (over 100 m).
+
+    **Evidence**
+    - The rate of water absorption closely follows the rate of transpiration.
+    - Xylem sap is under tension: stem diameter shrinks at midday (dendrograph), and air is sucked into a cut stem.
+    - A leafy shoot can pull a mercury column higher than atmospheric pressure can support.
+    - Tension measured with the **pressure chamber** (Scholander).
+
+    **Objections**
+    - Air bubbles may break the column (**cavitation and embolism**), especially under drought or freezing. Answer: water can pass around a blocked vessel through pits, and new xylem is formed each year.
+
+    **Conclusion:** the ascent of sap is mainly a **passive, physical process** driven by transpiration, with cohesion and adhesion keeping the column intact; root pressure plays a minor part.
+  more:
+    - |
+      **In simple words:** leaves lose water vapour to the air, and each escaping molecule tugs on the one behind it. Because water molecules cling tightly to one another, this tug is passed all the way down the fine tubes of the wood to the roots, and the whole thread of water is pulled up, like sucking a drink through a straw.
+    - |
+      **Hook:** the winning theory in three words: "**Cohesion, Adhesion, Transpiration pull**" (Dixon and Joly). Rejected ones: **B**ose (pulsation), **G**odlewski (relay pump), **B**oehm (capillarity), **S**achs (imbibition). Root pressure pushes a little; transpiration pulls a lot.

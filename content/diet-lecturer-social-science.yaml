@@ -1,0 +1,19 @@
+course: DIET Lecturer - Social Science
+exam_pattern: >-
+  DIET Lecturer paper (about 20 questions, 3-8 marks): questions 1-10 on
+  education (psychology, ICT, research, society, teaching, assessment) common
+  to all DIET subjects, then subject content and its pedagogy.
+include: [_shared/teacher-education.yaml]
+topics:
+  - name: "Social science pedagogy"
+    keywords: [social science, correlation, concentric, spiral, lecture, experiential, 'techno-?pedagog', jurisprudential, cce]
+    points:
+      - "Correlation: linking social science with other subjects and life – horizontal, vertical, incidental."
+      - "Concentric (same topics widened each year) vs spiral (topics revisited at higher levels with continuity – Bruner)."
+      - "Experiential learning (Kolb): concrete experience → reflective observation → abstract conceptualisation → active experimentation."
+      - "Jurisprudential inquiry model (Oliver & Shaver): analyse public policy issues, identify values, take and defend positions."
+    mnemonic: "Kolb cycle 'CRAA' = Concrete, Reflect, Abstract, Active."
+    mindmap:
+      Curriculum: [concentric, spiral, correlation]
+      Methods: [lecture, experiential, jurisprudential inquiry]
+      Teacher: [techno-pedagogue, research, CCE]

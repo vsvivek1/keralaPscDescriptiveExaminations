@@ -1,0 +1,59 @@
+course: Assistant Professor - Geography
+exam_pattern: >-
+  Assistant Professor (Collegiate Education) descriptive paper: about 20
+  questions of 3, 5 and 8 marks on the subject at postgraduate (NET) level,
+  sometimes with research methodology and higher-education pedagogy.
+include: [_shared/teacher-education.yaml]
+topics:
+  - name: "Geography: geomorphology and climatology"
+    mnemonic: "Davis's cycle of erosion runs Youth, Maturity, Old age, with Penck and King as the rival models. Atmosphere upwards - Troposphere, Stratosphere, Mesosphere, Thermosphere, Exosphere: 'The Stars Must Through Expand', and only the troposphere makes weather."
+    keywords: [caldera, basalt, davis, cycle of erosion, cave, swinnerton, gardner, alluvi, arid, wind, homer, orographic, cyclone, lapse rate, atmosphere, monsoon, climate]
+    points:
+      - "Davis' normal cycle of erosion: structure, process, stage; youth, maturity, old age → peneplain."
+      - "Calderas: collapse (Krakatoa-type, emptying of magma chamber) vs explosion origin."
+      - "Cave origin: Swinnerton (water-table/fluctuating zone solution) vs Gardner (vadose and phreatic stages)."
+      - "Orographic rainfall: moist air forced up a barrier, cools adiabatically; windward rain, leeward rain shadow (Western Ghats)."
+      - "Negative lapse rate (inversion): temperature rises with height – calm, clear nights, valleys."
+      - "Climate change and monsoon: more extreme rainfall events, more erratic onset/breaks, Arabian Sea warming."
+    mindmap:
+      Landforms: [Davis cycle, volcanoes, karst caves]
+      Atmosphere: [structure, lapse rate, cyclones]
+      Monsoon: [orographic rain, climate change]
+  - name: "Geography: oceanography, hydrology and environment"
+    mnemonic: "Ocean floor in four steps out from land - Continental shelf, slope, rise, abyssal plain, then the trench: 'Shelf, Slope, Rise, Abyss, Trench'. Salinity averages 35 parts per thousand, highest in the enclosed hot seas, lowest where great rivers or ice dilute it."
+    keywords: [salinity, ocean, aquifer, acquifer, watershed, ecosystem, western ghats, eia]
+    points:
+      - "Ocean salinity controls: evaporation, precipitation, river inflow, ice melt/freeze, ocean currents, mixing."
+      - "Aquifers: confined, unconfined, perched; porosity and permeability."
+      - "Watershed management components: soil and water conservation, afforestation, water harvesting, livelihood, people's participation."
+      - "Western Ghats: biodiversity hotspot, water tower of peninsular India, endemic species, Gadgil report."
+    mindmap:
+      Oceans: [salinity, currents]
+      Water: [aquifers, watershed]
+      Environment: [ecosystems, Western Ghats, EIA]
+  - name: "Geography: human, economic and urban geography"
+    mnemonic: "Demographic transition in four stages - high birth high death, high birth falling death, falling birth low death, low both: 'Both high, Death falls, Birth falls, Both low'. Kerala is in stage four or five, most of north India in stage three."
+    keywords: [central place, k7, urban fringe, whittlesey, agricultur, von thunen, intensity, unbalanced growth, quantitative revolution, nature of geography]
+    points:
+      - "Christaller's central place theory: K3 marketing, K4 traffic, K7 administrative principle (each higher centre controls 6 lower + itself)."
+      - "Whittlesey's agricultural regions (1936): 13 types based on crop/livestock, intensity, technology, disposal of produce, buildings."
+      - "Von Thünen: rings of land use; intensity falls with distance from market due to transport cost."
+      - "Unbalanced growth (Hirschman): invest in key sectors with strong linkages to create pressures that induce other investments."
+      - "Quantitative revolution (1950s–60s): scientific, statistical, model-building, spatial science."
+    mindmap:
+      Settlements: [central place, urban fringe]
+      Agriculture: [Whittlesey, von Thunen]
+      Development: [unbalanced growth]
+      Thought: [quantitative revolution]
+  - name: "Geography: cartography, remote sensing and GIS"
+    mnemonic: "Remote sensing's chain - Energy source, Interaction with the target, Sensor, Transmission, Processing, Interpretation, Application: 'Every Image Should Take Proper Interpretation Always'. And the trade-off to quote: higher spatial resolution usually means lower temporal resolution."
+    keywords: [projection, gnomonic, geostationary, remote sens, raster, vector, 'pre-?process', land use survey, mapping, gis, research design, citation, bibliography, tools]
+    points:
+      - "Gnomonic projection: azimuthal, from centre; all great circles straight lines – navigation route planning; heavy distortion away from centre."
+      - "Geostationary satellite: ~35,786 km, equatorial, period 24 h, fixed over a point – weather, communication."
+      - "Raster (cells; good for continuous data, overlay, simple) vs vector (points, lines, polygons; precise, compact)."
+      - "Pre-processing: radiometric correction, geometric correction, atmospheric correction, noise removal."
+    mindmap:
+      Cartography: [projections]
+      Remote sensing: [satellites, pre-processing]
+      GIS: [raster, vector, land use mapping]

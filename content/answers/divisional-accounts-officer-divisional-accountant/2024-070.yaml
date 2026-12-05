@@ -1,0 +1,976 @@
+"2024-070-q1":
+  "a": |
+    Prime factorisation:
+    - 1092 = 2² × 3 × 7 × 13
+    - 2730 = 2 × 3 × 5 × 7 × 13
+
+    **GCD** (common primes, lowest powers) = 2 × 3 × 7 × 13 = **546**
+
+    **LCM** (all primes, highest powers) = 2² × 3 × 5 × 7 × 13 = **5460**
+
+    **Check:** GCD × LCM = 546 × 5460 = 29,81,160 = 1092 × 2730.
+  "steps":
+  - "**Step 1.** Factorise 1092 = 2² × 3 × 7 × 13."
+  - "**Step 2.** Factorise 2730 = 2 × 3 × 5 × 7 × 13."
+  - "**Step 3.** GCD: take 2, 3, 7, 13 once each: 546."
+  - "**Step 4.** LCM: 2² × 3 × 5 × 7 × 13 = 5460."
+  - "**Step 5.** Check: 546 × 5460 = 1092 × 2730."
+  "more":
+  - |
+    **In simple words:** Break both numbers into primes. What they share is the GCD; everything either of them has, taken once at its highest power, is the LCM.
+  - |
+    **Hook:** "**GCD: common, lowest power. LCM: all, highest power. GCD × LCM = product of the two numbers**".
+"2024-070-q2":
+  "a": |
+    Expand the product:
+    (3x² − 2x + 1)(x − 1) = 3x³ − 3x² − 2x² + 2x + x − 1 = 3x³ − 5x² + 3x − 1
+
+    Now add the remaining terms:
+    p(x) = 3x³ − 5x² + 3x − 1 − 3x³ + 5x² − x + 1 = **2x**
+
+    The highest power of x left is 1, so the **degree is 1**.
+  "steps":
+  - "**Step 1.** Multiply out the two brackets: 3x³ − 5x² + 3x − 1."
+  - "**Step 2.** Write the other terms: − 3x³ + 5x² − x + 1."
+  - "**Step 3.** Add like terms: x³ terms cancel, x² terms cancel, 3x − x = 2x, −1 + 1 = 0."
+  - "**Step 4.** p(x) = 2x, so the degree is 1."
+  "more":
+  - |
+    **In simple words:** The degree is the highest power that survives after simplifying. Here the x³ and x² terms cancel completely, leaving only 2x.
+  - |
+    **Hook:** "**simplify first, then read the degree**". It looks like degree 3, but the cubic terms cancel. Trap question.
+"2024-070-q3":
+  "a": |
+    For 2x² − 3x + 1 = 0: a = 2, b = −3, c = 1.
+
+    **Discriminant** D = b² − 4ac = 9 − 8 = **1**
+
+    D > 0 and a perfect square, so the roots are **real, distinct and rational**.
+
+    **Roots:** x = (3 ± √1)/4, so **x = 1 or x = 1/2**.
+
+    (Factor form: (2x − 1)(x − 1) = 0.)
+  "steps":
+  - "**Step 1.** Identify a = 2, b = −3, c = 1."
+  - "**Step 2.** D = (−3)² − 4 × 2 × 1 = 1."
+  - "**Step 3.** D > 0 and a perfect square: real, distinct, rational roots."
+  - "**Step 4.** x = (3 ± 1)/4 gives 1 and 1/2."
+  "more":
+  - |
+    **In simple words:** The discriminant tells the kind of roots before you find them. Positive means two different real roots; here it is 1, so the roots are also neat fractions.
+  - |
+    **Hook:** "**D > 0: real and distinct; D = 0: real and equal; D < 0: no real roots**". D a perfect square → rational roots.
+"2024-070-q4":
+  "a": |
+    From the first equation, **x = 5 − y**.
+
+    Substitute in the second: 2(5 − y) − 5y = 3
+    10 − 7y = 3, so **y = 1**
+
+    Then x = 5 − 1 = **4**.
+
+    **Solution: x = 4, y = 1.** Check: 4 + 1 = 5; 8 − 5 = 3.
+  "steps":
+  - "**Step 1.** From x + y = 5, x = 5 − y."
+  - "**Step 2.** Put it in 2x − 5y = 3: 10 − 2y − 5y = 3."
+  - "**Step 3.** 7y = 7, so y = 1."
+  - "**Step 4.** x = 5 − 1 = 4."
+  - "**Step 5.** Check both equations."
+  "more":
+  - |
+    **In simple words:** Use one equation to write x in terms of y, put that in the other equation so only y is left, solve it, and go back for x.
+  - |
+    **Hook:** Substitution: "**isolate, substitute, solve, back-substitute, check**".
+"2024-070-q5":
+  "a": |
+    1323 = 3 × 3 × 3 × 7 × 7 = **3³ × 7²**
+
+    For a perfect cube every prime must appear in a group of three. 3 is complete; 7 needs one more.
+
+    **Smallest multiplier = 7**
+
+    Product = 1323 × 7 = 9261 = 3³ × 7³
+
+    **Cube root = 3 × 7 = 21**
+  "steps":
+  - "**Step 1.** Factorise 1323 = 3³ × 7²."
+  - "**Step 2.** Check triples: 7 appears only twice."
+  - "**Step 3.** Multiply by 7: 9261 = 3³ × 7³."
+  - "**Step 4.** Cube root = 3 × 7 = 21."
+  "more":
+  - |
+    **In simple words:** A perfect cube has its prime factors in triples. 1323 has three 3s but only two 7s, so one more 7 completes it.
+  - |
+    **Hook:** "**cube: groups of three; square: groups of two**". 21³ = 9261.
+"2024-070-q6":
+  "a": |
+    AP: 20, 17, 14, … so a = 20, d = −3.
+
+    If −150 is the nth term: a + (n − 1)d = −150
+    20 − 3(n − 1) = −150
+    3(n − 1) = 170
+    n − 1 = 56.67
+
+    n is **not a whole number**, so **−150 is not a term** of this AP. (The 57th term is −148 and the 58th is −151.)
+  "steps":
+  - "**Step 1.** a = 20, d = −3."
+  - "**Step 2.** Set 20 + (n − 1)(−3) = −150."
+  - "**Step 3.** 3(n − 1) = 170, n = 57.67."
+  - "**Step 4.** n is not an integer, so −150 is not a term."
+  "more":
+  - |
+    **In simple words:** Ask what position −150 would hold. The answer comes out as a fraction, and a term cannot be in the "57.67th" place, so −150 is skipped.
+  - |
+    **Hook:** "**tₙ = a + (n − 1)d; n must be a positive integer**". Quick test: (−150 − 20) must be divisible by d = −3; 170 is not.
+"2024-070-q7":
+  "a": |
+    Let the cost price of one book be Re. 1. Then the cost of 40 books = Rs. 40 = selling price of n books.
+
+    Profit is 20 %, so selling price of one book = Rs. 1.20.
+
+    n × 1.20 = 40, so **n = 33⅓**
+
+    So the cost of 40 books equals the selling price of **33⅓ books (about 33)**.
+
+    **Check:** on 33⅓ books, cost = 33.33, sale = 40, profit = 6.67 = 20 %.
+
+    (The figure is not a whole number with 20 %; with 25 % profit it would be exactly 32.)
+  "steps":
+  - "**Step 1.** Take CP of one book as Re. 1; CP of 40 books = 40."
+  - "**Step 2.** SP of one book = 1.20."
+  - "**Step 3.** Number sold = 40 ÷ 1.20 = 33⅓."
+  - "**Step 4.** Check with the shortcut (40 − n)/n = 20 %."
+  "more":
+  - |
+    **In simple words:** If each book is sold at 20 % above cost, fewer books are needed to bring in the cost of 40. Divide 40 by 1.2.
+  - |
+    **Hook:** "**CP of x = SP of y → profit % = (x − y)/y × 100**". Here (40 − n)/n = 0.2 gives n = 33⅓.
+"2024-070-q8":
+  "a": |
+    Make the common terms equal.
+
+    - a : b = 3 : 4 and b : c = 5 : 3. LCM of 4 and 5 is 20: a : b = 15 : 20, b : c = 20 : 12. So a : b : c = 15 : 20 : 12.
+    - c : d = 1 : 2 = 12 : 24.
+
+    **a : b : c : d = 15 : 20 : 12 : 24**
+  "steps":
+  - "**Step 1.** Scale a : b to 15 : 20."
+  - "**Step 2.** Scale b : c to 20 : 12."
+  - "**Step 3.** Combine: a : b : c = 15 : 20 : 12."
+  - "**Step 4.** c : d = 1 : 2 becomes 12 : 24."
+  - "**Step 5.** Answer 15 : 20 : 12 : 24."
+  "more":
+  - |
+    **In simple words:** To chain ratios, the letter that appears in both must have the same number. Scale the ratios until b matches, then until c matches.
+  - |
+    **Hook:** "**make the linking term equal**". Shortcut for a:b:c: (3×5) : (4×5) : (4×3) = 15 : 20 : 12.
+"2024-070-q9":
+  "a": |
+    Let the larger be L and the smaller S.
+
+    0.40L = 0.60S, so L = 1.5S (L : S = 3 : 2)
+
+    L + S = 250 gives 2.5S = 250, so **S = 100 and L = 150**.
+
+    **Check:** 40 % of 150 = 60 = 60 % of 100.
+  "steps":
+  - "**Step 1.** 0.4L = 0.6S gives L : S = 3 : 2."
+  - "**Step 2.** Total parts 5; one part = 250 ÷ 5 = 50."
+  - "**Step 3.** Larger = 150, smaller = 100."
+  - "**Step 4.** Check: 60 = 60."
+  "more":
+  - |
+    **In simple words:** If 40 % of one equals 60 % of the other, the numbers are in the ratio 60 : 40, that is 3 : 2. Split 250 in that ratio.
+  - |
+    **Hook:** "**a % of X = b % of Y → X : Y = b : a**".
+"2024-070-q10":
+  "a": |
+    Simple interest = 4500 − 3600 = Rs. 900
+
+    R = (SI × 100)/(P × T) = (900 × 100)/(3600 × 10) = **2.5 % per annum**
+  "steps":
+  - "**Step 1.** SI = 4500 − 3600 = 900."
+  - "**Step 2.** R = 900 × 100 ÷ (3600 × 10)."
+  - "**Step 3.** R = 2.5 %."
+  "more":
+  - |
+    **In simple words:** The money grew by 900 in ten years, which is 90 a year. Ninety on 3600 is 2.5 per cent.
+  - |
+    **Hook:** "**SI = PTR/100 → R = 100 × SI / (P × T)**". First find SI = Amount − Principal.
+"2024-070-q11":
+  "a": |
+    | Basis | Bar diagram | Histogram |
+    |---|---|---|
+    | Data | Discrete or categorical data (items, places, years) | Continuous data grouped in class intervals (frequency distribution) |
+    | Gaps | Bars are separated by equal gaps | Bars (rectangles) are adjacent, no gaps |
+    | Dimension | One-dimensional: only the height matters; width is arbitrary | Two-dimensional: the **area** of each rectangle represents the frequency; width = class interval |
+    | Order | Bars can be rearranged in any order | Order is fixed by the class intervals |
+    | Use | Comparison of items | Shows the shape of a distribution; the mode can be located |
+  "more":
+  - |
+    **In simple words:** A bar diagram compares separate things, like sales of different shops, so the bars stand apart. A histogram shows how a continuous measurement, like marks or heights, is spread, so the bars touch.
+  - |
+    **Hook:** "**Bar: gaps, categories, height. Histogram: no gaps, class intervals, area**". Mode from a histogram; median from an ogive.
+"2024-070-q12":
+  "a": |
+    **Online share trading** is buying and selling shares through the internet-based platform of a stock broker.
+
+    **Requirements (the "3-in-1" account)**
+    - **Trading account** with a SEBI-registered broker (member of NSE/BSE).
+    - **Demat account** with a depository participant (NSDL or CDSL) to hold shares in electronic form.
+    - **Bank account** linked for payments; KYC with PAN and Aadhaar.
+
+    **Mechanism**
+    1. The investor logs in to the broker's website or mobile app and **places an order** (buy or sell; market or limit order).
+    2. The broker's system checks funds or shares and sends the order to the exchange's **electronic trading system** (NSE's NEAT, BSE's BOLT).
+    3. The exchange **matches** buy and sell orders automatically on **price-time priority**; the trade is confirmed instantly.
+    4. The broker issues a **contract note** within 24 hours.
+    5. **Clearing and settlement** is done by the clearing corporation on a **T+1** basis: the buyer's bank account is debited and shares are credited to the demat account; the reverse for the seller.
+
+    **Advantages:** speed, low cost, transparency, real-time prices, trading from anywhere. Regulated by **SEBI**.
+  "more":
+  - |
+    **In simple words:** You open three linked accounts: one to trade, one to hold shares electronically and a bank account for money. You place an order on the broker's app, the stock exchange computer finds a matching seller, and the next day the shares arrive in your demat account.
+  - |
+    **Hook:** "**Trading + Demat + Bank; order → exchange matching → contract note → T+1 settlement**". Depositories: **NSDL, CDSL**. Regulator: **SEBI**.
+"2024-070-q13":
+  "a": |
+    A tangent is perpendicular to the radius at the point of contact, so ∠ACB = 90° and AB is the hypotenuse.
+
+    **As worded**, C is the point of contact and B the centre, so **BC itself is the radius = 24 cm**, and the tangent AC = √(25² − 24²) = √49 = 7 cm.
+
+    If the question intends the tangent AC = 24 cm (the usual form), then radius BC = √(25² − 24²) = **7 cm**.
+  "steps":
+  - "**Step 1.** Draw the figure: right angle at C."
+  - "**Step 2.** AB = 25 is the hypotenuse."
+  - "**Step 3.** The third side = √(625 − 576) = 7."
+  - "**Step 4.** The side from the centre to C is the radius; the other is the tangent length."
+  "more":
+  - |
+    **In simple words:** The line from the centre to the point where a tangent touches is a radius and meets the tangent at a right angle. So the centre, the touching point and the outside point make a right triangle: 7, 24, 25.
+  - |
+    **Hook:** "**radius ⟂ tangent**" → Pythagoras. Triples to know: **3-4-5, 5-12-13, 7-24-25, 8-15-17**.
+"2024-070-q14":
+  "a": |
+    Use the converse of Pythagoras' theorem: the square of the longest side must equal the sum of the squares of the other two.
+
+    - **(a) ΔABC:** 3² + 4² = 25, but 6² = 36. Not equal. **Not right-angled.**
+    - **(b) ΔPQR:** 6² + 8² = 36 + 64 = 100 = 10². **Right-angled**, with the right angle at **Q** (opposite the longest side RP).
+  "steps":
+  - "**Step 1.** Pick the longest side in each triangle."
+  - "**Step 2.** (a) 9 + 16 = 25 ≠ 36."
+  - "**Step 3.** (b) 36 + 64 = 100 = 10²."
+  - "**Step 4.** So PQR is right-angled at Q."
+  "more":
+  - |
+    **In simple words:** Square the two shorter sides and add. If you get the square of the longest side, the triangle has a right angle.
+  - |
+    **Hook:** "**a² + b² = c² ⇔ right angle opposite c**". 6-8-10 is the 3-4-5 triple doubled.
+"2024-070-q15":
+  "a": |
+    Volume is unchanged by melting.
+
+    Volume of sphere = (4/3)πr³ = (4/3)π × 9³ = 972π cm³
+
+    Volume of cylinder = πR²h = π × 6² × h = 36πh
+
+    36πh = 972π, so **h = 27 cm**
+  "steps":
+  - "**Step 1.** Sphere volume = (4/3)π × 729 = 972π."
+  - "**Step 2.** Cylinder volume = 36πh."
+  - "**Step 3.** Equate: h = 972 ÷ 36."
+  - "**Step 4.** h = 27 cm."
+  "more":
+  - |
+    **In simple words:** The metal is only reshaped, so the amount stays the same. Set the sphere's volume equal to the cylinder's and solve for the height.
+  - |
+    **Hook:** "**melting and recasting: volumes equal**". Sphere (4/3)πr³; cylinder πr²h; cone (1/3)πr²h.
+"2024-070-q16":
+  "a": |
+    Find the third angle of each triangle (angle sum 180°).
+
+    - ΔXYZ: ∠X = 65°, ∠Y = 70°, so ∠Z = 45°.
+    - ΔLMN: ∠L = 70°, ∠M = 45°, so ∠N = 65°.
+
+    Both triangles have angles 65°, 70° and 45°. By the **AAA (AA) criterion** the triangles are **similar**.
+
+    Matching equal angles: X ↔ N, Y ↔ L, Z ↔ M, so **ΔXYZ ~ ΔNLM**.
+  "steps":
+  - "**Step 1.** ∠Z = 180 − 65 − 70 = 45°."
+  - "**Step 2.** ∠N = 180 − 70 − 45 = 65°."
+  - "**Step 3.** Both have 65°, 70°, 45°."
+  - "**Step 4.** Similar by AA; ΔXYZ ~ ΔNLM."
+  "more":
+  - |
+    **In simple words:** Two triangles with the same three angles have the same shape, even if their sizes differ. Find the missing angle in each and compare.
+  - |
+    **Hook:** "**AA is enough for similarity**". Write the correspondence in the order of equal angles: XYZ ~ NLM.
+"2024-070-q17":
+  "a": |
+    Given cot A = 4/3, so tan A = 3/4. To show: (1 − tan²A)/(1 + tan²A) = cos²A − sin²A.
+
+    **LHS** = (1 − 9/16)/(1 + 9/16) = (7/16)/(25/16) = **7/25**
+
+    **RHS:** in a right triangle with adjacent 4 and opposite 3, hypotenuse = 5. So cos A = 4/5, sin A = 3/5.
+    cos²A − sin²A = 16/25 − 9/25 = **7/25**
+
+    LHS = RHS. Shown.
+
+    (In general: dividing cos²A − sin²A by cos²A + sin²A = 1 and then by cos²A gives the same identity.)
+  "steps":
+  - "**Step 1.** tan A = 3/4."
+  - "**Step 2.** LHS = (1 − 9/16) ÷ (1 + 9/16) = 7/25."
+  - "**Step 3.** Hypotenuse 5: cos A = 4/5, sin A = 3/5."
+  - "**Step 4.** RHS = 16/25 − 9/25 = 7/25."
+  - "**Step 5.** Both sides equal."
+  "more":
+  - |
+    **In simple words:** From cot A draw the triangle 3-4-5. Work out each side of the equation as a number; both come to 7/25.
+  - |
+    **Hook:** "**cot = adjacent/opposite**"; this is the identity **cos 2A = (1 − tan²A)/(1 + tan²A)**.
+"2024-070-q18":
+  "a": |
+    A point on the y-axis has x = 0. Let it divide the join of (−6, 5) and (6, −3) in the ratio k : 1.
+
+    x = (6k − 6)/(k + 1) = 0, so k = 1.
+
+    **Ratio 1 : 1** (the y-axis bisects the segment).
+
+    y = (−3 × 1 + 5 × 1)/2 = 1
+
+    **Point of division: (0, 1).**
+  "steps":
+  - "**Step 1.** Let the ratio be k : 1 and the point (0, y)."
+  - "**Step 2.** Section formula for x: (6k − 6)/(k + 1) = 0."
+  - "**Step 3.** k = 1, ratio 1 : 1."
+  - "**Step 4.** y = (5 − 3)/2 = 1; point (0, 1)."
+  "more":
+  - |
+    **In simple words:** On the y-axis the x-value is zero. The two ends are 6 units left and 6 units right of the axis, so the axis cuts the segment exactly in the middle.
+  - |
+    **Hook:** "**y-axis divides in ratio −x₁ : x₂; x-axis in ratio −y₁ : y₂**". Here 6 : 6 = 1 : 1.
+"2024-070-q19":
+  "a": |
+    - From 8 am to 9 am the first train covers 60 km.
+    - Distance left at 9 am = 600 − 60 = 540 km.
+    - The trains approach each other, so relative speed = 60 + 75 = 135 km/h.
+    - Time to meet = 540 ÷ 135 = 4 hours after 9 am.
+
+    **They meet at 1 pm**, 300 km from city A.
+  "steps":
+  - "**Step 1.** Head start: 60 km by 9 am."
+  - "**Step 2.** Gap at 9 am: 540 km."
+  - "**Step 3.** Relative speed: 135 km/h."
+  - "**Step 4.** 540 ÷ 135 = 4 hours."
+  - "**Step 5.** Meeting time 1 pm; first train has run 5 h × 60 = 300 km."
+  "more":
+  - |
+    **In simple words:** Give the first train its one-hour head start, then treat the two trains as closing the remaining gap together at the sum of their speeds.
+  - |
+    **Hook:** "**opposite directions: add speeds; same direction: subtract**". Time = gap ÷ relative speed.
+"2024-070-q20":
+  "a": |
+    A = {1, 2, 3, 4}, B = {3, 5, 8}, C = {4, 5, 7, 8}
+
+    **LHS**
+    - B ∪ C = {3, 4, 5, 7, 8}
+    - A ∩ (B ∪ C) = **{3, 4}**
+
+    **RHS**
+    - A ∩ B = {3}
+    - A ∩ C = {4}
+    - (A ∩ B) ∪ (A ∩ C) = **{3, 4}**
+
+    LHS = RHS. The distributive law is verified.
+  "steps":
+  - "**Step 1.** B ∪ C = {3, 4, 5, 7, 8}."
+  - "**Step 2.** Common with A: {3, 4}."
+  - "**Step 3.** A ∩ B = {3}; A ∩ C = {4}."
+  - "**Step 4.** Their union: {3, 4}."
+  - "**Step 5.** Both sides equal."
+  "more":
+  - |
+    **In simple words:** Work out each side separately using the given sets. Both give {3, 4}, so the rule holds.
+  - |
+    **Hook:** Distributive laws: "**A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C); A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C)**". ∪ = all elements; ∩ = common elements.
+"2024-070-q21":
+  "a": |
+    Let x = 21.3243243… (the block 243 repeats after one non-repeating digit).
+
+    - 10x = 213.243243…
+    - 10000x = 213243.243243…
+
+    Subtract: 9990x = 213243 − 213 = 213030
+
+    x = 213030/9990 = 21303/999 = **789/37**
+
+    **Check:** 789 ÷ 37 = 21.324324…
+  "steps":
+  - "**Step 1.** x = 21.3243243…"
+  - "**Step 2.** 10x = 213.243243… (repeating part starts right after the point)."
+  - "**Step 3.** 10000x = 213243.243243…"
+  - "**Step 4.** Subtract: 9990x = 213030."
+  - "**Step 5.** Simplify: divide by 10, then by 27: 789/37."
+  "more":
+  - |
+    **In simple words:** Multiply by powers of ten so that two versions of the number have exactly the same decimal tail. Subtracting them removes the endless part and leaves a plain fraction.
+  - |
+    **Hook:** "**multiply to line up the repeating blocks, subtract, simplify**". One non-repeating digit → ×10; three repeating digits → another ×1000.
+"2024-070-q22":
+  "a": |
+    **Proof by contradiction.**
+
+    1. Suppose √3 is rational: √3 = p/q, with p, q integers having **no common factor**, q ≠ 0.
+    2. Squaring: p² = 3q². So 3 divides p², and since 3 is prime, **3 divides p**.
+    3. Put p = 3k: 9k² = 3q², so q² = 3k². Hence 3 divides q², and **3 divides q**.
+    4. Now 3 divides both p and q, contradicting that they have no common factor.
+    5. So the assumption is wrong: **√3 is irrational**.
+  "steps":
+  - "**Step 1.** Assume √3 = p/q in lowest terms."
+  - "**Step 2.** p² = 3q², so 3 divides p."
+  - "**Step 3.** p = 3k gives q² = 3k², so 3 divides q."
+  - "**Step 4.** Common factor 3 contradicts lowest terms."
+  - "**Step 5.** Therefore √3 is irrational."
+  "more":
+  - |
+    **In simple words:** Assume √3 is a fraction in lowest terms. The algebra forces both numerator and denominator to be multiples of 3, so it was not in lowest terms. That contradiction proves no such fraction exists.
+  - |
+    **Hook:** "**assume p/q coprime → square → 3 | p → 3 | q → contradiction**". Same proof works for √2, √5, √7.
+"2024-070-q23":
+  "a": |
+    p(x) = x⁴ + x³ − 4x² − 2x + 4. Since the coefficients are rational and √2 is a zero, **−√2 is also a zero**. So (x − √2)(x + √2) = **x² − 2** is a factor.
+
+    Divide: p(x) ÷ (x² − 2) = **x² + x − 2**
+
+    x² + x − 2 = (x + 2)(x − 1)
+
+    **Zeros: √2, −√2, 1 and −2.**
+
+    **Check:** (x² − 2)(x² + x − 2) = x⁴ + x³ − 4x² − 2x + 4.
+  "steps":
+  - "**Step 1.** Zeros √2 and −√2 give factor x² − 2."
+  - "**Step 2.** Divide: x⁴ + x³ − 4x² − 2x + 4 by x² − 2. Quotient x² + x − 2, remainder 0."
+  - "**Step 3.** Factorise: (x + 2)(x − 1)."
+  - "**Step 4.** All zeros: √2, −√2, 1, −2."
+  "more":
+  - |
+    **In simple words:** Irrational zeros of this kind come in pairs, +√2 and −√2. Together they give the factor x² − 2. Divide it out and a simple quadratic is left to factorise.
+  - |
+    **Hook:** "**√a is a zero → −√a is a zero → (x² − a) is a factor**". Then long division.
+"2024-070-q24":
+  "a": |
+    Let the present age be x years.
+
+    1/(x − 5) + 1/(x + 3) = 1/3
+
+    (x + 3 + x − 5)/[(x − 5)(x + 3)] = 1/3
+    3(2x − 2) = x² − 2x − 15
+    x² − 8x − 9 = 0
+    (x − 9)(x + 1) = 0
+
+    x = 9 (age cannot be −1).
+
+    **Ninu is 9 years old.** Check: 1/4 + 1/12 = 4/12 = 1/3.
+  "steps":
+  - "**Step 1.** Ages: x − 5 and x + 3."
+  - "**Step 2.** Equation: 1/(x − 5) + 1/(x + 3) = 1/3."
+  - "**Step 3.** Cross multiply: 6x − 6 = x² − 2x − 15."
+  - "**Step 4.** x² − 8x − 9 = 0, so x = 9 or −1."
+  - "**Step 5.** Answer 9 years."
+  "more":
+  - |
+    **In simple words:** Write the two ages as x − 5 and x + 3, add their reciprocals and set the sum equal to one-third. The equation that results has one sensible answer.
+  - |
+    **Hook:** "**age problems: let present age = x; reject negative roots**".
+"2024-070-q25":
+  "a": |
+    Let pens = p and books = b.
+
+    - p + b = 2000
+    - 25p + 50b = 70,000, that is p + 2b = 2800
+
+    Subtract the first from the second: **b = 800**, so **p = 1200**.
+
+    **Check:** 1200 × 25 + 800 × 50 = 30,000 + 40,000 = 70,000.
+  "steps":
+  - "**Step 1.** p + b = 2000."
+  - "**Step 2.** 25p + 50b = 70,000; divide by 25: p + 2b = 2800."
+  - "**Step 3.** Subtract: b = 800."
+  - "**Step 4.** p = 1200."
+  "more":
+  - |
+    **In simple words:** Two unknowns, two facts: the count and the money. Divide the money equation by 25 and subtract the count equation; the books pop out.
+  - |
+    **Hook:** "**count equation + value equation → eliminate**".
+"2024-070-q26":
+  "a": |
+    Equal rows and columns means the total must be a **perfect square**.
+
+    44² = 1936 and 45² = 2025. 2000 lies between them.
+
+    Next perfect square above 2000 is 2025.
+
+    **More saplings needed = 2025 − 2000 = 25** (to plant 45 rows of 45).
+  "steps":
+  - "**Step 1.** √2000 is about 44.7."
+  - "**Step 2.** 44² = 1936, 45² = 2025."
+  - "**Step 3.** Need the next square, 2025."
+  - "**Step 4.** 2025 − 2000 = 25 more."
+  "more":
+  - |
+    **In simple words:** A square arrangement needs a square number of plants. 2000 is not a square; the next square is 2025, so 25 more are required.
+  - |
+    **Hook:** "**rows = columns → perfect square**". To add: go to the next square. To remove: go to the previous square (2000 − 1936 = 64).
+"2024-070-q27":
+  "a": |
+    Let the first term be a and common difference d.
+
+    - t₃ + t₇ = (a + 2d) + (a + 6d) = 22, so **a + 4d = 11**
+    - t₃ = 11 − 2d and t₇ = 11 + 2d. Product: 121 − 4d² = 85, so d² = 9, **d = ±3**
+
+    **Case 1: d = 3**, a = −1. S₁₀ = 10/2 [2(−1) + 9 × 3] = 5 × 25 = **125**
+
+    **Case 2: d = −3**, a = 23. S₁₀ = 5 [46 − 27] = **95**
+
+    The two terms are 5 and 17 in either case.
+  "steps":
+  - "**Step 1.** Sum gives a + 4d = 11."
+  - "**Step 2.** Write the terms as 11 − 2d and 11 + 2d."
+  - "**Step 3.** Product 121 − 4d² = 85, so d = ±3."
+  - "**Step 4.** d = 3: a = −1, S₁₀ = 125."
+  - "**Step 5.** d = −3: a = 23, S₁₀ = 95."
+  "more":
+  - |
+    **In simple words:** The third and seventh terms sit equally on either side of the fifth term, which must therefore be 11. Writing them as 11 − 2d and 11 + 2d makes the product easy to solve.
+  - |
+    **Hook:** "**terms equidistant from the middle: m − k and m + k**". Sₙ = n/2 [2a + (n − 1)d].
+"2024-070-q28":
+  "a": |
+    Total cost = purchase price + repairs = 4,300 + 500 = Rs. 4,800
+
+    Profit = 10 % of 4,800 = Rs. 480
+
+    **Selling price = 4,800 + 480 = Rs. 5,280**
+  "steps":
+  - "**Step 1.** Cost = 4,300 + 500 = 4,800."
+  - "**Step 2.** Profit = 10 % of 4,800 = 480."
+  - "**Step 3.** SP = 5,280."
+  "more":
+  - |
+    **In simple words:** Repair money is part of what the bicycle cost him. Add it to the price, then add ten per cent on top.
+  - |
+    **Hook:** "**cost price includes overheads (repairs, transport)**". SP = CP × (100 + profit %)/100.
+"2024-070-q29":
+  "a": |
+    - Cost price = Rs. 30,000
+    - Selling price for 10 % profit = 30,000 × 1.10 = Rs. 33,000
+    - This is the price after a 15 % discount, so it is 85 % of the marked price.
+
+    **Marked price = 33,000 ÷ 0.85 = Rs. 38,823.53** (about Rs. 38,824)
+  "steps":
+  - "**Step 1.** SP needed = 30,000 × 1.10 = 33,000."
+  - "**Step 2.** SP = 85 % of marked price."
+  - "**Step 3.** Marked price = 33,000 ÷ 0.85."
+  - "**Step 4.** = Rs. 38,823.53."
+  "more":
+  - |
+    **In simple words:** First find what he must actually receive: 33,000. That is what remains after knocking 15 % off the tag, so the tag must be 33,000 divided by 0.85.
+  - |
+    **Hook:** "**MP × (1 − discount) = SP = CP × (1 + profit)**".
+"2024-070-q30":
+  "a": |
+    **x:** 6/7 = 12/x, so 6x = 84 and **x = 14**.
+
+    **y:** (x + y)/y = 6/5
+    5(14 + y) = 6y
+    70 + 5y = 6y, so **y = 70**.
+
+    **Check:** (14 + 70) : 70 = 84 : 70 = 6 : 5.
+  "steps":
+  - "**Step 1.** 6x = 7 × 12, so x = 14."
+  - "**Step 2.** 5(x + y) = 6y."
+  - "**Step 3.** 70 + 5y = 6y."
+  - "**Step 4.** y = 70."
+  "more":
+  - |
+    **In simple words:** In a proportion, cross-multiply. The first gives x; put that x in the second and solve for y.
+  - |
+    **Hook:** "**a : b = c : d ⇒ ad = bc**" (product of extremes = product of means).
+"2024-070-q31":
+  "a": |
+    Let the price be P.
+
+    16 % of 40 % of P = 0.16 × 0.40 × P = 0.064P
+    10 % of P = 0.10P
+
+    0.064P = 0.10P − 72
+    0.036P = 72
+
+    **P = Rs. 2,000**
+
+    **Check:** 6.4 % of 2000 = 128; 10 % = 200; difference 72.
+  "steps":
+  - "**Step 1.** 16 % of 40 % = 6.4 %."
+  - "**Step 2.** 10 % − 6.4 % = 3.6 % of the price."
+  - "**Step 3.** 3.6 % of P = 72."
+  - "**Step 4.** P = 72 ÷ 0.036 = 2,000."
+  "more":
+  - |
+    **In simple words:** Sixteen per cent of forty per cent is 6.4 per cent of the price. That is 3.6 per cent less than ten per cent, and 3.6 per cent equals Rs. 72.
+  - |
+    **Hook:** "**% of % : multiply the decimals**". 0.16 × 0.40 = 0.064.
+"2024-070-q32":
+  "a": |
+    Let the lower mark be x; the other is x + 9. Sum = 2x + 9.
+
+    x + 9 = 56 % of (2x + 9)
+    x + 9 = 1.12x + 5.04
+    0.12x = 3.96
+    x = 33
+
+    **Marks: 42 and 33.** Check: 42 ÷ 75 = 56 %.
+
+    *Shortcut:* shares are 56 % and 44 %; the difference 12 % = 9 marks, so the total is 75.
+  "steps":
+  - "**Step 1.** Shares: 56 % and 44 %."
+  - "**Step 2.** Difference 12 % = 9 marks."
+  - "**Step 3.** Total = 9 ÷ 0.12 = 75."
+  - "**Step 4.** Marks: 56 % of 75 = 42, and 33."
+  "more":
+  - |
+    **In simple words:** One student has 56 % of the combined marks, so the other has 44 %. The gap of 12 % is 9 marks, which makes the total 75.
+  - |
+    **Hook:** "**difference of shares (12 %) = difference of marks (9)**".
+"2024-070-q33":
+  "a": |
+    In compound interest, money multiplies by the same factor in equal periods.
+
+    - Doubles in 15 years: (1 + r)¹⁵ = 2
+    - 8 times = 2³, so (1 + r)ⁿ = 2³ = (1 + r)⁴⁵
+
+    **It becomes 8 times in 45 years.**
+
+    (15 years: 2 times; 30 years: 4 times; 45 years: 8 times.)
+  "steps":
+  - "**Step 1.** Doubling period = 15 years."
+  - "**Step 2.** 8 = 2 × 2 × 2 = three doublings."
+  - "**Step 3.** 3 × 15 = 45 years."
+  "more":
+  - |
+    **In simple words:** Every 15 years the money doubles. Double once is 2, twice is 4, three times is 8. Three doublings take 45 years.
+  - |
+    **Hook:** "**CI: becomes k times in t years → kⁿ times in n × t years**". For simple interest it would be different (8 times in 105 years).
+"2024-070-q34":
+  "a": |
+    Fractions of capital: 1/3 at 7 %, 1/4 at 8 %, remaining 1 − 1/3 − 1/4 = **5/12** at 10 %.
+
+    Let the capital be C. Annual interest:
+    (C/3)(7 %) + (C/4)(8 %) + (5C/12)(10 %)
+    = C × (2.333 % + 2 % + 4.167 %) = **8.5 % of C**
+
+    0.085C = 561
+
+    **C = Rs. 6,600**
+
+    **Check:** 2,200 at 7 % = 154; 1,650 at 8 % = 132; 2,750 at 10 % = 275; total 561.
+  "steps":
+  - "**Step 1.** Remaining part = 5/12."
+  - "**Step 2.** Average rate = 7/3 + 8/4 + 50/12 = 8.5 %."
+  - "**Step 3.** 8.5 % of C = 561."
+  - "**Step 4.** C = 561 ÷ 0.085 = 6,600."
+  "more":
+  - |
+    **In simple words:** Find what fraction is left for the third part, then work out the overall rate earned on the whole capital. It comes to 8.5 %, and 8.5 % of the capital is Rs. 561.
+  - |
+    **Hook:** "**weighted average rate = Σ(fraction × rate)**". Remaining fraction = 1 − 1/3 − 1/4 = 5/12.
+"2024-070-q35":
+  "a": |
+    Let the observations be x₁, x₂, …, xₙ with mean x̄ = (Σxᵢ)/n. So **Σxᵢ = n x̄**.
+
+    Sum of deviations from the mean:
+
+    Σ(xᵢ − x̄) = Σxᵢ − Σx̄ = Σxᵢ − n x̄ = n x̄ − n x̄ = **0**
+
+    **Example:** 2, 4, 9 have mean 5. Deviations: −3, −1, +4. Sum = 0.
+  "steps":
+  - "**Step 1.** Write x̄ = Σx/n, so Σx = n x̄."
+  - "**Step 2.** Σ(x − x̄) = Σx − n x̄."
+  - "**Step 3.** Substitute: n x̄ − n x̄ = 0."
+  "more":
+  - |
+    **In simple words:** The mean is the balance point of the data. The amounts by which some values fall below it are exactly made up by the amounts by which others rise above it.
+  - |
+    **Hook:** "**Σ(x − x̄) = 0**" always. Related property: Σ(x − a)² is least when a = x̄.
+"2024-070-q36":
+  "a": |
+    Incorrect total = 40 × 750 = Rs. 30,000
+
+    Correct total = 30,000 − (650 + 730) + (630 + 790) = 30,000 − 1,380 + 1,420 = Rs. 30,040
+
+    **Corrected mean = 30,040 ÷ 40 = Rs. 751**
+  "steps":
+  - "**Step 1.** Wrong total = 40 × 750 = 30,000."
+  - "**Step 2.** Remove 650 + 730 = 1,380."
+  - "**Step 3.** Add 630 + 790 = 1,420."
+  - "**Step 4.** Correct total 30,040; mean 751."
+  "more":
+  - |
+    **In simple words:** Rebuild the total from the wrong mean, take out the two wrong entries, put in the right ones, and divide by 40 again.
+  - |
+    **Hook:** "**correct Σx = wrong Σx − wrong values + right values**". Net change +40 over 40 workers raises the mean by 1.
+"2024-070-q37":
+  "a": |
+    **VAT (Value Added Tax)** is a multi-point tax on the sale of goods, collected at **every stage** of production and distribution on the **value added** at that stage. A dealer pays tax on sales (**output tax**) after deducting tax already paid on purchases (**input tax credit**), so the final consumer bears the tax and there is no tax on tax.
+
+    VAT payable = Output tax − Input tax credit
+
+    **Types (variants) of VAT**
+    - **Gross product variant:** no credit for tax on capital goods.
+    - **Income variant:** credit for capital goods spread over their life (depreciation).
+    - **Consumption variant:** full, immediate credit for capital goods; the most common, and the one used in India.
+
+    Methods of computation: addition method, subtraction method and the **invoice (tax credit) method** used in India.
+
+    **Objectives of VAT in India** (State VAT introduced from **1 April 2005**)
+    - Remove **cascading** (tax on tax) of the old sales tax.
+    - **Uniform rates** across States and an end to rate wars.
+    - **Self-policing** and less evasion, since each buyer wants an invoice to claim credit.
+    - Simpler, transparent system with self-assessment.
+    - Higher revenue and a wider tax base.
+
+    On **1 July 2017** VAT was subsumed in **GST**, except for petroleum products and liquor.
+  "more":
+  - |
+    **In simple words:** VAT taxes only the value each seller adds. A shopkeeper pays tax on his sales but subtracts the tax he already paid when buying the goods, so the same value is never taxed twice.
+  - |
+    **Hook:** "**VAT = output tax − input tax credit**". Variants: **gross product, income, consumption**. India: **2005 to 2017, then GST**.
+"2024-070-q38":
+  "a": |
+    Let O be the common centre. The chord AB of the larger circle touches the smaller circle at M.
+
+    - OM = radius of small circle = 3 cm, and OM ⟂ AB (radius ⟂ tangent).
+    - The perpendicular from the centre bisects a chord, so AM = 8 ÷ 2 = 4 cm.
+    - In right triangle OMA: OA² = OM² + AM² = 9 + 16 = 25.
+
+    **Radius of the larger circle = 5 cm.**
+  "steps":
+  - "**Step 1.** OM = 3 cm and OM ⟂ AB."
+  - "**Step 2.** Half chord AM = 4 cm."
+  - "**Step 3.** OA² = 3² + 4² = 25."
+  - "**Step 4.** Outer radius = 5 cm."
+  "more":
+  - |
+    **In simple words:** The chord just touches the inner circle, so the inner radius meets it at a right angle and at its midpoint. That gives a 3-4-5 right triangle whose longest side is the outer radius.
+  - |
+    **Hook:** "**perpendicular from centre bisects the chord; R² = r² + (half chord)²**".
+"2024-070-q39":
+  "a": |
+    Circumference 2πr = 8π, so **r = 4 cm**.
+
+    **Area of sector** = (θ/360) × πr² = (45/360) × π × 16 = **2π cm² ≈ 6.28 cm²**
+
+    **Length of arc** = (θ/360) × 2πr = (45/360) × 8π = **π cm ≈ 3.14 cm**
+  "steps":
+  - "**Step 1.** 2πr = 8π gives r = 4."
+  - "**Step 2.** Fraction of circle = 45/360 = 1/8."
+  - "**Step 3.** Area = 16π ÷ 8 = 2π cm²."
+  - "**Step 4.** Arc = 8π ÷ 8 = π cm."
+  "more":
+  - |
+    **In simple words:** 45° is one-eighth of a full turn. So the sector is one-eighth of the circle's area and its arc is one-eighth of the circumference.
+  - |
+    **Hook:** "**sector = (θ/360) πr²; arc = (θ/360) 2πr**". Also sector area = ½ × arc × radius.
+"2024-070-q40":
+  "a": |
+    **Given:** ΔABC ~ ΔPQR. **To prove:** ar(ABC)/ar(PQR) = (AB/PQ)² = (BC/QR)² = (CA/RP)².
+
+    **Construction:** draw AM ⟂ BC and PN ⟂ QR.
+
+    **Proof**
+    1. ar(ABC) = ½ × BC × AM and ar(PQR) = ½ × QR × PN. So ar(ABC)/ar(PQR) = (BC × AM)/(QR × PN). … (1)
+    2. In ΔABM and ΔPQN: ∠B = ∠Q (similar triangles) and ∠M = ∠N = 90°. So ΔABM ~ ΔPQN (AA), giving AM/PN = AB/PQ. … (2)
+    3. Since ΔABC ~ ΔPQR, AB/PQ = BC/QR = CA/RP. … (3)
+    4. From (1), (2), (3): ar(ABC)/ar(PQR) = (BC/QR) × (AB/PQ) = (BC/QR)² = (AB/PQ)² = (CA/RP)².
+
+    Hence proved.
+  "steps":
+  - "**Step 1.** Draw altitudes AM and PN."
+  - "**Step 2.** Write each area as ½ × base × height and take the ratio."
+  - "**Step 3.** Show ΔABM ~ ΔPQN by AA, so AM/PN = AB/PQ."
+  - "**Step 4.** Use AB/PQ = BC/QR."
+  - "**Step 5.** Combine: area ratio = (BC/QR)²."
+  "more":
+  - |
+    **In simple words:** If one triangle is an enlarged copy of another with every side k times as long, its height is also k times. Area depends on base times height, so the area is k × k times.
+  - |
+    **Hook:** "**similar figures: sides ratio k → areas ratio k²**" (volumes k³). Key step: the altitudes are in the same ratio as the sides.
+"2024-070-q41":
+  "a": |
+    Use **Heron's formula**.
+
+    s = (4 + 6 + 8)/2 = 9
+
+    Area = √[s(s − a)(s − b)(s − c)] = √(9 × 5 × 3 × 1) = √135 = **3√15 ≈ 11.62 cm²**
+  "steps":
+  - "**Step 1.** s = 18 ÷ 2 = 9."
+  - "**Step 2.** s − a = 5, s − b = 3, s − c = 1."
+  - "**Step 3.** Product = 9 × 5 × 3 × 1 = 135."
+  - "**Step 4.** Area = √135 = 11.62 cm²."
+  "more":
+  - |
+    **In simple words:** When only the three sides are known, Heron's formula gives the area. Find half the perimeter first, then multiply it by its difference from each side and take the square root.
+  - |
+    **Hook:** "**s = (a + b + c)/2; Area = √[s(s − a)(s − b)(s − c)]**".
+"2024-070-q42":
+  "a": |
+    The cone has base radius 6 cm and height 20 cm. It is cut 10 cm above the base, that is, at half the height.
+
+    By similar triangles the radius at the cut = 6 × (10/20) = **3 cm**.
+
+    **Volume of frustum** = (1/3)πh(R² + Rr + r²) = (1/3)π × 10 × (36 + 18 + 9) = **210π ≈ 660 cm³**
+
+    **Check:** whole cone (1/3)π × 36 × 20 = 240π; small cone removed (1/3)π × 9 × 10 = 30π; difference 210π.
+  "steps":
+  - "**Step 1.** Top radius by similarity: 3 cm."
+  - "**Step 2.** Frustum height 10 cm, R = 6, r = 3."
+  - "**Step 3.** R² + Rr + r² = 63."
+  - "**Step 4.** V = (1/3) × π × 10 × 63 = 210π ≈ 660 cm³."
+  "more":
+  - |
+    **In simple words:** Cutting the cone halfway up leaves a small cone on top with half the radius. The frustum is the big cone minus that small cone.
+  - |
+    **Hook:** "**frustum = (πh/3)(R² + Rr + r²)**" or big cone − small cone. Half the height → one-eighth of the volume removed.
+"2024-070-q43":
+  "a": |
+    Let the height of the pole be h.
+
+    Distance from the pole to the tip of the shadow = 300 + 60 = 360 cm.
+
+    The triangles formed by the pole and by the boy with the light ray are similar:
+
+    h/360 = 145/60
+
+    **h = 145 × 6 = 870 cm (8.7 m)**
+  "steps":
+  - "**Step 1.** Total base for the pole = 300 + 60 = 360 cm."
+  - "**Step 2.** Similar triangles: h/360 = 145/60."
+  - "**Step 3.** h = 145 × 360 ÷ 60."
+  - "**Step 4.** h = 870 cm."
+  "more":
+  - |
+    **In simple words:** The lamp, the boy's head and the tip of his shadow lie on one straight ray. So the pole with the whole ground distance and the boy with his shadow form two triangles of the same shape.
+  - |
+    **Hook:** "**height of pole / (distance + shadow) = height of boy / shadow**".
+"2024-070-q44":
+  "a": |
+    To prove: tan θ/(1 − cot θ) + cot θ/(1 − tan θ) = 1 + sec θ cosec θ.
+
+    Let t = tan θ, so cot θ = 1/t.
+
+    LHS = t/(1 − 1/t) + (1/t)/(1 − t)
+    = t²/(t − 1) − 1/[t(t − 1)]
+    = (t³ − 1)/[t(t − 1)]
+    = (t − 1)(t² + t + 1)/[t(t − 1)]
+    = (t² + t + 1)/t
+    = t + 1 + 1/t
+    = 1 + tan θ + cot θ
+
+    Now tan θ + cot θ = sin θ/cos θ + cos θ/sin θ = (sin²θ + cos²θ)/(sin θ cos θ) = 1/(sin θ cos θ) = sec θ cosec θ.
+
+    So LHS = **1 + sec θ cosec θ** = RHS.
+  "steps":
+  - "**Step 1.** Put cot θ = 1/t where t = tan θ."
+  - "**Step 2.** Simplify each fraction: t²/(t − 1) and −1/[t(t − 1)]."
+  - "**Step 3.** Add: (t³ − 1)/[t(t − 1)]."
+  - "**Step 4.** Factor t³ − 1 and cancel (t − 1): t + 1 + 1/t."
+  - "**Step 5.** Use tan θ + cot θ = sec θ cosec θ."
+  "more":
+  - |
+    **In simple words:** Write everything in terms of tan θ. The two fractions combine into a difference of cubes, which cancels neatly and leaves 1 + tan θ + cot θ. That last pair equals sec θ cosec θ.
+  - |
+    **Hook:** "**a³ − b³ = (a − b)(a² + ab + b²)**" and "**tan θ + cot θ = sec θ cosec θ**".
+"2024-070-q45":
+  "a": |
+    Let the centre be (h, k). It is equidistant from the three points.
+
+    **From (0, 0) and (3, −2):** h² + k² = (h − 3)² + (k + 2)²
+    0 = −6h + 9 + 4k + 4, so **6h − 4k = 13** … (1)
+
+    **From (0, 0) and (3, 3):** h² + k² = (h − 3)² + (k − 3)²
+    0 = −6h − 6k + 18, so **h + k = 3** … (2)
+
+    From (2), k = 3 − h. In (1): 6h − 12 + 4h = 13, so h = 5/2 and k = 1/2.
+
+    **Centre = (5/2, 1/2).** Radius² = 25/4 + 1/4 = 6.5.
+  "steps":
+  - "**Step 1.** Let centre (h, k)."
+  - "**Step 2.** Equal distance from (0, 0) and (3, −2): 6h − 4k = 13."
+  - "**Step 3.** Equal distance from (0, 0) and (3, 3): h + k = 3."
+  - "**Step 4.** Solve: h = 2.5, k = 0.5."
+  "more":
+  - |
+    **In simple words:** The centre is the same distance from all three points. Setting two pairs of distances equal gives two simple equations for the centre's coordinates.
+  - |
+    **Hook:** "**centre is equidistant: OA² = OB² = OC²**". The squared terms h² and k² always cancel.
+"2024-070-q46":
+  "a": |
+    Let the total distance be 2d (d by train, d by car).
+
+    Time = d/120 + d/80 = (2d + 3d)/240 = 5d/240 = d/48
+
+    **Average speed = total distance ÷ total time = 2d ÷ (d/48) = 96 km/h**
+
+    (Formula for equal distances: 2ab/(a + b) = 2 × 120 × 80/200 = 96.)
+  "steps":
+  - "**Step 1.** Take each half as 240 km (LCM of 120 and 80)."
+  - "**Step 2.** Train time 2 h; car time 3 h."
+  - "**Step 3.** Total 480 km in 5 h."
+  - "**Step 4.** Average speed 96 km/h."
+  "more":
+  - |
+    **In simple words:** Average speed is not the plain average of 120 and 80, because more time is spent on the slower half. Divide the whole distance by the whole time.
+  - |
+    **Hook:** "**equal distances: average speed = 2ab/(a + b)** (harmonic mean); **equal times: (a + b)/2**".
+"2024-070-q47":
+  "a": |
+    Work done is proportional to (workers × days).
+
+    6 workers × 4 days = 24 worker-days pack 1500 boxes, so one worker-day packs 62.5 boxes.
+
+    8 workers × 10 days = 80 worker-days.
+
+    **Boxes = 80 × 62.5 = 5,000**
+
+    (Formula: M₁D₁/W₁ = M₂D₂/W₂, so W₂ = 1500 × 80/24 = 5000.)
+  "steps":
+  - "**Step 1.** 6 × 4 = 24 worker-days for 1500 boxes."
+  - "**Step 2.** Per worker-day: 62.5 boxes."
+  - "**Step 3.** New worker-days: 8 × 10 = 80."
+  - "**Step 4.** 80 × 62.5 = 5,000 boxes."
+  "more":
+  - |
+    **In simple words:** Find what one worker packs in one day. Then multiply by the new number of workers and days.
+  - |
+    **Hook:** "**M₁D₁/W₁ = M₂D₂/W₂**".
+"2024-070-q48":
+  "a": |
+    Assume each of the 70 people likes at least one of the two drinks.
+
+    n(C ∪ T) = n(C) + n(T) − n(C ∩ T)
+    70 = 40 + n(T) − 15
+
+    - **People who like tea: n(T) = 45**
+    - **Tea only** = 45 − 15 = **30**
+    - **Coffee only** = 40 − 15 = **25**
+
+    **Check:** 25 + 15 + 30 = 70.
+  "steps":
+  - "**Step 1.** Overlap = 15."
+  - "**Step 2.** Coffee only = 40 − 15 = 25."
+  - "**Step 3.** Tea only = 70 − 40 = 30."
+  - "**Step 4.** Tea total = 30 + 15 = 45."
+  "more":
+  - |
+    **In simple words:** Draw two overlapping circles. Put 15 in the overlap. Coffee has 40 in all, so 25 are coffee-only. The remaining 30 of the 70 must be tea-only, which makes 45 tea lovers.
+  - |
+    **Hook:** "**n(A ∪ B) = n(A) + n(B) − n(A ∩ B)**"; "**only A = n(A) − n(A ∩ B)**".

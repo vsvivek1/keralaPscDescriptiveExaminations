@@ -1,0 +1,20 @@
+course: Music College Lecturer - Mridangam
+exam_pattern: >-
+  Descriptive paper for Lecturer in Mridangam (Music Colleges). Covers the
+  instrument's origin and technique, banis, tala theory and notation of
+  korvais and mohras, plus general Carnatic music history and theory.
+include: [_shared/carnatic-music.yaml]
+topics:
+  - name: "Mridangam: instrument, technique and banis"
+    mnemonic: "The mridangam's two faces - the valanthalai or right head with the karanai black patch tuned to the sruti, and the thoppi or left head loaded with wheat paste for the bass: 'right sings, left thunders'. The banis to name are Pudukkottai and Thanjavur, with Palani Subramania Pillai and Palghat Mani Iyer as the two twentieth-century poles."
+    keywords: [mridangam, karanai, pudukkottai, bani, trinity, accompaniment, dance, playing, procedure]
+    points:
+      - "Origin: mythologically Nandi's instrument; Natyashastra's pushkara vadyas; jackwood shell, valanthalai (right, with karanai/soru – black paste of iron filings and rice) and thoppi (left)."
+      - "Karanaiyidal: applying the karanai paste in layers to the right head to get tonal pitch and resonance."
+      - "Banis: Thanjavur (Vaidyanatha Iyer, Palghat Mani Iyer) and Pudukkottai (Mamundia Pillai, Dakshinamurthy Pillai – kanjira roots, powerful strokes)."
+      - "Mridangam trinity: Palghat Mani Iyer, Palani Subramania Pillai, C. S. Murugabhoopathy."
+      - "Dance accompaniment follows the nattuvanar's jathis and footwork; concert accompaniment follows sahitya and the singer's phrasing."
+    mindmap:
+      Instrument: [shell, valanthalai, thoppi, karanai]
+      Banis: [Thanjavur, Pudukkottai]
+      Masters: [Palghat Mani Iyer, Palani Subramania Pillai, Murugabhoopathy]

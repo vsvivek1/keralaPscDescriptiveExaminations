@@ -1,0 +1,21 @@
+course: DIET Lecturer - Assessment and Evaluation
+exam_pattern: >-
+  DIET Lecturer paper (about 20 questions, 3-8 marks): questions 1-10 on
+  education (psychology, ICT, research, society, teaching, assessment) common
+  to all DIET subjects, then subject content and its pedagogy.
+include: [_shared/teacher-education.yaml]
+topics:
+  - name: "Assessment: principles, tools and grading"
+    mnemonic: "Assessment of, for and as learning - of learning is summative and judges, for learning is formative and guides, as learning is the pupil assessing their own work: 'Judge, Guide, Reflect'. A good tool must be valid, reliable, objective, usable and comprehensive, and validity is the one you cannot trade away."
+    keywords: [assess, standard score, essay question, likert, objectivity, grading, marking, rubric, behavioural outcome, revised bloom]
+    points:
+      - "Principles: aligned to objectives, continuous, comprehensive, valid, reliable, fair, feedback-oriented, learner involvement."
+      - "Standard scores (z, T = 50 + 10z, stanine): compare across tests, show relative standing."
+      - "Essay questions: test higher-order thinking and expression; limitations – subjectivity, limited coverage; improve with rubrics."
+      - "Likert scales: 5-point agreement items for attitudes; easy to build and score."
+      - "Grading vs marking: less pressure, reduces misclassification; types – absolute (direct), relative (curve), direct vs indirect grading."
+      - "Rubrics: holistic vs analytic; general vs task-specific – transparency and consistency."
+    mindmap:
+      Principles: [validity, reliability, fairness]
+      Tools: [essay, Likert, rubric]
+      Scores: [standard scores, grading]

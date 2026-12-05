@@ -1,0 +1,45 @@
+course: Assistant Professor - Law
+exam_pattern: >-
+  Assistant Professor (Collegiate Education) descriptive paper: about 20
+  questions of 3, 5 and 8 marks on the subject at postgraduate (NET) level,
+  sometimes with research methodology and higher-education pedagogy.
+topics:
+  - name: "Jurisprudence"
+    keywords: [hart, positivism, hohfeld, jural, austin, judicial creativity]
+    points:
+      - "Hart (Concept of Law): law as union of primary rules (duties) and secondary rules (recognition, change, adjudication); internal point of view; separation of law and morals."
+      - "Hohfeld's jural relations: right–duty, privilege–no-right, power–liability, immunity–disability (correlatives); opposites right/no-right etc."
+      - "Austin: law as command of the sovereign backed by sanction; critique – ignores customary, constitutional, international law; relevant partly to statutory law in India."
+      - "Judicial creativity: purposive interpretation, PIL, basic structure, reading in rights (Art. 21)."
+    mnemonic: "Hohfeld correlatives 'R-D, P-NR, Pw-L, I-D'."
+    mindmap:
+      Positivism: [Austin, Hart, Kelsen]
+      Analytical: [Hohfeld]
+      Judicial role: [creativity, interpretation]
+  - name: "Constitutional and administrative law"
+    mnemonic: "The basic structure doctrine comes from Kesavananda Bharati (1973), the case a Kerala mathadhipathi brought over land reform. Fundamental rights in six groups - Equality 14-18, Freedom 19-22, Against exploitation 23-24, Religion 25-28, Cultural and educational 29-30, Constitutional remedies 32: 'Equal Freedom from Exploitation, Religion, Culture, Courts'."
+    keywords: [constitutionalism, gopalan, right to life, delegated legislation, fundamental rights, directive, natural justice, part iii, part iv]
+    points:
+      - "Constitutionalism: limited government, rule of law, separation of powers, judicial review, rights."
+      - "Post-Gopalan: R.C. Cooper (1970), Maneka Gandhi (1978) – procedure must be just, fair, reasonable; Art. 14-19-21 golden triangle; expansion – privacy (Puttaswamy 2017), livelihood, environment, dignity."
+      - "Delegated legislation: necessary (volume, technicality, flexibility, emergency) but evil (excessive delegation, weak scrutiny); controls – parliamentary, judicial, procedural."
+      - "FRs and DPSPs harmonious (Minerva Mills 1980; Kesavananda)."
+    mindmap:
+      Principles: [constitutionalism, rule of law]
+      Rights: [Art 21 expansion, FR vs DPSP]
+      Administration: [delegated legislation, natural justice]
+  - name: "Criminal, corporate, IP and environmental law"
+    mnemonic: "A crime needs actus reus and mens rea together - 'the guilty act and the guilty mind'. Environmental law's four doctrines: polluter pays, precautionary principle, public trust, sustainable development, all read into Article 21 by the Supreme Court."
+    keywords: [ipc, 's\.34', common intention, reverse onus, presumption, board of directors, loan, annual general meeting, trademark, copyright, broadcasting, kyoto, green tribunal, ngt, human rights, environment]
+    points:
+      - "S.34 IPC (now s.3(5) BNS): acts done by several persons in furtherance of common intention – prior meeting of minds; 'in furtherance of' requires participation."
+      - "Reverse onus (NDPS s.35, 54; POCSO s.29): accused must rebut presumption after prosecution proves foundational facts – presumption of innocence diluted, not denied."
+      - "Companies Act s.185: loans to directors restricted; s.186 inter-corporate loans limits."
+      - "AGM notice: at least 21 clear days (s.101)."
+      - "Copyright Act s.31D: statutory licence for broadcasting literary/musical works and sound recordings."
+      - "NGT (2010): exclusive jurisdiction over environmental cases under seven Acts; polluter pays, precautionary, sustainable development principles."
+    mindmap:
+      Criminal: [common intention, reverse onus]
+      Corporate: [loans to directors, AGM]
+      IP: [trademark fair use, copyright licensing]
+      Environment: [Kyoto, NGT]

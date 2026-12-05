@@ -1,0 +1,44 @@
+course: DIET Lecturer - Chemistry
+exam_pattern: >-
+  DIET Lecturer paper (about 20 questions, 3-8 marks): questions 1-10 on
+  education (psychology, ICT, research, society, teaching, assessment) common
+  to all DIET subjects, then subject content and its pedagogy.
+include: [_shared/teacher-education.yaml]
+topics:
+  - name: "Chemistry: inorganic and coordination"
+    mnemonic: "The 18-electron rule for organometallics, and the spectrochemical series for the ligand field: weak-field halides give high spin, strong-field cyanide and carbonyl give low spin. Crystal field splitting energy is bigger for a 4d or 5d metal than a 3d one, and bigger for a higher oxidation state."
+    keywords: [spinel, magnetite, 'co-?ordination', complex, nicl, 'ni\(co', cd and ord, supramolecular, metal]
+    points:
+      - "Inverse spinel Fe3O4: Fe³⁺ occupies all tetrahedral and half the octahedral sites; Fe²⁺ the other octahedral sites (CFSE favours Fe²⁺ octahedral)."
+      - "[NiCl4]²⁻ tetrahedral (sp³, paramagnetic, weak-field Cl⁻) vs [Ni(CO)4] tetrahedral but diamagnetic (Ni(0), d¹⁰)."
+      - "CD/ORD: Cotton effect sign relates to absolute configuration (Δ/Λ) of chiral complexes."
+      - "Supramolecular chemistry: non-covalent interactions (H-bond, π-stacking, host–guest – crown ethers, cyclodextrins), self-assembly, molecular recognition."
+    mindmap:
+      Solids: [spinels, crystal field]
+      Complexes: [geometry, magnetism, chirality]
+      Supramolecular: [host-guest, self-assembly]
+  - name: "Chemistry: organic"
+    mnemonic: "Huckel's rule for aromaticity - planar, cyclic, fully conjugated, 4n + 2 pi electrons; 4n means antiaromatic. For retrosynthesis, work backwards from the target by breaking the bond that a known reaction makes, and name the reaction as you break it."
+    keywords: [aromatic, 'anti-?aromatic', coupling, heck, cannizzaro, aldol, pyridine, 'retro ?synthesis', convergent]
+    points:
+      - "Hückel rule: planar cyclic conjugated with 4n+2 π electrons aromatic (benzene), 4n anti-aromatic (cyclobutadiene)."
+      - "Heck reaction: Pd-catalysed coupling of aryl/vinyl halide with alkene + base."
+      - "Cannizzaro: aldehydes without α-H (HCHO, PhCHO); aldol: with α-H (CH3CHO)."
+      - "Pyridine from acetylene + HCN (red-hot tube); no Friedel–Crafts – N lone pair complexes the Lewis acid and ring is electron-poor."
+      - "Retrosynthesis: disconnect target into synthons (Corey); convergent synthesis joins separately made fragments – higher overall yield."
+    mindmap:
+      Aromaticity: [Huckel, anti-aromatic]
+      Reactions: [Heck, Cannizzaro, aldol]
+      Strategy: [retrosynthesis, convergent synthesis]
+  - name: "Chemistry: physical"
+    mnemonic: "Order from the rate law, never from the equation: a first order reaction has a half life independent of concentration, a zero order one falls by a fixed amount each second. Le Chatelier in one line: the system shifts to undo whatever you did to it."
+    keywords: [first order, reaction, transport number, hittorf, haber, ammonia, specific heat, dulong]
+    points:
+      - "First order: t = (2.303/k) log(a/(a−x)); time for 99% = 2 × time for 90%."
+      - "Transport number: fraction of current carried by an ion; Hittorf method – concentration change near electrodes."
+      - "Haber process: exothermic, Δn < 0 → low temperature and high pressure favour NH3 (Le Chatelier); compromise 450 °C, 200 atm, Fe catalyst."
+      - "Dulong–Petit law: atomic mass × specific heat ≈ 6.4 cal/mol·K → approximate atomic mass."
+    mindmap:
+      Kinetics: [order, half-life]
+      Electrochemistry: [transport number]
+      Equilibrium: [Le Chatelier, Haber]

@@ -1,0 +1,658 @@
+"2021-176-q1":
+  "a": |
+    The **capability approach**, developed by **Amartya Sen** (and extended by Martha Nussbaum), sees poverty as **deprivation of basic capabilities**, not merely as low income.
+
+    - **Functionings** are the things a person values being and doing: being well nourished, healthy, educated, taking part in community life.
+    - **Capabilities** are the **real freedoms or opportunities** a person has to achieve these functionings.
+    - **Poverty = capability deprivation:** a person is poor if he or she lacks the freedom to lead a minimally decent life, for example cannot avoid hunger, illiteracy, early death or social exclusion.
+    - **Income is only a means.** The same income converts into different well-being for different people because of **conversion factors**: age, gender, disability, illness, location and social norms.
+
+    **Implications**
+    - Poverty is **multidimensional**; it led to the **Human Development Index** and the **Multidimensional Poverty Index** (health, education, living standards).
+    - Policy should expand freedoms: public health, schooling, food security, gender equality and political voice, not only raise incomes.
+    - **Kerala** is the classic example: high human capabilities at modest income.
+
+    **Limitations:** hard to choose and weight capabilities and to measure them.
+  "more":
+  - |
+    **In simple words:** A person is poor not just because the purse is empty, but because he or she cannot do the basic things of a good life: eat enough, stay healthy, read and write, live with dignity. Money helps, but the real test is what a person is actually able to be and do.
+  - |
+    **Hook:** **Sen: poverty = lack of capabilities (real freedoms), not just lack of income.** Functionings = beings and doings. Outcome: HDI and MPI.
+"2021-176-q2":
+  "a": |
+    **Gender responsive budgeting (GRB)** is the application of a gender perspective to the whole budget process so that public money promotes equality between women and men.
+
+    **Features**
+    1. **Not a separate budget for women:** it analyses how the general budget affects women and men differently.
+    2. **Covers the full cycle:** planning, allocation, implementation, monitoring, audit and impact assessment.
+    3. **Recognises different needs and roles**, including women's unpaid care work.
+    4. **Uses sex-disaggregated data** and gender analysis of beneficiaries.
+    5. **Covers both spending and revenue** (taxes, user charges).
+    6. **Tools:** gender-aware policy appraisal, beneficiary assessment, public expenditure incidence analysis, **gender budget statement**, gender audit and outcome budgeting.
+    7. **Institutional mechanism:** Gender Budget Cells in ministries and departments.
+    8. **Mainstreaming:** all sectors, including infrastructure and agriculture, are examined, not only "women's" departments.
+    9. **Accountability and transparency** of government commitments on gender equality (CEDAW, SDG 5).
+
+    **In India:** the Gender Budget Statement since 2005-06 (Part A: 100 % women-specific; Part B: at least 30 %). **Kerala** was a pioneer through the **Women Component Plan** (10 % of local plan funds) and publishes a gender and child budget.
+
+    **Limits:** it tends to become an accounting exercise without outcome tracking.
+  "more":
+  - |
+    **In simple words:** It means looking at every part of the budget and asking how it helps women and girls compared with men and boys. It is a way of planning and checking all spending, not a small separate budget for women.
+  - |
+    **Hook:** **GRB = gender lens on the whole budget.** India: GBS 2005-06 (Part A, Part B). Kerala: Women Component Plan 10 %.
+"2021-176-q3":
+  "a": |
+    **Panel data** (longitudinal data) are observations on the **same cross-sectional units** (individuals, households, firms, States, countries) **over several time periods**. It combines the **cross-section** dimension (i = 1 ... N) with the **time-series** dimension (t = 1 ... T).
+
+    **Example:** per capita income of the 14 districts of Kerala for each year from 2011 to 2020; NSSO or CMIE household panels.
+
+    **Types:** **balanced** (every unit observed in every period) and **unbalanced** (some observations missing); short panel (large N, small T) and long panel.
+
+    **Advantages**
+    - More observations, more variation, less collinearity and more efficient estimates.
+    - Controls for **unobserved individual heterogeneity** (factors that differ across units but are constant over time).
+    - Allows study of **dynamics** of change, such as movement in and out of poverty.
+
+    **Models:** pooled OLS, **fixed effects** and **random effects** models; the **Hausman test** helps choose between the last two.
+
+    **Problems:** attrition, costly collection and measurement errors.
+  "more":
+  - |
+    **In simple words:** Panel data follows the same people, firms or regions again and again over time. It is like taking a group photo of the same class every year, so you can see both how students differ from each other and how each one changes.
+  - |
+    **Hook:** **Panel = cross-section x time (same units).** Models: fixed effects, random effects; Hausman test decides.
+"2021-176-q4":
+  "a": |
+    **Net Present Value (NPV)** is the **difference between the present value of a project's future cash inflows and the present value of its cash outflows**, discounted at the required rate of return (cost of capital).
+
+    **NPV = Σ [Cₜ / (1 + r)ᵗ] - C₀**
+
+    where Cₜ = net cash inflow in year t, r = discount rate, C₀ = initial investment.
+
+    **Decision rule**
+    - **NPV > 0: accept** (the project adds value).
+    - NPV < 0: reject. NPV = 0: indifferent.
+    - Among mutually exclusive projects, choose the one with the **highest NPV**.
+
+    **Example:** investment Rs. 1,000; inflows Rs. 600 in each of two years; r = 10 %. PV = 600/1.1 + 600/1.21 = 545.5 + 495.9 = 1,041.4. **NPV = +41.4, accept.**
+
+    **Merits:** recognises the **time value of money**; considers all cash flows over the whole life; consistent with wealth maximisation; NPVs are additive.
+
+    **Limitations:** needs a correct discount rate; an absolute measure that may mislead when projects differ in size or life; cash flow forecasts are uncertain.
+
+    For public projects the same method is applied with social benefits and costs and a social discount rate (economic NPV).
+  "steps":
+  - "**Step 1.** List the cash flows year by year."
+  - "**Step 2.** Discount each inflow: Cₜ / (1 + r)ᵗ."
+  - "**Step 3.** Add the present values."
+  - "**Step 4.** Subtract the initial investment."
+  - "**Step 5.** Accept if the result is positive."
+  "more":
+  - |
+    **In simple words:** A rupee received next year is worth less than a rupee today. NPV converts all future earnings of a project into today's rupees and subtracts the cost. If something is left over, the project is worth doing.
+  - |
+    **Hook:** **NPV = PV of inflows - PV of outflows. Positive: accept.**
+"2021-176-q5":
+  "a": |
+    **Per capita GNP** = Gross National Product / population. It is the most widely used single indicator of development; the World Bank classifies countries by per capita GNI.
+
+    **Merits**
+    - Simple, quantifiable and available for all countries and years.
+    - Shows the average command over goods and services and adjusts for population size.
+    - Generally correlated with better health, education and living standards.
+    - Useful for international and inter-temporal comparison (especially at purchasing power parity).
+
+    **Weaknesses**
+    1. **Ignores distribution:** an average hides inequality and poverty; growth may benefit a few.
+    2. **Ignores composition of output:** arms and luxury goods count the same as food and schools.
+    3. **Excludes non-market activity:** household and care work (mostly by women), subsistence production, the informal economy.
+    4. **Ignores environmental cost:** depletion of resources and pollution raise GNP while reducing welfare.
+    5. **Not a measure of quality of life:** health, literacy, freedom, security and leisure are left out. Kerala and Sri Lanka show high human development at low income, while some oil-rich countries show the reverse.
+    6. **Measurement problems:** exchange rate distortions, price differences, unreliable data, population estimates.
+    7. Says nothing about sustainability or structural change.
+
+    **Alternatives and supplements:** PQLI (Morris), **HDI** (UNDP), **Multidimensional Poverty Index**, Gender Development Index, Green GDP, Gross National Happiness, SDG indices.
+
+    **Evaluation:** per capita GNP is a **necessary but not sufficient** indicator. It measures economic growth, a means; development is the expansion of people's capabilities (Sen). It should be used with distributional, social and environmental indicators.
+  "more":
+  - |
+    **In simple words:** Per capita GNP is the country's total income divided by its people. It is easy to use, but an average can hide the fact that a few are rich and many are poor, and it says nothing about health, education or damage to nature. So it is a useful start but not the full picture of development.
+  - |
+    **Hook:** **Per capita GNP: good for growth, blind to Distribution, Unpaid work, Environment and Quality of life ("DUEQ").** Use with HDI and MPI.
+"2021-176-q6":
+  "a": |
+    In a federation, resources and responsibilities are divided between levels of government. Two kinds of fiscal imbalance arise.
+
+    **Vertical fiscal imbalance (VFI)**
+    - A **mismatch between the revenue powers and the expenditure responsibilities of different levels**: the Centre has the more buoyant taxes (income tax, corporation tax, customs, and now a share of GST), while States carry most development and welfare spending.
+    - In India, States raise about **37-38 % of total revenue but incur about 60-62 % of total expenditure**.
+    - GST deepened it by removing States' independent tax powers; cesses and surcharges, which are not shared, widen it further.
+
+    **Horizontal fiscal imbalance (HFI)**
+    - **Differences among States** in their **fiscal capacity** (tax base, per capita income) and in **cost of providing services** and needs (population, area, terrain, backwardness).
+    - Richer States such as Maharashtra can raise far more per head than Bihar or the north-eastern States, so equal services are not possible without transfers.
+
+    **Mechanisms to correct them**
+    1. **Finance Commission (Article 280):** recommends the States' share in the divisible pool of central taxes (**vertical**: 42 % by the 14th FC, 41 % by the 15th FC) and its distribution among States by a formula (**horizontal**: income distance, population, area, forest, demographic performance, tax effort), plus grants under Article 275 (revenue deficit grants).
+    2. **Centrally Sponsored Schemes** and central sector transfers.
+    3. **GST Council** and compensation.
+    4. Borrowing limits under Article 293.
+
+    **Issues**
+    - **Equity versus efficiency:** heavy equalisation supports poorer States but better-performing States (southern States including Kerala) complain of being penalised for population control and better governance (2011 census issue).
+    - Rising cesses shrink the divisible pool, so effective devolution is about 30-32 % of gross tax revenue.
+    - Tied grants reduce State autonomy.
+    - A third tier of imbalance exists between States and local bodies (State Finance Commissions).
+
+    **Conclusion:** vertical imbalance is corrected by sharing, and horizontal imbalance by equalising transfers; a balance has to be kept between need, equity and incentive.
+  "more":
+  - |
+    **In simple words:** Vertical imbalance: the Centre collects most of the money while States do most of the spending. Horizontal imbalance: some States are rich and some poor, so they cannot give the same services. The Finance Commission fixes the first by giving States a share of central taxes and the second by giving poorer States a bigger share.
+  - |
+    **Hook:** **Vertical = Centre vs States (tax share 41 %). Horizontal = State vs State (formula: income distance etc.).** Both handled under Article 280.
+"2021-176-q7":
+  "a": |
+    Kerala, India's first fully digitally literate State (Akshaya origin, 2002), has built e-governance through the **Kerala State IT Mission (KSITM)**.
+
+    **Infrastructure**
+    - **KSWAN** (State Wide Area Network), **State Data Centres**, and **K-FON** (Kerala Fibre Optic Network), which treats internet access as a right and gives free connections to poor households.
+    - Free public Wi-Fi (K-Fi).
+
+    **Citizen service delivery**
+    - **Akshaya centres:** common service centres in every panchayat and ward for e-literacy and services.
+    - **e-District:** online certificates (income, caste, nativity, possession) from the Revenue Department.
+    - **FRIENDS** Janasevana Kendrams: single-window bill payment.
+    - **e-Sevanam** portal and **m-Sevanam / m-Keralam** mobile apps bringing hundreds of services together.
+    - **K-SMART** (2024): unified platform for local body services such as birth, death and marriage registration, building permits, property tax and trade licences (replacing ILGMS and Sevana).
+
+    **Internal government processes**
+    - **e-Office** in the Secretariat, collectorates and directorates.
+    - **SPARK** (service and payroll), **Integrated Financial Management System and e-Treasury**, **BiMS**, e-Procurement, **PRICE** (public works estimates).
+    - **Sulekha** (plan monitoring), **Sanchaya** (revenue) and **Saankhya** (accounting) for local bodies by the Information Kerala Mission.
+
+    **Sectoral**
+    - **ReLIS** and e-Rekha (land records), PEARL (registration), **e-Health** (electronic health records, e-Sanjeevani), **KITE / Hi-Tech school** project and Sampoorna in education, Vahan-Sarathi in transport, e-PoS in ration shops, KSEB and KWA online services, **Pol-App** of the police.
+
+    **Grievance and transparency**
+    - **Chief Minister's Public Grievance Redressal System (CMO portal)**, RTI online, open data portal, Kerala GIS (K-GIS).
+
+    **Assessment:** high rankings in national e-service delivery assessments. Challenges: integration of departmental silos, data privacy and cybersecurity, digital divide among the elderly and tribal areas, and process re-engineering rather than mere computerisation.
+  "more":
+  - |
+    **In simple words:** Kerala lets people get certificates, pay bills, register births and apply for permits online or at the neighbourhood Akshaya centre. Inside government, files, salaries and treasury payments are computerised. K-FON brings internet to every house, and K-SMART puts all local body services in one app.
+  - |
+    **Hook:** **A-F-E-K**: Akshaya, FRIENDS, e-District / e-Office, K-FON / K-SMART. Agency: KSITM; local bodies: IKM.
+"2021-176-q8":
+  "a": |
+    In **non-probability sampling**, units are selected by the **judgment or convenience of the investigator**, not by chance. The probability of any unit being selected is unknown, so sampling error cannot be measured and results cannot be generalised with statistical confidence.
+
+    **Methods**
+    1. **Convenience (accidental) sampling:** units that are easiest to reach are taken, for example interviewing shoppers at a mall. Cheap and quick, but highly biased.
+    2. **Purposive (judgment) sampling:** the researcher deliberately selects units considered typical or knowledgeable, for example expert opinion surveys. Useful for small samples and case studies; depends on the researcher's skill.
+    3. **Quota sampling:** the population is divided into groups (age, sex, income) and a **quota** is fixed for each; interviewers then choose respondents freely within the quota. It is the non-random counterpart of stratified sampling, common in market and opinion research.
+    4. **Snowball (chain-referral) sampling:** initial respondents refer others; used for **hidden or hard-to-reach groups** such as migrants or drug users.
+    5. **Voluntary (self-selected) sampling:** people choose to respond, as in online polls.
+    6. Others: expert sampling, sequential sampling, and (among newer ones) respondent-driven sampling.
+
+    **Merits:** economical, fast, needs no sampling frame, suitable for exploratory and qualitative research.
+
+    **Demerits:** selection bias, no measure of precision, unrepresentative results.
+
+    **Contrast:** probability methods (simple random, systematic, stratified, cluster, multi-stage) give every unit a known chance of selection.
+  "more":
+  - |
+    **In simple words:** Here the researcher picks people without using a lottery-like method: whoever is nearby, whoever seems suitable, a fixed number from each group, or friends of friends. It is quick and cheap, but you cannot be sure the sample truly represents everyone.
+  - |
+    **Hook:** **C-P-Q-S**: Convenience, Purposive, Quota, Snowball. No randomness, so no measurable sampling error.
+"2021-176-q9":
+  "a": |
+    The **3 R's** are **Reduce, Reuse and Recycle**, the core of the **waste management hierarchy**, listed in order of priority.
+
+    1. **Reduce (most preferred):** produce less waste at source. Avoid single-use plastics and excess packaging, buy only what is needed, choose durable goods, practise green protocol at events.
+    2. **Reuse:** use an item again for the same or another purpose instead of throwing it away. Cloth bags, glass bottles, steel plates, repair and refurbishing, donating old clothes and books, swap shops.
+    3. **Recycle:** process waste into new raw material or products. Paper, glass, metal and plastics through material recovery facilities; **composting or biogas** from biodegradable waste; e-waste recovery.
+
+    **Why they matter**
+    - Conserve natural resources and energy.
+    - Cut pollution and greenhouse gases (methane from dumps).
+    - Reduce the volume going to landfills and the cost to local bodies.
+    - Create jobs in collection, repair and recycling; support a **circular economy**.
+
+    **Extended versions:** Refuse and Recover (energy from waste) make 5 R's; disposal in a sanitary landfill is the last resort.
+
+    **Kerala:** decentralised source-level management under Haritha Keralam and Suchitwa Mission: segregation at home, composting, **Haritha Karma Sena** collecting non-biodegradables, and Clean Kerala Company for recycling.
+  "more":
+  - |
+    **In simple words:** First, make less rubbish. Second, use things again. Third, turn what is left into something new. Only what still remains should be thrown away.
+  - |
+    **Hook:** **Reduce > Reuse > Recycle** (in that order of preference). Kerala: Haritha Karma Sena.
+"2021-176-q10":
+  "a": |
+    The **Tenth WTO Ministerial Conference** was held at **Nairobi, Kenya, in December 2015**, the first in Africa. It adopted the "Nairobi Package".
+
+    **Decisions on agriculture**
+    1. **Export competition:** developed countries to **eliminate farm export subsidies immediately** (with a few exceptions); developing countries by **2018**, with flexibility for **marketing and transport subsidies (Article 9.4) till 2023**.
+    2. **Public stockholding for food security:** reaffirmed the Bali **"peace clause"** (2013) and the General Council decision of 2014; members agreed to negotiate a **permanent solution**, but none was reached.
+    3. **Special Safeguard Mechanism (SSM)** for developing countries: only an agreement to continue negotiations.
+    4. **Cotton** and preferential rules for least developed countries.
+    5. The declaration recorded, for the first time, **division on reaffirming the Doha Development Agenda**, opening the door to "new issues".
+
+    **Implications for India**
+    *Negative*
+    - **No permanent solution on public stockholding:** India's procurement at minimum support price for the Public Distribution System and the **National Food Security Act, 2013** remains protected only by the interim peace clause. The subsidy limit of 10 % of the value of production, calculated at outdated 1986-88 reference prices, remains a threat.
+    - **No SSM:** Indian farmers stay exposed to import surges and price falls of subsidised foreign produce.
+    - **Loss of export subsidy flexibility** after 2023 affects exports of sugar, rice and others that depend on transport and marketing support (later WTO disputes on sugar).
+    - The huge **domestic support** of rich countries (Green Box) was left untouched.
+    - Weakening of the Doha Round reduced developing countries' bargaining power.
+
+    *Positive*
+    - Ending rich countries' export subsidies removes one distortion in world markets.
+    - The peace clause continues indefinitely, so India's food programmes can go on, subject to notification and transparency conditions.
+
+    **Conclusion:** Nairobi gave India little on its core demands. India must keep pressing for a permanent solution on stockholding (as at Buenos Aires 2017, Geneva 2022 and Abu Dhabi 2024) while shifting support toward WTO-compatible forms such as direct income support and investment.
+  "more":
+  - |
+    **In simple words:** At Nairobi in 2015, countries agreed to end export subsidies on farm goods. But India did not get what it wanted most: a permanent guarantee that it can buy grain from farmers at support prices for its ration system, and a tool to stop sudden floods of cheap imports. So India's food security programme stands on a temporary protection only.
+  - |
+    **Hook:** **Nairobi 2015 (MC10): export subsidies out; public stockholding and SSM left unresolved; Doha weakened.**
+"2021-176-q11":
+  "a": |
+    **Framework:** since the **Monetary Policy Framework Agreement (February 2015)** and the amendment of the **RBI Act in 2016**, India follows **flexible inflation targeting**, as recommended by the **Urjit Patel Committee (2014)**.
+
+    - The target is **CPI (Combined) inflation of 4 % with a band of +/- 2 %** (2 % to 6 %), fixed by the Government in consultation with the RBI every five years (renewed for 2021-26 and thereafter).
+    - The six-member **Monetary Policy Committee (MPC)** sets the repo rate to achieve it.
+    - **Failure** is defined as inflation outside the band for **three consecutive quarters**; the RBI must then report reasons and remedies to the Government (as happened in 2022).
+
+    **Role of CPI**
+    1. **Nominal anchor:** CPI replaced the WPI as the key measure. It reflects retail prices paid by households, includes services, and shapes inflation expectations and wage demands.
+    2. **Guide to policy rates:** forecasts of CPI inflation decide the repo rate and the stance.
+    3. **Real interest rate** for savers is judged against CPI.
+    4. **Communication and accountability:** a clear, public number improves transparency and credibility.
+
+    **Evaluation: strengths**
+    - Average inflation fell and became less volatile after 2016; expectations were better anchored.
+    - Rule-based policy raised the RBI's credibility.
+
+    **Limitations**
+    - **Food and beverages have about 46 % weight** in the CPI; food and fuel prices are driven by **supply shocks** (monsoon, global oil) that the repo rate cannot control.
+    - Divergence between CPI and WPI and between headline and **core** inflation complicates decisions.
+    - Weak **transmission** of policy rates to lending rates.
+    - Possible **growth sacrifice** if rates are kept high against supply-side inflation.
+    - Outdated base year (2012) and consumption basket (a revision is under way).
+    - Suggestions: target core inflation, widen the band, or give more weight to growth; the Economic Survey 2023-24 suggested excluding food.
+
+    **Conclusion:** CPI has given Indian monetary policy a clear and credible anchor, but its food-heavy composition means monetary policy needs support from fiscal and supply-side management.
+  "more":
+  - |
+    **In simple words:** The RBI's main job now is to keep consumer prices rising at about 4 % a year, within 2 to 6 %. The CPI is the yardstick: if it rises too fast, the RBI raises interest rates. This has made policy clearer, but since almost half the CPI is food, whose price depends on rain and supply, interest rates alone cannot always control it.
+  - |
+    **Hook:** **CPI target 4 % (+/- 2 %), MPC of 6, failure = 3 quarters outside band.** Weak spot: food is 46 % of CPI.
+"2021-176-q12":
+  "a": |
+    The **People's Plan Campaign (Janakeeyasoothranam)** was launched in Kerala on **17 August 1996** by the Left Democratic Front government during the Ninth Plan, to make the 73rd and 74th Amendments real.
+
+    **Key features**
+    1. **Big-bang fiscal devolution:** **35-40 % of the State's plan outlay** was handed to local bodies, mostly as **untied grants**, with freedom to prepare their own plans.
+    2. **Campaign mode:** mass mobilisation led by the State Planning Board (I. S. Gulati, T. M. Thomas Isaac), with the Kerala Sasthra Sahithya Parishad; about one lakh volunteers and resource persons trained.
+    3. **Participatory, bottom-up planning in phases:**
+       - **Grama Sabhas** to identify needs;
+       - **development seminars** and **development reports** for every local body;
+       - **task forces** (now working groups) to prepare projects;
+       - plan finalisation by elected bodies;
+       - plans of higher tiers integrating those below;
+       - appraisal by **Voluntary Technical Corps** and approval by the **District Planning Committee**.
+    4. **Devolution of functions, functionaries and funds** together, on the principle of **subsidiarity**; transfer of institutions such as schools, health centres and Krishi Bhavans; reforms following the **Sen Committee**.
+    5. **Sectoral norms:** shares for productive, service and infrastructure sectors.
+    6. **Social justice:** **Women Component Plan (10 %)**, Scheduled Caste Sub Plan and Tribal Sub Plan at the local level; special plans for the aged, children and disabled.
+    7. **Transparency and accountability:** beneficiary selection by Grama Sabha with published criteria, **beneficiary committees** instead of contractors, social audit, right to information, Ombudsman.
+    8. **Neighbourhood groups and Kudumbashree (1998)** grew out of it.
+
+    **Achievements:** housing, sanitation, drinking water, roads, improved public health and school facilities; empowerment of women and marginalised groups; a culture of local planning admired worldwide.
+
+    **Shortcomings:** weak results in agriculture and industry, small and scattered projects, declining participation, bureaucratic resistance, politicisation and poor integration.
+
+    Later phases: Kerala Development Plan (2002), People's Plan in the 11th Plan, and the second-generation "Nava Keralam" people's plan (2017).
+  "more":
+  - |
+    **In simple words:** In 1996 Kerala gave more than a third of its plan money straight to panchayats and municipalities and asked ordinary people, through Grama Sabhas, to decide how to use it. Volunteers and experts helped turn people's needs into projects. It made local government real and gave women and weaker groups a say.
+  - |
+    **Hook:** **People's Plan: 17 August 1996, 35-40 % of plan funds, Grama Sabha first, Women Component Plan 10 %.**
+"2021-176-q13":
+  "a": |
+    **Meaning of pro-cyclicality:** fiscal policy is **pro-cyclical** when it **amplifies the business cycle**: governments spend more or cut taxes in booms and cut spending or raise taxes in slowdowns. Sound policy should be **counter-cyclical**: support demand in a downturn and build buffers in good times.
+
+    **Why fiscal rules can be pro-cyclical**
+    - Rules that fix a **numerical ceiling on the headline fiscal deficit as a percentage of GDP** ignore the state of the economy.
+    - In a **slowdown**, revenue falls automatically and the deficit ratio rises. To meet the target the government must **cut expenditure** (usually capital expenditure) or raise taxes, which deepens the slowdown.
+    - In a **boom**, buoyant revenue makes the target easy, so there is no pressure to save; spending rises and overheats the economy.
+    - Debt-to-GDP targets behave the same way, since the denominator shrinks in a recession.
+
+    **The FRBM framework after the 2018 amendment (Finance Act, 2018, following the N. K. Singh Committee, 2017)**
+    - **Fiscal deficit of 3 % of GDP** as the main operational target (by 2020-21).
+    - **Debt as the anchor:** general government debt **60 % of GDP** (Centre 40 %, States 20 %) by 2024-25.
+    - The **revenue deficit target was dropped** and the idea of effective revenue deficit removed as a target.
+    - **Escape clause (Section 4(2)):** deviation of up to **0.5 % of GDP** allowed for national security, war, national calamity, collapse of agriculture, **structural reforms with unanticipated fiscal implications**, or a **decline in real output growth of at least 3 percentage points** below the average of the previous four quarters.
+    - A corresponding buoyancy clause when growth is 3 points above average.
+    - The proposed independent **Fiscal Council was not created**.
+
+    **Comment**
+    - The targets remain **headline, not cyclically adjusted**, so the bias toward pro-cyclicality stays. In the 2019 slowdown the pressure to meet targets led to expenditure compression and off-budget borrowing.
+    - The escape clause adds some counter-cyclical room, but **0.5 % is too small** and the trigger too strict. In **2020-21 (COVID-19)** the deficit rose to 9.2 % and the rules had to be set aside altogether.
+    - Dropping the revenue deficit target weakens the **quality** of adjustment; cuts tend to fall on capital spending, which hurts growth.
+    - For States, the 3 % of GSDP limit with central control of borrowing (Article 293) is strongly pro-cyclical, since States cannot print money and GST leaves them little tax flexibility.
+
+    **Way forward**
+    - Target the **structural (cyclically adjusted) balance** or use an **expenditure rule**.
+    - A wider, well-defined escape clause with a return path; an independent fiscal council.
+    - Protect capital expenditure (golden rule) and build stabilisation funds in good years.
+    - Since 2021 the Centre has moved toward a glide path (below 4.5 % by 2025-26) and a **debt-to-GDP path** from 2026-27, which gives more flexibility.
+
+    **Conclusion:** fiscal rules bring discipline and credibility, but rigid numerical ceilings can make policy pro-cyclical. The 2018 amendment recognised the problem through an escape clause, yet did so only partially.
+  "more":
+  - |
+    **In simple words:** A rule that says "the deficit must never cross 3 %" sounds prudent. But in a bad year tax income falls, so to obey the rule the government must cut spending just when the economy needs support, making the bad year worse. The 2018 FRBM changes allowed only a small half-percent relaxation in such times, which is why the comment holds.
+  - |
+    **Hook:** **Fixed deficit ceiling + falling revenue = forced spending cuts in a slump = pro-cyclical.** FRBM 2018: 3 % deficit, 40 % central debt, escape clause 0.5 %.
+"2021-176-q14":
+  "a": |
+    **Competitive federalism** is the idea that **States compete with one another**, and with the Centre, to attract investment, improve governance and deliver better public services, so that good performers are rewarded and others are spurred to reform. It complements **cooperative federalism**, where the Centre and States work together. NITI Aayog (set up on 1 January 2015 in place of the Planning Commission) promotes both as the "Team India" approach.
+
+    **How NITI Aayog promotes it**
+    1. **Ranking States through indices** to "name, fame and shame":
+       - Health Index, **School Education Quality Index**, **SDG India Index**;
+       - Composite Water Management Index, **India Innovation Index**, Export Preparedness Index, State Energy and Climate Index, Fiscal Health Index;
+       - Ease of Doing Business rankings (with DPIIT) and logistics rankings.
+    2. **Aspirational Districts Programme (2018)** and Aspirational Blocks: 112 backward districts ranked monthly on real-time data through the "Champions of Change" dashboard, with competition among districts.
+    3. **Performance-linked incentives:** additional funds or borrowing space for States that reform (power sector, urban local bodies, ease of business, one nation one ration card).
+    4. **Sharing best practices** and model laws (agricultural marketing, land leasing, labour) that States can adopt to become more attractive.
+    5. **Greater fiscal autonomy:** following the 14th Finance Commission's 42 % devolution and the rationalisation of Centrally Sponsored Schemes, States design their own strategies.
+    6. Sector challenges such as Swachh Survekshan and the Smart Cities challenge reflect the same method.
+
+    **How it helps balanced development**
+    - Laggard States see clear benchmarks and learn from leaders; the focus on aspirational districts targets regional gaps directly.
+    - Competition improves the investment climate (single-window clearance, land banks, investor summits).
+    - Data-based governance raises accountability to citizens.
+
+    **Limitations**
+    - **Unequal starting points:** richer and coastal States have advantages in infrastructure and skills, so competition may **widen regional disparities**.
+    - A **"race to the bottom"** in tax concessions, labour and environmental standards.
+    - NITI Aayog has **no power to allocate funds**, unlike the Planning Commission; rankings may reward data management.
+    - Index design and data quality are contested; one size does not fit all.
+    - Central schemes and GST reduce States' real room to compete.
+
+    **Conclusion:** competitive federalism can energise States, but for **balanced** development it must be combined with **cooperative federalism and equalising transfers**, with special support to weaker States and districts.
+  "more":
+  - |
+    **In simple words:** NITI Aayog ranks States on health, schooling, water, innovation and more. No State wants to be at the bottom, so each tries to improve and to attract investors. This healthy race lifts standards, but poorer States need extra help or they will fall further behind.
+  - |
+    **Hook:** **Competitive federalism = rank, reward, replicate.** Tools: indices (Health, SDG, SEQI), Aspirational Districts. Must pair with cooperative federalism.
+"2021-176-q15":
+  "a": |
+    **Demographic profile (Census 2011 and later estimates)**
+    - **Population:** 3.34 crore (2.76 % of India); about 3.5 crore now.
+    - **Growth:** decadal growth **4.9 %**, the lowest among major States; **total fertility rate 1.7-1.8**, below replacement since the late 1980s; Pathanamthitta and Idukki recorded negative growth.
+    - **Density:** 860 per sq km, among the highest.
+    - **Sex ratio:** **1,084 females per 1,000 males**, the highest in India; child sex ratio 964.
+    - **Literacy:** **94 %** (male 96.1, female 92.1), the highest.
+    - **Mortality:** infant mortality about 6 per 1,000 and **life expectancy about 75 years** (women 78), comparable to developed countries; low maternal mortality.
+    - **Ageing:** people aged 60+ were 12.6 % in 2011 and are about **16-17 % now**, the highest share in India, projected to exceed 20 % by 2031.
+    - **Urbanisation:** 47.7 % urban with a rural-urban continuum.
+    - **Migration:** over 20 lakh emigrants, mainly in the Gulf; about 30 lakh or more in-migrant "guest workers" from other States.
+    - Religious composition: Hindu 54.7 %, Muslim 26.6 %, Christian 18.4 %.
+
+    Kerala is in the **final stage of demographic transition**, reached at low income (the "Kerala model").
+
+    **Socio-economic implications**
+    1. **Ageing:** rising demand for pensions, geriatric and palliative care, and old-age homes; more widows and elderly living alone; higher dependency ratio; heavy burden of non-communicable diseases.
+    2. **Shrinking young workforce:** the demographic dividend is closing; labour shortages in agriculture, construction and services are filled by migrant workers, raising issues of their welfare and integration.
+    3. **Education:** falling school enrolment and "uneconomic" schools; the challenge shifts from access to quality and higher education. Many students now migrate abroad.
+    4. **Educated unemployment**, especially among women: female work participation is low despite high education.
+    5. **Remittance economy:** high consumption, construction and services; land price rise; vulnerability to Gulf shocks and return migration.
+    6. **Fiscal stress:** large committed expenditure on salaries, pensions and welfare with a narrow production base.
+    7. **Health transition:** lifestyle diseases, mental health, and high private out-of-pocket spending.
+    8. **Housing and land pressure:** high density, conversion of paddy land, environmental strain.
+    9. **Political representation and devolution:** the low population share reduces Kerala's share of central tax devolution and may reduce parliamentary seats after delimitation.
+    10. **Positive side:** high human development, women's status in health and education, and scope for a "silver economy" and knowledge economy.
+
+    **Policy needs:** active ageing and care economy, skilling and high-value jobs to retain youth, higher women's employment, and migrant welfare.
+  "more":
+  - |
+    **In simple words:** Kerala has few births, long lives, more women than men and almost everyone can read. This is like a rich country. But it means many old people to care for, fewer young workers, empty classrooms, dependence on Gulf money and workers from other States, and a strain on government finances.
+  - |
+    **Hook:** **Kerala: TFR 1.7, sex ratio 1,084, literacy 94 %, life expectancy 75, 60+ about 17 %.** Theme: "ageing before getting rich".
+"2021-176-q16":
+  "a": |
+    **Kudumbashree** ("prosperity of the family") is Kerala's **State Poverty Eradication Mission**, launched on **17 May 1998** with NABARD support, working through the local self-governments.
+
+    **Structure:** a three-tier community organisation of women:
+    - **Neighbourhood Groups (NHGs / Ayalkoottam)** of 10-20 women;
+    - **Area Development Societies (ADS)** at ward level;
+    - **Community Development Societies (CDS)** at panchayat or municipal level.
+
+    About **46 lakh women in over 3 lakh NHGs** make it one of the largest women's networks in the world. It is the State's nodal agency for NRLM and NULM.
+
+    **Role in women's empowerment**
+
+    **1. Economic**
+    - **Thrift and credit:** weekly savings and internal lending free women from money-lenders; **bank linkage** gives credit at low interest.
+    - **Micro-enterprises:** Amrutham Nutrimix, cafes and **Janakeeya hotels**, tailoring units, IT units, Kerala Chicken, the Kudumbashree bazaar.
+    - **Collective farming:** over 70,000 joint liability groups cultivate leased land.
+    - Work in MGNREGA (as mates), **Haritha Karma Sena** for waste collection, catering, Kochi Metro and Water Metro staffing.
+    - Own income raises women's say in household decisions.
+
+    **2. Social**
+    - Mobility and confidence: women leave the home for weekly meetings.
+    - **Gender self-learning**, **Snehitha gender help desks**, vigilant groups, crime mapping against violence.
+    - **Destitute rehabilitation (Asraya, now Agathirahitha Keralam)**, BUDS schools for mentally challenged children, Balasabha for children, elderly and tribal special projects.
+    - **Auxiliary groups** (2021) for young women aged 18-40.
+
+    **3. Political**
+    - NHG members participate in **Grama Sabhas** and prepare micro-plans; the CDS plan is integrated with the panchayat plan.
+    - Kudumbashree has become a **training ground for leadership**: a large share of women elected to local bodies under 50 % reservation come from it.
+
+    **4. Community service:** flood relief (2018), COVID community kitchens, loans under the CM's helping hand scheme.
+
+    **Critical assessment**
+    - Enterprises are often **small, low-return and low-technology**; incomes are supplementary.
+    - Burden of unpaid or underpaid work for government programmes ("feminisation of responsibility").
+    - Political capture and loan stress in some units; the poorest and SC/ST women are sometimes left out of leadership.
+    - Limited change in patriarchal norms at home.
+
+    **Conclusion:** by combining **microfinance, enterprise and local governance**, Kudumbashree has given women income, voice and public presence. The next step is scaling up to higher-value enterprises and deeper gender equality.
+  "more":
+  - |
+    **In simple words:** Kudumbashree brings women of a neighbourhood together to save money, take small loans and start small businesses or group farming. Meeting every week gives them confidence, income and a voice in the panchayat. Many women leaders in Kerala's local bodies began in these groups.
+  - |
+    **Hook:** **Kudumbashree: 17 May 1998; NHG, ADS, CDS; thrift, enterprise, voice.** Three E's: Economic, social (Esteem), Electoral empowerment.
+"2021-176-q17":
+  "a": |
+    **Concept:** **inclusive growth** is economic growth that is **broad-based across sectors and regions, creates productive employment, and gives all sections of society the opportunity to participate in and benefit from it**. It is concerned with both the **pace and the pattern** of growth. It goes beyond "trickle-down" and beyond redistribution: people must contribute to growth as well as share its fruits. UNDP, the World Bank and the OECD stress equality of opportunity and access.
+
+    **Dimensions:** poverty reduction, employment, agriculture and rural development, social sector (health, education), regional balance, social justice for SCs, STs, minorities and women, financial inclusion, and environmental sustainability.
+
+    **Need in India:** high growth after 1991 came with persistent poverty, jobless growth, agrarian distress, regional and social disparities and rising inequality.
+
+    **Evolution of the strategy**
+    - Earlier plans: "growth with social justice", Garibi Hatao.
+    - **Eleventh Plan (2007-12): "Faster and More Inclusive Growth"**; **Twelfth Plan (2012-17): "Faster, More Inclusive and Sustainable Growth"**.
+    - NITI Aayog: "Sabka Saath, Sabka Vikas"; SDGs' "leave no one behind".
+
+    **Strategies and measures**
+
+    **1. Employment and livelihood**
+    - **MGNREGA (2005):** 100 days of guaranteed wage work.
+    - National Rural and Urban Livelihood Missions (self-help groups), PM Mudra Yojana, Stand-Up India, Skill India, PM Vishwakarma, production-linked incentives, MSME support.
+
+    **2. Agriculture and rural development**
+    - PM-KISAN income support, minimum support prices, PM Fasal Bima Yojana, e-NAM, Kisan Credit Card, irrigation (PMKSY).
+    - Rural infrastructure: PM Gram Sadak Yojana, rural electrification (Saubhagya), PM Awas Yojana, Jal Jeevan Mission, Swachh Bharat.
+
+    **3. Food and social security**
+    - **National Food Security Act (2013)** and PM Garib Kalyan Anna Yojana; ICDS and PM POSHAN (mid-day meal).
+    - Pensions (NSAP, Atal Pension Yojana), insurance (PMJJBY, PMSBY), e-Shram and labour codes for unorganised workers.
+
+    **4. Human development**
+    - **Right to Education Act (2009)**, Samagra Shiksha, NEP 2020, scholarships.
+    - National Health Mission, **Ayushman Bharat** (PM-JAY and health and wellness centres).
+
+    **5. Financial inclusion**
+    - **PM Jan Dhan Yojana**, the **JAM trinity** (Jan Dhan, Aadhaar, Mobile), **Direct Benefit Transfer**, UPI, priority sector lending, payments banks.
+
+    **6. Social justice and empowerment**
+    - Reservations, SC and ST sub-plans, Forest Rights Act, PESA, minority programmes, Beti Bachao Beti Padhao, Ujjwala, women's reservation in local bodies and (2023) legislatures.
+
+    **7. Regional balance**
+    - Finance Commission transfers, **Aspirational Districts Programme**, North-East and hill area schemes, industrial corridors.
+
+    **8. Rights-based approach and governance**
+    - Right to Information, right to work, food and education; decentralisation through the 73rd and 74th Amendments; digital public infrastructure.
+
+    **Assessment**
+    - *Gains:* multidimensional poverty fell sharply (about 24.8 crore people left it between 2013-14 and 2022-23, according to NITI Aayog); near-universal bank accounts, electricity, sanitation and schooling.
+    - *Gaps:* wealth and income inequality at high levels, unemployment and low-quality informal jobs, low female labour participation, malnutrition, learning deficits, regional divergence and agrarian stress.
+
+    **Way forward:** labour-intensive manufacturing, higher public spending on health and education, skilling, urban employment support, women's workforce participation, strengthening local governments and climate-resilient development.
+
+    **Conclusion:** inclusive growth makes growth a means to human well-being; India's strategy has moved from welfare to rights and empowerment, but job creation and quality of services remain the test.
+  "more":
+  - |
+    **In simple words:** Inclusive growth means the economy grows and everyone gets a fair chance to take part and benefit: the poor, villagers, women and backward regions. India tries to do this by guaranteeing rural work, cheap food grains, schooling and health cover, bank accounts for all, support to farmers and special help for weaker groups and backward districts.
+  - |
+    **Hook:** **Inclusive growth = growth + opportunity for all.** Plans: 11th ("faster and more inclusive"), 12th (+ sustainable). Tools: MGNREGA, NFSA, RTE, Ayushman, JAM.
+"2021-176-q18":
+  "a": |
+    Migration is the single most important force shaping Kerala's labour market. It works in **three directions**: emigration abroad, out-migration to other States, and in-migration of workers from other States.
+
+    **1. Emigration (mainly to the Gulf)**
+    - Began on a large scale in the 1970s oil boom. The **Kerala Migration Surveys** of the Centre for Development Studies (K. C. Zachariah, S. Irudaya Rajan) put emigrants at about **21 lakh in 2018 and about 22 lakh in 2023**, nearly 90 % in the Gulf earlier, with a recent shift to Europe, North America and Australia and a sharp rise in **student migration**.
+    - **Remittances** were about Rs. 85,000 crore in 2018 and over **Rs. 2 lakh crore in 2023**, far above the State's revenue receipts and about a fifth to a quarter of State income.
+
+    **Effects on the labour market**
+    - **Safety valve for unemployment:** it absorbed surplus, especially educated and semi-skilled, labour that the weak domestic production base could not employ.
+    - **Rise in wages:** withdrawal of workers and remittance-led demand pushed Kerala's wages to the highest in India; the **reservation wage** rose and local youth became unwilling to do manual work.
+    - **Sectoral shift:** remittances fuelled construction, trade, transport, health, education and banking; the economy became service-dominated (tertiarisation) while agriculture and manufacturing stagnated ("Dutch disease" features).
+    - **Skill formation:** demand for nursing, technical and language training; a migration-oriented education system.
+    - **Women:** more "Gulf wives" managing households, but women's own work participation stayed low; nurses are a major female migrant stream.
+    - **Brain drain** and, with student migration, loss of young people.
+
+    **2. Return migration**
+    - Gulf nationalisation policies (Nitaqat), the 2008 crisis, oil price falls and **COVID-19** (about 15 lakh returned) bring back workers who are often middle-aged and low-skilled. Reintegration, re-skilling and self-employment (NORKA's NDPREM, Dream Kerala) become labour market issues; unemployment and household distress rise.
+
+    **3. In-migration (replacement migration)**
+    - Labour shortage and high wages attract an estimated **25-35 lakh inter-State migrant workers** ("guest workers") from West Bengal, Assam, Odisha, Bihar, Uttar Pradesh and Tamil Nadu.
+    - They dominate construction, plywood (Perumbavoor), hotels, plantations, fish processing, quarrying and increasingly agriculture and domestic work.
+    - Effect: fills shortages and holds down costs, but creates a **segmented, dual labour market**: natives in the formal, service and overseas jobs; migrants in manual, informal jobs. Welfare, housing, health and social integration are issues (Awaz insurance, Apna Ghar hostels, Changathi literacy).
+
+    **4. The resulting paradox**
+    - Kerala shows **high unemployment among educated youth and women** together with **labour shortage** in manual work. This is a mismatch between aspirations and available jobs.
+    - Demographic ageing and falling fertility will increase dependence on migrant labour.
+
+    **5. Emerging dynamics**
+    - Changing skill demand abroad (health care, IT, care workers in Europe and Japan); decline in low-skilled Gulf jobs.
+    - Remittance dependence makes the labour market vulnerable to external shocks.
+
+    **Policy implications**
+    - Skill upgrading and safe, orderly migration (NORKA Roots, ODEPC); migration data systems.
+    - Reintegration of returnees and productive use of remittances.
+    - Creating high-quality jobs at home (knowledge economy mission) to retain youth and raise women's employment.
+    - Rights, registration and social security for inter-State migrants.
+
+    **Conclusion:** Kerala's labour market is, in effect, an **open, transnational labour market**: emigration sets its wages and aspirations, remittances set its sectoral structure, and in-migration fills the gaps. Managing all three streams is central to the State's development strategy.
+  "more":
+  - |
+    **In simple words:** Many Keralites work abroad, mostly in the Gulf, and send home huge sums. That money raised local wages and made young people reluctant to do manual jobs, so workers from Bengal, Assam and Odisha came to fill them. The result is odd: educated locals are jobless while there is a shortage of manual workers. When Gulf jobs shrink, returnees add to the pressure.
+  - |
+    **Hook:** **Three flows: Out (Gulf), Back (returnees), In (guest workers).** Result: high wages + educated unemployment + labour shortage. Source: Kerala Migration Survey (CDS).
+"2021-176-q19":
+  "a": |
+    **Background:** on **8 November 2016** the Government withdrew Rs. 500 and Rs. 1,000 notes (86 % of currency in circulation). One stated aim was to move toward a **"less-cash" economy**.
+
+    **Policy and institutional measures**
+    - **UPI** (launched April 2016 by the National Payments Corporation of India) and the **BHIM** app (December 2016); **BHIM-Aadhaar** and Aadhaar-enabled payments.
+    - **RuPay** cards and Jan Dhan accounts (the **JAM** trinity); **Bharat QR** and interoperable QR codes.
+    - **Zero merchant discount rate** on UPI and RuPay debit cards (from January 2020), with government incentives to banks.
+    - Digital payment promotion schemes (Lucky Grahak, DigiDhan), **DigiDhan Mission**, cash transaction limits and tax disincentives (Section 269ST, TDS on large cash withdrawals).
+    - **Payments banks**, FASTag for tolls, Bharat Bill Payment System, NEFT and RTGS made round-the-clock, **Payments Infrastructure Development Fund**, RBI's Payments Vision 2025.
+    - New products: UPI Lite, UPI 123Pay for feature phones, credit on UPI, **e-RUPI** vouchers, the **Digital Rupee (CBDC) pilot** (2022), and UPI links abroad (Singapore, UAE, France, Sri Lanka and others).
+
+    **Progress**
+    - **Immediate spike** in card, wallet and UPI use in late 2016.
+    - **UPI growth:** from under 1 crore transactions a month in late 2016 to over **1,000 crore a month by 2023** and around **1,800-2,000 crore a month (about Rs. 24-25 lakh crore in value) by 2025**. UPI handles about 80 % or more of retail digital payment volume.
+    - Total digital payment transactions rose from about 1,000 crore in 2016-17 to well over 18,000 crore in 2023-24.
+    - India accounts for nearly **half of the world's real-time digital payments**.
+    - QR codes spread to street vendors and small shops; COVID-19 gave a further push to contactless payments.
+    - **Direct Benefit Transfer** of subsidies and welfare payments runs on the same rails.
+    - RBI's Digital Payments Index (base March 2018 = 100) crossed 450 by 2024.
+
+    **Yet cash has not disappeared**
+    - **Currency in circulation** fell to about 8.7 % of GDP in 2016-17 but recovered to pre-demonetisation levels (about 12 % of GDP; peak 14.4 % in 2020-21), and in absolute terms it has more than doubled.
+    - Cash remains important for small-value, rural and informal transactions and as a store of value.
+    - So the correct description is **"less-cash", not "cashless"**: digital payments grew alongside cash.
+
+    **Benefits**
+    - Lower transaction costs, speed and convenience.
+    - Formalisation, a wider tax base, and credit histories for small businesses (fintech lending, account aggregators).
+    - Financial inclusion and leak-proof welfare delivery.
+
+    **Challenges**
+    - **Digital divide:** rural, elderly and women users, poor connectivity and low digital literacy.
+    - **Fraud and cybersecurity:** phishing, fake apps and UPI scams are rising.
+    - **Sustainability of zero MDR:** banks and payment firms bear costs; dependence on subsidy.
+    - **Market concentration:** two apps handle about 80 % of UPI volume; cap rules have been deferred.
+    - Data privacy, system outages and grievance redress.
+
+    **Role of demonetisation:** it acted as a **trigger**, but sustained growth came from UPI's design (interoperable, free, instant), cheap mobile data and smartphones after 2016, Jan Dhan and Aadhaar, and the pandemic.
+
+    **Conclusion:** India has built a world-leading digital payments ecosystem in the years after demonetisation. The task now is to deepen it safely, with consumer protection, inclusion and a viable revenue model, while accepting that cash will coexist.
+  "more":
+  - |
+    **In simple words:** After the 2016 note ban, India pushed people to pay by phone and card. UPI made paying as easy as scanning a code, and it was free. Today even tea stalls take UPI, and India does about half of the world's instant digital payments. But cash did not vanish; it too has grown. So India is a less-cash country, not a cashless one.
+  - |
+    **Hook:** **UPI (2016) + JAM + zero MDR = digital boom. But cash-to-GDP is back to about 12 %.** "Less-cash, not cashless".
+"2021-176-q20":
+  "a": |
+    **Challenge:** India is the third largest emitter in total, but its per capita emissions are about one-third of the world average. It is highly vulnerable: heat waves, erratic monsoon, floods and droughts, glacier melt, sea-level rise along a 7,500 km coast, and threats to agriculture and health.
+
+    **Guiding principles:** **equity and common but differentiated responsibilities and respective capabilities (CBDR-RC)**, climate justice, and the right to development.
+
+    **1. International commitments**
+    - Party to the UNFCCC (1992), Kyoto Protocol and **Paris Agreement (2015)**.
+    - **First NDC (2015):** cut emission intensity of GDP by 33-35 % by 2030 from the 2005 level; 40 % non-fossil power capacity; an additional carbon sink of 2.5-3 billion tonnes of CO₂ equivalent.
+    - **Panchamrit at COP26, Glasgow (2021):** 500 GW non-fossil capacity by 2030; 50 % of energy needs from renewables; reduce projected emissions by 1 billion tonnes; cut emission intensity by 45 %; **net zero by 2070**.
+    - **Updated NDC (2022):** **45 % intensity reduction** and **50 % non-fossil installed power capacity by 2030**; the **LiFE** (Lifestyle for Environment) movement; a Long-Term Low Emission Development Strategy.
+    - Leadership: **International Solar Alliance** (2015), **Coalition for Disaster Resilient Infrastructure** (2019), Global Biofuels Alliance (2023), One Sun One World One Grid.
+
+    **2. Domestic policy framework**
+    - **National Action Plan on Climate Change (2008)** with **eight missions**: Solar, Enhanced Energy Efficiency, Sustainable Habitat, Water, Sustaining the Himalayan Ecosystem, Green India, Sustainable Agriculture and Strategic Knowledge.
+    - **State Action Plans on Climate Change** (Kerala's revised plan, 2023).
+    - National Adaptation Fund for Climate Change.
+
+    **3. Mitigation measures**
+    - **Renewable energy:** solar parks, PM-KUSUM, rooftop solar (PM Surya Ghar), wind, green energy corridors; non-fossil capacity crossed 50 % of installed capacity in 2025.
+    - **National Green Hydrogen Mission (2023).**
+    - **Energy efficiency:** Perform, Achieve and Trade scheme, UJALA LED programme, star labelling, Energy Conservation Building Code; the **Energy Conservation (Amendment) Act, 2022** enabling a **carbon credit trading scheme**.
+    - **Transport:** FAME and PM E-DRIVE for electric vehicles, BS-VI norms, ethanol blending (E20), metro rail, railway electrification.
+    - **Coal:** clean energy cess (since 2010), supercritical technology; phase-down rather than phase-out.
+    - **Forests:** Green India Mission, CAMPA funds, Nagar Van, mangrove initiative (MISHTI).
+    - Ujjwala LPG connections; waste-to-energy and GOBARdhan.
+
+    **4. Adaptation measures**
+    - Climate-resilient agriculture (NICRA), micro-irrigation, crop insurance, soil health cards.
+    - Water: Jal Shakti Abhiyan, Atal Bhujal Yojana, river rejuvenation.
+    - Coastal zone management, cyclone risk mitigation, heat action plans, early warning systems (Mission Mausam), disaster management framework.
+    - Health missions and climate-sensitive disease surveillance.
+
+    **5. Finance**
+    - Sovereign **green bonds** (since 2023), green credit programme, priority lending for renewables, climate budgeting; demand that developed countries deliver finance and technology (loss and damage fund, new collective quantified goal).
+
+    **Assessment**
+    - *Achievements:* India met its earlier intensity and non-fossil targets ahead of time; intensity fell by about 36 % between 2005 and 2020; among the top four in renewable capacity; rated relatively well in climate performance indices.
+    - *Concerns:* continued dependence on coal (about 70 % of power generation), rising absolute emissions, inadequate adaptation finance, forest quality and diversion, urban air pollution, weak implementation of State plans, and the need for a just transition for coal regions.
+
+    **Conclusion:** India's response combines ambitious mitigation with a firm stand on equity. Meeting net zero by 2070 will require storage, grids, green hydrogen, finance and technology on a very large scale, with adaptation placed at the centre for the poor and vulnerable.
+  "more":
+  - |
+    **In simple words:** India did little to cause climate change but will suffer much from it. So India says rich countries must do more and pay more, and at the same time acts itself: huge solar and wind programmes, electric vehicles, energy saving, tree planting, and a promise to reach net zero by 2070. It also prepares for floods, heat and drought. The hard part is that coal still produces most of our electricity.
+  - |
+    **Hook:** **NAPCC 2008 (8 missions), Panchamrit 2021, updated NDC: 45 % intensity cut + 50 % non-fossil by 2030, net zero 2070.** Global: ISA, CDRI, LiFE. Principle: CBDR-RC.

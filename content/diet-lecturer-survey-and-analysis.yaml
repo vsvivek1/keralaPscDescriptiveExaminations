@@ -1,0 +1,20 @@
+course: DIET Lecturer - Survey and Analysis
+exam_pattern: >-
+  DIET Lecturer paper (about 20 questions, 3-8 marks): questions 1-10 on
+  education (psychology, ICT, research, society, teaching, assessment) common
+  to all DIET subjects, then subject content and its pedagogy.
+include: [_shared/teacher-education.yaml]
+topics:
+  - name: "Survey research and statistical analysis"
+    mnemonic: "The survey chain - Objective, Population, Sampling frame, Sample, Instrument, Pilot, Field work, Editing and coding, Analysis, Report: 'Objectives Pick Frames, Samples Instrument Pilots, Fields Edit, Analyse, Report'. Non-response, not sample size, is what usually ruins a survey."
+    keywords: [graphical, primary data, secondary data, literature review, evaluation differ, measurement, anova, ancova, standard error, assessment tool, action research]
+    points:
+      - "Primary data: collected first-hand (survey, test, interview); secondary: existing records (UDISE+, census)."
+      - "Measurement (quantify), assessment (gather evidence of learning), evaluation (judge value)."
+      - "Literature review: finds gaps, avoids duplication, builds theory, refines questions and methods."
+      - "ANOVA compares means of 3+ groups; ANCOVA adjusts for a covariate (e.g. pre-test)."
+      - "Standard error of mean = σ/√n; larger sample → smaller SE."
+    mindmap:
+      Data: [primary, secondary, graphs]
+      Analysis: [SE, ANOVA, ANCOVA]
+      Process: [literature review, ethics]

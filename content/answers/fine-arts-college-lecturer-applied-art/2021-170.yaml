@@ -1,0 +1,688 @@
+"2021-170-q1":
+  "a": |
+    **Brand equity** is the extra value a product gains because of its brand name, over and above the value of the same product without that name.
+
+    **Definition (David Aaker):** a set of brand assets and liabilities linked to a brand's name and symbol that add to or subtract from the value a product gives to a firm and its customers.
+
+    **Components (Aaker's model)**
+    1. **Brand awareness**: how easily people recall or recognise the brand.
+    2. **Perceived quality**: the quality people believe it has.
+    3. **Brand associations**: the images, feelings and ideas tied to it.
+    4. **Brand loyalty**: repeat purchase and resistance to switching.
+    5. **Other proprietary assets**: trademarks, patents, channel relationships.
+
+    **Why it matters**
+    - The firm can charge a premium price and still keep its customers.
+    - New products launched under the name are accepted faster (brand extension).
+    - It lowers marketing cost and gives bargaining power with retailers.
+
+    **Example:** two identical white T-shirts; the one with a famous swoosh sells for three times the price. That difference is brand equity. In India, Amul and Tata carry strong equity built by decades of consistent advertising.
+
+    **Role of the applied artist:** logo, colour, packaging and campaign design are the visible carriers of equity, so consistent design builds it and careless design erodes it.
+  "more":
+  - |
+    **In simple words:** Brand equity is the power of a name. If people will pay more, or choose a product faster, only because of the brand on it, that brand has equity. It is built from being well known, being trusted, the feelings attached to it, and loyal customers.
+  - |
+    **Hook:** **A-Q-A-L: Awareness, Quality, Associations, Loyalty.** Test: *same shirt, different logo, different price* = brand equity.
+"2021-170-q2":
+  "a": |
+    **Saturation** is the purity or intensity of a colour. It tells how much of the pure hue is present and how little grey is mixed in. It is also called **chroma** or **intensity**.
+
+    **The three dimensions of colour (Munsell)**
+    | Dimension | Meaning |
+    |---|---|
+    | Hue | the name of the colour (red, blue) |
+    | Value | lightness or darkness |
+    | **Saturation / chroma** | brightness or dullness of the hue |
+
+    **Key points**
+    - A **fully saturated** colour is vivid and contains no grey (pure red).
+    - A **desaturated** colour is dull or muted (brick red, dusty rose). At zero saturation only grey remains.
+    - Saturation is lowered by adding **grey**, the **complementary colour**, or by adding white (tint) or black (shade).
+    - In digital work it is the **S** in **HSB/HSL**, measured from 0% to 100%.
+
+    **Use in design**
+    - High saturation attracts attention: sale posters, children's products, fast food.
+    - Low saturation feels calm, premium or serious: luxury goods, corporate reports.
+    - A small saturated accent on a muted background creates a focal point.
+    - Over-saturated colours may fall outside the CMYK print gamut and print duller than on screen.
+  "more":
+  - |
+    **In simple words:** Saturation means how strong or pure a colour looks. A bright fire-engine red is highly saturated. Mix grey into it and it turns dull; that is low saturation. Take all the colour strength away and you are left with grey.
+  - |
+    **Hook:** **Hue = which colour, Value = how light, Saturation = how pure.** Picture a volume knob for colour: turn it down and everything fades to grey.
+"2021-170-q3":
+  "a": |
+    All three control **space in typography**, and together they decide how readable and how good a block of text looks.
+
+    **1. Leading (line spacing)**
+    - The vertical distance from one **baseline** to the next.
+    - The name comes from the strips of **lead** that compositors placed between lines of metal type.
+    - Written as type size/leading: **10/12** means 10-point type on 12-point leading.
+    - Usual body text leading is about **120% to 145%** of the type size. Long lines and small type need more.
+
+    **2. Kerning**
+    - Adjusting the space between **two specific letters** to make the spacing look even.
+    - Needed for pairs whose shapes leave a gap, such as **AV, To, WA, Ty, LT**.
+    - **Metric kerning** uses the pair table built into the font; **optical kerning** is calculated by the software; **manual kerning** is done by eye, mainly for headlines and logos.
+
+    **3. Tracking (letter-spacing)**
+    - Uniform adjustment of space across a **whole word, line or paragraph**.
+    - **Loose** (positive) tracking suits capitals and small text; **tight** (negative) tracking suits large headlines.
+    - Also used to pull back a widow or fit copy to a space.
+
+    **Comparison**
+    | | Leading | Kerning | Tracking |
+    |---|---|---|---|
+    | Direction | vertical | horizontal | horizontal |
+    | Applies to | lines | one pair of letters | a range of letters |
+    | Purpose | reading comfort | even look | overall density |
+  "more":
+  - |
+    **In simple words:** Leading is the gap between lines. Kerning is the gap between two particular letters, fixed so that pairs like A and V do not look too far apart. Tracking is the same spacing change applied to every letter in a word or paragraph.
+  - |
+    **Hook:** **Leading = lines, Kerning = couple, Tracking = the whole train.** Word to test kerning: **AVATAR**.
+"2021-170-q4":
+  "a": |
+    A **symbol** is a visual mark, object or sign that stands for an idea, quality, organisation or thing other than itself, by agreement, association or resemblance.
+
+    **In semiotics (C. S. Peirce)** signs are of three kinds:
+    | Sign | Link to meaning | Example |
+    |---|---|---|
+    | Icon | looks like the thing | a camera pictogram |
+    | Index | caused by or points to the thing | smoke for fire |
+    | **Symbol** | **learned convention** | red cross, national flag, ₹ |
+
+    **Features of a good symbol**
+    1. **Simple**: few shapes, easy to draw from memory.
+    2. **Distinct**: not confused with others.
+    3. **Meaningful**: it suits the idea or organisation.
+    4. **Scalable and reproducible**: works at stamp size and on a hoarding, in one colour.
+    5. **Timeless**: not tied to a passing style.
+
+    **Types used in applied art**
+    - **Trade symbols / logos**: Apple's apple, the Air India Maharaja (mascot), Doordarshan's eye-like swirl.
+    - **Public information symbols (pictograms)**: toilets, exits, the Olympic sport pictograms.
+    - **Cultural and religious symbols**: the dove for peace, the lotus, the swastika, the cross.
+    - **Abstract symbols**: arrows, the recycling loop.
+
+    **Use:** symbols communicate instantly, cross language barriers and build identity. A logo may be a symbol alone, a wordmark alone, or both combined.
+  "more":
+  - |
+    **In simple words:** A symbol is a picture or mark that people have agreed to read as something else. A heart means love, a dove means peace, a red cross means medical help. Nobody needs words to understand them, which is why brands and road signs use them.
+  - |
+    **Hook:** **Icon looks like, Index points to, Symbol is agreed.** Good symbol = **S-D-M-S-T** (Simple, Distinct, Meaningful, Scalable, Timeless).
+"2021-170-q5":
+  "a": |
+    **Calligraphy** is the art of beautiful handwriting. The word comes from Greek *kallos* (beauty) and *graphein* (to write). Letters are **written** in controlled strokes with a broad-edged or pointed tool, so that the rhythm and contrast of the strokes become the design.
+
+    **Tools and materials**
+    - Broad-edged pen, reed (*qalam*), quill, pointed nib, brush.
+    - Ink, paper, parchment; in India also palm leaf and stylus.
+
+    **Basic principles**
+    1. **Pen angle**: the constant angle of the nib gives thick and thin strokes.
+    2. **x-height in nib widths**: decides the weight of the letter.
+    3. **Ductus**: the number, order and direction of strokes.
+    4. **Rhythm and spacing**: even texture across the line.
+
+    **Major traditions**
+    - **Western**: Roman capitals, Uncial, Carolingian, Gothic (Blackletter), Italic, Copperplate.
+    - **Islamic / Arabic**: Kufic, Naskh, Thuluth, Nastaliq, Diwani. Because picturing living beings was avoided in religious art, writing became the highest art.
+    - **East Asian**: Chinese and Japanese brush calligraphy (*shodō*), with seal, clerical, regular, running and grass scripts.
+    - **Indian**: Devanagari and regional scripts in manuscripts; Malayalam calligraphy in titles and mastheads; modern masters include **Achyut Palav** and **R. K. Joshi**; in Kerala, **Narayana Bhattathiri**.
+
+    **Calligraphy, lettering and typography**
+    - Calligraphy is **written**, lettering is **drawn**, typography is **arranged** from ready-made type.
+
+    **Uses in applied art:** logos, mastheads, book and film titles, wedding cards, certificates, packaging and expressive posters.
+  "more":
+  - |
+    **In simple words:** Calligraphy is writing treated as art. The writer uses a special pen or brush held at a steady angle, so every stroke comes out thick in one direction and thin in another. Arabic, Chinese, European and Indian cultures each developed their own styles.
+  - |
+    **Hook:** **Calligraphy is written, lettering is drawn, type is set.** *Kallos + graphein* = beautiful writing.
+"2021-170-q6":
+  "a": |
+    **ISO** in digital photography is the measure of the **sensor's sensitivity to light** (strictly, the amplification applied to the sensor's signal). The name comes from the **International Organization for Standardization**, which merged the older ASA and DIN film-speed scales.
+
+    **Scale**
+    - 100, 200, 400, 800, 1600, 3200, 6400 …
+    - Each **doubling** is **one stop**: it doubles the brightness of the exposure, so the shutter speed can be halved or the aperture closed by one stop.
+
+    **Effect**
+    | Low ISO (100–200) | High ISO (1600 and above) |
+    |---|---|
+    | needs more light | works in dim light |
+    | clean image, fine detail | **noise** (grain), less detail |
+    | best colour and dynamic range | weaker colour and dynamic range |
+
+    **Place in the exposure triangle**
+    - Exposure depends on **aperture, shutter speed and ISO**. ISO is the one to raise last, after choosing the aperture for depth of field and the shutter speed for motion.
+
+    **Practical guide**
+    - Bright sun: ISO 100.
+    - Overcast or shade: 400.
+    - Indoor without flash, sports, stage: 1600–6400.
+    - Tripod and still subject: keep the base ISO and use a longer shutter.
+
+    **Terms:** *base ISO* is the lowest native setting with the best quality; *Auto ISO* lets the camera choose within a limit.
+  "more":
+  - |
+    **In simple words:** ISO tells the camera how strongly to react to light. A low number like 100 gives a clean picture but needs plenty of light. A high number like 3200 lets you shoot in a dark room, but the picture becomes grainy.
+  - |
+    **Hook:** **ISO up = brighter but grainier.** Exposure triangle: **Aperture (depth), Shutter (motion), ISO (noise).** Double the ISO = one stop.
+"2021-170-q7":
+  "a": |
+    **Applied art** is art put to a practical purpose. In the communication field it means advertising design, graphic design, typography, illustration, photography and packaging. Its main job is to **carry a message from a sender to the public through visual means**, which is what visual publicity is.
+
+    **Why it is an effective tool**
+    1. **Pictures are faster than words.** A poster is read in seconds; images are understood before text and remembered longer.
+    2. **It crosses language and literacy barriers.** Symbols, colours and pictograms reach people who cannot read, which matters in a multilingual country like India.
+    3. **It attracts attention.** Colour, contrast, scale and composition stop the viewer (the first step of **AIDA**: Attention, Interest, Desire, Action).
+    4. **It builds identity.** Logos, colour schemes and consistent layouts make a product or cause recognisable everywhere.
+    5. **It persuades through emotion.** Illustration and photography create mood, trust and desire.
+    6. **It works in every medium.** Press, posters, hoardings, packaging, television, web, social media, exhibitions and signage.
+
+    **Areas of visual publicity**
+    - **Commercial**: product advertising, packaging, point-of-purchase displays.
+    - **Social**: health, family welfare, literacy, road safety and election awareness campaigns (the pulse polio and Swachh Bharat symbols).
+    - **Political and institutional**: party symbols, government schemes, corporate image.
+    - **Cultural**: film posters, festival and tourism publicity ("God's Own Country").
+
+    **Skills it brings together**
+    - Visualisation of an idea, layout, typography, colour, illustration, photography and reproduction techniques.
+
+    **Conclusion:** because it combines aesthetic appeal with a clear purpose, applied art converts information into an image the public notices, understands and acts on. This makes it one of the most effective tools of publicity.
+  "more":
+  - |
+    **In simple words:** Applied art is art with a job to do. Posters, logos, packs and ads use pictures, colour and lettering to tell people something quickly. People notice pictures faster than words and understand them even without reading, so this kind of art is very good at spreading a message.
+  - |
+    **Hook:** **Fine art asks to be looked at; applied art asks you to act.** Chain: **Attention → Interest → Desire → Action (AIDA).**
+"2021-170-q8":
+  "a": |
+    **Depth of field (DOF)** is the zone in front of and behind the point of focus that appears **acceptably sharp** in a photograph.
+
+    - **Shallow DOF**: only a thin zone is sharp; the background is blurred (portraits, product shots).
+    - **Deep (large) DOF**: near and far are both sharp (landscapes, architecture, group photos).
+
+    **Factors that control it**
+    | Factor | Shallower DOF | Deeper DOF |
+    |---|---|---|
+    | **Aperture** | wide (f/1.8, f/2.8) | narrow (f/11, f/16) |
+    | **Focal length** | long lens (telephoto) | short lens (wide angle) |
+    | **Subject distance** | close to subject | far from subject |
+    | **Sensor size** (same framing) | larger sensor | smaller sensor |
+
+    **Related ideas**
+    - **Circle of confusion**: the largest blur spot the eye still sees as a point; it sets what counts as "acceptably sharp".
+    - DOF extends roughly **one-third in front** of the focus point and **two-thirds behind** at ordinary distances.
+    - **Hyperfocal distance**: focusing here makes everything from half that distance to infinity sharp.
+    - **Bokeh**: the quality of the out-of-focus blur.
+    - **Depth-of-field preview** button stops the lens down so the effect can be seen.
+
+    **Creative use**
+    - Isolate the subject from a cluttered background.
+    - Lead the eye to the product or the model's eyes.
+    - Show the whole scene in sharp detail when context matters.
+
+    **Caution:** very small apertures (f/22) increase DOF but soften the image through **diffraction**, and they need slower shutter speeds.
+  "more":
+  - |
+    **In simple words:** Depth of field is how much of the picture is sharp from front to back. With a wide lens opening you get a sharp face and a soft, blurred background. With a small opening you get everything sharp, from the flowers at your feet to the hills far away.
+  - |
+    **Hook:** **Small f-number = small depth. Big f-number = big depth.** Three knobs: **Aperture, Focal length, Distance.** Split: **1/3 front, 2/3 behind.**
+"2021-170-q9":
+  "a": |
+    **Creative advertising** is advertising that presents a selling message through an **original, imaginative and relevant idea**, so that it gains attention, is remembered and persuades the target audience.
+
+    **Definition:** creativity in advertising is the ability to generate fresh, unique and appropriate ideas that can be used as solutions to communication problems. It must be **both divergent (novel) and relevant (on strategy)**. David Ogilvy put the test simply: "If it doesn't sell, it isn't creative."
+
+    **Elements**
+    1. **The big idea**: one strong concept that ties the benefit to the consumer's need.
+    2. **Creative strategy**: what to say (the proposition, target, tone), set out in the **creative brief**.
+    3. **Creative execution**: how to say it: copy, visual, layout, music, casting.
+    4. **The team**: copywriter and art director under a creative director.
+
+    **Qualities of a creative advertisement**
+    - Original and unexpected.
+    - Relevant to the product and the audience.
+    - Simple and single-minded.
+    - Emotionally engaging, with humour, warmth or surprise.
+    - Campaignable: it can run across media and over time.
+
+    **Approaches**
+    - Unique Selling Proposition (Rosser Reeves), brand image (Ogilvy), positioning (Ries and Trout), emotional selling, slice of life, demonstration, testimonial, humour, fantasy.
+
+    **The creative process (James Webb Young)**
+    - Gather material → digest it → incubate → the idea appears → shape and test it.
+
+    **Indian examples:** the Amul girl topicals, Fevicol's "bus" film, Vodafone's ZooZoos, Cadbury's "Kuch Khaas Hai".
+
+    **Importance:** it cuts through clutter, builds brand personality and multiplies the effect of the media budget.
+  "more":
+  - |
+    **In simple words:** Creative advertising means selling with a fresh idea. It does not just say "buy this". It shows the product in a clever, surprising or touching way that people enjoy and remember. But the idea must still fit the product and help it sell.
+  - |
+    **Hook:** **Creative = New + Relevant.** Ogilvy: *"If it doesn't sell, it isn't creative."* Young's five: **Gather, Digest, Incubate, Eureka, Shape.**
+"2021-170-q10":
+  "a": |
+    A **storyboard** is a sequence of drawings arranged in panels that shows, shot by shot, how a film, television commercial, animation or interactive piece will unfold. It is the **visual script**. The method was developed at the **Walt Disney studio** in the early 1930s (credited to Webb Smith).
+
+    **What each panel contains**
+    - A sketch of the key frame of the shot.
+    - **Shot size and angle** (long shot, close-up, high angle).
+    - **Camera movement** shown with arrows (pan, tilt, zoom, track).
+    - **Action and transition** (cut, dissolve, fade).
+    - **Audio**: dialogue, voice-over, music, sound effects.
+    - Shot number and duration. A 30-second commercial usually needs 8 to 15 frames.
+
+    **Importance**
+    1. **Visualisation**: it turns a written script into pictures so that everyone sees the same film.
+    2. **Client approval**: the agency presents it to the client before money is spent on shooting.
+    3. **Planning**: director, cameraman, art director and editor plan shots, sets, props, lighting and effects from it.
+    4. **Saving cost and time**: mistakes in continuity or pacing are found on paper, where they are cheap to fix.
+    5. **Timing**: it checks that the story fits the exact duration.
+    6. **Guide during production**: it becomes the shooting reference and the basis of the shot list.
+    7. **Essential for animation and VFX**, where every frame has to be created.
+
+    **Related forms**
+    - **Thumbnail board** (rough), **presentation board** (finished, for the client), **animatic** (storyboard frames edited with sound to test timing).
+
+    **Steps to make one**
+    - Read the script → break it into shots → draw thumbnails → add camera and audio notes → review and revise → prepare the final board or animatic.
+  "steps":
+  - "**Step 1.** Read the script and mark where each new shot begins."
+  - "**Step 2.** Draw a row of boxes in the screen ratio (16:9)."
+  - "**Step 3.** Sketch the key moment of each shot with simple figures."
+  - "**Step 4.** Add arrows for camera or subject movement and write the shot size (LS, MS, CU)."
+  - "**Step 5.** Under each box write dialogue, voice-over, music and effects, plus the duration."
+  - "**Step 6.** Check the flow, add up the timings, and revise before presenting."
+  "more":
+  - |
+    **In simple words:** A storyboard is a comic-strip version of a film or advertisement made before shooting. Each box shows one shot, with notes on what the camera does and what is heard. It lets the whole team and the client see the film on paper, so problems are fixed before any money is spent.
+  - |
+    **Hook:** **Storyboard = the film on paper.** Born at **Disney, 1930s**. Each frame: **Picture + Camera + Sound + Time.**
+"2021-170-q11":
+  "a": |
+    **Background**
+    - Printing reached India with the Portuguese at Goa in 1556, but newspapers came with the English in Bengal.
+
+    **The first newspaper and its advertisements**
+    - **James Augustus Hicky** started ***Hicky's Bengal Gazette*** (also called the *Calcutta General Advertiser*) on **29 January 1780** at Calcutta. It was India's first newspaper and it described itself as "a weekly political and commercial paper open to all parties but influenced by none".
+    - The very name shows that it was meant to carry advertisements. Its columns held **classified notices**: arrivals of ships, auctions, goods for sale, houses to let, lost property, and personal announcements.
+    - Other early papers followed: *India Gazette* (1780), *Calcutta Gazette* (1784, which carried government notices), *Madras Courier* (1785) and *Bombay Herald* (1789), later *Bombay Courier* (1790), which printed advertisements in Indian languages such as Gujarati and Marathi.
+
+    **Nature of early advertising**
+    - Text only, set in type, with no illustrations at first; later small woodcut blocks.
+    - Mostly announcements of imported goods for Europeans, shipping, auctions and patent medicines.
+    - Newspapers set the type themselves, so the newspaper office was the first "studio".
+
+    **Growth in the 19th century**
+    - Indian-language press began: *Samachar Darpan* (Bengali, 1818), *Bombay Samachar* (Gujarati, 1822), *Rajyasamacharam* (Malayalam, 1847).
+    - *The Times of India* (1838, as Bombay Times), *The Hindu* (1878) and others carried growing retail and brand advertising.
+    - Space sellers appeared. **B. Dattaram and Company** (Bombay, 1905) is regarded as the first Indian advertising agency, followed by the India Advertising Company (1907), Calcutta Advertising Agency (1909), and foreign agencies such as J. Walter Thompson (1929).
+
+    **Swadeshi phase**
+    - The Swadeshi movement (1905 onward) encouraged advertisements for Indian-made goods in Indian papers.
+
+    **Conclusion:** Indian newspaper advertising was born with the first newspaper in 1780, began as simple classified announcements, and grew with the press into an organised industry by the early 20th century.
+  "more":
+  - |
+    **In simple words:** The first Indian newspaper, Hicky's Bengal Gazette of 1780, already carried small notices: ships arriving, things for sale, auctions. Those were India's first newspaper ads. As more papers opened in English and Indian languages, ads grew, and by 1905 India had its first ad agency.
+  - |
+    **Hook:** **1780, Hicky, Calcutta**: the paper was literally called the *Calcutta General Advertiser*. **1905, B. Dattaram**: first Indian agency.
+"2021-170-q12":
+  "a": |
+    **1. Communication**
+    - The process of passing information, ideas or feelings from a **sender** to a **receiver** through a **channel**, so that the message is understood, with **feedback**.
+    - Elements: source → encoding → message → medium → decoding → receiver → feedback, with **noise** disturbing any stage (Shannon–Weaver, Schramm).
+    - Lasswell's formula: *Who says what, in which channel, to whom, with what effect?*
+
+    **2. Marketing**
+    - **Philip Kotler:** a social and managerial process by which individuals and groups obtain what they need and want through creating and exchanging products and value with others.
+    - It covers finding out what consumers need, developing the product, pricing it, distributing it and promoting it.
+    - **Marketing mix (4 Ps):** Product, Price, Place, Promotion.
+
+    **3. Advertising**
+    - **American Marketing Association:** any **paid** form of **non-personal** presentation and promotion of ideas, goods or services by an **identified sponsor**.
+    - Features: paid, non-personal, through mass media, by a known sponsor, with the aim of informing, persuading or reminding.
+
+    **How the three are related**
+    | | Scope | Aim |
+    |---|---|---|
+    | Communication | widest: all exchange of meaning | understanding |
+    | Marketing | a business function | satisfying needs at a profit |
+    | Advertising | one tool of promotion | informing and persuading buyers |
+
+    - Advertising is **one part of Promotion**, alongside sales promotion, public relations, personal selling and direct marketing.
+    - Promotion is **one of the four Ps** of marketing.
+    - Advertising is also a form of **mass communication**: the advertiser is the sender, the advertisement is the message, the media are the channel, the consumer is the receiver, and sales or enquiries are the feedback.
+
+    **In one line:** marketing decides *what to offer and to whom*; advertising *communicates* that offer to the public.
+  "more":
+  - |
+    **In simple words:** Communication is getting a message across to someone. Marketing is everything a company does to find out what people want and get it to them at a profit. Advertising is one small part of marketing: the paid messages that tell people about the product.
+  - |
+    **Hook:** Nested boxes: **Communication ⊃ Marketing communication ⊃ Advertising.** Marketing = **4 Ps**; advertising lives inside the fourth P, **Promotion**.
+"2021-170-q13":
+  "a": |
+    | Point | **Raster (bitmap) image** | **Vector image** |
+    |---|---|---|
+    | Made of | a grid of **pixels**, each with a colour | **mathematical paths**: points, lines and curves (Bézier) with fill and stroke |
+    | Resolution | **resolution dependent** (measured in ppi/dpi) | **resolution independent** |
+    | Scaling | enlarging causes blur and jagged edges (pixelation) | can be scaled to any size with no loss |
+    | Best for | photographs, paintings, soft tones and complex shading | logos, type, icons, line illustrations, maps, signage |
+    | File size | grows with pixel dimensions; usually large | usually small; depends on number of paths |
+    | Editing | pixel by pixel; retouching, filters | object by object; shapes stay editable |
+    | Software | Adobe Photoshop, GIMP, Krita | Adobe Illustrator, CorelDRAW, Inkscape |
+    | File formats | JPEG, PNG, GIF, TIFF, BMP, PSD | AI, SVG, EPS, CDR, (PDF can hold both) |
+    | Output | already pixels | must be **rasterised** for screen or print |
+
+    **Further points**
+    - **Raster quality** depends on the number of pixels. Print needs about **300 ppi** at final size; screen needs about 72–150 ppi.
+    - **Vector to raster** (rasterising) is easy. **Raster to vector** (tracing) is approximate.
+    - Vector files keep text as editable outlines and give clean edges for cutting, engraving and large-format printing.
+    - Photographic realism is hard to achieve in vector; a photograph is always raster.
+
+    **Practical rule for the designer**
+    - Design the **logo** in vector so it works on a visiting card and a hoarding.
+    - Edit the **photograph** in raster at the correct resolution.
+    - Combine both in a layout program (InDesign) for the final artwork.
+  "more":
+  - |
+    **In simple words:** A raster image is a mosaic of tiny coloured squares, like a photo. Zoom in far enough and you see the squares. A vector image is a set of drawing instructions, like "draw a curve from here to there". The computer redraws it fresh at any size, so it never gets blurry.
+  - |
+    **Hook:** **Raster = pixels = photos = Photoshop. Vector = paths = logos = Illustrator.** Enlarge test: raster breaks, vector stays sharp.
+"2021-170-q14":
+  "a": |
+    **Fast moving consumer goods (FMCG)** are low-priced items bought often and used up quickly: soap, toothpaste, biscuits, tea, snacks, detergents. Buyers decide in a few seconds at the shelf, with little thought, among many similar brands. So the pack does much of the selling. It is called the **"silent salesman"**.
+
+    **Functions of packaging in FMCG**
+    1. **Protection and preservation**: keeps the product safe from moisture, light, air, contamination and damage through a long distribution chain; extends shelf life.
+    2. **Containment and convenience**: easy to carry, open, pour, reclose and store. Examples: flip-top caps, pump bottles, zip pouches.
+    3. **Identification**: brand name, logo, colour and shape let the shopper find the brand instantly (the red of Colgate, the yellow of Maggi).
+    4. **Attraction at the point of sale**: strong colour, graphics and structure give **shelf impact** against competitors.
+    5. **Information**: ingredients, weight, price (MRP), dates, directions, nutrition, FSSAI and veg/non-veg marks, barcode. These are also legal requirements.
+    6. **Persuasion and promotion**: claims, offers ("20% extra"), free gifts and festival packs printed on the pack.
+    7. **Differentiation and positioning**: premium or economy look; shape as identity (the Coca-Cola contour bottle).
+    8. **Pack sizes for price points**: **sachets** at ₹1, ₹2 and ₹5 (the CavinKare shampoo sachet) opened the rural market; family packs give value.
+    9. **Distribution efficiency**: stackable shapes, secondary cartons and shelf-ready packs reduce cost.
+
+    **Levels of packaging**
+    - **Primary** (touches the product), **secondary** (carton), **tertiary** (shipping case).
+
+    **Design considerations**
+    - Target consumer, shelf visibility, material and cost, printing process, legal text, and consistency across variants.
+
+    **Current concerns**
+    - Plastic waste and extended producer responsibility; move to recyclable, refillable and lighter packs.
+
+    **Conclusion:** in FMCG the pack protects, informs and above all sells; a change of pack can change the sales of the brand.
+  "more":
+  - |
+    **In simple words:** Things like soap and biscuits are bought quickly, without much thinking. On the shelf the pack has to do the talking. It keeps the product safe, shows the brand clearly, catches the eye, gives the required information, and comes in sizes that suit every pocket, like the one-rupee sachet.
+  - |
+    **Hook:** **Pack = silent salesman.** Jobs: **P-I-P** (Protect, Inform, Persuade). Indian star: **the shampoo sachet**.
+"2021-170-q15":
+  "a": |
+    **Infographics** (information graphics) are visual presentations of information, data or knowledge that use charts, diagrams, icons, maps, illustrations and short text so that a complex subject can be understood **quickly and clearly**.
+
+    **Parts of an infographic**
+    1. **Content**: accurate facts and figures from a reliable source.
+    2. **Visuals**: charts, icons, illustrations, colour coding.
+    3. **Structure / story**: a clear order with a headline, sections and a conclusion.
+
+    **Types**
+    | Type | Used for |
+    |---|---|
+    | Statistical | survey results, numbers (bar, pie, line charts, pictograms) |
+    | Informational / list | tips, summaries |
+    | Timeline | history, the growth of a company |
+    | Process / how-to | steps, flowcharts |
+    | Geographic | maps with data |
+    | Comparison | this versus that |
+    | Hierarchical | pyramids, organisation charts |
+    | Interactive / animated | web and video |
+
+    **Why they work**
+    - The brain processes pictures faster than text.
+    - They show patterns and comparisons at a glance.
+    - They are attractive and easily shared, so they suit newspapers, social media, reports and classrooms.
+
+    **Design principles**
+    - One main message; a clear hierarchy.
+    - Choose the right chart for the data; keep scales honest.
+    - Limited colour palette and consistent icons.
+    - Little text; readable type.
+    - Credit the data source.
+
+    **History and examples**
+    - William Playfair's charts (1786), **Charles Minard's map of Napoleon's Russian campaign (1869)**, Florence Nightingale's rose diagram, Otto Neurath's **ISOTYPE** pictograms, Harry Beck's London Underground map (1933). Today: newspaper graphics, election results, COVID dashboards.
+
+    **Tools:** Adobe Illustrator, Canva, Tableau, Flourish.
+  "more":
+  - |
+    **In simple words:** An infographic turns facts and numbers into a picture. It uses charts, icons, maps and a few words so that you can understand a big topic in a minute. A weather map, an election-result graphic and a "how to wash your hands" poster are all infographics.
+  - |
+    **Hook:** **Info + graphic = Data + Design + Story.** Classic to quote: **Minard's map of Napoleon's march (1869)**.
+"2021-170-q16":
+  "a": |
+    **Digital illustration** is the creation of original artwork using digital tools: a computer or tablet, a stylus or mouse, and illustration software. The artist draws and paints directly in the software; it is different from merely scanning or editing a photograph.
+
+    **Two kinds**
+    1. **Raster (bitmap) illustration**: painted in pixels with digital brushes; gives painterly textures and soft shading. Software: Adobe Photoshop, Procreate, Krita, Clip Studio Paint.
+    2. **Vector illustration**: built from paths and shapes; gives clean, flat, scalable images. Software: Adobe Illustrator, CorelDRAW, Affinity Designer, Inkscape.
+    - Also **3D illustration** (Blender, Cinema 4D) and mixed methods where a pencil drawing is scanned and coloured digitally.
+
+    **Hardware**
+    - Graphics tablet (Wacom), pen display, iPad with Apple Pencil; pressure and tilt sensitivity imitate real media.
+
+    **Key features**
+    - **Layers** for separate editing of line, colour and shadow.
+    - **Undo**, transform and non-destructive adjustment.
+    - Custom brushes that imitate pencil, ink, watercolour and oil.
+    - Exact colour control (RGB for screen, CMYK for print).
+
+    **Advantages**
+    - Fast correction and revision for clients.
+    - No material cost; easy duplication and resizing.
+    - Direct delivery for print, web, animation and games.
+
+    **Limitations**
+    - No unique physical original; cost of equipment; risk of a uniform "digital" look; files depend on software and backups.
+
+    **Uses**
+    - Advertising and editorial illustration, children's books, comics, packaging, character and concept art, infographics, user-interface icons, textile prints, motion graphics.
+
+    **Workflow:** brief → thumbnails → rough sketch → line work → flat colours → shading and texture → final adjustment → export in the required format.
+  "more":
+  - |
+    **In simple words:** Digital illustration is drawing and painting on a computer or tablet instead of on paper. The artist uses a pen-like stylus and software that imitates pencils and brushes. Mistakes can be undone, colours changed in a click, and the finished picture goes straight to print or screen.
+  - |
+    **Hook:** **Same artist, new tools: stylus + layers + undo.** Two families: **raster (painterly)** and **vector (clean, scalable)**.
+"2021-170-q17":
+  "a": |
+    Advertising is both an economic force and a social force. Both sides have benefits and criticisms.
+
+    **A. Economic aspects**
+
+    *Positive*
+    1. **Creates demand and widens markets**: it informs consumers about products and so supports mass consumption.
+    2. **Supports mass production**: larger sales allow economies of scale, which can lower the unit cost and the price.
+    3. **Encourages competition and innovation**: firms improve quality and introduce new products in order to have something to advertise.
+    4. **Reduces selling cost per customer**: one advertisement reaches millions more cheaply than salesmen can.
+    5. **Builds brands and goodwill**: this gives stable demand and helps new firms enter with a clear identity.
+    6. **Generates employment**: in agencies, media, printing, film, photography and research.
+    7. **Finances the media**: newspapers, television, radio and web platforms depend on advertising revenue, which keeps them cheap or free for the public.
+    8. **Contributes to national income** and speeds the return on investment.
+
+    *Negative*
+    1. **Adds to cost**: the advertising budget may be passed on in higher prices.
+    2. **Barrier to entry**: heavy spending by big firms can keep small firms out and encourage monopoly.
+    3. **Wasteful competition**: rival campaigns may only cancel each other.
+    4. **Creates artificial wants** and encourages spending beyond means.
+
+    **B. Social aspects**
+
+    *Positive*
+    1. **Informs and educates** consumers about choices, uses and prices.
+    2. **Raises the standard of living** by spreading new products and habits (hygiene, nutrition).
+    3. **Social advertising**: campaigns on health, family planning, polio, literacy, road safety, voting and environment.
+    4. **Reflects and spreads culture**: language, music, festivals; supports art and sport through sponsorship.
+    5. **Promotes national integration** and awareness of government schemes.
+
+    *Negative*
+    1. **Deception and exaggeration**: false or misleading claims (fairness creams, miracle cures).
+    2. **Materialism**: it links happiness with buying.
+    3. **Stereotyping**: of women, body image, skin colour, caste and class.
+    4. **Effect on children**: junk food and toy advertising; pester power.
+    5. **Harmful products**: tobacco and alcohol, including surrogate advertising.
+    6. **Offence to taste and values**; visual clutter of hoardings.
+    7. **Influence over media content** because of financial dependence.
+
+    **C. Regulation in India**
+    - **Advertising Standards Council of India (ASCI)** code of self-regulation (1985): truthful, decent, not harmful, fair in competition.
+    - **Consumer Protection Act, 2019** and the **Central Consumer Protection Authority** (penalties for misleading advertisements and endorsers), Cable Television Networks Act, Drugs and Magic Remedies Act, COTPA 2003 for tobacco.
+
+    **Conclusion:** advertising is a necessary part of a market economy and a powerful social communicator. Used truthfully it serves producer, consumer and society; its harms are to be checked by ethics, self-regulation and law.
+  "more":
+  - |
+    **In simple words:** Advertising helps the economy by telling people about products, raising sales, creating jobs and paying for newspapers and TV. It can also raise prices and help big companies crowd out small ones. In society it spreads useful information and good causes, but it can also mislead, push people to buy too much, and show unfair images of women or children's needs. That is why codes and laws control it.
+  - |
+    **Hook:** Draw a **2 × 2 grid: Economic/Social × Plus/Minus**, and fill three points in each box. Watchdogs: **ASCI (1985)** and **CCPA (2019)**.
+"2021-170-q18":
+  "a": |
+    **Animation** is the technique of showing a rapid sequence of slightly different images to create the illusion of movement. It relies on **persistence of vision**; film runs at 24 frames per second.
+
+    **1. Traditional (cel / hand-drawn / 2D) animation**
+    - Every frame is drawn by hand on paper and traced or painted on transparent **cels**, then photographed over a painted background.
+    - Key animators draw the **key frames**; assistants draw the **in-betweens**.
+    - Examples: Disney's *Snow White* (1937), *The Lion King* (1994); Studio Ghibli films.
+
+    **2. Digital 2D animation**
+    - Drawn or assembled on computer, raster or vector. Uses **tweening**, rigs and cut-out characters.
+    - Software: Adobe Animate, Toon Boom Harmony, TVPaint.
+    - Examples: *Chhota Bheem*, most television series and web animation.
+
+    **3. 3D computer animation (CGI)**
+    - Characters are **modelled** in three dimensions, **textured**, **rigged** with a skeleton, **animated**, **lit** and **rendered**.
+    - Software: Maya, Blender, 3ds Max, Cinema 4D.
+    - Examples: *Toy Story* (1995, the first fully computer-animated feature), *Frozen*.
+
+    **4. Stop-motion animation**
+    - Real objects are moved a little and photographed one frame at a time.
+    - Forms: **claymation** (*Wallace and Gromit*, *Chicken Run*), **puppet animation** (*Coraline*), **cut-out** (Lotte Reiniger's silhouette films), **object animation**, **pixilation** using live actors (Norman McLaren's *Neighbours*).
+
+    **5. Motion graphics**
+    - Animated type, shapes and logos, mainly for titles, explainers, channel branding and advertisements. Software: After Effects.
+
+    **6. Other techniques**
+    - **Rotoscoping**: tracing over live-action footage frame by frame.
+    - **Motion capture**: recording an actor's movement and applying it to a 3D character (*Avatar*, Gollum).
+    - **Experimental**: sand animation, paint-on-glass, drawing directly on film, pin-screen, flipbook.
+    - **Visual effects (VFX)** combine animation with live action.
+
+    **Comparison**
+    | Type | Look | Strength | Limitation |
+    |---|---|---|---|
+    | Hand-drawn 2D | fluid, artistic | expressive | labour-intensive |
+    | Digital 2D | flat, clean | fast, economical | can look mechanical |
+    | 3D CGI | realistic depth | reusable models, camera freedom | costly, technical |
+    | Stop-motion | tactile, handmade | charm of real materials | slow, hard to correct |
+    | Motion graphics | graphic | ideal for information | not character-driven |
+
+    **The 12 principles** (Disney's Thomas and Johnston), such as squash and stretch, anticipation, timing and ease-in/ease-out, apply to all types.
+
+    **Uses:** films, television, advertising, games, education, medical and architectural visualisation, user-interface design.
+  "more":
+  - |
+    **In simple words:** Animation is a trick: show many still pictures quickly, each a little different, and they seem to move. You can draw each picture by hand, draw them on a computer, build 3D models inside a computer, or move real clay figures bit by bit and photograph them. Moving logos and text are animation too.
+  - |
+    **Hook:** Five families: **Cel, 2D digital, 3D, Stop-motion, Motion graphics.** Landmarks: ***Snow White* 1937 (hand-drawn)**, ***Toy Story* 1995 (3D)**, ***Wallace and Gromit* (clay)**.
+"2021-170-q19":
+  "a": |
+    **Internet (online / digital) advertising** uses the internet to deliver promotional messages to consumers.
+
+    **A. Types**
+    1. **Display advertising**: banners, skyscrapers, rich-media and interstitial ads on websites and apps.
+    2. **Search engine marketing (SEM)**: paid text ads beside search results, sold by **pay-per-click** (Google Ads). Related: **search engine optimisation (SEO)** for unpaid ranking.
+    3. **Social media advertising**: sponsored posts, stories and reels on Facebook, Instagram, YouTube, X, LinkedIn; precise targeting by interest and age.
+    4. **Video advertising**: pre-roll, mid-roll and bumper ads on YouTube and OTT platforms.
+    5. **Email marketing**: newsletters and offers sent to subscribers.
+    6. **Native advertising and sponsored content**: paid matter that matches the look of the page.
+    7. **Affiliate marketing**: publishers earn commission on sales they refer.
+    8. **Influencer marketing**: paid promotion by popular creators.
+    9. **Mobile and in-app advertising**: app-install ads, push notifications, SMS, in-game ads.
+    10. **Pop-ups and pop-unders.**
+    11. **Remarketing / retargeting**: ads shown to people who visited a site earlier.
+    12. **Programmatic advertising**: automated real-time buying of ad space.
+    13. **Classifieds and e-commerce listing ads** (Amazon, Flipkart sponsored products).
+
+    **B. Advantages**
+    1. **Global reach**, at any hour.
+    2. **Precise targeting** by location, age, interest, behaviour and keywords.
+    3. **Low cost and flexible budgets**; suitable for small businesses.
+    4. **Measurable**: impressions, clicks, click-through rate, conversions and return on spend are tracked in real time.
+    5. **Interactive**: the user can click, comment, share and buy immediately.
+    6. **Quick to launch and change**; easy A/B testing.
+    7. **Rich formats**: text, image, video, animation and games.
+    8. **Pay for performance** (per click or per action).
+
+    **C. Disadvantages**
+    1. **Clutter and banner blindness**; users ignore or skip ads.
+    2. **Ad blockers** stop many ads from being seen.
+    3. **Privacy concerns** over tracking and personal data; stricter laws (GDPR, India's Digital Personal Data Protection Act, 2023).
+    4. **Click fraud and fake traffic** by bots.
+    5. **Intrusiveness**: pop-ups and autoplay videos annoy users and can harm the brand.
+    6. **Limited reach among people without internet access or digital skills.**
+    7. **Brand safety**: the ad may appear beside unsuitable content.
+    8. **Heavy competition** pushes up the cost of popular keywords.
+    9. **Needs technical skill and constant monitoring**; negative comments spread fast.
+    10. **Short attention span**: little time to deliver the message.
+
+    **Conclusion:** internet advertising is the fastest-growing medium because it is targeted, measurable and interactive, but it gives best results when it is used with care for privacy and alongside traditional media.
+  "more":
+  - |
+    **In simple words:** Internet advertising means ads on websites, search engines, social media, video sites, email and phone apps. Its big strengths are that it reaches exactly the right people, costs little, and shows clearly how many people clicked or bought. Its weak points are that people ignore or block ads, worry about being tracked, and some clicks are fake.
+  - |
+    **Hook:** Types: **"See, Search, Social, Stream, Send"** = Display, Search, Social, Video, Email. Plus points: **T-M-C** (Targeted, Measurable, Cheap). Minus points: **B-P-F** (Blindness/blockers, Privacy, Fraud).
+"2021-170-q20":
+  "a": |
+    The picture (illustration or photograph) is usually the first thing a viewer notices in an advertisement. Studies of readership show that most people look at the picture first, then the headline, and only a few go on to the body copy. Hence the saying, "a picture is worth a thousand words".
+
+    **Functions of pictures in advertising**
+    1. **Attract attention**: a strong image stops the reader in a cluttered page or feed.
+    2. **Communicate quickly**: the idea is understood in a glance, before any reading.
+    3. **Show the product**: its look, pack, colour, size and details, so that the buyer can recognise it in the shop.
+    4. **Demonstrate use and benefit**: product in use, before-and-after, cutaway views, comparison.
+    5. **Create mood and emotion**: warmth, luxury, excitement, humour, trust. Emotion drives buying.
+    6. **Help identification**: showing people like the target audience makes the reader feel "this is for me".
+    7. **Add credibility**: a photograph is taken as evidence; a testimonial with a face is more convincing.
+    8. **Aid memory**: images are remembered longer than words (the picture-superiority effect).
+    9. **Cross language and literacy barriers**: vital in multilingual India and for rural markets.
+    10. **Build brand image and continuity**: a consistent visual style or character (the Amul girl, the Marlboro man, the Air India Maharaja) identifies the brand across campaigns.
+    11. **Lead the eye** through the layout to the headline, copy and logo.
+    12. **Dramatise the idea**: visual metaphor, exaggeration and fantasy express what words cannot.
+
+    **Kinds of pictures used**
+    - **Photographs**: realistic and believable; used for food, fashion, automobiles, testimonials.
+    - **Illustrations**: drawings, paintings, cartoons, digital art; used for imagination, humour, technical explanation, or a distinct style.
+    - **Graphics**: charts, diagrams, symbols, infographics.
+
+    **What makes a good advertising picture**
+    - **Relevant** to the product and the message.
+    - **Simple**, with one centre of interest.
+    - **Works with the headline**: picture and words should complete each other, not repeat each other.
+    - **Honest**: it must not mislead.
+    - **Suited to the medium and printing process**.
+    - **Story appeal**: David Ogilvy advised pictures that make the reader ask, "What is going on here?" (the Hathaway man with the eye patch).
+
+    **Choosing between photograph and illustration**
+    - Photograph when realism and proof are needed; illustration when the idea is abstract, impossible to shoot, or a unique style is wanted.
+
+    **Conclusion:** the picture carries a large part of the selling job in an advertisement: it gets attention, tells the story, creates feeling and fixes the brand in memory. The visualiser must therefore choose it with the same care as the words.
+  "more":
+  - |
+    **In simple words:** In an ad, people look at the picture first. A good picture grabs attention, shows the product, makes you feel something and stays in your mind, all before you read a word. It also speaks to people who cannot read the language. That is why choosing the right photo or drawing is one of the most important jobs in making an ad.
+  - |
+    **Hook:** Order of reading: **Picture → Headline → Copy.** Jobs of a picture: **A-S-E-M** (Attract, Show, Emotion, Memory). Ogilvy's tip: **story appeal** (the eye-patch man).

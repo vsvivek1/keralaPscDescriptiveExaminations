@@ -1,0 +1,876 @@
+"2026-003-q1":
+  "a": |
+    | Basis | Book-keeping | Accounting |
+    |---|---|---|
+    | Meaning | Recording business transactions systematically in the books | Recording, classifying, summarising, analysing, interpreting and communicating financial information |
+    | Stage | The **first stage**; a part of accounting | Begins **where book-keeping ends**; a wider field |
+    | Scope | Journal, subsidiary books, ledger posting, balancing (often up to trial balance) | Final accounts, adjustments, analysis, interpretation and reporting |
+    | Objective | To keep a complete and orderly record | To find **profit or loss and financial position** and give information for decisions |
+    | Nature of work | Routine and clerical | Analytical; needs judgment |
+    | Skill needed | Basic knowledge of rules of debit and credit | Deeper knowledge of principles, standards and law |
+    | Who does it | Book-keeper or junior staff (now largely software) | Accountant |
+    | Result | Does not show net result or position | Shows results through profit and loss account and balance sheet |
+    | Decision making | Management cannot decide on book-keeping records alone | Provides the basis for managerial decisions |
+    | Supervision | Book-keeper does not supervise accounting | Accountant supervises and checks the book-keeper's work |
+
+    **Relationship:** book-keeping is the foundation and accounting is the building. Without accurate records, no meaningful accounts can be prepared.
+  "more":
+  - |
+    **In simple words:** Book-keeping is writing down the day's money dealings correctly. Accounting uses those records to prepare the final accounts, understand how the business is doing and tell the owners and others.
+  - |
+    **Hook:** **Book-keeping: record and classify. Accounting: summarise, analyse, interpret, communicate.**
+"2026-003-q2":
+  "a": |
+    **Capital expenditure** is expenditure that gives benefit for **more than one accounting year**. It is incurred to **acquire or improve a fixed asset**, to increase earning capacity or to reduce working cost. It is shown as an **asset in the balance sheet** and written off gradually through depreciation.
+
+    *Examples:* purchase of land, building, machinery or furniture; cost of installing a machine (freight, erection, trial run); extension of a building; major overhaul that increases the life or capacity of a second-hand machine; purchase of patents or goodwill; legal charges for buying land.
+
+    **Revenue expenditure** is expenditure whose benefit is **used up within the same accounting year**. It is incurred in the ordinary course of business to **run it and to maintain** the earning capacity of assets. It is **charged to the trading or profit and loss account**.
+
+    *Examples:* purchase of goods for resale, wages and salaries, rent, electricity, repairs and maintenance, insurance, depreciation, interest on loans, selling expenses.
+
+    | Basis | Capital | Revenue |
+    |---|---|---|
+    | Purpose | Acquire or improve fixed assets | Run the business, maintain assets |
+    | Benefit | Several years | Current year |
+    | Nature | Non-recurring | Recurring |
+    | Treatment | Balance sheet (asset) | Profit and loss account (expense) |
+    | Effect on earning capacity | Increases it | Maintains it |
+
+    **Why it matters:** treating capital expenditure as revenue understates profit and assets; the reverse overstates them. The same item can be either: whitewashing is revenue normally, but capital when done on a newly bought old building to make it usable.
+
+    (**Deferred revenue expenditure**, such as heavy advertising, lies in between and is spread over a few years.)
+  "more":
+  - |
+    **In simple words:** Money spent to buy or improve something that will serve the business for years is capital expenditure; it stays in the balance sheet. Money spent on day-to-day running, used up within the year, is revenue expenditure; it goes to the profit and loss account.
+  - |
+    **Hook:** **Buy or improve = capital; run or maintain = revenue.** Test: does the benefit last beyond this year?
+"2026-003-q3":
+  "a": |
+    A **Trading Account** is the first part of the final accounts of a trading concern. It is a nominal account prepared at the end of the year to find the **gross profit or gross loss** from buying and selling goods.
+
+    **Contents**
+    - **Debit side:** opening stock; purchases less returns; **direct expenses** such as wages, carriage inward, freight, customs duty, octroi, power and fuel, royalty on production.
+    - **Credit side:** sales less returns; closing stock.
+    - **Balance:** excess of credit = gross profit; excess of debit = gross loss. It is transferred to the profit and loss account.
+
+    **Gross profit = Net sales - Cost of goods sold**, where cost of goods sold = opening stock + net purchases + direct expenses - closing stock.
+
+    **Purposes**
+    1. **To know the gross profit or loss**, the basic result of trading.
+    2. **To calculate cost of goods sold.**
+    3. **To compare** sales, purchases, stock and direct expenses with earlier years and with competitors.
+    4. **To compute the gross profit ratio**, which shows trading efficiency and helps check pricing.
+    5. **To control direct expenses** by relating them to sales.
+    6. **To judge safety:** gross profit must be enough to cover indirect expenses and leave a net profit.
+    7. To detect stock losses or pilferage when the ratio falls unexpectedly.
+  "more":
+  - |
+    **In simple words:** The trading account compares what the goods cost you with what you sold them for. The difference is gross profit. It tells whether the basic buying-and-selling activity is paying, before office and selling expenses are counted.
+  - |
+    **Hook:** **Trading account = gross profit = sales - cost of goods sold.** Only direct items enter it.
+"2026-003-q4":
+  "a": |
+    | Basis | Income and Expenditure Account | Receipts and Payments Account |
+    |---|---|---|
+    | Nature | Nominal account; like a profit and loss account | Real account; summary of the cash book |
+    | Basis | Accrual | Cash |
+    | Debit and credit | Debit: expenses and losses; Credit: incomes and gains | Debit: receipts; Credit: payments |
+    | Capital and revenue | Only **revenue** items | **Both** capital and revenue items |
+    | Period | Only current year's items, received or not | All cash transactions of the year, of any period |
+    | Opening balance | None | Opening cash and bank balances |
+    | Closing balance | **Surplus or deficit**, added to or deducted from capital fund | **Closing cash and bank** balances, carried forward |
+    | Adjustments | Outstanding, prepaid, accrued and advance items considered | Ignored |
+    | Non-cash items | Depreciation, provisions shown | Not shown |
+    | Balance sheet | Always accompanied by one | Not required |
+    | Objective | To find the net result of the year | To show cash position and summary of cash dealings |
+
+    Both are prepared by not-for-profit organisations (clubs, societies, hospitals, schools). The Receipts and Payments Account is the starting point, from which the Income and Expenditure Account is derived.
+  "more":
+  - |
+    **In simple words:** The Receipts and Payments Account lists all cash in and out. The Income and Expenditure Account shows only this year's incomes and expenses to tell whether the organisation had a surplus or a shortfall.
+  - |
+    **Hook:** **I&E: nominal, accrual, revenue only, surplus/deficit. R&P: real, cash, all items, cash balance.**
+"2026-003-q5":
+  "a": |
+    **GAAP (Generally Accepted Accounting Principles)** is the common set of accounting **concepts, conventions, standards, laws and practices** that businesses follow in recording transactions and preparing financial statements, so that the statements are reliable, consistent and comparable.
+
+    **Components of Indian GAAP**
+    1. **Basic concepts and conventions:** business entity, money measurement, going concern, accounting period, cost, dual aspect, realisation, matching, accrual; conventions of consistency, full disclosure, materiality and conservatism (prudence).
+    2. **Accounting Standards (AS):** issued by the **Institute of Chartered Accountants of India (ICAI)** through its Accounting Standards Board (set up 1977), and notified by the Central Government under **Section 133 of the Companies Act, 2013** on the advice of the **National Financial Reporting Authority (NFRA)**. The Companies (Accounting Standards) Rules, 2021 apply to companies not covered by Ind AS.
+    3. **Indian Accounting Standards (Ind AS):** converged with IFRS, notified in 2015 and compulsory in phases from 2016-17 for listed and large companies.
+    4. **Company law:** Companies Act, 2013, especially Section 129 and **Schedule III** (form of financial statements) and Schedule II (depreciation).
+    5. **Regulators' directions:** SEBI (listed companies), RBI (banks and NBFCs), IRDAI (insurers).
+    6. **ICAI guidance notes** and established industry practice; the Income Tax Act has its own ICDS for tax purposes.
+
+    **Importance:** uniformity and comparability, reliability for investors and lenders, less scope for manipulation, and a basis for audit.
+
+    **Trend:** India has a two-tier system (AS for smaller entities, Ind AS for larger ones) and is moving toward global convergence.
+  "more":
+  - |
+    **In simple words:** GAAP is the rule book of accounting. In India it is made of the basic accounting principles, the standards written by ICAI and notified by the government, and the Companies Act formats. Because everyone follows the same rules, accounts of different companies can be trusted and compared.
+  - |
+    **Hook:** **Indian GAAP = Concepts + AS / Ind AS (ICAI, Section 133) + Companies Act Schedule III + regulators.**
+"2026-003-q6":
+  "a": |
+    **Legal basis**
+    - **Section 133:** the Central Government prescribes accounting standards recommended by ICAI, in consultation with the **National Financial Reporting Authority (NFRA)** (Section 132).
+    - **Section 129(1):** financial statements must give a true and fair view, **comply with the accounting standards notified under Section 133** and be in the form of Schedule III. Any deviation, the reasons and the financial effect must be disclosed (Section 129(5)).
+    - **Section 134(5):** the Directors' Responsibility Statement must confirm that applicable standards were followed.
+    - **Section 143(3):** the auditor must report whether the statements comply with the standards.
+
+    **Which standards apply**
+    1. **Ind AS** (Companies (Indian Accounting Standards) Rules, 2015):
+       - all **listed companies** (other than those on SME exchanges) and companies in the process of listing;
+       - **unlisted companies with net worth of Rs. 250 crore or more**;
+       - holding, subsidiary, joint venture and associate companies of the above;
+       - phased in from 1 April 2016 (net worth Rs. 500 crore or more) and 1 April 2017 (others above); NBFCs from 2018-19. Banks and insurers are not yet covered.
+       - Once Ind AS applies, it must be followed for all later years. Voluntary adoption is allowed.
+    2. **Accounting Standards (AS)** under the **Companies (Accounting Standards) Rules, 2021**: all other companies.
+       - **Small and Medium Companies (SMCs)**, that is unlisted, non-bank, non-insurance companies with turnover up to Rs. 250 crore and borrowings up to Rs. 50 crore, not being a holding or subsidiary of a non-SMC, get **exemptions and relaxations** (for example cash flow statement, segment reporting, some disclosures of AS 15, 19, 20, 28, 29).
+
+    **Consequence of non-compliance:** penalties under Section 129(7), qualification in the audit report and action by NFRA.
+  "more":
+  - |
+    **In simple words:** The Companies Act says every company's accounts must follow the notified accounting standards. Big and listed companies follow the newer Ind AS; all other companies follow the older AS, and small companies get some relief.
+  - |
+    **Hook:** **Sections 129 + 133 (+ NFRA under 132).** Listed or net worth Rs. 250 crore and above: Ind AS. Others: AS Rules 2021, with SMC exemptions.
+"2026-003-q7":
+  "a": |
+    Under the Sixth Schedule to the Electricity (Supply) Act, 1948, **clear profit = total income - (total expenditure + specific appropriations)**.
+
+    The **specific (special) appropriations** are:
+    1. **Previous losses** (arrears of losses of earlier years).
+    2. **All taxes on income and profits.**
+    3. Instalments of **intangible assets written down** and of new capital issue expenses.
+    4. **Contribution to the Contingencies Reserve.**
+    5. Contribution toward **arrears of depreciation**.
+    6. **Contribution to the Development Reserve.**
+    7. **Other special appropriations** permitted by the State Government.
+  "more":
+  - |
+    **In simple words:** Before an electricity company calls its surplus "clear profit", the law lets it set aside certain amounts first: old losses, income tax, write-offs, and transfers to the contingency and development reserves.
+  - |
+    **Hook:** **L-T-I-C-D-D-O**: Losses, Taxes, Intangibles, Contingencies reserve, Depreciation arrears, Development reserve, Others.
+"2026-003-q8":
+  "a": |
+    The **Development Reserve** arose under the Sixth Schedule (paragraph VA) to the Electricity (Supply) Act, 1948.
+
+    **Conditions**
+    1. **Amount:** the company must transfer a sum **equal to the income tax and super tax saved** on account of the **development rebate** allowed under the Income Tax Act on new plant and machinery.
+    2. **When profit is insufficient:** if in any year the clear profit (before special appropriations) together with the balance in the **Tariffs and Dividends Control Reserve** is less than the reasonable return, the transfer **may be reduced by the amount of the shortfall**.
+    3. **Instalments:** the required amount may be set aside **in annual instalments over a period not exceeding five years** from the year the rebate was allowed.
+    4. **Use:** the reserve must be **invested only in the business** of electricity supply of the undertaking.
+    5. **On transfer of the undertaking:** when the undertaking is purchased, the reserve is **handed over to the purchaser** and kept as such by him.
+    6. The licensee is allowed a return of **half per cent** on the balance of this reserve when computing reasonable return.
+  "more":
+  - |
+    **In simple words:** When an electricity company got an income-tax saving for installing new plant, it could not hand that saving to shareholders. It had to keep an equal amount in a Development Reserve and use it only inside the electricity business.
+  - |
+    **Hook:** **Development reserve = tax saved by development rebate; up to 5 instalments; use only in the business; goes to the purchaser.**
+"2026-003-q9":
+  "a": |
+    The **Electricity Act, 2003** (in force from 10 June 2003) replaced the Indian Electricity Act 1910, the Electricity (Supply) Act 1948 and the Electricity Regulatory Commissions Act 1998.
+
+    **Objectives**
+    - To consolidate the laws on generation, transmission, distribution, trading and use of electricity.
+    - To **promote competition** and private investment and to protect consumers.
+    - To supply **electricity to all areas** and rationalise tariffs with transparent subsidy policies.
+    - To promote efficient and **environment-friendly** policies and to set up regulatory and appellate bodies.
+
+    **Key features**
+    1. **Generation de-licensed** (except hydro above a specified cost); captive generation freely allowed.
+    2. **Open access** in transmission and, in phases, in distribution, so that consumers can choose suppliers.
+    3. **Unbundling of State Electricity Boards** into separate generation, transmission and distribution companies.
+    4. **Regulators:** Central and State Electricity Regulatory Commissions fix tariffs; an **Appellate Tribunal for Electricity (APTEL)** hears appeals.
+    5. **Power trading** recognised as a distinct licensed activity; multiple distribution licensees allowed in one area.
+    6. **National Electricity Policy and Tariff Policy**; Central Electricity Authority for technical standards.
+    7. **Rural electrification**; franchisees and stand-alone systems permitted.
+    8. **Compulsory metering** and strict provisions against **theft of electricity** (Section 135) with special courts.
+    9. **Renewable energy** promoted through purchase obligations (Section 86(1)(e)).
+    10. Consumer protection: supply on request, standards of performance, grievance forums and ombudsman.
+
+    **Accounting effect:** the Sixth Schedule concepts of clear profit and reasonable return gave way to tariff regulations by the commissions, and electricity companies now prepare accounts under the Companies Act.
+  "more":
+  - |
+    **In simple words:** The 2003 Act modernised India's power sector. It broke up the old state boards, let private players generate power freely, allowed consumers to pick suppliers, created independent commissions to fix tariffs, and made power theft a serious offence.
+  - |
+    **Hook:** **Electricity Act 2003: De-license generation, Open access, Unbundle SEBs, Regulators (CERC/SERC/APTEL), Theft penalties.**
+"2026-003-q10":
+  "a": |
+    Under the Sixth Schedule to the Electricity (Supply) Act, 1948, a licensee must adjust its rates so that its **clear profit does not exceed the reasonable return**.
+
+    **Reasonable return** is the total of:
+    1. A yield at the **standard rate** (Reserve Bank rate plus 2 %) on the **capital base**.
+    2. Income from **investments** other than those made against the Contingencies Reserve.
+    3. **½ %** on loans advanced by the State Electricity Board.
+    4. **½ %** on amounts borrowed from approved institutions.
+    5. **½ %** on amounts realised by the issue of debentures.
+    6. **½ %** on the balance of the **Development Reserve**.
+
+    **Conditions when clear profit exceeds reasonable return (disposal of surplus)**
+    - The **surplus is limited to 20 % of the reasonable return**; anything above that must be given back to consumers.
+    - The permitted surplus is shared in three parts:
+      - **one-third** (not exceeding 5 % of the reasonable return) is at the **disposal of the undertaking**;
+      - of the balance, **one-half** goes to the **Tariffs and Dividends Control Reserve**;
+      - the remaining **half** goes to the **Consumers' Rebate Reserve** (for reduction of rates or rebate to consumers).
+
+    **Other conditions**
+    - Rates cannot be raised more than once a year, and only after notice to the State Government and Board.
+    - The Tariffs and Dividends Control Reserve may be used only to make up a shortfall in reasonable return in a bad year.
+  "more":
+  - |
+    **In simple words:** An electricity company is a monopoly, so the law allows it only a fair profit: a set percentage on the money invested plus small extras. If it earns more, it keeps only a small slice; the rest goes into a reserve and back to consumers as lower bills.
+  - |
+    **Hook:** **Reasonable return = (bank rate + 2 %) on capital base + ½ % x 4 + investment income.** Surplus: capped at 20 %, split one-third each (company, control reserve, consumers).
+"2026-003-q11":
+  "a": |
+    **Optimized Depreciated Replacement Cost (ODRC)** is a method of valuing the specialised network assets of utilities (power plants, transmission lines, substations, distribution networks) for which there is no active market. It estimates **what it would cost today to replace the existing assets with modern equivalent assets, in an optimised configuration, less depreciation for the life already used**.
+
+    It is used for fixing the **regulatory asset base** and tariffs, for revaluation in accounts, and for mergers, privatisation and insurance.
+
+    **Steps and key components**
+    1. **Replacement cost (modern equivalent asset):** the current cost of new assets giving the same service using today's technology, including installation and engineering.
+    2. **Optimisation:** removing the value of **excess capacity, over-design, duplication and obsolete or stranded assets**, so that consumers pay only for an efficiently built system. This is what separates ODRC from simple depreciated replacement cost.
+    3. **Depreciation:** reduction for **age and condition** based on total and remaining useful life (usually straight line), covering physical, functional and technical obsolescence.
+    4. **Asset register and useful lives:** reliable data on quantity, age and standard lives.
+    5. **Economic value test:** the ODRC value is capped at the asset's recoverable (economic) value from future earnings.
+
+    **Formula:** ODRC = Optimised replacement cost x (remaining life / total life).
+
+    **Example:** a line would cost Rs. 100 lakh to rebuild today; 10 % is excess capacity, so the optimised cost is Rs. 90 lakh; life 30 years, 12 used. ODRC = 90 x 18/30 = Rs. 54 lakh.
+
+    **Merits:** reflects current costs, rewards efficiency. **Limits:** subjective judgments, costly valuation exercises, and tariff shocks when costs rise.
+  "steps":
+  - "**Step 1.** Find the gross replacement cost with modern equivalent assets."
+  - "**Step 2.** Optimise: remove surplus capacity and obsolete parts."
+  - "**Step 3.** Depreciate for the expired portion of useful life."
+  - "**Step 4.** Compare with economic value and take the lower."
+  "more":
+  - |
+    **In simple words:** ODRC asks: if we had to build this electricity network again today in the smartest way, what would it cost, and how much of its life is already used up? That figure is taken as the present value of the assets.
+  - |
+    **Hook:** **O-D-RC read backwards: Replacement Cost (new, modern), Depreciated (age), Optimised (no waste).**
+"2026-003-q12":
+  "a": |
+    Under the double account system, when an asset is replaced:
+    - the **present (current) cost of replacing the old asset** is charged to **revenue** (Replacement Account), and
+    - only the **excess of the amount actually spent over that current replacement cost** is **capitalised**, as it represents improvement or extension.
+
+    Amount spent on replacement = Rs. 1,52,000
+    Less: present cost of replacement of the old asset = Rs. 1,30,000
+    **Amount to be capitalised = Rs. 22,000**
+
+    Amount charged to revenue = Rs. 1,30,000 (less any sale proceeds of old materials and value of old materials reused, none given here).
+
+    The original cost of Rs. 1,00,000 **remains in the capital account undisturbed**; the capital account will now show 1,00,000 + 22,000 = Rs. 1,22,000.
+
+    **Entries**
+    - Replacement A/c Dr 1,30,000; Works (Capital) A/c Dr 22,000; To Bank 1,52,000.
+    - Revenue A/c Dr 1,30,000; To Replacement A/c 1,30,000.
+  "steps":
+  - "**Step 1.** Identify the three figures: original 1,00,000; current replacement cost 1,30,000; actual spend 1,52,000."
+  - "**Step 2.** Revenue charge = current replacement cost = 1,30,000."
+  - "**Step 3.** Capitalise = 1,52,000 - 1,30,000 = 22,000."
+  - "**Step 4.** Capital account now = 1,00,000 + 22,000 = 1,22,000."
+  "more":
+  - |
+    **In simple words:** Rebuilding the same old asset today would cost 1,30,000; that part merely keeps things as they were, so it is an expense. The company actually spent 1,52,000, so the extra 22,000 bought something better or bigger. Only that extra is added to the asset.
+  - |
+    **Hook:** **Capitalise = amount spent - current cost of replacing the old.** Original cost is never touched. 152 - 130 = 22.
+"2026-003-q13":
+  "a": |
+    Rule 26 of the **Indian Electricity Rules, 1956** required every licensee to prepare annual accounts in the forms given in **Annexure V** and submit them to the State Government within the prescribed time. The forms follow the **double account system**.
+
+    **Financial statements**
+    1. **Statement of Share and Loan Capital (No. I):** authorised, issued and paid-up share capital of each class, debentures and loans, showing balance at the beginning, receipts during the year and balance at the end.
+    2. **Statement of Capital Expenditure (No. II):** fixed assets under heads such as intangible assets, hydraulic, steam or diesel power plant, transmission plant, distribution plant, general equipment, with balance at the beginning, additions, retirements and balance at the end.
+    3. **Statement of Operating Revenue (No. III):** revenue from sale of energy by class of consumers (domestic, commercial, industrial, public lighting, etc.) and miscellaneous revenue such as meter rents.
+    4. **Statement of Operating Expenses (No. IV):** generation, transmission, distribution, consumers' servicing and collection, general and administration expenses, and depreciation.
+    5. **Statement of Provision for Depreciation (No. V):** opening balance, provision for the year, withdrawals on retirement and closing balance, asset-wise.
+    6. **Statements of reserves and funds:** Contingencies Reserve, Development Reserve, Tariffs and Dividends Control Reserve, Consumers' Rebate Reserve and other special items.
+    7. **Statement of Net Revenue and Appropriation Account:** operating revenue less operating expenses, plus other income, less interest, taxes and special appropriations, and the disposal of the balance (dividends, reserves).
+    8. **General Balance Sheet:** capital raised and appropriated, reserves, current liabilities on one side; capital amount expended on works, investments and current assets on the other.
+    9. **Statement of Capital Base and Reasonable Return, and computation of Clear Profit** as required by the Sixth Schedule.
+
+    **Statistical and technical statements:** generating plant and capacity, energy generated, purchased, sold and lost, number of consumers and connected load, mains and transformers.
+
+    **Features of the forms**
+    - Uniform heads of account for all licensees, enabling comparison and tariff regulation.
+    - Fixed assets at original cost; depreciation shown separately as a fund.
+    - Previous year's figures alongside.
+
+    *Note:* the numbering of the later statements differs between textbooks; the first five numbers above are the commonly cited ones. After the Electricity Act, 2003, companies prepare accounts under the Companies Act (Schedule III), but these forms remain part of the syllabus.
+  "more":
+  - |
+    **In simple words:** The old electricity rules told every power company exactly which tables to prepare each year: one for capital raised, one for money spent on assets, one for income, one for running costs, one for depreciation, tables for reserves, a profit-distribution statement and a balance sheet. Uniform tables let the government compare companies and control tariffs.
+  - |
+    **Hook:** Order to remember: **Capital raised (I), Capital spent (II), Revenue (III), Expenses (IV), Depreciation (V), Reserves, Net revenue account, General balance sheet.**
+"2026-003-q14":
+  "a": |
+    **ESOP (Employee Stock Option Plan)** gives employees the **right, but not the obligation, to buy the company's shares at a pre-fixed (usually lower) price after a vesting period** (Section 62(1)(b) of the Companies Act, 2013; SEBI regulations for listed companies).
+
+    **Importance to companies**
+    1. **Attracts talent:** especially for start-ups that cannot pay high salaries in cash.
+    2. **Retains employees:** options vest over years, so people stay ("golden handcuffs").
+    3. **Motivates and aligns interests:** employees become part-owners and work to raise the share value, reducing the gap between owners and managers.
+    4. **Saves cash:** compensation without immediate cash outflow.
+    5. **Rewards performance** and builds a culture of ownership and loyalty.
+    6. **Wealth creation for employees**, improving morale and the employer's brand.
+
+    **Accounting:** the fair value (or intrinsic value) of options is treated as **employee compensation expense** spread over the vesting period (Ind AS 102 / ICAI Guidance Note). On exercise, share capital and securities premium are credited.
+
+    **Cautions:** dilution of existing shareholders' holding and EPS, tax on employees at exercise, and loss of value if the share price falls.
+  "more":
+  - |
+    **In simple words:** ESOP lets employees buy the company's shares cheaply after serving some years. People then feel like owners, work harder and stay longer, and the company can reward them without paying cash now.
+  - |
+    **Hook:** **ESOP = Attract, Retain, Motivate, Align, save cash.** Vesting period is the hook that keeps staff.
+"2026-003-q15":
+  "a": |
+    Debentures of Rs. 2,00,000 issued at par, redeemable at 10 % premium. Premium payable on redemption = 10 % of 2,00,000 = Rs. 20,000. This is a **loss known at the time of issue**, so it is recorded then.
+
+    | Particulars | Dr (Rs.) | Cr (Rs.) |
+    |---|---|---|
+    | Bank A/c Dr | 2,00,000 | |
+    | To Debenture Application and Allotment A/c | | 2,00,000 |
+    | *(Application money received)* | | |
+    | Debenture Application and Allotment A/c Dr | 2,00,000 | |
+    | Loss on Issue of Debentures A/c Dr | 20,000 | |
+    | To Debentures A/c | | 2,00,000 |
+    | To Premium on Redemption of Debentures A/c | | 20,000 |
+    | *(Debentures allotted at par, redeemable at 10 % premium)* | | |
+
+    **Notes**
+    - **Premium on Redemption of Debentures** is a personal account and a **liability**, shown with borrowings until redemption.
+    - **Loss on Issue of Debentures** is written off from securities premium or the statement of profit and loss over the life of the debentures; the unwritten part is shown as a non-current or current asset.
+    - On redemption: Debentures A/c Dr 2,00,000; Premium on Redemption A/c Dr 20,000; To Debenture holders 2,20,000.
+  "steps":
+  - "**Step 1.** Premium on redemption = 10 % x 2,00,000 = 20,000."
+  - "**Step 2.** Receipt: Bank Dr 2,00,000, To Debenture Application and Allotment."
+  - "**Step 3.** Allotment: Application A/c Dr 2,00,000 and Loss on Issue Dr 20,000."
+  - "**Step 4.** Credit Debentures 2,00,000 and Premium on Redemption 20,000."
+  "more":
+  - |
+    **In simple words:** The company receives 2,00,000 now but has promised to pay back 2,20,000. The extra 20,000 is a sure future cost, so the books record it at once as a loss on one side and as an amount owed on the other.
+  - |
+    **Hook:** **Issued at par, redeemable at premium: Bank Dr (face), Loss on issue Dr (premium); Debentures Cr (face), Premium on redemption Cr.**
+"2026-003-q16":
+  "a": |
+    A **bonus issue** is the issue of free additional shares to existing shareholders by capitalising reserves (Section 63).
+
+    **Impact on EPS**
+    - **Earnings do not change**, because no new resources come into the company.
+    - The **number of shares increases**, so **EPS falls proportionately**.
+    - Under **AS 20 / Ind AS 33**, the number of shares is adjusted **as if the bonus issue had taken place at the beginning of the earliest period presented**. So the EPS of the current year and of **all previous periods reported is restated** using the new number of shares, without any time-weighting. This keeps the figures comparable.
+
+    **Example:** profit Rs. 10,00,000; shares 1,00,000; EPS = Rs. 10. After a 1 : 1 bonus there are 2,00,000 shares and EPS = Rs. 5. Last year's EPS is also recalculated on 2,00,000 shares.
+
+    **Other effects:** market price per share falls roughly in proportion; a shareholder's percentage holding and total wealth stay the same; the fall in EPS is not a sign of poorer performance.
+  "more":
+  - |
+    **In simple words:** The same profit is now divided among more shares, so profit per share drops. Since nothing real has changed, the accounts also re-work earlier years' EPS with the new share count to keep comparisons fair.
+  - |
+    **Hook:** **Bonus: same earnings, more shares, lower EPS, restated for all periods.** 1 : 1 bonus halves EPS.
+"2026-003-q17":
+  "a": |
+    Both terms arise in **royalty accounts**, for example a mining lease.
+
+    **(a) Dead rent (minimum rent, fixed rent)**
+    The **minimum amount the lessee must pay the landlord every year, whether or not there is any output** or however low the royalty on actual output may be. It guarantees the landlord a steady income. The lessee pays **the higher of the actual royalty and the minimum rent**.
+
+    **(b) Shortworkings**
+    The **excess of minimum rent over actual royalty** in a year. Shortworkings = Minimum rent - Actual royalty (when the royalty is lower).
+    - The agreement usually lets the lessee **recoup (recover) shortworkings** out of the excess of royalty over minimum rent in later years, within a fixed period (fixed right) or within a floating number of following years.
+    - Recoupable shortworkings are shown as a **current asset** in the lessee's balance sheet; shortworkings that can no longer be recovered are **written off to the profit and loss account**.
+
+    **Example:** minimum rent Rs. 20,000; royalty in year 1 Rs. 14,000. The lessee pays 20,000; shortworkings are 6,000. If royalty in year 2 is 25,000, he recoups 5,000 and pays only 20,000.
+  "more":
+  - |
+    **In simple words:** Dead rent is the least the mine operator must pay the landowner each year, even if nothing is mined. When real royalty is lower than this minimum, the extra paid is called shortworkings, and it can often be taken back in good years.
+  - |
+    **Hook:** **Pay the higher of royalty and dead rent. Shortworkings = dead rent - royalty.** Recoupable: asset; lapsed: loss.
+"2026-003-q18":
+  "a": |
+    Under (Revised) **Schedule III to the Companies Act, 2013**:
+
+    **1. In the Balance Sheet**
+    - **Trade receivables** are shown under **Current Assets** (or non-current) at the **net figure**.
+    - The **Notes to Accounts** classify them as:
+      - secured, considered good;
+      - unsecured, considered good;
+      - **doubtful** (under Ind AS: receivables with significant increase in credit risk, and credit impaired);
+      - **Less: Allowance (provision) for bad and doubtful debts**, shown as a deduction under the relevant head.
+    - The notes also give the **ageing schedule** of trade receivables and amounts due from directors or related parties.
+    - So the provision does **not** appear on the equity and liabilities side; it is **deducted from trade receivables in the note**.
+
+    **2. In the Statement of Profit and Loss**
+    - The provision made during the year (and bad debts written off) is shown under **"Other expenses"**; under Ind AS as impairment loss on financial assets (expected credit loss).
+    - A write-back of excess provision is shown under "Other income".
+
+    **Example (note):** Trade receivables, unsecured considered good Rs. 9,50,000; doubtful Rs. 50,000; total Rs. 10,00,000; less allowance for doubtful debts Rs. 50,000; net Rs. 9,50,000.
+  "more":
+  - |
+    **In simple words:** In a company balance sheet you will not find the provision as a separate liability. It is subtracted from the amount due from customers in the notes, and only the net figure appears on the face. The year's charge sits in other expenses.
+  - |
+    **Hook:** **Balance sheet: less from trade receivables (in notes). P&L: other expenses.**
+"2026-003-q19":
+  "a": |
+    **Sources for buy-back (Section 68(1), Companies Act, 2013)**
+    1. **Free reserves.**
+    2. **Securities premium account.**
+    3. **Proceeds of the issue of any shares or other specified securities**, but **not** the proceeds of an earlier issue of the **same kind** of shares or securities.
+
+    **Maximum limit**
+    - Buy-back in a financial year must not exceed **25 % of the aggregate of paid-up capital and free reserves** of the company; for equity shares, not more than **25 % of the total paid-up equity capital** in that year.
+    - Up to **10 %** of paid-up equity capital and free reserves can be approved by a **Board resolution**; beyond that a **special resolution** is needed.
+
+    **Other conditions**
+    - Authorised by the articles; shares must be fully paid up.
+    - **Debt-equity ratio** after buy-back not more than **2 : 1**.
+    - Completed within one year of the resolution; no further buy-back offer within one year of the previous one's closure.
+    - When paid out of free reserves or securities premium, a sum equal to the nominal value is transferred to the **Capital Redemption Reserve** (Section 69).
+    - Bought-back shares are extinguished within 7 days; no fresh issue of the same kind for six months except bonus or conversion.
+  "more":
+  - |
+    **In simple words:** A company can buy back its own shares using its accumulated profits, its share premium, or money raised from a different kind of share. It cannot spend more than a quarter of its capital and free reserves in a year, and it must not be left with debts more than twice its own funds.
+  - |
+    **Hook:** **Sources: FR, SP, fresh issue of another kind. Limits: 25 % (10 % by Board), debt-equity 2 : 1.**
+"2026-003-q20":
+  "a": |
+    Under a **sale or return (sale on approval)** agreement, goods are delivered to a customer who may **keep them or return them within a stated time**. Delivery alone is not a sale.
+
+    **Revenue is recognised** (AS 9; Section 24 of the Sale of Goods Act, 1930) when the significant risks and rewards of ownership pass to the buyer, that is, when:
+    1. the buyer **signifies his approval or acceptance** to the seller; or
+    2. the buyer does **any act adopting the transaction**, such as reselling, pledging or using the goods; or
+    3. the buyer **retains the goods without giving notice of rejection** beyond the **time fixed** for return, or, if no time is fixed, beyond a **reasonable time**.
+
+    **Accounting at the year end:** goods still with customers on approval, for which the time has not expired, are **not sales**. If already recorded as sales, the entry is reversed (Sales Dr, To Debtors at selling price) and the goods are **included in closing stock at cost** (or net realisable value if lower).
+
+    Under Ind AS 115, where there is a right of return, revenue is recognised only to the extent that a significant reversal is not expected, with a refund liability for expected returns.
+  "more":
+  - |
+    **In simple words:** Goods sent "on approval" still belong to the seller. They become a sale only when the customer says yes, uses or resells them, or simply keeps them past the return date. Until then they are the seller's stock lying with the customer.
+  - |
+    **Hook:** **Sale on approval becomes a sale on: Approval, Adoption (use or resale), or Expiry of time.** Until then: stock at cost.
+"2026-003-q21":
+  "a": |
+    In **departmental accounts**, expenses that cannot be identified with one department are divided on a fair basis. Common bases:
+
+    1. **Floor area occupied:** rent, rates and taxes, building repairs, building insurance, lighting (if no meters).
+    2. **Sales turnover of each department:** selling expenses, advertisement, carriage outward, discount allowed, bad debts, salesmen's commission, packing.
+    3. **Number of employees:** canteen, staff welfare, medical expenses, labour welfare, time-keeping.
+    4. **Value of assets (or stock):** depreciation, insurance of machinery or stock, repairs to plant.
+    5. **Purchases of each department:** carriage inward, discount received.
+    6. **Number of light points or kilowatt-hours / horsepower:** lighting, power.
+    7. **Wages or salaries:** workmen's compensation insurance, provident fund contribution.
+    8. **Time spent:** manager's salary, general supervision.
+
+    Expenses that cannot be reasonably apportioned (for example interest on loans, general manager's salary, audit fees, income tax) are charged to the **General Profit and Loss Account**.
+  "more":
+  - |
+    **In simple words:** Shared costs are split by whatever best shows each department's use: rent by space, selling costs by sales, canteen by number of workers, depreciation by value of assets.
+  - |
+    **Hook:** **Area for rent, Sales for selling costs, Heads for welfare, Value for depreciation.**
+"2026-003-q22":
+  "a": |
+    **Redeemable preference shares** are preference shares that the company must repay after a fixed period. Under **Section 55 of the Companies Act, 2013** a company limited by shares **cannot issue irredeemable preference shares**.
+
+    **Circumstances and conditions for issue**
+    1. The **articles must authorise** the issue, and a **special resolution** is passed in general meeting.
+    2. They must be **redeemable within 20 years** from issue. For **infrastructure projects** the period may go up to 30 years, with at least 10 % redeemed each year from the 21st year at the option of holders.
+    3. The company must have **no subsisting default** in redemption of earlier preference shares or payment of dividend on them.
+    4. Companies use them when they need long-term funds without diluting control, expect surplus cash in future, or want fixed-cost capital that can be repaid.
+
+    **Conditions for redemption**
+    - Only **fully paid** shares can be redeemed.
+    - Redemption only **out of profits available for dividend** or **out of the proceeds of a fresh issue of shares** made for the purpose (not debentures or sale of assets).
+    - When redeemed out of profits, an amount equal to the **nominal value** must be transferred to the **Capital Redemption Reserve (CRR)**, which can be used only to issue fully paid bonus shares.
+    - **Premium on redemption:** for companies following prescribed accounting standards (Ind AS) it must come **out of profits**; other companies may use profits or the **securities premium** account.
+    - Notice to the Registrar within 30 days (Section 64). Redemption is not a reduction of capital.
+
+    **Methods of redemption**
+    1. **Out of fresh issue of shares:** equity or preference shares are issued and the proceeds used; no CRR is needed to the extent of the nominal value of the new issue (premium on the new issue does not count).
+    2. **Out of profits (capitalisation of profits):** divisible profits such as general reserve and surplus are used and an equal amount is transferred to CRR, so that creditors' security is not reduced.
+    3. **Combination of both:** partly by fresh issue, with CRR created for the balance: CRR = nominal value redeemed - nominal value of fresh issue.
+    4. If the company is unable to redeem, with consent of 3/4 in value of holders and approval of the Tribunal it may issue further redeemable preference shares in place of the old ones.
+
+    **Presentation under (Revised) Schedule III**
+    - Preference share capital is disclosed under **Share Capital** in the notes with terms and dates of redemption; shares redeemable within 12 months are current. (Under Ind AS, redeemable preference shares are classified as a **financial liability**, under borrowings.)
+    - **CRR** appears under **Reserves and Surplus (Other Equity)**; premium payable is shown as a liability until paid.
+
+    **Entries:** Preference Share Capital Dr and Premium on Redemption Dr, To Preference Shareholders; General Reserve / Surplus Dr, To CRR; Preference Shareholders Dr, To Bank.
+  "more":
+  - |
+    **In simple words:** Preference shares in India must be paid back within 20 years. The company can pay them back only from its accumulated profits or from money raised by selling new shares. If it uses profits, it must lock an equal amount in a special reserve so that the capital protecting creditors does not shrink.
+  - |
+    **Hook:** **Section 55: fully paid, within 20 years, from profits or fresh issue. CRR = nominal value redeemed - nominal value of fresh issue.**
+"2026-003-q23":
+  "a": |
+    A **Fund Flow Statement** shows the sources and applications of funds (working capital) between two balance sheet dates.
+
+    **Principal sources of funds**
+    1. **Funds from operations** (net profit adjusted for non-fund and non-operating items such as depreciation).
+    2. **Issue of share capital** (equity or preference) for cash, including premium.
+    3. **Issue of debentures and raising of long-term loans.**
+    4. **Sale of fixed assets and long-term investments.**
+    5. **Non-trading receipts** such as dividend, interest and refund of tax.
+    6. **Decrease in working capital** (shown as a balancing source).
+  "more":
+  - |
+    **In simple words:** Funds come into a business from its yearly earnings, from owners (new shares), from lenders (debentures and long-term loans), and from selling fixed assets or investments.
+  - |
+    **Hook:** **O-S-L-A**: Operations, Shares, Loans, Asset sales.
+"2026-003-q24":
+  "a": |
+    A **Working Capital Budget** is a plan that estimates the **working capital a business will need during the budget period** and how it will be financed. It is part of the financial budget in the master budget.
+
+    **Content**
+    - Estimated **current assets**: stock of raw materials, work in progress and finished goods; receivables; cash and bank balances; prepaid expenses.
+    - Estimated **current liabilities**: trade creditors, outstanding expenses, short-term borrowings.
+    - **Net working capital = current assets - current liabilities**, usually worked out from the **operating cycle** (raw material holding period + conversion period + finished goods holding period + collection period - credit period from suppliers), with a margin for contingencies.
+
+    **Purposes**
+    1. Ensures enough liquidity to run day-to-day operations without interruption.
+    2. Avoids both **shortage** (default, lost production) and **excess** (idle funds, lower return).
+    3. Helps arrange finance in advance: bank cash credit, overdraft, trade credit.
+    4. Supports control of inventory, receivables and payables through comparison of actual with budget.
+    5. Banks use it to fix working capital limits.
+
+    It is prepared with the help of the sales, production, purchase and cash budgets.
+  "more":
+  - |
+    **In simple words:** It is a forecast of how much money will be tied up in stock and customer dues, how much suppliers will finance, and so how much the firm itself must arrange to keep the business running smoothly.
+  - |
+    **Hook:** **Working capital = CA - CL, estimated through the operating cycle.** Too little: crisis; too much: idle money.
+"2026-003-q25":
+  "a": |
+    | | Transaction | Cash flow | Nature |
+    |---|---|---|---|
+    | (a) | Plant sold for Rs. 1,40,000 | **Inflow Rs. 1,40,000** | **Investing activity** |
+    | (b) | Building acquired for Rs. 3,00,000; 20 % paid by cheque | **Outflow Rs. 60,000** | **Investing activity** |
+    | (c) | Shares in XLNT Tech. bought for Rs. 2,00,000 | **Outflow Rs. 2,00,000** | **Investing activity** |
+    | | Dividend received Rs. 50,000 | **Inflow Rs. 50,000** | **Investing activity** |
+
+    **Explanations**
+    - (a) Book value = 3,00,000 - 1,80,000 = 1,20,000; **profit on sale = 20,000**. The profit is a non-cash, non-operating item: it is **deducted from net profit** while computing cash from operating activities. The whole sale proceeds of 1,40,000 appear under investing activities.
+    - (b) Only the cash paid, 20 % of 3,00,000 = 60,000, is an outflow. The **bond for Rs. 2,40,000 is a non-cash transaction**: it is not shown in the cash flow statement but disclosed in the notes (AS 3 / Ind AS 7). Its later repayment will be a financing outflow.
+    - (c) Net outflow = 2,00,000 - 50,000 = 1,50,000. For a non-financial company, dividend received is a return on investment and is classed as investing. (For a finance company both would be operating.)
+
+    **Net cash used in investing activities** from these transactions = 1,40,000 - 60,000 - 2,00,000 + 50,000 = **(Rs. 70,000)**, a net outflow.
+  "steps":
+  - "**Step 1.** (a) Cash received = 1,40,000 (investing inflow); profit 20,000 is adjusted in operating activities."
+  - "**Step 2.** (b) Cash paid = 20 % x 3,00,000 = 60,000 (investing outflow); 2,40,000 bond is non-cash."
+  - "**Step 3.** (c) Purchase 2,00,000 outflow; dividend 50,000 inflow, both investing."
+  - "**Step 4.** Net investing cash flow = 1,40,000 - 60,000 - 2,00,000 + 50,000 = -70,000."
+  "more":
+  - |
+    **In simple words:** A cash flow statement counts only cash that actually moved. Selling a plant brings in what the buyer paid, not the profit. Buying a building counts only the cheque paid, not the promise for the balance. Buying shares is cash out and dividend is cash in. All of these concern long-term assets and investments, so they are investing activities.
+  - |
+    **Hook:** **Investing = buying and selling long-term assets and investments, plus interest and dividend received.** Non-cash deals (the bond) stay out and go to the notes.
+"2026-003-q26":
+  "a": |
+    **Managerial remuneration** is the payment made by a company to its **managerial personnel**: directors (including managing and whole-time directors) and the manager, for their services. It includes salary, commission, perquisites, fees and any other benefit, in cash or kind. Because directors effectively fix their own pay, the law limits it to protect shareholders. It is governed by **Sections 197 and 198 and Schedule V of the Companies Act, 2013** and applies to **public companies**.
+
+    **Statutory limits (as a percentage of net profits computed under Section 198)**
+
+    | Category | Limit |
+    |---|---|
+    | **Overall** remuneration to all directors, including MD, whole-time directors and manager | **11 %** |
+    | One managing director, whole-time director or manager | **5 %** |
+    | More than one such person, together | **10 %** |
+    | Other (non-executive) directors, where there is an MD or whole-time director | **1 %** |
+    | Other directors, where there is no MD or whole-time director | **3 %** |
+
+    - These limits can be exceeded with **approval of shareholders** in general meeting (special resolution for the individual limits), subject to Schedule V; where the company has defaulted to banks or secured creditors, their prior approval is needed.
+    - **Sitting fees** for attending meetings (maximum **Rs. 1 lakh per meeting**) are **outside** the limits.
+    - Remuneration for services of a professional nature is excluded if the director has the qualification.
+
+    **When profits are nil or inadequate (Schedule V, Part II):** yearly remuneration per managerial person is limited by **effective capital**:
+
+    | Effective capital | Limit per year |
+    |---|---|
+    | Negative or below Rs. 5 crore | Rs. 60 lakh |
+    | Rs. 5 crore to below Rs. 100 crore | Rs. 84 lakh |
+    | Rs. 100 crore to below Rs. 250 crore | Rs. 120 lakh |
+    | Rs. 250 crore and above | Rs. 120 lakh plus 0.01 % of effective capital above Rs. 250 crore |
+
+    Higher amounts may be paid by special resolution.
+
+    **Net profit under Section 198:** profit before tax and before managerial remuneration, after allowing usual working charges, depreciation, interest and bonus, but **excluding capital profits**, premium on shares and profit on sale of fixed assets above original cost; income tax and voluntary compensation are not deducted.
+
+    **Other points:** excess remuneration received must be refunded within two years and is held in trust for the company; disclosure is required in the Board's report and in the financial statements; listed companies must disclose the ratio of each director's pay to median employee pay.
+  "more":
+  - |
+    **In simple words:** Directors run the company and also decide salaries, so the law caps what they can take. All directors together may get at most 11 % of the company's profits, a single managing director 5 %, and outside directors 1 %. If the company has no profit, fixed rupee ceilings apply depending on its size.
+  - |
+    **Hook:** **11 - 5 - 10 - 1 - 3.** Overall 11 %; one MD 5 %; several 10 %; others 1 % (or 3 % with no MD). Sitting fees outside, up to Rs. 1 lakh.
+"2026-003-q27":
+  "a": |
+    **Return on Investment (ROI)**, also called return on capital employed, measures the profit earned on the funds invested:
+
+    **ROI = (Operating profit or EBIT / Capital employed) x 100**
+
+    **Du Pont analysis:** ROI = **Net profit ratio x Capital turnover** = (Profit / Sales) x (Sales / Capital employed).
+
+    **Why it is a comprehensive measure**
+    1. **Combines profitability and efficiency:** it reflects margins and the use of assets, linking the income statement with the balance sheet.
+    2. **Overall test of management:** every decision on pricing, cost, production, inventory, credit and investment finally shows in ROI.
+    3. **Comparability:** being a ratio, it allows comparison between divisions, firms of different sizes, and periods.
+    4. **Basis for decisions:** ROI is compared with the cost of capital for expansion, with rates of other opportunities, and used for capital budgeting.
+    5. **Divisional performance and incentive:** used to evaluate investment centres and reward managers.
+    6. **Diagnostic tool:** the Du Pont chart breaks ROI into its drivers to locate weak spots.
+    7. Useful to investors and lenders to judge earning power.
+
+    **Impact of managerial decisions (illustration)**
+    Base: sales Rs. 100 lakh, operating profit Rs. 10 lakh, capital employed Rs. 50 lakh. Margin = 10 %, turnover = 2 times, **ROI = 20 %**.
+
+    | Decision | Effect | New ROI |
+    |---|---|---|
+    | **Cost reduction** of Rs. 2 lakh | Profit 12; margin 12 % | 12/50 = **24 %** |
+    | **Price increase / better product mix** raising profit to 13 | Margin rises | 13/50 = **26 %** |
+    | **Inventory and receivables control** releasing Rs. 10 lakh | Capital 40; turnover 2.5 | 10/40 = **25 %** |
+    | **Higher sales volume** to 120 with the same capital, margin 10 % | Turnover 2.4 | 12/50 = **24 %** |
+    | **New investment** of Rs. 20 lakh earning Rs. 3 lakh (15 %) | Profit 13; capital 70 | 13/70 = **18.6 %** |
+    | **Disposal of idle assets** of Rs. 5 lakh | Capital 45 | 10/45 = **22.2 %** |
+
+    The last two rows show that decisions affect ROI through the **denominator** as well: a project that is profitable (15 % against, say, a 12 % cost of capital) still lowers ROI, so a manager judged only on ROI may **reject worthwhile projects**.
+
+    **Limitations**
+    - Encourages short-term thinking (cutting research, training, maintenance) and under-investment.
+    - Depends on accounting policies (depreciation, stock valuation); old, written-down assets inflate ROI.
+    - Ignores risk, the time value of money and non-financial factors such as quality and customer satisfaction.
+    - Hence it is supplemented by **residual income, EVA and the balanced scorecard**.
+
+    **Conclusion:** ROI is the single best summary of how well management uses the resources entrusted to it, provided it is read with its components and limitations.
+  "steps":
+  - "**Step 1.** Compute base ROI: 10/50 = 20 % (margin 10 % x turnover 2)."
+  - "**Step 2.** Change the numerator: cost cut of 2 gives 12/50 = 24 %."
+  - "**Step 3.** Change the denominator: release 10 of working capital gives 10/40 = 25 %."
+  - "**Step 4.** Change both: new project adds 3 profit and 20 capital, 13/70 = 18.6 %."
+  - "**Step 5.** Interpret: ROI alone may reject a good project; check against cost of capital or use residual income."
+  "more":
+  - |
+    **In simple words:** ROI answers one question: for every 100 rupees put into the business, how many rupees of profit came out? It rises when managers earn more on each sale or squeeze more sales from the same money. Cutting costs, raising prices, reducing stock and selling idle assets all push it up; a big new investment can pull it down at first.
+  - |
+    **Hook:** **ROI = Margin x Turnover (Du Pont).** Two levers: earn more per rupee of sales, or sell more per rupee of capital.
+"2026-003-q28":
+  "a": |
+    **Minority interest** (now called **non-controlling interest**, AS 21 / Ind AS 110) is the portion of the **net assets and profit or loss of a subsidiary** that belongs to shareholders **other than the holding (parent) company**. If the parent holds 80 % of a subsidiary, the outsiders holding the remaining 20 % are the minority.
+
+    It is shown in the **consolidated balance sheet separately from liabilities and from the parent's equity**; under Schedule III it appears within equity as non-controlling interest.
+
+    **Format for calculation**
+
+    | Particulars | Rs. |
+    |---|---|
+    | Paid-up value of equity shares held by minority | xxx |
+    | Add: Paid-up value of preference shares held by minority | xxx |
+    | Add: Minority's share of **pre-acquisition (capital) profits and reserves** | xxx |
+    | Add: Minority's share of **post-acquisition (revenue) profits and reserves** | xxx |
+    | Add: Minority's share of **profit on revaluation** of assets | xxx |
+    | Less: Minority's share of losses (pre- and post-acquisition), revaluation loss, fictitious assets written off | (xxx) |
+    | Less: Minority's share of unrealised profit on stock (where applicable) | (xxx) |
+    | **Minority interest** | **xxx** |
+
+    Short form: **Minority interest = Minority's percentage x Net assets (share capital + reserves, adjusted) of the subsidiary on the consolidation date.**
+  "more":
+  - |
+    **In simple words:** When a company owns most, but not all, of another company, the small outside owners still have a claim on that company's worth. Their share of its capital and accumulated profits is the minority interest.
+  - |
+    **Hook:** **Minority interest = their share of capital + their share of ALL reserves and profits (pre and post) of the subsidiary.** No split needed for them.
+"2026-003-q29":
+  "a": |
+    **Winding up (liquidation)** is the process by which a company's life is ended: its assets are realised, liabilities paid and any surplus distributed to members, after which it is dissolved.
+
+    **Modes at present**
+    1. **Winding up by the Tribunal (compulsory winding up)** - Section 271 of the Companies Act, 2013. The National Company Law Tribunal may order winding up when:
+       - the company has resolved by special resolution to be wound up by the Tribunal;
+       - it has acted against the sovereignty and integrity of India, security of the State, friendly relations, public order, decency or morality;
+       - its affairs were conducted fraudulently or it was formed for unlawful purposes;
+       - it has defaulted in filing financial statements or annual returns for five consecutive years;
+       - the Tribunal considers it **just and equitable**.
+       (Inability to pay debts is now dealt with under the Insolvency and Bankruptcy Code.)
+    2. **Voluntary liquidation** - now under **Section 59 of the Insolvency and Bankruptcy Code, 2016**, for a **solvent company** with no default: declaration of solvency by directors, special resolution of members, approval of creditors holding two-thirds of the debt, and appointment of an insolvency professional as liquidator.
+    3. **Liquidation under the IBC following insolvency resolution** - when the corporate insolvency resolution process fails (Section 33 of the Code).
+
+    **Earlier classification (Companies Act, 1956), often asked:**
+    - Compulsory winding up by the court;
+    - Voluntary winding up: **members' voluntary** (solvent) and **creditors' voluntary** (insolvent);
+    - Voluntary winding up **subject to the supervision of the court**.
+
+    (A defunct company may also be struck off by the Registrar under Section 248, which is removal of name rather than winding up.)
+  "more":
+  - |
+    **In simple words:** A company can be closed in two broad ways. Either a tribunal orders it to close, or the company, being able to pay all its debts, decides by itself to close. A company that cannot pay its debts goes through the insolvency law, which may also end in liquidation.
+  - |
+    **Hook:** **By Tribunal (Section 271) or Voluntary (IBC Section 59).** Old law trio: compulsory, voluntary (members' or creditors'), under court supervision.
+"2026-003-q30":
+  "a": |
+    **Contributory** (Section 2(26), Companies Act, 2013) means a **person liable to contribute toward the assets of the company in the event of its being wound up**. A holder of **fully paid shares** is also treated as a contributory, though he has no further liability; he has the rights of a contributory, such as sharing in any surplus.
+
+    In short, contributories are the **shareholders (present and past)** who may be called upon by the liquidator to pay the unpaid amount on their shares.
+
+    **Types (lists) of contributories - Section 285**
+
+    1. **List A - present members:** those whose names are on the register of members at the commencement of winding up. They are **primarily liable** for the amount unpaid on their shares.
+
+    2. **List B - past members:** those who ceased to be members **within one year before the commencement of winding up**. They are **secondarily liable**, only if:
+       - List A contributories are unable to pay their dues;
+       - the debt or liability was **contracted before** they ceased to be members;
+       - their liability is limited to the amount unpaid on the shares they held, to the extent not paid by the present holder.
+       A past member who left more than one year earlier is not liable.
+
+    **Other points**
+    - In a company **limited by guarantee**, members contribute up to the guaranteed amount.
+    - In an **unlimited company**, liability is unlimited.
+    - Directors or managers with unlimited liability (Section 286) may also contribute.
+    - Legal representatives of a deceased contributory and the assignee of an insolvent one stand in his place.
+  "more":
+  - |
+    **In simple words:** A contributory is a shareholder who may have to pay money into the company when it is being closed, because his shares are not fully paid. Present shareholders pay first (List A). People who sold their shares within the last year (List B) pay only if the present ones cannot.
+  - |
+    **Hook:** **List A: present members, pay first. List B: left within 1 year, pay only for old debts and only if A fails.**
+"2026-003-q31":
+  "a": |
+    These two terms come from **consolidation of accounts of holding and subsidiary companies**; they arise when one company acquires control of another (including acquisition of a company's business on its liquidation in amalgamation).
+
+    **Cost of control (Goodwill)**
+    - When the holding company pays **more** for the shares of the subsidiary than the value of its share in the subsidiary's net assets on the date of acquisition, the excess is the **cost of control** or **goodwill on consolidation**.
+    - **Cost of control = Cost of investment - (Paid-up value of shares acquired + holding company's share of pre-acquisition (capital) profits and reserves, including revaluation profit).**
+    - It is the price paid for gaining control and future benefits. It is shown as an **asset (goodwill)** in the consolidated balance sheet.
+
+    **Capital reserve**
+    - When the holding company pays **less** than its share of the net assets acquired, the difference is a **capital reserve**. It is a capital profit (a bargain purchase), shown under reserves and surplus and not available for dividend.
+
+    **Example:** H Ltd. buys 80 % of S Ltd. for Rs. 5,00,000. On that date S has share capital Rs. 4,00,000 and reserves Rs. 1,00,000. Share of net assets = 80 % of 5,00,000 = 4,00,000. **Cost of control = 5,00,000 - 4,00,000 = Rs. 1,00,000.** Had H paid Rs. 3,60,000, there would be a **capital reserve of Rs. 40,000**.
+
+    **In liquidation or amalgamation:** if the purchase consideration paid for taking over a liquidated company exceeds the net assets taken over, the excess is goodwill; if it is less, the difference is capital reserve. Goodwill and capital reserve arising from different subsidiaries may be set off.
+  "more":
+  - |
+    **In simple words:** If you pay more for a company than its net worth, the extra is the price of gaining control, called goodwill. If you get it for less than its net worth, the saving is a capital reserve.
+  - |
+    **Hook:** **Paid more than net assets: goodwill (cost of control). Paid less: capital reserve.** Use pre-acquisition profits only.
+"2026-003-q32":
+  "a": |
+    In a winding up by the Tribunal, the directors must submit a **Statement of Affairs** showing the company's assets at estimated realisable values, its debts and liabilities, and the estimated surplus or deficiency (Section 272(5) / Section 274 of the Companies Act, 2013; Section 454 of the 1956 Act). It is supported by the following **eight lists**:
+
+    | List | Contents |
+    |---|---|
+    | **A** | **Assets not specifically pledged:** cash, bank balance, stock, debtors, bills receivable, investments, land, buildings, plant, calls in arrear, each with book value and estimated realisable value. |
+    | **B** | **Assets specifically pledged** and the creditors holding them: estimated realisable value of each asset, the amount due to the secured creditor, and the surplus (carried to the free assets) or deficiency (ranks as unsecured). |
+    | **C** | **Preferential creditors:** government taxes and rates due within 12 months, wages and salaries of employees (within limits), holiday pay, provident fund, gratuity and compensation dues. |
+    | **D** | **Debenture holders secured by a floating charge**, with interest due. |
+    | **E** | **Unsecured creditors:** trade creditors, bills payable, bank overdraft, outstanding expenses, unsecured loans, the unsecured balance of partly secured creditors and contingent liabilities likely to rank. |
+    | **F** | **Preference shareholders:** names and amounts of preference capital (called up and paid up). |
+    | **G** | **Equity shareholders:** names and amounts of equity capital. |
+    | **H** | **Deficiency or Surplus Account:** explains how the deficiency (or surplus) shown by the statement arose. |
+
+    **Order in the Statement of Affairs**
+    1. Assets not specifically pledged (List A), plus surplus from pledged assets (List B) = total assets available.
+    2. Less preferential creditors (List C).
+    3. Less debenture holders with floating charge (List D).
+    4. Less unsecured creditors (List E) = surplus or deficiency as regards creditors.
+    5. Less preference share capital (List F) and equity share capital (List G) = **surplus or deficiency as regards members**, which must agree with List H.
+
+    **List H (Deficiency Account)** starts from a date not less than three years before the winding-up order:
+    - **Items contributing to deficiency:** excess of capital and liabilities over assets on the starting date, net trading losses, dividends declared, losses other than trading losses written off, estimated losses now written off (for example bad debts, fall in asset values), other items.
+    - **Items reducing deficiency:** excess of assets over capital and liabilities on the starting date, net trading profits, profits and income other than trading profits, other items.
+    - The difference equals the deficiency (or surplus) shown by the statement.
+
+    The statement must be verified by affidavit and filed within the time allowed.
+  "more":
+  - |
+    **In simple words:** When a company is closed by the tribunal, the directors must hand in a picture of what the company owns and owes. Eight lettered lists back it up: free assets, pledged assets, the creditors in their order of priority, the two classes of shareholders, and a final list explaining how the shortfall came about.
+  - |
+    **Hook:** **A free assets, B pledged assets, C preferential, D debentures (floating), E unsecured, F preference, G equity, H deficiency.** "Assets first (A, B), then payers in order (C, D, E), then owners (F, G), then the reason (H)".
+"2026-003-q33":
+  "a": |
+    **Statement of Cost and Profit**
+
+    | Particulars | Rs. |
+    |---|---|
+    | Direct materials | 10,000 |
+    | Direct labour | 5,000 |
+    | **Prime cost** | **15,000** |
+    | Add: Factory expenses | 3,500 |
+    | **Works cost** | **18,500** |
+    | Add: Administration expenses | 2,500 |
+    | **Cost of production** | **21,000** |
+    | Add: Selling expenses | 3,500 |
+    | **Total cost (cost of sales)** | **24,500** |
+    | **Profit** (balancing figure) | **5,500** |
+    | **Sales** | **30,000** |
+
+    Profit is 22.45 % on cost and 18.33 % on sales.
+  "steps":
+  - "**Step 1.** Prime cost = 10,000 + 5,000 = 15,000."
+  - "**Step 2.** Works cost = 15,000 + 3,500 = 18,500."
+  - "**Step 3.** Cost of production = 18,500 + 2,500 = 21,000."
+  - "**Step 4.** Total cost = 21,000 + 3,500 = 24,500."
+  - "**Step 5.** Profit = 30,000 - 24,500 = 5,500."
+  "more":
+  - |
+    **In simple words:** Build the cost in layers. Material plus labour is prime cost. Add factory costs, then office costs, then selling costs. Take the final cost away from sales and what remains is profit.
+  - |
+    **Hook:** **Prime, Works, Production, Total.** 15,000; 18,500; 21,000; 24,500; profit 5,500.
+"2026-003-q34":
+  "a": |
+    Contribution per unit = Selling price - Variable cost = 50 - 42 = **Rs. 8**.
+
+    **(a) Break-even point** = Fixed cost / Contribution per unit = 40,000 / 8 = **5,000 units** (sales value Rs. 2,50,000).
+
+    **(b) Units for a profit of Rs. 15,000** = (Fixed cost + Desired profit) / Contribution per unit = (40,000 + 15,000) / 8 = **6,875 units** (sales value Rs. 3,43,750).
+
+    **Check:** 6,875 x 8 = 55,000 contribution; less fixed cost 40,000 = profit 15,000.
+
+    P/V ratio = 8/50 = 16 %.
+  "steps":
+  - "**Step 1.** Contribution per unit = 50 - 42 = 8."
+  - "**Step 2.** Break-even units = 40,000 / 8 = 5,000."
+  - "**Step 3.** Required contribution for profit = 40,000 + 15,000 = 55,000."
+  - "**Step 4.** Units = 55,000 / 8 = 6,875."
+  "more":
+  - |
+    **In simple words:** Each unit sold leaves Rs. 8 after paying its own variable cost. These Rs. 8 pieces first have to cover the fixed cost of Rs. 40,000, which takes 5,000 units. Every unit after that adds Rs. 8 of profit, so 1,875 more units give Rs. 15,000.
+  - |
+    **Hook:** **BEP = Fixed cost / Contribution per unit. Target units = (Fixed cost + Profit) / Contribution per unit.**
+"2026-003-q35":
+  "a": |
+    **Workings**
+    - Normal loss = 20 % of 150 = **30 units**; scrap value = 30 x 4 = Rs. 120.
+    - Normal output = 150 - 30 = **120 units**.
+    - Normal cost = 2,620 + 380 - 120 = **Rs. 2,880**. Cost per unit = 2,880 / 120 = **Rs. 24**.
+    - Actual output = 140 units, so **abnormal gain = 140 - 120 = 20 units**, valued at 20 x 24 = **Rs. 480**.
+    - Value of output transferred to Process III = 140 x 24 = **Rs. 3,360**.
+
+    **Process II Account**
+
+    | Dr | Units | Rs. | Cr | Units | Rs. |
+    |---|---|---|---|---|---|
+    | To Process I A/c (transfer) | 150 | 2,620 | By Normal Loss A/c (20 %) | 30 | 120 |
+    | To Additional expenses | | 380 | By Process III A/c (output @ Rs. 24) | 140 | 3,360 |
+    | To Abnormal Gain A/c | 20 | 480 | | | |
+    | | **170** | **3,480** | | **170** | **3,480** |
+
+    **Abnormal Gain Account**
+
+    | Dr | Units | Rs. | Cr | Units | Rs. |
+    |---|---|---|---|---|---|
+    | To Normal Loss A/c (scrap not realised: 20 x 4) | 20 | 80 | By Process II A/c | 20 | 480 |
+    | To Costing Profit and Loss A/c (net gain) | | 400 | | | |
+    | | **20** | **480** | | **20** | **480** |
+
+    Because 20 units of the expected loss did not occur, only 10 units of scrap (30 - 20) are actually sold for Rs. 40; the Rs. 80 of scrap income lost is set against the abnormal gain, leaving a **net gain of Rs. 400** for the Costing Profit and Loss Account.
+  "steps":
+  - "**Step 1.** Normal loss = 20 % x 150 = 30 units; scrap 120."
+  - "**Step 2.** Normal output = 120 units; net cost = 3,000 - 120 = 2,880."
+  - "**Step 3.** Cost per unit = 2,880/120 = 24."
+  - "**Step 4.** Abnormal gain = 140 - 120 = 20 units = 480."
+  - "**Step 5.** Output value = 140 x 24 = 3,360. Process account totals 3,480 on both sides."
+  - "**Step 6.** Abnormal gain account: 480 less scrap lost 80 = 400 to Costing P&L."
+  "more":
+  - |
+    **In simple words:** The factory expected to lose 30 of the 150 units, leaving 120 good ones. It actually got 140, so 20 units are a bonus. Each good unit costs Rs. 24 after allowing for the scrap money. The bonus units are valued at Rs. 24 each, but since those units were not scrapped, the scrap income of Rs. 4 each is given up.
+  - |
+    **Hook:** **Cost per unit = (total cost - normal scrap value) / normal output.** Abnormal gain is valued like good units; net gain = gain - scrap lost: 480 - 80 = 400.

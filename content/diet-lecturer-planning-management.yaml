@@ -1,0 +1,22 @@
+course: DIET Lecturer - Planning Management
+exam_pattern: >-
+  DIET Lecturer paper (about 20 questions, 3-8 marks): questions 1-10 on
+  education (psychology, ICT, research, society, teaching, assessment) common
+  to all DIET subjects, then subject content and its pedagogy.
+include: [_shared/teacher-education.yaml]
+topics:
+  - name: "Educational planning, management and policy"
+    keywords: [nas, national achievement, zero based, nep, adult, extension, tqm, total quality, counselling, phenomenon based, knowledge economy, scole, teacher education programme]
+    points:
+      - "NAS 2021: Kerala among top performers in Class 3 learning outcomes; gaps in Maths and EVS remain."
+      - "Zero-based budgeting: every expense justified from zero each year – efficiency, removes obsolete programmes."
+      - "NEP 2020 adult education: foundational literacy, critical life skills, vocational skills, basic education, continuing education (ULLAS)."
+      - "TQM in education: customer focus (learners), continuous improvement (Deming PDCA), staff involvement, process approach, data-driven decisions."
+      - "Directive (counsellor-centred, Williamson) vs non-directive (client-centred, Carl Rogers) counselling."
+      - "Phenomenon-based learning (Finland): study real-world phenomena across subjects."
+      - "SCOLE Kerala: State Council for Open and Lifelong Education – Plus One/Two through open schooling, vocational courses."
+    mnemonic: "PDCA = Plan, Do, Check, Act."
+    mindmap:
+      Policy: [NEP 2020, NAS]
+      Management: [ZBB, TQM]
+      Kerala: [SCOLE, teacher education]

@@ -1,0 +1,764 @@
+"2025-034-q8":
+  "a": |
+    **Q8.** The printed fractions are read as 15/18 = x/6 = 10/y = z/30.
+
+    15/18 = 5/6, so every fraction equals 5/6.
+    - x/6 = 5/6, so **x = 5**.
+    - 10/y = 5/6, so y = 60/5 = **12**.
+    - z/30 = 5/6, so z = **25**.
+
+    ---
+
+    The scan left Questions 1 to 7 out of the question list. They are answered here.
+
+    **Q1. Buses for 312, 260 and 156 students.** The largest equal group is the HCF. 312 = 2³ x 3 x 13, 260 = 2² x 5 x 13, 156 = 2² x 3 x 13. HCF = 2² x 13 = **52 students per bus**.
+
+    **Q2. If n is odd, x + 1 is a factor of xⁿ + 1.** Let f(x) = xⁿ + 1. f(-1) = (-1)ⁿ + 1 = -1 + 1 = 0 because n is odd. By the factor theorem, x + 1 is a factor.
+
+    **Q3. Quadratic with one root 3 + √2.** For rational coefficients the other root is 3 - √2. Sum = 6, product = 9 - 2 = 7. Equation: **x² - 6x + 7 = 0**.
+
+    **Q4. x - y = 1 and 2x + y = 6.** Adding, 3x = 7, x = 7/3, y = 4/3. α² + β² = 49/9 + 16/9 = **65/9**.
+
+    **Q5. x = √12 + 3√27 + 2√18 + 4√8.** = 2√3 + 9√3 + 6√2 + 8√2 = 14√2 + 11√3. So a = 14, b = 11 and **a + b = 25**.
+
+    **Q6. AP with first term 1, last term 11, sum 36.** Sum = n/2 x (1 + 11) = 6n = 36, so **n = 6**.
+
+    **Q7. Cost price of 6 pencils = selling price of 5 pencils.** Let the cost of one pencil be Re 1. Selling price of 5 = 6, cost of 5 = 5. Gain = 1 on 5 = **20 %**.
+  "steps":
+  - "**Step 1.** Q8: simplify the known fraction: 15/18 = 5/6."
+  - "**Step 2.** x/6 = 5/6 gives x = 5."
+  - "**Step 3.** 10/y = 5/6 gives 5y = 60, y = 12."
+  - "**Step 4.** z/30 = 5/6 gives z = 150/6 = 25."
+  - "**Step 5.** Q1: HCF of 312, 260, 156 = 52."
+  - "**Step 6.** Q3: roots 3 + √2 and 3 - √2: sum 6, product 7, so x² - 6x + 7 = 0."
+  - "**Step 7.** Q5: simplify each surd: 2√3 + 9√3 + 6√2 + 8√2 = 14√2 + 11√3; a + b = 25."
+  - "**Step 8.** Q6: 36 = n/2 x 12, so n = 6. Q7: gain % = 1/5 x 100 = 20 %."
+  "more":
+  - |
+    **In simple words:** Equal fractions are all the same number. Reduce the one you know fully (15/18 = 5/6) and make every other fraction equal to it.
+  - |
+    **Hook:** Quick keys: equal groups - **HCF**; odd power - put **x = -1**; surd root - take its **conjugate**; "CP of 6 = SP of 5" - gain = (6 - 5)/5.
+"2025-034-q9":
+  "a": |
+    Let Anil's income be 100. Aman's income = 100 - 20 = 80.
+
+    Anil has 20 more than Aman. As a percentage of Aman's income: 20/80 x 100 = **25 %**.
+
+    Shortcut: if A is r % less than B, then B is r/(100 - r) x 100 % more than A = 20/80 x 100 = 25 %.
+  "steps":
+  - "**Step 1.** Take Anil = 100."
+  - "**Step 2.** Aman = 80."
+  - "**Step 3.** Difference = 20."
+  - "**Step 4.** Percentage on Aman's income = 20/80 x 100 = 25 %."
+  "more":
+  - |
+    **In simple words:** The gap is the same 20 rupees, but now we compare it with the smaller income (80) instead of the bigger one (100). A gap looks bigger against a smaller base.
+  - |
+    **Hook:** **20 % less means 25 % more the other way** (1/5 down = 1/4 up). Similarly 25 % less = 33⅓ % more; 50 % less = 100 % more.
+"2025-034-q10":
+  "a": |
+    Half-yearly compounding: rate per half-year = 10/2 = 5 %, number of periods = 1½ years x 2 = 3.
+
+    Amount = 16,000 x (1.05)³ = 16,000 x 1.157625 = **Rs. 18,522**.
+
+    Period by period: 16,000 becomes 16,800, then 17,640, then 18,522.
+  "steps":
+  - "**Step 1.** Rate per half-year = 5 %. Periods = 3."
+  - "**Step 2.** After 1st half-year: 16,000 x 1.05 = 16,800."
+  - "**Step 3.** After 2nd: 16,800 x 1.05 = 17,640."
+  - "**Step 4.** After 3rd: 17,640 x 1.05 = 18,522."
+  - "**Step 5.** Amount to discharge the debt = Rs. 18,522."
+  "more":
+  - |
+    **In simple words:** Interest is added every six months, so use half the yearly rate and count the number of half-years. Each time, 5 % of the new balance is added.
+  - |
+    **Hook:** **Half-yearly: halve the rate, double the time.** (21/20)³ x 16,000 = 9261 x 2 = 18,522.
+"2025-034-q11":
+  "a": |
+    Mean = sum / n, so the sum of all n numbers = n x x̄.
+
+    The first (n - 1) numbers add up to k. So the nth number = **n x̄ - k**.
+  "steps":
+  - "**Step 1.** Sum of n numbers = n x x̄."
+  - "**Step 2.** Sum of first n - 1 numbers = k."
+  - "**Step 3.** nth number = n x̄ - k."
+  "more":
+  - |
+    **In simple words:** Average times count gives the total. Take away the part of the total you already know, and what is left is the last number.
+  - |
+    **Hook:** **Total = mean x number.** Missing item = total - known sum.
+"2025-034-q12":
+  "a": |
+    Dividend per share = 10 % of face value 50 = Rs. 5.
+
+    His return is 16 % of what he paid. Let the market price be P. 16 % of P = 5, so P = 5 x 100/16 = **Rs. 31.25 per share**.
+  "steps":
+  - "**Step 1.** Dividend on one share = 10 % x 50 = 5."
+  - "**Step 2.** Return = 16 % of market price P."
+  - "**Step 3.** 0.16 P = 5."
+  - "**Step 4.** P = 31.25."
+  "more":
+  - |
+    **In simple words:** A company pays dividend on the printed (face) value, not on what you paid. He gets Rs. 5 on each share, and this Rs. 5 is 16 % of his buying price. So the buying price is Rs. 31.25.
+  - |
+    **Hook:** **Face value x dividend % = market value x return %.** 50 x 10 = P x 16, P = 31.25.
+"2025-034-q13":
+  "a": |
+    Angles in the same segment standing on chord BC are equal: ∠BDC = ∠BAC = 45°.
+
+    In triangle BCD: ∠BCD = 180° - ∠DBC - ∠BDC = 180° - 55° - 45° = **80°**.
+  "steps":
+  - "**Step 1.** ∠BAC and ∠BDC stand on the same chord BC, so ∠BDC = 45°."
+  - "**Step 2.** In triangle BCD, angles add to 180°."
+  - "**Step 3.** ∠BCD = 180 - 55 - 45 = 80°."
+  "more":
+  - |
+    **In simple words:** Points A and D both look at the same chord BC from the same side of the circle, so they see it under the same angle. That gives a second angle of triangle BCD, and the third follows from 180°.
+  - |
+    **Hook:** **Same chord, same side, same angle.** Then the triangle sum of 180° finishes the job.
+"2025-034-q14":
+  "a": |
+    The standing part (5 m), the ground distance (12 m) and the broken part form a right triangle.
+
+    Broken part = √(5² + 12²) = √169 = 13 m.
+
+    Original height = 5 + 13 = **18 m**.
+  "steps":
+  - "**Step 1.** Stump = 5 m, base = 12 m."
+  - "**Step 2.** Broken part = √(25 + 144) = 13 m."
+  - "**Step 3.** Original height = 5 + 13 = 18 m."
+  "more":
+  - |
+    **In simple words:** The broken top leans like the slanting side of a right triangle. Find that slant with Pythagoras and add the part still standing.
+  - |
+    **Hook:** **5-12-13** is a Pythagorean triple. Height = stump + slant.
+"2025-034-q15":
+  "a": |
+    Volume stays the same when clay is reshaped.
+
+    Volume of cone = (1/3) π r² h = (1/3) π x 6² x 24 = 288π cm³.
+
+    Volume of sphere = (4/3) π R³ = 288π, so R³ = 288 x 3/4 = 216 and **R = 6 cm**.
+  "steps":
+  - "**Step 1.** Cone volume = (1/3)π(36)(24) = 288π."
+  - "**Step 2.** Sphere volume = (4/3)πR³."
+  - "**Step 3.** (4/3)R³ = 288, R³ = 216."
+  - "**Step 4.** R = 6 cm."
+  "more":
+  - |
+    **In simple words:** The same lump of clay only changes shape, so the amount of clay is unchanged. Put cone volume equal to sphere volume and solve for the radius.
+  - |
+    **Hook:** **Reshape means equal volumes.** Cone (1/3)πr²h = Sphere (4/3)πR³, so r²h = 4R³: 36 x 24 = 864 = 4 x 216.
+"2025-034-q16":
+  "a": |
+    A is on PQ and B is on PR with AB parallel to QR. By the basic proportionality theorem (or similar triangles PAB and PQR):
+
+    PA/PQ = PB/PR, so 4/12 = PB/24 and **PB = 8 cm**.
+  "steps":
+  - "**Step 1.** Triangles PAB and PQR are similar (AB parallel to QR)."
+  - "**Step 2.** PA/PQ = PB/PR."
+  - "**Step 3.** 4/12 = PB/24."
+  - "**Step 4.** PB = 8 cm."
+  "more":
+  - |
+    **In simple words:** A line drawn parallel to one side of a triangle cuts the other two sides in the same ratio. PA is one-third of PQ, so PB is one-third of PR.
+  - |
+    **Hook:** **Parallel line = same fraction on both sides.** 4/12 = 1/3; 1/3 of 24 = 8.
+"2025-034-q17":
+  "a": |
+    The value printed is read as tan A = 1/√3.
+
+    Since ∠B = 90°, A + C = 90°.
+
+    sin A cos C + cos A sin C = sin(A + C) = sin 90° = **1**.
+
+    Check with values: tan A = 1/√3 gives A = 30°, C = 60°. sin 30° cos 60° + cos 30° sin 60° = (1/2)(1/2) + (√3/2)(√3/2) = 1/4 + 3/4 = 1.
+
+    (The answer is 1 for any value of tan A, because A + C is always 90°.)
+  "steps":
+  - "**Step 1.** Recognise the identity sin(A + C)."
+  - "**Step 2.** Angle B = 90°, so A + C = 90°."
+  - "**Step 3.** sin 90° = 1."
+  - "**Step 4.** Verify: A = 30°, C = 60° gives 1/4 + 3/4 = 1."
+  "more":
+  - |
+    **In simple words:** The expression is just the formula for sin(A + C). In a right triangle the two other angles always add up to 90°, and sin 90° is 1.
+  - |
+    **Hook:** **sin A cos C + cos A sin C = sin(A + C).** In a right triangle the two acute angles are complementary.
+"2025-034-q18":
+  "a": |
+    A point on the y-axis is (0, y). Equal distances from A(6, 5) and B(-4, 3):
+
+    (0 - 6)² + (y - 5)² = (0 + 4)² + (y - 3)²
+    36 + y² - 10y + 25 = 16 + y² - 6y + 9
+    61 - 10y = 25 - 6y
+    4y = 36, y = 9.
+
+    The point is **(0, 9)**. Check: distance² to A = 36 + 16 = 52; to B = 16 + 36 = 52.
+  "steps":
+  - "**Step 1.** Let the point be (0, y)."
+  - "**Step 2.** PA² = 36 + (y - 5)², PB² = 16 + (y - 3)²."
+  - "**Step 3.** Equate and expand: 61 - 10y = 25 - 6y."
+  - "**Step 4.** y = 9. Point (0, 9)."
+  "more":
+  - |
+    **In simple words:** Any point on the y-axis has x = 0. Write the two distances with the distance formula, make them equal, and the only unknown is y.
+  - |
+    **Hook:** **On the y-axis, x = 0. Square the distances to avoid roots.**
+"2025-034-q19":
+  "a": |
+    Two-thirds of 6 km = 4 km at 4 km/h takes 1 hour = 60 minutes.
+
+    Time left = 84 - 60 = 24 minutes = 0.4 hour. Distance left = 2 km.
+
+    Required speed = 2 / 0.4 = **5 km/h**.
+  "steps":
+  - "**Step 1.** First part: 4 km at 4 km/h = 60 min."
+  - "**Step 2.** Remaining time = 24 min; remaining distance = 2 km."
+  - "**Step 3.** Speed = 2 km / (24/60) h = 5 km/h."
+  "more":
+  - |
+    **In simple words:** He uses up 60 of his 84 minutes on the first 4 km. He has 24 minutes for the last 2 km, which needs 5 km in an hour.
+  - |
+    **Hook:** **Split the journey: time used, time left, distance left.** 2 km in 24 min = 2 x 60/24 = 5 km/h.
+"2025-034-q20":
+  "a": |
+    Common divisors of 400 and 1000 are exactly the divisors of their HCF.
+
+    400 = 2⁴ x 5², 1000 = 2³ x 5³, HCF = 2³ x 5² = 200.
+
+    Number of divisors of 200 = (3 + 1)(2 + 1) = **12**.
+
+    They are 1, 2, 4, 5, 8, 10, 20, 25, 40, 50, 100, 200.
+  "steps":
+  - "**Step 1.** Factorise: 400 = 2⁴·5², 1000 = 2³·5³."
+  - "**Step 2.** HCF = 2³·5² = 200."
+  - "**Step 3.** Divisors of 200 = (3+1)(2+1) = 12."
+  "more":
+  - |
+    **In simple words:** A number that divides both 400 and 1000 must divide their biggest common factor, 200. So just count the divisors of 200.
+  - |
+    **Hook:** **X ∩ Y = divisors of the HCF.** Count divisors by adding 1 to each power and multiplying.
+"2025-034-q21":
+  "a": |
+    **Proof by contradiction.**
+
+    Suppose there is a rational number r with r² = 2. Write r = p/q where p and q are integers, q ≠ 0, with **no common factor** (lowest terms).
+
+    Then p²/q² = 2, so p² = 2q². Hence p² is even, so p is even (the square of an odd number is odd). Let p = 2m.
+
+    Then 4m² = 2q², so q² = 2m². Hence q² is even, so q is even.
+
+    So both p and q are divisible by 2, which contradicts the assumption that they have no common factor.
+
+    Therefore no rational number r satisfies r² = 2; that is, √2 is irrational.
+  "steps":
+  - "**Step 1.** Assume r = p/q in lowest terms with r² = 2."
+  - "**Step 2.** p² = 2q², so p is even; put p = 2m."
+  - "**Step 3.** 4m² = 2q² gives q² = 2m², so q is even."
+  - "**Step 4.** p and q share the factor 2: contradiction. Hence no such rational number."
+  "more":
+  - |
+    **In simple words:** Pretend √2 can be written as a fraction in its simplest form. The equation then forces both the top and the bottom to be even, so the fraction was not in simplest form after all. That is impossible, so the pretence was wrong.
+  - |
+    **Hook:** **Assume p/q in lowest terms, show both are even, contradiction.** The key lemma: if p² is even then p is even.
+"2025-034-q22":
+  "a": |
+    By **Euclid's division lemma**, for any positive integer a and b = 4 there are integers q and r with a = 4q + r and 0 ≤ r < 4. So r = 0, 1, 2 or 3:
+
+    - a = 4q = 2(2q): even.
+    - a = 4q + 1: odd.
+    - a = 4q + 2 = 2(2q + 1): even.
+    - a = 4q + 3: odd.
+
+    A positive odd integer cannot be 4q or 4q + 2 because those are divisible by 2. Hence every positive odd integer is of the form **4q + 1 or 4q + 3** for some integer q.
+  "steps":
+  - "**Step 1.** Write a = 4q + r, r = 0, 1, 2, 3."
+  - "**Step 2.** 4q and 4q + 2 are even."
+  - "**Step 3.** 4q + 1 and 4q + 3 are odd."
+  - "**Step 4.** So an odd integer is 4q + 1 or 4q + 3."
+  "more":
+  - |
+    **In simple words:** Divide any number by 4. The remainder can only be 0, 1, 2 or 3. Remainders 0 and 2 give even numbers, so an odd number must leave remainder 1 or 3.
+  - |
+    **Hook:** **Divide by 4, list the four remainders, throw out the even cases.**
+"2025-034-q23":
+  "a": |
+    Divide x⁴ + 0x³ - 3x² + 4x + 5 by x² - x + 1 (the divisor arranged in order).
+
+    - x⁴ ÷ x² = x². Subtract x²(x² - x + 1) = x⁴ - x³ + x². Remainder: x³ - 4x² + 4x + 5.
+    - x³ ÷ x² = x. Subtract x³ - x² + x. Remainder: -3x² + 3x + 5.
+    - -3x² ÷ x² = -3. Subtract -3x² + 3x - 3. Remainder: 8.
+
+    **Quotient = x² + x - 3, Remainder = 8.**
+
+    Check: (x² - x + 1)(x² + x - 3) = x⁴ - 3x² + 4x - 3; adding 8 gives x⁴ - 3x² + 4x + 5.
+  "steps":
+  - "**Step 1.** Rewrite divisor as x² - x + 1 and dividend with 0x³."
+  - "**Step 2.** First term of quotient x²; new dividend x³ - 4x² + 4x + 5."
+  - "**Step 3.** Next term x; new dividend -3x² + 3x + 5."
+  - "**Step 4.** Next term -3; remainder 8."
+  - "**Step 5.** Quotient x² + x - 3, remainder 8."
+  "more":
+  - |
+    **In simple words:** Polynomial division works like ordinary long division. Each time, divide the leading term, multiply back, subtract, and repeat until what is left has a smaller degree than the divisor.
+  - |
+    **Hook:** **Arrange in descending powers and put 0 for missing terms** (here 0x³). Verify with Dividend = Divisor x Quotient + Remainder.
+"2025-034-q24":
+  "a": |
+    Let the numbers be x and x + 2.
+
+    x² + (x + 2)² = 290
+    2x² + 4x + 4 = 290
+    x² + 2x - 143 = 0
+    (x + 13)(x - 11) = 0, so x = 11 (positive).
+
+    The numbers are **11 and 13**. Check: 121 + 169 = 290.
+  "steps":
+  - "**Step 1.** Numbers: x, x + 2."
+  - "**Step 2.** x² + x² + 4x + 4 = 290."
+  - "**Step 3.** x² + 2x - 143 = 0."
+  - "**Step 4.** Factors: (x + 13)(x - 11); x = 11."
+  - "**Step 5.** Numbers are 11 and 13."
+  "more":
+  - |
+    **In simple words:** Consecutive odd numbers differ by 2. Call them x and x + 2, square and add, and solve the equation. Only the positive answer is accepted.
+  - |
+    **Hook:** Guess-check trick: half of 290 is 145, near 12² = 144, so the numbers sit on both sides of 12: **11 and 13**.
+"2025-034-q25":
+  "a": |
+    For infinitely many solutions the two lines must coincide: a₁/a₂ = b₁/b₂ = c₁/c₂.
+
+    2/(a - b) = 3/(a + b) = 7/(3a + b - 2)
+
+    From the first two: 2(a + b) = 3(a - b), so 2a + 2b = 3a - 3b, giving **a = 5b**.
+
+    From the last two: 3(3a + b - 2) = 7(a + b), so 9a + 3b - 6 = 7a + 7b, giving 2a - 4b = 6, that is a - 2b = 3.
+
+    Substituting a = 5b: 3b = 3, so **b = 1 and a = 5**.
+
+    Check: second equation becomes 4x + 6y = 14, which is twice 2x + 3y = 7.
+  "steps":
+  - "**Step 1.** Write the condition 2/(a - b) = 3/(a + b) = 7/(3a + b - 2)."
+  - "**Step 2.** First pair gives a = 5b."
+  - "**Step 3.** Second pair gives a - 2b = 3."
+  - "**Step 4.** Solve: b = 1, a = 5."
+  - "**Step 5.** Verify: 4x + 6y = 14 is the same line."
+  "more":
+  - |
+    **In simple words:** Two equations have endless solutions only when they are really the same line, one being a multiple of the other. So the three ratios of matching numbers must be equal.
+  - |
+    **Hook:** **Infinite solutions: a₁/a₂ = b₁/b₂ = c₁/c₂. No solution: first two equal, third different. Unique: first two unequal.**
+"2025-034-q26":
+  "a": |
+    Prime factorisation: 53240 = 2 x 2 x 2 x 5 x 11 x 11 x 11 = 2³ x 5 x 11³.
+
+    **(a)** In a perfect cube every prime occurs in groups of three. Here 5 occurs only once, so 53240 is **not a perfect cube**.
+
+    **(b)** Divide by the unpaired factor **5**. Quotient = 53240 / 5 = **10648** = 2³ x 11³ = (2 x 11)³ = **22³**.
+
+    So the smallest divisor is 5, and the perfect cube obtained is 10648, whose cube root is 22.
+  "steps":
+  - "**Step 1.** Divide by 2 three times: 53240, 26620, 13310, 6655."
+  - "**Step 2.** 6655 = 5 x 1331 and 1331 = 11³."
+  - "**Step 3.** 53240 = 2³ x 5 x 11³; 5 is unpaired, so not a cube."
+  - "**Step 4.** 53240 / 5 = 10648 = 22³."
+  "more":
+  - |
+    **In simple words:** Break the number into primes and make bundles of three equal primes. The 2s and 11s make full bundles, but 5 is left alone. Remove the 5 by dividing and the rest is a perfect cube.
+  - |
+    **Hook:** **Cube = triplets of primes.** Leftover prime: divide by it (or multiply by enough to complete the triplet: here 25).
+"2025-034-q27":
+  "a": |
+    Let the smallest side be a. The largest (25th) side is 20a. The 25 sides are in AP.
+
+    Perimeter = sum = n/2 x (first + last) = 25/2 x (a + 20a) = 25 x 21a / 2 = 2100.
+
+    21a = 168, so **a = 8 cm**.
+
+    (The largest side is 160 cm and the common difference is (160 - 8)/24 = 19/3 cm.)
+  "steps":
+  - "**Step 1.** Smallest side a, largest 20a, n = 25."
+  - "**Step 2.** Sum = 25/2 x 21a = 2100."
+  - "**Step 3.** 21a = 168."
+  - "**Step 4.** a = 8 cm."
+  "more":
+  - |
+    **In simple words:** The perimeter is just the sum of all 25 sides. For an AP, sum = number of terms x average of the first and last. That gives one simple equation for the smallest side.
+  - |
+    **Hook:** **Sum of AP = n x (first + last)/2.** No need to find the common difference.
+"2025-034-q28":
+  "a": |
+    Loss 20 % means selling price = 80 % of cost price.
+
+    Cost price = 48 x 100/80 = Rs. 60.
+
+    For 20 % gain, selling price = 120 % of 60 = **Rs. 72**.
+
+    Shortcut: new SP = 48 x 120/80 = 72.
+  "steps":
+  - "**Step 1.** SP = 80 % of CP = 48."
+  - "**Step 2.** CP = 60."
+  - "**Step 3.** Required SP = 120 % of 60 = 72."
+  "more":
+  - |
+    **In simple words:** Rs. 48 is only 80 % of what the pen cost him, so the pen cost Rs. 60. To earn 20 % he must sell at 60 plus 12.
+  - |
+    **Hook:** **New SP = old SP x (100 + gain %)/(100 - loss %)** = 48 x 120/80 = 72.
+"2025-034-q29":
+  "a": |
+    Cost of one egg = 54/12 = Rs. 4.50. Cost of 100 eggs = Rs. 450.
+
+    Selling price per hundred for 15 % profit = 450 x 1.15 = **Rs. 517.50**.
+
+    (Total: cost of 400 eggs = Rs. 1,800; sale value = Rs. 2,070; 2,070/4 = 517.50 per hundred.)
+  "steps":
+  - "**Step 1.** Cost per egg = 54/12 = 4.50."
+  - "**Step 2.** Cost per 100 = 450."
+  - "**Step 3.** Add 15 %: 450 + 67.50 = 517.50."
+  "more":
+  - |
+    **In simple words:** Change the cost from "per dozen" to "per hundred" first. Then add 15 % on top.
+  - |
+    **Hook:** **Bring both to the same unit before adding profit.** 54 a dozen = 450 a hundred; +15 % = 517.50.
+"2025-034-q30":
+  "a": |
+    Father 42, son 14; the difference is always 28 years.
+
+    - **(a)** Present: 42 : 14 = **3 : 1**.
+    - **(b)** Son was 12 two years ago; father was 40. Ratio 40 : 12 = **10 : 3**.
+    - **(c)** After 10 years: 52 : 24 = **13 : 6**.
+    - **(d)** Father was 30 twelve years ago; son was 2. Ratio 30 : 2 = **15 : 1**.
+  "steps":
+  - "**Step 1.** (a) 42/14 = 3/1."
+  - "**Step 2.** (b) 2 years back: 40 and 12, ratio 10 : 3."
+  - "**Step 3.** (c) 10 years later: 52 and 24, ratio 13 : 6."
+  - "**Step 4.** (d) 12 years back: 30 and 2, ratio 15 : 1."
+  "more":
+  - |
+    **In simple words:** Both grow older by the same number of years, so move both ages by the same amount and then simplify the ratio.
+  - |
+    **Hook:** **Age gap never changes (28).** The ratio shrinks toward 1 : 1 as both grow older: 15 : 1, 10 : 3, 3 : 1, 13 : 6.
+"2025-034-q31":
+  "a": |
+    Let C get 4x. Then B gets 50 % of C = 2x, and A gets 50 % of B = x.
+
+    x + 2x + 4x = 7x = 14,000, so x = 2,000.
+
+    **A = Rs. 2,000, B = Rs. 4,000, C = Rs. 8,000.**
+  "steps":
+  - "**Step 1.** A : B = 1 : 2 and B : C = 1 : 2, so A : B : C = 1 : 2 : 4."
+  - "**Step 2.** Total parts = 7; one part = 14,000/7 = 2,000."
+  - "**Step 3.** A = 2,000, B = 4,000, C = 8,000."
+  "more":
+  - |
+    **In simple words:** Each person gets half of the next one. So their shares are like 1 : 2 : 4, which is seven equal parts in all. One part is 2,000.
+  - |
+    **Hook:** **Half of half: ratio 1 : 2 : 4.** Start from the smallest share to avoid fractions.
+"2025-034-q32":
+  "a": |
+    Let total votes be T. Valid votes = 96 % of T = 0.96T.
+
+    Winner gets 55 % and loser 45 % of valid votes. Majority = 10 % of valid votes = 0.096T.
+
+    0.096T = 240, so **T = 2,500 votes**.
+
+    Check: valid 2,400; winner 1,320; loser 1,080; majority 240.
+  "steps":
+  - "**Step 1.** Valid votes = 96 % of total."
+  - "**Step 2.** Majority = 55 % - 45 % = 10 % of valid = 240."
+  - "**Step 3.** Valid votes = 2,400."
+  - "**Step 4.** Total = 2,400 / 0.96 = 2,500."
+  "more":
+  - |
+    **In simple words:** First remove the spoiled votes. Among the good votes the winner leads by 55 minus 45 = 10 percent, and that lead equals 240 votes. Work backwards to the total.
+  - |
+    **Hook:** **Majority = (winner % - loser %) of valid votes.** 10 % of valid = 240, valid = 2,400, total = 2,400/0.96 = 2,500.
+"2025-034-q33":
+  "a": |
+    Simple interest: P x 8 x 2 / 100 = 2,400, so P = Rs. 15,000.
+
+    Compound interest for 2 years = P[(1.08)² - 1] = 15,000 x 0.1664 = **Rs. 2,496**.
+
+    Shortcut: for 2 years, CI = SI + interest on the first year's interest = 2,400 + 8 % of 1,200 = 2,400 + 96 = 2,496.
+  "steps":
+  - "**Step 1.** One year's SI = 1,200, so P = 1,200/0.08 = 15,000."
+  - "**Step 2.** Year 1 interest = 1,200; amount 16,200."
+  - "**Step 3.** Year 2 interest = 8 % of 16,200 = 1,296."
+  - "**Step 4.** CI = 1,200 + 1,296 = 2,496."
+  "more":
+  - |
+    **In simple words:** Under compound interest, the second year also pays interest on the first year's interest. So the compound interest is the simple interest plus that small extra: 8 % of 1,200.
+  - |
+    **Hook:** **2-year CI = SI + (rate x one year's SI).** 2,400 + 96 = 2,496.
+"2025-034-q34":
+  "a": |
+    For 2 years, CI - SI = P (r/100)².
+
+    90 = P x (6/100)² = P x 0.0036, so P = 90/0.0036 = **Rs. 25,000**.
+
+    Check: SI = 3,000; CI = 25,000 x 0.1236 = 3,090; difference 90.
+  "steps":
+  - "**Step 1.** Formula: CI - SI = P(r/100)²."
+  - "**Step 2.** (6/100)² = 0.0036."
+  - "**Step 3.** P = 90 / 0.0036 = 25,000."
+  "more":
+  - |
+    **In simple words:** The only difference between compound and simple interest in two years is the interest earned on the first year's interest. That is 6 % of (6 % of the sum), and it equals 90.
+  - |
+    **Hook:** **Difference for 2 years = P r²/100².** P = 90 x 10,000/36 = 25,000.
+"2025-034-q35":
+  "a": |
+    Let boys = b and girls = g.
+
+    52b + 42g = 50(b + g), so 2b = 8g and b : g = 4 : 1.
+
+    Percentage of boys = 4/5 x 100 = **80 %**.
+
+    Alligation: boys 52, girls 42, mean 50. Boys : girls = (50 - 42) : (52 - 50) = 8 : 2 = 4 : 1.
+  "steps":
+  - "**Step 1.** Total marks: 52b + 42g = 50(b + g)."
+  - "**Step 2.** 2b = 8g, so b : g = 4 : 1."
+  - "**Step 3.** Boys = 4/5 = 80 %."
+  "more":
+  - |
+    **In simple words:** The combined average 50 is much closer to the boys' 52 than the girls' 42, so there must be many more boys. The distances 2 and 8 give the ratio 4 boys to 1 girl.
+  - |
+    **Hook:** **Alligation: cross distances.** The group nearer to the mean is the bigger group.
+"2025-034-q36":
+  "a": |
+    First set: sum = (27 + 31 + 89 + 107 + 156) + 5x = 410 + 5x. Mean = 82, so 410 + 5x = 410 and **x = 0**.
+
+    Second set: sum = (130 + 126 + 50 + 68 + 1) + 5x = 375 + 0 = 375. Mean = 375/5 = **75**.
+  "steps":
+  - "**Step 1.** Sum of first constants = 410; mean 82 + x = 82, so x = 0."
+  - "**Step 2.** Sum of second constants = 375."
+  - "**Step 3.** Mean = 375/5 + x = 75."
+  "more":
+  - |
+    **In simple words:** Add the plain numbers and the x's separately. The first average tells you the value of x (here zero). Then find the second average in the same way.
+  - |
+    **Hook:** Mean of (numbers + x) = mean of numbers + x. First set: 82 = 82 + x, so x = 0. Second set: 75 + 0 = 75.
+"2025-034-q37":
+  "a": |
+    Tax charged from the customer = 12 % of 7,500 = Rs. 900.
+
+    VAT paid by the shopkeeper = tax collected on sale - tax he paid on purchase.
+    180 = 900 - tax paid on purchase, so tax paid on purchase = Rs. 720.
+
+    Let his purchase price (before tax) be x. 12 % of x = 720, so x = Rs. 6,000.
+
+    Price paid by the shopkeeper inclusive of tax = 6,000 + 720 = **Rs. 6,720**.
+  "steps":
+  - "**Step 1.** Output tax = 12 % of 7,500 = 900."
+  - "**Step 2.** Input tax = 900 - 180 = 720."
+  - "**Step 3.** Purchase price = 720 / 0.12 = 6,000."
+  - "**Step 4.** Price inclusive of tax = 6,720."
+  "more":
+  - |
+    **In simple words:** Under VAT the shopkeeper pays the government only the difference between the tax he collects and the tax he already paid when buying. From that difference we can work back to what he paid for the article.
+  - |
+    **Hook:** **VAT = output tax - input tax.** 900 - 180 = 720 = 12 % of cost, cost = 6,000, with tax 6,720.
+"2025-034-q38":
+  "a": |
+    ("Circular part" is read as circular park.) The three boys sit at equal distances on the boundary, so they form an **equilateral triangle inscribed in a circle of radius 20 m**. The string length is the side of this triangle.
+
+    For an equilateral triangle of side a, circumradius R = a/√3, so a = R√3 = **20√3 m ≈ 34.64 m**.
+
+    Derivation: each side subtends 120° at the centre. Half the side = R sin 60° = 20 x √3/2 = 10√3, so the side is 20√3 m.
+  "steps":
+  - "**Step 1.** Equal spacing gives an equilateral triangle; central angle 120°."
+  - "**Step 2.** Drop a perpendicular from the centre to a side: half-angle 60°."
+  - "**Step 3.** Half side = 20 sin 60° = 10√3."
+  - "**Step 4.** Side = 20√3 ≈ 34.64 m."
+  "more":
+  - |
+    **In simple words:** Three points equally spaced on a circle make a triangle with three equal sides. Each side is a chord facing an angle of 120° at the centre, and its length is radius times √3.
+  - |
+    **Hook:** **Equilateral triangle in a circle: side = √3 x radius.** (Square in a circle: side = √2 x radius.)
+"2025-034-q39":
+  "a": |
+    Circumference = total cost / rate = 5,280 / 24 = 220 m.
+
+    2πr = 220, so r = 220 x 7 / (2 x 22) = 35 m.
+
+    Area = πr² = 22/7 x 35 x 35 = 3,850 m².
+
+    Cost of ploughing = 3,850 x 0.50 = **Rs. 1,925**.
+  "steps":
+  - "**Step 1.** Circumference = 5,280/24 = 220 m."
+  - "**Step 2.** r = 220/(2 x 22/7) = 35 m."
+  - "**Step 3.** Area = 22/7 x 1,225 = 3,850 m²."
+  - "**Step 4.** Cost = 3,850 x 0.5 = 1,925."
+  "more":
+  - |
+    **In simple words:** Fencing goes around the edge, so its cost tells you the circumference. From that get the radius, then the area inside, then multiply by the ploughing rate.
+  - |
+    **Hook:** **Fence = circumference, plough = area.** 220 m gives r = 35; 35² x 22/7 = 3,850.
+"2025-034-q40":
+  "a": |
+    In a parallelogram, adjacent angles add to 180° and opposite angles are equal.
+
+    ∠A = 80°, so ∠B = 100° and ∠C = ∠A = 80°.
+
+    Bisectors: ∠OBC = 100°/2 = **50°**, ∠OCB = 80°/2 = **40°**.
+
+    ∠BOC = 180° - 50° - 40° = **90°**.
+  "steps":
+  - "**Step 1.** ∠B = 180 - 80 = 100°, ∠C = 80°."
+  - "**Step 2.** Half of each: 50° and 40°."
+  - "**Step 3.** ∠BOC = 180 - 90 = 90°."
+  "more":
+  - |
+    **In simple words:** Neighbouring angles of a parallelogram together make 180°. Cutting each in half gives two angles that together make 90°, so the third angle of the small triangle must be 90°.
+  - |
+    **Hook:** **Bisectors of two adjacent angles of a parallelogram always meet at 90°.**
+"2025-034-q41":
+  "a": |
+    **Q41.** PQ is parallel to BC, so triangle APQ is similar to triangle ABC.
+
+    AP : PB = 2 : 3, so AP : AB = 2 : 5. Ratio of areas = (2/5)² = 4 : 25.
+
+    Let area of APQ = 4k and ABC = 25k. Then PBCQ = 21k = 42, so k = 2.
+
+    Area of triangle APQ = 4k = **8 m²**.
+
+    ---
+
+    **Q42 (missing from the scanned list). Lead shots in a conical vessel.**
+
+    Volume of cone = (1/3) π r² h = (1/3) π x 25 x 8 = 200π/3 cm³.
+
+    Water that flows out = 1/4 of this = 50π/3 cm³. This equals the volume of the shots.
+
+    Volume of one shot = (4/3) π (0.5)³ = π/6 cm³.
+
+    Number of shots = (50π/3) ÷ (π/6) = **100**.
+  "steps":
+  - "**Step 1.** AP/AB = 2/5."
+  - "**Step 2.** Area APQ / area ABC = 4/25."
+  - "**Step 3.** Quadrilateral = 25k - 4k = 21k = 42, k = 2."
+  - "**Step 4.** Area APQ = 8 m²."
+  - "**Step 5.** Q42: cone volume 200π/3; one quarter = 50π/3."
+  - "**Step 6.** One shot = π/6; number = 100."
+  "more":
+  - |
+    **In simple words:** A small triangle cut off by a parallel line has the same shape as the big one. Areas go as the square of the sides, so 2/5 of the side means 4/25 of the area. For the vessel, the water pushed out equals the space taken by the lead balls.
+  - |
+    **Hook:** **Similar triangles: area ratio = (side ratio)².** Careful: use AP : AB (2 : 5), not AP : PB. Displacement: water out = volume in.
+"2025-034-q43":
+  "a": |
+    Distance walked in 4 seconds = 1.2 x 4 = 4.8 m.
+
+    Let the shadow be s metres. The lamp-post and the girl form similar triangles with the tip of the shadow:
+
+    girl's height / lamp height = shadow / (distance + shadow)
+    0.9 / 3.6 = s / (4.8 + s)
+    1/4 = s / (4.8 + s), so 4s = 4.8 + s and **s = 1.6 m**.
+  "steps":
+  - "**Step 1.** Distance from post = 4.8 m."
+  - "**Step 2.** Similar triangles: 0.9/3.6 = s/(4.8 + s)."
+  - "**Step 3.** 4s = 4.8 + s."
+  - "**Step 4.** s = 1.6 m."
+  "more":
+  - |
+    **In simple words:** The light ray from the lamp passes over the girl's head and hits the ground at the end of her shadow. The big triangle (lamp) and the small triangle (girl) have the same shape, so their heights and bases are in the same ratio.
+  - |
+    **Hook:** **Convert 90 cm to 0.9 m first.** Lamp is 4 times the girl, so (distance + shadow) is 4 times the shadow: shadow = distance/3 = 1.6 m.
+"2025-034-q44":
+  "a": |
+    Let the river width be w and the tree height h.
+
+    From the bank: tan 60° = h/w, so h = √3 w.
+
+    From 20 m further back: tan 30° = h/(w + 20), so h = (w + 20)/√3.
+
+    √3 w = (w + 20)/√3, so 3w = w + 20 and **w = 10 m**.
+
+    (Height of the tree = 10√3 ≈ 17.32 m.)
+  "steps":
+  - "**Step 1.** h = w tan 60° = √3 w."
+  - "**Step 2.** h = (w + 20) tan 30° = (w + 20)/√3."
+  - "**Step 3.** Equate: 3w = w + 20."
+  - "**Step 4.** w = 10 m."
+  "more":
+  - |
+    **In simple words:** Standing at the river bank he looks up steeply (60°); stepping back 20 m the angle falls to 30°. Two equations for the same tree height give the width.
+  - |
+    **Hook:** **60° and 30° pair: the far distance is 3 times the near distance.** w + 20 = 3w, so w = 10.
+"2025-034-q45":
+  "a": |
+    The line is read as (k - 3)x - (4 - k²)y + k² - 7k + 6 = 0.
+
+    **(a) Parallel to the x-axis:** no x term. k - 3 = 0, so **k = 3**. (The line becomes 5y - 6 = 0.)
+
+    **(b) Parallel to the y-axis:** no y term. 4 - k² = 0, so **k = 2 or k = -2**.
+
+    **(c) Passing through the origin:** constant term is zero. k² - 7k + 6 = 0, (k - 1)(k - 6) = 0, so **k = 1 or k = 6**.
+  "steps":
+  - "**Step 1.** (a) Coefficient of x = 0: k = 3."
+  - "**Step 2.** (b) Coefficient of y = 0: k² = 4, k = ±2."
+  - "**Step 3.** (c) Constant = 0: k² - 7k + 6 = 0, k = 1 or 6."
+  "more":
+  - |
+    **In simple words:** A line parallel to the x-axis looks like y = number, so x must vanish. A line parallel to the y-axis looks like x = number, so y must vanish. A line through (0, 0) has no constant term.
+  - |
+    **Hook:** **Parallel to x-axis: kill x. Parallel to y-axis: kill y. Through origin: kill the constant.**
+"2025-034-q46":
+  "a": |
+    n(A ∪ B) = n(A) + n(B) - n(A ∩ B), and n(A ∪ B) cannot exceed 1000.
+
+    720 + 450 - n(A ∩ B) ≤ 1000, so n(A ∩ B) ≥ 170.
+
+    The least number who liked both products is **170**.
+  "steps":
+  - "**Step 1.** Add: 720 + 450 = 1170."
+  - "**Step 2.** Maximum possible people = 1000."
+  - "**Step 3.** Minimum in both = 1170 - 1000 = 170."
+  "more":
+  - |
+    **In simple words:** 720 and 450 add up to 1170, but there are only 1000 people. The extra 170 must be people counted twice, that is, people who like both.
+  - |
+    **Hook:** **Least overlap = sum - total** (1170 - 1000 = 170). Greatest overlap = the smaller set (450).
+"2025-034-q47":
+  "a": |
+    Let the car's speed be v km/h. The train's speed is 1.5v.
+
+    Car's time = 75/v. Train's running time = 75/(1.5v) = 50/v. The train lost 12.5 minutes = 12.5/60 = 5/24 hour, and both arrive together:
+
+    75/v - 50/v = 5/24
+    25/v = 5/24, so **v = 120 km/h**.
+
+    (The train runs at 180 km/h: 25 minutes of running plus 12.5 minutes stopped = 37.5 minutes, the same as the car.)
+  "steps":
+  - "**Step 1.** Car v, train 1.5v."
+  - "**Step 2.** Times: 75/v and 50/v."
+  - "**Step 3.** Difference 25/v = 12.5 min = 5/24 h."
+  - "**Step 4.** v = 120 km/h."
+  "more":
+  - |
+    **In simple words:** The train is faster, so it would normally arrive early. But it wasted 12.5 minutes at stations and reached with the car. So the train's time saving over the car is exactly 12.5 minutes.
+  - |
+    **Hook:** **Time difference = stoppage time.** Speed ratio 3 : 2 gives time ratio 2 : 3; one part = 12.5 min, car's time = 37.5 min for 75 km = 120 km/h.
+"2025-034-q48":
+  "a": |
+    One day's work: A + B = 1/12, B + C = 1/15, C + A = 1/20.
+
+    Adding: 2(A + B + C) = 1/12 + 1/15 + 1/20 = (5 + 4 + 3)/60 = 1/5, so A + B + C = 1/10.
+
+    **Together they finish in 10 days.**
+
+    - A = 1/10 - (B + C) = 1/10 - 1/15 = 1/30, so **A alone: 30 days**.
+    - B = 1/10 - (C + A) = 1/10 - 1/20 = 1/20, so **B alone: 20 days**.
+    - C = 1/10 - (A + B) = 1/10 - 1/12 = 1/60, so **C alone: 60 days**.
+  "steps":
+  - "**Step 1.** Add the three pair rates: 1/12 + 1/15 + 1/20 = 1/5."
+  - "**Step 2.** Halve: A + B + C = 1/10, so 10 days together."
+  - "**Step 3.** A = 1/10 - 1/15 = 1/30: 30 days."
+  - "**Step 4.** B = 1/10 - 1/20 = 1/20: 20 days."
+  - "**Step 5.** C = 1/10 - 1/12 = 1/60: 60 days."
+  "more":
+  - |
+    **In simple words:** Add the three pairs and you have counted everybody twice. Halve it to get all three together. Then remove a pair from the trio to find the third person's own speed.
+  - |
+    **Hook:** LCM method: total work 60 units; pairs do 5, 4, 3 units a day; trio = 12/2 = 6 units (10 days); A = 6 - 4 = 2, B = 6 - 3 = 3, C = 6 - 5 = 1.

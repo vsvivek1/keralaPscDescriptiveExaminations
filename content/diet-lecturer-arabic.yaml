@@ -1,0 +1,18 @@
+course: DIET Lecturer - Arabic
+exam_pattern: >-
+  DIET Lecturer paper (about 20 questions, 3-8 marks): questions 1-10 on
+  education common to all DIET subjects, then language, literature and
+  language-teaching questions written in the subject language.
+include: [_shared/teacher-education.yaml]
+topics:
+  - name: "Arabic grammar, literature and translation"
+    mnemonic: "Arabic kalima teen qism - Ism, Fil, Harf. Irab ki chaar haalat - marfu (nominative, damma), mansub (accusative, fatha), majrur (genitive, kasra), majzum (for verbs, sukun): 'Damma, Fatha, Kasra, Sukun'. Adab ke daur - Jahili, Islami, Umawi, Abbasi, Andalusi, Hadith."
+    keywords: ['.']
+    points:
+      - "Nahw: al-hal (circumstantial accusative) – types: mufrada, jumla, shibh jumla; al-khabar (predicate) – mufrad, jumla ismiyya/filiyya, shibh jumla."
+      - "Classical poetry analysis: meaning, figures of speech (tashbih, isti'ara), metre."
+      - "Translation English ↔ Arabic: verb–subject order, gender and number agreement."
+    mindmap:
+      Grammar: [hal, khabar, i'rab]
+      Literature: [poetry, prose]
+      Translation: [word order, agreement]

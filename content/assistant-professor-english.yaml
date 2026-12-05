@@ -1,0 +1,83 @@
+course: Assistant Professor - English
+exam_pattern: >-
+  Assistant Professor (Collegiate Education) descriptive paper: about 20
+  questions of 3, 5 and 8 marks on the subject at postgraduate (NET) level,
+  sometimes with research methodology and higher-education pedagogy.
+include: [_shared/teacher-education.yaml]
+topics:
+  - name: "English: poetry (Renaissance to Victorian)"
+    mnemonic: "Periods in order - Renaissance, Metaphysical, Neo-classical, Romantic, Victorian: 'Really Making New Romantic Verse'. And the shift to carry through them: wit gives way to reason, reason gives way to feeling, feeling gives way to doubt."
+    keywords: [marvell, coy mistress, donne, canonization, lycidas, milton, keats, nightingale, shelley, west wind, arnold, dover, scholar gypsy, mac flecknoe, dryden, poem]
+    points:
+      - "Marvell's 'To His Coy Mistress': carpe diem; three-part syllogism (if – but – therefore); hyperbole, metaphysical conceits, 'Time's wingèd chariot'."
+      - "Donne's 'The Canonization': lovers as saints; conceits of the phoenix, taper, well-wrought urn; religious and legal imagery."
+      - "'Pilot of the Galilean lake' in Lycidas = St Peter, identified by the keys and mitre; attack on corrupt clergy."
+      - "Keats' nightingale (escape into immortal art, negative capability) vs Shelley's west wind (destroyer and preserver, revolutionary renewal)."
+      - "Arnold: 'Dover Beach' (sea of faith withdrawing), 'The Scholar-Gipsy' (single purpose vs 'this strange disease of modern life')."
+      - "Mac Flecknoe: mock-epic – Flecknoe crowns Shadwell king of dullness; epic devices for trivial subject."
+    mindmap:
+      Metaphysical: [Donne, Marvell]
+      Neo-classical: [Dryden, Milton]
+      Romantic: [Keats, Shelley, Coleridge]
+      Victorian: [Arnold]
+  - name: "English: drama"
+    mnemonic: "Freytag's five-part dramatic structure - Exposition, Rising action, Climax, Falling action, Denouement - and Aristotle's six parts of tragedy in his own order of importance: Plot, Character, Thought, Diction, Spectacle, Song: 'Plots Can Think Despite Spectacular Songs'."
+    keywords: [godot, faustus, mephist, murder in the cathedral, school for scandal, birthday party, pinter, top girls, emperor jones, o'neil, karnad, hayavadana, hoyovodena, drama, play]
+    points:
+      - "Waiting for Godot: Theatre of the Absurd – circular structure, waiting, meaninglessness, tragicomedy."
+      - "Dr Faustus: Mephistophilis is both tempter and honest witness of hell ('Why this is hell, nor am I out of it'); Faustus damned by his own pride and despair."
+      - "Murder in the Cathedral: Becket's martyrdom; four tempters; chorus of Canterbury women; Christian history drama in verse."
+      - "School for Scandal: comedy of manners – wit, scandal, hypocrisy (Joseph Surface), screen scene."
+      - "The Birthday Party: comedy of menace – ordinary room invaded by threatening outsiders (Goldberg, McCann)."
+      - "Top Girls (Churchill): critique of Thatcherite feminism – success at the cost of other women."
+      - "Hayavadana (Karnad): sources – Kathasaritsagara (Vetala tale) via Thomas Mann's The Transposed Heads; theme of incompleteness and identity."
+    mindmap:
+      Elizabethan: [Marlowe]
+      Restoration and 18th c.: [Sheridan]
+      Modern: [Eliot, Beckett, Pinter, Churchill, O'Neill]
+      Indian: [Karnad]
+  - name: "English: fiction and prose"
+    mnemonic: "Point of view in four - First person, Third person limited, Third person omniscient, Second person; and narrative time in three - chronology, flashback, stream of consciousness. Name the point of view first in any fiction answer; it is the cheapest mark on the paper."
+    keywords: [bluest eye, nineteen eighty, orwell, ivanhoe, scott, anita desai, clear light, wuthering, old man and the sea, lamb, more, utopia, emerson, thoreau, novel]
+    points:
+      - "The Bluest Eye (Morrison): Pecola's longing for blue eyes – internalised white beauty standards and racism."
+      - "1984: dystopia – Big Brother, surveillance, Newspeak, doublethink, Room 101."
+      - "Ivanhoe: historical novel – Saxon–Norman conflict under Richard I, chivalry, romance."
+      - "The Old Man and the Sea: allegory of human struggle, dignity in defeat; Christ imagery."
+      - "Lamb's essays: personal, whimsical, autobiographical, archaic style, pathos (Dream Children)."
+      - "Emerson (self-reliance, transcendental idealism) vs Thoreau (practical withdrawal – Walden, civil disobedience)."
+    mindmap:
+      British: [Scott, Bronte, Orwell]
+      American: [Hemingway, Morrison, Emerson, Thoreau]
+      Indian: [Anita Desai, Ezekiel, Sarojini Naidu]
+  - name: "English: literary theory and criticism"
+    mnemonic: "Theory in rough date order - Formalism, New Criticism, Structuralism, Post-structuralism, Marxism, Feminism, Postcolonialism, Ecocriticism: 'Form Nearly Structures Post Marxist Feminist Postcolonial Earth'. The movement across them is from the text alone, to the system, to the reader, to power."
+    keywords: [coleridge, fancy, imagination, biographia, mulvey, rasa, archetyp, tradition and individual, deconstruct, cixous, medusa, stuart hall, decoding, said, orientalism, criticism, theory]
+    points:
+      - "Coleridge: primary imagination (perception), secondary imagination (creative, 'esemplastic'), fancy (mechanical association of fixed images)."
+      - "Laura Mulvey ('Visual Pleasure and Narrative Cinema', 1975): male gaze – woman as image, man as bearer of the look; scopophilia."
+      - "Rasa theory (Bharata): vibhava + anubhava + vyabhicaribhava → rasa; eight/nine rasas."
+      - "Eliot's 'Tradition and the Individual Talent': historical sense, poet's depersonalisation, catalyst analogy."
+      - "Derrida's différance: meaning is deferred and produced by difference; binary oppositions unstable."
+      - "Cixous: écriture féminine – women must write their bodies; 'female-sexed texts'."
+      - "Stuart Hall's encoding/decoding: dominant-hegemonic, negotiated, oppositional readings."
+      - "Said's Orientalism: the West's discourse constructs the Orient as Other to dominate it (Foucault's power-knowledge)."
+    mindmap:
+      Romantic: [Coleridge]
+      Modernist: [Eliot]
+      Indian: [Rasa]
+      Theory: [deconstruction, feminism, cultural studies, postcolonialism]
+  - name: "English: linguistics and ELT"
+    keywords: [blending, nasal, form class, function, stress, transcribe, grammar, great vowel, sociolinguist, second language, 'post ?method', kumaravadivelu, kumara, direct method, language learning, 'psycho-?linguist', computer adaptive, curriculum, esl, elt]
+    points:
+      - "Blending: word formed by joining parts of two words (smog, brunch)."
+      - "Nasals in English: /m/, /n/, /ŋ/."
+      - "Form class (open – nouns, verbs, adjectives, adverbs) vs function words (closed – articles, prepositions, conjunctions)."
+      - "Great Vowel Shift (1400–1700): long vowels raised; highest became diphthongs (bite /i:/→/aɪ/) – explains spelling–sound mismatch."
+      - "Kumaravadivelu's post-method: particularity, practicality, possibility."
+      - "Direct method: target language only, oral first, inductive grammar, real-life vocabulary, pronunciation stress."
+    mnemonic: "Post-method '3 Ps' = Particularity, Practicality, Possibility."
+    mindmap:
+      Phonology: [nasals, stress, vowel shift]
+      Morphology: [blending, word classes]
+      ELT: [direct method, post-method, SLA]

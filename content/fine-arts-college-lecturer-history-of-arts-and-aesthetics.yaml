@@ -1,0 +1,17 @@
+course: Fine Arts College Lecturer - History of Arts and Aesthetics
+exam_pattern: >-
+  Descriptive paper for Junior Lecturer in History of Arts and Aesthetics
+  (Fine Arts Colleges). Covers world art history from prehistory to
+  postmodernism, Indian sculpture and painting, modern Indian art and Indian
+  and Western aesthetics.
+include: [_shared/art-history.yaml]
+topics:
+  - name: "Art and society"
+    mnemonic: "The six limbs of Indian painting (shadanga) - rupabheda, pramana, bhava, lavanya yojana, sadrishya, varnikabhanga: 'Form, Proportion, Feeling, Grace, Likeness, Colour'. For colonial art, the sequence is company painting, the colonial art schools, Ravi Varma's academic realism, the Bengal School's revivalism, then the Progressives of 1947."
+    keywords: [content and its modes, production, social, colonial, european artists, british settlement, town]
+    points:
+      - "Marxist art history: the form and content of art depend on the material and social conditions of production (Hauser, Berger 'Ways of Seeing')."
+      - "European artists in India (Hodges, Daniells): picturesque views of 'old' native towns vs orderly British settlements – colonial gaze."
+    mindmap:
+      Theory: [social history of art, Berger]
+      Colonial: [Daniells, picturesque]

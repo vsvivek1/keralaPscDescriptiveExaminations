@@ -1,0 +1,893 @@
+2025-044-q8:
+  a: |
+    **Indirect method** = estimating wildlife presence or numbers from the **signs animals leave behind**, without seeing or catching the animal itself. It is used for shy, nocturnal, rare or forest-dwelling species.
+
+    | Type | What is recorded | Example |
+    |---|---|---|
+    | **Pugmark / track count** | Footprints on soft soil, track plots (PIPs) | Tiger and leopard tracks |
+    | **Dung / pellet count** | Dung piles per transect, with defecation and decay rates | Elephant dung count, deer pellet groups |
+    | **Scat analysis** | Droppings of carnivores: diet, DNA, hormones | Tiger scat DNA gives individual identity |
+    | **Feeding and other signs** | Browsing, kills, scrapes, rub marks, wallows, burrows, nests | Sloth bear diggings, great ape nest counts |
+    | **Call / vocalisation count** | Roars, howls, bird song, acoustic recorders | Gibbon call counts, bat detectors |
+    | **Camera trap and hair snare** | Photos or hair left without handling the animal | Stripe pattern capture-recapture of tigers |
+    | **Environmental DNA (eDNA)** | DNA shed in water or soil | Otters, amphibians, fish |
+
+    **Merits:** cheap, no disturbance, works for elusive animals. **Limits:** gives an *index* unless calibrated; sign decay, weather and observer skill cause errors.
+  more:
+    - |
+      **In simple words:** you do not count the animal, you count its "visiting cards": footprints, dung, scratch marks, calls and photos. From the number of cards you work back to how many animals are around.
+    - |
+      **Worked idea (elephant dung count):** Density = (dung piles per km² × decay rate) ÷ defecation rate. If there are 1,700 piles/km², 1 % decay each day and an elephant drops about 17 piles a day, density ≈ 1,700 × 0.01 ÷ 17 = **1 elephant per km²**. **Memory hook: "PD-SCaVE"** = Pugmarks, Dung, Scat, Camera, Vocal, eDNA.
+
+2025-044-q9:
+  a: |
+    **Animal communication** = transfer of a signal from a sender that changes the behaviour of a receiver.
+
+    | Type | Channel | Example | Good for |
+    |---|---|---|---|
+    | **Visual** | Colour, posture, display, light | Peacock train display, firefly flashes, dog tail position | Short range, daytime |
+    | **Acoustic (auditory)** | Sound | Bird song, frog chorus, whale song, elephant infrasound | Long range, dark, dense forest |
+    | **Chemical (olfactory)** | Pheromones, scent marks | Bombykol of silk moth, ant trail pheromone, tiger urine spray | Lasts long, works at night |
+    | **Tactile** | Touch | Grooming in primates, antennal tapping in ants, bee dance followers touching the dancer | Bonding at close range |
+    | **Electrical** | Weak electric fields | Electric fish (*Gymnarchus*, mormyrids) | Muddy water |
+    | **Vibrational / seismic** | Substrate vibration | Spider web plucking, elephant foot rumbles | Hidden signalling |
+
+    A famous mixed signal is the **honey bee waggle dance** (von Frisch): the angle of the run from vertical gives the direction of food relative to the sun, and the duration of the waggle gives the distance.
+
+    **Functions:** mate attraction, territory defence, alarm, food location, parent-offspring recognition, group cohesion.
+  more:
+    - |
+      **In simple words:** animals "talk" using whatever sense works best where they live. Birds sing because sound travels through leaves, moths use smell because it works in the dark, and fish in muddy water use electricity.
+    - |
+      **Memory hook: "VACTE"** = Visual, Acoustic, Chemical, Tactile, Electrical. For any five, give one line each on channel, example and advantage. Add the bee dance sketch (figure-of-eight with the waggle run) for an extra mark.
+
+2025-044-q10:
+  a: |
+    | Point | **Home range** | **Territory** |
+    |---|---|---|
+    | Meaning | The whole area an animal uses in its normal activities (food, water, mates, shelter) | The part of the home range that is **actively defended** against others of the same species |
+    | Defence | Not defended | Defended by song, scent marks, displays or fights |
+    | Overlap | Home ranges of neighbours overlap widely | Little or no overlap |
+    | Size | Larger | Smaller, usually inside the home range |
+    | Marking | No marking needed | Marked (urine, dung piles, scratches, calls) |
+    | Purpose | Meeting all life needs | Exclusive hold over food, mates or nest sites |
+    | Examples | Elephant herds roaming 100 to 1,000 km²; wolf packs; langur troops with overlapping ranges | Male tiger defending his area with spray marks; robin and magpie-robin song territories; stickleback nest territory; lekking antelope |
+
+    **Core area** = the most heavily used part of the home range (den, water hole).
+
+    **Importance in management:** home range size sets the minimum area a reserve needs; territoriality limits how many breeding animals an area can hold (for example, the number of tigresses a reserve can carry).
+  more:
+    - |
+      **In simple words:** home range is the whole neighbourhood you walk around in. Territory is your own house with a fence and a "keep out" board.
+    - |
+      **Quick test:** ask "is it defended?" If yes, territory. If the animal only uses it, home range. Home range is commonly mapped by joining the outermost radio-collar points (**minimum convex polygon**) or by kernel density.
+
+2025-044-q11:
+  a: |
+    **Why control is needed**
+    - Numbers beyond **carrying capacity** destroy vegetation and habitat (overgrazing by deer, elephants in fenced reserves).
+    - **Human-wildlife conflict**: crop raiding by wild boar and elephants, cattle lifting by leopards.
+    - **Disease**: dense populations spread rabies, anthrax, KFD, bovine TB to livestock and people.
+    - **Invasive or feral species** threaten native wildlife (feral dogs, tilapia, African catfish).
+    - Loss of natural predators leaves prey unchecked.
+    - Keeps a healthy age and sex structure and protects rare competing species.
+
+    **Methods**
+
+    | Group | Methods |
+    |---|---|
+    | **Lethal** | Regulated culling, licensed hunting, shooting of declared vermin (Section 62, Wild Life (Protection) Act 1972) |
+    | **Non-lethal removal** | Capture and **translocation** to low-density areas, zoo transfer |
+    | **Fertility control** | **Immunocontraception** (PZP vaccine), surgical sterilisation, hormone implants |
+    | **Habitat management** | Changing food, water and cover; restoring corridors so animals disperse |
+    | **Biological** | Restoring predators (wolves in Yellowstone) |
+    | **Barriers and deterrents** | Solar fences, trenches, bee fences, chilli smoke, early warning systems |
+
+    The best practice is **integrated, science-based control**: monitor numbers first, prefer humane methods, and review results.
+  more:
+    - |
+      **In simple words:** a forest is like a bus with a fixed number of seats. If too many get in, everyone suffers, the bus is damaged and people outside get hurt. Control keeps the number near the seats available.
+    - |
+      **Example to quote:** in Kerala, wild boar damaging crops can be culled under the State's delegated orders, while problem elephants are captured and translocated or trained as kumkis. **Memory hook: "CTFHB"** = Culling, Translocation, Fertility control, Habitat management, Barriers.
+
+2025-044-q12:
+  a: |
+    **Photogrammetry** = the science of taking **accurate measurements from photographs**. Overlapping photos of the same object or land, taken from different positions, are matched to rebuild its 3-D shape, size and position.
+
+    **Types:** aerial (aircraft, drone, satellite), terrestrial or close-range, and stereo photogrammetry.
+
+    **Uses in wildlife and forestry**
+    - Mapping habitat, canopy height, tree volume and forest cover from drone images (orthomosaics, digital elevation models).
+    - Measuring **body length and body condition** of whales, elephants and crocodiles without capture.
+    - Counting animals in colonies and herds from aerial photos.
+
+    **How AI supports it**
+
+    | Step | AI contribution |
+    |---|---|
+    | Feature matching | Deep learning finds common points in overlapping photos faster and in poor light |
+    | Detection and counting | CNN models (for example YOLO) spot and count animals, nests, trees automatically |
+    | Individual identification | Pattern recognition of tiger stripes, whale flukes, giraffe spots |
+    | Segmentation and measurement | Outlines the animal or tree crown and measures size automatically |
+    | Classification | Land-cover and species classification, change detection (fire, encroachment) |
+    | Speed and scale | Processes thousands of images in hours, with fewer human errors; near real-time poaching alerts |
+
+    **Limits:** needs good training data, ground truthing, and computing power.
+  more:
+    - |
+      **In simple words:** photogrammetry is "measuring with photos". Two photos from slightly different spots work like your two eyes and give depth. AI is the fast helper that looks through thousands of photos and does the spotting, counting and measuring for you.
+    - |
+      **Example:** a drone flying 40 m above an elephant herd takes overlapping photos. Software builds a scaled image; AI outlines each elephant and measures shoulder-to-rump length, giving age class and body condition without darting a single animal.
+
+2025-044-q13:
+  a: |
+    **Normal working:** electrons from NADH and FADH₂ pass through Complex I/II → CoQ → Complex III → cytochrome c → **Complex IV (cytochrome c oxidase)**, which hands them to **O₂ to form water**. This flow pumps H⁺ out, and the proton gradient drives **ATP synthase**.
+
+    **What cyanide does**
+    1. CN⁻ binds tightly to the **Fe³⁺ of haem a₃** in Complex IV.
+    2. Electrons can no longer be passed to oxygen. The **whole chain backs up** and stays in the reduced state.
+    3. **Proton pumping stops**, the gradient collapses, and **oxidative phosphorylation halts**.
+    4. NADH and FADH₂ pile up, NAD⁺ runs short, so the **Krebs cycle and β-oxidation slow down**.
+    5. The cell is left with **glycolysis only**: 2 ATP per glucose instead of about 30 to 32.
+    6. Pyruvate is turned into **lactate** to regenerate NAD⁺, causing **lactic acidosis**.
+
+    **Result:** **histotoxic hypoxia**. Oxygen is present in blood but tissues cannot use it, so venous blood stays bright red. Brain and heart, which depend most on aerobic ATP, fail first: headache, convulsions, cardiac arrest, death in minutes.
+
+    **Antidotes:** hydroxocobalamin (binds CN⁻ to form cyanocobalamin); nitrites (form methaemoglobin, which pulls CN⁻ off the enzyme); sodium thiosulphate (rhodanese converts CN⁻ to harmless thiocyanate).
+  more:
+    - |
+      **In simple words:** the electron transport chain is a bucket line passing electrons to oxygen at the far end. Cyanide grabs the last person's hands. Nobody can pass a bucket any more, so the power station (ATP synthase) stops, even though plenty of oxygen is standing right there.
+    - |
+      **Remember the paradox:** "plenty of oxygen, no use of oxygen". **Memory hook:** the "four C's" that block Complex IV are **C**yanide, **C**arbon monoxide, azide (N₃⁻) and H₂S. Compare with rotenone (Complex I) and antimycin A (Complex III).
+
+2025-044-q14:
+  a: |
+    **Ramachandran plot** (G. N. Ramachandran, 1963) is a graph of the two backbone torsion angles of each amino acid residue in a protein:
+    - **φ (phi)**: rotation about the N–Cα bond, on the x-axis (−180° to +180°).
+    - **ψ (psi)**: rotation about the Cα–C bond, on the y-axis.
+
+    The peptide bond itself (ω) is planar and fixed, so φ and ψ decide the fold. Most φ–ψ pairs are **not allowed because atoms would clash (steric hindrance)**. Only a few regions are allowed.
+
+    | Region | Approx. φ, ψ | Structure |
+    |---|---|---|
+    | Upper left | −120°, +130° | **β-sheet** (also collagen, polyproline) |
+    | Lower left | −60°, −45° | **Right-handed α-helix** |
+    | Upper right | +60°, +45° | Left-handed helix (rare, mostly glycine) |
+
+    **Information obtained**
+    - The **secondary structure** each residue belongs to.
+    - Which conformations are **sterically allowed or forbidden**.
+    - **Glycine** (no side chain) can occupy wide areas; **proline** (ring) is restricted to φ ≈ −60°.
+    - **Quality check of a protein model**: a good X-ray, NMR or predicted structure has over 90 % of residues in the favoured regions; outliers point to errors or strained, functionally important sites.
+
+    **Significance:** it showed that protein folding is limited by simple geometry, and it remains the standard validation tool in structural biology (for example, PROCHECK).
+  more:
+    - |
+      **In simple words:** each amino acid in a chain is a joint with two swivels, φ and ψ. Most swivel positions make atoms bump into each other. The plot is a map of the "no bumping" zones, and those zones turn out to be the helix and the sheet.
+    - |
+      **Sketch to draw:** a square with φ on x and ψ on y, both −180 to +180. Shade a big patch top-left (β), a patch mid-left (α), a small patch on the right (left-handed helix). **Hook:** "**B**eta is on the **B**alcony (top), **A**lpha is **A**t ground level below it."
+
+2025-044-q15:
+  a: |
+    **(a) Fossilization** = preservation of remains or traces of past organisms in rock.
+
+    **Steps**
+    1. **Death** of the organism.
+    2. **Rapid burial** by sediment (mud, sand, volcanic ash) before scavengers and decay destroy it.
+    3. Soft parts decay; **hard parts** (bone, teeth, shell, wood) remain.
+    4. **Permineralisation / replacement**: mineral-rich water fills the pores and replaces tissue with silica, calcite or pyrite.
+    5. **Compaction and lithification** turn sediment into sedimentary rock.
+    6. **Uplift and erosion** expose the fossil.
+
+    **Conditions needed:** hard parts, quick burial, low oxygen (few decomposers), fine sediment, calm water, no later heat or pressure (metamorphism).
+
+    **Types:** petrified fossils, moulds and casts, impressions, compressions, trace fossils (footprints, coprolites), amber and ice preservation.
+
+    **(b) Significance**
+    - Direct record of past life and of **change over time**.
+    - **Transitional forms** link major groups.
+    - Dating of rocks (index fossils), past climates, and timing of extinctions.
+    - Calibrate molecular clocks.
+
+    **Example:** ***Archaeopteryx*** (Jurassic, Germany) has **reptile features** (teeth, long bony tail, clawed fingers) and **bird features** (feathers, wings, wishbone), showing birds evolved from theropod reptiles. Other examples: horse series (*Eohippus* → *Equus*), *Tiktaalik* (fish to tetrapod).
+  more:
+    - |
+      **In simple words:** to become a fossil, a dead animal must be buried quickly, like a leaf pressed inside a book, and then slowly turned to stone by minerals. Most bodies simply rot or get eaten, which is why fossils are rare.
+    - |
+      **Memory hook for steps: "Dead Bodies Decay, Minerals Come, Uplift"** = Death, Burial, Decay of soft parts, Mineral replacement, Compaction, Uplift. For the example, list three reptile and three bird features of *Archaeopteryx* side by side.
+
+2025-044-q16:
+  a: |
+    **(a) Sexual selection** (Darwin) = selection for traits that improve **mating success**.
+
+    | Point | **Intrasexual selection** | **Intersexual selection** |
+    |---|---|---|
+    | Meaning | Competition **within one sex** (usually males) for access to mates | **Choice by one sex** (usually females) of partners from the other |
+    | Called | Male-male competition | Mate choice (epigamic selection) |
+    | Traits favoured | Weapons, large size, strength | Ornaments, colour, song, dance, gifts |
+    | Examples | Antlers of deer, tusks of elephants, fights of elephant seals, sperm competition | Peacock train, bowerbird bowers, widowbird long tail, frog calls |
+
+    Mate choice is explained by **direct benefits** (food, territory, care), **good genes** (handicap principle of Zahavi) and **Fisher's runaway** selection.
+
+    **(b) Sexual conflict in parental care**
+    - Each parent gains if the **other does more work**, because care is costly: it uses energy, raises predation risk and reduces future matings.
+    - Females invest more in eggs (**anisogamy**); males may gain more by seeking new mates, so **desertion** is common. With internal fertilisation males are also less sure of **paternity**.
+    - Outcomes: male desertion in most mammals; female desertion in jacanas and penduline tits (both may desert, killing the clutch); **infanticide** by new male lions and langurs.
+
+    **Impact:** conflict lowers total care and may reduce offspring survival, yet raises the deserter's own lifetime success. It shapes mating systems (monogamy with biparental care in most birds, polygyny in mammals, polyandry in jacanas).
+  more:
+    - |
+      **In simple words:** *intra* = "fight among ourselves" (two stags locking antlers). *Inter* = "please choose me" (a peacock showing his train to a peahen). In parental care, both parents want the chicks to live, but each would prefer the other one to do the tiring babysitting.
+    - |
+      **Hooks:** **intRA = RAm fights** (weapons), **intER = prefER** (choice, ornaments). For conflict, quote **Trivers' parental investment theory (1972)**: the sex that invests more becomes choosy; the other competes.
+
+2025-044-q17:
+  a: |
+    **Biological clock** = an internal timing system that produces rhythms (about 24 h = **circadian**) even in constant conditions. In mammals the master clock is the **suprachiasmatic nucleus (SCN)** of the hypothalamus.
+
+    **(a) Synchronization (entrainment)**
+    - The free-running period (τ) is only *about* 24 h (humans about 24.2 h). It must be **reset every day** to match the 24 h environment.
+    - Resetting cues are called **zeitgebers** ("time givers"): the **light-dark cycle** (strongest), temperature, food timing, social cues.
+    - Path: light → melanopsin retinal ganglion cells → **retinohypothalamic tract** → SCN → pineal gland (melatonin at night) and peripheral clocks.
+
+    **Significance:** keeps activity, sleep, feeding, hormone release (cortisol, melatonin), body temperature and breeding in step with day, night and season; lets the animal *anticipate* dawn, dusk and tides; coordinates clocks in different organs. Failure gives **jet lag** and shift-work disorders.
+
+    **(b) Masking**
+    - A **direct effect of an external factor on the visible rhythm, without changing the clock itself**. It hides ("masks") the true clock output.
+    - **Example:** a nocturnal mouse given a light pulse at night **stops running at once** (negative masking), but its clock phase is unchanged, so activity returns on time when the light goes off. Likewise bright light makes diurnal birds active (positive masking), and moonlit nights suppress activity of small nocturnal rodents.
+
+    **Role:** masking gives a fast, flexible response to sudden changes (predator risk, weather), supplementing the slower clock.
+  more:
+    - |
+      **In simple words:** your body clock is a watch that runs a little slow or fast. **Synchronization** is setting the watch right every morning using sunlight. **Masking** is when something outside changes what you do without touching the watch: a loud noise wakes you at 2 am, but your watch still says night.
+    - |
+      **How scientists tell them apart:** remove the cue. If the rhythm continues from the *new* phase, the clock was entrained. If it snaps back to the *old* phase, it was only masking. **Key words to use:** zeitgeber, free-running period, SCN, entrainment.
+
+2025-044-q18:
+  a: |
+    Both are divisions of the **autonomic nervous system** and usually act in opposite ways on the same organ to keep balance (homeostasis).
+
+    | Point | **Sympathetic** | **Parasympathetic** |
+    |---|---|---|
+    | Role | "**Fight or flight**": prepares for stress, uses energy | "**Rest and digest**": conserves and restores energy |
+    | Origin | **Thoraco-lumbar** (T1–L2) | **Cranio-sacral** (cranial nerves III, VII, IX, X; S2–S4) |
+    | Ganglia | Near the spinal cord (chain) | Near or in the organ |
+    | Fibres | Short preganglionic, long postganglionic | Long preganglionic, short postganglionic |
+    | Transmitter at organ | **Noradrenaline** (ACh for sweat glands) | **Acetylcholine** |
+    | Spread of effect | Widespread, also adrenal medulla release | Local, discrete |
+    | Heart | Rate and force increase | Rate decreases |
+    | Bronchi | Dilate | Constrict |
+    | Pupil | Dilates | Constricts |
+    | Gut movement and secretion | Decrease, sphincters close | Increase, sphincters relax |
+    | Blood vessels | Constrict in skin and gut, BP rises | Little effect |
+    | Liver | Glycogen breakdown, blood glucose rises | Glycogen storage |
+    | Bladder | Relaxes wall, holds urine | Contracts wall, urination |
+    | Salivary glands | Scanty thick saliva | Copious watery saliva |
+    | Reproductive | Ejaculation | Erection |
+
+    **Similarities:** both are involuntary, two-neurone chains, with ACh at the ganglion, controlled by hypothalamus and brain stem.
+  more:
+    - |
+      **In simple words:** sympathetic is the **accelerator** (a tiger appears: heart races, pupils widen, digestion stops). Parasympathetic is the **brake** (after lunch: heart slows, digestion runs).
+    - |
+      **Hooks:** Sympathetic = **S**tress, **S**print. Parasympathetic = **P**eace, **P**illow. Parasympathetic jobs: **SLUDD** = Salivation, Lacrimation, Urination, Digestion, Defecation. "**Point and Shoot**": **P**arasympathetic = erection, **S**ympathetic = ejaculation.
+
+2025-044-q19:
+  a: |
+    **The curve** plots **% saturation of haemoglobin** (y-axis) against **partial pressure of oxygen, pO₂** (x-axis). It is **sigmoid (S-shaped)**.
+
+    **Why sigmoid:** **cooperative binding**. Binding of the first O₂ changes Hb from the tense (T) to the relaxed (R) form, making the next O₂ bind more easily.
+
+    | pO₂ | Saturation | Where |
+    |---|---|---|
+    | 100 mm Hg | about 97 % | Lungs, arterial blood |
+    | 40 mm Hg | about 75 % | Resting tissue, venous blood |
+    | 26–27 mm Hg | 50 % (**P₅₀**) | Measure of affinity |
+
+    **Significance of the shape**
+    - **Flat upper part (plateau):** even if alveolar pO₂ falls to 60 mm Hg (altitude, lung disease), Hb is still about 90 % loaded. A safety margin.
+    - **Steep middle part:** a small fall in tissue pO₂ releases a large amount of O₂, exactly where it is needed (exercise).
+    - Venous blood still holds 75 %: an **oxygen reserve**.
+
+    **Shifts**
+
+    | **Right shift** (lower affinity, more unloading, P₅₀ up) | **Left shift** (higher affinity, P₅₀ down) |
+    |---|---|
+    | ↑ CO₂, ↑ H⁺ / low pH (**Bohr effect**), ↑ temperature, ↑ 2,3-BPG | ↓ CO₂, high pH, ↓ temperature, ↓ 2,3-BPG, **fetal Hb**, CO |
+
+    Working muscle is hot, acidic and CO₂-rich, so it gets more oxygen. **Fetal Hb** lies to the left, so it draws O₂ from the mother's blood. Myoglobin has a hyperbolic curve far to the left and acts as a store.
+  more:
+    - |
+      **In simple words:** haemoglobin is a delivery van. In the lungs it fills up easily and stays nearly full even if oxygen is a bit low (flat top). In the tissues it drops its load quickly once oxygen falls a little (steep slope). Hard-working tissues send signals (heat, acid, CO₂) that make it drop even more.
+    - |
+      **Hook for right shift: "CADET, face Right!"** = **C**O₂, **A**cid, 2,3-**D**PG (BPG), **E**xercise, **T**emperature. Draw the S-curve with a dashed right-shifted and a left-shifted curve, and mark P₅₀ on each.
+
+2025-044-q20:
+  a: |
+    **Nephron** = structural and functional unit of the kidney; about **1 million per human kidney**.
+
+    **Structure**
+    1. **Renal (Malpighian) corpuscle** in the cortex
+       - **Glomerulus**: capillary tuft between a wide **afferent** and a narrow **efferent** arteriole.
+       - **Bowman's capsule**: double-walled cup; inner layer of **podocytes** with filtration slits.
+    2. **Renal tubule**
+       - **Proximal convoluted tubule (PCT)**: cuboidal cells with brush border.
+       - **Loop of Henle**: thin descending limb and thick ascending limb, dipping into the medulla.
+       - **Distal convoluted tubule (DCT)**, opening into the **collecting duct**.
+    3. **Blood supply**: peritubular capillaries and **vasa recta**. **Juxtaglomerular apparatus** (JG cells + macula densa) secretes renin.
+
+    **Types:** cortical (85 %, short loop) and juxtamedullary (15 %, long loop, concentrate urine).
+
+    **Functions**
+
+    | Part | Work |
+    |---|---|
+    | Glomerulus | **Ultrafiltration**: GFR about 125 mL/min = 180 L/day |
+    | PCT | Reabsorbs about 65 % of water and Na⁺, all glucose and amino acids; secretes H⁺, drugs |
+    | Descending limb | Permeable to water only: filtrate concentrates |
+    | Ascending limb | Pumps out NaCl, impermeable to water: builds the medullary gradient (**counter-current multiplier**) |
+    | DCT | Fine control of Na⁺, K⁺, pH under **aldosterone**; Ca²⁺ under PTH |
+    | Collecting duct | Water reabsorption under **ADH**: final urine about 1.5 L/day |
+
+    **Overall:** excretion of urea and wastes, osmoregulation, acid-base and blood pressure regulation.
+  more:
+    - |
+      **In simple words:** the nephron is a tiny water-purifier. The glomerulus is the **sieve** that lets everything small through. The long tube after it is the **recycling line** that takes back what the body needs (water, salt, sugar) and leaves the waste as urine.
+    - |
+      **Sequence hook: "Good Boys Play Hard During Class"** = Glomerulus, Bowman's capsule, PCT, Henle's loop, DCT, Collecting duct. Urine formation in three words: **Filtration, Reabsorption, Secretion**. Always draw the labelled nephron diagram.
+
+2025-044-q21:
+  a: |
+    Heavy bleeding (**haemorrhage**) lowers blood volume → venous return → cardiac output → **blood pressure**. The body responds in three time frames.
+
+    **1. Immediate (seconds to minutes)**
+    - **Haemostasis at the wound:** vasoconstriction → platelet plug → clotting cascade (fibrin clot).
+    - **Baroreceptor reflex:** carotid sinus and aortic arch sense the fall → **sympathetic discharge**:
+      - heart rate and contractility rise (tachycardia);
+      - arterioles of skin, gut and kidney constrict (cold, pale skin), raising resistance;
+      - veins constrict, pushing stored blood to the heart.
+      Blood is kept for **brain and heart**.
+    - **Adrenal medulla** releases adrenaline and noradrenaline.
+    - Chemoreceptors raise breathing rate.
+
+    **2. Intermediate (minutes to hours)**
+    - **Renin–angiotensin–aldosterone system:** angiotensin II constricts vessels and causes thirst; **aldosterone** retains Na⁺ and water.
+    - **ADH (vasopressin)**: water retention and vasoconstriction; urine output falls.
+    - **Capillary fluid shift:** low capillary pressure draws tissue fluid into blood ("autotransfusion"); blood becomes diluted.
+
+    **3. Long term (days to weeks)**
+    - Liver replaces **plasma proteins** in days.
+    - Kidney releases **erythropoietin** → bone marrow makes new RBCs (weeks); reticulocytes rise.
+
+    **Limit:** loss up to about 10–15 % is fully compensated; beyond 30–40 % compensation fails → **hypovolaemic shock**, acidosis and organ failure.
+  more:
+    - |
+      **In simple words:** a leaking water tank. First, **plug the hole** (clot). Second, **pump faster and narrow the pipes** so the important rooms (brain, heart) still get water. Third, **stop wasting water** (kidneys hold it back). Finally, **refill the tank** with new fluid and new red cells.
+    - |
+      **Signs you can link to the mechanism:** fast thin pulse (sympathetic), cold clammy pale skin (vasoconstriction), thirst (angiotensin II), little urine (ADH and aldosterone). **Hook: "Clot, Constrict, Conserve, Create".**
+
+2025-044-q23:
+  a: |
+    The **complement system** is a set of about 30 plasma proteins that kill microbes. Three pathways start differently but **all meet at C3 convertase** and end in the same way.
+
+    | Point | **Classical** | **Lectin** | **Alternative** |
+    |---|---|---|---|
+    | Trigger | **Antigen–antibody complex** (IgM, IgG) | **Mannose** and other sugars on microbes | Microbial surfaces directly (LPS, zymosan); **spontaneous C3 "tick-over"** |
+    | Recognition unit | **C1q** (with C1r, C1s) | **Mannose-binding lectin (MBL)**, ficolins with **MASP-1, MASP-2** | None; C3b binds surface |
+    | Antibody needed | **Yes** | No | No |
+    | Immunity type | Links adaptive (humoral) to innate | Innate | Innate; also amplifies the other two |
+    | Early components | C1, C4, C2 | MBL, MASPs, C4, C2 | C3, **factor B, factor D, properdin** |
+    | C3 convertase | **C4b2a** | **C4b2a** | **C3bBb** (stabilised by properdin) |
+    | C5 convertase | C4b2a3b | C4b2a3b | C3bBb3b |
+    | Ions | Ca²⁺ and Mg²⁺ | Ca²⁺ | Mg²⁺ only |
+    | Speed | Needs antibody, so later in first infection | Early | Immediate, always "on" |
+
+    **Common final steps:** C3 → C3a + C3b; C5 → C5a + C5b; C5b + C6, C7, C8, C9 = **membrane attack complex (MAC)** that punches holes in the microbe.
+
+    **Outcomes:** **opsonisation** (C3b), **inflammation and chemotaxis** (C3a, C5a anaphylatoxins), **lysis** (MAC), clearance of immune complexes.
+  more:
+    - |
+      **In simple words:** three different doorbells, one alarm. The **classical** bell is pressed by an antibody stuck on a germ. The **lectin** bell is pressed by a protein that recognises germ sugar. The **alternative** bell rings by itself all the time and only gets loud on a germ's surface. All three set off the same alarm: C3 cut, then hole-punching MAC.
+    - |
+      **Hooks:** classical order is **C1 → C4 → C2 → C3** ("1-4-2-3", discovered order, not numerical). Alternative = **"B, D, P"** (factors B, D, Properdin). Functions = **"O-I-L"**: Opsonisation, Inflammation, Lysis.
+
+2025-044-q24:
+  a: |
+    **Cause**
+    - A **microdeletion on chromosome 22 at q11.2** (22q11.2 deletion syndrome), usually a new (de novo) deletion; inherited as autosomal dominant in about 10 %. The key lost gene is ***TBX1***.
+    - It disturbs development of the **third and fourth pharyngeal pouches** in the embryo.
+    - Result: **thymus absent or small (thymic hypoplasia/aplasia)**, **parathyroids absent**, and defects of the heart outflow tract and face.
+
+    **Features: "CATCH-22"** = **C**ardiac defects (tetralogy of Fallot, truncus arteriosus), **A**bnormal face, **T**hymic hypoplasia, **C**left palate, **H**ypocalcaemia (tetany), chromosome **22**.
+
+    **Effect on immunity**
+    - The thymus is where **T cells mature**. Without it, **T lymphocytes are low or absent**: a **primary T-cell immunodeficiency**.
+    - **Cell-mediated immunity fails**: repeated **viral, fungal** (*Candida*), and intracellular bacterial infections; *Pneumocystis* pneumonia.
+    - **Antibody production also suffers** because B cells need helper T cells for class switching, so responses to vaccines are weak.
+    - Live vaccines can cause disease; non-irradiated blood may cause **graft-versus-host disease**.
+    - Higher risk of **autoimmunity** (poor central tolerance, fewer regulatory T cells).
+
+    **Severity:** *partial* DiGeorge (most cases): mild, T cells improve with age. *Complete* DiGeorge (under 1 %): no thymus, behaves like SCID; treated by **thymus transplant**.
+
+    **Diagnosis:** FISH or microarray for 22q11.2, low CD3⁺ T-cell count, low calcium.
+  more:
+    - |
+      **In simple words:** T cells are soldiers and the thymus is their training school. In DiGeorge syndrome a small missing piece of chromosome 22 means the school is never built properly. Few trained soldiers come out, so viruses and fungi attack easily.
+    - |
+      **Hook:** **CATCH-22**. Link the two missing glands to the same origin: **3rd and 4th pouches → thymus + parathyroids**. So one deletion explains both **infections** (no T cells) and **tetany** (low calcium).
+
+2025-044-q25:
+  a: |
+    **ICSI = Intracytoplasmic Sperm Injection**: an assisted reproductive technique in which **one sperm is injected directly into the cytoplasm of a mature egg**. It is a form of IVF.
+
+    **Procedure**
+    1. **Ovarian stimulation** with gonadotropins (FSH); follicles monitored by ultrasound; hCG trigger.
+    2. **Egg retrieval** by ultrasound-guided needle aspiration about 36 hours later.
+    3. **Sperm collection**: ejaculate, or surgical retrieval from epididymis or testis (PESA, TESA, TESE).
+    4. **Egg preparation**: cumulus cells removed with hyaluronidase; only **metaphase II** eggs are used.
+    5. **Injection** under an inverted microscope with micromanipulators: the egg is held by a holding pipette; one motile, normal sperm is immobilised, drawn tail-first into a fine injection needle, and pushed through the zona pellucida and membrane into the cytoplasm.
+    6. **Fertilisation check** after 16–18 hours (two pronuclei).
+    7. **Embryo culture** for 3–5 days (to blastocyst).
+    8. **Embryo transfer** into the uterus; spare embryos frozen; luteal support with progesterone; pregnancy test after two weeks.
+
+    **Situations where it is used (any two)**
+    - **Severe male infertility**: very low sperm count (oligozoospermia), poor motility, abnormal shape.
+    - **Azoospermia** (obstructive or after vasectomy) using surgically retrieved sperm.
+    - **Failed fertilisation in earlier conventional IVF**.
+    - Frozen eggs or sperm in limited number; with preimplantation genetic testing.
+
+    **Success:** fertilisation in about 70–80 % of injected eggs.
+  more:
+    - |
+      **In simple words:** in normal IVF, thousands of sperm are left near the egg to race in. In ICSI, the doctor picks **one** good sperm and places it inside the egg by hand with a hair-thin glass needle. So it works even when the man has very few or weak sperm.
+    - |
+      **Order hook: "Stimulate, Suck, Strip, Stab, See, Send"** = stimulation, egg pick-up, strip cumulus, inject, see two pronuclei, send embryo to uterus. Difference from IVF in one line: **IVF = sperm meets egg in a dish; ICSI = sperm put inside the egg.**
+
+2025-044-q26:
+  a: |
+    **Gastrulation** = the stage when the single-layered **blastula** is rearranged into a **three-layered gastrula** (ectoderm, mesoderm, endoderm) by coordinated cell movements (**morphogenetic movements**).
+
+    | Movement | What happens | Example | Contribution |
+    |---|---|---|---|
+    | **Invagination** | A sheet of cells folds inward like a pushed-in ball | Sea urchin vegetal plate, *Amphioxus* | Forms the **archenteron** (primitive gut) and blastopore |
+    | **Involution** | A sheet rolls inward over a lip and spreads along the inner surface | Dorsal lip of blastopore in frog | Brings **mesoderm (notochord)** and endoderm inside |
+    | **Ingression** | Single cells leave the surface and migrate in | Primary mesenchyme of sea urchin; primitive streak of chick and mammals | Forms **mesoderm and endoderm** |
+    | **Delamination** | One sheet splits into two parallel sheets | Hypoblast formation in chick | Separates layers |
+    | **Epiboly** | Surface sheet spreads and thins to cover the embryo | Frog animal cap, zebrafish, chick ectoderm | **Ectoderm encloses** the embryo and yolk |
+    | **Convergent extension** | Cells intercalate, tissue narrows and lengthens | Frog dorsal mesoderm | **Elongates the body axis** |
+
+    **Overall contribution**
+    - Places **endoderm inside** (gut), **mesoderm in the middle** (muscle, skeleton, blood), **ectoderm outside** (skin, nervous system).
+    - Forms the archenteron and blastopore; **establishes body axes** (antero-posterior, dorso-ventral).
+    - Brings tissues next to each other so that **induction** can occur (for example, notochord induces the neural tube).
+  more:
+    - |
+      **In simple words:** the blastula is a hollow ball of similar cells. Gastrulation is the big "house-shifting": some cells push in, some roll in, some crawl in, and the rest stretch over the outside. At the end there are three layers in the right places, ready to make organs.
+    - |
+      **Hook: "I-I-I-D-E-C"** = Invagination, Involution, Ingression, Delamination, Epiboly, Convergent extension. **"Epiboly = Envelop"** (outside spreading); the three **I**'s all move cells **I**nside. Quote Lewis Wolpert: "It is not birth, marriage or death, but gastrulation which is truly the most important time in your life."
+
+2025-044-q27:
+  a: |
+    **Lethal genes** = genes whose expression causes the **death of the organism**, usually before reproductive age. They change Mendelian ratios (for example 3:1 becomes **2:1**). First shown by **Cuénot (1905)** in yellow mice.
+
+    **Types**
+    - **Recessive lethal**: kills only in the homozygous state (most common).
+    - **Dominant lethal**: one copy kills; persists only if it acts late (Huntington's).
+    - **Sub-lethal / semi-lethal**: kills some carriers (haemophilia, sickle cell).
+    - **Conditional lethal**: lethal only in certain conditions.
+
+    **Lethal gene disorders in man (any two)**
+
+    | Disorder | Genetics | Effect |
+    |---|---|---|
+    | **Tay–Sachs disease** | Autosomal recessive; *HEXA* gene on chromosome 15; **hexosaminidase A** absent | GM2 ganglioside builds up in neurons; normal at birth, then loss of movement, blindness (cherry-red spot), death by 3–5 years |
+    | **Huntington's disease** | **Autosomal dominant**; expanded **CAG repeats** in *HTT* on chromosome 4 | Late onset (30–45 years): jerky movements (chorea), dementia, death in 15–20 years. Passed on because it appears after reproduction |
+    | **Sickle cell anaemia** | Autosomal recessive; β-globin Glu→Val | HbS HbS: severe anaemia, often fatal early without care; heterozygote resists malaria |
+    | **Thalassaemia major, cystic fibrosis, achondroplasia (homozygous)** | Recessive or homozygous dominant | Death in infancy or childhood if untreated |
+
+    **Significance:** explains modified ratios, the need for **carrier screening, genetic counselling** and avoidance of consanguineous marriage.
+  more:
+    - |
+      **In simple words:** a lethal gene is a "faulty instruction" so serious that the body cannot survive with it. If it is recessive, a person with one copy is a healthy carrier, and the child who gets two copies dies.
+    - |
+      **Ratio to remember:** yellow mouse × yellow mouse gives **2 yellow : 1 non-yellow**, because the YY embryo dies. **Hook:** **T**ay–Sachs = **T**oddler dies (recessive, early); **H**untington = **H**ides till middle age (dominant, late).
+
+2025-044-q28:
+  a: |
+    Discovered by **Karl Landsteiner (1900)**. The ABO system is controlled by **one gene, *I* (isoagglutinogen), on chromosome 9q34**, with **three alleles: Iᴬ, Iᴮ and i (Iᴼ)**. It shows three genetic principles together:
+
+    1. **Multiple allelism**: three alleles in the population (a person has only two).
+    2. **Dominance**: Iᴬ and Iᴮ are dominant over i.
+    3. **Codominance**: Iᴬ and Iᴮ are both expressed together (AB group).
+
+    **Biochemistry:** the precursor **H substance** is made by the *H* gene. Iᴬ codes a transferase adding **N-acetylgalactosamine** (A antigen); Iᴮ adds **D-galactose** (B antigen); i makes no working enzyme, so H stays unchanged (O).
+
+    | Phenotype | Genotypes | Antigen on RBC | Antibody in plasma |
+    |---|---|---|---|
+    | A | IᴬIᴬ, Iᴬi | A | anti-B |
+    | B | IᴮIᴮ, Iᴮi | B | anti-A |
+    | AB | IᴬIᴮ | A and B | none (**universal recipient**) |
+    | O | ii | none (H only) | anti-A and anti-B (**universal donor**) |
+
+    3 alleles → **6 genotypes, 4 phenotypes**.
+
+    **Example cross:** Iᴬi × Iᴮi → IᴬIᴮ (AB) : Iᴬi (A) : Iᴮi (B) : ii (O) = **1:1:1:1**.
+
+    **Bombay phenotype (hh):** no H substance, so no A or B antigen even with Iᴬ or Iᴮ; appears as O (an example of **epistasis**).
+
+    **Applications:** safe blood transfusion, disputed parentage, forensic work, population genetics.
+  more:
+    - |
+      **In simple words:** the gene gives a "cap" for the red cell's surface sugar chain. Allele A adds one kind of cap, B adds another, and O adds no cap. You get one allele from each parent, so two capped alleles together (A and B) both show.
+    - |
+      **Check-yourself puzzle:** can A and B parents have an O child? Yes, if both are heterozygous (Iᴬi × Iᴮi), the chance is ¼. Can an AB parent have an O child? No (except the rare Bombay case). **Hook:** "3 alleles, 6 genotypes, 4 groups".
+
+2025-044-q29:
+  a: |
+    **PCR (Polymerase Chain Reaction)** = in-vitro method that makes **millions of copies of a chosen DNA segment**. Invented by **Kary Mullis (1983)**.
+
+    **Components**
+
+    | Component | Role |
+    |---|---|
+    | **Template DNA** | Contains the target sequence |
+    | **Two primers** (forward and reverse, about 18–25 nt) | Mark the ends of the target; give the 3′-OH start |
+    | **Taq DNA polymerase** (from *Thermus aquaticus*) | Heat-stable enzyme that builds new strands |
+    | **dNTPs** (dATP, dGTP, dCTP, dTTP) | Building blocks |
+    | **Buffer with Mg²⁺** | Cofactor and correct pH |
+    | **Thermal cycler** | Changes temperature automatically |
+
+    **Steps (one cycle)**
+    1. **Denaturation**, about **94–95 °C**, 30 s: the two DNA strands separate.
+    2. **Annealing**, about **50–65 °C**, 30 s: primers bind to complementary sites.
+    3. **Extension**, **72 °C**, about 1 min per kb: Taq polymerase adds dNTPs 5′→3′.
+
+    Repeated **25–35 cycles**; copies double each cycle: **2ⁿ** (30 cycles ≈ 10⁹ copies). An initial denaturation and a final extension are added. Product is checked by agarose gel electrophoresis.
+
+    **Applications (any two)**
+    - **Diagnosis** of infections (RT-PCR for COVID-19, HIV, TB) and genetic disorders.
+    - **DNA fingerprinting** in forensics and paternity testing; wildlife forensics (species identification from seized meat or skin).
+    - Gene cloning, sequencing, mutation detection.
+    - Ancient DNA and evolutionary studies; prenatal diagnosis.
+  more:
+    - |
+      **In simple words:** PCR is a **DNA photocopier**. Heat opens the "book" (denature), bookmarks stick at the page you want (primers anneal), and the enzyme copies that page (extend). Every round doubles the copies.
+    - |
+      **Hook: "DAE at 95-55-72"** = Denature 95, Anneal 55, Extend 72. Quick sum: 1 copy after 10 cycles = 2¹⁰ = 1,024; after 20 cycles about a million; after 30 cycles about a billion.
+
+2025-044-q30:
+  a: |
+    **Sanger sequencing** (Frederick Sanger, 1977) is the **dideoxy chain-termination method**.
+
+    **Principle:** DNA polymerase extends a primer on a single-stranded template. Besides normal dNTPs, the mix contains a small amount of **dideoxynucleotides (ddNTPs)**, which **lack the 3′-OH group**. When a ddNTP is added, **no further nucleotide can join** and the chain stops. This gives fragments ending at every position of each base.
+
+    **Requirements:** single-stranded template, primer, DNA polymerase, four dNTPs, four ddNTPs (labelled).
+
+    **Procedure (classical)**
+    1. Denature the DNA to get a single-stranded template and anneal a labelled primer.
+    2. Set up **four tubes**, each with template, primer, polymerase, all four dNTPs and **one** ddNTP (ddATP, ddGTP, ddCTP or ddTTP).
+    3. Synthesis proceeds and stops randomly wherever the ddNTP is inserted, giving fragments of different lengths.
+    4. Separate the fragments by **polyacrylamide gel electrophoresis** in four lanes (resolves one-base differences).
+    5. Detect by autoradiography and **read the bands from bottom (shortest) to top**: this gives the new strand 5′→3′, complementary to the template.
+
+    **Automated version:** each ddNTP carries a **different fluorescent dye**; one tube; **capillary electrophoresis**; a laser reads the colour of each fragment and a computer prints a **chromatogram**.
+
+    **Merits:** very accurate (99.99 %), reads 700–900 bases. **Limits:** slow and costly for whole genomes, now done by next-generation sequencing. **Uses:** Human Genome Project, confirming mutations and clones, DNA barcoding of species.
+  more:
+    - |
+      **In simple words:** imagine copying a sentence, but some letters in your box are "stopper" letters. Each time a stopper letter goes in, the copy ends there. If you collect all the stopped copies and arrange them by length, the last letter of each tells you the sentence, letter by letter.
+    - |
+      **Mini example:** template 3′-TACG-5′. New strand grows as 5′-A, AT, ATG, ATGC. The ddA tube gives 1-base fragment, ddT gives 2-base, ddG 3-base, ddC 4-base. Reading the gel bottom to top: **A-T-G-C**. **Hook: "dd = dead end"** (no 3′-OH).
+
+2025-044-q31:
+  a: |
+    | Point | **Exponential growth** | **Logistic growth** |
+    |---|---|---|
+    | Condition | **Unlimited** resources, no competition | **Limited** resources |
+    | Equation | **dN/dt = rN** | **dN/dt = rN (K − N)/K** |
+    | Integral form | Nₜ = N₀eʳᵗ | Nₜ = K / (1 + ((K − N₀)/N₀) e⁻ʳᵗ) |
+    | Curve | **J-shaped** | **S-shaped (sigmoid)** |
+    | Carrying capacity (K) | Not considered | Population levels off at **K** |
+    | Growth rate | Keeps rising with N | Highest at **N = K/2**, zero at N = K |
+    | Phases | Lag, then exponential | Lag, log, deceleration, stationary (asymptote) |
+    | Density dependence | Density independent | Density dependent (environmental resistance) |
+    | Ending | Sudden crash when resources finish | Stable equilibrium |
+    | Realism | Short term only | More realistic (Verhulst–Pearl model) |
+    | Examples | Bacteria in fresh medium, algal blooms, insects in monsoon, invasive species at first | Yeast in culture, *Paramecium* (Gause), sheep in Tasmania |
+
+    N = population size, r = intrinsic rate of natural increase, t = time.
+
+    **Use in wildlife management:** maximum sustainable yield is taken near **K/2**, where the population adds the most individuals.
+  steps:
+    - "**Step 1. Read the data (illustration).** A deer population has N = 100, r = 0.2 per year, K = 500."
+    - "**Step 2. Exponential growth.** dN/dt = rN = 0.2 × 100 = **20 deer per year**."
+    - "**Step 3. Logistic growth.** dN/dt = rN (K − N)/K = 0.2 × 100 × (500 − 100)/500 = 20 × 0.8 = **16 deer per year**."
+    - "**Step 4. Push N up to 250 (= K/2).** Logistic: 0.2 × 250 × 0.5 = **25 per year**, the highest possible."
+    - "**Step 5. Push N to 500 (= K).** Logistic: 0.2 × 500 × 0 = **0**. Growth stops at carrying capacity, while the exponential model would still say 100 per year."
+  more:
+    - |
+      **In simple words:** exponential growth is like money in a bank with compound interest and no limit: it shoots up in a J. Logistic growth is like filling a cinema hall: fast at first, slower as seats run out, and it stops when the hall is full (K).
+    - |
+      **The only difference in the formula** is the "brake" **(K − N)/K**, the share of room still free. When N is tiny the brake is about 1 (same as exponential). When N = K the brake is 0. **Hook: J = "Jump", S = "Settle".**
+
+2025-044-q32:
+  a: |
+    The terms come from the logistic equation (**MacArthur and Wilson, 1967**): **r** = intrinsic rate of increase, **K** = carrying capacity.
+
+    - **r-strategists** put their effort into **producing many offspring quickly**. They suit **unstable, unpredictable** habitats.
+    - **K-strategists** put their effort into **few, well-cared-for offspring** that compete well. They suit **stable** habitats where the population stays near K.
+
+    | Trait | **r-strategists** | **K-strategists** |
+    |---|---|---|
+    | Body size | Small | Large |
+    | Life span | Short | Long |
+    | Maturity | Early | Late |
+    | Number of young | Very many, small | Few, large |
+    | Parental care | None or little | Prolonged |
+    | Breeding | Often once (semelparous) | Repeated (iteroparous) |
+    | Mortality | High in young, density independent | Low, density dependent |
+    | Survivorship curve | **Type III** | **Type I** |
+    | Population size | Fluctuates widely, boom and bust | Stable near K |
+    | Competitive ability | Low | High |
+    | Succession stage | Pioneer | Climax |
+    | Examples | Insects (locust, mosquito), oysters, most fishes, frogs, rats, weeds, bacteria | Elephant, whale, tiger, primates and man, eagle, albatross |
+
+    **Conservation link:** K-strategists recover slowly and are **more prone to extinction** under hunting and habitat loss; r-strategists often become **pests or invasive species**. In reality species lie on an **r–K continuum**.
+  more:
+    - |
+      **In simple words:** two ways to win the lottery of life. **r** = buy thousands of cheap tickets (a fish laying a million eggs, hoping a few survive). **K** = buy one expensive ticket and guard it carefully (an elephant with one calf, looked after for years).
+    - |
+      **Hook:** **r = rapid, rats, roaches**. **K = Kare, Kings of the jungle** (elephant, tiger). Pair them with curves: r → Type III survivorship and J-like booms; K → Type I survivorship and S-shaped growth.
+
+2025-044-q33:
+  a: |
+    **Ecological succession** = the **orderly, directional and predictable change in the species composition of a community over time**, in the same area, until a stable **climax community** is formed. The whole sequence is a **sere**; each stage is a **seral community**.
+
+    **Types:** **primary** (bare area with no soil: rock, lava, new pond; slow) and **secondary** (after fire, flood, abandoned field; soil present; fast). **Hydrosere** starts in water, **xerosere** on dry rock.
+
+    **Stages (Clements)**
+    1. **Nudation**: a bare area forms.
+    2. **Invasion**: migration, **ecesis** (establishment) and aggregation of pioneer species.
+    3. **Competition and coaction** among species.
+    4. **Reaction**: organisms change the habitat (soil, shade, moisture), making it fit for newcomers.
+    5. **Stabilisation (climax)**: community in balance with climate.
+
+    **Example: xerosere on bare rock**
+
+    | Stage | Community | Change made |
+    |---|---|---|
+    | 1 | **Crustose lichens** (pioneer) | Acids corrode rock |
+    | 2 | Foliose and fruticose lichens | Trap dust and water |
+    | 3 | **Mosses** | Thin soil forms |
+    | 4 | Herbs and grasses | Humus builds up |
+    | 5 | Shrubs | Shade and moisture increase |
+    | 6 | **Forest (climax)** | Stable, complex food webs |
+
+    **Hydrosere in brief:** phytoplankton → submerged plants → floating plants → reed swamp → sedge meadow → woodland → forest.
+
+    **Trends:** species diversity, biomass, soil depth and food-web complexity all increase; net production falls towards the climax.
+  more:
+    - |
+      **In simple words:** succession is nature's slow construction project on an empty plot. First come the tough "site workers" (lichens) who break rock into soil. Each group makes the place better for the next and then gets replaced, until a forest stands.
+    - |
+      **Hook for stages: "Naughty Insects Create Real Stability"** = Nudation, Invasion, Competition, Reaction, Stabilisation. For the rock example: **"Little Mice Have Short Tails"** = Lichens, Mosses, Herbs, Shrubs, Trees. Both hydrosere and xerosere end in the same **mesic** forest.
+
+2025-044-q34:
+  a: |
+    **The event:** in **August 2018** Kerala had its worst flood since 1924 ("the flood of '99" ME). Rainfall was about **40 % above normal** (164 % excess in 1–19 August). **35 of 54 major dams** had their shutters opened, including all five of Idukki; landslides struck the Western Ghats.
+
+    **Impact**
+
+    | Area | Effect |
+    |---|---|
+    | Human | About **480+ deaths**; **over 14 lakh people** in more than 5,000 relief camps; 13 of 14 districts hit, worst in Idukki, Wayanad, Pathanamthitta, Alappuzha, Ernakulam, Thrissur |
+    | Economic | Loss estimated at around **₹30,000 crore** (PDNA recovery need about ₹31,000 crore); Kochi airport closed for two weeks |
+    | Infrastructure | Thousands of km of roads, many bridges and lakhs of houses damaged |
+    | Agriculture | Paddy, banana, spices and plantation crops lost; lakhs of livestock and poultry died |
+    | Ecology | Thousands of **landslides**, soil erosion, river course changes, sudden drop of river and well levels afterwards, mass death of earthworms, spread of invasive species |
+    | Health | **Leptospirosis** outbreak, risk of water-borne disease, mental trauma |
+
+    **Disaster management strategies used**
+    - **Rescue:** Army, Navy, Air Force, Coast Guard and **NDRF** (Operations Madad, Karuna, Sahyog); about **4,500 fishermen with 669 boats** rescued over 65,000 people.
+    - **Coordination:** **KSDMA** and State Emergency Operations Centre, district collectors as incident commanders; red alerts; controlled dam releases.
+    - **Technology and volunteers:** keralarescue.in portal, social media, location sharing, IT volunteers, Kudumbashree and youth groups.
+    - **Relief:** camps, food and medicine supply, doxycycline prophylaxis, well chlorination, CM's Distress Relief Fund.
+    - **Recovery:** UN-led **Post Disaster Needs Assessment**, **Rebuild Kerala Initiative** ("build back better"), Care Home housing, **Room for the River** plan, Orange Book of standard procedures, dam rule-curve revision, landslide zoning.
+
+    **Lessons:** protect wetlands and floodplains, follow Gadgil committee cautions, integrated reservoir operation, community-based preparedness.
+  more:
+    - |
+      **In simple words:** too much rain fell in too few days on hills that had lost their natural sponge (forests, paddy fields, wetlands). Dams filled up and had to release water together. People were saved mainly because everyone joined in: forces, officials, fishermen and volunteers with mobile phones.
+    - |
+      **Answer frame for any disaster question: "Cause, Impact, Response, Recovery, Lessons".** Line worth quoting: Kerala's fishermen were called "**Kerala's own army**". Figures are approximate; write "about" before them in the exam.
+
+2025-044-q35:
+  a: |
+    **Bioremediation** = use of **living organisms (bacteria, fungi, algae, plants) or their enzymes to break down, remove or detoxify pollutants** in soil, water and air, turning them into harmless products such as CO₂, water and biomass.
+
+    **Types**
+
+    | Basis | Type | Meaning |
+    |---|---|---|
+    | Place | **In situ** | Treated at the site: bioventing, biosparging, biostimulation |
+    | | **Ex situ** | Material dug out and treated: landfarming, biopiles, composting, bioreactors |
+    | Approach | **Biostimulation** | Add nutrients and oxygen to boost native microbes |
+    | | **Bioaugmentation** | Add selected or engineered microbes |
+    | Organism | **Phytoremediation** | Plants: *Brassica juncea*, sunflower, vetiver, water hyacinth take up metals |
+    | | **Mycoremediation** | Fungi: white rot fungus *Phanerochaete* degrades lignin, dyes, pesticides |
+    | | **Phycoremediation** | Algae remove nitrogen, phosphorus and metals from wastewater |
+
+    **Role in pollution control**
+    - **Oil spills:** *Pseudomonas putida* "superbug" (Ananda Chakrabarty); *Alcanivorax*; **Oilzapper** (TERI); used after Exxon Valdez.
+    - **Sewage and industrial effluent:** activated sludge, trickling filters, anaerobic digesters lower BOD and give biogas.
+    - **Heavy metals:** microbes and plants absorb or change Cr, Hg, As, Cd, Pb to less toxic forms.
+    - **Pesticides and xenobiotics:** degradation of DDT, endosulfan, PCBs.
+    - **Solid waste:** composting, vermicomposting; plastic-degrading microbes (*Ideonella sakaiensis*).
+    - **Radioactive waste:** *Deinococcus radiodurans*.
+
+    **Merits:** cheap, eco-friendly, complete breakdown on site, little disturbance. **Limits:** slow, works only on biodegradable pollutants, needs suitable temperature, pH, oxygen and nutrients; some by-products may be toxic.
+  more:
+    - |
+      **In simple words:** bioremediation is **hiring nature's cleaners**. Some microbes "eat" oil or pesticide as food; some plants suck up metals through their roots. We just give them the right conditions and they clean the mess.
+    - |
+      **Hooks:** **stimulation = feed the locals; augmentation = bring in outsiders.** "**Phyto = plant, Myco = fungus, Phyco = alga.**" Kerala link: bioremediation of endosulfan-affected soils in Kasaragod and water hyacinth wetlands for wastewater are good local examples to mention.
+
+2025-044-q36:
+  a: |
+    **Cytoskeleton** = a network of protein filaments in the cytoplasm of eukaryotic cells that gives shape, strength and movement. It has **three components**.
+
+    | Feature | **Microfilaments** | **Intermediate filaments** | **Microtubules** |
+    |---|---|---|---|
+    | Diameter | **7 nm** (thinnest) | **8–12 nm** | **25 nm** (thickest, hollow) |
+    | Protein | **Actin** (G-actin → F-actin, two-stranded helix) | Keratin, vimentin, desmin, neurofilaments, **lamins** | **α- and β-tubulin** dimers; 13 protofilaments |
+    | Polarity | Yes (+ and − ends) | No | Yes (+ and − ends) |
+    | Energy | ATP | None | GTP |
+    | Motor proteins | **Myosin** | None | **Kinesin** (to + end), **dynein** (to − end) |
+    | Dynamics | Treadmilling | Stable | **Dynamic instability**; grow from the centrosome (MTOC) |
+
+    **Roles in cell shape and function**
+    - **Microfilaments:** form the **cell cortex** under the membrane and support **microvilli**; **muscle contraction**; amoeboid movement (pseudopodia, lamellipodia); **cytokinesis** (contractile ring); cytoplasmic streaming; phagocytosis.
+    - **Intermediate filaments:** rope-like, give **tensile strength** against stretching; anchor at desmosomes; fix organelles in place; **nuclear lamina** supports the nuclear envelope; keratin strengthens skin, hair and nails.
+    - **Microtubules:** resist compression and set the overall shape and polarity; **tracks for transport** of vesicles and organelles (axonal transport); form the **mitotic spindle**; core of **cilia and flagella (9+2)** and **centrioles (9+0)**.
+
+    **Clinical and applied notes:** colchicine and vinblastine block microtubule assembly; taxol stabilises them (anticancer); cytochalasin blocks actin; keratin mutations cause epidermolysis bullosa simplex.
+  more:
+    - |
+      **In simple words:** the cytoskeleton is the cell's **skeleton, muscles and railway** in one. Thin actin threads are the **muscles** under the skin. Rope-like intermediate filaments are the **strong cables**. Thick hollow microtubules are the **pillars and rail tracks** along which cargo trucks (kinesin, dynein) run.
+    - |
+      **Hook: "7 – 10 – 25: Actin, Intermediate, Tubule"** (thin to thick, alphabetical A-I-T). Kinesin = **K**icks out to the plus end (cell edge); **D**ynein = **D**rags back to the centre.
+
+2025-044-q37:
+  a: |
+    **Shared mechanisms:** DNA replication before division, chromosome condensation, spindle microtubules, kinetochores, cohesin and its removal, and cytokinesis.
+
+    **Different purpose**
+
+    | Point | Mitosis | Meiosis |
+    |---|---|---|
+    | Purpose | Growth, repair, asexual reproduction | Gamete formation |
+    | Divisions | One | Two (meiosis I reductional, II equational) |
+    | Daughter cells | 2, diploid, **genetically identical** | 4, haploid, **genetically different** |
+    | Pairing of homologues | No | **Synapsis** forms bivalents |
+    | Crossing over | No (very rare) | Yes, at pachytene |
+    | Anaphase | Sister chromatids separate | **Homologues separate** in anaphase I; chromatids in anaphase II |
+
+    **How chromosome behaviour in meiosis creates diversity**
+    1. **Crossing over (recombination):** in prophase I, homologues pair through the **synaptonemal complex** and non-sister chromatids exchange segments at **chiasmata**. This makes new combinations of alleles on the same chromosome.
+    2. **Independent assortment:** in metaphase I each bivalent lines up at random, so maternal and paternal chromosomes are shuffled. Possible combinations = **2ⁿ**; in humans 2²³ ≈ **8.4 million**.
+    3. **Random segregation of recombined chromatids** in meiosis II.
+    4. **Random fertilisation:** 8.4 million × 8.4 million ≈ **70 trillion** zygote types, before counting crossing over.
+    5. Reduction to haploid keeps the chromosome number constant across generations.
+
+    **Why diversity matters for evolution**
+    - It is the **raw material for natural selection**.
+    - Populations can **adapt** to changing climate, new diseases and parasites (Red Queen hypothesis).
+    - Useful mutations from different individuals are **brought together**; harmful ones are **purged**.
+    - Lowers the risk of extinction and inbreeding depression; allows speciation.
+  steps:
+    - "**Step 1. Count the chromosome pairs.** Humans have n = 23 pairs."
+    - "**Step 2. Independent assortment.** Each pair can face either pole, so there are 2 choices per pair: 2 × 2 × ... (23 times) = 2²³ = **8,388,608** kinds of gamete."
+    - "**Step 3. Random fertilisation.** Any sperm can meet any egg: 8.4 million × 8.4 million ≈ **7 × 10¹³** (70 trillion) possible children from one couple."
+    - "**Step 4. Add crossing over.** With 2 to 3 crossovers per chromosome pair, each chromosome is itself a new mix, so the real number is practically **unlimited**. That is why no two siblings (except identical twins) are alike."
+  more:
+    - |
+      **In simple words:** mitosis is a **photocopier**: same in, same out. Meiosis is **shuffling and cutting a pack of cards** before dealing: your mother's and father's chromosomes swap pieces (crossing over), then get dealt at random (independent assortment). Every gamete is a new hand.
+    - |
+      **Hook: "CIRF"** = Crossing over, Independent assortment, Random fertilisation. **Why it matters:** a field of identical potato clones was wiped out by one fungus in the Irish famine; a varied population always has some survivors for selection to work on.
+
+2025-044-q38:
+  a: |
+    **Heterotrimeric G proteins** are membrane-bound switches made of **α, β and γ subunits**. The α subunit binds GDP or GTP and has **GTPase** activity. They couple **G-protein-coupled receptors (GPCRs, seven-pass)** to effectors inside the cell.
+
+    **The cycle**
+    1. **Resting (OFF):** Gα holds **GDP** and is joined to Gβγ.
+    2. **Activation:** a ligand (hormone, neurotransmitter, light, odour) binds the GPCR. The receptor changes shape and acts as a **GEF**, making Gα release GDP.
+    3. **GTP binds** Gα (ON). Gα-GTP **separates from Gβγ**; both parts can act.
+    4. **Signalling:** they activate or inhibit **effectors**:
+
+    | Gα type | Effector | Second messenger | Example |
+    |---|---|---|---|
+    | **Gs** | Stimulates adenylyl cyclase | cAMP ↑ → PKA | Adrenaline (β receptor), glucagon |
+    | **Gi** | Inhibits adenylyl cyclase | cAMP ↓ | α₂ adrenergic, M₂ muscarinic |
+    | **Gq** | Phospholipase C-β | IP₃ (Ca²⁺ release) + DAG (PKC) | α₁ adrenergic, oxytocin |
+    | **Gt (transducin)** | cGMP phosphodiesterase | cGMP ↓ | Rhodopsin in vision |
+
+    Gβγ can open K⁺ channels (slowing the heart).
+    5. **Inactivation:** Gα **hydrolyses GTP to GDP** (speeded by **RGS proteins**, which are GAPs). Gα-GDP rejoins Gβγ. The system is reset.
+
+    **How this regulates signalling**
+    - **On/off timing:** the signal lasts only as long as GTP stays bound: a built-in timer.
+    - **Amplification:** one receptor activates many G proteins; each enzyme makes many second messengers.
+    - **Specificity and integration:** different Gα types give different, even opposite, responses.
+    - **Termination and desensitisation:** GTP hydrolysis, phosphodiesterase, receptor phosphorylation (GRK) and β-arrestin.
+
+    **Disease link:** **cholera toxin** locks Gs in the ON state (cAMP ↑, watery diarrhoea); **pertussis toxin** blocks Gi.
+  more:
+    - |
+      **In simple words:** a G protein is a **switch with a timer**. GDP = OFF, GTP = ON. The receptor flips it on by swapping GDP for GTP. The switch then turns itself off by cutting GTP back to GDP, like a staircase light that goes off after a minute.
+    - |
+      **Hooks:** "**GTP = Go, GDP = Done.**" Types: **"s = stimulate, i = inhibit, q = cutie Ca²⁺"** (Gq → PLC → IP₃ → Ca²⁺). Cholera = switch stuck ON; pertussis = brake (Gi) cut off; both raise cAMP.
+
+2025-044-q39:
+  a: |
+    In eukaryotes the primary transcript (**pre-mRNA / hnRNA**) is processed in the nucleus into mature mRNA by three modifications.
+
+    | Modification | What is done | Enzymes / signals |
+    |---|---|---|
+    | **1. 5′ capping** | **7-methylguanosine** added to the 5′ end through an unusual **5′–5′ triphosphate** link, soon after transcription begins | Guanylyl transferase, methyltransferase |
+    | **2. 3′ polyadenylation** | Transcript is cut 10–30 nt after the **AAUAAA** signal and a **poly(A) tail of about 200 A's** is added without a template | CPSF, CstF, **poly(A) polymerase** |
+    | **3. Splicing** | **Introns removed, exons joined**. Introns follow the **GU–AG rule** with a branch-point A; a **lariat** is formed | **Spliceosome** (snRNPs U1, U2, U4, U5, U6) |
+
+    **Contribution to stability and regulation**
+
+    - **Cap:** protects the 5′ end from **5′→3′ exonucleases**; needed for **export** from the nucleus; recognised by **eIF4E** so the ribosome can start **translation**; helps splicing of the first intron. Blocking cap binding (4E-BPs) lowers translation.
+    - **Poly(A) tail:** protects the 3′ end from exonucleases; binds **PABP**, which links to the cap proteins and **circularises** mRNA for efficient translation; aids export. **Tail length sets mRNA lifespan**: shortening (deadenylation) triggers decay. **Alternative polyadenylation** gives different 3′ UTRs with different miRNA sites.
+    - **Splicing:** makes a continuous reading frame; **alternative splicing** gives **many proteins from one gene** (about 95 % of human genes; for example calcitonin/CGRP, membrane or secreted antibody, *Drosophila* sex determination). The **exon junction complex** left behind helps export and allows **nonsense-mediated decay** of faulty mRNA.
+
+    **Also:** **RNA editing** (apoB-100 → apoB-48) and m⁶A methylation add further control. Histone mRNAs lack a poly(A) tail.
+  more:
+    - |
+      **In simple words:** raw mRNA is like raw film footage. It gets a **helmet** in front (cap), a **long tail** at the back (poly-A), and the **useless scenes are cut out and the good ones joined** (splicing). Helmet and tail stop the message being chewed up from the ends; cutting scenes in different ways gives different films from the same footage.
+    - |
+      **Hook: "Cap, Cut, Tail"** in time order is cap (first), splice (during), tail (last). **GU–AG**: "**GU**ys come in, **AG**ents go out" marks the intron's two ends. Compare: prokaryotic mRNA has none of the three.
+
+2025-044-q40:
+  a: |
+    **Operon** (Jacob and Monod, 1961) = a group of **structural genes with related function, transcribed together** as one polycistronic mRNA under the control of one promoter and operator.
+
+    **Parts of the lac operon of *E. coli***
+
+    | Part | Role |
+    |---|---|
+    | **Regulator gene (*lacI*)** | Makes the **repressor** protein (always on) |
+    | **Promoter (P)** | RNA polymerase binds here; includes the CAP site |
+    | **Operator (O)** | Repressor binds here |
+    | ***lacZ*** | **β-galactosidase**: lactose → glucose + galactose (and makes allolactose) |
+    | ***lacY*** | **Permease**: brings lactose into the cell |
+    | ***lacA*** | **Transacetylase** |
+
+    It is an **inducible** operon under two controls.
+
+    **1. Negative control (repressor)**
+    - **No lactose:** repressor binds the operator, RNA polymerase is blocked, operon **OFF**.
+    - **Lactose present:** **allolactose (inducer)** binds the repressor, which changes shape and falls off the operator; transcription proceeds, operon **ON**.
+
+    **2. Positive control (catabolite repression)**
+    - **Low glucose → high cAMP.** cAMP joins **CAP (CRP)**; the complex binds near the promoter and helps RNA polymerase bind strongly.
+    - **High glucose → low cAMP**, no CAP help, weak transcription. So glucose is used first (**diauxic growth**).
+
+    **Regulation under different conditions**
+
+    | Glucose | Lactose | Repressor | CAP–cAMP | Transcription |
+    |---|---|---|---|---|
+    | Present | Absent | Bound to operator | Not bound | **None** |
+    | Absent | Absent | Bound | Bound | **None** |
+    | Present | Present | Off | Not bound | **Low (basal)** |
+    | **Absent** | **Present** | Off | Bound | **High** |
+
+    **Significance:** the cell makes enzymes only when needed, saving energy. Mutants: *lacI⁻* and *Oᶜ* are constitutive; *lacIˢ* is never induced. IPTG is a gratuitous inducer used in biotechnology.
+  more:
+    - |
+      **In simple words:** the lac operon is a **lactose kitchen with two controls**. A **lock** (repressor) keeps the kitchen shut until lactose arrives with the key (allolactose). An **accelerator** (CAP–cAMP) presses hard only when the favourite food, glucose, is finished. Full cooking happens only when the lock is open **and** the accelerator is pressed: lactose yes, glucose no.
+    - |
+      **Hooks:** gene order **"I-P-O-Z-Y-A"**. Enzymes **Z = "zaps" lactose (splits it), Y = "why not come in" (permease), A = acetylase.** Draw two diagrams: repressor on the operator (OFF) and repressor with allolactose floating away while RNA polymerase transcribes Z, Y, A (ON).

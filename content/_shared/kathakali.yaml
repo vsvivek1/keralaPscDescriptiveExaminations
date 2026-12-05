@@ -1,0 +1,54 @@
+topics:
+  - name: "Kathakali: history and reforms"
+    keywords: [ഉത്ഭവ, ചരിത്ര, കപ്ലിങ്ങാട്, വെട്ടത്, രാമനാട്ട, രമേനാട്ട, കൊട്ടാരക്കര, കല്ലുവഴി, പട്ടിക്കാംതൊടി, പട്ടിക്കാതൊടി, കലാമണ്ഡലം, പരിഷ്ക]
+    points:
+      - "Origin: Ramanattam by Kottarakkara Thampuran (17th c.) from Krishnanattam (Manaveda, 1650s), plus Koodiyattam, Kalaripayattu, Theyyam and Mudiyettu elements."
+      - "Vettathu reforms: chenda introduced, singers separated from actors, face make-up (chutti), hand gestures to the song."
+      - "Kaplingadu reforms (Kaplingadu Narayanan Nambudiri): refined aharya, angika, raga and character conventions – southern style."
+      - "Kalluvazhi chitta (Kalluvazhi school) systematised by Ittiraricha Menon; perfected by Pattikkamthodi Ravunni Menon (1881–1949) – strict choreography, master of Kalamandalam's early years."
+      - "Kerala Kalamandalam (1930) by Vallathol and Mukunda Raja revived the art."
+    mnemonic: "Kathakali roots 'K-K-K-K' = Krishnanattam, Koodiyattam, Kalari, Kottarakkara."
+    mindmap:
+      Origin: [Krishnanattam, Ramanattam, Kottarakkara Thampuran]
+      Reforms: [Vettathu, Kaplingadu, Kalluvazhi]
+      Revival: [Kalamandalam, Vallathol, Pattikkamthodi]
+  - name: "Kathakali: attakkathas and characters"
+    mnemonic: "The vesham categories by colour and nature - Pacha (green, noble), Kathi (knife mark, arrogant anti-hero), Thadi in three (red for the violent, white for Hanuman, black for the hunter), Kari (black, demoness), Minukku (shining, sages and women), Teppu (special): 'Green noble, Knife proud, Beard fierce, Black demonic, Shining gentle'."
+    keywords: [ആട്ടക്കഥ, ആടുക്കഥ, കോട്ടയ, നളചരിത, ഉണ്ണായി, കലി, കിര്‍മ്മീര, ബാലിവധ, രാവണ, കാര്‍ത്തവീര, ഉത്തരാസ്വയംവര, നിവാതകവച, ദുര്യോധന, ഹനുമാന്‍, നരകാസുര, മഹാഭാരത, രണ്ടാമൂഴ, നണ്ടാമൂഴ, മന്ത്രേടത്]
+    points:
+      - "Kottayam Thampuran's four plays (Bakavadham, Kalyanasougandhikam, Kirmeeravadham, Nivatakavacha Kalakeyavadham) – rigorous kalari-based, demanding for actors; Nivatakavacha (Arjuna in heaven) is the most technical."
+      - "Unnayi Warrier's Nalacharitham (four days): literary and dramatic excellence – rich in natya (acting) rather than nritta; Kali is a kathi/special character."
+      - "Character types (vesham): pacha (noble – Nala, Arjuna), kathi (proud villains – Ravana, Duryodhana), thadi (chuvanna, vella, karutha – Bali, Hanuman, Kali), kari (demonesses), minukku (women, sages)."
+      - "Randamoozham (M. T. Vasudevan Nair, 1984) retells the Mahabharata from Bhima's view – compare with Kathakali's epic treatment."
+    mindmap:
+      Playwrights: [Kottayam Thampuran, Unnayi Warrier, Irayimman Thampi]
+      Plays: [Nalacharitham, Kalakeyavadham, Balivadham, Duryodhanavadham]
+      Veshams: [pacha, kathi, thadi, kari, minukku]
+  - name: "Kathakali: technique, tala and rasa"
+    keywords: [താള, കലാശ, ചെമ്പട, ചെമ്പ, മുദ്ര, ചൊല്ലിയാട്ട, മെയ്യുറപ്പ, കളരി, രംഗപ്രവേശ, തിരനോട്ട, രസ, നാട്യ, നായിക, ശ്ലോക, ആട്ടം, ചിഹ്ന, നൃത്ത, ശാസ്ത്രീയ, മാലയിട, അനുഷ്ഠാന, അനൃഷ്ഠാന, അനൃഷ്ഥാന, ".", വാദ്യ]
+    points:
+      - "Kathakali talas: chempata (8), chempa (10), adantha (14), panchari (6), muriyadantha, triputa – each in three kalams (speeds); similar Carnatic talas – adi, jhampa, etc."
+      - "Kalasams: ending dance phrases (edakkalasam, vattamvechu kalasam, irattikalasam); 24 mudras from Hastalakshana Deepika."
+      - "Meyyurappadavu: body-conditioning exercises from kalari, starting with pancha namaskaram; uzhichil (oil massage)."
+      - "Stage entry types: thiranottam (curtain-look for kathi/thadi), purappadu, sari, ilakiyattam (free improvisation)."
+      - "Bharata's rasa theory: rasa from vibhava, anubhava, vyabhicharibhava; four commentaries – Lollata (utpatti), Sankuka (anumiti), Bhattanayaka (bhukti), Abhinavagupta (abhivyakti)."
+      - "Natyasangraha shloka: angika, vachika, aharya, sattvika abhinaya."
+      - "Ritual arts (anushthana kala): Theyyam (North Malabar), Padayani (Central Travancore), Mudiyettu, Teyyattam, Kalamezhuthu."
+    mnemonic: "Rasa commentators 'L-S-B-A' = Lollata, Sankuka, Bhattanayaka, Abhinavagupta."
+    mindmap:
+      Tala: [chempata, chempa, adantha, panchari, kalams]
+      Body: [meyyurappadavu, kalari, mudras]
+      Theory: [rasa, abhinaya, nayikas]
+  - name: "Kathakali: percussion (melam)"
+    mnemonic: "Kathakali's melam in four - Chenda (struck with a stick, carries the male and the vigorous), Maddalam (hands, carries the lyrical and the female), Chengila (gong, held by the lead singer and keeps the tala), Ilathalam (cymbals, held by the second singer): 'Stick, Hands, Gong, Cymbals'."
+    keywords: [ചെണ്ട, മദ്ദള, മേള, വലന്തല, ഇടന്തല, അവനദ്ധ, തായമ്പക, തായന്പക, ചെമ്പയുദ്ധ, ശബ്ദവര്‍ണ്ണന, തേര, കല്ലുവഴി സ]
+    points:
+      - "Kathakali orchestra: chenda (valanthala for powerful/heroic, edanthala used for ensemble), maddalam, chengila and elathalam with the singers; edakka for female characters."
+      - "Avanaddha (skin) instruments shape character: loud chenda for kathi/thadi entries, soft maddalam and edakka for minukku and pacha love scenes."
+      - "Sabdavarnana melam: percussion depicting sounds – Hanuman's leap, Narakasura's roar."
+      - "Chempa yuddha vattam: battle sequences in chempa tala with set drumming patterns."
+      - "Thayambaka structure: pathikaalam → kooru → idavattam → idanila → irikita – gradual increase in tempo; schools – Malamakkavu and Palakkad."
+    mindmap:
+      Instruments: [chenda, maddalam, chengila, elathalam, edakka]
+      Usage: [character melam, sabdavarnana, battle vattam]
+      Solo: [thayambaka]

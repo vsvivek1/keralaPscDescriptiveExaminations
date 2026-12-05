@@ -1,0 +1,628 @@
+"2020-199-q1":
+  "a": |
+    Both are exceptions to ordinary demand, described by Harvey Leibenstein (1950) as "non-functional demand". The difference lies in what the buyer reacts to.
+
+    | Point | Snob effect | Veblen effect |
+    |---|---|---|
+    | Reacts to | How many **other people** buy the good | The **price** of the good itself |
+    | Behaviour | Demand falls when others start buying it; the buyer wants to be exclusive | Demand rises when price rises; a high price shows off wealth |
+    | Motive | Desire to be different from the crowd | Conspicuous consumption (Thorstein Veblen, 1899) |
+    | Demand curve | Still slopes downward, but is **less elastic** than the simple sum of individual curves | Can slope **upward** over some range |
+    | Example | A limited edition watch loses charm once everybody has it | A luxury handbag sells more at 2 lakh than at 20,000 |
+
+    **In one line:** the snob looks at the number of buyers, the Veblen buyer looks at the price tag. The snob effect is the opposite of the bandwagon effect.
+  "more":
+  - |
+    **In simple words:** **In simple words:** A snob stops buying a thing when everyone else has it. A Veblen buyer buys more because it is costly, so others can see how rich they are.
+  - |
+    **Hook:** **Hook:** Snob = "not if others have it". Veblen = "the costlier, the better". Leibenstein named both, plus the bandwagon effect, in 1950.
+"2020-199-q2":
+  "a": |
+    **Euler's theorem.** If a production function Q = f(L, K) is homogeneous of degree one (constant returns to scale), then
+
+    Q = L x MPL + K x MPK
+
+    That is, if each factor is paid its marginal product, the total product is **exactly exhausted**. Nothing is left over and nothing falls short.
+
+    **The adding up problem (product exhaustion problem).** Marginal productivity theory says each factor gets its marginal product. The question raised was: will these payments add up to exactly the total output?
+
+    **The controversy**
+
+    - **Wicksteed (1894)** used Euler's theorem to show that payments add up, but only for a linear homogeneous function.
+    - **Critics (Edgeworth, Pareto, Walras, Barone)** said constant returns everywhere is unrealistic. With increasing returns the payments exceed output; with decreasing returns a surplus remains.
+    - **Wicksell, Walras, Hicks and Samuelson's solution:** no special production function is needed. Under perfect competition in the long run, every firm produces at the **minimum point of its long run average cost curve**. At that point returns to scale are constant locally, profit is zero, and the product is exhausted.
+
+    **Conclusion:** the adding up result holds as a condition of long run competitive equilibrium, not as a property of all production functions.
+  "more":
+  - |
+    **In simple words:** **In simple words:** If every worker and every machine is paid exactly what the last unit adds to output, will the whole output be just enough to pay them all? Euler's maths says yes when doubling inputs exactly doubles output.
+  - |
+    **Hook:** **Hook:** Euler = "exactly exhausted". Wicksteed proved it, Edgeworth mocked it, Wicksell and Hicks rescued it with the minimum point of the LAC.
+"2020-199-q3":
+  "a": |
+    The consumption puzzle is the conflict between **short run** and **long run** evidence on the consumption function.
+
+    **Keynes's prediction.** In C = a + bY, the average propensity to consume (APC) falls as income rises.
+
+    **What the data showed**
+
+    - **Short run and cross section budget studies:** APC falls as income rises, MPC is less than APC. Keynes seemed right.
+    - **Long run time series (Simon Kuznets, 1946, US data from 1869):** APC stayed roughly **constant** (about 0.9) although income grew many times. So in the long run APC = MPC and the function passes through the origin.
+
+    Also, the "secular stagnation" forecast after the Second World War (consumption would fall short as income rose) did not come true.
+
+    **The puzzle:** why is the consumption function non-proportional in the short run but proportional in the long run?
+
+    **Attempts to solve it**
+
+    1. **Relative income hypothesis** (Duesenberry): consumption depends on income relative to others and to past peak income (ratchet effect).
+    2. **Life cycle hypothesis** (Modigliani, Ando, Brumberg): people smooth consumption over their lifetime; wealth matters.
+    3. **Permanent income hypothesis** (Friedman): consumption depends on permanent income, not transitory income.
+  "more":
+  - |
+    **In simple words:** **In simple words:** In any single year, richer families save a bigger share. Yet over a hundred years the whole country became far richer and still spent the same share. Two true facts that seem to fight each other: that is the puzzle.
+  - |
+    **Hook:** **Hook:** Kuznets broke Keynes's rule. Three repair men: Duesenberry (relative), Modigliani (life cycle), Friedman (permanent).
+"2020-199-q4":
+  "a": |
+    The Natural Rate Hypothesis was put forward by **Milton Friedman (1968)** and **Edmund Phelps (1967)**.
+
+    **Meaning.** There is a "natural rate of unemployment" decided by real factors: structure of labour markets, frictions, search time, skills mismatch, minimum wage laws, union power. It is the rate at which the labour market is in equilibrium and **actual inflation equals expected inflation**.
+
+    **Main claims**
+
+    - There is **no permanent trade-off** between inflation and unemployment. The long run Phillips curve is **vertical** at the natural rate.
+    - A trade-off exists only in the short run, while workers are fooled by unexpected inflation (adaptive expectations).
+    - If government tries to hold unemployment below the natural rate, it must keep surprising workers, so inflation must **accelerate**. Hence it is also called the **accelerationist hypothesis**, and the natural rate is close to the NAIRU.
+
+    **Expectations augmented Phillips curve:** inflation = expected inflation - b (u - un).
+
+    **Policy implication.** Demand management (monetary or fiscal) cannot lower unemployment permanently. Only supply side measures such as training, better information and labour market reform can reduce the natural rate itself.
+  "more":
+  - |
+    **In simple words:** **In simple words:** Every economy has a normal level of joblessness. Printing money can push it lower for a while, but once people expect higher prices the jobs effect vanishes and only inflation remains.
+  - |
+    **Hook:** **Hook:** Friedman + Phelps, 1967-68: "You can fool workers once, not forever." Long run Phillips curve stands up straight.
+"2020-199-q5":
+  "a": |
+    Indian planning (1951 to 2017, twelve Five Year Plans under the Planning Commission, replaced by NITI Aayog in 2015) had these broad objectives:
+
+    1. **Economic growth:** raise national and per capita income through higher saving, investment and productivity.
+    2. **Modernisation:** new technology in agriculture and industry, and structural and institutional change.
+    3. **Self-reliance:** reduce dependence on foreign aid and imports, especially food and capital goods.
+    4. **Social justice (equity):** reduce inequality of income and wealth, remove poverty, and uplift weaker sections and backward regions.
+    5. **Full employment:** create enough productive work for a growing labour force.
+    6. **Balanced regional development** and price stability.
+
+    **Shifts in emphasis:** First Plan on agriculture; Second (Mahalanobis) on heavy industry; Fifth on "Garibi Hatao"; Eighth on human development after the 1991 reforms; Eleventh on "faster and more inclusive growth"; Twelfth on "faster, more inclusive and sustainable growth".
+  "more":
+  - |
+    **In simple words:** **In simple words:** The plans wanted India to grow richer, use modern methods, stand on its own feet, and share the gains fairly, with jobs for all.
+  - |
+    **Hook:** **Hook:** The classic four: **G-M-S-E** = Growth, Modernisation, Self-reliance, Equity. Add Employment for a fifth.
+"2020-199-q6":
+  "a": |
+    The normal (Gaussian) distribution is a continuous probability distribution with density
+
+    f(x) = [1 / (s x root of 2 pi)] x e^( -(x - m)^2 / (2 s^2) ), where m is the mean and s the standard deviation.
+
+    **Features**
+
+    1. **Bell shaped and symmetric** about the mean.
+    2. **Mean = median = mode.**
+    3. **Unimodal:** one peak, at x = m.
+    4. Completely described by **two parameters**, m and s.
+    5. The curve is **asymptotic** to the x axis; it runs from minus infinity to plus infinity and never touches the axis.
+    6. **Total area under the curve = 1.**
+    7. **Area rule (68-95-99.7):** m plus or minus 1s covers 68.27 percent, 2s covers 95.45 percent, 3s covers 99.73 percent.
+    8. **Skewness = 0, kurtosis = 3** (mesokurtic).
+    9. **Points of inflexion** at m - s and m + s.
+    10. Quartile deviation is about 2/3 of s, mean deviation about 4/5 of s.
+    11. A linear combination of independent normal variables is also normal.
+    12. Standard normal variate: Z = (x - m) / s has mean 0 and variance 1.
+
+    **Importance:** by the Central Limit Theorem, sample means tend to be normal, so it underlies t, F and chi-square tests and most of econometrics.
+  "more":
+  - |
+    **In simple words:** **In simple words:** Most things in nature, such as heights or exam marks, bunch around the average and thin out evenly on both sides. Drawn as a graph that gives a bell.
+  - |
+    **Hook:** **Hook:** One bell, two numbers (mean and SD), three rules: 68, 95, 99.7.
+"2020-199-q7":
+  "a": |
+    Heinrich von Stackelberg (1934) gave the **leader-follower** model of duopoly. It extends Cournot's quantity model.
+
+    **Features**
+
+    1. **Two firms, homogeneous product**, quantity is the decision variable.
+    2. **Sequential moves:** the leader chooses output first; the follower observes it and then chooses.
+    3. **Follower** behaves like a Cournot firm: it takes the leader's output as given and moves along its **reaction function**.
+    4. **Leader is sophisticated:** it knows the follower's reaction function and puts it into its own profit function before maximising. It picks the best point on the rival's reaction curve.
+    5. **First mover advantage:** the leader produces more and earns more than in Cournot; the follower produces less and earns less.
+    6. **Total output is larger and price lower than Cournot**, though output is still below the competitive level.
+    7. **Equilibrium is stable** only when one firm leads and the other accepts following. If both try to lead, there is **Stackelberg disequilibrium** (warfare) until one gives in or they collude.
+    8. In game theory terms it is the **subgame perfect equilibrium** of a sequential game, solved by backward induction.
+
+    **Illustration.** With P = a - bQ and zero cost: leader output = a/2b, follower = a/4b, total = 3a/4b (Cournot total is 2a/3b).
+  "steps":
+  - "**Step 1.** Take demand P = a - b(q1 + q2), zero cost. Follower maximises q2 (a - b q1 - b q2), so its reaction function is q2 = (a - b q1) / 2b."
+  - "**Step 2.** Leader puts this into its profit: q1 x [a - b q1 - (a - b q1)/2] = q1 (a - b q1) / 2."
+  - "**Step 3.** Maximising gives q1 = a / 2b."
+  - "**Step 4.** Follower then produces q2 = a / 4b. Total = 3a / 4b, price = a / 4."
+  - "**Step 5.** Compare with Cournot (each a / 3b, price a / 3): the leader gains, the follower loses, buyers get a lower price."
+  "more":
+  - |
+    **In simple words:** **In simple words:** One shop decides its quantity first, knowing exactly how the second shop will respond. By moving first it grabs the bigger share.
+  - |
+    **Hook:** **Hook:** Cournot = both move together. Stackelberg = one moves first and wins. Leader gets half the market, follower a quarter.
+"2020-199-q8":
+  "a": |
+    **Pareto optimality:** a state in which no one can be made better off without making someone else worse off. Under the assumptions of ordinal utility, given tastes and technology, and no externalities, three marginal conditions must hold.
+
+    **1. Efficiency in exchange (distribution of goods)**
+    The marginal rate of substitution between any two goods must be the same for all consumers.
+    MRSxy of A = MRSxy of B. Shown by tangency of indifference curves on the **contract curve** of the Edgeworth box.
+
+    **2. Efficiency in production (allocation of factors)**
+    The marginal rate of technical substitution between any two factors must be the same for all goods.
+    MRTSLK in X = MRTSLK in Y. Shown by tangency of isoquants; this gives the **production possibility curve**.
+
+    **3. Efficiency in product mix (overall optimum)**
+    The marginal rate of transformation between two goods must equal the consumers' marginal rate of substitution.
+    MRTxy = MRSxy of A = MRSxy of B.
+
+    **Further (Hicks) conditions:** optimum degree of specialisation, optimum factor-product relation, optimum allocation of a factor's time, intertemporal optimum. **Second order condition:** indifference curves convex and transformation curve concave to the origin.
+
+    **Perfect competition** satisfies all three, since everyone faces the same prices (First Welfare Theorem).
+
+    **Limitations:** there are many Pareto optimal points and the criterion cannot choose between them; it is silent on distribution; it fails with externalities and public goods. A social welfare function (Bergson-Samuelson) is needed to pick the "bliss point".
+  "more":
+  - |
+    **In simple words:** **In simple words:** The cake is being baked and shared with no waste: you cannot give anyone a bigger piece without cutting someone else's.
+  - |
+    **Hook:** **Hook:** Three equalities: **MRS = MRS** (exchange), **MRTS = MRTS** (production), **MRT = MRS** (product mix).
+"2020-199-q9":
+  "a": |
+    The Real Balance Effect is linked to **A. C. Pigou** (Pigou effect) and was developed fully by **Don Patinkin** in "Money, Interest and Prices" (1956).
+
+    **Meaning.** Real balances = M / P, the purchasing power of money holdings. When the price level falls, the real value of money held rises. People feel wealthier and **spend more on goods**. So consumption depends on real wealth as well as income: C = f(Y, M/P).
+
+    **Working**
+
+    - Prices fall, so M/P rises, so consumption rises, so the **IS curve shifts right**, raising output.
+    - This differs from the **Keynes effect**, where a fall in prices works through a lower interest rate and higher investment (LM curve shifts right).
+
+    **Significance**
+
+    1. **Answer to Keynes:** even in a liquidity trap or with interest-inelastic investment, flexible prices and wages can bring the economy back to full employment. Underemployment equilibrium is not a true equilibrium.
+    2. **Integration of value and monetary theory:** Patinkin used it to remove the "classical dichotomy" and yet keep the quantity theory result (money is neutral in the long run).
+    3. It gives stability to the price level.
+
+    **Criticisms**
+
+    - Works only for **outside money**; inside money (bank deposits backed by private debt) cancels out (Gurley and Shaw).
+    - **Debt deflation** (Fisher): falling prices raise the real burden of debtors, who cut spending.
+    - Expectations of further price falls postpone spending.
+    - Empirically very weak and slow; Pigou himself called it a theoretical toy.
+  "more":
+  - |
+    **In simple words:** **In simple words:** If prices fall, the cash in your pocket buys more. Feeling richer, you spend more, and that extra spending lifts the economy.
+  - |
+    **Hook:** **Hook:** Keynes effect moves **LM** (via interest). Pigou-Patinkin effect moves **IS** (via wealth). M over P is the hero.
+"2020-199-q10":
+  "a": |
+    **Efficiency Wage Hypothesis:** a worker's productivity depends on the real wage paid. So firms may find it profitable to pay **more than the market clearing wage**. It is a New Keynesian idea (Solow 1979; Shapiro and Stiglitz 1984; Akerlof and Yellen).
+
+    **Why higher wages raise efficiency**
+
+    1. **Nutrition model** (Leibenstein): better paid workers are healthier, relevant in developing countries.
+    2. **Shirking model** (Shapiro-Stiglitz): a wage premium makes job loss costly, so workers do not shirk.
+    3. **Labour turnover model:** fewer quits, lower hiring and training cost.
+    4. **Adverse selection model:** higher wages attract better applicants.
+    5. **Gift exchange or fairness model** (Akerlof): workers return a fair wage with more effort.
+
+    **Solow condition:** the firm chooses the wage where the elasticity of effort with respect to the wage equals one.
+
+    **Implications**
+
+    - **Real wage rigidity:** firms will not cut wages even when there is excess labour supply, because that would lower productivity.
+    - **Involuntary unemployment as an equilibrium:** the wage stays above the clearing level, so jobs are rationed. Unemployment acts as a "worker discipline device".
+    - **Wage does not clear the market;** the jobless cannot bid for work by offering to work for less.
+    - **Dual labour markets** and wage differences across industries for similar workers.
+    - **Policy:** supports the case that demand shocks change output and employment, not wages; gives a micro foundation for Keynesian unemployment.
+    - Explains why large firms pay more (Henry Ford's 5 dollar day, 1914).
+  "more":
+  - |
+    **In simple words:** **In simple words:** A boss pays a little extra so that workers stay, work hard and fear losing the job. Because the pay is kept high, not everyone can get such a job, so some stay unemployed.
+  - |
+    **Hook:** **Hook:** Five reasons: **N-S-T-A-G** = Nutrition, Shirking, Turnover, Adverse selection, Gift exchange. Result: sticky wages and waiting queues.
+"2020-199-q11":
+  "a": |
+    *The paper prints "19905"; it is read as "1990s".*
+
+    Reforms followed the **Narasimham Committee I (1991)** and **II (1998)**.
+
+    **1. Reduction of pre-emptions**
+    - SLR cut from 38.5 percent (1991) to 25 percent by 1997 and lower later; CRR cut from 15 percent in stages.
+
+    **2. Interest rate deregulation**
+    - Administered rates dismantled; banks free to fix deposit and lending rates. PLR (1994), BPLR, Base Rate (2010), MCLR (2016), external benchmark (2019).
+
+    **3. Prudential norms**
+    - Income recognition, asset classification and provisioning norms (1992).
+    - Capital adequacy as per **Basel I** (8 percent, later 9 percent), then Basel II and III.
+
+    **4. Competition and structure**
+    - Entry of new **private sector banks** (1993 guidelines) and more foreign banks.
+    - Public sector banks allowed to raise capital from the market, government holding down to 51 percent.
+    - Branch licensing liberalised; later **small finance and payments banks** (2015) and mergers of public sector banks (2017 to 2020).
+
+    **5. Recovery of bad loans**
+    - Debt Recovery Tribunals (1993), **SARFAESI Act 2002**, Asset Reconstruction Companies, CDR, **Insolvency and Bankruptcy Code 2016**.
+
+    **6. Supervision**
+    - Board for Financial Supervision (1994), CAMELS rating, Prompt Corrective Action, Banking Ombudsman (1995).
+
+    **7. Technology and inclusion**
+    - Core banking, RTGS, NEFT, UPI; Jan Dhan Yojana (2014); priority sector lending kept at 40 percent but widened.
+
+    **Assessment:** banks became more profitable, competitive and better capitalised, but NPAs rose again after 2012 and governance of public sector banks remains a concern.
+  "more":
+  - |
+    **In simple words:** **In simple words:** After 1991 banks were given more freedom on interest rates and money to lend, made to follow strict accounting rules, opened to private rivals, and given legal tools to recover bad loans.
+  - |
+    **Hook:** **Hook:** Two Narasimhams: **1991 = free the banks, 1998 = strengthen the banks.** SARFAESI 2002 and IBC 2016 for recovery.
+"2020-199-q12":
+  "a": |
+    Federal finance deals with the division of functions and revenue between the centre and the states. The accepted principles are:
+
+    1. **Autonomy and responsibility (independence):** each government should have its own sources of revenue and be free to tax, borrow and spend within its sphere.
+    2. **Adequacy and elasticity:** resources of each level should be sufficient for its functions and should grow as needs grow.
+    3. **Equity:** resources should be distributed so that every state gets a fair share and citizens in similar positions are treated alike in all states (horizontal equity).
+    4. **Uniformity:** each state should contribute to federal revenue on the same basis; no discrimination between states.
+    5. **Efficiency and economy in administration:** a tax should be given to the level that can collect it at least cost and with least evasion. Taxes with a wide or mobile base go to the centre, those with a local base to the states.
+    6. **Fiscal access:** each level should be able to tap new sources to meet new needs.
+    7. **Integration and coordination:** the whole fiscal system should work as one, avoiding double taxation and tax competition.
+    8. **Accountability:** each government answers to its own legislature for what it raises and spends.
+    9. **Transfer of resources:** since functions usually exceed revenue at the state level (vertical imbalance) and states differ in capacity (horizontal imbalance), there must be a system of transfers through tax sharing and grants.
+
+    **In India:** Article 280 Finance Commission, tax devolution (41 percent under the 15th Finance Commission), Article 275 grants, and the GST Council show these principles at work.
+  "more":
+  - |
+    **In simple words:** **In simple words:** When a country has a central government and state governments, both need their own money, enough of it, shared fairly, collected cheaply, and topped up where a state falls short.
+  - |
+    **Hook:** **Hook:** **A-A-E-U-E**: Autonomy, Adequacy, Equity, Uniformity, Efficiency. Then Integration and Transfers to hold it together.
+"2020-199-q13":
+  "a": |
+    **1. Food grain production and self-sufficiency**
+    - Output rose from about **51 million tonnes (1950-51)** to nearly **300 million tonnes** by 2019-20. India moved from "ship to mouth" PL 480 imports to being a net exporter and the largest exporter of rice.
+
+    **2. Green Revolution (from 1966-67)**
+    - High yielding varieties, fertiliser and irrigation raised wheat and rice yields sharply (M. S. Swaminathan, Norman Borlaug).
+
+    **3. Other "revolutions"**
+    - **White Revolution** (Operation Flood, 1970, Verghese Kurien): India became the largest milk producer.
+    - **Blue** (fish), **Yellow** (oilseeds, Technology Mission 1986), **Golden** (horticulture). India is second in fruits and vegetables.
+
+    **4. Land reforms**
+    - Abolition of zamindari and intermediaries, tenancy reform, ceilings on holdings.
+
+    **5. Irrigation and inputs**
+    - Net irrigated area rose from about 21 million hectares to over 68 million hectares; fertiliser use rose from under 1 kg to over 130 kg per hectare.
+
+    **6. Institutional support**
+    - Credit: nationalisation of banks (1969), RRBs (1975), NABARD (1982), Kisan Credit Card (1998).
+    - Prices and marketing: Agricultural Prices Commission (1965, now CACP), MSP, FCI (1965), buffer stocks and PDS.
+    - Research: ICAR and agricultural universities.
+
+    **7. Diversification and exports**
+    - Growth of livestock, fisheries, horticulture; agri exports crossing 35 billion dollars.
+
+    **Limitations to mention:** regional and crop imbalance, small and fragmented holdings (average about 1.08 hectares), dependence on monsoon, soil and water stress, low farmer income, and a falling GDP share (from over 50 percent to about 16 to 18 percent) with nearly half the workforce still in farming.
+  "more":
+  - |
+    **In simple words:** **In simple words:** India once begged for grain from abroad. Better seeds, water, loans and support prices turned it into a country that feeds itself and sells to others.
+  - |
+    **Hook:** **Hook:** 51 to 300 million tonnes. Colours of success: **Green** (grain), **White** (milk), **Blue** (fish), **Yellow** (oilseeds).
+"2020-199-q14":
+  "a": |
+    The "Kerala model" is the pattern of **high human development at low per capita income**, noted in the CDS and UN study of 1975 (K. N. Raj and others) and later by Amartya Sen and Jean Dreze.
+
+    **Salient features**
+
+    1. **High social indicators comparable to developed countries:** literacy about 94 percent (2011), life expectancy about 75 years, infant mortality about 6 to 7 per thousand, sex ratio 1084 favourable to women.
+    2. **Achieved without high income or industrial growth** in the early decades.
+    3. **Demographic transition:** low birth and death rates, replacement level fertility reached by the late 1980s.
+    4. **Public action:** heavy state spending on education and health, wide public distribution system, social security pensions.
+    5. **Land reforms** (1969 Act, in force 1970) that ended landlordism and gave homestead rights.
+    6. **Historical roots:** social reform movements (Sree Narayana Guru, Ayyankali), missionaries, enlightened princely rulers of Travancore and Cochin, strong trade union and Left movements.
+    7. **High political awareness** and participation; strong public demand for services.
+    8. **Decentralisation:** People's Plan Campaign (1996) and Kudumbashree (1998).
+    9. **Low rural-urban and gender gaps** in basic indicators.
+    10. **Remittances** from the Gulf supporting consumption and tertiary sector growth.
+
+    **Criticisms and second generation problems**
+
+    - Stagnant agriculture and industry, high educated unemployment, heavy dependence on remittances.
+    - Fiscal stress and rising public debt.
+    - "Outliers": tribals, fisherfolk and plantation workers left behind.
+    - Ageing, lifestyle diseases, quality of education, environmental strain.
+
+    Hence the question of **sustainability** of the model.
+  "more":
+  - |
+    **In simple words:** **In simple words:** Kerala was not rich, yet its people lived long, read well and lost few babies, as in rich countries. It did this through schools, hospitals, ration shops and land reform, pushed by public demand.
+  - |
+    **Hook:** **Hook:** "Rich in life, poor in income." Three pillars: **Education, Health, Land reform**, powered by public action and later by Gulf money.
+"2020-199-q15":
+  "a": |
+    **1. Addition theorem (theorem of total probability)**
+
+    - For **mutually exclusive** events: P(A or B) = P(A) + P(B).
+    - For events **not mutually exclusive**: P(A or B) = P(A) + P(B) - P(A and B).
+    - For three events: P(A or B or C) = P(A) + P(B) + P(C) - P(AB) - P(BC) - P(AC) + P(ABC).
+
+    *Example:* drawing a king or a heart from 52 cards = 4/52 + 13/52 - 1/52 = 16/52 = 4/13.
+
+    **2. Multiplication theorem (theorem of compound probability)**
+
+    - For **independent** events: P(A and B) = P(A) x P(B).
+    - For **dependent** events: P(A and B) = P(A) x P(B given A).
+
+    *Example:* two aces in a row without replacement = 4/52 x 3/51 = 1/221.
+
+    **3. Conditional probability**
+
+    P(B given A) = P(A and B) / P(A), provided P(A) is greater than 0.
+
+    **4. Bayes' theorem (inverse probability)**
+
+    If A1, A2, ... An are mutually exclusive and exhaustive causes and B is an observed event,
+
+    P(Ai given B) = P(Ai) x P(B given Ai) / sum of [P(Aj) x P(B given Aj)].
+
+    It revises prior probabilities into posterior probabilities after new information.
+
+    **5. Complement rule:** P(not A) = 1 - P(A). Useful for "at least one" problems.
+  "steps":
+  - "**Step 1.** Addition example: P(king) = 4/52, P(heart) = 13/52, P(king of hearts) = 1/52."
+  - "**Step 2.** P(king or heart) = 4/52 + 13/52 - 1/52 = 16/52 = 4/13."
+  - "**Step 3.** Multiplication example: first ace 4/52; second ace given the first 3/51."
+  - "**Step 4.** P(both aces) = 4/52 x 3/51 = 12/2652 = 1/221."
+  - "**Step 5.** Bayes example: machine A makes 60 percent of output with 2 percent defective, B makes 40 percent with 5 percent defective. P(A given defective) = 0.6 x 0.02 / (0.6 x 0.02 + 0.4 x 0.05) = 0.012 / 0.032 = 0.375."
+  "more":
+  - |
+    **In simple words:** **In simple words:** "Or" means add (and remove the overlap). "And" means multiply. Bayes lets you update your guess after seeing a clue.
+  - |
+    **Hook:** **Hook:** **OR = plus, AND = times, GIVEN = divide, BAYES = update.**
+"2020-199-q16":
+  "a": |
+    **Linear Programming** is a mathematical technique for finding the best (maximum or minimum) value of a **linear objective function** subject to **linear constraints** and non-negativity of the variables. It was developed by **George Dantzig (1947)**, who gave the simplex method; Kantorovich and Koopmans applied it to economics.
+
+    **General form**
+
+    Maximise Z = c1x1 + c2x2 + ... + cnxn
+    subject to a11x1 + a12x2 + ... less than or equal to b1 (and similar rows), with all x greater than or equal to 0.
+
+    **Components:** decision variables, objective function, constraints, non-negativity conditions, feasible region, optimal solution (at a corner point).
+
+    **Basic assumptions**
+
+    1. **Linearity (proportionality):** each activity's contribution to the objective and its use of resources are proportional to its level. Constant returns to scale and constant prices.
+    2. **Additivity:** total effect is the sum of the individual effects; no interaction between activities.
+    3. **Divisibility (continuity):** variables can take fractional values.
+    4. **Certainty (deterministic):** all coefficients (prices, input needs, resource amounts) are known and fixed.
+    5. **Finiteness:** a finite number of activities and constraints.
+    6. **Non-negativity:** variables cannot be negative.
+    7. **Single objective** and a static, single period setting.
+
+    **Uses:** product mix, diet problem, transportation and assignment, blending, capital budgeting. Every LPP has a **dual** whose variables are shadow prices.
+
+    **Limitations:** real relations are often non-linear, uncertain or need whole numbers (hence non-linear, stochastic and integer programming).
+  "steps":
+  - "**Step 1.** Example: maximise Z = 3x + 5y subject to x less than or equal to 4, 2y less than or equal to 12, 3x + 2y less than or equal to 18, x and y not negative."
+  - "**Step 2.** Draw the constraints; the feasible region has corners (0,0), (4,0), (4,3), (2,6), (0,6)."
+  - "**Step 3.** Evaluate Z at each corner: 0, 12, 27, 36, 30."
+  - "**Step 4.** The maximum is Z = 36 at x = 2, y = 6. The optimum of an LPP always lies at a corner of the feasible region."
+  "more":
+  - |
+    **In simple words:** **In simple words:** You have limited flour and sugar and two kinds of cake to bake. LP tells you how many of each to make for the most profit, assuming everything scales in straight lines.
+  - |
+    **Hook:** **Hook:** Assumptions = **P-A-D-C-F-N**: Proportionality, Additivity, Divisibility, Certainty, Finiteness, Non-negativity. Dantzig, 1947, simplex.
+"2020-199-q17":
+  "a": |
+    **Statement.** Under perfect competition, each factor of production is paid a reward equal to the **value of its marginal product**. Developed by J. B. Clark, with Wicksteed, Walras, Marshall and Hicks.
+
+    **Key terms**
+
+    - **MPP:** addition to total output from one more unit of the factor.
+    - **VMP = MPP x price** of the product.
+    - **MRP = MPP x MR.** Under perfect competition VMP = MRP.
+
+    **Assumptions**
+
+    Perfect competition in product and factor markets; homogeneous and divisible factor units; perfect mobility; full employment; law of variable proportions (diminishing marginal returns); profit maximisation; given technology; long run.
+
+    **Explanation**
+
+    *Firm:* the factor price (say wage W) is given by the market. The firm hires more of the factor as long as MRP is greater than W and stops where **MRP = W (= MFC)**. The downward sloping part of the MRP curve is the firm's demand curve for the factor.
+
+    *Industry:* in the long run, entry and exit make **W = MRP = ARP**, so firms earn only normal profit.
+
+    *Economy (Clark):* with a fixed stock of capital, the wage equals the marginal product of labour; the area under the MP curve above the wage is the share of capital.
+
+    **Product exhaustion:** by Euler's theorem, with constant returns, paying every factor its marginal product exactly uses up total output.
+
+    **Criticisms**
+
+    1. Perfect competition and full employment are unreal; under monopsony or imperfect competition the factor gets less than VMP (Joan Robinson's exploitation).
+    2. Marginal product of one factor **cannot be measured separately** when production is joint (Taussig, Davenport).
+    3. Factors are not homogeneous, divisible or perfectly mobile.
+    4. It explains only the **demand side**; supply of the factor is ignored (Marshall: it is not a wage theory, only one blade of the scissors).
+    5. Reward may itself affect productivity (efficiency wages).
+    6. Adding up problem with non-constant returns.
+    7. No ethical justification for inequality; ignores unions, institutions and bargaining power.
+    8. Does not explain profit as a residual.
+    9. **Cambridge capital controversy:** capital cannot be measured independently of the rate of profit (Sraffa, Robinson).
+
+    **Conclusion:** despite limits, it remains the basic theory of factor demand; modern theory combines it with factor supply.
+  "steps":
+  - "**Step 1.** Suppose the product price is 10 rupees and the wage is 300 rupees a day."
+  - "**Step 2.** Marginal product of workers 1 to 5: 50, 40, 30, 20, 10 units. VMP: 500, 400, 300, 200, 100 rupees."
+  - "**Step 3.** Workers 1 and 2 add more than the wage, so hire them. Worker 3 adds exactly 300."
+  - "**Step 4.** The firm stops at 3 workers, where VMP = wage. A fourth would add 200 but cost 300."
+  - "**Step 5.** If the wage falls to 200, the firm hires 4. So the VMP curve is the demand curve for labour."
+  "more":
+  - |
+    **In simple words:** **In simple words:** An employer keeps hiring until the last worker adds just as much money as the wage costs. So each worker's pay equals what the last worker adds.
+  - |
+    **Hook:** **Hook:** **Hire till MRP = W.** Clark's rule: "to each what he creates". Marshall's caution: that is only the demand blade.
+"2020-199-q18":
+  "a": |
+    **Framework.** IS: goods market equilibrium (I = S), slopes down. LM: money market equilibrium (L = M), slopes up. Fiscal policy shifts IS; monetary policy shifts LM. Effectiveness depends on the **slopes**, which depend on the interest elasticity of money demand and of investment.
+
+    **The three ranges of the LM curve**
+
+    | Range | LM shape | Money demand | Fiscal policy | Monetary policy |
+    |---|---|---|---|---|
+    | Keynesian (liquidity trap) | Horizontal | Perfectly interest elastic | **Fully effective** | Ineffective |
+    | Intermediate | Upward sloping | Some elasticity | Partly effective | Partly effective |
+    | Classical | Vertical | Zero interest elasticity | Ineffective | **Fully effective** |
+
+    **Classical system**
+
+    - Money is held only for transactions, so money demand does not respond to interest. **LM is vertical.**
+    - **Fiscal expansion** shifts IS right, but income cannot rise; only the interest rate rises and private investment falls by the same amount. **Crowding out is complete**, so the multiplier is zero.
+    - **Monetary expansion** shifts the vertical LM right; income rises by the full amount (in the pure classical model with full employment this shows up as higher prices and nominal income, in line with the quantity theory MV = PY).
+    - Investment is taken as highly interest elastic (flat IS), which strengthens monetary policy further.
+
+    **Keynesian system**
+
+    - Speculative demand makes money demand highly interest elastic; at a very low rate it becomes infinite (**liquidity trap**). **LM is flat or horizontal.**
+    - Investment is interest inelastic in a depression, so **IS is steep or vertical**.
+    - **Monetary expansion** cannot lower the interest rate in the trap, and even if it does, investment does not respond. It is like "pushing on a string".
+    - **Fiscal expansion** shifts IS right along a flat LM. The interest rate hardly rises, there is **no crowding out**, and income rises by the full multiplier.
+
+    **Summary of rules**
+
+    - Fiscal policy is stronger when LM is flatter and IS is steeper.
+    - Monetary policy is stronger when LM is steeper and IS is flatter.
+
+    **Synthesis.** In the normal intermediate range both work, and a **policy mix** is used: fiscal expansion with accommodating monetary policy keeps the interest rate unchanged and avoids crowding out. Monetarists (Friedman) lean to the classical end, Keynesians to the other.
+
+    **Limits of the analysis:** fixed price level, closed economy, ignores expectations, lags and government budget constraint.
+  "steps":
+  - "**Step 1.** Draw IS sloping down and LM with three parts: flat at the left, rising in the middle, vertical at the right."
+  - "**Step 2.** Fiscal expansion: shift IS right. In the flat part income rises fully with no rise in interest. In the vertical part only interest rises, income is unchanged."
+  - "**Step 3.** Monetary expansion: shift LM right. The flat part does not move, so nothing changes there. In the vertical part income rises by the full shift."
+  - "**Step 4.** Add the IS slope: a steep IS (Keynes) weakens money further; a flat IS (classical) strengthens it."
+  - "**Step 5.** Conclude: Keynesian case favours fiscal policy, classical case favours monetary policy, middle range needs a mix."
+  "more":
+  - |
+    **In simple words:** **In simple words:** If people hoard any extra money (Keynes's case), printing money does nothing and government spending is the tool. If people never hoard money (classical case), government spending only pushes out private spending and money supply is the tool.
+  - |
+    **Hook:** **Hook:** **Flat LM = Fiscal wins. Vertical LM = Money wins.** F for Flat and Fiscal.
+"2020-199-q19":
+  "a": |
+    **A. Structural changes**
+
+    **1. Sectoral composition of GDP**
+    - Agriculture and allied: from over **50 percent (1950-51)** to about **16 to 18 percent**.
+    - Industry: from about 15 percent to about 25 to 29 percent (manufacturing stuck near 15 to 17 percent).
+    - Services: from about 30 percent to **about 54 percent**.
+
+    India moved from agriculture **directly to services**, skipping the manufacturing stage that Kuznets and the East Asian experience describe.
+
+    **2. Occupational structure**
+    - Workforce in agriculture fell slowly, from about 70 percent to about 42 to 45 percent. Output share fell far faster than employment share, so productivity per farm worker stays low: "jobless growth" and disguised unemployment.
+
+    **3. Ownership and policy regime**
+    - 1950 to 1990: mixed economy, public sector on the "commanding heights", licensing, import substitution.
+    - After 1991: liberalisation, privatisation and globalisation; trade to GDP rose from about 15 percent to over 40 percent.
+
+    **4. Saving and investment:** from about 9 percent of GDP in 1950-51 to over 30 percent in the 2000s.
+
+    **5. Demography and urbanisation:** urban share from 17 percent to about 31 percent (2011) and beyond; life expectancy from 32 to about 70 years; literacy from 18 to 74 percent.
+
+    **B. Development pattern by phase**
+
+    | Phase | Growth | Features |
+    |---|---|---|
+    | 1950 to 1965 | About 4 percent | Nehru-Mahalanobis heavy industry, public investment |
+    | 1965 to 1980 | About 3 percent | Wars, droughts, Green Revolution, bank nationalisation, "Hindu rate of growth" (Raj Krishna, 3.5 percent) |
+    | 1980s | About 5.5 percent | Early pro-business reforms, fiscal expansion, ending in the 1991 crisis |
+    | 1991 to 2003 | About 6 percent | LPG reforms, IT boom |
+    | 2003 to 2011 | 8 to 9 percent | Investment and export boom |
+    | After 2011 | 5 to 7 percent | Slowdown, GST, demonetisation, pandemic shock in 2020 |
+
+    **C. Critical assessment**
+
+    *Gains:* food self-sufficiency, diversified industrial base, global strength in IT and pharma, poverty ratio down from over half to about one fifth (2011-12), large foreign exchange reserves.
+
+    *Weaknesses:*
+    - Premature tertiarisation with weak manufacturing; few jobs for low skilled labour.
+    - Over 90 percent of workers in the informal sector.
+    - Rising inequality between persons and between regions.
+    - Low public spending on health and education; human development rank around 130.
+    - Agrarian distress and low female labour participation.
+    - Environmental cost.
+
+    **Conclusion.** Growth has been respectable, and fast after 1991, but structural change is **lopsided**: output has moved to services while labour remains in low productivity agriculture and informal work. Labour intensive manufacturing, skills and human capital are the unfinished agenda.
+  "more":
+  - |
+    **In simple words:** **In simple words:** India went from a farm economy to a services economy, and grew much faster after 1991. But most workers did not move with the money; they are still in farms and small informal jobs.
+  - |
+    **Hook:** **Hook:** **Output jumped from field to office, workers stayed in the field.** Growth ladder: 3.5 (Hindu rate), 5.5 (1980s), 6 (1990s), 8+ (2003 to 2011).
+"2020-199-q20":
+  "a": |
+    **Meaning.** Analysis of Variance (ANOVA) is a technique developed by **R. A. Fisher** (1920s) to test whether the **means of three or more groups** differ significantly. It does so by splitting total variation into parts due to different sources and comparing them with the **F test**.
+
+    **Logic**
+
+    Total variation = variation **between** groups (due to the factor) + variation **within** groups (due to chance or error).
+
+    F = Mean square between / Mean square within.
+
+    If the group means are equal (null hypothesis), both estimate the same variance and F is near 1. A large F means the factor matters.
+
+    **Assumptions:** samples are random and independent; populations are normal; population variances are equal (homoscedasticity); effects are additive.
+
+    **Types**
+
+    - **One-way ANOVA:** one factor (e.g. yield under four fertilisers).
+    - **Two-way ANOVA:** two factors (fertiliser and seed variety), with or without interaction.
+    - Extensions: ANCOVA, MANOVA, repeated measures.
+
+    **One-way ANOVA table**
+
+    | Source | Sum of squares | Degrees of freedom | Mean square | F |
+    |---|---|---|---|---|
+    | Between groups | SSB | k - 1 | MSB = SSB / (k - 1) | MSB / MSW |
+    | Within groups | SSW | N - k | MSW = SSW / (N - k) | |
+    | Total | SST | N - 1 | | |
+
+    Decision: reject the null hypothesis if computed F exceeds the table F at (k - 1, N - k) degrees of freedom.
+
+    **Why not many t tests?** Repeated t tests inflate the Type I error; ANOVA tests all means in one go.
+
+    **Applications**
+
+    1. **Agriculture:** comparing crop yields under different fertilisers, seeds or irrigation (its origin, at Rothamsted).
+    2. **Economics and econometrics:** testing the **overall significance of a regression** (the F test on R squared splits total sum of squares into explained and residual); testing equality of regressions (Chow test); comparing income or consumption across regions or classes.
+    3. **Industry:** quality control, comparing machines, workers or processes.
+    4. **Business and marketing:** comparing sales under different advertisements or prices.
+    5. **Medicine and psychology:** comparing treatments or teaching methods.
+    6. **Design of experiments:** CRD, RBD, Latin square.
+
+    **Limitations:** it tells that a difference exists, not which pair differs (post hoc tests such as Tukey are needed); sensitive to unequal variances with unequal sample sizes.
+  "steps":
+  - "**Step 1.** Example: three fertilisers, three plots each. Yields A: 4, 5, 6. B: 6, 7, 8. C: 8, 9, 10."
+  - "**Step 2.** Group means: 5, 7, 9. Grand mean = 7."
+  - "**Step 3.** SSB = 3 x [(5-7)^2 + (7-7)^2 + (9-7)^2] = 3 x 8 = 24, with 2 degrees of freedom. MSB = 12."
+  - "**Step 4.** SSW = (1+0+1) for each group = 6 in all, with 9 - 3 = 6 degrees of freedom. MSW = 1."
+  - "**Step 5.** F = 12 / 1 = 12. Table F (2, 6) at 5 percent is 5.14."
+  - "**Step 6.** Since 12 is greater than 5.14, reject the null hypothesis: the fertilisers differ in mean yield."
+  "more":
+  - |
+    **In simple words:** **In simple words:** Three classes get different teachers. Marks differ inside each class anyway. ANOVA asks: is the gap between the class averages bigger than this normal scatter? If yes, the teacher matters.
+  - |
+    **Hook:** **Hook:** **F = Between over Within.** Fisher, F test, Fertilisers: three F's to recall the father, the test and the first use.

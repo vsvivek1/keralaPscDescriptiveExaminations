@@ -1,0 +1,46 @@
+course: Clerk / Assistant (Kannada knowing)
+exam_pattern: >-
+  Main examination for Clerk/Assistant posts for Kannada-knowing candidates.
+  Papers test general knowledge, English grammar and comprehension, English
+  essay and precis, and translation/essay/precis in Kannada and Malayalam.
+topics:
+  - name: Translation (English, Kannada, Malayalam)
+    keywords: [translat, ಭಾಷಾಂತರ, പരിഭാഷ]
+    points:
+      - "Read twice, find the main idea of each sentence, then translate meaning – not word for word."
+      - "Keep tense, tone, proper names and numbers exact; use natural Kannada/Malayalam word order."
+      - "Re-read for omissions; keep paragraphing of the original."
+    mnemonic: "Translation 'READ-MAP-WRITE-CHECK'."
+    mindmap:
+      Before: [read twice, key words]
+      While: [meaning, tone, order]
+      After: [check omissions, names, numbers]
+  - name: Essay and precis
+    keywords: [essay, precis, précis, ಪ್ರಬಂಧ, ಸಂಕ್ಷೇ, ഉപന്യ, സംഗ്രഹ, violence, women]
+    points:
+      - "Essay: intro → 3 body paragraphs (causes, effects, remedies) → conclusion; respect word limit."
+      - "Precis: one-third length, own words, third person, no examples, title."
+      - "Likely themes: violence against women, environment pollution, social media and youth, character building, Yakshagana and folk arts."
+    mnemonic: "Essay 'CER' = Causes, Effects, Remedies."
+    mindmap:
+      Essay: [intro, body, conclusion]
+      Precis: [one-third, title, own words]
+  - name: English grammar and comprehension
+    mnemonic: "The eight parts of speech - Noun, Pronoun, Verb, Adverb, Adjective, Preposition, Conjunction, Interjection: 'No Pronoun Verb Adverb, Adjective Prepares Conjunctions Instantly'. The three concord rules that carry most marks: subject with verb, pronoun with antecedent, tense with time."
+    keywords: [fill, question tag, appropriate, narrator, passage, meaning, sentence, word, tense, comparative]
+    points:
+      - "Question tags: positive statement → negative tag ('She lives here, doesn't she?')."
+      - "Comparatives: strong → stronger than; 'Some of the dresses are good, some/others are bad'."
+      - "Comprehension: read questions first, answer in your own words from the passage."
+    mindmap:
+      Grammar: [tags, comparatives, pronouns, infinitives]
+      Reading: [comprehension, vocabulary in context]
+  - name: General knowledge
+    mnemonic: "For any GK date question, anchor it to a known neighbour - 1857 revolt, 1885 Congress, 1905 partition of Bengal, 1919 Jallianwala, 1930 Dandi, 1942 Quit India, 1947 independence, 1950 Republic, 1956 states reorganisation and Kerala. Most asked dates sit within five years of one of those."
+    keywords: [east india, bengal, plassey, buxar, himalaya, india, history, geography, constitution]
+    points:
+      - "East India Company became masters of Bengal–Bihar–Orissa after Battle of Buxar (1764) and Treaty of Allahabad (1765) – Diwani rights; Plassey (1757) began it."
+      - "Himalayas: climate barrier against cold winds, source of perennial rivers, monsoon trap, forests, hydropower, tourism, strategic defence."
+    mindmap:
+      History: [Plassey, Buxar, Diwani]
+      Geography: [Himalayas, rivers, monsoon]

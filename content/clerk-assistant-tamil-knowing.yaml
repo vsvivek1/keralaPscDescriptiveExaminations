@@ -1,0 +1,74 @@
+course: Clerk / Assistant (Tamil knowing)
+exam_pattern: >-
+  Main examination for Clerk/Assistant posts reserved for Tamil-knowing
+  candidates. Papers test general knowledge, English (grammar, e-mail, precis,
+  paragraph), translation between English, Malayalam and Tamil, and Tamil
+  essay/precis/comprehension.
+topics:
+  - name: Translation (English, Malayalam, Tamil)
+    keywords: [translat, மொழிபெயர், പരിഭാഷ]
+    points:
+      - "Read the whole passage twice; mark the main idea of each sentence before translating."
+      - "Translate meaning, not word-for-word; keep tense, number and tone; use natural Tamil/Malayalam word order (SOV)."
+      - "Keep proper nouns, numbers and technical terms accurate; use accepted official terms (e.g. 'Panchayat', 'Collectorate')."
+      - "Re-read the translation for omissions and grammar; give a title if asked."
+    mnemonic: "Translation 'READ-MAP-WRITE-CHECK'."
+    mindmap:
+      Before: [read twice, find main ideas, list difficult words]
+      While: [meaning over words, natural order, keep tone]
+      After: [check omissions, grammar, names and numbers]
+  - name: Precis writing
+    keywords: [precis, précis, சுருக்கி, സംഗ്രഹ, மூன்றில்]
+    points:
+      - "Length: one-third of the original (count words; state the word count)."
+      - "Steps: read → underline key ideas → rough draft in own words → cut examples, repetitions, quotations → final draft in reported speech, past tense, third person → title."
+      - "Do not add your own opinion; keep the author's logical order."
+    mnemonic: "Precis 'TOTAL' = Title, One-third, Third person, All key ideas, Lose examples."
+    mindmap:
+      Read: [main idea, key points]
+      Write: [own words, one-third, third person]
+      Finish: [title, word count]
+  - name: Essay and paragraph writing
+    mnemonic: "A paragraph has four parts - Topic sentence, Explanation, Example, Link to the next: 'Tell, Explain, Example, Link'. An essay repeats the same shape at a larger scale: introduction states the position, each body paragraph proves one point, the conclusion answers the question asked and nothing else."
+    keywords: [essay, paragraph, கட்டுரை, write about, பத்தி, ഉപന്യ, ഖണ്ഡിക, importance, role of, women, education, mental health, globalisation, satyagraha, பெண்கள்]
+    points:
+      - "Plan in 2 minutes: intro (define/hook), 2–3 body points with examples, conclusion (way forward)."
+      - "Stay within word limit; one idea per paragraph; link words (moreover, however, therefore)."
+      - "Common topics: women's empowerment, mother-tongue education, environment, mental health, globalisation, technology, Kerala renaissance."
+    mindmap:
+      Structure: [introduction, body points, conclusion]
+      Style: [simple sentences, examples, linking words]
+  - name: English grammar, usage and e-mail
+    mnemonic: "An official e-mail in five lines - Subject that states the ask, salutation, one line of purpose, the detail or request, the close with the action wanted and a deadline: 'Subject, Greet, Purpose, Detail, Ask'. Keep one idea to a paragraph and never bury the request in the last line."
+    keywords: [choose, combine, sentence, fill, correct form, question tag, 'e-?mail', letter, meaning, underlined, word, tense, both, either, usually]
+    points:
+      - "Combining: 'Both Chris and Paul were late'; 'You may go either by bus or by train'."
+      - "'used to + verb' (past habit) vs 'be used to + -ing' (accustomed): 'I am used to driving on the left'."
+      - "Formal e-mail: subject line, salutation (Sir/Madam), purpose in first line, facts, request, polite close, name and designation."
+    mindmap:
+      Grammar: [tenses, connectors, question tags]
+      Vocabulary: [meanings, idioms, word origins]
+      Writing: [formal e-mail, letter]
+  - name: General knowledge and current affairs
+    mnemonic: "Sort current affairs into five buckets as you revise - Polity and schemes, Economy and budget, Science and technology, International and summits, Awards and sport: 'Policy, Prices, Progress, Partners, Prizes'. A fact you cannot place in a bucket will not come back to you in the hall."
+    keywords: [spam, phishing, metal, malleab, young bengal, reform, satyagraha, nationalism, globalisation, history, science, india]
+    points:
+      - "Spam (unsolicited bulk mail) vs phishing (fraud mail to steal credentials, using fake links)."
+      - "Malleability (beaten into sheets) and ductility (drawn into wires) – gold most malleable and ductile."
+      - "Young Bengal movement: Henry Louis Vivian Derozio (Hindu College, 1820s) – rationalism, free thought, attacked orthodoxy."
+      - "Satyagraha: truth-force, non-violent resistance (South Africa 1906; Champaran 1917)."
+    mindmap:
+      History: [reform movements, Satyagraha]
+      Science and tech: [metals, cyber security]
+      Economy: [globalisation]
+  - name: Tamil language, literature and culture
+    keywords: [தமிழ், கோசம், பண்பாடு, இலக்கிய, உபநிடத, ஆத்மா]
+    points:
+      - "Tamil is a classical language (declared 2004); Sangam literature over 2,000 years old (Tolkappiyam, Ettuthogai, Pattuppattu, Thirukkural)."
+      - "Pancha kosha (Taittiriya Upanishad): annamaya (body), pranamaya, manomaya, vijnanamaya, anandamaya – five sheaths covering the Atman."
+      - "Culture (பண்பாடு) = literature, music, dance, temples, rituals, crafts and values handed down."
+    mnemonic: "Five koshas 'A-P-M-V-A' = Anna, Prana, Mano, Vijnana, Ananda."
+    mindmap:
+      Literature: [Sangam, Thirukkural, modern poets]
+      Philosophy: [pancha kosha, Upanishads]
+      Culture: [arts, temples, festivals]

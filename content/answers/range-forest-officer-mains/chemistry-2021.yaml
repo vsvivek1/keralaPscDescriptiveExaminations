@@ -1,0 +1,742 @@
+2021-159-q1:
+  a: |
+    **Idea:** colour in complexes comes from d–d transitions; whether it falls in the visible region depends on geometry and ligand strength.
+
+    - **[Ni(H₂O)₆]²⁺:** Ni²⁺ is d⁸, H₂O is a weak-field ligand, geometry is **octahedral** with two unpaired electrons. The splitting Δo is small, so d–d transitions absorb **red light** (visible). The transmitted light looks **green**.
+    - **[Ni(CN)₄]²⁻:** CN⁻ is a strong-field ligand, so the electrons pair up (dsp², **square planar**, diamagnetic). The energy gap to the empty d(x²−y²) orbital is very large, so absorption shifts to the **ultraviolet**. Almost no visible light is absorbed, so the solution looks colourless (very pale yellow).
+  more:
+    - |
+      **In simple words:** water pushes nickel's d-orbitals apart only a little, so the electron jump needs a small energy, which is visible red light. Cyanide pushes them far apart, so the jump needs UV light that our eyes cannot see.
+    - |
+      **Hook:** weak ligand = small gap = visible colour. Strong ligand = big gap = UV = no colour. Remember "CN⁻ Cancels colour".
+2021-159-q2:
+  a: |
+    **NF₃ has the smaller bond angle** (about 102°) compared with NH₃ (about 107°).
+
+    **Reason:** both are pyramidal with one lone pair on N.
+    - In NH₃, N is more electronegative than H, so the bond pairs sit **close to N**. They repel each other strongly and keep the angle wide.
+    - In NF₃, F is more electronegative than N, so the bond pairs are pulled **away from N towards F**. Bond pair–bond pair repulsion is weaker, and the lone pair squeezes the bonds closer together.
+  more:
+    - |
+      **In simple words:** in ammonia the shared electrons crowd near nitrogen and push each other apart. In NF₃ fluorine drags them away, so they push less and the lone pair squashes the angle.
+    - |
+      **Bonus fact:** the same pull also explains why NF₃ has a much smaller dipole moment (0.24 D) than NH₃ (1.46 D). In NF₃ the bond dipoles oppose the lone pair dipole.
+2021-159-q3:
+  a: |
+    The **Hamiltonian operator (Ĥ)** is the quantum mechanical operator for the **total energy** of a system, that is kinetic energy plus potential energy.
+
+    For one particle of mass m:
+
+    **Ĥ = −(ħ²/2m)∇² + V(x, y, z)**
+
+    - The first term is the kinetic energy operator, the second is the potential energy.
+    - It appears in the Schrödinger equation **Ĥψ = Eψ**. The allowed energies E are its eigenvalues and ψ are its eigenfunctions.
+    - It is a linear, Hermitian operator, so its eigenvalues (energies) are real.
+  more:
+    - |
+      **In simple words:** the Hamiltonian is the "energy question" you ask a wavefunction. Apply it to ψ and, if ψ is an allowed state, you get back the same ψ multiplied by its energy.
+    - |
+      **Hook:** H for **H**ow much energy. Classical H = T + V, quantum Ĥ = T̂ + V̂ with momentum replaced by −iħ∇.
+2021-159-q4:
+  a: |
+    **The reaction is second order.**
+
+    For an nth order reaction, **t½ ∝ 1/a^(n−1)**, where a is the initial concentration.
+
+    Here doubling a halves t½, so t½ ∝ 1/a. That means n − 1 = 1, so **n = 2**.
+
+    Check: for second order, t½ = 1/(k·a). If a becomes 2a, t½ becomes half.
+  steps:
+    - "**Step 1. Write the general rule.** Half life is proportional to 1 divided by a raised to (n − 1)."
+    - "**Step 2. Use the data.** When a becomes 2a, half life becomes half. So half life is proportional to 1/a."
+    - "**Step 3. Compare powers.** n − 1 = 1, so n = 2."
+    - "**Step 4. Check.** For second order, half life = 1/(k a). Doubling a halves it. The answer fits."
+  more:
+    - |
+      **In simple words:** in a second order reaction two molecules must meet. More crowding means they meet faster, so half of them are used up in less time.
+    - |
+      **Quick table to memorise:** zero order, t½ ∝ a. First order, t½ independent of a. Second order, t½ ∝ 1/a. Third order, t½ ∝ 1/a².
+2021-159-q5:
+  a: |
+    A zwitter ion forms only when the amino group is basic enough to take the proton from the –COOH group.
+
+    - **Glycine:** the –NH₂ is an aliphatic amine, a fairly strong base. It accepts the proton from –COOH, giving ⁺NH₃–CH₂–COO⁻.
+    - **Anthranilic acid (o-aminobenzoic acid):** the –NH₂ is attached to a benzene ring. Its lone pair is **delocalised into the ring by resonance** (and the –COOH group withdraws electrons further), so it is a very weak base. It cannot take the proton from the weakly acidic aromatic –COOH. Intramolecular hydrogen bonding between –NH₂ and –COOH also stabilises the neutral form.
+
+    So anthranilic acid stays as the neutral molecule.
+  more:
+    - |
+      **In simple words:** in glycine the nitrogen's lone pair is free, so it grabs the acid's H⁺. In anthranilic acid the lone pair is busy inside the benzene ring and has no interest in H⁺.
+    - |
+      **Compare:** sulphanilic acid does form a zwitter ion, because –SO₃H is a strong acid and can protonate even a weak aromatic amine. Strength of the acid and base decides.
+2021-159-q6:
+  a: |
+    **Sulpha drugs** are synthetic antibacterial drugs that are derivatives of **sulphanilamide** (p-aminobenzenesulphonamide). They were the first effective chemotherapeutic agents against bacterial infections.
+
+    **Structure (sulphanilamide):** H₂N–C₆H₄–SO₂NH₂ (the –NH₂ and –SO₂NH₂ groups are para to each other).
+
+    Other examples: sulphadiazine, sulphapyridine, sulphathiazole, sulphaguanidine, sulphamethoxazole (in these the sulphonamide N carries a heterocyclic ring).
+
+    **Mode of action**
+    1. Bacteria must make their own **folic acid** from **p-aminobenzoic acid (PABA)**.
+    2. Sulpha drugs look very similar to PABA in size and shape.
+    3. They **competitively inhibit** the enzyme dihydropteroate synthetase, taking the place of PABA.
+    4. Folic acid is not made, so nucleic acid synthesis stops and bacteria cannot multiply (**bacteriostatic**). The body's defences then clear them.
+    5. Human cells are not harmed because we take folic acid from food and do not synthesise it.
+  more:
+    - |
+      **In simple words:** the drug is a fake key that looks like PABA. The bacterial enzyme picks up the fake key, gets jammed, and the bacterium cannot make the vitamin it needs to grow.
+    - |
+      **Hook:** "Sulpha Steals PABA's Seat". This is the classic example of an **antimetabolite**, and of selective toxicity, because only the microbe makes folic acid.
+2021-159-q7:
+  a: |
+    Both NaCl and KCl have the same **rock salt (fcc) structure**, yet their powder patterns differ.
+
+    - In an fcc lattice, reflections appear only when h, k, l are **all odd or all even**.
+    - In the rock salt structure, the intensity of all-even reflections depends on **(f₊ + f₋)** and that of all-odd reflections on **(f₊ − f₋)**, where f is the scattering factor, roughly proportional to the number of electrons.
+    - **NaCl:** Na⁺ has 10 electrons and Cl⁻ has 18. f₊ ≠ f₋, so all-odd lines such as 111, 311 appear (weak) along with strong all-even lines 200, 220, 222.
+    - **KCl:** K⁺ and Cl⁻ are **isoelectronic (18 electrons each)**, so f₊ ≈ f₋. The all-odd reflections (111, 311, ...) **cancel out and vanish**.
+    - The KCl pattern therefore shows only 200, 220, 222, ... and looks like a **simple cubic** lattice with half the cell edge.
+    - Line positions also differ, since KCl has a larger cell edge (6.29 Å against 5.64 Å), so its lines come at smaller angles.
+  more:
+    - |
+      **In simple words:** X-rays "see" electrons. K⁺ and Cl⁻ have the same number of electrons, so to X-rays they look identical, and the crystal seems to have one kind of atom in a simple cube. Na⁺ and Cl⁻ look different, so the true fcc pattern shows.
+    - |
+      **History hook:** this difference puzzled the Braggs in 1913 and became the proof that these crystals are made of ions, not molecules.
+2021-159-q8:
+  a: |
+    Bauxite with **silica as the main impurity (white bauxite)** is purified by **Serpeck's process**.
+
+    1. Powdered bauxite is mixed with coke and heated to about **1800 °C in a current of nitrogen**. Alumina becomes aluminium nitride:
+       Al₂O₃ + 3C + N₂ → 2AlN + 3CO
+    2. Silica is reduced to silicon, which is **volatile at this temperature** and escapes:
+       SiO₂ + 2C → Si↑ + 2CO
+    3. Aluminium nitride is hydrolysed with hot water:
+       AlN + 3H₂O → Al(OH)₃↓ + NH₃ (ammonia is a useful by-product)
+    4. The precipitate is filtered, washed and ignited at about 1500 °C:
+       2Al(OH)₃ → Al₂O₃ + 3H₂O
+
+    Pure alumina is obtained.
+
+    *Note:* in the Bayer process silica partly dissolves as sodium silicate, and is removed as insoluble sodium aluminosilicate, with loss of some alumina. That is why Serpeck's process is preferred for silica-rich ore.
+  more:
+    - |
+      **In simple words:** heat the ore with carbon and nitrogen. Aluminium gets locked as a nitride while silicon flies off as vapour. Add water to the nitride and you get aluminium hydroxide, then bake it to get clean alumina.
+    - |
+      **Mnemonic:** **S**erpeck for **S**ilica, **B**ayer and Hall for iron oxide (red **b**auxite). Serpeck gives a bonus product, ammonia.
+2021-159-q9:
+  a: |
+    *(The question reads "¹H NMR signals".)*
+
+    **1-Bromopropane, CH₃–CH₂–CH₂Br: 3 signals** (ratio 3 : 2 : 2)
+    | Protons | Neighbours | Splitting | Approx. δ |
+    |---|---|---|---|
+    | CH₃ | 2 | **triplet** | 1.0 |
+    | middle CH₂ | 3 + 2 = 5 | **sextet** (multiplet) | 1.9 |
+    | CH₂Br | 2 | **triplet** | 3.4 |
+
+    **2-Bromopropane, (CH₃)₂CHBr: 2 signals** (ratio 6 : 1)
+    | Protons | Neighbours | Splitting | Approx. δ |
+    |---|---|---|---|
+    | two equivalent CH₃ (6H) | 1 | **doublet** | 1.7 |
+    | CHBr (1H) | 6 | **septet** | 4.3 |
+
+    Rule used: a proton with n equivalent neighbours gives **n + 1** peaks. The proton on the carbon bearing Br is most deshielded.
+  more:
+    - |
+      **In simple words:** count the kinds of hydrogen. In 1-bromopropane all three carbons are different, so three signals. In 2-bromopropane the two CH₃ groups are mirror images, so only two signals.
+    - |
+      **Hook:** a 6H doublet with a 1H septet is the fingerprint of an **isopropyl group**. See it and say "isopropyl" at once.
+2021-159-q10:
+  a: |
+    *This item in the data joins four questions of the paper. All four are answered.*
+
+    ### (a) Claisen rearrangement is intramolecular: proof
+    Allyl phenyl ether on heating (about 200 °C) gives o-allyl phenol by a concerted **[3,3]-sigmatropic shift** through a six-membered cyclic transition state.
+
+    1. **Crossover experiment:** when a mixture of two different ethers (for example allyl 2-naphthyl ether and cinnamyl phenyl ether) is heated together, **no cross products** form. Each allyl group stays with its own ring.
+    2. **¹⁴C labelling:** with the label on the γ-carbon of the allyl group (C₆H₅–O–CH₂–CH=¹⁴CH₂), the product has the **labelled carbon attached to the ring**. The allyl group is inverted, which is possible only through a cyclic transition state.
+    3. Substituted allyl groups (crotyl) also migrate with inversion, the reaction is first order, and it needs no catalyst.
+
+    The dienone formed first tautomerises to the phenol.
+
+    ### (b) Sodium lauryl sulphate lowers, NaCl raises, surface tension
+    - **Sodium lauryl sulphate** has a long hydrophobic chain and an ionic head. It is **positively adsorbed at the surface**, chain pointing out of the water. Weak hydrocarbon forces replace strong water–water forces at the surface, so surface tension falls (surface active agent).
+    - **NaCl** ions are strongly hydrated and prefer the bulk. They are **negatively adsorbed** (surface is poorer in ions) and strong ion–dipole forces pull water inward more strongly, so surface tension rises slightly.
+    - Gibbs equation: Γ = −(c/RT)(dγ/dc). Positive Γ means dγ/dc is negative, and vice versa.
+
+    ### (c) Electrical double layer and zeta potential
+    - A colloidal particle adsorbs ions of one sign on its surface (**fixed or Stern layer**). Counter ions gather around it as a **diffuse (mobile) layer**. The two together form the **electrical double layer** (Helmholtz, Gouy–Chapman, Stern models).
+    - The potential difference between the fixed layer and the bulk of the diffuse layer, measured at the slipping plane, is the **zeta (electrokinetic) potential**.
+    - **Consequences:** (1) **stability of sols**, since like-charged particles repel, and coagulation happens when electrolytes lower the zeta potential; (2) **electrokinetic effects** such as electrophoresis and electro-osmosis (also streaming and sedimentation potentials).
+
+    ### (d) Hot bands and overtones in IR
+    - **Overtones:** transitions from v = 0 to v = 2, 3, ... (Δv = ±2, ±3). They are allowed only because of anharmonicity, are weak, and appear at slightly **less than** two or three times the fundamental frequency.
+    - **Hot bands:** transitions starting from an excited level, for example v = 1 → 2. They appear at slightly **lower** frequency than the fundamental (levels get closer) and are weak because few molecules are in v = 1.
+    - **Distinguishing:** on **raising the temperature**, hot bands grow in intensity (more molecules in v = 1 by the Boltzmann distribution), while overtone intensity hardly changes. Position also helps: hot bands lie just below the fundamental, overtones near twice its value.
+  more:
+    - |
+      **In simple words:** (a) the allyl group never leaves its molecule; it swings round a six-membered ring and lands on the ortho carbon by its other end. (b) Soap molecules love the surface and weaken it; salt hides inside the water and tightens it. (c) Every colloid particle wears a two-layered coat of charge, and zeta potential measures how strongly it repels its neighbours. (d) Overtones are big jumps from the ground floor; hot bands are ordinary jumps that start from the first floor.
+    - |
+      **Hooks:** Claisen = "no crossover, label flips". Surfactant = positive adsorption. Zeta potential high = stable sol. **Hot** bands get stronger when the sample is **hot**.
+2021-159-q11:
+  a: |
+    **Fajans' rules** say when an ionic bond gains covalent character. The cation **polarises** (distorts) the electron cloud of the anion, and the more the distortion, the more covalent the bond.
+
+    Covalent character increases when:
+
+    1. **The cation is small.** Charge density is high. LiCl is more covalent than KCl.
+    2. **The anion is large.** Its outer electrons are loosely held and easily distorted. Covalency: LiI > LiBr > LiCl > LiF.
+    3. **The charge on either ion is high.** NaCl < MgCl₂ < AlCl₃ (increasingly covalent); AlCl₃ is covalent and sublimes.
+    4. **The cation has a pseudo noble gas (18 electron) configuration** rather than a noble gas (8 electron) one. d electrons shield poorly, so the cation polarises more. CuCl is more covalent than NaCl, though Cu⁺ and Na⁺ are similar in size.
+
+    **What the rules explain**
+    - Lower melting points of covalent-like salts (AlCl₃, BeCl₂).
+    - Solubility of LiCl in organic solvents; AgI being less soluble in water than AgF.
+    - Colour of salts such as AgI (yellow), HgI₂ (red), PbI₂ (yellow).
+    - Low thermal stability of Li₂CO₃ and MgCO₃ compared with Na₂CO₃.
+  more:
+    - |
+      **In simple words:** a tiny, highly charged positive ion pulls the big soft electron cloud of the negative ion towards itself. The electrons end up being shared, and sharing is covalent bonding.
+    - |
+      **Mnemonic:** "**Small cation, Large anion, High charge, 18-electron shell**" gives covalency. Think of a small strong magnet pulling a big soft balloon.
+2021-159-q12:
+  a: |
+    *The structures did not survive in the scanned paper, so the rules are given with the compounds usually asked. Apply the same test to each ring in the paper.*
+
+    **Test (in this order)**
+    1. Is the ring **cyclic, planar and fully conjugated** (a p orbital on every ring atom)? If not, it is **non-aromatic**.
+    2. If yes, count the π electrons: **4n + 2** (2, 6, 10, 14) means **aromatic** (Hückel's rule); **4n** (4, 8, 12) means **antiaromatic**.
+
+    | Compound | π electrons | Class | Reason |
+    |---|---|---|---|
+    | Benzene | 6 | Aromatic | planar, conjugated, 4n + 2 |
+    | Cyclopropenyl cation | 2 | Aromatic | n = 0 |
+    | Cyclopentadienyl anion | 6 | Aromatic | lone pair completes the sextet |
+    | Tropylium (cycloheptatrienyl) cation | 6 | Aromatic | empty p orbital completes conjugation |
+    | Pyridine, pyrrole, furan, thiophene | 6 | Aromatic | heteroatom lone pair counted in pyrrole, furan, thiophene |
+    | Cyclobutadiene | 4 | Antiaromatic | planar, 4n |
+    | Cyclopentadienyl cation | 4 | Antiaromatic | 4n |
+    | Cyclopropenyl anion | 4 | Antiaromatic | 4n |
+    | Cycloheptatrienyl anion | 8 | Antiaromatic | 4n |
+    | Cyclooctatetraene | 8 | Non-aromatic | tub shaped, not planar |
+    | Cyclopentadiene, cycloheptatriene | — | Non-aromatic | sp³ carbon breaks the conjugation |
+    | [10]-Annulene | 10 | Non-aromatic | ring strain prevents planarity |
+    | [14]- and [18]-Annulene | 14, 18 | Aromatic | planar, 4n + 2 |
+  more:
+    - |
+      **In simple words:** a flat ring with an unbroken loop of p orbitals is special. If the loop holds 2, 6 or 10 electrons it is extra stable (aromatic). If it holds 4 or 8 it is extra unstable (antiaromatic). If the loop is broken or the ring is bent, it is just ordinary (non-aromatic).
+    - |
+      **Hook:** magic numbers 2, 6, 10, 14 are "lucky"; 4, 8, 12 are "unlucky". Cyclooctatetraene escapes bad luck by bending into a tub.
+2021-159-q13:
+  a: |
+    **Trans effect:** in square planar complexes (mainly Pt(II)), a ligand's ability to **labilise the ligand trans to itself** and so direct the incoming group to that position. It is a kinetic effect.
+
+    **Trans-directing series (increasing):**
+    H₂O < OH⁻ < NH₃ < py < Cl⁻ < Br⁻ < I⁻ ≈ SCN⁻ ≈ NO₂⁻ < CH₃⁻ < H⁻ ≈ PR₃ < CO ≈ CN⁻ ≈ C₂H₄
+
+    **Theories in brief:** polarisation theory (a polarisable ligand weakens the trans M–L bond, σ effect) and π-bonding theory (π-acceptor ligands such as CO, CN⁻, C₂H₄ stabilise the five-coordinate transition state).
+
+    **Applications**
+    1. **Synthesis of geometrical isomers of [Pt(NH₃)₂Cl₂]**
+       - [PtCl₄]²⁻ + 2NH₃ → **cis** isomer (cisplatin). After the first NH₃ enters, Cl⁻ (stronger trans director than NH₃) labilises the Cl trans to another Cl, so the second NH₃ goes cis.
+       - [Pt(NH₃)₄]²⁺ + 2Cl⁻ → **trans** isomer. The first Cl⁻ labilises the NH₃ trans to itself.
+    2. **Distinguishing cis and trans isomers: Kurnakov's test.** With thiourea (tu), cis-[Pt(NH₃)₂Cl₂] gives yellow [Pt(tu)₄]²⁺ (all four ligands replaced), while the trans isomer gives white trans-[Pt(NH₃)₂(tu)₂]²⁺.
+    3. Planned synthesis of the three isomers of [Pt(NH₃)(py)ClBr] and similar compounds by choosing the order of substitution.
+  more:
+    - |
+      **In simple words:** some ligands "kick out" whatever sits directly opposite them. Knowing who kicks hardest lets a chemist decide which position gets replaced next.
+    - |
+      **Hook:** the anticancer drug **cisplatin** can be made pure only because chloride beats ammonia in the trans series. Start from [PtCl₄]²⁻ for cis, from [Pt(NH₃)₄]²⁺ for trans.
+2021-159-q14:
+  a: |
+    **Solubility product (Ksp):** for a sparingly soluble salt AxBy, Ksp = [A]ˣ[B]ʸ in the saturated solution at a given temperature. **Precipitation occurs when the ionic product exceeds Ksp.**
+
+    **Common ion effect:** the ionisation of a weak electrolyte is suppressed by adding a strong electrolyte with a common ion.
+
+    **Use in qualitative analysis (cation groups)**
+
+    | Group | Reagent | How the principle is used |
+    |---|---|---|
+    | I | dil. HCl | Only AgCl, Hg₂Cl₂, PbCl₂ have Ksp low enough to be exceeded. |
+    | II | H₂S in dil. HCl | H⁺ from HCl **suppresses** ionisation of H₂S. The low [S²⁻] exceeds only the very small Ksp of CuS, CdS, PbS, HgS, Bi₂S₃, As₂S₃, SnS. Group IV sulphides stay in solution. |
+    | III | NH₄OH + NH₄Cl | NH₄⁺ suppresses ionisation of NH₄OH. The low [OH⁻] precipitates only Fe(OH)₃, Al(OH)₃, Cr(OH)₃ (very low Ksp). Zn, Mn, Mg hydroxides do not precipitate. |
+    | IV | H₂S in NH₄OH | OH⁻ removes H⁺, so [S²⁻] becomes high and exceeds the larger Ksp of ZnS, MnS, NiS, CoS. |
+    | V | (NH₄)₂CO₃ + NH₄Cl + NH₄OH | NH₄⁺ keeps [CO₃²⁻] low, so BaCO₃, SrCO₃, CaCO₃ precipitate but MgCO₃ does not. |
+
+    **Other uses:** complete precipitation by a slight excess of reagent, washing precipitates with a solution containing a common ion, salting out of soap, purification of NaCl by passing HCl gas.
+  more:
+    - |
+      **In simple words:** each salt has a "limit" (Ksp). By adding acid or ammonium salt we turn the sulphide or hydroxide tap down or up, so only the salts with the smallest limits fall out first. That is how cations are sorted group by group.
+    - |
+      **Hook:** Group II "acid = little S²⁻ = only the least soluble sulphides". Group IV "alkali = lots of S²⁻ = the rest". Same reagent, H₂S, different tap setting.
+2021-159-q15:
+  a: |
+    **Liquid crystals** are substances that, between the solid and the clear liquid, show a **mesophase**: they flow like liquids but have molecular order and optical anisotropy like crystals. Discovered by Reinitzer (1888) in cholesteryl benzoate (solid → turbid liquid at 145 °C → clear liquid at 178 °C).
+
+    **Molecular requirement:** long, rigid, rod-like (or disc-like) molecules with polar groups, for example p-azoxyanisole, cholesteryl esters.
+
+    **Classification**
+    1. **Thermotropic** (formed by change of temperature)
+       - **Nematic:** molecules are parallel (orientational order) but have no layers. They flow easily and respond to electric fields. Example: p-azoxyanisole.
+       - **Smectic:** molecules are parallel and arranged in **layers** that slide over one another. More viscous, soap-like. Example: ethyl p-azoxybenzoate.
+       - **Cholesteric (chiral nematic):** nematic-like layers, with the direction twisting from layer to layer to give a **helix**. They reflect coloured light whose wavelength depends on the pitch, and the pitch changes with temperature. Example: cholesteryl benzoate.
+       - (Discotic or columnar phases from disc-shaped molecules.)
+    2. **Lyotropic** (formed by change of concentration in a solvent): soaps and detergents in water, phospholipids in cell membranes.
+
+    **Characteristics**
+    - Fluidity with anisotropy: birefringence, direction-dependent viscosity, refractive index and dielectric constant.
+    - Turbid appearance; sharp transition temperatures (melting point and clearing point).
+    - Molecules are aligned by electric and magnetic fields and by surfaces.
+    - Cholesteric types show selective reflection, optical activity and thermochromism.
+
+    **Uses:** LCDs in watches, calculators and screens (nematic), thermometers and thermography (cholesteric), solvents in spectroscopy, high-strength fibres (Kevlar), understanding biological membranes.
+  more:
+    - |
+      **In simple words:** think of matchsticks in a box. In a solid they are neatly stacked and fixed. In a liquid they point anywhere. In a liquid crystal they can slide about but still point the same way.
+    - |
+      **Mnemonic:** **N**ematic = **N**o layers, **S**mectic = **S**heets (layers), **C**holesteric = **C**oiled (helix). Your phone screen works because a small voltage turns nematic molecules.
+2021-159-q16:
+  a: |
+    **Thin layer chromatography (TLC)** is a solid–liquid **adsorption chromatography** done on a thin layer (about 0.25 mm) of adsorbent, such as silica gel or alumina, coated on a glass, plastic or aluminium plate.
+
+    **Principle**
+    - The components of a mixture are adsorbed on the stationary phase to different extents.
+    - As the mobile phase (solvent) rises by capillary action, each component is repeatedly adsorbed and desorbed. A weakly adsorbed (less polar) compound travels far; a strongly adsorbed (more polar) one lags behind.
+    - Each compound is identified by its **retardation factor**:
+      **Rf = distance moved by the compound ÷ distance moved by the solvent front** (always less than 1).
+
+    **Procedure in brief**
+    1. Prepare the plate with a slurry of silica gel (with binder CaSO₄) and activate at 110 °C.
+    2. Spot the sample about 2 cm from the bottom with a capillary.
+    3. Develop in a closed chamber saturated with solvent vapour, keeping the spot above the solvent level.
+    4. Remove, mark the solvent front and dry.
+    5. Locate the spots: coloured compounds directly, others with **UV light, iodine vapour, ninhydrin** (amino acids) or H₂SO₄ charring.
+    6. Calculate Rf and compare with standards.
+
+    **Advantages**
+    - Simple, cheap and needs little equipment.
+    - **Fast** (10 to 30 minutes) compared with paper or column chromatography.
+    - Very small sample (microgram) is enough; high sensitivity.
+    - Sharper spots and better separation than paper chromatography.
+    - Corrosive spray reagents and heating can be used, since the adsorbent is inorganic.
+    - Wide choice of adsorbents and solvents.
+    - Useful to check purity, follow the progress of a reaction, identify compounds and choose a solvent for column chromatography; preparative TLC is also possible.
+  more:
+    - |
+      **In simple words:** put a dot of mixture on a chalky plate and let a solvent climb up. Compounds that cling to the plate move slowly, those that prefer the solvent move fast, so the dot splits into separate spots.
+    - |
+      **Hook:** it is a race up a sticky wall. Sticky (polar) runners stay low, slippery (non-polar) runners go high. Rf is each runner's distance divided by the solvent's distance.
+2021-159-q17:
+  a: |
+    *Only the words "…bitals in octahedral" survive in the scan. The question is taken as: "Explain the splitting of d orbitals in octahedral (and tetrahedral) complexes on the basis of crystal field theory."*
+
+    **Crystal field theory (CFT)** treats ligands as point charges or dipoles. Their repulsion with the metal's d electrons removes the degeneracy of the five d orbitals.
+
+    **Octahedral field**
+    - Six ligands approach along the x, y and z axes.
+    - **d(x²−y²) and d(z²)** point **along the axes**, straight at the ligands. They are repelled more and rise in energy. This set is called **e_g**.
+    - **d(xy), d(yz), d(zx)** point **between the axes**. They are repelled less and fall in energy. This set is **t₂g**.
+    - The gap is the **crystal field splitting energy Δo (10 Dq)**. Relative to the average (barycentre), each e_g orbital is at **+0.6 Δo** and each t₂g orbital at **−0.4 Δo**.
+
+    ```
+              ___ ___      e_g   (+0.6 Δo)
+    _ _ _ _ _                         ↑ Δo
+              ___ ___ ___  t2g   (−0.4 Δo)
+    ```
+
+    **Crystal field stabilisation energy:** CFSE = (−0.4 × n(t₂g) + 0.6 × n(e_g)) Δo + pairing energy where needed.
+
+    **High spin and low spin:** for d⁴ to d⁷, if Δo < pairing energy P (weak ligands, for example [CoF₆]³⁻) electrons go to e_g: high spin. If Δo > P (strong ligands, for example [Co(NH₃)₆]³⁺) they pair in t₂g: low spin.
+
+    **Factors affecting Δo:** nature of ligand (spectrochemical series I⁻ < Br⁻ < Cl⁻ < F⁻ < OH⁻ < H₂O < NH₃ < en < NO₂⁻ < CN⁻ < CO), oxidation state of the metal, and the transition series (3d < 4d < 5d).
+
+    **Tetrahedral field (for comparison):** ligands approach between the axes, so the order is reversed: e (lower, −0.6 Δt) and t₂ (higher, +0.4 Δt), with **Δt = (4/9) Δo**. Tetrahedral complexes are therefore almost always high spin.
+
+    **Uses:** explains colour (d–d transitions), magnetic behaviour and stability of complexes.
+  more:
+    - |
+      **In simple words:** six ligands come in along the three axes. The two d orbitals that point straight at them are pushed up in energy, the three that point in between are relatively relaxed. So five equal orbitals split into an upper pair and a lower trio.
+    - |
+      **Hook:** "axes orbitals suffer, in-between orbitals smile". Octahedral: 3 down, 2 up. Tetrahedral: flip it, 2 down, 3 up, and the gap is only four-ninths.
+2021-159-q18:
+  a: |
+    **(a) Tertiary alcohol with two identical alkyl groups**
+
+    React an **ester** (other than a formate) with **two moles of a Grignard reagent**, then hydrolyse.
+
+    CH₃COOC₂H₅ + 2 CH₃MgBr → (after H₃O⁺) **(CH₃)₃C–OH** + C₂H₅OH
+
+    General: R′COOR″ + 2 RMgX → R′R₂C–OH. The two R groups coming from the Grignard reagent are identical.
+
+    Steps: the first mole adds to C=O and the –OR″ group leaves, giving a ketone R′COR. The ketone is more reactive than the ester, so it immediately adds the second mole to give the alkoxide, which is hydrolysed to the tertiary alcohol.
+
+    Example with different groups: ethyl propanoate + 2 CH₃MgBr → 2-methylbutan-2-ol, CH₃CH₂C(CH₃)₂OH.
+
+    **(b) Distinguishing 1°, 2° and 3° alcohols: Lucas test**
+
+    Reagent: **anhydrous ZnCl₂ in conc. HCl**. The alcohol is converted to the alkyl chloride, which is insoluble and makes the solution turbid.
+
+    | Alcohol | Observation at room temperature |
+    |---|---|
+    | Tertiary | Turbidity **immediately** |
+    | Secondary | Turbidity in about **5 minutes** |
+    | Primary | No turbidity at room temperature (only on heating) |
+
+    Reason: the reaction goes through a carbocation (SN1) and stability is 3° > 2° > 1°.
+
+    *Alternative tests:* Victor Meyer test (1° red, 2° blue, 3° colourless); oxidation with acidified K₂Cr₂O₇ (1° gives aldehyde then acid, 2° gives ketone, 3° is not oxidised easily); passing over hot copper at 300 °C (1° aldehyde, 2° ketone, 3° alkene).
+  more:
+    - |
+      **In simple words:** an ester takes two Grignard molecules, one to make a ketone and one to finish it off, so the product carries two copies of the same group. For the test, add Lucas reagent and watch the clock: instant cloud is tertiary, a few minutes is secondary, nothing is primary.
+    - |
+      **Hook:** "Ester eats two Grignards". Lucas test speed follows carbocation stability: 3° fast, 2° slow, 1° no.
+2021-159-q19:
+  a: |
+    **Haemoglobin (Hb)** is the oxygen carrier of blood. It is a **tetramer (α₂β₂)**; each subunit has a haem group, an Fe(II)–protoporphyrin IX complex, bound to the protein through the **proximal histidine**. One Hb carries four O₂.
+
+    **Co-operative effect:** binding of O₂ to one haem **increases the affinity of the remaining haems** for O₂. In the same way, loss of one O₂ makes the others leave more easily.
+
+    **Evidence:** the oxygen saturation curve of Hb is **sigmoidal (S-shaped)**, with a Hill coefficient of about 2.8, while myoglobin (one haem, no co-operativity) gives a hyperbolic curve.
+
+    **Mechanism (Perutz)**
+    1. In **deoxy-Hb**, Fe(II) is **high spin**, too large to fit in the porphyrin hole, and sits about **0.4 Å out of the plane** towards the proximal histidine. The protein is in the **T (tense) state**, held by salt bridges between subunits. Affinity for O₂ is low.
+    2. When O₂ binds, Fe(II) becomes **low spin**, shrinks, and **moves into the plane** of the ring.
+    3. It pulls the proximal histidine and the attached helix with it.
+    4. This movement breaks the salt bridges and the subunits rotate (about 15°). The whole molecule shifts to the **R (relaxed) state**, which has high O₂ affinity.
+    5. So the 2nd, 3rd and 4th O₂ bind more and more easily (the fourth binds about 300 times more strongly than the first).
+
+    **Importance in oxygen transport**
+    - In the **lungs** (pO₂ about 100 mm Hg) Hb becomes almost fully saturated.
+    - In the **tissues** (pO₂ about 20 to 40 mm Hg) it unloads a large fraction of its O₂, because losing one O₂ lowers the affinity for the rest. The steep part of the S-curve lies exactly in this range.
+    - **Myoglobin** in muscle has higher affinity at low pO₂, so it takes O₂ from Hb and stores it.
+    - **Bohr effect:** CO₂ and H⁺ in active tissues stabilise the T state and promote release of O₂. **2,3-Bisphosphoglycerate** does the same.
+
+    Without co-operativity, Hb would either load poorly in the lungs or fail to unload in the tissues.
+  more:
+    - |
+      **In simple words:** haemoglobin has four seats for oxygen. The first oxygen has trouble sitting down, but when it does, it loosens the whole frame so the next three sit easily. In the tissues the reverse happens: one gets up and the others follow.
+    - |
+      **Hook:** like four friends on a bus, "one in, all in; one out, all out". T = Tight (no oxygen), R = Relaxed (oxygen loaded). The iron atom clicking 0.4 Å into the ring is the trigger.
+2021-159-q20:
+  a: |
+    **Assumptions of Langmuir's theory**
+    1. The surface has a fixed number of equivalent adsorption sites.
+    2. Each site holds one molecule, so adsorption is **monolayer** only.
+    3. Adsorbed molecules do not interact with each other.
+    4. There is a dynamic equilibrium between adsorption and desorption.
+
+    **Derivation**
+
+    Let θ = fraction of surface covered at pressure P. The fraction bare is (1 − θ).
+
+    - Rate of adsorption = k_a P (1 − θ)
+    - Rate of desorption = k_d θ
+
+    At equilibrium: k_a P (1 − θ) = k_d θ
+
+    θ = k_a P / (k_d + k_a P) = **KP / (1 + KP)**, where K = k_a / k_d.
+
+    Since the amount adsorbed x/m (or volume V) is proportional to θ, V = V_m θ:
+
+    **V = V_m K P / (1 + K P)**
+
+    **Linear form:** **P/V = 1/(K V_m) + P/V_m**
+
+    A plot of P/V against P is a straight line with **slope = 1/V_m** and intercept = 1/(K V_m).
+
+    **Limiting cases**
+    - Low pressure (KP << 1): θ = KP, adsorption ∝ P.
+    - High pressure (KP >> 1): θ = 1, adsorption is independent of P (saturation).
+    - In between: ∝ P^(1/n), the Freundlich form.
+
+    **Determination of surface area**
+    1. Measure V at several pressures at constant temperature and plot P/V against P.
+    2. From the slope get **V_m**, the volume of gas (at STP) needed for a complete monolayer.
+    3. Number of molecules in the monolayer, N = (V_m / 22 414 cm³) × N_A.
+    4. **Surface area = N × σ**, where σ is the area occupied by one adsorbed molecule (0.162 nm² for N₂ at 77 K).
+    5. Divide by the mass of adsorbent to get the specific surface area (m² g⁻¹).
+
+    **Limitations:** holds only at low pressures and for monolayers; real surfaces are not uniform. Multilayer adsorption is handled by the BET equation.
+  steps:
+    - "**Step 1. Define the covered fraction.** Let θ be the fraction of sites occupied. Then 1 − θ is empty."
+    - "**Step 2. Write the two rates.** Adsorption rate = ka × P × (1 − θ). Desorption rate = kd × θ."
+    - "**Step 3. Equate them at equilibrium.** ka P (1 − θ) = kd θ."
+    - "**Step 4. Solve for θ.** θ = K P / (1 + K P), with K = ka / kd."
+    - "**Step 5. Convert to measured volume.** V = Vm θ, so V = Vm K P / (1 + K P)."
+    - "**Step 6. Make it a straight line.** P/V = 1/(K Vm) + P/Vm. Slope of P/V against P gives 1/Vm."
+    - "**Step 7. Get the area.** Molecules in the monolayer = (Vm / 22414) × Avogadro number. Area = that number × area of one molecule."
+  more:
+    - |
+      **In simple words:** picture a car park with a fixed number of slots. Cars arrive faster when there are more cars outside (pressure) and more empty slots. Cars leave in proportion to how many are parked. When arrivals equal departures you get the Langmuir formula. Once every slot is full, more pressure adds nothing.
+    - |
+      **Worked idea:** if V_m = 22.4 cm³ of N₂ at STP per gram, N = 6.022 × 10²⁰ molecules, and area = 6.022 × 10²⁰ × 0.162 × 10⁻¹⁸ m² ≈ 98 m² per gram. A spoon of charcoal can have the area of a tennis court.
+2021-159-q21:
+  a: |
+    *The formula is read as E_n = −2.18 × 10⁻¹⁸ (Z²/n²) joule.*
+
+    **(i) Minimum energy to ionise an electron from n = 2 of hydrogen**
+
+    For H, Z = 1.
+
+    E₂ = −2.18 × 10⁻¹⁸ × (1/2²) = −5.45 × 10⁻¹⁹ J
+
+    Ionisation means taking the electron to n = ∞, where E = 0.
+
+    Energy required = E∞ − E₂ = 0 − (−5.45 × 10⁻¹⁹) = **5.45 × 10⁻¹⁹ J**
+
+    (That is 3.4 eV per atom, or about 328 kJ mol⁻¹.)
+  steps:
+    - "**Step 1. Write the formula.** En = −2.18 × 10⁻¹⁸ × Z²/n² joule."
+    - "**Step 2. Put Z = 1 and n = 2.** E2 = −2.18 × 10⁻¹⁸ / 4 = −5.45 × 10⁻¹⁹ J."
+    - "**Step 3. Final state.** A free electron has n = infinity and energy zero."
+    - "**Step 4. Subtract.** Energy needed = 0 − (−5.45 × 10⁻¹⁹) = 5.45 × 10⁻¹⁹ J."
+  more:
+    - |
+      **In simple words:** the electron sits in a well. In the n = 2 level it is 5.45 × 10⁻¹⁹ J below the rim. To free it you must give exactly that much energy.
+    - |
+      **Check:** ionisation from n = 1 needs 2.18 × 10⁻¹⁸ J (13.6 eV). From n = 2 it should be one quarter of that, and 13.6/4 = 3.4 eV. It matches.
+2021-159-q22:
+  a: |
+    **(ii) Wavelength emitted for n = 3 → n = 1 in Li²⁺**
+
+    Li²⁺ is a one-electron ion with **Z = 3**.
+
+    ΔE = 2.18 × 10⁻¹⁸ × Z² × (1/n₁² − 1/n₂²)
+    = 2.18 × 10⁻¹⁸ × 9 × (1/1 − 1/9)
+    = 2.18 × 10⁻¹⁸ × 9 × (8/9)
+    = **1.744 × 10⁻¹⁷ J**
+
+    λ = hc/ΔE = (6.626 × 10⁻³⁴ × 3.0 × 10⁸) / (1.744 × 10⁻¹⁷)
+    = 1.988 × 10⁻²⁵ / 1.744 × 10⁻¹⁷
+    = 1.14 × 10⁻⁸ m = **11.4 nm**
+
+    This lies in the far ultraviolet (extreme UV) region.
+  steps:
+    - "**Step 1. Identify Z.** Li²⁺ has one electron and Z = 3, so Z² = 9."
+    - "**Step 2. Energy difference.** ΔE = 2.18 × 10⁻¹⁸ × 9 × (1 − 1/9)."
+    - "**Step 3. Simplify.** 9 × 8/9 = 8, so ΔE = 2.18 × 10⁻¹⁸ × 8 = 1.744 × 10⁻¹⁷ J."
+    - "**Step 4. Use λ = hc/ΔE.** hc = 6.626 × 10⁻³⁴ × 3.0 × 10⁸ = 1.988 × 10⁻²⁵ J m."
+    - "**Step 5. Divide.** λ = 1.988 × 10⁻²⁵ / 1.744 × 10⁻¹⁷ = 1.14 × 10⁻⁸ m."
+    - "**Step 6. Convert.** 1.14 × 10⁻⁸ m = 11.4 nm."
+  more:
+    - |
+      **In simple words:** lithium's nucleus has three times the charge of hydrogen's, so it holds the electron nine times more tightly. The jump releases nine times more energy, and more energy means a shorter wavelength.
+    - |
+      **Check:** the same 3 → 1 line in hydrogen is 102.6 nm (Lyman series). Divide by Z² = 9 and you get 11.4 nm. Quick trick for any hydrogen-like ion.
+2021-159-q23:
+  a: |
+    Both DNA and RNA are **polynucleotides**: chains of nucleotides (sugar + phosphate + nitrogen base) joined by 3′,5′-phosphodiester bonds.
+
+    | Feature | DNA | RNA |
+    |---|---|---|
+    | **Sugar** | 2-Deoxy-D-ribose (no –OH at C-2′) | D-Ribose (–OH at C-2′) |
+    | **Bases** | Adenine, guanine, cytosine, **thymine** | Adenine, guanine, cytosine, **uracil** |
+    | **Strands** | **Double stranded** helix (Watson and Crick), antiparallel strands | Usually **single stranded**, with folded regions (hairpins, cloverleaf in tRNA) |
+    | **Base pairing** | A=T (2 H bonds), G≡C (3 H bonds) throughout; Chargaff's rule A = T, G = C holds | A–U and G–C only in folded regions; Chargaff's rule not obeyed |
+    | **Dimensions** | B-form: 2 nm diameter, 3.4 nm per turn, 10 base pairs per turn | No regular helix |
+    | **Size** | Very long (millions of nucleotides) | Short (about 75 to a few thousand) |
+    | **Stability** | Stable, resists alkali | Less stable; 2′-OH makes it easily hydrolysed by alkali |
+    | **Types** | Mainly one (nuclear; also organelle DNA) | mRNA, tRNA, rRNA (and small RNAs) |
+    | **Replication** | Self-replicating | Made from DNA by transcription |
+
+    **Location in cells**
+    - **DNA:** mainly in the **nucleus** (chromosomes); small amounts in mitochondria and chloroplasts; in the nucleoid of bacteria.
+    - **RNA:** made in the nucleus (nucleolus) but found mainly in the **cytoplasm**, in ribosomes (rRNA) and as free mRNA and tRNA.
+
+    **Functions**
+    - **DNA:** store of **hereditary information**; replicates to pass genes to daughter cells; directs synthesis of RNA (transcription) and so controls all proteins; mutation and recombination give variation.
+    - **RNA:** **protein synthesis**. mRNA carries the genetic message from DNA to ribosomes; tRNA brings the correct amino acids (anticodon); rRNA forms the ribosome and catalyses peptide bond formation. RNA is the genetic material in some viruses, and some RNAs act as enzymes (ribozymes) and regulators.
+
+    **Central dogma:** DNA → (transcription) → RNA → (translation) → protein.
+  more:
+    - |
+      **In simple words:** DNA is the master recipe book kept safely in the library (nucleus). RNA is the photocopy of one recipe taken to the kitchen (ribosome), plus the helpers that read it and bring the ingredients.
+    - |
+      **Mnemonic:** DNA = **D**ouble, **D**eoxy, **D**urable, has **T**. RNA = single, **R**ibose, **R**eactive, has **U**. "m carries Message, t Transfers amino acids, r builds Ribosomes."
+2021-159-q24:
+  a: |
+    ### 1. Chemical shift
+    - A nucleus in a molecule does not feel the full applied field B₀. The electrons around it circulate and create a small opposing field: **shielding**. Effective field = B₀(1 − σ).
+    - Protons in different electronic environments are shielded differently, so they resonate at different frequencies. This difference, measured from a reference, is the **chemical shift**.
+    - Reference: **TMS, (CH₃)₄Si**, taken as δ = 0 (12 equivalent, highly shielded protons, inert, volatile).
+    - **δ (ppm) = (ν sample − ν TMS) in Hz ÷ spectrometer frequency in MHz.** It is independent of the instrument's field. (Older scale: τ = 10 − δ.)
+
+    **Factors**
+    - **Electronegativity:** nearby electronegative atoms withdraw electrons and deshield. CH₃F 4.26 > CH₃Cl 3.05 > CH₃Br 2.68 > CH₃I 2.16 > CH₄ 0.23.
+    - **Magnetic anisotropy of π systems:** aromatic H 6.5–8.5, aldehyde H 9–10, alkene H 4.5–6.5 (deshielded), but alkyne H 2–3 (shielded along the axis).
+    - **Hydrogen bonding:** deshields; –OH and –COOH (10–12) shifts vary with concentration.
+    - Hybridisation and van der Waals deshielding.
+
+    **Significance**
+    - The **number of signals** tells the number of kinds of protons.
+    - The **position (δ)** tells the type of proton (alkyl, next to O, vinyl, aromatic, aldehyde, acid).
+    - The **area** under each signal gives the ratio of protons.
+    - Example: CH₃–O–CH₂–C≡N type compounds, or simply **ethanol**: CH₃ at 1.2, CH₂ at 3.6, OH at about 2–5.
+
+    ### 2. Spin–spin splitting (coupling)
+    - A proton's signal is split by the spins of **non-equivalent protons on neighbouring atoms** (usually three bonds away). Each neighbour can be aligned with or against the field, slightly changing the field felt.
+    - **n + 1 rule:** n equivalent neighbours split a signal into n + 1 peaks, with intensities from **Pascal's triangle** (1:1, 1:2:1, 1:3:3:1, ...).
+    - The spacing between peaks is the **coupling constant J (Hz)**. It is independent of the applied field and equal for the two coupled groups.
+    - Equivalent protons do not split each other. Rapidly exchanging –OH protons usually do not couple.
+
+    **Examples**
+    - **Ethyl bromide, CH₃CH₂Br:** CH₃ is a triplet (2 neighbours) at 1.7; CH₂ is a quartet (3 neighbours) at 3.4.
+    - **1,1,2-Trichloroethane, Cl₂CH–CH₂Cl:** CH is a triplet at 5.8; CH₂ is a doublet at 3.9.
+    - **Isopropyl group:** 6H doublet and 1H septet.
+    - **J values:** trans alkene 12–18 Hz, cis alkene 6–12 Hz, so J distinguishes cis and trans isomers; ortho aromatic 7–9 Hz.
+
+    **Significance:** splitting tells **how many protons are on the neighbouring carbon**, so it reveals which groups are joined together. J values give geometry (cis/trans, axial/equatorial by the Karplus relation).
+
+    **Together:** δ says what kind of proton, integration says how many, splitting says who the neighbours are. That is enough to build the structure.
+  more:
+    - |
+      **In simple words:** chemical shift is each proton's "address" on the spectrum, decided by how much electron cover it has. Splitting is the proton "hearing" its neighbours: with two neighbours it shows three peaks, with three it shows four.
+    - |
+      **Hook:** NMR answers three questions: **Where?** (shift = environment), **How many?** (area), **Who lives next door?** (splitting, n + 1). A triplet plus quartet shouts "ethyl".
+2021-159-q25:
+  a: |
+    **Lanthanide contraction:** the steady **decrease in atomic and ionic radii** from La to Lu (La³⁺ 103 pm to Lu³⁺ 86 pm, about 17 pm over 14 elements) with increasing atomic number.
+
+    **Cause**
+    - Across the series the nuclear charge rises by one each time and the extra electron enters the inner **4f** subshell.
+    - 4f orbitals are diffuse in shape and **shield very poorly**. The shielding by one 4f electron is less than the added nuclear charge.
+    - The effective nuclear charge on the outer electrons therefore increases and the size shrinks steadily. (Relativistic effects add to it.)
+
+    **Consequences**
+    1. **Similar sizes of 4d and 5d elements.** The contraction cancels the expected increase from the second to the third transition series: Zr 160 pm and Hf 159 pm; Nb and Ta; Mo and W. These pairs have nearly identical chemistry and are very hard to separate.
+    2. **Basicity of hydroxides decreases** from La(OH)₃ to Lu(OH)₃. A smaller M³⁺ polarises OH⁻ more (Fajans' rules), so the M–OH bond becomes more covalent.
+    3. **Small, regular change in properties** along the lanthanides, so they occur together in minerals and are difficult to separate.
+    4. **Y³⁺ (90 pm) falls near Ho³⁺ and Er³⁺** in size, so yttrium occurs with the heavy lanthanides.
+    5. Density, hardness, ionisation energy and tendency to form complexes increase along the series; standard electrode potentials change slightly.
+    6. High density of the third transition series (Os, Ir, Pt), and high ionisation energies of post-lanthanide elements (inertness of Au, Hg; inert pair effect).
+
+    **Significance in separation of lanthanides**
+
+    The small, regular difference in ionic size is the only handle available.
+    - **Ion exchange (most important):** Ln³⁺ ions are loaded on a cation exchange resin and eluted with a complexing agent (citrate buffer, EDTA or α-hydroxyisobutyrate). The **smallest ion, Lu³⁺, forms the most stable complex** and has the largest hydrated radius, so it is held least by the resin and is **eluted first**; La³⁺ comes out last.
+    - **Solvent extraction:** with tributyl phosphate in kerosene, extractability increases with atomic number.
+    - **Fractional crystallisation and precipitation:** solubility of double salts and basicity of hydroxides vary regularly; the less basic heavy lanthanides precipitate first as hydroxides.
+    - **Complex formation** with EDTA: stability rises from La to Lu.
+    - (Change of oxidation state, Ce⁴⁺ and Eu²⁺, is used separately.)
+  more:
+    - |
+      **In simple words:** each step across the lanthanides adds one proton to the nucleus and one electron to a "leaky" 4f shell that hardly shields. The nucleus wins a little each time, so the atoms keep shrinking. Tiny size differences are what chemists use to pull these look-alike elements apart.
+    - |
+      **Hook:** "poor 4f shield, shrinking field". Remember the twins **Zr–Hf**. In ion exchange, **Lu Leaves first, La Lags last**.
+2021-159-q26:
+  a: |
+    Metal obtained by reduction is impure (it has other metals, non-metals, oxides, slag). The refining method is chosen from the nature of the metal and its impurities.
+
+    | Method | Principle | Used for |
+    |---|---|---|
+    | **1. Distillation** | A volatile metal is distilled away from non-volatile impurities | Zn, Cd, Hg |
+    | **2. Liquation** | A low-melting metal is melted on a sloping hearth and flows away from infusible impurities | Sn, Pb, Bi |
+    | **3. Poling** | Molten metal is stirred with green wood poles; the hydrocarbons released reduce the oxide impurity | Cu (Cu₂O), Sn |
+    | **4. Cupellation** | Impurity metal is oxidised in a blast of air on a bone-ash cupel and the oxide is blown away or absorbed | Ag from Pb |
+    | **5. Oxidative refining (bessemerisation, puddling)** | Impurities (C, S, P, Si, Mn) are oxidised by air or oxygen and removed as gas or slag | Pig iron to steel |
+    | **6. Electrolytic refining** | Impure metal is the anode, pure metal strip the cathode, a salt of the metal the electrolyte. Metal dissolves at the anode and deposits pure at the cathode. More reactive impurities stay in solution; less reactive ones fall as **anode mud** | Cu, Ag, Au, Zn, Ni, Al (Hoopes), Pb |
+    | **7. Zone refining** | Impurities are more soluble in the melt than in the solid. A molten zone is moved along a rod by a circular heater; impurities are swept to one end | Ultra-pure Si, Ge, Ga, B, In |
+    | **8. Vapour phase refining** | The metal forms a volatile compound, which is decomposed elsewhere to give pure metal | See below |
+    | **9. Chromatography** | Different adsorption of components on a column (alumina) | Small amounts, lanthanides, very similar elements |
+
+    **Vapour phase methods**
+    - **Mond process (Ni):** Ni + 4CO → Ni(CO)₄ at 330–350 K; Ni(CO)₄ → Ni + 4CO at 450–470 K.
+    - **van Arkel–de Boer process (Zr, Ti, Hf):** Zr + 2I₂ → ZrI₄ at 870 K; ZrI₄ → Zr + 2I₂ on a tungsten filament at 2075 K.
+
+    **Electrolytic refining of copper (example)**
+    - Anode: impure Cu → Cu²⁺ + 2e⁻
+    - Cathode: Cu²⁺ + 2e⁻ → Cu (99.99 % pure)
+    - Electrolyte: acidified CuSO₄. Anode mud contains Ag, Au, Pt, Se, Te.
+
+    Other special methods: amalgamation, and the Parkes and Pattinson processes for desilverisation of lead.
+  more:
+    - |
+      **In simple words:** each method uses one difference between the metal and its dirt: boiling point (distillation), melting point (liquation), ease of oxidation (poling, cupellation), electrical behaviour (electrolysis), solubility in the melt (zone refining) or ability to form a gas (Mond, van Arkel).
+    - |
+      **Mnemonic:** "**D**o **L**et **P**eople **C**lean **E**very **Z**inc **V**essel **C**arefully" for Distillation, Liquation, Poling, Cupellation, Electrolysis, Zone, Vapour phase, Chromatography. Chips need zone-refined silicon, wires need electrolytic copper.
+2021-159-q27:
+  a: |
+    **Semiconductors** are solids whose electrical conductivity lies between that of conductors and insulators (about 10⁻⁶ to 10⁴ ohm⁻¹ m⁻¹), for example **silicon and germanium**.
+
+    **Band theory:** the filled **valence band** and the empty **conduction band** are separated by a **small forbidden gap** (Si 1.1 eV, Ge 0.7 eV). In conductors the bands overlap; in insulators the gap is large (more than about 3 eV; diamond 5.5 eV).
+
+    **Intrinsic semiconductors:** pure Si or Ge. Thermal energy lifts a few electrons to the conduction band, leaving **holes** in the valence band. Both carry current; number of electrons = number of holes. Conductivity is low.
+
+    **Extrinsic semiconductors:** conductivity is raised greatly by adding a controlled trace of impurity (**doping**, about 1 in 10⁶).
+
+    **N-type**
+    - Si or Ge (group 14) doped with a **group 15** element (P, As, Sb), the **donor**.
+    - Four of its five valence electrons form bonds; the **fifth is extra** and loosely held.
+    - It occupies a **donor level just below the conduction band** and is easily excited into it.
+    - **Majority carriers are electrons (negative)**, hence N-type. The crystal as a whole stays neutral.
+
+    **P-type**
+    - Si or Ge doped with a **group 13** element (B, Al, Ga, In), the **acceptor**.
+    - It has only three valence electrons, so one bond is short of an electron: a **hole**.
+    - This creates an **acceptor level just above the valence band**; electrons from the valence band jump into it, leaving mobile holes.
+    - **Majority carriers are holes (positive)**, hence P-type.
+
+    ```
+    N-type                         P-type
+    ───────── conduction band      ───────── conduction band
+    - - - - - donor level
+                                   - - - - - acceptor level
+    ───────── valence band         ───────── valence band
+    ```
+
+    **Effect of temperature**
+    - Conductivity of a semiconductor **increases with temperature**: more electrons gain enough energy to cross the gap, so the number of carriers rises exponentially, σ = σ₀ exp(−E_g / 2kT). This outweighs the small fall in mobility. (Negative temperature coefficient of resistance.)
+    - At 0 K a pure semiconductor behaves as an insulator.
+    - In **metals** the opposite happens: conductivity falls on heating because lattice vibrations scatter the electrons.
+    - For extrinsic semiconductors there are three regions: at low temperature the dopant atoms ionise and conductivity rises; then an exhaustion (saturation) range where it is roughly constant or falls slightly; at high temperature intrinsic conduction takes over and it rises steeply.
+
+    **Uses:** p–n junction diodes (rectifiers), transistors, solar cells, LEDs, integrated circuits. Compound semiconductors: GaAs, InSb (13–15), ZnS, CdSe (12–16).
+  more:
+    - |
+      **In simple words:** pure silicon has almost no free electrons. Add a little phosphorus and each atom donates a spare electron (N for negative). Add a little boron and each atom leaves an empty seat, a hole, that behaves like a moving positive charge (P for positive). Heating frees more carriers, so semiconductors conduct better when hot.
+    - |
+      **Mnemonic:** **P**hosphorus gives **N**-type (group 15, extra electron), **B**oron gives **P**-type (group 13, hole). "Metals get tired when hot, semiconductors wake up."
+2021-159-q28:
+  a: |
+    **Ethyl acetoacetate (EAA), CH₃COCH₂COOC₂H₅**, has an **active methylene group**. With sodium ethoxide it gives the sodio derivative, CH₃CO–CH(Na)–COOC₂H₅, which can be alkylated. The product can then be hydrolysed in two ways:
+    - **Ketonic hydrolysis** (dilute alkali or acid, then heat): loses CO₂ and gives a **ketone**, CH₃COCH₂R.
+    - **Acid hydrolysis** (concentrated alkali): splits off the acetyl group and gives an **acid**, RCH₂COOH (plus CH₃COOH).
+
+    **(i) Butanedioic acid (succinic acid)**
+    Sodio-EAA + ClCH₂COOC₂H₅ (ethyl chloroacetate) → CH₃CO–CH(CH₂COOC₂H₅)–COOC₂H₅
+    → **acid hydrolysis** (conc. KOH, then H⁺) → **HOOC–CH₂–CH₂–COOH** + CH₃COOH + 2C₂H₅OH
+
+    **(ii) Butanoic acid**
+    Sodio-EAA + C₂H₅I → CH₃CO–CH(C₂H₅)–COOC₂H₅
+    → **acid hydrolysis** (conc. KOH, then H⁺) → **CH₃CH₂CH₂COOH** + CH₃COOH + C₂H₅OH
+
+    **(iii) Hexane-2,5-dione (acetonylacetone)**
+    2 Sodio-EAA + I₂ → diethyl diacetylsuccinate, CH₃CO–CH(COOC₂H₅)–CH(COOC₂H₅)–COCH₃ + 2NaI
+    → **ketonic hydrolysis** (dil. acid, heat, −2CO₂) → **CH₃CO–CH₂–CH₂–COCH₃**
+
+    **(iv) 4-Methyluracil**
+    EAA condenses with **urea**: the keto group reacts with one –NH₂ (loss of H₂O, through the enol form) and the ester group with the other (loss of C₂H₅OH), closing a pyrimidine ring:
+    CH₃COCH₂COOC₂H₅ + H₂N–CO–NH₂ → **4-methyluracil** (6-methylpyrimidine-2,4-dione) + H₂O + C₂H₅OH
+
+    **(v) The fifth name is unreadable in the scan; it is taken as crotonic acid.**
+    EAA → reduction (Na–Hg / H₂O or NaBH₄) → CH₃CH(OH)CH₂COOC₂H₅ → dehydration (heat, P₂O₅) → CH₃CH=CHCOOC₂H₅ → hydrolysis → **CH₃CH=CH–COOH**
+
+    *If the paper meant laevulinic acid (4-oxopentanoic acid):* take the same intermediate as in (i) and do **ketonic hydrolysis**: CH₃CO–CH(CH₂COOC₂H₅)–COOC₂H₅ → **CH₃COCH₂CH₂COOH**.
+
+    ---
+
+    **Question 32 of the paper (cut off in the scan, "Set up the Schrödinger wave equation..."), taken as the particle in a one-dimensional box**
+
+    - Inside the box (0 < x < a) V = 0; outside V = ∞, so ψ = 0 at x = 0 and x = a.
+    - Equation: **d²ψ/dx² + (8π²mE/h²)ψ = 0**
+    - General solution: ψ = A sin kx + B cos kx, with k² = 8π²mE/h².
+    - ψ(0) = 0 gives B = 0. ψ(a) = 0 gives sin ka = 0, so **k = nπ/a**, n = 1, 2, 3, ...
+    - **Energy: E_n = n²h²/8ma²** (quantised; zero point energy h²/8ma² for n = 1).
+    - Normalisation gives A = √(2/a), so **ψ_n = √(2/a) sin(nπx/a)**.
+    - The number of nodes is n − 1. This model explains the colour of conjugated polyenes.
+  more:
+    - |
+      **In simple words:** EAA is a two-way tool. Hang any group on its middle carbon, then cut it one way to get a ketone or the other way to get an acid. All five syntheses are just "what to hang" and "which cut".
+    - |
+      **Hook:** "**K**etonic = dilute = **K**etone; **A**cid hydrolysis = concentrated **A**lkali = **A**cid." Chloroacetate + acid cut gives succinic acid; chloroacetate + ketone cut gives laevulinic acid. For the box: energy goes as n², so levels spread apart 1, 4, 9, 16.

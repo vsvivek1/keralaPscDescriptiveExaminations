@@ -1,0 +1,936 @@
+"2021-168-q1":
+  "a": |
+    **Answer: 1/4.**
+
+    Let the circle have radius r. A point is nearer to the centre than to the circumference when its distance d from the centre satisfies d < r − d, that is d < r/2.
+
+    So the favourable region is the inner circle of radius r/2.
+
+    P = area of inner circle / area of whole circle = π(r/2)² / πr² = **1/4**.
+  "steps":
+  - "**Step 1.** Call the radius r and the point's distance from the centre d."
+  - "**Step 2.** Distance to the circumference is r − d."
+  - "**Step 3.** Condition: d < r − d, so d < r/2."
+  - "**Step 4.** Favourable area = π(r/2)² = πr²/4. Total area = πr²."
+  - "**Step 5.** Probability = (πr²/4) / πr² = 1/4."
+  "more":
+  - |
+    **In simple words:** A point is closer to the middle than to the edge only if it lies inside the small circle with half the radius. Half the radius means one quarter of the area, so the chance is 1 in 4.
+  - |
+    **Hook:** **Half the radius, quarter the area.** Area goes as the square: (1/2)² = 1/4.
+"2021-168-q2":
+  "a": |
+    **Exponential family (one parameter):** f(x; θ) = h(x) · exp{ η(θ) T(x) − A(θ) }.
+
+    **Binomial with n known:**
+
+    P(X = x) = C(n, x) pˣ (1 − p)ⁿ⁻ˣ, x = 0, 1, ..., n.
+
+    Write it as
+
+    P(X = x) = C(n, x) · exp{ x ln p + (n − x) ln(1 − p) }
+    = C(n, x) · exp{ x ln[p/(1 − p)] + n ln(1 − p) }.
+
+    Compare with the standard form:
+
+    - h(x) = C(n, x)
+    - T(x) = x
+    - natural parameter η = ln[p/(1 − p)] (the logit)
+    - A(θ) = −n ln(1 − p) = n ln(1 + e^η)
+
+    The support {0, 1, ..., n} does not depend on p. Hence the Binomial distribution (n fixed) belongs to the exponential family.
+
+    **Check:** A′(η) = n e^η/(1 + e^η) = np = mean, and A″(η) = np(1 − p) = variance.
+  "steps":
+  - "**Step 1.** Write the pmf: C(n,x) pˣ (1−p)ⁿ⁻ˣ."
+  - "**Step 2.** Put the p-part inside exp: exp{x ln p + (n−x) ln(1−p)}."
+  - "**Step 3.** Collect x: exp{x ln[p/(1−p)] + n ln(1−p)}."
+  - "**Step 4.** Read off h(x) = C(n,x), T(x) = x, η = ln[p/(1−p)], A = −n ln(1−p)."
+  - "**Step 5.** Note the support does not depend on p. So it is a member of the exponential family."
+  "more":
+  - |
+    **In simple words:** A distribution is in the exponential family if its formula can be rewritten as (something with only x) times e to the power of (parameter part × data part − a constant). The binomial formula can be rewritten that way, with log of p/(1−p) as the parameter part and x as the data part.
+  - |
+    **Hook:** **Take logs, collect x.** pˣqⁿ⁻ˣ becomes exp{x·logit(p) + n ln q}. The natural parameter of the binomial is the **logit**.
+"2021-168-q3":
+  "a": |
+    **Answer: 1/32 (about 0.031).**
+
+    - H₀: the coin is perfect, p = 1/2.
+    - Reject H₀ if more than 4 heads in 5 tosses, that is if X = 5.
+    - Type I error = rejecting H₀ when it is true.
+
+    α = P(X = 5 | p = 1/2) = (1/2)⁵ = **1/32 = 0.03125**.
+  "steps":
+  - "**Step 1.** Under H₀, X ~ Binomial(5, 1/2)."
+  - "**Step 2.** Critical region: X > 4, so X = 5."
+  - "**Step 3.** α = P(X = 5) = C(5,5)(1/2)⁵."
+  - "**Step 4.** α = 1/32 = 0.03125."
+  "more":
+  - |
+    **In simple words:** Type I error is the chance of calling a fair coin unfair. Here that happens only when all 5 tosses are heads. For a fair coin that chance is 1/2 five times over, which is 1/32.
+  - |
+    **Hook:** **"More than 4" out of 5 means exactly 5.** All heads: (1/2)⁵ = 1/32.
+"2021-168-q4":
+  "a": |
+    A **Latin square design** of order 4 has 4 treatments in a 4 × 4 arrangement so that each treatment occurs **once in every row and once in every column**.
+
+    **Layout 1 (standard, cyclic):**
+
+    | | C1 | C2 | C3 | C4 |
+    |---|---|---|---|---|
+    | R1 | A | B | C | D |
+    | R2 | B | C | D | A |
+    | R3 | C | D | A | B |
+    | R4 | D | A | B | C |
+
+    **Layout 2 (another standard square):**
+
+    | | C1 | C2 | C3 | C4 |
+    |---|---|---|---|---|
+    | R1 | A | B | C | D |
+    | R2 | B | A | D | C |
+    | R3 | C | D | A | B |
+    | R4 | D | C | B | A |
+
+    **Layout 3 (randomised example, from Layout 1 by permuting rows and columns):**
+
+    | | C1 | C2 | C3 | C4 |
+    |---|---|---|---|---|
+    | R1 | C | A | D | B |
+    | R2 | A | C | B | D |
+    | R3 | D | B | A | C |
+    | R4 | B | D | C | A |
+
+    **Points to add**
+    - A square is **standard** when the first row and first column are in alphabetical order. There are **4 standard** 4 × 4 Latin squares and **576** in all (4 × 4! × 3!).
+    - In practice one standard square is chosen at random and its rows, columns and treatments are randomised.
+    - Error degrees of freedom = (4 − 1)(4 − 2) = 6.
+  "more":
+  - |
+    **In simple words:** Write A, B, C, D in a 4 by 4 grid so that no letter repeats in any row or any column, like a small Sudoku. The easiest way is to shift the letters one place in each new row.
+  - |
+    **Hook:** **A Latin square is a Sudoku with letters.** Shift by one each row: ABCD, BCDA, CDAB, DABC. Counts: 4 standard, 576 total.
+"2021-168-q5":
+  "a": |
+    **Definition:** A random variable X has a Binomial distribution with parameters n and p if
+
+    P(X = x) = C(n, x) pˣ qⁿ⁻ˣ, x = 0, 1, 2, ..., n, where q = 1 − p, 0 < p < 1.
+
+    It is the number of successes in n independent Bernoulli trials, each with success probability p. We write X ~ B(n, p).
+
+    **Mean**
+
+    E(X) = Σ x C(n, x) pˣ qⁿ⁻ˣ.
+
+    Use x C(n, x) = n C(n − 1, x − 1):
+
+    E(X) = np Σ C(n − 1, x − 1) pˣ⁻¹ qⁿ⁻ˣ = np (p + q)ⁿ⁻¹ = **np**.
+
+    **Variance**
+
+    E[X(X − 1)] = Σ x(x − 1) C(n, x) pˣ qⁿ⁻ˣ = n(n − 1)p² Σ C(n − 2, x − 2) pˣ⁻² qⁿ⁻ˣ = n(n − 1)p².
+
+    E(X²) = n(n − 1)p² + np.
+
+    Var(X) = E(X²) − [E(X)]² = n(n − 1)p² + np − n²p² = np − np² = **npq**.
+
+    **Note:** mean > variance, since q < 1.
+
+    **Shortcut:** X = X₁ + ... + Xₙ with independent Bernoulli(p) terms, each with mean p and variance pq. So E(X) = np and Var(X) = npq.
+  "steps":
+  - "**Step 1.** Write the pmf C(n,x) pˣ qⁿ⁻ˣ."
+  - "**Step 2.** For the mean, use x·C(n,x) = n·C(n−1,x−1) and pull out np."
+  - "**Step 3.** The remaining sum is (p+q)ⁿ⁻¹ = 1. So E(X) = np."
+  - "**Step 4.** For E[X(X−1)], use x(x−1)C(n,x) = n(n−1)C(n−2,x−2) to get n(n−1)p²."
+  - "**Step 5.** E(X²) = n(n−1)p² + np."
+  - "**Step 6.** Var = E(X²) − (np)² = np(1−p) = npq."
+  "more":
+  - |
+    **In simple words:** Toss a coin n times where heads comes with chance p. The number of heads follows the binomial distribution. On average you get n × p heads, and the spread (variance) is n × p × q.
+  - |
+    **Hook:** **Mean np, variance npq.** Since q is below 1, the variance is always smaller than the mean. Poisson: equal. Negative binomial: variance bigger.
+"2021-168-q6":
+  "a": |
+    **The function (read from the question paper):** f(x) = x for 0 < x < 1; f(x) = 2 − x for 1 ≤ x ≤ 2; f(x) = 0 otherwise.
+
+    **Two conditions for a p.d.f.**
+
+    **1. f(x) ≥ 0 for all x.**
+    - On (0, 1): x > 0.
+    - On [1, 2]: 2 − x ≥ 0.
+    - Elsewhere: 0.
+    So the condition holds.
+
+    **2. Total integral equals 1.**
+
+    ∫₀¹ x dx + ∫₁² (2 − x) dx
+    = [x²/2]₀¹ + [2x − x²/2]₁²
+    = 1/2 + [(4 − 2) − (2 − 1/2)]
+    = 1/2 + 1/2 = 1.
+
+    **Conclusion:** Both conditions hold, so **f(x) is a p.d.f.** It is the triangular distribution on (0, 2), which is the distribution of the sum of two independent U(0, 1) variables.
+  "steps":
+  - "**Step 1.** Check sign: x ≥ 0 on (0,1) and 2 − x ≥ 0 on [1,2]."
+  - "**Step 2.** Integrate the first piece: ∫₀¹ x dx = 1/2."
+  - "**Step 3.** Integrate the second piece: ∫₁² (2 − x) dx = [2x − x²/2] from 1 to 2 = 2 − 3/2 = 1/2."
+  - "**Step 4.** Add: 1/2 + 1/2 = 1."
+  - "**Step 5.** Both conditions are met, so f is a p.d.f."
+  "more":
+  - |
+    **In simple words:** A density must never be negative and the total area under it must be exactly 1. This one is a triangle with base 2 and height 1. Area of a triangle = half × base × height = half × 2 × 1 = 1. So it passes.
+  - |
+    **Hook:** **Two tests: never negative, area one.** Here the graph is a triangle: ½ × 2 × 1 = 1.
+"2021-168-q7":
+  "a": |
+    **Hotelling's T²** is the multivariate generalisation of Student's t² (Harold Hotelling, 1931).
+
+    **One-sample case**
+    Let x₁, ..., xₙ be a random sample from Nₚ(μ, Σ), with sample mean vector x̄ and sample covariance matrix S = [1/(n − 1)] Σ (xᵢ − x̄)(xᵢ − x̄)′.
+
+    To test H₀: μ = μ₀,
+
+    **T² = n (x̄ − μ₀)′ S⁻¹ (x̄ − μ₀).**
+
+    **Distribution under H₀:**
+
+    [(n − p) / (p(n − 1))] T² ~ F(p, n − p).
+
+    **Two-sample case**
+
+    T² = [n₁n₂/(n₁ + n₂)] (x̄₁ − x̄₂)′ Sₚ⁻¹ (x̄₁ − x̄₂), with pooled covariance Sₚ, and
+
+    [(n₁ + n₂ − p − 1) / (p(n₁ + n₂ − 2))] T² ~ F(p, n₁ + n₂ − p − 1).
+
+    **Properties**
+    - For p = 1 it reduces to t².
+    - It is invariant under non-singular linear transformations of the data.
+    - It is the likelihood ratio test for the mean vector, and T² = (n₁n₂/(n₁+n₂)) D², where D² is Mahalanobis' distance.
+  "more":
+  - |
+    **In simple words:** The t-test checks one mean. When you measure several things on each person (height, weight, blood pressure) and want to test all the means together, you use Hotelling's T². It is t² built with vectors and a covariance matrix, and it is turned into an F value to read the table.
+  - |
+    **Hook:** **T² = n × (difference)′ × S⁻¹ × (difference).** It is t² wearing matrix clothes. Converts to F with (p, n − p) degrees of freedom.
+"2021-168-q8":
+  "a": |
+    | Point | Random (probability) sampling | Non-random (non-probability) sampling |
+    |---|---|---|
+    | Selection | By chance, using random numbers or a lottery | By the judgement or convenience of the investigator |
+    | Probability of selection | Known and non-zero for every unit | Unknown |
+    | Bias | Free from personal bias | Open to selection bias |
+    | Sampling error | Can be estimated from the sample | Cannot be estimated |
+    | Inference | Estimates, confidence intervals and tests are valid | Statistical inference is not valid; results describe the sample only |
+    | Frame | Needs a sampling frame | Not essential |
+    | Cost and time | More | Less |
+    | Types | Simple random, stratified, systematic, cluster, multistage, PPS | Convenience, purposive (judgement), quota, snowball |
+    | Use | Large-scale surveys, official statistics | Pilot studies, exploratory and qualitative work |
+  "more":
+  - |
+    **In simple words:** In random sampling, chance decides who gets picked, like drawing names from a hat, so every unit has a known chance. In non-random sampling the investigator picks whoever is handy or seems suitable. Only the first kind lets you measure how far off your estimate may be.
+  - |
+    **Hook:** **Chance versus choice.** Random = lottery, error measurable. Non-random = pick and choose, error unknown.
+"2021-168-q9":
+  "a": |
+    **To show:** E(s²) = σ², where s² = [1/(n − 1)] Σ (Xᵢ − X̄)² and X₁, ..., Xₙ is a random sample from a population with mean μ and variance σ².
+
+    **Proof**
+
+    Σ (Xᵢ − X̄)² = Σ [(Xᵢ − μ) − (X̄ − μ)]²
+    = Σ (Xᵢ − μ)² − 2(X̄ − μ) Σ (Xᵢ − μ) + n(X̄ − μ)²
+    = Σ (Xᵢ − μ)² − n(X̄ − μ)², since Σ (Xᵢ − μ) = n(X̄ − μ).
+
+    Take expectations:
+    - E(Xᵢ − μ)² = σ², so E Σ (Xᵢ − μ)² = nσ².
+    - E(X̄ − μ)² = Var(X̄) = σ²/n, so n E(X̄ − μ)² = σ².
+
+    E Σ (Xᵢ − X̄)² = nσ² − σ² = (n − 1)σ².
+
+    Therefore **E(s²) = σ²**. The sample variance with divisor (n − 1) is an unbiased estimator of σ².
+
+    **Remarks**
+    - With divisor n, E[(1/n) Σ (Xᵢ − X̄)²] = [(n − 1)/n] σ², which is biased downward.
+    - In simple random sampling without replacement from a finite population, E(s²) = S², where S² = Σ (Yᵢ − Ȳ)²/(N − 1).
+  "steps":
+  - "**Step 1.** Write Xᵢ − X̄ = (Xᵢ − μ) − (X̄ − μ)."
+  - "**Step 2.** Square and sum: Σ(Xᵢ − X̄)² = Σ(Xᵢ − μ)² − n(X̄ − μ)²."
+  - "**Step 3.** E Σ(Xᵢ − μ)² = nσ²."
+  - "**Step 4.** E n(X̄ − μ)² = n · σ²/n = σ²."
+  - "**Step 5.** Subtract: E Σ(Xᵢ − X̄)² = (n − 1)σ²."
+  - "**Step 6.** Divide by (n − 1): E(s²) = σ²."
+  "more":
+  - |
+    **In simple words:** If you average squared distances from the sample's own mean, you get a number that is a bit too small, because the sample mean sits closer to the data than the true mean does. Dividing by n − 1 in place of n corrects this exactly, so on average you hit the true variance.
+  - |
+    **Hook:** **One degree of freedom is spent on x̄.** n pieces of information, minus 1 used for the mean, leaves n − 1. Hence divide by n − 1.
+"2021-168-q10":
+  "a": |
+    **Model:** Y = Xβ + u. A classical assumption is that the disturbances are uncorrelated: Cov(uₜ, uₛ) = 0 for t ≠ s, so E(uu′) = σ²I.
+
+    **Autocorrelation** (serial correlation) is the failure of this assumption: Cov(uₜ, uₛ) ≠ 0 for some t ≠ s. Then E(uu′) = σ²Ω, with Ω not the identity. It is common in time series data.
+
+    **Usual form, AR(1):** uₜ = ρuₜ₋₁ + εₜ, |ρ| < 1, with εₜ white noise.
+
+    **Causes**
+    - Inertia in economic series, omitted variables, wrong functional form, lagged effects, data smoothing or interpolation.
+
+    **Consequences for OLS**
+    1. The OLS estimator is still linear and unbiased (and consistent), but it is **no longer BLUE**. It is inefficient.
+    2. The usual formula σ²(X′X)⁻¹ for its variance is wrong. With positive autocorrelation the standard errors are usually **underestimated**.
+    3. s² is a biased estimator of σ², and R² is overstated.
+    4. So t and F tests and confidence intervals are **invalid**. Forecasts are inefficient.
+
+    **Detection**
+    - Plot of residuals against time.
+    - **Durbin–Watson test:** d = Σ (eₜ − eₜ₋₁)² / Σ eₜ² ≈ 2(1 − ρ̂). d near 2 means no autocorrelation; d near 0 positive; d near 4 negative.
+    - Breusch–Godfrey LM test, runs test, Durbin's h test (when a lagged dependent variable is present).
+
+    **Remedies**
+    - Generalised least squares: β̂ = (X′Ω⁻¹X)⁻¹X′Ω⁻¹Y.
+    - Feasible GLS: Cochrane–Orcutt or Prais–Winsten transformation with estimated ρ.
+    - Correct the model specification; use Newey–West (HAC) standard errors.
+  "more":
+  - |
+    **In simple words:** In regression we assume each error is unrelated to the others. With data over time this often fails: a high error this month tends to be followed by a high error next month. The fitted line is still right on average, but the standard errors and tests can no longer be trusted.
+  - |
+    **Hook:** **Errors that remember.** Test: **Durbin–Watson, d ≈ 2(1 − ρ)**; 2 is good, 0 and 4 are trouble. Cure: **GLS / Cochrane–Orcutt**.
+"2021-168-q11":
+  "a": |
+    **Quadratic form:** A homogeneous polynomial of the second degree in n variables x₁, ..., xₙ:
+
+    **Q(x) = x′Ax = Σᵢ Σⱼ aᵢⱼ xᵢ xⱼ,**
+
+    where x = (x₁, ..., xₙ)′ and A = (aᵢⱼ) is a real **symmetric** n × n matrix, called the matrix of the quadratic form. The rank of A is the rank of the form.
+
+    **Example:** Q = 2x₁² + 3x₂² + 4x₁x₂ has matrix A = [[2, 2], [2, 3]].
+
+    **Classification** (for all x ≠ 0)
+    - Positive definite: Q > 0 (all eigenvalues > 0).
+    - Positive semi-definite: Q ≥ 0 (eigenvalues ≥ 0, at least one zero).
+    - Negative definite, negative semi-definite: similarly.
+    - Indefinite: Q takes both signs.
+
+    **In statistics:** sums of squares are quadratic forms. If x ~ N(0, I) and A is idempotent of rank r, then x′Ax ~ χ²(r).
+
+    ---
+
+    **This entry also answers Question 20 of the paper (4 marks), which is missing from the question list: "Describe spectral decomposition of a symmetric matrix."**
+
+    **Theorem:** Let A be a real symmetric n × n matrix. Then
+    1. all eigenvalues λ₁, ..., λₙ of A are real;
+    2. eigenvectors of distinct eigenvalues are orthogonal, and an orthonormal set of n eigenvectors p₁, ..., pₙ can be chosen;
+    3. with P = [p₁, ..., pₙ] (orthogonal, P′P = PP′ = I) and Λ = diag(λ₁, ..., λₙ),
+
+    **A = PΛP′ = λ₁p₁p₁′ + λ₂p₂p₂′ + ... + λₙpₙpₙ′.**
+
+    This is the spectral decomposition. Each pᵢpᵢ′ is a projection matrix of rank 1.
+
+    **Consequences**
+    - P′AP = Λ: A is diagonalised by an orthogonal matrix.
+    - tr(A) = Σ λᵢ, |A| = Π λᵢ, rank(A) = number of non-zero eigenvalues.
+    - Aᵏ = PΛᵏP′; A⁻¹ = PΛ⁻¹P′ if all λᵢ ≠ 0; A^(1/2) = PΛ^(1/2)P′ for a positive semi-definite A.
+    - With y = P′x, x′Ax = Σ λᵢyᵢ². So the nature of a quadratic form is read from the signs of the eigenvalues.
+    - A symmetric idempotent matrix has eigenvalues 0 and 1 only, so rank = trace.
+
+    **Example:** A = [[2, 1], [1, 2]]. Eigenvalues 3 and 1, with eigenvectors (1, 1)′/√2 and (1, −1)′/√2.
+
+    A = 3 · ½[[1, 1], [1, 1]] + 1 · ½[[1, −1], [−1, 1]].
+
+    **Use in statistics:** principal component analysis is the spectral decomposition of the covariance matrix.
+  "more":
+  - |
+    **In simple words:** A quadratic form is an expression where every term has degree two, like 2x² + 4xy + 3y². It can always be written neatly as x′Ax with a symmetric matrix A. Spectral decomposition says any symmetric matrix can be broken into its eigenvalues times simple projection pieces made from its eigenvectors.
+  - |
+    **Hook:** **Q = x′Ax.** Sign of Q for all x is read from the eigenvalues. Spectral decomposition: **A = PΛP′ = Σ λᵢ pᵢpᵢ′**, a matrix as a sum of "eigenvalue × eigen-direction".
+"2021-168-q12":
+  "a": |
+    **(i) Matrix:** a rectangular array of mn numbers (or elements of a field) arranged in m rows and n columns, written A = (aᵢⱼ), of order m × n. If m = n it is a square matrix.
+
+    **(ii) Idempotent matrix:** a square matrix A such that **A² = A**.
+    - Its eigenvalues are 0 or 1.
+    - rank(A) = trace(A).
+    - I − A is also idempotent.
+    - Example: the hat matrix H = X(X′X)⁻¹X′ in regression; also [[1, 0], [0, 0]].
+
+    **(iii) Rank of a matrix:** the maximum number of linearly independent rows (equivalently, columns) of the matrix. Equivalently, it is the order of the largest non-zero minor.
+    - rank(A) ≤ min(m, n); rank(A) = rank(A′) = rank(A′A).
+    - Example: [[1, 2], [2, 4]] has rank 1.
+
+    ---
+
+    **This entry also answers Question 21 of the paper (4 marks), which is missing from the question list: "State Cayley–Hamilton theorem. Also, using Cayley–Hamilton theorem, compute A⁻¹ in terms of powers of A."**
+
+    **Statement:** Every square matrix satisfies its own characteristic equation. If the characteristic polynomial of an n × n matrix A is
+
+    |λI − A| = λⁿ + c₁λⁿ⁻¹ + ... + cₙ₋₁λ + cₙ,
+
+    then
+
+    **Aⁿ + c₁Aⁿ⁻¹ + ... + cₙ₋₁A + cₙI = 0.**
+
+    **A⁻¹ in terms of powers of A**
+
+    Here cₙ = (−1)ⁿ|A|. If A is non-singular, cₙ ≠ 0. Multiply the equation by A⁻¹:
+
+    Aⁿ⁻¹ + c₁Aⁿ⁻² + ... + cₙ₋₁I + cₙA⁻¹ = 0.
+
+    Hence
+
+    **A⁻¹ = −(1/cₙ) [Aⁿ⁻¹ + c₁Aⁿ⁻² + ... + cₙ₋₁I].**
+
+    **Special cases**
+    - 2 × 2: λ² − (tr A)λ + |A| = 0, so A⁻¹ = [(tr A)I − A] / |A|.
+    - 3 × 3: λ³ − c₁′λ² + c₂′λ − |A| = 0, where c₁′ = tr A and c₂′ = sum of principal 2 × 2 minors. So A⁻¹ = [A² − (tr A)A + c₂′I] / |A|.
+
+    **Example:** A = [[1, 2], [3, 4]]. tr A = 5, |A| = −2. A² − 5A − 2I = 0, so A⁻¹ = (A − 5I)/2 = [[−2, 1], [1.5, −0.5]].
+  "steps":
+  - "**Step 1.** Find the characteristic equation |λI − A| = 0."
+  - "**Step 2.** Replace λ by A and the constant by constant × I. By Cayley–Hamilton the result is the zero matrix."
+  - "**Step 3.** Multiply through by A⁻¹."
+  - "**Step 4.** Move the A⁻¹ term to one side and divide by the constant term."
+  - "**Step 5.** Example: A = [[1,2],[3,4]] gives A² − 5A − 2I = 0, then A − 5I − 2A⁻¹ = 0, so A⁻¹ = (A − 5I)/2."
+  "more":
+  - |
+    **In simple words:** A matrix is a table of numbers in rows and columns. An idempotent matrix is one that does not change when multiplied by itself. Rank is the number of rows that carry real, non-repeated information. Cayley–Hamilton says a matrix obeys its own characteristic equation, and that equation can be rearranged to give the inverse.
+  - |
+    **Hook:** **Idempotent: A² = A, rank = trace.** Cayley–Hamilton: "a matrix swallows its own equation". For 2 × 2: **A⁻¹ = (tr A · I − A)/|A|**.
+"2021-168-q13":
+  "a": |
+    Let {Xₙ, n = 0, 1, 2, ...} be a Markov chain with state space S = {1, 2, ...}.
+
+    **Transition probability:** pᵢⱼ = P(Xₙ₊₁ = j | Xₙ = i), the probability of moving from state i to state j in one step. If it does not depend on n, the chain is **homogeneous**.
+
+    **Transition probability matrix (t.p.m.):** the square matrix
+
+    P = (pᵢⱼ), with rows for the present state and columns for the next state.
+
+    **Properties**
+    1. pᵢⱼ ≥ 0 for all i, j.
+    2. Each row sums to 1: Σⱼ pᵢⱼ = 1.
+
+    A matrix with these two properties is a **stochastic matrix**. If the columns also sum to 1 it is doubly stochastic.
+
+    **n-step transitions:** P⁽ⁿ⁾ = Pⁿ (Chapman–Kolmogorov equations: P⁽ᵐ⁺ⁿ⁾ = P⁽ᵐ⁾P⁽ⁿ⁾).
+
+    **Example (two-state weather chain):**
+
+    | | Rain | Dry |
+    |---|---|---|
+    | Rain | 0.7 | 0.3 |
+    | Dry | 0.4 | 0.6 |
+
+    A Markov chain is fully described by its initial distribution and its t.p.m.
+  "more":
+  - |
+    **In simple words:** It is a table that tells the chance of jumping from each state to every other state in one step. Each row is a "from" state, so each row must add up to 1, because the process has to go somewhere.
+  - |
+    **Hook:** **Rows are "from", columns are "to", every row sums to 1.** n steps ahead? Raise the matrix to the power n.
+"2021-168-q14":
+  "a": |
+    **Ergodic theorem for Markov chains**
+
+    Let {Xₙ} be an **irreducible, aperiodic, positive recurrent** (that is, ergodic) Markov chain with transition probabilities pᵢⱼ. Then:
+
+    1. The limits **πⱼ = lim (n → ∞) pᵢⱼ⁽ⁿ⁾** exist and are **independent of the initial state i**.
+    2. πⱼ > 0 and Σⱼ πⱼ = 1.
+    3. π = (πⱼ) is the **unique stationary distribution**: it is the unique solution of πⱼ = Σᵢ πᵢ pᵢⱼ (that is, π = πP) with Σ πⱼ = 1.
+    4. **πⱼ = 1/μⱼ**, where μⱼ is the mean recurrence time of state j.
+
+    **Remarks**
+    - A finite, irreducible, aperiodic chain is always ergodic.
+    - In matrix form, Pⁿ tends to a matrix whose rows are all equal to π.
+    - **Time-average form:** the proportion of time the chain spends in state j converges to πⱼ with probability 1; and (1/n) Σ f(Xₖ) → Σⱼ f(j)πⱼ. Time averages equal space averages.
+    - If the chain is irreducible and aperiodic but null recurrent or transient, pᵢⱼ⁽ⁿ⁾ → 0.
+
+    **General statement (Birkhoff):** for a stationary ergodic process {Xₜ} with E|X| finite, the time average (1/n) Σ Xₜ converges almost surely to the ensemble mean E(X).
+  "more":
+  - |
+    **In simple words:** If a chain can get from anywhere to anywhere, does not move in a fixed rhythm, and keeps coming back in finite average time, then after a long time it forgets where it started. The chance of finding it in each state settles to a fixed value, and that value is 1 divided by the average return time.
+  - |
+    **Hook:** **Long run forgets the start.** Conditions **I-A-P**: **I**rreducible, **A**periodic, **P**ositive recurrent. Result: pᵢⱼ⁽ⁿ⁾ → πⱼ = 1/μⱼ, and π = πP.
+"2021-168-q15":
+  "a": |
+    **To show:** if E(X) = α, then E(X − t)² is minimum when t = α.
+
+    **Proof**
+
+    E(X − t)² = E[(X − α) + (α − t)]²
+    = E(X − α)² + 2(α − t) E(X − α) + (α − t)²
+    = Var(X) + (α − t)², since E(X − α) = 0.
+
+    Var(X) does not depend on t, and (α − t)² ≥ 0 with equality only when t = α.
+
+    Hence E(X − t)² is least when **t = α**, and the minimum value is **Var(X) = σ²**.
+
+    **Alternative (calculus):** g(t) = E(X²) − 2tα + t². g′(t) = −2α + 2t = 0 gives t = α; g″(t) = 2 > 0, so it is a minimum.
+
+    **Meaning:** the mean square deviation is least when taken about the mean. (The mean absolute deviation E|X − t| is least about the median.)
+  "steps":
+  - "**Step 1.** Insert α: X − t = (X − α) + (α − t)."
+  - "**Step 2.** Square and take expectation: E(X − α)² + 2(α − t)E(X − α) + (α − t)²."
+  - "**Step 3.** The middle term is zero because E(X − α) = 0."
+  - "**Step 4.** So E(X − t)² = σ² + (α − t)²."
+  - "**Step 5.** This is smallest when (α − t)² = 0, that is t = α. Minimum value σ²."
+  "more":
+  - |
+    **In simple words:** If you measure how far X is from some fixed number t, squared and averaged, the answer is smallest when t is the mean. Any other t adds an extra penalty equal to the square of its distance from the mean.
+  - |
+    **Hook:** **E(X − t)² = variance + (mean − t)².** Variance plus bias squared. The second part vanishes only at the mean. Squares love the mean; absolute values love the median.
+"2021-168-q16":
+  "a": |
+    **Population:** uniform on (μ − √3σ, μ + √3σ).
+
+    **Population moments**
+
+    For U(a, b): mean = (a + b)/2 and variance = (b − a)²/12.
+
+    Here a = μ − √3σ and b = μ + √3σ.
+
+    - Mean = (a + b)/2 = **μ**.
+    - Variance = (2√3σ)²/12 = 12σ²/12 = **σ²**.
+
+    So E(X) = μ and E(X²) = σ² + μ².
+
+    **Sample moments**
+
+    m₁′ = X̄ = (1/n) Σ Xᵢ, m₂′ = (1/n) Σ Xᵢ².
+
+    **Method of moments:** equate.
+
+    μ = X̄
+    σ² + μ² = (1/n) Σ Xᵢ²
+
+    **Estimators**
+
+    **μ̂ = X̄**
+
+    **σ̂² = (1/n) Σ Xᵢ² − X̄² = (1/n) Σ (Xᵢ − X̄)²**, so **σ̂ = √[(1/n) Σ (Xᵢ − X̄)²]**.
+
+    That is, μ is estimated by the sample mean and σ by the sample standard deviation (divisor n).
+
+    **Check:** the estimated range is (X̄ − √3 s, X̄ + √3 s).
+  "steps":
+  - "**Step 1.** Mean of U(a,b) = (a+b)/2 = μ."
+  - "**Step 2.** Variance = (b−a)²/12 = (2√3σ)²/12 = σ²."
+  - "**Step 3.** First equation: μ = X̄."
+  - "**Step 4.** Second equation: σ² + μ² = (1/n)ΣXᵢ²."
+  - "**Step 5.** Solve: σ̂² = (1/n)ΣXᵢ² − X̄² = (1/n)Σ(Xᵢ − X̄)²."
+  - "**Step 6.** So μ̂ = X̄ and σ̂ = sample standard deviation."
+  "more":
+  - |
+    **In simple words:** This uniform distribution was written so that its mean is exactly μ and its standard deviation is exactly σ. The method of moments says: set population mean = sample mean and population variance = sample variance. So μ is estimated by the sample mean and σ by the sample standard deviation.
+  - |
+    **Hook:** **Width 2√3σ gives variance σ².** Because (2√3σ)²/12 = σ². Then match: mean to x̄, variance to s².
+"2021-168-q17":
+  "a": |
+    **Answer: T⁺ = 10, T⁻ = 5, T = 5.**
+
+    This is the **Wilcoxon signed-rank test** for H₀: Median = 5.
+
+    | Observation x | d = x − 5 | \|d\| | Rank of \|d\| | Sign |
+    |---|---|---|---|---|
+    | 6 | +1 | 1 | 1 | + |
+    | 10 | +5 | 5 | 4 | + |
+    | 3 | −2 | 2 | 2 | − |
+    | 5 | 0 | discarded | | |
+    | 2 | −3 | 3 | 3 | − |
+    | 12 | +7 | 7 | 5 | + |
+
+    The observation equal to 5 gives d = 0 and is dropped. Effective n = 5.
+
+    - **T⁺** = sum of ranks of positive differences = 1 + 4 + 5 = **10**
+    - **T⁻** = sum of ranks of negative differences = 2 + 3 = **5**
+    - **T** = min(T⁺, T⁻) = **5**
+
+    **Check:** T⁺ + T⁻ = n(n + 1)/2 = 5 × 6/2 = 15. Correct.
+
+    **Decision (extra):** for n = 5 the two-sided 5% critical value does not exist (the smallest possible T is 0 with probability 2/32 = 0.0625). So H₀ cannot be rejected; the data are consistent with a median of 5.
+  "steps":
+  - "**Step 1.** Differences from 5: 6→+1, 10→+5, 3→−2, 5→0, 2→−3, 12→+7."
+  - "**Step 2.** Drop the zero. n = 5."
+  - "**Step 3.** Absolute values 1, 5, 2, 3, 7 get ranks 1, 4, 2, 3, 5."
+  - "**Step 4.** Positive ranks: 1 + 4 + 5 = 10 = T⁺."
+  - "**Step 5.** Negative ranks: 2 + 3 = 5 = T⁻."
+  - "**Step 6.** T = smaller of the two = 5. Check: 10 + 5 = 15 = 5×6/2."
+  "more":
+  - |
+    **In simple words:** Subtract 5 from each number. Throw away the zero. Rank the differences by size, ignoring signs. Add the ranks of the plus ones (10) and of the minus ones (5). The smaller total, 5, is the test statistic.
+  - |
+    **Hook:** **Subtract, drop zeros, rank sizes, sum by sign.** Check that T⁺ + T⁻ = n(n+1)/2. Here 10 + 5 = 15.
+"2021-168-q18":
+  "a": |
+    **Weibull distribution** (two-parameter): a continuous random variable X has a Weibull distribution with scale α > 0 and shape β > 0 if
+
+    **f(x) = (β/α) (x/α)^(β−1) exp[−(x/α)^β], x > 0.**
+
+    Distribution function: F(x) = 1 − exp[−(x/α)^β]. Hazard rate: h(x) = (β/α)(x/α)^(β−1), which is increasing for β > 1, constant for β = 1 (exponential) and decreasing for β < 1.
+
+    **Moments**
+
+    E(Xʳ) = ∫₀^∞ xʳ (β/α)(x/α)^(β−1) exp[−(x/α)^β] dx.
+
+    Put y = (x/α)^β. Then x = α y^(1/β) and dy = (β/α)(x/α)^(β−1) dx.
+
+    E(Xʳ) = αʳ ∫₀^∞ y^(r/β) e^(−y) dy = **αʳ Γ(1 + r/β)**.
+
+    **Mean:** E(X) = **α Γ(1 + 1/β)**.
+
+    **Variance:** E(X²) = α² Γ(1 + 2/β), so
+
+    Var(X) = **α² { Γ(1 + 2/β) − [Γ(1 + 1/β)]² }**.
+
+    **Special cases:** β = 1 gives the exponential with mean α and variance α². β = 2 gives the Rayleigh distribution.
+
+    **Use:** life testing and reliability, since its failure rate can rise or fall.
+
+    ---
+
+    **This entry also answers Question 19 of the paper (4 marks), which is missing from the question list: "Define χ², t and F distributions."**
+
+    **Chi-square:** If Z₁, ..., Zₙ are independent N(0, 1) variables, then χ² = Z₁² + ... + Zₙ² has the chi-square distribution with n degrees of freedom.
+    - p.d.f.: f(x) = [1/(2^(n/2) Γ(n/2))] x^(n/2 − 1) e^(−x/2), x > 0.
+    - Mean n, variance 2n. It is Gamma with shape n/2 and scale 2.
+
+    **Student's t:** If Z ~ N(0, 1) and V ~ χ²(n) are independent, then t = Z / √(V/n) has the t distribution with n degrees of freedom.
+    - p.d.f.: f(t) = [1/(√n B(1/2, n/2))] (1 + t²/n)^(−(n+1)/2), −∞ < t < ∞.
+    - Mean 0 (n > 1), variance n/(n − 2) (n > 2). Symmetric; tends to N(0, 1) as n grows. For n = 1 it is the Cauchy distribution.
+
+    **Snedecor's F:** If U ~ χ²(m) and V ~ χ²(n) are independent, then F = (U/m)/(V/n) has the F distribution with (m, n) degrees of freedom.
+    - p.d.f.: f(F) = [(m/n)^(m/2) / B(m/2, n/2)] F^(m/2 − 1) (1 + mF/n)^(−(m+n)/2), F > 0.
+    - Mean n/(n − 2) for n > 2.
+
+    **Relations:** t²(n) = F(1, n); 1/F(m, n) = F(n, m); m·F(m, n) → χ²(m) as n → ∞.
+  "steps":
+  - "**Step 1.** Write E(Xʳ) as an integral with the Weibull density."
+  - "**Step 2.** Substitute y = (x/α)^β, so x = α y^(1/β) and the density part becomes e^(−y) dy."
+  - "**Step 3.** E(Xʳ) = αʳ ∫ y^(r/β) e^(−y) dy = αʳ Γ(1 + r/β)."
+  - "**Step 4.** Mean: put r = 1, giving α Γ(1 + 1/β)."
+  - "**Step 5.** Second moment: put r = 2, giving α² Γ(1 + 2/β)."
+  - "**Step 6.** Variance = α²[Γ(1 + 2/β) − Γ²(1 + 1/β)]."
+  "more":
+  - |
+    **In simple words:** The Weibull is the most used distribution for "how long until it breaks". Its shape number decides whether things fail more often as they age or less often. The mean and variance come out as gamma functions. Chi-square is a sum of squared standard normals, t is a normal divided by the root of a chi-square average, and F is a ratio of two chi-square averages.
+  - |
+    **Hook:** **E(Xʳ) = αʳ Γ(1 + r/β).** One formula gives both mean (r = 1) and variance (r = 2). Family tree: **χ² = ΣZ², t = Z/√(χ²/n), F = (χ²/m)/(χ²/n), t² = F(1, n).**
+"2021-168-q20":
+  "a": |
+    **Numbering note:** this is Question 22 of the paper. As read from the paper: "Let X̄ₙ be the mean of a random sample of size n from a population with mean μ and variance σ². Show that X̄ₙ converges stochastically to μ, if σ² is finite."
+
+    **To prove:** X̄ₙ → μ in probability, that is, for every ε > 0, P(|X̄ₙ − μ| ≥ ε) → 0 as n → ∞.
+
+    **Proof**
+
+    X₁, ..., Xₙ are independent with E(Xᵢ) = μ and Var(Xᵢ) = σ².
+
+    - E(X̄ₙ) = (1/n) Σ E(Xᵢ) = μ.
+    - Var(X̄ₙ) = (1/n²) Σ Var(Xᵢ) = σ²/n.
+
+    **Chebyshev's inequality:** for any random variable Y with finite variance, P(|Y − E(Y)| ≥ ε) ≤ Var(Y)/ε².
+
+    Apply it to Y = X̄ₙ:
+
+    P(|X̄ₙ − μ| ≥ ε) ≤ σ²/(nε²).
+
+    Since σ² is finite, the right side tends to 0 as n → ∞. Hence
+
+    lim P(|X̄ₙ − μ| ≥ ε) = 0, or lim P(|X̄ₙ − μ| < ε) = 1.
+
+    So **X̄ₙ converges stochastically (in probability) to μ**. This is the **weak law of large numbers** (Chebyshev's form).
+
+    **Remarks**
+    - It shows that X̄ₙ is a consistent estimator of μ.
+    - Khinchine's theorem gives the same result for i.i.d. variables with only a finite mean.
+    - A sufficient condition for consistency in general: E(Tₙ) → θ and Var(Tₙ) → 0.
+  "steps":
+  - "**Step 1.** E(X̄ₙ) = μ."
+  - "**Step 2.** Var(X̄ₙ) = σ²/n."
+  - "**Step 3.** Chebyshev: P(|X̄ₙ − μ| ≥ ε) ≤ Var(X̄ₙ)/ε² = σ²/(nε²)."
+  - "**Step 4.** Let n → ∞. Since σ² is finite, the bound → 0."
+  - "**Step 5.** Therefore X̄ₙ → μ in probability."
+  "more":
+  - |
+    **In simple words:** The sample mean has the right average, and its spread shrinks like σ²/n. Chebyshev's inequality says the chance of being far from the centre is at most (variance)/(distance²). As n grows that bound goes to zero, so the sample mean is almost sure to be close to the true mean.
+  - |
+    **Hook:** **Variance σ²/n, then Chebyshev.** Bound = σ²/(nε²) → 0. This is the weak law of large numbers in two lines.
+"2021-168-q21":
+  "a": |
+    **Numbering note:** this is Question 23 of the paper.
+
+    **Set-up**
+    - Sample 1: X₁, ..., X_{n₁} from N(μ₁, σ²). Sample 2: Y₁, ..., Y_{n₂} from N(μ₂, σ²). The samples are independent, with common unknown variance σ².
+    - Sample means X̄, Ȳ. Sample variances s₁² = Σ(Xᵢ − X̄)²/(n₁ − 1), s₂² = Σ(Yⱼ − Ȳ)²/(n₂ − 1).
+
+    **Step 1: distribution of X̄ − Ȳ**
+
+    X̄ ~ N(μ₁, σ²/n₁) and Ȳ ~ N(μ₂, σ²/n₂), independent. So
+
+    X̄ − Ȳ ~ N(μ₁ − μ₂, σ²(1/n₁ + 1/n₂)),
+
+    Z = [(X̄ − Ȳ) − (μ₁ − μ₂)] / [σ √(1/n₁ + 1/n₂)] ~ N(0, 1).
+
+    **Step 2: pooled variance**
+
+    (n₁ − 1)s₁²/σ² ~ χ²(n₁ − 1) and (n₂ − 1)s₂²/σ² ~ χ²(n₂ − 1), independent. By the additive property,
+
+    V = [(n₁ − 1)s₁² + (n₂ − 1)s₂²]/σ² ~ χ²(n₁ + n₂ − 2).
+
+    Define the pooled estimator **Sₚ² = [(n₁ − 1)s₁² + (n₂ − 1)s₂²]/(n₁ + n₂ − 2)**. Then V = (n₁ + n₂ − 2)Sₚ²/σ².
+
+    **Step 3: pivotal quantity**
+
+    In normal samples the means are independent of the variances, so Z and V are independent. Hence
+
+    t = Z / √[V/(n₁ + n₂ − 2)] = **[(X̄ − Ȳ) − (μ₁ − μ₂)] / [Sₚ √(1/n₁ + 1/n₂)] ~ t(n₁ + n₂ − 2).**
+
+    σ cancels, so t is a pivot.
+
+    **Step 4: the interval**
+
+    P(−t_{α/2} ≤ t ≤ t_{α/2}) = 1 − α, where t_{α/2} is the upper α/2 point of t with ν = n₁ + n₂ − 2 degrees of freedom.
+
+    Solving the inequality for μ₁ − μ₂, the 100(1 − α)% confidence interval is
+
+    **(X̄ − Ȳ) ± t_{α/2, n₁+n₂−2} · Sₚ √(1/n₁ + 1/n₂).**
+
+    **Remarks**
+    - If the interval contains 0, H₀: μ₁ = μ₂ is not rejected at level α.
+    - If the variances are not equal, Welch's approximation is used.
+
+    **Illustration:** n₁ = 10, n₂ = 12, X̄ − Ȳ = 4, Sₚ = 5. ν = 20, t₀.₀₂₅ = 2.086. Half-width = 2.086 × 5 × √(1/10 + 1/12) = 2.086 × 5 × 0.428 = 4.47. Interval: (−0.47, 8.47).
+  "steps":
+  - "**Step 1.** X̄ − Ȳ is normal with mean μ₁ − μ₂ and variance σ²(1/n₁ + 1/n₂). Standardise to get Z."
+  - "**Step 2.** Add the two chi-squares: (n₁ + n₂ − 2)Sₚ²/σ² ~ χ² with n₁ + n₂ − 2 d.f."
+  - "**Step 3.** Z and Sₚ² are independent. Form t = Z/√(χ²/d.f.). σ cancels."
+  - "**Step 4.** t = [(X̄ − Ȳ) − (μ₁ − μ₂)] / [Sₚ√(1/n₁ + 1/n₂)] ~ t(n₁ + n₂ − 2)."
+  - "**Step 5.** Write P(−t_{α/2} ≤ t ≤ t_{α/2}) = 1 − α."
+  - "**Step 6.** Rearrange for μ₁ − μ₂: (X̄ − Ȳ) ± t_{α/2} Sₚ√(1/n₁ + 1/n₂)."
+  "more":
+  - |
+    **In simple words:** We want a range for the gap between two population means using two small samples. The gap between the sample means is our best guess. We pool the two sample variances into one estimate of the common variance. Dividing gives a t value, and the t table tells how many standard errors to go either side.
+  - |
+    **Hook:** **Difference ± t × pooled SE.** Pool the variances, add the reciprocals of the sample sizes, use **n₁ + n₂ − 2** degrees of freedom.
+"2021-168-q22":
+  "a": |
+    **Numbering note:** this is Question 24 of the paper. As read from the paper: f(x, λ) = λˣ(1 − λ)^(1−x), x = 0, 1; 0 < λ < 1. Test H₀: λ = λ₀ against H₁: λ = λ₁ (take λ₁ > λ₀).
+
+    **Wald's SPRT**
+
+    Fix strengths α (type I) and β (type II). Constants: **A = (1 − β)/α**, **B = β/(1 − α)**.
+
+    After m observations, the likelihood ratio is
+
+    L_m = Π f(xᵢ, λ₁)/f(xᵢ, λ₀) = (λ₁/λ₀)^r · [(1 − λ₁)/(1 − λ₀)]^(m − r), where **r = Σ xᵢ** is the number of successes so far.
+
+    **Rule:** at each stage m
+    - if L_m ≥ A, stop and **reject H₀**;
+    - if L_m ≤ B, stop and **accept H₀**;
+    - if B < L_m < A, **take one more observation**.
+
+    **In logs**
+
+    ln L_m = r ln(λ₁/λ₀) + (m − r) ln[(1 − λ₁)/(1 − λ₀)]
+    = r · ln[λ₁(1 − λ₀)/(λ₀(1 − λ₁))] − m · ln[(1 − λ₀)/(1 − λ₁)].
+
+    Let
+    - g = ln[λ₁(1 − λ₀)/(λ₀(1 − λ₁))] (positive when λ₁ > λ₀),
+    - c = ln[(1 − λ₀)/(1 − λ₁)].
+
+    Continue sampling while ln B < r g − m c < ln A, that is while
+
+    **a_m < r < r_m**, where
+
+    **a_m = (ln B)/g + m·(c/g)** (acceptance number), **r_m = (ln A)/g + m·(c/g)** (rejection number).
+
+    **Decision**
+    - r ≥ r_m: reject H₀.
+    - r ≤ a_m: accept H₀.
+    - otherwise continue.
+
+    **Graph:** plot r against m. The boundaries are two **parallel straight lines** with common slope s = c/g and intercepts h₁ = (ln A)/g (positive) and h₀ = (ln B)/g (negative). Sampling goes on while the path stays between the lines.
+
+    **OC function:** L(λ) ≈ (Aʰ − 1)/(Aʰ − Bʰ), where h satisfies λ(λ₁/λ₀)ʰ + (1 − λ)[(1 − λ₁)/(1 − λ₀)]ʰ = 1.
+
+    **ASN:** E(m) ≈ [L(λ) ln B + (1 − L(λ)) ln A] / E(z), with E(z) = λ ln(λ₁/λ₀) + (1 − λ) ln[(1 − λ₁)/(1 − λ₀)].
+
+    **Numerical illustration:** λ₀ = 0.5, λ₁ = 0.7, α = β = 0.05. A = 19, B = 1/19; ln A = 2.944. g = ln(0.7 × 0.5/(0.5 × 0.3)) = ln 2.333 = 0.847. c = ln(0.5/0.3) = 0.511. Slope = 0.603; intercepts ±3.48. Continue while 0.603m − 3.48 < r < 0.603m + 3.48.
+  "steps":
+  - "**Step 1.** Fix α and β. Compute A = (1−β)/α and B = β/(1−α)."
+  - "**Step 2.** Write the likelihood ratio after m observations: (λ₁/λ₀)^r [(1−λ₁)/(1−λ₀)]^(m−r), r = Σxᵢ."
+  - "**Step 3.** Take logs: ln L = r·g − m·c with g = ln[λ₁(1−λ₀)/(λ₀(1−λ₁))], c = ln[(1−λ₀)/(1−λ₁)]."
+  - "**Step 4.** Continue while ln B < r·g − m·c < ln A."
+  - "**Step 5.** Divide by g (> 0): (ln B)/g + m c/g < r < (ln A)/g + m c/g."
+  - "**Step 6.** Reject H₀ when r reaches the upper line; accept when r falls to the lower line."
+  "more":
+  - |
+    **In simple words:** In a sequential test you do not fix the sample size. You take one observation at a time and keep a running score. If the score climbs above an upper limit you reject the null; if it drops below a lower limit you accept it; otherwise you take another observation. For yes/no data the score is just the number of successes, compared with two parallel lines.
+  - |
+    **Hook:** **Two parallel lines and a wandering path.** A = (1 − β)/α on top, B = β/(1 − α) below. Count successes r; cross the top line: reject, cross the bottom: accept.
+"2021-168-q23":
+  "a": |
+    **Numbering note:** this is Question 25 of the paper: for a resolvable BIBD with parameters v, b, r, k, λ, show that **b ≥ v + r − 1** (Bose's inequality).
+
+    **Definitions**
+    - A BIBD has v treatments in b blocks of size k; each treatment occurs r times; each pair occurs together in λ blocks. bk = vr and λ(v − 1) = r(k − 1).
+    - It is **resolvable** if the b blocks can be divided into **r sets (replications)**, each containing every treatment exactly once. Each set has v/k = n blocks, so v = nk and b = nr.
+
+    **Proof**
+
+    Let N be the v × b incidence matrix (nᵢⱼ = 1 if treatment i is in block j, else 0).
+
+    **(1) rank(N) = v.**
+    NN′ = (r − λ)I + λJ, where J is the v × v matrix of ones. Its determinant is
+
+    |NN′| = [r + λ(v − 1)] (r − λ)^(v−1) = rk (r − λ)^(v−1).
+
+    Since k < v, we have r > λ, so |NN′| ≠ 0. Hence rank(N) = rank(NN′) = v.
+
+    **(2) The columns of N satisfy r − 1 independent linear relations.**
+    Arrange the columns by replication sets S₁, S₂, ..., S_r. Within one set every treatment appears exactly once, so the sum of the columns in each set is the vector **1** of all ones:
+
+    Σ_{j ∈ S₁} N_j = Σ_{j ∈ S₂} N_j = ... = Σ_{j ∈ S_r} N_j = **1**.
+
+    So for t = 2, ..., r:
+
+    Σ_{j ∈ S₁} N_j − Σ_{j ∈ S_t} N_j = 0.
+
+    These are r − 1 linear relations among the b columns. They are independent, because the t-th relation involves the columns of S_t, which occur in no other relation.
+
+    **(3) Conclusion.**
+    The dimension of the null space of N is at least r − 1, so
+
+    rank(N) ≤ b − (r − 1).
+
+    With rank(N) = v:
+
+    v ≤ b − r + 1, that is **b ≥ v + r − 1**.
+
+    **Remarks**
+    - This is stronger than Fisher's inequality b ≥ v.
+    - When b = v + r − 1, the design is **affine resolvable**: any two blocks from different replications meet in k²/v treatments.
+    - **Example:** v = 4, b = 6, r = 3, k = 2, λ = 1 with replications {12, 34}, {13, 24}, {14, 23}. Here v + r − 1 = 6 = b.
+  "steps":
+  - "**Step 1.** Resolvable: blocks split into r replications, each containing every treatment once."
+  - "**Step 2.** Incidence matrix N (v × b). NN′ = (r − λ)I + λJ has determinant rk(r − λ)^(v−1) ≠ 0, so rank N = v."
+  - "**Step 3.** In each replication the block columns add up to the all-ones vector."
+  - "**Step 4.** Subtract replication t from replication 1 for t = 2,...,r: r − 1 independent linear relations among the columns."
+  - "**Step 5.** So rank N ≤ b − (r − 1)."
+  - "**Step 6.** Combine: v ≤ b − r + 1, hence b ≥ v + r − 1."
+  "more":
+  - |
+    **In simple words:** A resolvable design is one where the blocks can be grouped into complete rounds, each round using every treatment once. Because every round adds up to the same thing (each treatment once), the block columns are not all independent: there are r − 1 hidden ties among them. Counting independent columns gives b − (r − 1) ≥ v.
+  - |
+    **Hook:** **Each replication sums to the all-ones vector.** r equal sums give r − 1 ties. rank v ≤ b − (r − 1). Fisher says b ≥ v; Bose adds r − 1 for resolvable designs.
+"2021-168-q24":
+  "a": |
+    **Numbering note:** this is Question 26 of the paper.
+
+    ## (a) Joint, marginal and conditional p.d.f.
+
+    Let X = (X₁, ..., Xₚ)′ be a continuous random vector.
+
+    **Joint p.d.f.:** a function f(x₁, ..., xₚ) such that
+    - f ≥ 0,
+    - ∫...∫ f(x₁, ..., xₚ) dx₁...dxₚ = 1,
+    - P(X ∈ A) = ∫_A f dx for any region A.
+    Equivalently f = ∂ᵖF/∂x₁...∂xₚ, where F is the joint distribution function.
+
+    **Marginal p.d.f.:** the p.d.f. of a subset of the variables, obtained by integrating out the others. Partition X = (X⁽¹⁾, X⁽²⁾) with q and p − q components:
+
+    f₁(x⁽¹⁾) = ∫...∫ f(x⁽¹⁾, x⁽²⁾) dx⁽²⁾.
+
+    For two variables: f_X(x) = ∫ f(x, y) dy.
+
+    **Conditional p.d.f.:** the p.d.f. of X⁽¹⁾ given X⁽²⁾ = x⁽²⁾:
+
+    f(x⁽¹⁾ | x⁽²⁾) = f(x⁽¹⁾, x⁽²⁾) / f₂(x⁽²⁾), provided f₂(x⁽²⁾) > 0.
+
+    **Independence:** X⁽¹⁾ and X⁽²⁾ are independent if and only if f(x⁽¹⁾, x⁽²⁾) = f₁(x⁽¹⁾) f₂(x⁽²⁾).
+
+    ## (b) Lack of memory property
+
+    A non-negative random variable X has the lack of memory (memoryless) property if
+
+    **P(X > s + t | X > s) = P(X > t)** for all s, t ≥ 0,
+
+    equivalently P(X > s + t) = P(X > s) P(X > t). The remaining life does not depend on the age already attained.
+
+    - **Discrete:** the **geometric distribution**, P(X = x) = qˣp, x = 0, 1, 2, .... Here P(X ≥ k) = qᵏ, so P(X ≥ s + t | X ≥ s) = q^(s+t)/q^s = qᵗ.
+    - **Continuous:** the **exponential distribution**, f(x) = θe^(−θx), x > 0. Here P(X > x) = e^(−θx), so P(X > s + t | X > s) = e^(−θt).
+
+    These are the only discrete and continuous distributions with this property.
+
+    ## (c) Multivariate normal distribution
+
+    A p-component random vector X has the (non-singular) multivariate normal distribution Nₚ(μ, Σ) if its p.d.f. is
+
+    **f(x) = (2π)^(−p/2) |Σ|^(−1/2) exp{ −½ (x − μ)′ Σ⁻¹ (x − μ) }**, x ∈ Rᵖ,
+
+    where μ = E(X) is the mean vector and Σ = E(X − μ)(X − μ)′ is the positive definite covariance matrix.
+
+    **General definition:** X is multivariate normal if every linear combination a′X is univariate normal.
+
+    **Properties**
+    - Characteristic function: φ(t) = exp(it′μ − ½ t′Σt).
+    - Linear transforms: AX + b ~ N(Aμ + b, AΣA′).
+    - Marginal and conditional distributions are normal.
+    - Zero covariance implies independence.
+    - (X − μ)′Σ⁻¹(X − μ) ~ χ²(p).
+  "more":
+  - |
+    **In simple words:** The joint density describes several variables together. The marginal density of one variable is what is left when you integrate the others away. The conditional density is the joint divided by the marginal of what you already know. "Lack of memory" means the future wait does not depend on how long you have already waited; only the geometric and exponential distributions behave so. The multivariate normal is the bell curve in many dimensions.
+  - |
+    **Hook:** **Marginal = integrate out. Conditional = joint ÷ marginal.** Memoryless pair: **G**eometric and **E**xponential ("a used bulb is as good as new"). MVN exponent: −½ (x − μ)′Σ⁻¹(x − μ).
+"2021-168-q25":
+  "a": |
+    **Numbering note:** this is Question 27 of the paper: in Y = Xβ + U with U ~ Nₙ(0, σ²Iₙ), derive an unbiased estimator for σ².
+
+    **Model:** Y is n × 1, X is n × k of rank k, β is k × 1.
+
+    **Step 1: OLS estimator and residuals**
+
+    β̂ = (X′X)⁻¹X′Y. Residual vector e = Y − Xβ̂ = [I − X(X′X)⁻¹X′]Y = **MY**, where
+
+    M = I − X(X′X)⁻¹X′.
+
+    **Step 2: properties of M**
+    - M′ = M (symmetric).
+    - M² = M (idempotent).
+    - MX = X − X(X′X)⁻¹X′X = 0.
+
+    So e = M(Xβ + U) = **MU**.
+
+    **Step 3: residual sum of squares**
+
+    e′e = U′M′MU = U′MU.
+
+    **Step 4: expectation**
+
+    E(e′e) = E(U′MU) = E[tr(U′MU)] = E[tr(MUU′)] = tr[M E(UU′)] = σ² tr(M).
+
+    tr(M) = tr(Iₙ) − tr[X(X′X)⁻¹X′] = n − tr[(X′X)⁻¹X′X] = n − tr(I_k) = **n − k**.
+
+    Therefore **E(e′e) = (n − k)σ²**.
+
+    **Step 5: the estimator**
+
+    **σ̂² = s² = e′e/(n − k) = (Y − Xβ̂)′(Y − Xβ̂)/(n − k)**
+
+    satisfies E(s²) = σ². It is an unbiased estimator of σ².
+
+    **Further results under normality**
+    - e′e/σ² = U′MU/σ² ~ χ²(n − k), because M is idempotent of rank n − k.
+    - β̂ and s² are independent, since (X′X)⁻¹X′ · M = 0.
+    - Var(s²) = 2σ⁴/(n − k).
+    - The maximum likelihood estimator e′e/n is biased; s² is the UMVUE.
+    - Computing form: e′e = Y′Y − β̂′X′Y.
+  "steps":
+  - "**Step 1.** β̂ = (X′X)⁻¹X′Y; residuals e = MY with M = I − X(X′X)⁻¹X′."
+  - "**Step 2.** M is symmetric and idempotent, and MX = 0. So e = MU."
+  - "**Step 3.** e′e = U′MU."
+  - "**Step 4.** E(U′MU) = σ² tr(M), using E(UU′) = σ²I and tr(AB) = tr(BA)."
+  - "**Step 5.** tr(M) = n − k."
+  - "**Step 6.** So E(e′e) = (n − k)σ², and s² = e′e/(n − k) is unbiased for σ²."
+  "more":
+  - |
+    **In simple words:** After fitting the regression, add up the squared residuals. On average that total equals σ² times (number of observations minus number of coefficients fitted), because each coefficient uses up one piece of information. So divide the residual sum of squares by n − k to get a fair estimate of σ².
+  - |
+    **Hook:** **σ̂² = RSS/(n − k).** The trick: e = MU with M idempotent, and trace(M) = n − k. "Lose one degree of freedom per parameter."

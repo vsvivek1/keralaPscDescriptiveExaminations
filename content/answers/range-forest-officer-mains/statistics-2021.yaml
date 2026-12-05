@@ -1,0 +1,724 @@
+2021-151-q1:
+  a: |
+    **Harmonic mean (HM)** is the reciprocal of the arithmetic mean of the reciprocals of the observations.
+
+    For n non-zero values x₁, x₂, …, xₙ:
+
+    **HM = n / (1/x₁ + 1/x₂ + … + 1/xₙ)**
+
+    For a frequency distribution: HM = N / Σ(f/x), where N = Σf.
+
+    - Used for averaging **rates and ratios** such as speed, price per unit.
+    - AM ≥ GM ≥ HM for positive values.
+  more:
+    - |
+      **In simple words:** Flip every number upside down, take the ordinary average, and flip the result back. That is the harmonic mean.
+    - |
+      **Example:** You drive to a town at 40 km/h and return at 60 km/h. Average speed is not 50. It is HM = 2 / (1/40 + 1/60) = **48 km/h**, because you spend more time at the slower speed.
+
+      **Hook:** "Speed questions = Harmonic mean."
+
+2021-151-q2:
+  a: |
+    **Regression** is the statistical method of finding the **average relationship** between a dependent variable (Y) and one or more independent variables (X), so that the value of Y can be **estimated or predicted** from known values of X.
+
+    - Simple linear regression line of Y on X: **Y = a + bX**, where b = regression coefficient = r·σy/σx.
+    - The term was introduced by **Sir Francis Galton**.
+    - The line is fitted by the principle of least squares.
+  more:
+    - |
+      **In simple words:** Correlation tells you whether two things move together. Regression goes one step further and gives you the equation to predict one from the other.
+    - |
+      **Example:** From data on tree girth (X) and timber volume (Y), a regression line lets a forester predict volume just by measuring girth.
+
+      **Hook:** Correlation = "are they friends?" Regression = "if one moves 1 step, how many steps does the other move?"
+
+2021-151-q3:
+  a: |
+    **Addition theorem of probability (two events):**
+
+    For any two events A and B,
+
+    **P(A ∪ B) = P(A) + P(B) − P(A ∩ B)**
+
+    That is, the probability that at least one of A or B occurs equals the sum of their probabilities minus the probability that both occur.
+
+    **Special case:** if A and B are mutually exclusive, P(A ∩ B) = 0, so P(A ∪ B) = P(A) + P(B).
+  more:
+    - |
+      **In simple words:** When you add P(A) and P(B), the overlap gets counted twice. So subtract it once.
+    - |
+      **Example:** Draw one card. P(King or Heart) = 4/52 + 13/52 − 1/52 = **16/52**. The King of Hearts was counted in both groups, so it is removed once.
+
+      **Hook:** "Add both, take away the both."
+
+2021-151-q4:
+  a: |
+    A continuous random variable X is said to follow a **normal distribution** with mean μ and variance σ² if its probability density function is
+
+    **f(x) = [1 / (σ√(2π))] · e^(−(x−μ)² / 2σ²)**, −∞ < x < ∞, −∞ < μ < ∞, σ > 0.
+
+    Written as **X ~ N(μ, σ²)**.
+
+    - Bell shaped, symmetric about μ; mean = median = mode.
+    - Z = (X − μ)/σ follows the standard normal N(0, 1).
+  more:
+    - |
+      **In simple words:** It is the bell curve. Most values crowd around the average and very few are far away on either side.
+    - |
+      **Hook: the 68–95–99.7 rule.** About 68% of values lie within 1σ of the mean, 95% within 2σ and 99.7% within 3σ. Heights of trees in an even-aged plantation are a typical example.
+
+2021-151-q5:
+  a: |
+    **Sufficient conditions for consistency:**
+
+    An estimator Tₙ (based on a sample of size n) is a **consistent estimator** of θ if, as n → ∞,
+
+    1. **E(Tₙ) → θ** (it is unbiased, at least in the limit), and
+    2. **Var(Tₙ) → 0**.
+
+    These conditions are sufficient, not necessary. They follow from Chebyshev's inequality.
+  more:
+    - |
+      **In simple words:** As the sample grows, the estimator should aim at the true value and its scatter should shrink to nothing. Then it is sure to land on the truth.
+    - |
+      **Example:** Sample mean x̄. E(x̄) = μ and Var(x̄) = σ²/n, which goes to 0 as n grows. So x̄ is consistent for μ.
+
+      **Hook:** "Right target, shrinking spread."
+
+2021-151-q6:
+  a: |
+    In testing a null hypothesis H₀ against an alternative H₁, two wrong decisions are possible.
+
+    | Error | Meaning | Probability |
+    |---|---|---|
+    | **Type I** | Rejecting H₀ when H₀ is true | **α = P(reject H₀ / H₀ true)** |
+    | **Type II** | Accepting H₀ when H₀ is false (H₁ true) | **β = P(accept H₀ / H₁ true)** |
+
+    - α is called the **size of the test** or **level of significance**.
+    - **1 − β** is the **power of the test**.
+    - If W is the critical region: α = P(x ∈ W / H₀), β = P(x ∉ W / H₁).
+    - For fixed sample size, reducing α increases β; so α is fixed and β is minimised.
+  more:
+    - |
+      **In simple words:** Type I is a false alarm. Type II is a missed catch. α and β are just the chances of making these two mistakes.
+    - |
+      **Court-room hook:** H₀ = "the accused is innocent".
+      - Type I: punishing an innocent person (α).
+      - Type II: letting a guilty person go free (β).
+
+      Courts keep α very small, just as statisticians fix α at 5% or 1%.
+
+2021-151-q7:
+  a: |
+    **Moment estimators** are obtained by equating sample moments to the corresponding population moments.
+
+    Properties (any two):
+
+    1. **Consistent:** under general conditions, moment estimators converge to the true parameter values as n → ∞, because sample moments are consistent for population moments.
+    2. **Asymptotically normal:** for large n, their distribution is approximately normal.
+    3. **Generally less efficient:** they are usually not the most efficient estimators; maximum likelihood estimators normally have smaller variance.
+    4. **May be biased:** they need not be unbiased (for example, the moment estimator of σ² in a normal population, Σ(x − x̄)²/n, is biased).
+    5. **Simple to compute**, and useful as starting values for other methods.
+  more:
+    - |
+      **In simple words:** Moment estimators are quick and easy, and they get close to the truth with large samples. But they are not always the sharpest tool available.
+    - |
+      **Hook: "CAN but not best."** Consistent, Asymptotically Normal, but Not always efficient or unbiased. Think of them as a good first sketch; MLE is the finished drawing.
+
+2021-151-q8:
+  a: |
+    **Skewness** means lack of symmetry in a distribution. Karl Pearson's coefficient measures it using the gap between mean and mode.
+
+    **Sk = (Mean − Mode) / Standard deviation**
+
+    When the mode is ill-defined, using the empirical relation Mean − Mode = 3(Mean − Median):
+
+    **Sk = 3(Mean − Median) / Standard deviation**
+
+    Interpretation:
+    - Sk = 0: symmetric distribution.
+    - Sk > 0: positively skewed (long tail to the right).
+    - Sk < 0: negatively skewed (long tail to the left).
+    - It is a pure number; the first form usually lies between −1 and +1, the second between −3 and +3.
+  more:
+    - |
+      **In simple words:** It tells you which side the tail of the curve stretches to, and by how much, by checking how far the mean has been pulled away from the peak.
+    - |
+      **Example:** Incomes in a village: most earn little, a few earn a lot. The few big values pull the mean to the right of the mode, so Sk is positive.
+
+      **Hook:** "The mean follows the tail."
+
+2021-151-q9:
+  a: |
+    **Definition:** If Z₁, Z₂, …, Zₙ are n **independent standard normal variates**, then the sum of their squares
+
+    **χ² = Z₁² + Z₂² + … + Zₙ²**
+
+    follows the **chi-square distribution with n degrees of freedom**.
+
+    **p.d.f.:** f(χ²) = [1 / (2^(n/2) Γ(n/2))] · e^(−χ²/2) · (χ²)^((n/2)−1), 0 < χ² < ∞.
+
+    Properties:
+    - Mean = **n**, variance = **2n**.
+    - Positively skewed; tends to normal as n becomes large.
+    - Additive: the sum of independent chi-square variates is chi-square with the degrees of freedom added.
+  more:
+    - |
+      **In simple words:** Take n independent bell-curve values, square each and add them up. The total behaves as chi-square with n degrees of freedom.
+    - |
+      **Hook:** "Squares of normals, summed." Since every square is positive, chi-square can never be negative, and its mean equals its degrees of freedom. It is the engine behind goodness-of-fit and variance tests.
+
+2021-151-q10:
+  a: |
+    **Poisson distribution:** P(X = x) = e^(−λ) λ^x / x!, x = 0, 1, 2, …
+
+    **Mean:**
+
+    E(X) = Σ x · e^(−λ) λ^x / x! (x from 0 to ∞)
+
+    The x = 0 term is zero, and x/x! = 1/(x−1)!, so
+
+    E(X) = e^(−λ) Σ λ^x / (x−1)! (x from 1 to ∞)
+    = λ e^(−λ) Σ λ^(x−1) / (x−1)!
+    = λ e^(−λ) · e^λ
+
+    **E(X) = λ**
+
+    So the mean of the Poisson distribution is its parameter λ.
+  steps:
+    - "**Step 1. Write the definition.** E(X) = sum over x of x times P(X = x) = Σ x · e^(−λ) λ^x / x!, x = 0 to ∞."
+    - "**Step 2. Drop the zero term and cancel x.** The x = 0 term contributes nothing. For x ≥ 1, x / x! = 1 / (x−1)!. So E(X) = e^(−λ) Σ λ^x / (x−1)!."
+    - "**Step 3. Pull out one λ.** λ^x = λ · λ^(x−1). So E(X) = λ e^(−λ) Σ λ^(x−1) / (x−1)!."
+    - "**Step 4. Recognise the exponential series.** Put y = x − 1. Σ λ^y / y! (y = 0 to ∞) = e^λ."
+    - "**Step 5. Finish.** E(X) = λ e^(−λ) e^λ = λ. Mean of Poisson = λ."
+  more:
+    - |
+      **In simple words:** λ is the average number of events you expect. The algebra just confirms that the name fits: the long-run average count really is λ.
+    - |
+      **Example:** If a forest road sees on average 3 elephant crossings a night, crossings follow Poisson with λ = 3, and both the mean and the variance are 3.
+
+      **Hook:** "Poisson: mean = variance = λ."
+
+2021-151-q11:
+  a: |
+    *The fractions in the printed question are unreadable in the scanned paper. The method is shown with the assumed values P(A) = 1/2, P(B) = 1/3 and P(A ∩ B) = 1/4; put in the actual values the same way.*
+
+    **Formulas:**
+    - P(A/B) = P(A ∩ B) / P(B)
+    - P(A/Bᶜ) = P(A ∩ Bᶜ) / P(Bᶜ) = [P(A) − P(A ∩ B)] / [1 − P(B)]
+
+    **Working:**
+    - P(A/B) = (1/4) / (1/3) = **3/4**
+    - P(A ∩ Bᶜ) = 1/2 − 1/4 = 1/4; P(Bᶜ) = 1 − 1/3 = 2/3
+    - P(A/Bᶜ) = (1/4) / (2/3) = **3/8**
+  steps:
+    - "**Step 1. Write conditional probability.** P(A/B) = P(A ∩ B) / P(B). This is the chance of A when we already know B has happened."
+    - "**Step 2. Substitute.** With the assumed values, P(A/B) = (1/4) ÷ (1/3) = 3/4."
+    - "**Step 3. Find the part of A outside B.** A splits into the part inside B and the part outside B, so P(A ∩ Bᶜ) = P(A) − P(A ∩ B) = 1/2 − 1/4 = 1/4."
+    - "**Step 4. Find P(Bᶜ).** P(Bᶜ) = 1 − P(B) = 1 − 1/3 = 2/3."
+    - "**Step 5. Divide.** P(A/Bᶜ) = (1/4) ÷ (2/3) = 3/8."
+  more:
+    - |
+      **In simple words:** A conditional probability shrinks the world to the cases where the given event happened, then asks what share of that smaller world is A.
+    - |
+      **Check:** P(A) should equal P(A/B)·P(B) + P(A/Bᶜ)·P(Bᶜ) = (3/4)(1/3) + (3/8)(2/3) = 1/4 + 1/4 = 1/2. It matches, so the answers are consistent. Use this check in the exam with the real numbers.
+
+2021-151-q12:
+  a: |
+    Given f(x) = 3x², 0 < x < 1.
+
+    P(X < a) = P(X > a) and the two add up to 1, so **P(X < a) = 1/2**. (a is the median.)
+
+    P(X < a) = ∫₀ᵃ 3x² dx = [x³]₀ᵃ = a³
+
+    a³ = 1/2
+
+    **a = (1/2)^(1/3) ≈ 0.794**
+  steps:
+    - "**Step 1. Read the condition.** P(X < a) + P(X > a) = 1 for a continuous variable. If the two are equal, each is 1/2."
+    - "**Step 2. Integrate the density.** P(X < a) = integral from 0 to a of 3x² dx = a³."
+    - "**Step 3. Set equal to 1/2.** a³ = 1/2."
+    - "**Step 4. Solve.** a = cube root of 0.5 = 0.7937, about 0.794."
+    - "**Step 5. Check.** 0.794³ = 0.5, and a lies between 0 and 1, so it is valid."
+  more:
+    - |
+      **In simple words:** You are asked for the point that cuts the area under the curve into two equal halves. That point is the median.
+    - |
+      **Why it is not 0.5:** the density 3x² is small near 0 and large near 1, so most of the probability sits on the right. The halfway point of the area is pushed right, to about 0.79.
+
+2021-151-q13:
+  a: |
+    For testing a **simple** H₀: θ = θ₀ against a **simple** H₁: θ = θ₁, the best test is the **most powerful (MP) test**: among all tests of size α, it has the largest power (1 − β).
+
+    It is given by the **Neyman–Pearson lemma**.
+
+    Let L₀ and L₁ be the likelihood functions of the sample under H₀ and H₁. The **best critical region (BCR)** W of size α is
+
+    **W = {x : L₁ / L₀ ≥ k}** (equivalently L₀/L₁ ≤ 1/k),
+
+    where the constant k is chosen so that **P(x ∈ W / H₀) = α**.
+
+    Procedure:
+    1. Write L₀ and L₁.
+    2. Form the ratio L₁/L₀ and simplify the inequality L₁/L₀ ≥ k into a condition on a statistic (for example x̄ ≥ c).
+    3. Fix c using the size condition α.
+
+    Any other critical region of the same size has power less than or equal to that of W.
+  more:
+    - |
+      **In simple words:** Reject H₀ for exactly those samples that are far more likely under H₁ than under H₀. That choice catches a false H₀ most often for a fixed false-alarm rate.
+    - |
+      **Example:** For N(μ, 1) with H₀: μ = 0 against H₁: μ = 1, the ratio L₁/L₀ grows with x̄, so the best test is "reject when x̄ ≥ c", with c = 1.645/√n at the 5% level.
+
+      **Hook:** "NP lemma = Likelihood ratio decides."
+
+2021-151-q14:
+  a: |
+    **Purpose:** to test whether a normal population has a specified variance σ₀².
+
+    **Hypotheses:** H₀: σ² = σ₀² against H₁: σ² ≠ σ₀² (or > or <).
+
+    **Assumptions:** random sample of size n; observations independent; population normal.
+
+    **Test statistic:**
+
+    **χ² = Σ(xᵢ − x̄)² / σ₀² = (n − 1)s² / σ₀²**, where s² = Σ(xᵢ − x̄)²/(n − 1).
+
+    Under H₀ it follows chi-square with **(n − 1) degrees of freedom**.
+
+    **Decision at level α:**
+    - H₁: σ² > σ₀² → reject H₀ if χ² > χ²(α, n−1).
+    - H₁: σ² < σ₀² → reject if χ² < χ²(1−α, n−1).
+    - H₁: σ² ≠ σ₀² → reject if χ² > χ²(α/2) or χ² < χ²(1−α/2).
+
+    For large n (> 30), √(2χ²) − √(2n − 3) is treated as a standard normal variate.
+  more:
+    - |
+      **In simple words:** Compare the spread seen in the sample with the spread claimed for the population. If the ratio is too big or too small to be chance, the claim is rejected.
+    - |
+      **Example:** A machine is claimed to fill packets with variance 4 g². A sample of 10 gives s² = 9. χ² = 9 × 9/4 = 20.25, more than the table value 16.92 (9 d.f., 5%), so the claim is rejected.
+
+      **Hook:** "Variance test → chi-square, d.f. = n − 1."
+
+2021-151-q15:
+  a: |
+    The **method of moments** was introduced by **Karl Pearson**. It estimates parameters by equating **population moments** to the corresponding **sample moments**.
+
+    **Procedure:** Let the population have k unknown parameters θ₁, …, θₖ.
+    1. Find the first k population raw moments μ′ᵣ = E(Xʳ), r = 1, …, k, as functions of the parameters.
+    2. Compute the sample raw moments m′ᵣ = (1/n) Σ xᵢʳ.
+    3. Set **μ′ᵣ = m′ᵣ** for r = 1, …, k.
+    4. Solve these k equations; the solutions are the moment estimators.
+
+    **Example:** For N(μ, σ²): μ′₁ = μ and μ′₂ = σ² + μ². Equating gives μ̂ = x̄ and σ̂² = (1/n)Σxᵢ² − x̄² = (1/n)Σ(xᵢ − x̄)².
+
+    **Merits:** simple, gives consistent and asymptotically normal estimators.
+    **Demerits:** usually less efficient than MLE; cannot be used when moments do not exist (for example, Cauchy).
+  more:
+    - |
+      **In simple words:** Assume the sample looks like the population. Make the sample average equal the theoretical average, the sample average of squares equal the theoretical one, and solve for the unknowns.
+    - |
+      **Example:** For Poisson(λ), the first population moment is λ and the first sample moment is x̄. So λ̂ = x̄ in one line.
+
+      **Hook:** "Match the moments, solve the equations."
+
+2021-151-q16:
+  a: |
+    **Gauss–Markov theorem**
+
+    Consider the linear model **Y = Xβ + ε**, where
+    - E(ε) = 0,
+    - errors have **equal variance** σ² and are **uncorrelated** (Var(ε) = σ²I),
+    - X is a fixed matrix of full rank.
+
+    Then the **least squares estimator β̂ = (X′X)⁻¹X′Y** is the **Best Linear Unbiased Estimator (BLUE)** of β.
+
+    That is, among all estimators that are linear in Y and unbiased, the least squares estimator has the **minimum variance**. More generally, the BLUE of any estimable linear function l′β is l′β̂.
+
+    Note: normality of errors is **not** required for the theorem.
+  more:
+    - |
+      **In simple words:** If the errors are fair (zero on average), equally noisy and unrelated, then the ordinary least squares line is the most precise unbiased straight-line rule you can make.
+    - |
+      **Hook: BLUE.** **B**est (least variance), **L**inear (in Y), **U**nbiased, **E**stimator. Remember "OLS is BLUE under Gauss–Markov."
+
+2021-151-q17:
+  a: |
+    Analysis of variance (ANOVA) is valid under these basic assumptions:
+
+    1. **Normality:** the observations (errors) in each group come from normal populations.
+    2. **Homogeneity of variance (homoscedasticity):** all populations have the same variance σ².
+    3. **Independence:** the observations are independent of one another; errors are independently distributed.
+    4. **Additivity:** the various effects (treatment, block, error) are additive, as in the model yᵢⱼ = μ + αᵢ + εᵢⱼ.
+    5. **Random sampling:** samples are drawn at random and treatments are allotted to units at random.
+
+    So the errors εᵢⱼ are independently and identically distributed N(0, σ²).
+
+    When assumptions fail, transformations (log, square root, arc sine) or non-parametric tests are used.
+  more:
+    - |
+      **In simple words:** The groups must be bell shaped, equally spread, not influencing each other, and the effects must simply add up. Then the F test can be trusted.
+    - |
+      **Hook: "NIHA".** **N**ormal, **I**ndependent, **H**omogeneous variance, **A**dditive effects. In field trials, randomisation takes care of independence.
+
+2021-151-q19:
+  a: |
+    *Reading of the question (print is broken in the scan): X₁, X₂ are independent Poisson(λ) observations. Reject H₀: λ = 1 in favour of H₁: λ = 2 whenever X₁ + X₂ ≥ 2.*
+
+    **Key fact:** S = X₁ + X₂ follows **Poisson(2λ)**.
+
+    **Size (α)** = P(S ≥ 2 / λ = 1), where S ~ Poisson(2)
+    = 1 − P(S = 0) − P(S = 1)
+    = 1 − e⁻²(1 + 2) = 1 − 3e⁻² = 1 − 0.4060
+    **α ≈ 0.594**
+
+    **Power (1 − β)** = P(S ≥ 2 / λ = 2), where S ~ Poisson(4)
+    = 1 − e⁻⁴(1 + 4) = 1 − 5e⁻⁴ = 1 − 0.0916
+    **Power ≈ 0.908**
+
+    (So β = 0.092.)
+  steps:
+    - "**Step 1. Distribution of the sum.** The sum of independent Poisson variables is Poisson with the parameters added. So S = X₁ + X₂ is Poisson with mean 2λ."
+    - "**Step 2. Define size.** Size = probability of rejecting H₀ when H₀ is true = P(S ≥ 2) when λ = 1, that is when S is Poisson(2)."
+    - "**Step 3. Compute size.** P(S ≥ 2) = 1 − P(0) − P(1) = 1 − e⁻²(1 + 2) = 1 − 3 × 0.1353 = 0.594."
+    - "**Step 4. Define power.** Power = probability of rejecting H₀ when H₁ is true = P(S ≥ 2) when λ = 2, that is when S is Poisson(4)."
+    - "**Step 5. Compute power.** P(S ≥ 2) = 1 − e⁻⁴(1 + 4) = 1 − 5 × 0.0183 = 0.908."
+  more:
+    - |
+      **In simple words:** Size is how often the test raises a false alarm. Power is how often it correctly catches the change. Both are found by computing the same rejection probability under the two values of λ.
+    - |
+      **What the numbers say:** the test catches λ = 2 about 91% of the time, but it also wrongly rejects λ = 1 about 59% of the time. A very high α like this shows the cut-off "2 or more" is too easy; a larger cut-off would lower α at the cost of power.
+
+2021-151-q20:
+  a: |
+    **Standard deviation (σ)** is the positive square root of the mean of squared deviations from the arithmetic mean.
+
+    **Merits (any four):**
+    1. **Rigidly defined** and based on **all observations**.
+    2. **Suitable for further algebraic treatment** (for example, the combined SD of groups can be found).
+    3. **Least affected by sampling fluctuations** among measures of dispersion.
+    4. Squaring removes the sign problem, so it is mathematically sound (unlike mean deviation, which ignores signs).
+    5. It is the basis of correlation, regression, sampling theory and tests of significance; used in the coefficient of variation.
+
+    **Demerits (any three):**
+    1. **Difficult to calculate and understand** compared with range or quartile deviation.
+    2. **Gives more weight to extreme values**, since deviations are squared.
+    3. **Cannot be calculated for open-end classes**.
+    4. It is in the units of the data, so distributions in different units cannot be compared directly (CV is needed).
+  more:
+    - |
+      **In simple words:** SD is the most trusted measure of spread because it uses every value and works well in formulas. Its price is harder arithmetic and sensitivity to outliers.
+    - |
+      **Hook:** Merits "**RAFT**": **R**igidly defined, **A**ll values used, **F**luctuation least, **T**reatment algebraic. Demerits "**HEO**": **H**ard to compute, **E**xtremes over-weighted, **O**pen-end classes fail.
+
+2021-151-q21:
+  a: |
+    The **principle of least squares** (Legendre, Gauss) states that the **best fitting curve** to a set of data is the one for which the **sum of squares of the deviations** of the observed values from the fitted values is **minimum**.
+
+    For points (xᵢ, yᵢ), i = 1, …, n, and a line y = a + bx, the error at each point is eᵢ = yᵢ − (a + bxᵢ). Choose a and b to minimise
+
+    **E = Σ(yᵢ − a − bxᵢ)²**
+
+    Setting ∂E/∂a = 0 and ∂E/∂b = 0 gives the **normal equations**:
+
+    - Σy = na + bΣx
+    - Σxy = aΣx + bΣx²
+
+    Solving: **b = [nΣxy − ΣxΣy] / [nΣx² − (Σx)²]**, **a = ȳ − b x̄**.
+
+    The same principle fits parabolas (three normal equations) and other curves, and gives the regression lines. By the Gauss–Markov theorem, least squares estimators are BLUE.
+  steps:
+    - "**Step 1. Define the error.** For each point, error = observed y minus fitted y = yᵢ − (a + bxᵢ)."
+    - "**Step 2. Form the sum of squares.** E = Σ(yᵢ − a − bxᵢ)². Squaring stops positive and negative errors cancelling."
+    - "**Step 3. Minimise.** Differentiate E with respect to a and b and set each to zero."
+    - "**Step 4. Get the normal equations.** Σy = na + bΣx and Σxy = aΣx + bΣx²."
+    - "**Step 5. Solve.** b = [nΣxy − ΣxΣy] / [nΣx² − (Σx)²] and a = ȳ − b x̄. This gives the line of best fit."
+  more:
+    - |
+      **In simple words:** Draw the line so that the total of the squared vertical gaps between the points and the line is as small as it can be.
+    - |
+      **Picture:** Imagine each point tied to the line by a spring. The line settles where the total spring tension (squared stretch) is least.
+
+      **Hook:** "Least squares = smallest sum of squared misses."
+
+2021-151-q22:
+  a: |
+    **Paired t test** is used to test the difference between two means when the two samples are **dependent (paired)**, for example the same units measured before and after a treatment.
+
+    **Hypotheses:** H₀: μ_d = 0 (no difference) against H₁: μ_d ≠ 0 (or > 0, < 0).
+
+    **Assumptions:** the n pairs are a random sample; the differences dᵢ = xᵢ − yᵢ are normally distributed; pairs are independent of each other.
+
+    **Procedure:**
+    1. Find dᵢ = xᵢ − yᵢ for each pair.
+    2. d̄ = Σdᵢ/n.
+    3. s² = Σ(dᵢ − d̄)²/(n − 1).
+    4. **t = d̄ / (s/√n)**, which follows Student's t with **(n − 1) degrees of freedom** under H₀.
+
+    **Decision:** reject H₀ at level α if |t| > t(α/2, n−1) for a two-sided test.
+
+    **Advantage:** pairing removes unit-to-unit variation, so the test is more sensitive than the independent two-sample t test.
+  more:
+    - |
+      **In simple words:** When the same subjects are measured twice, look only at each subject's change. Then test whether the average change is really different from zero.
+    - |
+      **Example:** Height growth of 10 seedlings before and after applying a fertiliser. Work with the 10 differences, not 20 separate values; d.f. = 9.
+
+      **Hook:** "Paired = one sample of differences."
+
+2021-151-q23:
+  a: |
+    **One-way ANOVA** tests whether the means of k populations (treatments) are equal, when data are classified by **one factor** only.
+
+    **Model:** yᵢⱼ = μ + αᵢ + εᵢⱼ, i = 1…k, j = 1…nᵢ; εᵢⱼ ~ independent N(0, σ²).
+
+    **Hypotheses:** H₀: μ₁ = μ₂ = … = μₖ against H₁: at least two means differ.
+
+    **Assumptions:** normality, equal variances, independence, additivity.
+
+    **Computation:** Let N = Σnᵢ, Tᵢ = total of ith group, G = grand total.
+    - Correction factor **CF = G²/N**
+    - **Total SS (TSS) = ΣΣyᵢⱼ² − CF**
+    - **Treatment SS (SST) = Σ(Tᵢ²/nᵢ) − CF**
+    - **Error SS (SSE) = TSS − SST**
+
+    **ANOVA table:**
+
+    | Source | d.f. | SS | MS | F |
+    |---|---|---|---|---|
+    | Between treatments | k − 1 | SST | MST = SST/(k − 1) | F = MST/MSE |
+    | Within (error) | N − k | SSE | MSE = SSE/(N − k) | |
+    | Total | N − 1 | TSS | | |
+
+    **Decision:** under H₀, F follows the F distribution with (k − 1, N − k) d.f. Reject H₀ if calculated F > table F at level α. If significant, compare pairs of means using the critical difference: CD = t × √(2MSE/n).
+
+    **Use:** this is the analysis of the Completely Randomised Design.
+  steps:
+    - "**Step 1. State the hypotheses.** H₀: all k treatment means are equal. H₁: at least one differs."
+    - "**Step 2. Find totals.** Compute each treatment total Tᵢ, the grand total G and N. Correction factor CF = G²/N."
+    - "**Step 3. Split the variation.** TSS = sum of squares of all observations − CF. SST = Σ(Tᵢ²/nᵢ) − CF. SSE = TSS − SST."
+    - "**Step 4. Mean squares.** MST = SST/(k − 1) and MSE = SSE/(N − k)."
+    - "**Step 5. F ratio and decision.** F = MST/MSE with (k − 1, N − k) d.f. If F is greater than the table value, reject H₀: the treatments differ."
+  more:
+    - |
+      **In simple words:** Split the total variation into "between groups" and "within groups". If the between part is much bigger than the within part, the groups really differ.
+    - |
+      **Example:** Three fertilisers tried on 5 plots each (k = 3, N = 15). d.f. are 2 and 12. If F = 6.2 and the table value is 3.89, the fertilisers differ significantly.
+
+      **Hook:** "F = signal / noise."
+
+2021-151-q24:
+  a: |
+    **Statement (Bayes' theorem):** Let E₁, E₂, …, Eₙ be **mutually exclusive and exhaustive** events with P(Eᵢ) > 0, and let A be any event with P(A) > 0 that can occur along with one of the Eᵢ. Then
+
+    **P(Eᵢ/A) = P(Eᵢ) P(A/Eᵢ) / Σⱼ P(Eⱼ) P(A/Eⱼ)**, i = 1, 2, …, n.
+
+    **Proof:**
+
+    Since the Eᵢ are exhaustive and mutually exclusive, A can be written as the union of disjoint events:
+
+    A = (A ∩ E₁) ∪ (A ∩ E₂) ∪ … ∪ (A ∩ Eₙ)
+
+    By the addition theorem for mutually exclusive events,
+
+    P(A) = Σⱼ P(A ∩ Eⱼ)
+
+    By the multiplication theorem, P(A ∩ Eⱼ) = P(Eⱼ) P(A/Eⱼ). So
+
+    **P(A) = Σⱼ P(Eⱼ) P(A/Eⱼ)** … (1) (total probability)
+
+    By the definition of conditional probability,
+
+    P(Eᵢ/A) = P(A ∩ Eᵢ) / P(A) = P(Eᵢ) P(A/Eᵢ) / P(A) … (2)
+
+    Substituting (1) in (2):
+
+    **P(Eᵢ/A) = P(Eᵢ) P(A/Eᵢ) / Σⱼ P(Eⱼ) P(A/Eⱼ)**. Hence proved.
+
+    **Terms:** P(Eᵢ) are **prior** probabilities, P(A/Eᵢ) are **likelihoods**, P(Eᵢ/A) are **posterior** probabilities.
+  steps:
+    - "**Step 1. Set up.** E₁ to Eₙ are mutually exclusive and exhaustive causes. A is an observed event."
+    - "**Step 2. Split A.** A = (A ∩ E₁) ∪ … ∪ (A ∩ Eₙ), and these pieces do not overlap."
+    - "**Step 3. Total probability.** P(A) = Σ P(A ∩ Eⱼ) = Σ P(Eⱼ) P(A/Eⱼ), using the multiplication theorem."
+    - "**Step 4. Conditional probability.** P(Eᵢ/A) = P(A ∩ Eᵢ) / P(A) = P(Eᵢ) P(A/Eᵢ) / P(A)."
+    - "**Step 5. Substitute.** Replace P(A) by the sum from Step 3 to get Bayes' formula."
+  more:
+    - |
+      **In simple words:** Bayes' theorem works backwards. You know how likely each cause is to produce a result; after seeing the result, it tells you how likely each cause was.
+    - |
+      **Example:** Nursery A supplies 60% of seedlings with 2% defective; nursery B supplies 40% with 5% defective. A seedling is found defective. P(from B) = (0.4 × 0.05) / (0.6 × 0.02 + 0.4 × 0.05) = 0.020/0.032 = **0.625**.
+
+      **Hook:** "Posterior = prior × likelihood ÷ total."
+
+2021-151-q25:
+  a: |
+    *Reading of the question: a sample x₁, …, xₙ from N(0, σ²); examine whether t = (1/n) Σxᵢ² is a minimum variance bound (MVB) unbiased estimator of σ², and find Var(t).*
+
+    **Unbiasedness:** E(xᵢ²) = Var(xᵢ) + [E(xᵢ)]² = σ², so E(t) = (1/n)·nσ² = **σ²**. t is unbiased.
+
+    **Likelihood:** L = (2πσ²)^(−n/2) exp(−Σxᵢ²/2σ²)
+
+    log L = −(n/2) log(2π) − (n/2) log σ² − Σxᵢ²/(2σ²)
+
+    Differentiating with respect to θ = σ²:
+
+    ∂ log L/∂θ = −n/(2θ) + Σxᵢ²/(2θ²) = **(n/2θ²)(t − θ)**
+
+    This is of the form **∂ log L/∂θ = A(θ)[t − θ]** with A(θ) = n/(2σ⁴), which is exactly the condition for the Cramér–Rao lower bound to be attained.
+
+    **Conclusion:** t = Σxᵢ²/n is an **MVB unbiased estimator of σ²**, and
+
+    **Var(t) = 1/A(θ) = 2σ⁴/n**.
+
+    (Check: nt/σ² ~ χ² with n d.f., variance 2n, so Var(t) = 2nσ⁴/n² = 2σ⁴/n.)
+  steps:
+    - "**Step 1. Check unbiasedness.** Mean is zero, so E(xᵢ²) = σ². Hence E(t) = (1/n) × nσ² = σ²."
+    - "**Step 2. Write log likelihood.** log L = −(n/2) log(2π) − (n/2) log σ² − Σxᵢ² / (2σ²)."
+    - "**Step 3. Differentiate with respect to σ².** Derivative = −n/(2σ²) + Σxᵢ²/(2σ⁴)."
+    - "**Step 4. Rearrange.** Take n/(2σ⁴) common: derivative = [n/(2σ⁴)] × (t − σ²). This is the form A(θ)(t − θ), the condition for attaining the Cramér–Rao bound."
+    - "**Step 5. Read off the variance.** Var(t) = 1/A(θ) = 2σ⁴/n. So t is the MVB unbiased estimator of σ²."
+  more:
+    - |
+      **In simple words:** The Cramér–Rao rule sets a floor on how small the variance of any unbiased estimator can be. If the slope of the log likelihood factorises as "something × (t − θ)", the estimator t sits exactly on that floor.
+    - |
+      **Why the mean being known matters:** because μ = 0 is known, we divide by n and use all n degrees of freedom. If μ were unknown we would use Σ(x − x̄)²/(n − 1), whose variance 2σ⁴/(n − 1) is slightly above the bound.
+
+      **Hook:** "Score = A(θ)(t − θ) → Var = 1/A."
+
+2021-151-q26:
+  a: |
+    **(1) Stratified sampling**
+
+    The heterogeneous population of N units is divided into **k homogeneous, non-overlapping groups called strata** (N = N₁ + … + Nₖ). From each stratum a **simple random sample** of size nᵢ is drawn independently. Together they form the stratified random sample (n = Σnᵢ).
+
+    - Strata are formed so that units are **alike within** a stratum and **different between** strata.
+    - Allocation of sample size: **proportional** (nᵢ ∝ Nᵢ), **optimum/Neyman** (nᵢ ∝ NᵢSᵢ) or equal.
+    - Estimate of population mean: **ȳ_st = Σ Nᵢȳᵢ / N**.
+
+    **Merits:**
+    1. **More representative:** every section of the population is included.
+    2. **Greater precision:** smaller sampling error than simple random sampling for the same n.
+    3. **Separate estimates** for each stratum are available.
+    4. **Administrative convenience:** field work can be organised stratum-wise.
+    5. Different sampling methods can be used in different strata.
+
+    **(2) Cluster sampling**
+
+    The population is divided into **groups called clusters** (villages, blocks, compartments), usually natural or geographical. A **random sample of clusters** is selected, and **all units in the selected clusters** are enumerated.
+
+    - Clusters should be **heterogeneous within** and **similar to each other**, the opposite of strata.
+    - **Merits:** no need for a list of all units, only of clusters; low travel cost and time; convenient for large areas.
+    - **Demerits:** less precise than simple random sampling for the same number of units, because units within a cluster tend to be alike.
+    - If only a sample of units is taken within selected clusters, it becomes two-stage sampling.
+  more:
+    - |
+      **In simple words:** In stratified sampling you take a few units from **every** group. In cluster sampling you take **all** units from a few groups.
+    - |
+      **Forest example:** To estimate growing stock, divide the forest into teak, eucalyptus and natural forest and sample plots from each: stratified. Or pick 10 compartments at random and measure every tree in them: cluster.
+
+      **Hook:** "Strata: some from all. Clusters: all from some."
+
+2021-151-q27:
+  a: |
+    *Reading: rectangular (uniform) distribution on (α, β), α < β.*
+
+    **Density:** f(x) = 1/(β − α), α ≤ x ≤ β.
+
+    **Likelihood** for a sample x₁, …, xₙ:
+
+    **L = 1/(β − α)ⁿ**, provided α ≤ xᵢ ≤ β for every i; otherwise L = 0.
+
+    log L = −n log(β − α). The usual equations ∂ log L/∂α = n/(β − α) = 0 and ∂ log L/∂β = −n/(β − α) = 0 have **no solution**, so calculus fails. Maximise L directly.
+
+    L is largest when **(β − α) is smallest**. But the constraint requires
+    α ≤ x₍₁₎ (smallest observation) and β ≥ x₍ₙ₎ (largest observation).
+
+    So the smallest allowed interval takes α as large as possible and β as small as possible:
+
+    **α̂ = x₍₁₎ = min(x₁, …, xₙ)**
+    **β̂ = x₍ₙ₎ = max(x₁, …, xₙ)**
+
+    Note: these MLEs are consistent but biased (E(x₍ₙ₎) < β).
+  steps:
+    - "**Step 1. Write the density.** f(x) = 1/(β − α) for x between α and β, zero outside."
+    - "**Step 2. Write the likelihood.** L = 1/(β − α)ⁿ, but only if every observation lies between α and β. Otherwise L = 0."
+    - "**Step 3. Note calculus fails.** The derivative of log L with respect to α is n/(β − α), which is never zero. So L has no turning point; it keeps rising as the interval shrinks."
+    - "**Step 4. Apply the constraint.** The interval must still contain all data: α cannot exceed the smallest observation and β cannot be below the largest."
+    - "**Step 5. Conclude.** Shrink the interval as far as allowed: α̂ = smallest observation, β̂ = largest observation."
+  more:
+    - |
+      **In simple words:** The tightest box that still holds all your data makes the data most likely. So the estimates are simply the smallest and largest values seen.
+    - |
+      **Example:** Sample 2.1, 3.7, 2.9, 4.4, 3.0 gives α̂ = 2.1 and β̂ = 4.4.
+
+      **Exam tip:** this is the standard case where "differentiate and equate to zero" does not work, because the range depends on the parameters. Say so clearly; it earns marks.
+
+2021-151-q28:
+  a: |
+    *Reading: two independent normal populations N(μ₁, σ₁²) and N(μ₂, σ₂²), with σ₁² and σ₂² known.*
+
+    Let x̄₁ and x̄₂ be the means of independent random samples of sizes n₁ and n₂.
+
+    **Distribution:** x̄₁ ~ N(μ₁, σ₁²/n₁), x̄₂ ~ N(μ₂, σ₂²/n₂), independent. So
+
+    x̄₁ − x̄₂ ~ N(μ₁ − μ₂, σ₁²/n₁ + σ₂²/n₂)
+
+    **Pivot:** Z = [(x̄₁ − x̄₂) − (μ₁ − μ₂)] / √(σ₁²/n₁ + σ₂²/n₂) ~ N(0, 1)
+
+    Let z(α/2) be the value with P(|Z| ≤ z(α/2)) = 1 − α. Then
+
+    P[−z(α/2) ≤ Z ≤ z(α/2)] = 1 − α
+
+    Rearranging the inequality for μ₁ − μ₂:
+
+    **(x̄₁ − x̄₂) − z(α/2)√(σ₁²/n₁ + σ₂²/n₂) ≤ μ₁ − μ₂ ≤ (x̄₁ − x̄₂) + z(α/2)√(σ₁²/n₁ + σ₂²/n₂)**
+
+    This is the (1 − α)100% confidence interval. For 95%, z = 1.96; for 99%, z = 2.58.
+  steps:
+    - "**Step 1. Distribution of each mean.** x̄₁ is normal with mean μ₁ and variance σ₁²/n₁; x̄₂ is normal with mean μ₂ and variance σ₂²/n₂."
+    - "**Step 2. Distribution of the difference.** The samples are independent, so x̄₁ − x̄₂ is normal with mean μ₁ − μ₂ and variance σ₁²/n₁ + σ₂²/n₂."
+    - "**Step 3. Standardise.** Z = [(x̄₁ − x̄₂) − (μ₁ − μ₂)] divided by the square root of (σ₁²/n₁ + σ₂²/n₂) is standard normal."
+    - "**Step 4. Probability statement.** P(−z ≤ Z ≤ z) = 1 − α, where z is the upper α/2 point of N(0, 1)."
+    - "**Step 5. Solve for μ₁ − μ₂.** Interval = (x̄₁ − x̄₂) ± z × square root of (σ₁²/n₁ + σ₂²/n₂)."
+  more:
+    - |
+      **In simple words:** Take the difference of the two sample means, then add and subtract a margin. The margin is a table value times the standard error of that difference.
+    - |
+      **Example:** x̄₁ = 52, x̄₂ = 48, σ₁² = 16, σ₂² = 9, n₁ = n₂ = 25. SE = √(16/25 + 9/25) = 1. 95% interval = 4 ± 1.96 = **(2.04, 5.96)**. Zero is not inside, so the means differ.
+
+      **Hook:** "Estimate ± z × standard error."
+
+2021-151-q32:
+  a: |
+    *The first part of the question is cut off in the scan. It is read as: "What is a control chart? How can an X̄ (mean) chart be prepared?" The R chart, which always goes with it, is also given.*
+
+    **Control chart:** a graphical device, introduced by **W. A. Shewhart**, used in statistical quality control to find whether a process is in a state of statistical control. It has a **central line (CL)**, an **upper control limit (UCL)** and a **lower control limit (LCL)**, usually at **mean ± 3 standard errors**. Points within limits show only chance causes; points outside show assignable causes.
+
+    **Preparing the X̄ chart:**
+    1. Take **k subgroups** (usually 20–25), each of **n** items (usually 4 or 5), at regular intervals.
+    2. For each subgroup find the **mean X̄ᵢ** and **range Rᵢ**.
+    3. Find the grand mean **X̿ = ΣX̄ᵢ/k** and the mean range **R̄ = ΣRᵢ/k**.
+    4. Control limits:
+       - **CL = X̿**
+       - **UCL = X̿ + A₂R̄**
+       - **LCL = X̿ − A₂R̄**
+       (A₂ from tables for subgroup size n; if μ and σ are known, limits are μ ± 3σ/√n.)
+    5. Plot subgroup number on the X axis and X̄ᵢ on the Y axis; draw CL as a solid line and UCL, LCL as dotted lines.
+
+    **R chart (for variability):** CL = R̄, UCL = D₄R̄, LCL = D₃R̄.
+
+    **Interpretation:** if all points lie within the limits with no pattern, the process is in control. A point outside the limits, or a run or trend, signals an assignable cause to be found and removed. The R chart is read first, then the X̄ chart.
+  steps:
+    - "**Step 1. Collect subgroups.** Take about 20 to 25 small samples of 4 or 5 items each from the process at regular intervals."
+    - "**Step 2. Compute for each subgroup.** Mean X̄ and range R (largest minus smallest)."
+    - "**Step 3. Find the centre values.** Grand mean = average of all subgroup means. R̄ = average of all ranges."
+    - "**Step 4. Compute limits.** UCL = grand mean + A₂R̄ and LCL = grand mean − A₂R̄, with A₂ from the table for the subgroup size (A₂ = 0.577 for n = 5)."
+    - "**Step 5. Plot and read.** Plot the subgroup means in order against the three lines. Points outside the limits, or runs on one side, mean the process is out of control."
+  more:
+    - |
+      **In simple words:** A control chart is a running graph of sample averages with two fence lines. As long as the points stay between the fences, the process is behaving normally.
+    - |
+      **Example:** Grand mean = 50, R̄ = 4, n = 5 (A₂ = 0.577). UCL = 50 + 2.31 = 52.31, LCL = 47.69. A subgroup mean of 53 falls outside, so stop and look for the cause.
+
+      **Hook:** "X̄ chart watches the centre, R chart watches the spread."

@@ -1,0 +1,646 @@
+"2025-025-q8":
+  "a": |
+    **Answer: about 245 W** (250 W if g is taken as 10 m/s²).
+
+    Work done against gravity = m g h = 50 × 9.8 × 600 = **2,94,000 J**
+
+    Time = 20 minutes = 20 × 60 = **1,200 s**
+
+    Average power = work / time = 2,94,000 / 1,200 = **245 W**
+
+    (With g = 10 m/s²: 3,00,000 / 1,200 = 250 W. This is about one-third of a horsepower.)
+  "steps":
+  - "**Step 1.** Write the data: m = 50 kg, h = 600 m, t = 20 min."
+  - "**Step 2.** Convert time: 20 × 60 = 1,200 s."
+  - "**Step 3.** Work = mgh = 50 × 9.8 × 600 = 2,94,000 J."
+  - "**Step 4.** Power = 2,94,000 / 1,200 = 245 W."
+  - "**Step 5.** If g = 10 is used, the answer is 250 W."
+  "more":
+  - |
+    **In simple words:** Power is how fast you do work. Climbing lifts your weight through a height, so the work is weight × height. Divide that by the time taken in seconds and you get watts.
+  - |
+    **Hook:** **P = mgh / t.** Always change minutes to seconds first.
+"2025-025-q9":
+  "a": |
+    Silicon suits solar cells because of the following electronic properties.
+
+    1. **Suitable band gap (about 1.1 eV):** close to the ideal for absorbing sunlight. Photons of visible and near-infrared light have enough energy to lift electrons from the valence band to the conduction band, creating **electron-hole pairs**.
+    2. **Semiconductor that can be doped:** adding phosphorus gives n-type and boron gives p-type silicon. Their junction (**p-n junction**) has a built-in electric field that separates the electrons and holes and drives a current (photovoltaic effect).
+    3. **Four valence electrons** form a stable covalent crystal lattice; charge carriers have long lifetime and good mobility.
+    4. **Stable oxide (SiO₂)** gives good surface passivation, cutting recombination losses.
+    5. **Practical merits:** abundant (second most common element in the earth's crust, from sand), non-toxic, stable for 25 years or more, and supported by mature technology.
+
+    Commercial silicon cells reach about 20 to 25 per cent efficiency.
+  "more":
+  - |
+    **In simple words:** Sunlight must knock electrons loose to make electricity. Silicon's 'energy step' is just the right height for sunlight to do this. By adding tiny impurities, one side is made electron-rich and the other electron-poor, and that pushes the loosened electrons in one direction as current.
+  - |
+    **Hook:** **Band gap 1.1 eV + easy doping (p-n junction) + abundant and stable.**
+"2025-025-q10":
+  "a": |
+    **Deficiency syndrome:** **megaloblastic (macrocytic) anaemia with neurological damage** (subacute combined degeneration of the spinal cord and peripheral neuropathy).
+
+    **Micronutrient responsible:** **Vitamin B12 (cobalamin).**
+
+    **Reasoning**
+    - Vitamin B12 is found naturally only in **animal foods** (meat, fish, eggs, milk), so long-term strict vegetarians are at risk.
+    - B12 is needed for **DNA synthesis**: without it red cells grow large but do not divide, giving **enlarged red blood cells** and fatigue.
+    - B12 is needed for the **myelin sheath** of nerves: deficiency gives **numbness and tingling in the limbs, memory loss and cognitive decline**.
+    - Energy and protein intake are adequate, so it is a micronutrient problem. (Folate deficiency also causes large red cells but not nerve damage.)
+
+    **Intervention suitable for vegetarian populations (any one)**
+    - **Fortification of staple foods** such as wheat flour, rice, milk or edible oil with vitamin B12 (FSSAI's '+F' fortified foods), including through PDS, ICDS and mid-day meals.
+    - Promote **milk, curd, paneer** and other dairy products daily, and fortified cereals.
+    - **Oral B12 supplements** or injections for those at risk (the elderly, pregnant women), with screening.
+  "more":
+  - |
+    **In simple words:** A person who eats no animal food for years can run out of vitamin B12. Without it the blood cells become big and weak (tiredness) and the nerves lose their coating (numbness, poor memory). The fix for a vegetarian country is to add B12 to everyday foods like flour and milk, or give tablets.
+  - |
+    **Hook:** **Vegetarian + big red cells + nerve symptoms = Vitamin B12.** Cure: fortify staples, more dairy, supplements.
+"2025-025-q11":
+  "a": |
+    **Battle of Buxar (22 October 1764):** the Company's army under **Major Hector Munro** defeated the combined forces of **Mir Qasim** (deposed Nawab of Bengal), **Shuja-ud-Daula** (Nawab of Awadh) and the Mughal Emperor **Shah Alam II**.
+
+    **How the Company became master**
+    1. **Treaty of Allahabad (August 1765)**, negotiated by **Robert Clive**:
+       - With **Shah Alam II:** the Emperor granted the Company the **Diwani** (right to collect revenue and decide civil cases) of **Bengal, Bihar and Orissa**. In return he received Kora and Allahabad and an annual tribute of **Rs 26 lakh**.
+       - With **Shuja-ud-Daula:** Awadh was returned on payment of **Rs 50 lakh** as war indemnity; it became a buffer state and ally.
+    2. **Nizamat from the Nawab:** the Nawab of Bengal (Najm-ud-Daula) kept only nominal charge of police and criminal justice, exercised through a deputy chosen by the Company, which paid him a fixed allowance of Rs 53 lakh.
+    3. **Dual Government (1765 to 1772):** the Company held **power without responsibility**; the Nawab held **responsibility without power**. Revenue was collected through deputy diwans (Muhammad Reza Khan in Bengal, Raja Shitab Rai in Bihar).
+
+    **Significance**
+    - Plassey (1757) made the Company a king-maker; **Buxar made it the legal ruler** of the richest provinces of India, with imperial sanction.
+    - Bengal's revenue financed the Company's trade and its further conquests; the drain of wealth began.
+    - The dual system led to oppression and the famine of 1770; Warren Hastings ended it in 1772.
+  "more":
+  - |
+    **In simple words:** At Buxar the Company beat three Indian rulers together, including the Mughal Emperor himself. The defeated Emperor then signed a paper giving the Company the right to collect all taxes of Bengal, Bihar and Orissa. Whoever collects the taxes is the real master; the Nawab remained only a figurehead.
+  - |
+    **Hook:** **Buxar 1764 (Munro), Allahabad 1765 (Clive): Diwani of Bengal, Bihar, Orissa.** Plassey gave influence; Buxar gave the right to rule. Dual Government 1765 to 1772.
+"2025-025-q12":
+  "a": |
+    *('Early Peasant Appraisings' is read as **early peasant uprisings**.)*
+
+    **Ranajit Guha**, founder of the **Subaltern Studies** school, analysed peasant revolts in colonial India between 1783 and 1900 in *Elementary Aspects of Peasant Insurgency in Colonial India* (1983).
+
+    **His characterisation**
+    1. **The peasant as a conscious subject:** uprisings were not spontaneous, mindless outbursts or mere reactions to hunger. The peasant rebel was the **maker of his own rebellion**, acting with will and reason. Revolts were usually preceded by petitions, meetings and consultation.
+    2. **Political, not 'pre-political':** Guha rejected Eric Hobsbawm's label of 'pre-political' and the colonial view of revolts as law-and-order problems. Because power in rural India rested on the trio of **sarkar, sahukar and zamindar**, to rebel against any of them was a political act.
+    3. **An autonomous domain:** subaltern politics existed independently of elite nationalist politics and did not need leadership from outside.
+    4. **Critique of elitist history:** colonial, nationalist and even some Marxist histories denied the peasant's agency. He called official records the **'prose of counter-insurgency'** and read them 'against the grain' to recover rebel consciousness.
+    5. **Six elementary aspects** common to the uprisings:
+       - **Negation:** turning the world upside down; attacking symbols of authority (dress, records, houses).
+       - **Ambiguity:** the line between crime and insurgency.
+       - **Modality:** public, collective, destructive and total.
+       - **Solidarity:** of class, caste, tribe and religion.
+       - **Transmission:** by rumour, drums, symbols such as chapatis.
+       - **Territoriality:** bound to a local area and community.
+    6. **Limits he noted:** localism, religiosity and loyalty to tradition restricted these revolts, so they could not grow into a nationwide movement.
+
+    Examples he drew on: the Rangpur dhing (1783), Kol (1831-32), **Santhal hool (1855)**, Indigo revolt, Deccan riots (1875) and **Birsa Munda's ulgulan (1899-1900)**.
+  "more":
+  - |
+    **In simple words:** Older historians treated village revolts as blind riots by hungry mobs. Guha said no: the peasants knew exactly whom they were fighting (the landlord, the moneylender and the government) and why. Their revolts were political acts in their own right, with their own style: turning the social order upside down, spreading by rumour, bound by community ties.
+  - |
+    **Hook:** **Guha: peasant = conscious rebel, not 'pre-political'.** Six aspects: Negation, Ambiguity, Modality, Solidarity, Transmission, Territoriality. Records = 'prose of counter-insurgency'.
+"2025-025-q13":
+  "a": |
+    *('instructed development' is read as **infrastructure development**.)*
+
+    **KIIFB** (Kerala Infrastructure Investment Fund Board) is a statutory body under the **KIIF Act, 1999**, restructured by the **2016 amendment** as the State's main agency for funding large infrastructure outside the annual budget. The Chief Minister is its chairman and the Finance Minister the vice-chairman.
+
+    **How it acts as a catalyst**
+    1. **Mobilises resources beyond the budget:** Kerala's budget is mostly spent on salaries, pensions and interest. KIIFB raises money from **bonds, bank and NABARD loans, and the 'masala bond'** (Rs 2,150 crore listed on the London Stock Exchange in 2019, the first by an Indian State entity).
+    2. **Assured repayment:** a share of **motor vehicle tax** (rising to 50 per cent) and the **petroleum cess** are transferred to it by law.
+    3. **Scale:** it has approved more than a thousand projects worth over **Rs 80,000 crore** (approximate), with a target to complete works in mission mode.
+    4. **Sectors transformed:**
+       - **Education:** hi-tech classrooms and new buildings for government schools.
+       - **Health:** upgrading medical colleges, district and taluk hospitals.
+       - **Roads and bridges:** hill highway, coastal highway, bypasses, flyovers.
+       - **Land acquisition** for national highway widening and industrial corridors.
+       - **K-FON** internet network, power transmission (TransGrid), drinking water, IT parks, industrial parks and cultural complexes.
+    5. **Professional appraisal and monitoring:** project appraisal, technical inspection and online fund release improve speed and quality.
+    6. **Counter-cyclical role:** kept public investment going after the floods and during the pandemic, creating jobs.
+
+    **Concerns**
+    - The **CAG** treats its borrowings as off-budget debt of the State; the Centre counts them within the State's borrowing limit.
+    - Repayment burden on future revenues; questions on legislative control.
+    - Delays in some projects; recent proposals for user fees to make it revenue-generating.
+
+    **Conclusion:** KIIFB let a revenue-starved State build long-pending infrastructure quickly, but its long-term success depends on fiscal prudence and transparency.
+  "more":
+  - |
+    **In simple words:** Kerala's yearly budget has little left for big projects after paying salaries and pensions. KIIFB works like a special bank of the government: it borrows large sums from the market, repays from vehicle tax and fuel cess, and uses the money to build schools, hospitals, roads and the K-FON network quickly.
+  - |
+    **Hook:** **KIIFB: 1999 Act, reborn 2016, CM as chairman.** Borrow outside budget (masala bond 2019), repay from motor vehicle tax and fuel cess, build schools, hospitals, roads. Worry: off-budget debt.
+"2025-025-q14":
+  "a": |
+    A **State** is a politically organised community. According to Garner and the Montevideo Convention (1933), it has **four essential elements**.
+
+    1. **Population:** the people, without whom there can be no State. No fixed size is prescribed; quality and unity matter.
+    2. **Territory:** a definite area of land, with the water and air space, over which the State has jurisdiction. Nomadic groups without fixed territory are not States.
+    3. **Government:** the machinery or agency through which the will of the State is formulated, expressed and carried out (legislature, executive, judiciary). Governments may change; the State continues.
+    4. **Sovereignty:** the **supreme power** of the State.
+       - **Internal sovereignty:** supreme authority over all persons and associations within its territory.
+       - **External sovereignty:** freedom from control by any foreign power.
+
+    **Why sovereignty is the most crucial**
+    - It is the **distinguishing mark** of the State. Other associations (a church, a trade union, a company) also have members, area and a managing body, but none has supreme, legally unlimited power to command and enforce obedience.
+    - It is the **soul of the State:** with population, territory and government but without sovereignty, an entity is only a colony or province. India before 15 August 1947 had the first three but was not a State.
+    - It makes the State's **laws binding** and gives it the monopoly of legitimate force.
+    - It gives **equality and independence** in international relations.
+    - It is permanent, exclusive, indivisible and inalienable (Bodin, Austin).
+
+    **Note:** in practice sovereignty today is limited by the constitution, federalism, international law and globalisation, but it remains the defining feature of statehood.
+  "more":
+  - |
+    **In simple words:** A State needs four things: people, land, a government, and the final say over its own affairs. The last one, sovereignty, is the most important because a club or a colony can also have people, a place and managers, but only a State takes orders from no one above it.
+  - |
+    **Hook:** **P-T-G-S: Population, Territory, Government, Sovereignty.** Sovereignty = soul of the State; internal (supreme inside) and external (free outside).
+"2025-025-q15":
+  "a": |
+    The **Himalayas** stretch about 2,400 km along India's northern border and influence almost every aspect of the country's life.
+
+    **1. Impact on climate**
+    - **Barrier to cold winds:** they block the freezing winds from Central Asia and Siberia, keeping north India much warmer in winter than other regions at the same latitude.
+    - **Monsoon rains:** they stop the moisture-laden south-west monsoon winds and force them to shed rain over the northern plains and the north-east. Without them north India would be a desert.
+    - They split the upper-air **jet streams**, which helps the onset of the monsoon; western disturbances give winter rain and snow.
+    - They give India a distinct **tropical monsoon climate**.
+
+    **2. Impact on water resources**
+    - **Source of perennial rivers:** the **Indus, Ganga and Brahmaputra** systems are fed by both rain and melting snow and glaciers (Gangotri, Siachen), so they flow throughout the year. The Himalayas are called the **'water tower of Asia'** and the 'third pole'.
+    - **Fertile plains:** these rivers deposited the alluvium that formed the **Indo-Gangetic plain**, India's granary.
+    - **Irrigation and hydropower:** huge potential (Bhakra Nangal, Tehri) and groundwater recharge.
+
+    **3. Other significance**
+    - **Defence:** a natural wall along the northern frontier.
+    - **Forests and biodiversity:** timber, medicinal herbs, wildlife; a biodiversity hotspot.
+    - **Economy:** tourism, hill stations, horticulture (apples, tea), minerals.
+    - **Culture and pilgrimage:** Kedarnath, Badrinath, Amarnath, Kailash-Manasarovar.
+
+    **Concerns:** glacier retreat due to climate change, landslides, earthquakes, glacial lake floods and unplanned construction (Joshimath) threaten this fragile system.
+  "more":
+  - |
+    **In simple words:** The Himalayas are India's giant wall and water tank. The wall keeps out icy northern winds and traps the monsoon clouds so that rain falls on India. The tank of snow and ice feeds the Ganga, Indus and Brahmaputra all year round and built the fertile northern plains.
+  - |
+    **Hook:** **Himalaya = climate wall + water tower.** Blocks cold winds, catches monsoon, feeds three river systems, built the Indo-Gangetic plain.
+"2025-025-q16":
+  "a": |
+    **Answer: She will *visit* your shop as she *likes* the cakes here.**
+
+    - After **will**, use the base form of the verb: will visit.
+    - 'She likes' is a present fact (simple present), and the subject is third person singular, so add **-s**.
+  "more":
+  - |
+    **In simple words:** 'Will' is always followed by the plain verb. And for he, she or it in the present, the verb takes an s: she likes.
+  - |
+    **Hook:** **will + base verb; he/she/it + verb-s.**
+"2025-025-q17":
+  "a": |
+    **Answer: Shakespeare *wrote* several dramas.**
+
+    Shakespeare is no longer alive and the action is finished, so the **simple past** is used. (Not 'has written', which suggests the writer may still write.)
+  "more":
+  - |
+    **In simple words:** For finished actions of people from the past, use the simple past: wrote.
+  - |
+    **Hook:** **Dead author = simple past.**
+"2025-025-q18":
+  "a": |
+    **Answer: John *left* for Kochi early; he must *have reached* home by now.**
+
+    - 'Left' is simple past for a completed action.
+    - **must + have + past participle** expresses a strong guess about something already completed.
+  "more":
+  - |
+    **In simple words:** He left early, so we are almost sure he is home already. To guess about the past we say 'must have' + third form of the verb.
+  - |
+    **Hook:** **must have + past participle = sure guess about the past.**
+"2025-025-q19":
+  "a": |
+    **Answer: She lives here, *doesn't she?***
+
+    The statement is positive and in the simple present (lives), so the tag is negative and uses **does**.
+  "more":
+  - |
+    **In simple words:** 'Lives' hides the helper 'does'. Positive sentence, negative tag: doesn't she?
+  - |
+    **Hook:** **Simple present: do/does in the tag; positive statement, negative tag.**
+"2025-025-q20":
+  "a": |
+    **Answer: *As (When) we followed the trail, we reached the destination.***
+
+    A simple sentence with a participle phrase ('Following the trail') becomes complex when the phrase is turned into a **subordinate clause** with its own subject and verb, introduced by as, when or after.
+
+    (Also correct: *After we had followed the trail, we reached the destination.*)
+  "more":
+  - |
+    **In simple words:** Turn 'Following the trail' into a mini-sentence with 'we' and a verb: 'As we followed the trail'. Now there are two clauses, so it is complex.
+  - |
+    **Hook:** **Participle phrase to clause: add a conjunction + subject + verb.**
+"2025-025-q21":
+  "a": |
+    **Answer: *I do not dislike watching movies.***
+
+    *(The sentence is printed without its subject; it is read as 'I like watching movies'.)*
+
+    To change affirmative to negative **without changing the meaning**, use 'not' with the opposite word: like = do not dislike.
+
+    (If only a plain negative is wanted: *I do not like watching movies.*)
+  "more":
+  - |
+    **In simple words:** Say the same thing with a 'not' and the opposite word. 'Like' becomes 'do not dislike'.
+  - |
+    **Hook:** **Affirmative to negative: not + antonym.**
+"2025-025-q22":
+  "a": |
+    **Answer: *The* sun is *a* young star in *the* universe among trillions of stars.**
+
+    - **The** sun, **the** universe: unique things take the definite article.
+    - **A** young star: one among many, mentioned generally, before a consonant sound.
+  "more":
+  - |
+    **In simple words:** There is only one sun for us and one universe, so 'the'. But it is just one of many young stars, so 'a'.
+  - |
+    **Hook:** **Unique = the. One of many = a/an.**
+"2025-025-q23":
+  "a": |
+    **Answer: *Most of* the dresses are good, *some* of them are bad.**
+
+    'Most of' and 'some of' are quantifiers used with plural countable nouns. The two blanks must together make sense: the majority are good, a few are bad.
+
+    (Also acceptable: *Not all* the dresses are good; *some/a few* of them are bad. *Some of* the dresses are good, *some* of them are bad.)
+  "more":
+  - |
+    **In simple words:** If a few are bad, then not every dress is good. So say 'most of the dresses are good, some of them are bad'.
+  - |
+    **Hook:** **Most of / some of / a few of + plural noun.**
+"2025-025-q24":
+  "a": |
+    **Answer: There is *some* water in the pot; you may use it if you are thirsty.**
+
+    **Some** is used in affirmative sentences with uncountable nouns to mean 'a certain amount'. ('A little' is also correct.)
+  "more":
+  - |
+    **In simple words:** In a positive sentence about an amount that exists, use 'some': some water, some rice.
+  - |
+    **Hook:** **Some = positive sentences. Any = negatives and questions.**
+"2025-025-q25":
+  "a": |
+    **Answer: There isn't *any* tea left in the pot.**
+
+    **Any** is used in negative sentences and questions. ('Much' is also grammatical: there isn't much tea left.)
+  "more":
+  - |
+    **In simple words:** After 'not', we use 'any': there isn't any tea, I don't have any money.
+  - |
+    **Hook:** **not … any.**
+"2025-025-q26":
+  "a": |
+    **Answer: The truth of the matter finally *dawned* on Jack.**
+
+    **Dawn on (someone)** is a phrasal verb meaning 'to become clear to someone; to be realised at last'.
+  "more":
+  - |
+    **In simple words:** When you suddenly understand something, like morning light arriving, we say it 'dawned on' you.
+  - |
+    **Hook:** **Dawn on = finally realise.**
+"2025-025-q27":
+  "a": |
+    **Answer: Ramu is *stronger* than Shanu.**
+
+    'Than' shows a comparison between two, so use the **comparative degree**. For short adjectives add **-er**: strong, stronger, strongest.
+  "more":
+  - |
+    **In simple words:** Comparing two people with 'than': add -er to the short adjective. Stronger than.
+  - |
+    **Hook:** **than = comparative (-er / more).**
+"2025-025-q28":
+  "a": |
+    **Answer: The scientist *will* be given a wonderful welcome.**
+
+    A modal verb is needed before 'be + past participle' (passive). 'Will' shows a future plan; 'should' or 'must' would show duty (the scientist should be given a wonderful welcome).
+  "more":
+  - |
+    **In simple words:** Before 'be given' we need a helper like will, should or must. 'Will be given' means it is going to happen.
+  - |
+    **Hook:** **Modal + be + past participle = passive with a modal.**
+"2025-025-q29":
+  "a": |
+    **Answer: *The puppy licked the bowl.***
+
+    Passive to active: the doer after 'by' (the puppy) becomes the subject; 'was licked' (simple past passive) becomes the simple past **licked**; the old subject becomes the object.
+  "more":
+  - |
+    **In simple words:** Put the doer first. Who did the licking? The puppy. So: The puppy licked the bowl.
+  - |
+    **Hook:** **Passive to active: doer first, drop 'by' and 'was'.**
+"2025-025-q30":
+  "a": |
+    **Answer: *Susan said, "I am busy now."***
+
+    Indirect to direct: she becomes **I**; the past 'was' goes back to the present **am**; 'then' becomes **now**; add a comma and quotation marks.
+  "more":
+  - |
+    **In simple words:** Give Susan's exact words. She would say 'I', she would use 'am', and she would say 'now', not 'then'.
+  - |
+    **Hook:** **Back to direct: she to I, was to am, then to now.**
+"2025-025-q31":
+  "a": |
+    **Answer: Rima was happy *to clear* the examination cut off.**
+
+    Adjectives of feeling (happy, glad, sad, sorry, surprised) are followed by the **to-infinitive** to give the reason. ('To have cleared' is also correct, stressing that it was already done.)
+  "more":
+  - |
+    **In simple words:** After 'happy', 'glad' or 'sorry' we use 'to + verb': happy to help, glad to meet, happy to clear.
+  - |
+    **Hook:** **Adjective of emotion + to-infinitive.**
+"2025-025-q32":
+  "a": |
+    **Answer: *Writing* is more difficult than *reading*.**
+
+    When a verb is used as the **subject** of a sentence or after 'than' as a thing compared, it takes the **-ing form (gerund)**.
+
+    *(Note: the printed sentence says 'is difficult than'; correct English needs 'more difficult than'.)*
+  "more":
+  - |
+    **In simple words:** When an action is used as a name of an activity, add -ing: writing, reading, swimming.
+  - |
+    **Hook:** **Verb as noun = gerund (-ing).**
+"2025-025-q33":
+  "a": |
+    **Answer: The patient's condition is *very* serious.**
+
+    An **adverb of degree** is needed to modify the adjective 'serious'. *Very, quite, rather, extremely* and *critically* all fit; 'very' is the simplest.
+  "more":
+  - |
+    **In simple words:** A word that tells 'how serious' goes before the adjective: very serious, quite serious.
+  - |
+    **Hook:** **Adverb of degree + adjective.**
+"2025-025-q34":
+  "a": |
+    **Answer: Do you live *on* SM Street *in* Thiruvananthapuram?**
+
+    - **in** with cities, States and countries.
+    - **on** with the name of a street (American and common Indian usage); British English also accepts **in** a street. With a house number, use **at** (at 12 SM Street).
+  "more":
+  - |
+    **In simple words:** Big places like cities take 'in'. A street takes 'on' (or 'in' in British usage). An exact address takes 'at'.
+  - |
+    **Hook:** **at an address, on a street, in a city.**
+"2025-025-q35":
+  "a": |
+    **Answer: Does *anyone* (anybody) want a game of chess?**
+
+    In questions, use the indefinite pronouns with **any-**: anyone, anybody. They are singular, so the verb is 'does … want'.
+  "more":
+  - |
+    **In simple words:** In questions we ask about 'anyone', not 'someone': Does anyone want…?
+  - |
+    **Hook:** **Questions and negatives: anyone / anybody / anything.**
+"2025-025-q36":
+  "a": |
+    **Answer: *Intoxication*** (or *drunkenness*).
+
+    It is the state in which a person, under the influence of alcohol or a drug, loses self-control and behaves foolishly.
+
+    *(If the examiner intends a feeling rather than drink, **infatuation**, a foolish and uncontrolled passion, also fits the description. 'Intoxication' is the safer answer.)*
+  "more":
+  - |
+    **In simple words:** A person who has drunk too much cannot control himself and acts silly. That condition is intoxication.
+  - |
+    **Hook:** **Intoxication = loss of self-control from drink or drugs.**
+"2025-025-q37":
+  "a": |
+    **Answer: coward**
+
+    **Yellow-belly** is an informal word for a cowardly person. Yellow is the colour associated with cowardice in English ('yellow streak').
+  "more":
+  - |
+    **In simple words:** To call someone a 'yellow-belly' is to call them a scaredy-cat.
+  - |
+    **Hook:** **Yellow = cowardly. Yellow-belly = coward.**
+"2025-025-q38":
+  "a": |
+    **Answer: Your perfume has a wonderful *scent*; how many *cents* did you spend on it?**
+
+    - **Scent** = a pleasant smell.
+    - **Cent** = a coin, one-hundredth of a dollar. After 'how many', use the plural **cents**.
+    - (A third homophone: **sent**, past tense of send.)
+  "more":
+  - |
+    **In simple words:** Scent is for the nose, cent is for the purse. They sound the same but are spelt differently.
+  - |
+    **Hook:** **Scent smells, cent spends, sent goes.**
+"2025-025-q39":
+  "a": |
+    **Answer: *weak*** (also acceptable: *fragile, vulnerable, feeble*).
+
+    Resilience is the ability to recover and stay strong under pressure. Its opposite idea is weakness or fragility: *…otherwise people might think one is weak.*
+  "more":
+  - |
+    **In simple words:** Resilient people bounce back like a rubber ball. The opposite is someone who breaks easily: weak or fragile.
+  - |
+    **Hook:** **Resilient × fragile / weak.**
+"2025-025-q40":
+  "a": |
+    **Answer: *high*** (also acceptable: *peak*).
+
+    *The price of fuel has gone up exorbitantly; it is now at an all-time **high**.* 'An all-time high' is the fixed expression for the highest level ever reached; 'peak' is its synonym.
+  "more":
+  - |
+    **In simple words:** When a price reaches the highest point ever, we say it is at an 'all-time high'.
+  - |
+    **Hook:** **All-time high = peak = record level.**
+"2025-025-q41":
+  "a": |
+    **Answer:** The 'canker of untruth' was the narrator's **pretence of being a bachelor** while in England, although he was already **married and the father of a son**. Like other Indian students there, he hid his marriage, and this lie troubled him.
+
+    *(The passage is from M. K. Gandhi's autobiography, 'The Story of My Experiments with Truth'. A canker is a spreading sore; here it means a lie that keeps eating into the conscience.)*
+  "more":
+  - |
+    **In simple words:** The narrator, Gandhi, was married with a son, but in England he let everyone believe he was single. That lie sat in him like a sore. That is the 'canker of untruth'.
+  - |
+    **Hook:** **Canker of untruth = passing himself off as a bachelor.**
+"2025-025-q42":
+  "a": |
+    **Answer:** In the good old days in India, a student was invariably a **brahmachari**, that is, a celibate bachelor. Studies were regarded as **incompatible with married life**, just as school and college students in England were all bachelors.
+  "more":
+  - |
+    **In simple words:** In old India, being a student meant being unmarried and devoted only to study. Such a student was called a brahmachari.
+  - |
+    **Hook:** **Student = brahmachari (study and marriage do not mix).**
+"2025-025-q43":
+  "a": |
+    **Answer:** At a hotel in Brighton, in his first year in England, the narrator could not read the menu, which was in French, and did not know which dishes were vegetarian. An **old widow** at his table noticed his difficulty and kindly explained the menu to him. This grew into a lasting **friendship**: she invited him to dine at her London house every Sunday, helped him overcome his shyness and introduced him to young ladies, especially one who stayed with her.
+  "more":
+  - |
+    **In simple words:** In Brighton, Gandhi was stuck with a French menu. A kind old lady helped him choose vegetarian food, became his friend, and began inviting him home on Sundays, where she kept introducing him to a young lady.
+  - |
+    **Hook:** **Brighton: French menu, kind old widow, Sunday dinners, a young lady.**
+"2025-025-q44":
+  "a": |
+    **Answer:** The ladies took the letter in **good spirit**. The old lady replied that they were **glad of his frankness** and had a **hearty laugh** over it. She said the untruth he had been guilty of was pardonable, that her **invitation still stood**, and that they expected him next Sunday and looked forward to hearing all about his child-marriage. Their **friendship was not affected** in the least.
+
+    *(This follows the reply as given in Gandhi's autobiography; quote the exact words printed in the question paper's passage.)*
+  "more":
+  - |
+    **In simple words:** Gandhi feared they would be angry when he confessed he was married. Instead they laughed kindly, praised his honesty, and invited him again as before.
+  - |
+    **Hook:** **Confession, laughter, forgiveness, friendship continues.**
+"2025-025-q45":
+  "a": |
+    **Model report**
+
+    **Democracy: The Lifeline of India**
+
+    *By a Staff Reporter*
+
+    *Thiruvananthapuram, 26 January:* A seminar on 'The Importance of Democracy in India' was held at the University Senate Hall here on Republic Day. Inaugurating it, the Vice-Chancellor said that democracy has held together a country of 140 crore people with many languages, religions and cultures.
+
+    Speakers pointed out that **universal adult franchise** gives every citizen an equal voice, and regular free and fair elections allow peaceful change of governments. **Fundamental rights**, an independent judiciary and a free press protect liberty and check misuse of power. Panchayati Raj takes democracy to the village, and reservation has brought women and weaker sections into decision making.
+
+    The seminar noted challenges such as money power, criminalisation, communal polarisation and fake news. It concluded that an informed and vigilant citizenry is the best guarantee of democracy. About 300 students and teachers attended.
+
+    **Format points**
+    - Headline, byline, place and date line.
+    - Lead paragraph: what, when, where, who.
+    - Body: main points in the third person, past tense, objective tone.
+    - Brief conclusion.
+  "more":
+  - |
+    **In simple words:** A report is written like a newspaper item. Give a headline, say where and when something happened, then present the main points about why democracy matters (equal vote, rights, peaceful change of power, local self-government) and end with the challenges and conclusion.
+  - |
+    **Hook:** **Report = Headline + byline + date line + facts in past tense.** Democracy points: vote, rights, accountability, unity in diversity.
+"2025-025-q46":
+  "a": |
+    **Model e-mail**
+
+    **To:** manager@abcenterprises.com
+    **Subject:** Request for one week's leave from 10 to 16 March 2025
+
+    Dear Sir/Madam,
+
+    I request you to kindly grant me leave for one week, from **10 March to 16 March 2025**, as I have to travel to my home town for my sister's wedding.
+
+    I have completed the monthly report, and Mr Anil Kumar has agreed to handle my pending files during my absence. I will be available on phone for anything urgent and will resume duty on 17 March.
+
+    I shall be grateful for your approval.
+
+    Thanking you,
+    Yours faithfully,
+    (Name)
+    (Designation and employee number)
+
+    **Format points**
+    - **Subject line** stating the purpose and dates.
+    - Polite salutation; reason and exact dates in the first paragraph.
+    - Arrangements made for your work in the second.
+    - Courteous closing with name and designation.
+    - Formal language; no abbreviations or emojis.
+  "more":
+  - |
+    **In simple words:** A leave e-mail must answer three questions quickly: from when to when, why, and who will do your work meanwhile. Put the dates in the subject line itself.
+  - |
+    **Hook:** **Leave mail = Dates + Reason + Work arrangement + Thanks.**
+"2025-025-q47":
+  "a": |
+    *(The question is printed in an old Malayalam font and reads: "മലയാളസാഹിത്യത്തിന്റെ ഗതിയെ തിരിച്ചുവിട്ട ഒരു മഹാസംഭവമായിരുന്നു വീണപൂവിന്റെ ആവിർഭാവം" എന്നു പറയുന്നതെന്തുകൊണ്ട്?)*
+
+    **മാതൃകാ ഉത്തരം**
+
+    കുമാരനാശാന്റെ 'വീണപൂവ്' 1907-ൽ 'മിതവാദി'യിലാണ് ആദ്യം പ്രസിദ്ധീകരിച്ചത്. നാല്പത്തിയൊന്ന് ശ്ലോകങ്ങളുള്ള ഈ ഖണ്ഡകാവ്യം മലയാള കവിതയിൽ കാല്പനികതയുടെ (റൊമാന്റിസിസം) ഉദയം കുറിച്ചു. അതുവരെ മഹാകാവ്യങ്ങളും പുരാണകഥകളും അലങ്കാരഭ്രമവും നിറഞ്ഞ നിയോക്ലാസിക് രീതിയായിരുന്നു പ്രബലം. കൊഴിഞ്ഞുവീണ ഒരു പൂവ് എന്ന നിസ്സാര വസ്തുവിനെ പ്രമേയമാക്കി മനുഷ്യജീവിതത്തിന്റെ നശ്വരതയെക്കുറിച്ച് ആശാൻ ദാർശനികമായി ചിന്തിച്ചു. പ്രതീകാത്മകത, ആത്മനിഷ്ഠമായ ഭാവതീവ്രത, തത്ത്വചിന്ത, ലളിതവും ഗംഭീരവുമായ ഭാഷ എന്നിവ കവിതയ്ക്ക് പുതിയ ദിശ നൽകി. 'ഹാ! പുഷ്പമേ, അധികതുംഗപദത്തിലെത്ര ശോഭിച്ചിരുന്നിതൊരു രാജ്ഞികണക്കയേ നീ' എന്ന തുടക്കം പ്രസിദ്ധമാണ്. ഖണ്ഡകാവ്യപ്രസ്ഥാനത്തിനും ആശാൻ, ഉള്ളൂർ, വള്ളത്തോൾ എന്നീ കവിത്രയത്തിന്റെ കാല്പനിക യുഗത്തിനും ഇത് വഴിതുറന്നു. അതുകൊണ്ടാണ് വീണപൂവിന്റെ ആവിർഭാവം മലയാളസാഹിത്യത്തിന്റെ ഗതി തിരിച്ചുവിട്ട മഹാസംഭവമായത്.
+  "more":
+  - |
+    **In simple words:** Before 1907 Malayalam poetry was mostly long, ornate epics on mythological themes. Asan's 'Veenapoovu' took a small fallen flower and turned it into a deep meditation on the shortness of life. That inward, symbolic, philosophical style began the romantic age in Malayalam poetry.
+  - |
+    **Hook:** **Veenapoovu, 1907, Mithavadi, 41 slokas: birth of Malayalam romanticism and the khandakavya movement.**
+"2025-025-q48":
+  "a": |
+    *(The question, printed in an old Malayalam font, reads: നാടകവും സിനിമയും തമ്മിലുള്ള വ്യത്യാസങ്ങളെന്ത്?)*
+
+    **മാതൃകാ ഉത്തരം**
+
+    നാടകവും സിനിമയും ദൃശ്യകലകളാണെങ്കിലും അവ തമ്മിൽ അടിസ്ഥാനപരമായ വ്യത്യാസങ്ങളുണ്ട്.
+
+    - **മാധ്യമം:** നാടകം അരങ്ങിൽ നടീനടന്മാർ പ്രേക്ഷകർക്കു മുന്നിൽ തത്സമയം അവതരിപ്പിക്കുന്ന കലയാണ്; സിനിമ ക്യാമറയിൽ പകർത്തി തിരശ്ശീലയിൽ പ്രദർശിപ്പിക്കുന്ന സാങ്കേതിക കലയാണ്.
+    - **തത്സമയത:** നാടകത്തിൽ ഓരോ അവതരണവും പുതിയതാണ്; തെറ്റു തിരുത്താൻ അവസരമില്ല. സിനിമയിൽ പലതവണ ചിത്രീകരിച്ച് എഡിറ്റിങ്ങിലൂടെ മികച്ചത് തിരഞ്ഞെടുക്കാം; ഒരിക്കൽ പൂർത്തിയായാൽ മാറ്റമില്ല.
+    - **സ്ഥലകാലങ്ങൾ:** നാടകത്തിന് അരങ്ങിന്റെ പരിമിതിയുണ്ട്; സിനിമയ്ക്ക് ഏതു സ്ഥലവും കാലവും ദൃശ്യവൽക്കരിക്കാം.
+    - **ആവിഷ്കാരം:** നാടകത്തിൽ സംഭാഷണത്തിനും ശബ്ദത്തിനും ശരീരഭാഷയ്ക്കും പ്രാധാന്യം; സിനിമയിൽ ദൃശ്യത്തിനും ക്ലോസപ്പ് പോലുള്ള ക്യാമറാ കോണുകൾക്കും.
+    - **പ്രേക്ഷകബന്ധം:** നാടകത്തിൽ നടനും പ്രേക്ഷകനും തമ്മിൽ നേരിട്ടുള്ള സംവേദനം; സിനിമയിൽ അതില്ല.
+    - **നിയന്ത്രണം:** നാടകം നടന്റെ കല; സിനിമ സംവിധായകന്റെ കല.
+    - **വ്യാപനം:** സിനിമ ഒരേസമയം ലക്ഷങ്ങളിലെത്തുന്നു; ചെലവും കൂടുതൽ.
+  "more":
+  - |
+    **In simple words:** A play happens live on a stage in front of you, new each night, limited to the stage, driven by dialogue and the actor. A film is shot by a camera, edited, and shown on a screen: it can go anywhere in space and time, use close-ups, reach millions, and it belongs to the director.
+  - |
+    **Hook:** **Drama: live, stage, actor's art. Cinema: recorded, camera and editing, director's art.**
+"2025-025-q49":
+  "a": |
+    *(The question, printed in an old Malayalam font, reads: 'ഖസാക്കിന്റെ ഇതിഹാസം' നോവൽ വായനയിലുണ്ടാക്കിയ മാറ്റങ്ങളെപ്പറ്റി ഒരു കുറിപ്പെഴുതുക.)*
+
+    **മാതൃകാ ഉത്തരം**
+
+    ഒ. വി. വിജയന്റെ 'ഖസാക്കിന്റെ ഇതിഹാസം' (1969) മലയാള നോവലിനെ 'ഖസാക്കിനു മുമ്പും പിമ്പും' എന്ന് വിഭജിക്കാവുന്നത്ര വലിയ വഴിത്തിരിവായിരുന്നു. അതുവരെ സാമൂഹിക യാഥാർഥ്യങ്ങളുടെ നേർചിത്രീകരണമായ റിയലിസ്റ്റ് നോവലുകളാണ് വായനക്കാർ പരിചയിച്ചത്. ഖസാക്ക് ആധുനികതയുടെ ഭാവുകത്വം കൊണ്ടുവന്നു. പാലക്കാടൻ ഗ്രാമമായ ഖസാക്കിലെ ഏകാധ്യാപക വിദ്യാലയത്തിലെത്തുന്ന രവിയുടെ അസ്തിത്വവ്യഥയും പാപബോധവും അന്വേഷണവുമാണ് പ്രമേയം. കഥ പറയുന്നതിനേക്കാൾ ഭാഷയ്ക്കും അന്തരീക്ഷത്തിനും പ്രാധാന്യം നൽകിയ കാവ്യാത്മക ഗദ്യം, മിത്തുകളും ഐതിഹ്യങ്ങളും യാഥാർഥ്യവും കലരുന്ന ആഖ്യാനം, പാലക്കാടൻ നാട്ടുഭാഷ, അള്ളാപ്പിച്ചാ മൊല്ലാക്ക, നൈജാമലി, അപ്പുക്കിളി, മൈമൂന തുടങ്ങിയ അവിസ്മരണീയ കഥാപാത്രങ്ങൾ എന്നിവ വായനയ്ക്ക് പുതിയ അനുഭവം നൽകി. കഥയുടെ ഗുണപാഠം തേടുന്ന വായനയിൽനിന്ന് ഭാഷയുടെയും ദർശനത്തിന്റെയും സൗന്ദര്യം ആസ്വദിക്കുന്ന വായനയിലേക്ക് മലയാളി മാറി. വായനക്കാരൻ അർഥം സ്വയം കണ്ടെത്തേണ്ട സജീവ പങ്കാളിയായി.
+  "more":
+  - |
+    **In simple words:** Before 'Khasakkinte Itihasam' (1969), Malayalam novels mostly told social stories in a realistic way. O. V. Vijayan's novel about Ravi in the village of Khasak brought modernism: poetic prose, myth mixed with reality, inner anguish. Readers learned to enjoy language and mood, not just plot and message.
+  - |
+    **Hook:** **Khasak (O. V. Vijayan, 1969): Malayalam novel 'before and after Khasak'.** Realism to modernism; plot to language and vision.
+"2025-025-q50":
+  "a": |
+    *(The question, printed in an old Malayalam font, reads: ഏതാണ്ട് 1930 തൊട്ട് പിന്നീടുള്ള കാൽശതാബ്ദക്കാലത്തെ മലയാള ചെറുകഥയുടെ സുവർണദശയെന്നു വിളിക്കുന്നതിനു കാരണമെന്ത്?)*
+
+    **മാതൃകാ ഉത്തരം**
+
+    1930 മുതൽ ഏകദേശം 1955 വരെയുള്ള കാലം മലയാള ചെറുകഥയുടെ സുവർണദശയായി കണക്കാക്കപ്പെടുന്നു. കാരണങ്ങൾ:
+
+    - **പ്രതിഭാധനരുടെ സംഗമം:** തകഴി, കേശവദേവ്, വൈക്കം മുഹമ്മദ് ബഷീർ, പൊൻകുന്നം വർക്കി, എസ്. കെ. പൊറ്റെക്കാട്ട്, കാരൂർ, ലളിതാംബിക അന്തർജനം, ഉറൂബ് തുടങ്ങിയ മഹാരഥന്മാർ ഒരേ കാലത്ത് എഴുതി.
+    - **റിയലിസം:** രാജാക്കന്മാരുടെയും പ്രഭുക്കളുടെയും കഥകൾക്കു പകരം കർഷകത്തൊഴിലാളി, തോട്ടി, മുക്കുവൻ, യാചകൻ, അന്തർജനം തുടങ്ങിയ സാധാരണ മനുഷ്യർ കഥാപാത്രങ്ങളായി.
+    - **നവോത്ഥാന, പുരോഗമന പശ്ചാത്തലം:** ദേശീയസമരം, സാമൂഹിക പരിഷ്കരണം, ജീവൽസാഹിത്യ (പുരോഗമന സാഹിത്യ) പ്രസ്ഥാനം എന്നിവ സാഹിത്യത്തിന് സാമൂഹിക പ്രതിബദ്ധത നൽകി. കേസരി ബാലകൃഷ്ണപിള്ള പാശ്ചാത്യ കഥാകാരന്മാരെ (മോപ്പസാങ്, ചെക്കോവ്) പരിചയപ്പെടുത്തി.
+    - **പ്രമേയവൈവിധ്യവും രൂപശിൽപ്പവും:** ദാരിദ്ര്യം, ജാതി, ചൂഷണം, സ്ത്രീജീവിതം, പൗരോഹിത്യവിമർശനം; സംഭാഷണഭാഷയുടെ ഉപയോഗം; ചെറുകഥ ശിൽപ്പഭദ്രമായ സാഹിത്യരൂപമായി.
+    - **ആനുകാലികങ്ങളുടെ വളർച്ച** വലിയ വായനാസമൂഹത്തെ സൃഷ്ടിച്ചു.
+
+    ഇങ്ങനെ ഗുണത്തിലും എണ്ണത്തിലും ജനകീയതയിലും ചെറുകഥ ഉന്നതി പ്രാപിച്ചതിനാലാണ് ഈ കാലത്തെ സുവർണദശ എന്നു വിളിക്കുന്നത്.
+  "more":
+  - |
+    **In simple words:** Between about 1930 and 1955 a whole galaxy of great writers (Thakazhi, Basheer, Kesavadev, Ponkunnam Varkey, Karoor, Pottekkatt, Lalithambika Antharjanam) wrote at the same time. They made ordinary people the heroes, wrote realistically about poverty and injustice, and perfected the form. Hence the 'golden age' of the Malayalam short story.
+  - |
+    **Hook:** **Golden age (1930 to 1955) = realism + renaissance writers.** Thakazhi, Dev, Basheer, Varkey, Karoor, Pottekkatt, Antharjanam; guide: Kesari Balakrishna Pillai.
+"2025-025-q51":
+  "a": |
+    *(The question, printed in an old Malayalam font, reads: മലയാളം കമ്പ്യൂട്ടിങ് എന്നതുകൊണ്ട് വിവക്ഷിക്കുന്നതെന്ത്?)*
+
+    **മാതൃകാ ഉത്തരം**
+
+    കമ്പ്യൂട്ടർ, മൊബൈൽ ഫോൺ, ഇന്റർനെറ്റ് തുടങ്ങിയ ഡിജിറ്റൽ സംവിധാനങ്ങളിൽ മലയാളഭാഷ ഉപയോഗിക്കാൻ സഹായിക്കുന്ന സാങ്കേതികവിദ്യകളുടെയും പ്രവർത്തനങ്ങളുടെയും ആകെത്തുകയാണ് മലയാളം കമ്പ്യൂട്ടിങ്.
+
+    **ഉൾപ്പെടുന്നവ**
+    - **എൻകോഡിങ്:** മലയാള അക്ഷരങ്ങൾക്ക് ഏകീകൃത കോഡ് നൽകുന്ന **യൂണികോഡ്**; ഇതോടെ ഏതു ഉപകരണത്തിലും മലയാളം വായിക്കാം.
+    - **ഫോണ്ടുകൾ:** രചന, മീര, മഞ്ജരി, അഞ്ജലി ഓൾഡ് ലിപി തുടങ്ങിയവ.
+    - **നിവേശക രീതികൾ (ടൈപ്പിങ്):** ഇൻസ്ക്രിപ്റ്റ്, ലിപ്യന്തരണം (മംഗ്ലീഷ്), സ്വനലേഖ, വരമൊഴി.
+    - **പ്രാദേശികവൽക്കരണം:** ഓപ്പറേറ്റിങ് സിസ്റ്റങ്ങളും സോഫ്റ്റ്‌വെയറുകളും വെബ്സൈറ്റുകളും മലയാളത്തിൽ ലഭ്യമാക്കൽ.
+    - **ഭാഷാസാങ്കേതികവിദ്യ:** അക്ഷരപരിശോധന, യന്ത്രപരിഭാഷ, ഒ.സി.ആർ., ടെക്സ്റ്റ് ടു സ്പീച്ച്, സ്പീച്ച് റെക്കഗ്നിഷൻ, തിരയൽ.
+    - **ഉള്ളടക്കം:** മലയാളം വിക്കിപീഡിയ, വിക്കിഗ്രന്ഥശാല, ബ്ലോഗുകൾ, ഇ-ഗവേണൻസ് സേവനങ്ങൾ.
+
+    സ്വതന്ത്ര മലയാളം കമ്പ്യൂട്ടിങ് (എസ്.എം.സി.), സി-ഡാക്, ഐ.സി.ഫോസ്, കൈറ്റ് എന്നിവ ഈ രംഗത്ത് പ്രധാന പങ്കുവഹിച്ചു. ഭാഷയുടെ നിലനിൽപ്പിനും ഭരണഭാഷാ നയത്തിനും വിജ്ഞാന ജനാധിപത്യത്തിനും ഇത് അനിവാര്യമാണ്.
+  "more":
+  - |
+    **In simple words:** Malayalam computing simply means making Malayalam work fully on computers and phones: a common code for the letters (Unicode), fonts, ways to type, Malayalam menus in software, and smart tools like spell-check, translation and speech. Groups like Swathanthra Malayalam Computing built much of it.
+  - |
+    **Hook:** **Malayalam computing = Unicode + fonts + typing tools + localisation + language technology.** Key group: SMC.
+"2025-025-q52":
+  "a": |
+    **മാതൃകാ തർജ്ജമ**
+
+    ദ്രാവിഡ ഭാഷാകുടുംബത്തിലെ സുവികസിതവും പരിഷ്കൃതവുമായ ഭാഷകളിൽ ഒന്നാണ് മലയാളം. വ്യാകരണത്തിലും പദസമ്പത്തിലും അത് ഈ കുടുംബത്തിലെ മറ്റു വികസിത ഭാഷകളായ തെലുങ്കിനെയും കന്നടയെയും അപേക്ഷിച്ച് തമിഴിനോടാണ് കൂടുതൽ അടുത്തുനിൽക്കുന്നത്. എന്നാൽ സംസ്കൃത ഭാഷയുടെയും സാഹിത്യത്തിന്റെയും സ്വാധീനം പരിഗണിക്കുമ്പോൾ, മലയാളത്തിന് തമിഴിനേക്കാൾ സാദൃശ്യം തെലുങ്കിനോടും കന്നടയോടുമാണ്. മലയാളത്തെപ്പോലെ സംസ്കൃതത്താൽ ഇത്ര ആഴത്തിൽ സ്വാധീനിക്കപ്പെട്ട മറ്റൊരു ദ്രാവിഡ ഭാഷയും ഇല്ലെന്ന് ഒരുപക്ഷേ തറപ്പിച്ചു പറയാം. ഈ സ്വാധീനം വിവിധ സാഹിത്യരൂപങ്ങളിൽ മാത്രമല്ല, അതിന്റെ സ്വനവ്യവസ്ഥയിലും പദാവലിയിലും, കുറഞ്ഞ തോതിൽ രൂപവിജ്ഞാനത്തിലും വ്യക്തമായി കാണാം. ഇന്ത്യയിലെ എല്ലാ ആധുനിക സാഹിത്യഭാഷകൾക്കും സംസ്കൃതം വലിയൊരു ഉപകാരിയായിരുന്നു; മലയാളത്തെ സംബന്ധിച്ചിടത്തോളം, സംസ്കൃതത്തിന്റെ സമ്പുഷ്ടമാക്കുന്ന സ്വാധീനം പന്ത്രണ്ടാം നൂറ്റാണ്ടിൽത്തന്നെ, അതായത് ആദ്യത്തെ ക്ലാസിക് കാവ്യമായ രാമചരിതത്തിൽത്തന്നെ, ദൃശ്യമാണ്. പത്തൊൻപതാം നൂറ്റാണ്ടിൽ ഇംഗ്ലീഷ് ഒരു നല്ല എതിരാളിയായി കടന്നുവന്നെങ്കിലും ഈ സ്വാധീനം അടുത്തകാലം വരെ തുടർന്നു.
+
+    **Key word choices**
+    - cultivated language: പരിഷ്കൃത ഭാഷ; akin to: സാദൃശ്യമുള്ള
+    - phonology: സ്വനവ്യവസ്ഥ (സ്വനവിജ്ഞാനം); vocabulary: പദാവലി; morphology: രൂപവിജ്ഞാനം
+    - benefactor: ഉപകാരി; discernible: ദൃശ്യം
+  "more":
+  - |
+    **In simple words:** K. M. George's passage says Malayalam is closest to Tamil in grammar and words, but in Sanskrit influence it resembles Telugu and Kannada; no Dravidian language has absorbed Sanskrit as deeply, and this is visible from the 12th-century Ramacharitam onward. The translation needs the right Malayalam terms for linguistics words.
+  - |
+    **Hook:** **phonology = സ്വനവിജ്ഞാനം, morphology = രൂപവിജ്ഞാനം, vocabulary = പദാവലി.** Fix technical terms first, then translate.

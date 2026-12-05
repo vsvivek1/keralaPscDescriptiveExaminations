@@ -1,0 +1,889 @@
+2021-161-q1:
+  a: |
+    **Swapping a and b without a temporary variable (using arithmetic):**
+
+    ```
+    a ← a + b
+    b ← a − b
+    a ← a − b
+    ```
+
+    **Trace with a = 5, b = 3:** a = 8; b = 8 − 3 = 5; a = 8 − 5 = 3. Now a = 3, b = 5.
+
+    **Alternative (XOR, for integers, no overflow risk):**
+
+    ```
+    a ← a XOR b
+    b ← a XOR b
+    a ← a XOR b
+    ```
+  steps:
+    - "**Step 1.** a ← a + b. Now a holds the sum of both values."
+    - "**Step 2.** b ← a − b. Sum minus old b gives old a, so b now has old a."
+    - "**Step 3.** a ← a − b. Sum minus old a gives old b, so a now has old b."
+    - "**Step 4. Check with a = 5, b = 3.** a = 8, then b = 5, then a = 3. Swapped."
+  more:
+    - |
+      **In simple words:** first pour both numbers into a as a total. Subtract b's number from the total to recover a's old number, and store it in b. Then subtract again to recover b's old number into a.
+    - |
+      **Caution to write in the exam:** the addition method can overflow for very large numbers; the XOR method cannot, but works only on integers. Multiplication/division (a = a·b; b = a/b; a = a/b) fails when a value is zero.
+2021-161-q2:
+  a: |
+    *The tree is a figure that did not survive in the scanned paper, so the rule and a worked example are given.*
+
+    **Preorder traversal = Root, Left subtree, Right subtree** (recursively).
+
+    ```
+    PREORDER(node)
+        if node = NULL then return
+        visit(node)
+        PREORDER(node.left)
+        PREORDER(node.right)
+    ```
+
+    **Example**
+
+    ```
+            A
+          /   \
+         B     C
+        / \     \
+       D   E     F
+    ```
+
+    Preorder: **A B D E C F**
+
+    To answer for the tree in the paper: write the root first, then the full preorder of its left subtree, then the full preorder of its right subtree.
+  more:
+    - |
+      **In simple words:** say the name of a node the moment you arrive at it, then go fully down its left side, then its right side.
+    - |
+      **Hook:** the prefix tells where the **root** goes. **Pre**order: root first. **In**order: root in the middle. **Post**order: root last. For the example, inorder is D B E A C F and postorder is D E B F C A.
+2021-161-q3:
+  a: |
+    - A **primary key** is an attribute (or the smallest set of attributes) that **uniquely identifies each row** of a table. It must be **unique** and **not null**, and a table has only one primary key.
+    - **Name of a person is not a good primary key**, because:
+      - two people can have the **same name**, so it is not unique;
+      - names can **change** (marriage, spelling corrections);
+      - names are long text, which makes indexing and joins slower.
+    - A better choice is a unique identifier such as employee ID, register number or Aadhaar number.
+  more:
+    - |
+      **In simple words:** the primary key is the roll number of a table. Two students may both be called Arun, but no two students share a roll number.
+    - |
+      **Hook:** a good key is **U**nique, **N**ot null, **S**table and **S**hort ("UNSS"). A name fails the first and third tests.
+2021-161-q4:
+  a: |
+    **(3F.42)₁₆ = (77.204)₈**
+
+    **Method:** hexadecimal → binary (4 bits per digit) → octal (3 bits per digit, grouped outward from the point).
+
+    - 3 = 0011, F = 1111, 4 = 0100, 2 = 0010
+    - Binary: **0011 1111 . 0100 0010**
+    - Integer part grouped from the point to the left: 111 111 → 7 7
+    - Fraction grouped from the point to the right: 010 000 100 (one 0 added at the end) → 2 0 4
+  steps:
+    - "**Step 1. Hex to binary.** 3 = 0011, F = 1111, 4 = 0100, 2 = 0010."
+    - "**Step 2. Join.** 00111111 . 01000010."
+    - "**Step 3. Group the integer part in threes from the point leftward.** 000 111 111 gives 0 7 7, that is 77."
+    - "**Step 4. Group the fraction in threes from the point rightward, padding with a zero.** 010 000 100 gives 2 0 4."
+    - "**Step 5. Answer.** 77.204 in octal."
+  more:
+    - |
+      **In simple words:** binary is the bridge. Each hex digit is four bits, each octal digit is three bits. Write the bits once, then just redraw the grouping lines.
+    - |
+      **Check:** 3F hex = 3 × 16 + 15 = 63, and 77 octal = 7 × 8 + 7 = 63. The fraction 0.42 hex = 66/256 = 0.2578, and 0.204 octal = 2/8 + 4/512 = 0.2578. Both match.
+2021-161-q5:
+  a: |
+    **Yes. Regular languages are closed under complementation.**
+
+    **Justification**
+    1. If L is regular, there is a **DFA M = (Q, Σ, δ, q₀, F)** that accepts L. (Make it complete, with a dead state if needed.)
+    2. Build M′ = (Q, Σ, δ, q₀, **Q − F**), by **swapping accepting and non-accepting states**.
+    3. A string w takes M and M′ to the same state. M′ accepts w exactly when that state is not in F, that is, exactly when w is **not** in L.
+    4. So M′ accepts the complement of L, and a language accepted by a DFA is regular.
+
+    Hence the complement of every regular language is regular.
+  more:
+    - |
+      **In simple words:** a DFA always ends in one definite state for each input. Flip the labels "accept" and "reject" on the states and the machine now says yes to exactly the strings it used to refuse.
+    - |
+      **Caution:** the flip works only on a **DFA**, not directly on an NFA (convert it first). Regular languages are also closed under union, intersection, concatenation and star.
+2021-161-q6:
+  a: |
+    1. **Dynamic size**
+       - An array has a fixed size that must be declared in advance. Too small a size overflows; too large a size wastes memory.
+       - A linked list grows and shrinks at run time. Memory is taken node by node only when needed, so there is no wastage and no need to know the size beforehand.
+    2. **Easy insertion and deletion**
+       - In an array, inserting or deleting in the middle needs **shifting of all later elements**, which takes O(n) time.
+       - In a linked list, only **a couple of pointers are changed**, which takes O(1) time once the position is known. No data is moved.
+
+    *Other advantages:* nodes need not be in contiguous memory, so fragmented free memory can be used; it is the natural base for stacks, queues, graphs and polynomials.
+
+    *(Disadvantages, for balance: no random access, extra memory for pointers.)*
+  more:
+    - |
+      **In simple words:** an array is a row of fixed seats in a cinema; to squeeze in a friend, everybody has to shift. A linked list is people holding hands in a chain; a newcomer just steps in and two hands are re-joined.
+    - |
+      **Hook:** array = fast to **find** (index), slow to **change**. Linked list = slow to find, fast to change, and it never needs to know its final size.
+2021-161-q7:
+  a: |
+    **Context switching** is the mechanism by which the operating system **stops the running process, saves its state, and loads the saved state of another process** so that the CPU can run it.
+
+    **Context** means everything needed to resume a process: program counter, CPU registers, stack pointer, process state, memory-management information and open-file details. It is stored in the **Process Control Block (PCB)**.
+
+    **Steps**
+    1. An interrupt, system call or end of time slice occurs.
+    2. The OS **saves the context** of the running process P₀ in PCB₀ and changes its state to ready or waiting.
+    3. The scheduler picks the next process P₁.
+    4. The OS **loads the context** from PCB₁ and sets P₁ to running.
+    5. Execution continues from where P₁ had stopped.
+
+    **When it happens:** time slice expiry, a higher-priority process arriving, I/O request or wait, interrupts.
+
+    **Points**
+    - It makes **multitasking** and time sharing possible.
+    - It is **pure overhead**: no useful work is done during the switch, and caches and the TLB are disturbed. Switch time depends on hardware (number of registers, memory speed). Thread switches are cheaper than process switches.
+  more:
+    - |
+      **In simple words:** it is like putting a bookmark in one book, closing it, and opening another book at its bookmark. The OS does this many times a second so that all programs seem to run together.
+    - |
+      **Hook:** "**Save** old PCB, **Load** new PCB". Too many switches waste time, like a cook who keeps changing dishes and spends more time cleaning hands than cooking.
+2021-161-q8:
+  a: |
+    | Point | Response time | Turnaround time |
+    |---|---|---|
+    | **Meaning** | Time from **submission** of a request until the **first response** is produced (the process first gets the CPU) | Time from **submission** of a process until its **completion** |
+    | **Formula** | First CPU allocation time − arrival time | Completion time − arrival time |
+    | **Includes** | Only the initial wait | Waiting in the ready queue + CPU execution + I/O time |
+    | **Relation** | Always ≤ turnaround time | = waiting time + burst time (CPU-only job) |
+    | **Important for** | Interactive, time-sharing systems | Batch systems |
+    | **Improved by** | Round robin, small time quantum | Shortest job first |
+
+    **Example:** a process arrives at 0, first gets the CPU at 2 and finishes at 10. Response time = 2, turnaround time = 10.
+  more:
+    - |
+      **In simple words:** in a restaurant, response time is how long before the waiter first comes to your table. Turnaround time is how long from sitting down until you have finished your meal and can leave.
+    - |
+      **Hook:** **R**esponse = till it **R**eacts; **T**urnaround = till it **T**erminates. Round robin makes response time small, which is why interactive systems use it.
+2021-161-q9:
+  a: |
+    **Functional abstraction** means using a function by knowing only **what it does** (its name, parameters and return value), without needing to know **how** it does it. In C, programmers call `printf()`, `sqrt()` or their own functions this way.
+
+    **Benefits to programmers**
+    1. **Hides complexity:** details are packed inside the function; the caller thinks at a higher level, for example `sort(a, n)`.
+    2. **Reusability:** a function is written once and called many times, in the same or other programs; library functions save effort.
+    3. **Modularity (divide and conquer):** a big problem is broken into small functions that can be written, understood and tested separately, even by different people.
+    4. **Easier debugging and maintenance:** an error is located in one function; its internals can be changed or improved without touching the callers, as long as the interface stays the same.
+    5. **Readability and less code:** meaningful function names make the program read like a description of the solution, and repetition is avoided.
+    6. **Information hiding:** local variables are protected from accidental change by other parts of the program.
+  more:
+    - |
+      **In simple words:** you drive a car using the steering wheel and pedals without knowing how the engine works. A function is the same: use it through its name and inputs, and forget the inside.
+    - |
+      **Hook:** "**W**rite once, **U**se many, **F**ix in one place". If `sqrt()` gets a faster method tomorrow, none of your code has to change.
+2021-161-q10:
+  a: |
+    An algorithm is a finite sequence of well-defined steps to solve a problem. Its features (Knuth) are:
+
+    1. **Finiteness:** it must stop after a finite number of steps.
+    2. **Definiteness:** every step is precise and unambiguous.
+    3. **Input:** it takes zero or more well-defined inputs.
+    4. **Output:** it produces at least one output, related to the inputs.
+    5. **Effectiveness:** every step is basic enough to be carried out exactly, in finite time.
+
+    (Also desirable: generality, correctness, language independence and efficiency.)
+  more:
+    - |
+      **In simple words:** a good recipe starts with given ingredients, has clear steps anyone can do, definitely ends, and produces a dish. An algorithm must meet the same tests.
+    - |
+      **Mnemonic:** "**FIDOE**": Finite, Input, Definite, Output, Effective.
+2021-161-q11:
+  a: |
+    *The question (partly garbled) asks: S is the source code of a correct program for a problem P, and I₁, I₂ are two inputs. Compare how outputs O₁ and O₂ are obtained with a compiler and with an interpreter.*
+
+    **1. Compiler**
+    - The **whole of S is translated once** into machine code (object/executable file E). All syntax errors are reported together at this stage.
+    - To get O₁, **E is run with I₁**. To get O₂, **the same E is run again with I₂**. No translation is repeated; S is not even needed.
+    - Process: S → [compiler] → E; then E(I₁) → O₁ and E(I₂) → O₂.
+    - Translation cost is paid once, execution is fast.
+
+    **2. Interpreter**
+    - No separate executable is produced. The interpreter takes **S together with the input** and translates and executes it **statement by statement**.
+    - To get O₁, the interpreter processes S with I₁. To get O₂, it must **process (translate) S all over again** with I₂.
+    - Process: (S, I₁) → [interpreter] → O₁; (S, I₂) → [interpreter] → O₂.
+    - The source and the interpreter are needed for every run; execution is slower, and statements inside loops are analysed repeatedly.
+
+    | Point | Compiler | Interpreter |
+    |---|---|---|
+    | Translation | Whole program, once | Line by line, every run |
+    | Output of translator | Object code | No object code |
+    | Run for I₁ and I₂ | Same executable reused | Source re-interpreted each time |
+    | Speed | Fast execution | Slow execution |
+    | Errors | All listed after compilation | Stops at the first error; easy to debug |
+    | Memory | More (object code stored) | Less |
+    | Examples | C, C++ | Python, BASIC |
+
+    Since S is correct, both give the same O₁ and O₂; only the route differs.
+  more:
+    - |
+      **In simple words:** a compiler is like translating a whole book once and then handing out the translated copy to every reader. An interpreter is like a live translator who must translate the speech again, sentence by sentence, every time it is delivered.
+    - |
+      **Hook:** **C**ompiler = **C**omplete translation first, run later, many times. **I**nterpreter = **I**nstant, one line at a time, every time.
+2021-161-q12:
+  a: |
+    *The expression is read as **A + (B − C ^ D) / (E * F) − G**, with ^ as the power operator.*
+
+    **Postfix: A B C D ^ − E F * / + G −**
+
+    **Precedence:** ^ (highest, right associative) > * and / > + and − (left associative).
+
+    **Working (by bracketing)**
+    1. C ^ D → **C D ^**
+    2. B − (C D ^) → **B C D ^ −**
+    3. E * F → **E F \***
+    4. (B C D ^ −) / (E F \*) → **B C D ^ − E F \* /**
+    5. A + that → **A B C D ^ − E F \* / +**
+    6. that − G → **A B C D ^ − E F \* / + G −**
+
+    **Stack method trace**
+
+    | Symbol | Stack | Output |
+    |---|---|---|
+    | A | | A |
+    | + | + | A |
+    | ( | + ( | A |
+    | B | + ( | A B |
+    | − | + ( − | A B |
+    | C | + ( − | A B C |
+    | ^ | + ( − ^ | A B C |
+    | D | + ( − ^ | A B C D |
+    | ) | + | A B C D ^ − |
+    | / | + / | A B C D ^ − |
+    | ( | + / ( | A B C D ^ − |
+    | E | + / ( | A B C D ^ − E |
+    | \* | + / ( \* | A B C D ^ − E |
+    | F | + / ( \* | A B C D ^ − E F |
+    | ) | + / | A B C D ^ − E F \* |
+    | − | − | A B C D ^ − E F \* / + |
+    | G | − | A B C D ^ − E F \* / + G |
+    | end | | A B C D ^ − E F \* / + G − |
+  steps:
+    - "**Step 1. Innermost power.** C ^ D becomes C D ^."
+    - "**Step 2. First bracket.** B − (C D ^) becomes B C D ^ −."
+    - "**Step 3. Second bracket.** E * F becomes E F *."
+    - "**Step 4. Division.** Put the two bracket results side by side and add the slash: B C D ^ − E F * /."
+    - "**Step 5. Addition.** A, then that, then plus: A B C D ^ − E F * / +."
+    - "**Step 6. Final subtraction.** Add G and minus: A B C D ^ − E F * / + G −."
+  more:
+    - |
+      **In simple words:** in postfix the operator comes after its two operands. Work from the highest-priority operation outward, each time writing "left part, right part, operator".
+    - |
+      **Check trick:** the operands keep their original order (A B C D E F G) in postfix; only the operators move. If your letters are out of order, something is wrong.
+2021-161-q13:
+  a: |
+    **Worst-case time complexities**
+
+    | Algorithm | Worst case | When the worst case occurs |
+    |---|---|---|
+    | **Bubble sort** | **O(n²)** | Input in reverse order; n(n − 1)/2 comparisons and swaps |
+    | **Selection sort** | **O(n²)** | Always n(n − 1)/2 comparisons, whatever the input |
+    | **Merge sort** | **O(n log n)** | Always; T(n) = 2T(n/2) + n |
+    | **Quick sort** | **O(n²)** | Pivot is always the smallest or largest (already sorted input with first/last pivot); T(n) = T(n − 1) + n |
+    | **Heap sort** | **O(n log n)** | Always; build heap O(n) + n deletions of O(log n) each |
+
+    **Extra points**
+    - Best/average: bubble O(n) best (with a swap flag), O(n²) average; selection O(n²); merge O(n log n); quick O(n log n) average; heap O(n log n).
+    - Space: merge sort needs O(n) extra; the others sort in place (quick sort uses O(log n) stack).
+    - Stable: bubble and merge. Not stable: selection, quick, heap.
+  more:
+    - |
+      **In simple words:** bubble and selection compare almost every pair, so the work grows as n squared. Merge and heap sort always halve the problem, so they stay at n log n. Quick sort is usually fast but collapses to n squared when its pivot choice is unlucky every time.
+    - |
+      **Hook:** "**M**erge and **H**eap are **M**ostly **H**appy" (always n log n). "Quick is quick, except when it is sick" (n² on sorted input with a bad pivot).
+2021-161-q14:
+  a: |
+    *This item also covers the next question of the paper, on peephole optimisation, which has no separate entry.*
+
+    ### (a) Page number bits
+    Page size = 1 KB = 2¹⁰ bytes, so the **page offset = 10 bits**.
+
+    - **Virtual page number** = virtual address bits − offset bits = 32 − 10 = **22 bits** (2²² virtual pages)
+    - **Physical page (frame) number** = physical address bits − offset bits = 26 − 10 = **16 bits** (2¹⁶ frames)
+
+    ```
+    Virtual address  (32): | page number 22 | offset 10 |
+    Physical address (26): | frame number 16 | offset 10 |
+    ```
+
+    ### (b) Peephole optimisation
+    A simple, local code-improvement technique in which the compiler examines a **small window ("peephole") of a few adjacent instructions** of the target (or intermediate) code and replaces them with a shorter or faster sequence.
+
+    Typical transformations:
+    1. **Redundant load/store elimination:** `MOV R0, a` followed by `MOV a, R0`: the second is removed.
+    2. **Unreachable (dead) code removal:** code after an unconditional jump that has no label.
+    3. **Flow-of-control optimisation:** a jump to a jump is replaced by a single jump.
+    4. **Algebraic simplification:** x = x + 0 and x = x * 1 are deleted.
+    5. **Strength reduction:** x * 2 becomes x + x or a left shift; x² becomes x * x.
+    6. **Use of machine idioms:** `ADD R, 1` becomes `INC R`.
+
+    The window slides over the code and the pass is repeated, since one improvement may expose another.
+  steps:
+    - "**Step 1. Find offset bits.** Page size 1 KB = 2 to the power 10 bytes, so offset = 10 bits."
+    - "**Step 2. Virtual page number.** 32 − 10 = 22 bits."
+    - "**Step 3. Physical frame number.** 26 − 10 = 16 bits."
+    - "**Step 4. Meaning.** There are 2²² virtual pages mapped onto 2¹⁶ physical frames."
+  more:
+    - |
+      **In simple words:** an address is "which page" plus "which byte on that page". A 1 KB page needs 10 bits to name a byte; whatever bits are left name the page. Peephole optimisation is proof-reading the generated code through a small window and fixing silly bits locally.
+    - |
+      **Hook:** offset bits = log₂(page size), and they are the **same** in virtual and physical addresses. Peephole = "small window, small fixes, repeated".
+2021-161-q16:
+  a: |
+    *This item also covers the questions just before it in the paper that have no separate entry. Their text is badly damaged in the scan; the readings used are stated.*
+
+    ### (a) Third largest element in linear time
+    Keep three variables for the largest, second largest and third largest seen so far. One pass, O(n) time, O(1) space.
+
+    ```
+    THIRD_LARGEST(S, n)
+        if n < 3 then return "not enough elements"
+        first ← −∞ ; second ← −∞ ; third ← −∞
+        for i ← 1 to n do
+            x ← S[i]
+            if x > first then
+                third ← second
+                second ← first
+                first ← x
+            else if x > second then
+                third ← second
+                second ← x
+            else if x > third then
+                third ← x
+        return third
+    ```
+
+    **Trace for S = 7, 2, 9, 4, 8:** after 7: (7, −, −); after 2: (7, 2, −); after 9: (9, 7, 2); after 4: (9, 7, 4); after 8: (9, 8, 7). Answer **7**.
+
+    **Complexity:** the loop runs n times with at most 3 comparisons each, so **T(n) = O(n)**.
+    (For the third largest *distinct* value, add the test "x ≠ first and x ≠ second" before updating.)
+
+    ### (b) Single-digit sum of a number (repeated digit sum)
+    *Reading: find the digit sum of n; if it is not a single digit, repeat. Example: 73 → 10 → 1.*
+
+    ```
+    SINGLE_DIGIT_SUM(n)
+        while n > 9 do
+            sum ← 0
+            while n > 0 do
+                sum ← sum + (n mod 10)
+                n ← n div 10
+            n ← sum
+        return n
+    ```
+    Shortcut: for n > 0 the answer is **1 + (n − 1) mod 9** (the digital root).
+
+    ### (c) Context switches under shortest remaining time first (SRTF)
+    *Reading: three CPU-bound processes need 5, 10 and 15 time units and arrive at times 0, 1 and 3. The first figure is unreadable and is assumed to be 5.*
+
+    | Time | Event | Running |
+    |---|---|---|
+    | 0 | P1 arrives (5) | P1 |
+    | 1 | P2 arrives (10); P1 has 4 left, shorter | P1 |
+    | 3 | P3 arrives (15); P1 has 2 left | P1 |
+    | 5 | P1 ends; P2 (10) < P3 (15) | **switch 1** → P2 |
+    | 15 | P2 ends | **switch 2** → P3 |
+    | 30 | P3 ends | |
+
+    **Context switches = 2** (not counting time zero and the end).
+
+    *If the first process were long (say 20 units), it would be pre-empted at t = 1 by P2 and the count would be 3: P1 → P2 at 1, P2 → P3 at 11, P3 → P1 at 26.*
+
+    *One more question here (ending "...the minimum value of m + n") cannot be read from the scan.*
+  steps:
+    - "**Step 1. Set up.** first, second, third all start at minus infinity."
+    - "**Step 2. Read the next number x.**"
+    - "**Step 3. If x beats first,** push first down to second, second down to third, and put x in first."
+    - "**Step 4. Else if x beats second,** push second down to third and put x in second."
+    - "**Step 5. Else if x beats third,** put x in third."
+    - "**Step 6. After all n numbers,** third holds the answer. One pass, so the time is O(n)."
+  more:
+    - |
+      **In simple words:** keep a tiny podium with gold, silver and bronze. Walk past every number once; whenever a number deserves a medal, shift the lower medals down. At the end the bronze holder is the third largest.
+    - |
+      **Why not sort?** Sorting costs O(n log n). The podium method looks at each number once: O(n). The same idea gives the k-th largest in O(nk), and a heap gives O(n log k).
+2021-161-q17:
+  a: |
+    *The tables (named here EMPLOYEE and DEPARTMENT) are given in the next item of the paper:*
+
+    EMPLOYEE(EMP_ID, NAME, SALARY, DEPARTMENT_ID); DEPARTMENT(DEPARTMENT_ID, DEPARTMENT_NAME, HOD_EMP_ID)
+
+    **1. Second highest salary**
+
+    ```sql
+    SELECT MAX(SALARY) AS SECOND_HIGHEST
+    FROM EMPLOYEE
+    WHERE SALARY < (SELECT MAX(SALARY) FROM EMPLOYEE);
+    ```
+
+    The inner query finds the highest salary (15,000). The outer query finds the largest salary below it. **Result: 13,000** (Anil).
+
+    Alternative: `SELECT DISTINCT SALARY FROM EMPLOYEE ORDER BY SALARY DESC LIMIT 1 OFFSET 1;`
+
+    **2. Total salary paid by each department**
+
+    ```sql
+    SELECT D.DEPARTMENT_NAME, SUM(E.SALARY) AS TOTAL_SALARY
+    FROM EMPLOYEE E
+    JOIN DEPARTMENT D ON E.DEPARTMENT_ID = D.DEPARTMENT_ID
+    GROUP BY D.DEPARTMENT_NAME;
+    ```
+
+    | DEPARTMENT_NAME | TOTAL_SALARY |
+    |---|---|
+    | Marketing | 32,000 (13,000 + 8,000 + 11,000) |
+    | Sales | 27,000 (12,000 + 15,000) |
+
+    Without the join: `SELECT DEPARTMENT_ID, SUM(SALARY) FROM EMPLOYEE GROUP BY DEPARTMENT_ID;`
+  steps:
+    - "**Step 1. Second highest: find the top.** The subquery SELECT MAX(SALARY) gives 15,000."
+    - "**Step 2. Keep only smaller salaries.** WHERE SALARY < 15,000 leaves 13,000, 12,000, 11,000, 8,000."
+    - "**Step 3. Take the maximum of those.** 13,000."
+    - "**Step 4. Department totals: group the rows.** GROUP BY department puts employees 101 to 103 together and 104 to 105 together."
+    - "**Step 5. Add within each group.** SUM gives 32,000 for Marketing and 27,000 for Sales."
+  more:
+    - |
+      **In simple words:** for the second highest, first find the topper and then ask "who is the best among the rest?". For totals, sort the employees into department baskets and add up each basket.
+    - |
+      **Hook:** "second highest = MAX below the MAX". Any "for each ..." question needs **GROUP BY**; a condition on a group total needs **HAVING**, not WHERE.
+2021-161-q18:
+  a: |
+    *This item in the data holds the tables and SQL part (answered fully in the previous item) and a separate question on context-free languages.*
+
+    ### SQL (summary)
+    1. Second highest salary:
+       `SELECT MAX(SALARY) FROM EMPLOYEE WHERE SALARY < (SELECT MAX(SALARY) FROM EMPLOYEE);` → **13,000**
+    2. Total salary by department:
+       `SELECT DEPARTMENT_ID, SUM(SALARY) FROM EMPLOYEE GROUP BY DEPARTMENT_ID;` → department 1 (Marketing) **32,000**, department 2 (Sales) **27,000**
+
+    ### Are context-free languages closed under union?
+    **Yes.**
+
+    **Proof by construction**
+    1. Let L₁ and L₂ be context-free. Then there are context-free grammars G₁ = (V₁, Σ, P₁, S₁) and G₂ = (V₂, Σ, P₂, S₂) with L(G₁) = L₁ and L(G₂) = L₂.
+    2. Rename variables if needed so that V₁ and V₂ have nothing in common.
+    3. Build G = (V₁ ∪ V₂ ∪ {S}, Σ, P₁ ∪ P₂ ∪ {**S → S₁ | S₂**}, S), where S is a new start symbol.
+    4. Every production of G has a single variable on the left, so **G is context-free**.
+    5. **L(G) = L₁ ∪ L₂:**
+       - If w is in L₁, then S ⇒ S₁ ⇒* w, so w is in L(G). Similarly for L₂.
+       - Any derivation in G must begin with S ⇒ S₁ or S ⇒ S₂. Since the variable sets are disjoint, the rest of the derivation uses only P₁ or only P₂, so w is in L₁ or in L₂.
+    6. Hence L₁ ∪ L₂ is generated by a CFG and is context-free.
+
+    **Example:** L₁ = {aⁿbⁿ} with S₁ → aS₁b | ε, and L₂ = {bⁿaⁿ} with S₂ → bS₂a | ε. The union has grammar S → S₁ | S₂ with those rules.
+
+    *(Note: CFLs are also closed under concatenation and star, but **not** under intersection or complement.)*
+  more:
+    - |
+      **In simple words:** take the two rule books, keep them separate, and add one new first rule: "start with book 1 or start with book 2". The combined book is still a context-free grammar and produces exactly the strings of either language.
+    - |
+      **Hook:** CFLs are closed under "**U**nion, **C**oncatenation, **S**tar" (UCS) and not under "**I**ntersection, **C**omplement". Counter-example for intersection: {aⁿbⁿcᵐ} ∩ {aᵐbⁿcⁿ} = {aⁿbⁿcⁿ}, which is not context-free.
+2021-161-q19:
+  a: |
+    *The text is badly damaged. It is read as: "Determine the minimum number of arithmetic operations (additions and multiplications) needed to evaluate the polynomial **Q(x) = x⁴ + 8x³ + 4x² + 3x + 4** for a given x, using only one temporary variable, and show the implementation." The method below works for any coefficients.*
+
+    **Horner's rule:** rewrite the polynomial in nested form.
+
+    Q(x) = (((x + 8)·x + 4)·x + 3)·x + 4
+
+    **Implementation with one temporary variable t**
+
+    ```
+    t ← x + 8        (addition 1)
+    t ← t * x        (multiplication 1)
+    t ← t + 4        (addition 2)
+    t ← t * x        (multiplication 2)
+    t ← t + 3        (addition 3)
+    t ← t * x        (multiplication 3)
+    t ← t + 4        (addition 4)
+    ```
+    Q(x) is in t.
+
+    **Count: 3 multiplications + 4 additions = 7 operations.**
+
+    **General rule:** a polynomial of degree n with all terms present needs **n multiplications and n additions** by Horner's rule (n − 1 multiplications when the leading coefficient is 1, as here). This is the minimum possible; a missing term saves one addition. The naive method needs about n(n + 1)/2 multiplications.
+
+    **Check with x = 1:** t = 9, 9, 13, 13, 16, 16, 20. Direct: 1 + 8 + 4 + 3 + 4 = 20. Correct.
+
+    *(The second half of this item, beginning "Let arr be a two-dimensional array...", is answered in the next item.)*
+  steps:
+    - "**Step 1. Write the polynomial in nested form.** Q(x) = (((x + 8) x + 4) x + 3) x + 4."
+    - "**Step 2. Start from the inside.** t ← x + 8."
+    - "**Step 3. Multiply by x, then add the next coefficient.** t ← t * x, then t ← t + 4."
+    - "**Step 4. Repeat.** t ← t * x, then t ← t + 3."
+    - "**Step 5. Repeat once more.** t ← t * x, then t ← t + 4."
+    - "**Step 6. Count.** 3 multiplications and 4 additions, 7 operations, with one temporary variable."
+  more:
+    - |
+      **In simple words:** instead of working out x⁴, x³ and x² separately, keep one running value: multiply it by x and add the next coefficient, again and again. No power is ever computed twice.
+    - |
+      **Hook:** Horner = "**multiply, add, multiply, add**". Degree n costs n multiplications and n additions, and nothing can beat that in general.
+2021-161-q20:
+  a: |
+    *The question text is mostly lost. From the surviving sample, it is read as: "arr is a two-dimensional array with 2 rows and n columns. Row 1 holds n numbers. Write pseudocode to fill row 2 with the number of times each element occurs in row 1, and give the complexity."*
+
+    | Input row | 12 | 36 | 11 | 12 | 12 | 8 | 36 | 9 | 8 |
+    |---|---|---|---|---|---|---|---|---|---|
+    | **Output row** | 3 | 2 | 1 | 3 | 3 | 2 | 2 | 1 | 2 |
+
+    (12 occurs 3 times, 36 twice, 11 once, 8 twice, 9 once.)
+
+    **Pseudocode (simple method)**
+
+    ```
+    FREQUENCY(arr, n)
+        for i ← 1 to n do
+            count ← 0
+            for j ← 1 to n do
+                if arr[1][j] = arr[1][i] then
+                    count ← count + 1
+            arr[2][i] ← count
+    ```
+
+    **Complexity:** two nested loops of n each, so **O(n²)** time and O(1) extra space.
+
+    **Faster method:** use a hash table (dictionary).
+
+    ```
+    FREQUENCY_FAST(arr, n)
+        H ← empty hash table
+        for i ← 1 to n do
+            H[arr[1][i]] ← H[arr[1][i]] + 1      (missing keys start at 0)
+        for i ← 1 to n do
+            arr[2][i] ← H[arr[1][i]]
+    ```
+    Time **O(n)** on average, O(n) extra space. (Sorting a copy and counting runs gives O(n log n).)
+
+    ---
+
+    **Question 24 of the paper (no separate entry): reverse a natural number using only numeric variables**
+
+    ```
+    REVERSE(n)
+        rev ← 0
+        while n > 0 do
+            digit ← n mod 10
+            rev ← rev * 10 + digit
+            n ← n div 10
+        return rev
+    ```
+
+    **Trace for n = 12345:**
+
+    | n | digit | rev |
+    |---|---|---|
+    | 12345 | 5 | 5 |
+    | 1234 | 4 | 54 |
+    | 123 | 3 | 543 |
+    | 12 | 2 | 5432 |
+    | 1 | 1 | 54321 |
+    | 0 | stop | **54321** |
+
+    **Complexity:** the loop runs once per digit. The number of digits is ⌊log₁₀ n⌋ + 1, so the time is **O(log n)** (O(d) for d digits), with O(1) space.
+  steps:
+    - "**Step 1. Start with rev = 0.**"
+    - "**Step 2. Take the last digit.** digit ← n mod 10."
+    - "**Step 3. Append it to rev.** rev ← rev × 10 + digit."
+    - "**Step 4. Drop the last digit of n.** n ← n div 10."
+    - "**Step 5. Repeat while n > 0.** For 12345 rev goes 5, 54, 543, 5432, 54321."
+    - "**Step 6. Complexity.** One loop per digit, so O(log n)."
+  more:
+    - |
+      **In simple words:** for the frequency table, take each number and count how many twins it has in the row. For reversing, keep peeling the last digit off n and sticking it on the end of rev.
+    - |
+      **Hook:** "**mod 10 peels, div 10 chops, × 10 makes room**". The same three moves solve digit sum, palindrome check and Armstrong number questions.
+2021-161-q22:
+  a: |
+    *Reading: h points to the first node of a singly linked list. For a node x, x.data is its data and x.next is the address of the next node. Reverse the list.*
+
+    **Idea:** walk along the list once and turn every `next` pointer around, using three pointers: `prev`, `curr` and `nxt`.
+
+    ```
+    REVERSE_LIST(h)
+        prev ← NULL
+        curr ← h
+        while curr ≠ NULL do
+            nxt ← curr.next        // remember the rest of the list
+            curr.next ← prev       // reverse the link
+            prev ← curr            // move prev one step forward
+            curr ← nxt             // move curr one step forward
+        h ← prev                   // prev is the new first node
+        return h
+    ```
+
+    **Trace for 10 → 20 → 30 → NULL**
+
+    | Pass | curr | Action | List state |
+    |---|---|---|---|
+    | start | 10 | prev = NULL | 10 → 20 → 30 → NULL |
+    | 1 | 10 | 10.next = NULL | NULL ← 10    20 → 30 |
+    | 2 | 20 | 20.next = 10 | NULL ← 10 ← 20    30 |
+    | 3 | 30 | 30.next = 20 | NULL ← 10 ← 20 ← 30 |
+    | end | NULL | h = 30 | **30 → 20 → 10 → NULL** |
+
+    **Complexity:** each node is visited once: **O(n)** time, **O(1)** extra space.
+
+    **Special cases:** an empty list (h = NULL) and a single-node list are handled correctly; the loop simply runs 0 or 1 times.
+
+    **Recursive version**
+
+    ```
+    REVERSE_REC(x)
+        if x = NULL or x.next = NULL then return x
+        newHead ← REVERSE_REC(x.next)
+        x.next.next ← x
+        x.next ← NULL
+        return newHead
+    ```
+    (O(n) time, O(n) stack space.)
+  steps:
+    - "**Step 1. Set up.** prev ← NULL, curr ← h."
+    - "**Step 2. Save the next node.** nxt ← curr.next, so the rest of the list is not lost."
+    - "**Step 3. Turn the link around.** curr.next ← prev."
+    - "**Step 4. Advance both pointers.** prev ← curr, then curr ← nxt."
+    - "**Step 5. Repeat until curr is NULL.**"
+    - "**Step 6. Fix the head.** h ← prev. Time O(n), extra space O(1)."
+  more:
+    - |
+      **In simple words:** picture a line of people each pointing at the person in front. Walk down the line and make each one point at the person behind instead. The last person becomes the new head of the line.
+    - |
+      **Exam tip:** the commonest mistake is forgetting to save `curr.next` before overwriting it; then the rest of the list is lost. Remember the order: **save, flip, step, step**.
+2021-161-q23:
+  a: |
+    *This item also covers question 27 of the paper (lower bound for searching), which has no separate entry.*
+
+    ### (a) HAMILTONIAN is in NP
+    **Problem:** given an undirected graph G = (V, E), does G have a **Hamiltonian cycle**, a simple cycle that visits every vertex exactly once?
+
+    **Definition of NP:** a decision problem is in NP if, for every "yes" instance, there is a **certificate** of polynomial length that can be **verified in polynomial time** by a deterministic algorithm (equivalently, it is solvable by a non-deterministic polynomial-time algorithm).
+
+    **Certificate:** a sequence of vertices ⟨v₁, v₂, ..., vₙ⟩, the claimed Hamiltonian cycle. Its length is |V|, polynomial in the input size.
+
+    **Verification algorithm**
+
+    ```
+    VERIFY(G, ⟨v1, ..., vk⟩)
+        if k ≠ |V| then return NO
+        for each vi: if vi ∉ V or vi appeared before then return NO     // each vertex exactly once
+        for i ← 1 to k − 1: if (vi, vi+1) ∉ E then return NO            // consecutive vertices adjacent
+        if (vk, v1) ∉ E then return NO                                   // closes the cycle
+        return YES
+    ```
+
+    **Running time**
+    - Checking that the list has n = |V| distinct vertices: O(n) with a marking array.
+    - Checking n edges: O(1) each with an adjacency matrix (O(n) each with lists), so at most O(n²).
+    - Total **O(n²)**, polynomial.
+
+    **Correctness**
+    - If G is Hamiltonian, the cycle itself is a certificate that the verifier accepts.
+    - If G is not Hamiltonian, no sequence can pass all the checks, so the verifier rejects every certificate.
+
+    Therefore **HAMILTONIAN ∈ NP**.
+
+    *Non-deterministic view:* guess a permutation of the vertices in O(n) steps, then check it deterministically in polynomial time.
+
+    *(It is in fact NP-complete, so no polynomial-time algorithm to find the cycle is known. Being in NP only says a solution is easy to check.)*
+
+    ### (b) Searching a sorted sequence needs Ω(log n) comparisons
+    *The question says "minimum complexity is O(log n)"; the precise statement is a lower bound of Ω(log n).*
+
+    **Decision tree argument**
+    1. Any comparison-based search can be drawn as a **binary decision tree**: each internal node is a comparison of e with some element, and its two branches are the two outcomes. (With three outcomes <, =, > the tree is ternary; the argument is the same.)
+    2. The algorithm must be able to give at least **n + 1 different answers**: "e is at position 1", ..., "e is at position n", or "not present". So the tree needs at least n + 1 leaves.
+    3. A binary tree of height h has **at most 2ʰ leaves**.
+    4. So 2ʰ ≥ n + 1, giving **h ≥ log₂(n + 1)**.
+    5. The height is the number of comparisons in the worst case. So every comparison-based algorithm needs **Ω(log n)** comparisons in the worst case.
+    6. **Binary search** achieves this: T(n) = T(n/2) + 1 = O(log n). So the bound is tight: Θ(log n).
+  more:
+    - |
+      **In simple words:** (a) finding a tour through every city exactly once may be very hard, but if someone hands you a tour, checking it is easy: tick off every city once and make sure each hop is a real road. Easy-to-check is what NP means. (b) Each yes/no comparison can at best halve the possibilities, and you need about log₂ n halvings to pin down one position among n.
+    - |
+      **Hook:** NP = "**N**ot hard to **P**rove right once shown" (verify in polynomial time). For searching, think of the game "guess my number between 1 and 1000": you can never guarantee a win in fewer than 10 questions, because 2¹⁰ = 1024.
+2021-161-q25:
+  a: |
+    **Normalisation** is the step-by-step process of organising the attributes of a database into well-structured tables, by decomposing a table into smaller ones, so as to **reduce redundancy** and avoid **insertion, deletion and update anomalies**, without losing information. The stages are the normal forms 1NF, 2NF, 3NF, BCNF and so on.
+
+    **Conditions for second normal form (2NF)**
+    1. The table must be in **1NF** (all values atomic, no repeating groups).
+    2. There must be **no partial dependency**: every non-prime (non-key) attribute must depend on the **whole** of every candidate key, not on only a part of a composite key.
+
+    (So a table whose key is a single attribute and is in 1NF is automatically in 2NF.)
+
+    **The given table**
+
+    | Faculty_ID | Faculty_Room | Faculty_Subject |
+    |---|---|---|
+    | 101 | 210 | Maths |
+    | 102 | 202 | English |
+    | 103 | 210 | Physics |
+
+    **Analysis**
+    - A faculty member can teach more than one subject, so Faculty_ID alone cannot identify a row in general. The key is the composite **(Faculty_ID, Faculty_Subject)**.
+    - But the room depends only on the faculty member: **Faculty_ID → Faculty_Room**.
+    - Faculty_Room (non-key) depends on a **part** of the key. This is a **partial dependency**, so the table is **not in 2NF**. The room number would be repeated for every subject a faculty member teaches, and could not be stored for a member with no subject.
+
+    **Normalised to 2NF: split into two tables**
+
+    **FACULTY** (key: Faculty_ID)
+
+    | Faculty_ID | Faculty_Room |
+    |---|---|
+    | 101 | 210 |
+    | 102 | 202 |
+    | 103 | 210 |
+
+    **FACULTY_SUBJECT** (key: Faculty_ID + Faculty_Subject; Faculty_ID is a foreign key)
+
+    | Faculty_ID | Faculty_Subject |
+    |---|---|
+    | 101 | Maths |
+    | 102 | English |
+    | 103 | Physics |
+
+    Each non-key attribute now depends on the whole key of its table. The decomposition is lossless: joining the two tables on Faculty_ID gives back the original.
+
+    *Note: if the paper's table is taken exactly as scanned, with each faculty member teaching one subject, Faculty_ID alone is the key and the table already satisfies 2NF. The printed table probably had more rows.*
+  more:
+    - |
+      **In simple words:** in a table identified by "faculty + subject", the room has nothing to do with the subject; it belongs to the faculty member alone. So give the room its own table keyed by faculty, and keep "who teaches what" in another.
+    - |
+      **Hook:** the key, the **whole key** (2NF), and **nothing but the key** (3NF). 2NF removes partial dependency; 3NF removes transitive dependency.
+2021-161-q26:
+  a: |
+    *The table at the start of this item belongs to the normalisation question (answered in the previous item). The question here is on the cache.*
+
+    **Given:** cache size = 4 KB = 2¹² bytes, block size = 64 bytes = 2⁶ bytes, address = 32 bits, tag = 21 bits.
+
+    **Address format for a set-associative cache:** | Tag | Set index | Block offset |
+
+    1. **Block offset** = log₂(64) = **6 bits**
+    2. **Set index** = 32 − tag − offset = 32 − 21 − 6 = **5 bits**
+    3. **Number of sets** = 2⁵ = **32**
+    4. **Number of blocks (lines) in the cache** = cache size / block size = 2¹² / 2⁶ = 2⁶ = **64**
+    5. **Associativity** = blocks / sets = 64 / 32 = **2**
+
+    **The cache is 2-way set associative.**
+
+    ```
+    | Tag 21 bits | Set 5 bits | Offset 6 bits |   = 32 bits
+    ```
+  steps:
+    - "**Step 1. Offset bits.** Block size 64 bytes = 2⁶, so offset = 6 bits."
+    - "**Step 2. Set bits.** 32 − 21 (tag) − 6 (offset) = 5 bits."
+    - "**Step 3. Number of sets.** 2⁵ = 32 sets."
+    - "**Step 4. Number of blocks.** 4 KB ÷ 64 B = 4096 ÷ 64 = 64 blocks."
+    - "**Step 5. Associativity.** 64 blocks ÷ 32 sets = 2 blocks per set. It is a 2-way set-associative cache."
+  more:
+    - |
+      **In simple words:** the address is cut into three pieces: which byte inside a block, which shelf (set) to look on, and a tag to recognise the block. Once you know how many shelves there are and how many blocks the cache holds, blocks per shelf is the associativity.
+    - |
+      **Hook:** **associativity = (cache size) ÷ (block size × number of sets)**. More tag bits means fewer sets, which means higher associativity. Direct mapped is 1-way; fully associative has one set.
+2021-161-q28:
+  a: |
+    *This item also covers question 30 of the paper (Round Robin), which has no separate entry.*
+
+    ### (a) Non-preemptive SJF: burst times 9, 8, 3, 5 (P1 to P4), all arriving at 0
+    SJF runs the shortest job first: **P3 (3), P4 (5), P2 (8), P1 (9)**.
+
+    **Gantt chart**
+
+    ```
+    |  P3  |   P4   |     P2     |      P1      |
+    0      3        8            16             25
+    ```
+
+    | Process | Burst | Completion | Turnaround (= completion − 0) | Waiting |
+    |---|---|---|---|---|
+    | P1 | 9 | 25 | 25 | 16 |
+    | P2 | 8 | 16 | 16 | 8 |
+    | P3 | 3 | 3 | 3 | 0 |
+    | P4 | 5 | 8 | 8 | 3 |
+
+    **Average turnaround time = (25 + 16 + 3 + 8) / 4 = 52 / 4 = 13 ms**
+
+    (Average waiting time = 27 / 4 = 6.75 ms.)
+
+    ### (b) Round Robin: burst times 7, 6, 1, 3 (P1 to P4), quantum 4 ms, order P1, P2, P3, P4
+    **Gantt chart**
+
+    ```
+    |  P1  |  P2  | P3 |  P4  |  P1  |  P2  |
+    0      4      8    9      12     15     17
+    ```
+
+    - 0–4: P1 runs 4 (3 left)
+    - 4–8: P2 runs 4 (2 left)
+    - 8–9: P3 runs 1 and **finishes at 9**
+    - 9–12: P4 runs 3 and **finishes at 12**
+    - 12–15: P1 runs its last 3 and **finishes at 15**
+    - 15–17: P2 runs its last 2 and **finishes at 17**
+
+    | Process | Burst | Completion | Turnaround | Waiting |
+    |---|---|---|---|---|
+    | P1 | 7 | 15 | 15 | 8 |
+    | P2 | 6 | 17 | 17 | 11 |
+    | P3 | 1 | 9 | 9 | 8 |
+    | P4 | 3 | 12 | 12 | 9 |
+
+    **Average turnaround time = (15 + 17 + 9 + 12) / 4 = 53 / 4 = 13.25 ms**
+
+    (Average waiting time = 36 / 4 = 9 ms.)
+  steps:
+    - "**Step 1 (SJF). Sort by burst time.** P3 (3), P4 (5), P2 (8), P1 (9)."
+    - "**Step 2. Add up finishing times.** P3 ends at 3, P4 at 8, P2 at 16, P1 at 25."
+    - "**Step 3. Turnaround = finish − arrival (0).** 3, 8, 16, 25."
+    - "**Step 4. Average.** (3 + 8 + 16 + 25) / 4 = 52 / 4 = 13 ms."
+    - "**Step 5 (Round Robin). First round with quantum 4.** P1 0–4, P2 4–8, P3 8–9 (done), P4 9–12 (done)."
+    - "**Step 6. Second round.** P1 12–15 (done), P2 15–17 (done)."
+    - "**Step 7. Average.** (15 + 17 + 9 + 12) / 4 = 53 / 4 = 13.25 ms."
+  more:
+    - |
+      **In simple words:** SJF lets the quickest customers go first, so fewer people are kept waiting behind a long job. Round robin gives everyone 4 ms in turn and sends unfinished ones to the back of the queue. Turnaround is simply "the clock time when you finished", since everyone arrived at 0.
+    - |
+      **Hook:** SJF gives the **minimum average waiting time** of any non-preemptive method, but long jobs may starve. Round robin is fair and responsive but has more context switches. Always draw the Gantt chart first; the answers fall out of it.
+2021-161-q29:
+  a: |
+    **Answer: the maximum number of nodes at level d of a binary tree is 2ᵈ** (the root is at level 0).
+
+    **Proof by induction on d**
+
+    **Base case (d = 0):** level 0 contains only the root. Number of nodes = 1 = 2⁰. True.
+
+    **Induction hypothesis:** assume that, for some k ≥ 0, the maximum number of nodes at level k is 2ᵏ.
+
+    **Induction step (level k + 1):**
+    - Every node at level k + 1 is a child of exactly one node at level k (it is reached by one more edge from a node k edges away from the root).
+    - In a binary tree every node has **at most 2 children**.
+    - So (nodes at level k + 1) ≤ 2 × (nodes at level k) ≤ 2 × 2ᵏ = **2ᵏ⁺¹**.
+
+    **The bound is reached:** in a perfect (full) binary tree every node at level k has exactly two children, so level k + 1 has exactly 2ᵏ⁺¹ nodes.
+
+    By induction, the maximum number of nodes at level d is **2ᵈ** for all d ≥ 0. ∎
+
+    **Corollary:** a binary tree of height h has at most 2⁰ + 2¹ + ... + 2ʰ = **2ʰ⁺¹ − 1** nodes.
+
+    | Level d | 0 | 1 | 2 | 3 | 4 |
+    |---|---|---|---|---|---|
+    | Max nodes | 1 | 2 | 4 | 8 | 16 |
+  steps:
+    - "**Step 1. State the claim.** At level d there are at most 2 to the power d nodes."
+    - "**Step 2. Base case.** Level 0 has only the root: 1 = 2⁰."
+    - "**Step 3. Assume it for level k.** At most 2ᵏ nodes."
+    - "**Step 4. Go to level k + 1.** Each node there is a child of a level-k node, and each node has at most 2 children."
+    - "**Step 5. Multiply.** At most 2 × 2ᵏ = 2ᵏ⁺¹ nodes."
+    - "**Step 6. Show it can be reached.** A perfect binary tree has exactly that many, so the maximum is 2ᵈ."
+  more:
+    - |
+      **In simple words:** one root has at most two children, each of them at most two, and so on. The count can at most double at every level: 1, 2, 4, 8, 16...
+    - |
+      **Hook:** like a family tree where everyone has two children: generation d has 2ᵈ people. Adding all levels up to h gives 2ʰ⁺¹ − 1, one less than the next power of two.

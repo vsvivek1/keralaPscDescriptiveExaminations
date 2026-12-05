@@ -1,0 +1,17 @@
+course: Music College Lecturer - Vocal
+exam_pattern: >-
+  Descriptive paper for Lecturer in Vocal (Music Colleges). Covers raga and
+  tala theory, composers and compositions, musical forms, prosody, Kerala
+  music, instruments and concert trends.
+include: [_shared/carnatic-music.yaml]
+topics:
+  - name: "Vocal music: forms, prosody and voice"
+    mnemonic: "A kriti's three parts - Pallavi, Anupallavi, Charanam - and the decorations that may be added: chittaswara, swarasahitya, sangati, madhyamakala. The concert order (kutcheri paddhati) runs varnam, kritis, the main raga with alapana, niraval and swarakalpana, then tani avartanam, then the tukkada pieces."
+    keywords: [prosody, prasa, yati, vocal, voice, sahitya, appropriateness, rare janya]
+    points:
+      - "Musical prosody (dhatu–mathu): prasa (dvitiyakshara prasa), anuprasa, yati, antyaprasa; sahitya fits the tala and syllables."
+      - "Raga–bhava fit: a kriti's raga matches its mood and meaning (e.g. Saranga in 'Arunachalanatham' for the fire element at Tiruvannamalai)."
+      - "Voice culture: breath control, akaram practice, sruti alignment, mandra-to-tara range."
+    mindmap:
+      Prosody: [prasa, yati, anuprasa]
+      Voice: [breath, akaram, range]

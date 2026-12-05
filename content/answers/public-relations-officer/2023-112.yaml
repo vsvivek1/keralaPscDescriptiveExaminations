@@ -1,0 +1,642 @@
+"2023-112-q1":
+  "a": |
+    **"The medium is the message"** is Marshall McLuhan's famous phrase from *Understanding Media: The Extensions of Man* (1964).
+
+    **Meaning**
+    - The **form** of a medium shapes society and thought more than the **content** it carries.
+    - Every medium is an "extension" of a human sense or faculty (the wheel extends the foot, the book the eye, electronic media the nervous system) and so changes the scale and pace of human life.
+    - Content is like "the juicy piece of meat carried by the burglar to distract the watchdog of the mind".
+
+    **Examples**
+    - **Print** created linear thinking, individualism, nationalism.
+    - **Television** brought the world into the living room and made politics visual; it created the "global village".
+    - **The electric light** has no content at all, yet it changed work and night life.
+    - **Social media and smartphones**: whatever the post says, the medium itself has made communication instant, short, interactive and constant.
+
+    **Related ideas**: hot media (high definition, low participation: radio, print, film) and cool media (low definition, high participation: telephone, television); "the medium is the massage"; technological determinism (Harold Innis).
+
+    **Criticism**: over-states technology and ignores content, ownership and the active audience.
+
+    **Relevance for a PRO**: choosing the channel is itself part of the message. A condolence by tweet and one by personal visit say different things.
+  "more":
+  - |
+    **In simple words:** The same "I love you" feels different in a handwritten letter, a phone call and a WhatsApp sticker. The way a message travels changes what it means. McLuhan went further: the invention of the phone changed our lives more than any single thing said on it.
+  - |
+    **Hook:** **The pipe matters more than the water.** McLuhan, 1964: media are extensions of man; TV made the global village.
+"2023-112-q2":
+  "a": |
+    | | Hard news | Feature |
+    |---|---|---|
+    | Nature | factual report of a timely, important event | in-depth, human-interest or background story |
+    | Timeliness | urgent, perishable; must go today | less time-bound; can wait |
+    | Lead | **summary lead** with the 5 W's and 1 H | delayed, anecdotal, descriptive or quotation lead |
+    | Structure | **inverted pyramid** | flexible; beginning, middle and a planned ending |
+    | Style | objective, terse, formal | narrative, descriptive, writer's voice |
+    | Length | short | long |
+    | Purpose | inform | inform plus explain, entertain, move |
+    | Subjects | politics, crime, accidents, economy, disasters | people, places, trends, lifestyle, "story behind the story" |
+    | Editing | cut from the bottom | cannot be cut from the end |
+    | Byline, pictures | often no byline | usually bylined, with photographs and graphics |
+
+    **Example.** "Tariff raised by 20 paise a unit" is hard news. "A day in the life of a KSEB lineman during the monsoon" is a feature.
+  "more":
+  - |
+    **In simple words:** Hard news is a telegram: what happened, right now, no frills. A feature is a letter: it takes its time, paints a picture and makes you feel something.
+  - |
+    **Hook:** **News tells, feature shows.** Inverted pyramid vs storytelling.
+"2023-112-q3":
+  "a": |
+    A **house journal** (house organ, in-house magazine, newsletter) is a periodical published by an organisation for its own publics.
+
+    **Types**
+    - **Internal**: for employees and their families.
+    - **External**: for customers, dealers, shareholders, opinion leaders.
+    - **Combined**; print and **e-journal** forms.
+
+    **As a PR tool**
+    1. **Carries management's message**: policies, plans, performance, the chief's column.
+    2. **Upward and horizontal communication**: staff letters, suggestions, departmental news.
+    3. **Builds belonging and morale**: achievements, awards, retirements, staff creativity, family news.
+    4. **Education**: safety, new technology, rules, welfare schemes.
+    5. **Kills rumours**: authentic information in time, especially during change or crisis.
+    6. **Image building** outside: shows the organisation's work and social responsibility.
+    7. **Record and history** of the institution.
+
+    **Qualities of a good house journal**: clear objective, regular, readable, attractive layout, two-way (not mere propaganda), credible, in the employees' language.
+
+    **Limits**: seen as the "management's mouthpiece" if one-sided; cost; slow compared with intranet and social media.
+
+    **Example**: KSEB's in-house publications; *Tata Review*; Indian Oil's journal.
+  "more":
+  - |
+    **In simple words:** It is the family magazine of an office. It tells staff what the bosses are planning, tells bosses what staff are doing, and celebrates the lineman who won an award.
+  - |
+    **Hook:** **House journal = the organisation's family album and notice board in one.** Internal, external, combined.
+"2023-112-q4":
+  "a": |
+    A **news agency** (wire service) is an organisation that **gathers news and sells it to subscribers** such as newspapers, broadcasters and websites, instead of publishing directly to the public.
+
+    **Features**
+    - Wide network of correspondents and stringers, at home and abroad.
+    - Speed, accuracy and neutrality; plain factual style that any client can use.
+    - Round-the-clock service: text, photo, video, graphics.
+    - Cuts cost for media houses, which cannot post reporters everywhere.
+
+    **World agencies**
+    - **Reuters** (UK, 1851), **Associated Press** (USA, 1846), **Agence France-Presse** (France; from Havas, 1835), TASS (Russia), Xinhua (China), UPI.
+
+    **Indian agencies**
+    - **Press Trust of India (PTI)**: 1947, began services 1949; the largest; a non-profit cooperative owned by newspapers; Hindi service *Bhasha*.
+    - **United News of India (UNI)**: 1961; Hindi service *Univarta*.
+    - **ANI** (video), **IANS**, Hindustan Samachar (1948), Samachar Bharati.
+    - During the Emergency (1976) the four agencies were merged as **Samachar**; separated again in 1978.
+
+    **Issues**: dominance of Western agencies in world news flow (the NWICO debate, MacBride Commission, Non-Aligned News Agencies Pool); financial stress; competition from social media.
+
+    **For a PRO**: a release carried by PTI or UNI reaches hundreds of outlets at once.
+  "more":
+  - |
+    **In simple words:** A news agency is a wholesaler of news. It collects news from everywhere and supplies it to newspapers and channels, the way a wholesale market supplies vegetables to shops.
+  - |
+    **Hook:** **Agencies are news wholesalers.** Big three: Reuters, AP, AFP. India: PTI (1947) and UNI (1961); "Samachar" in the Emergency.
+"2023-112-q5":
+  "a": |
+    An **applet** is a **small application program** designed to do one specific task **inside a larger program**, usually a web browser.
+
+    **Java applets**
+    - Written in **Java** (Sun Microsystems, 1995) and embedded in a web page with the `<applet>` or `<object>` tag.
+    - Downloaded as compiled **bytecode** and run on the user's machine by the **Java Virtual Machine** through a browser plug-in.
+    - **Platform independent**: "write once, run anywhere".
+    - Ran in a restricted **sandbox** for security: no access to local files without permission.
+    - **Life cycle methods**: init(), start(), paint(), stop(), destroy().
+
+    **Uses**: animation, interactive graphs and maps, games, calculators, simulations, tickers, online forms: they made early web pages interactive.
+
+    **Advantages**: client-side processing, reduced load on the server, cross-platform.
+    **Drawbacks**: slow to load, needed a plug-in, security holes.
+
+    **Present status**: browsers dropped plug-in support; Java applets were deprecated in Java 9 (2017) and later removed. Their role is now played by **HTML5, JavaScript, CSS and WebAssembly**.
+
+    **Other senses**: small utilities such as Control Panel applets in Windows, and automation "applets" in services such as IFTTT.
+  "more":
+  - |
+    **In simple words:** An applet is a mini-program that lives inside a web page, like a small toy inside a chocolate egg. The page is the egg, and the applet is the toy that moves and plays.
+  - |
+    **Hook:** **Applet = little app inside a page.** Java, bytecode, sandbox; now replaced by HTML5 and JavaScript.
+"2023-112-q6":
+  "a": |
+    **Uses and Gratifications Theory (UGT)**
+
+    **Core idea.** It asks not "what do media do to people?" but "**what do people do with media?**" Audiences are **active**; they choose media to satisfy their needs.
+
+    **Origins.** Herta Herzog's radio studies (1940s); formalised by **Elihu Katz, Jay Blumler and Michael Gurevitch** (1973 to 1974). Denis McQuail's typology (1972).
+
+    **Assumptions**
+    1. The audience is active and goal-directed.
+    2. The audience member links need to media choice.
+    3. Media compete with other sources of satisfaction.
+    4. People are aware of their needs and can report them.
+    5. Value judgements about content should be suspended.
+
+    **Gratifications** (McQuail): **information** (surveillance), **personal identity**, **integration and social interaction**, **entertainment** (diversion). Katz and colleagues: cognitive, affective, personal integrative, social integrative and tension-release needs.
+
+    **Strengths**
+    - Corrected the "magic bullet" view of a passive audience.
+    - Explains why the same programme is used differently by different people.
+    - Fits the **internet and social media** age, where users select, share and create (new gratifications: interactivity, self-expression, convenience).
+    - Useful for audience research, programme planning and PR.
+
+    **Criticisms**
+    1. **Too individualistic and psychological**; ignores social structure, ownership and power.
+    2. **Overstates audience activity**: much media use is habit, and choices are limited by what is offered (and now by algorithms).
+    3. **Relies on self-reports**; people may not know or state their real motives.
+    4. **Vague concepts**: "need", "use" and "gratification" are loosely defined; circular reasoning (we use it because it gratifies; it gratifies because we use it).
+    5. **Functionalist and conservative**: assumes media give people what they want and so excuses poor content.
+    6. **Neglects media effects** and the meaning of content (cultivation, agenda setting, critical and cultural studies say more).
+    7. Hard to predict behaviour; mostly descriptive.
+
+    **Evaluation.** UGT is a valuable audience-centred perspective, strongest when combined with effects and critical approaches (for example media system dependency theory, or gratifications sought vs obtained).
+  "more":
+  - |
+    **In simple words:** Older theories treated the audience like empty pots that TV fills. This theory says people are shoppers: they pick up the remote or phone because they want something, such as news, fun, company or an escape. Critics reply that shoppers can only choose from what the shop stocks.
+  - |
+    **Hook:** **Not "what media do to people" but "what people do with media".** Katz, Blumler, Gurevitch. Needs: know, be, belong, enjoy.
+"2023-112-q7":
+  "a": |
+    **News values** are the criteria by which editors judge whether an event is newsworthy. Galtung and Ruge (1965) listed twelve; the classic textbook set is **timeliness, proximity, prominence, impact (consequence), conflict, oddity, human interest**.
+
+    **How they are changing**
+    1. **Speed over completeness**: 24×7 television and the web make "breaking" and "live" the top value; immediacy sometimes beats verification.
+    2. **Shareability and virality**: stories are judged by clicks, likes and shares; trending topics set the agenda; clickbait headlines.
+    3. **Audience metrics**: real-time analytics tell editors what readers want; the audience has become a gatekeeper (Harcup and O'Neill's updated list, 2016, adds *shareability*, *audio-visuals*, *exclusivity*).
+    4. **Visual value**: a story with dramatic video or pictures gets priority.
+    5. **Entertainment, celebrity and lifestyle** ("infotainment", Page 3) crowd out development and rural news.
+    6. **Hyperlocal and personalised news**: proximity now means "relevant to me", served by algorithms.
+    7. **Opinion and conflict**: prime-time debates, polarisation and outrage as a product.
+    8. **Commercial value**: advertiser-friendly content, paid news, advertorials, native advertising.
+    9. **User-generated content**: citizen videos and social media posts are sources and stories.
+    10. **Positive shifts**: more space for **data journalism, explainers, fact-checks, solutions journalism**, climate, gender, health and science (after COVID-19), and voices of marginal groups.
+    11. **Global events with local angles**; diaspora interest.
+
+    **Constant core**: accuracy, public interest, impact and human interest still matter.
+
+    **Concerns**: trivialisation, sensationalism, neglect of the poor, trial by media, misinformation.
+
+    **Conclusion.** News values have moved from the editor's judgement of "what the public needs" toward "what the audience clicks". The task today is to balance the two.
+  "more":
+  - |
+    **In simple words:** Earlier the editor decided what was important. Now a counter on a screen shows what people are clicking this very minute, and that number pulls the newsroom toward whatever is fast, visual and shareable.
+  - |
+    **Hook:** **From "important" to "trending".** New values: speed, shareability, visuals, metrics. Old core: accuracy and public interest.
+"2023-112-q8":
+  "a": |
+    **New trends in online advertising**
+
+    1. **Programmatic advertising**: automated buying and selling of ad space through real-time bidding; ads are targeted by data in milliseconds.
+    2. **AI and machine learning**: predictive targeting, automated ad creation, dynamic creative optimisation, chatbots; generative AI for copy and images.
+    3. **Short-form video**: Instagram Reels, YouTube Shorts; vertical, six to thirty seconds; shoppable videos.
+    4. **Influencer marketing**: especially micro- and nano-influencers and regional-language creators; ASCI guidelines require disclosure labels.
+    5. **Native advertising and branded content**: ads that match the look of editorial content.
+    6. **Social commerce and shoppable ads**: buying inside the app; live-stream shopping.
+    7. **Retail media**: ads on e-commerce platforms (Amazon, Flipkart) and quick-commerce apps at the point of purchase.
+    8. **Connected TV and OTT advertising**: targeted ads on streaming platforms.
+    9. **Voice and visual search** advertising; smart speakers.
+    10. **Privacy-first advertising**: phasing out of third-party cookies, first-party data, contextual targeting, consent under data protection law (India's Digital Personal Data Protection Act, 2023).
+    11. **Personalisation and retargeting**; location-based (geo-fenced) mobile ads.
+    12. **Interactive and immersive formats**: AR filters and try-ons, playable ads, gamification.
+    13. **User-generated content and meme marketing**; moment marketing.
+    14. **Performance marketing**: pay per click, per lead or per sale; measurable return.
+    15. **Vernacular and hyperlocal ads**; WhatsApp Business messaging; UPI-linked offers.
+
+    **Concerns**: ad fraud, ad blockers, privacy, misleading "dark patterns", brand safety.
+  "more":
+  - |
+    **In simple words:** Online ads have become smart and sneaky. A computer auctions your attention in a split second, a favourite YouTuber recommends the product, and a "buy now" button sits inside the video itself.
+  - |
+    **Hook:** **P-A-V-I-N: Programmatic, AI, Video shorts, Influencers, Native.** Plus privacy-first and shoppable ads.
+"2023-112-q9":
+  "a": |
+    **Hints given:** KSRTC bus, hits autorickshaw, 11 pm, Ottapalam, heavy rain, two passengers in auto killed, bodies yet to be identified.
+
+    **Model radio news (about 30 seconds)**
+
+    > Two people were killed when a KSRTC bus hit an autorickshaw at Ottapalam last night.
+    >
+    > The accident happened around eleven o'clock, during heavy rain.
+    >
+    > The dead were passengers in the autorickshaw. They have not yet been identified.
+    >
+    > Police said the bodies have been kept at the Ottapalam Taluk Hospital. Anyone with information may contact the Ottapalam police station.
+    >
+    > Police have registered a case and started an investigation.
+
+    **Why it is written this way (rules of radio news)**
+    1. **Written for the ear**: short sentences, one idea in each; simple, spoken words.
+    2. **Most important fact first**: deaths, then cause, place, time.
+    3. **Present perfect or simple past, active voice**; conversational tone.
+    4. **Round and spell out numbers**: "eleven o'clock", not "2300 hrs".
+    5. **Local angle** first, since it is a local station: the place name comes early.
+    6. **Attribution before the statement**: "Police said…".
+    7. **No unconfirmed details**: names, cause and blame are not guessed. The hints do not mention the hospital or police action, so in the exam these lines can be dropped or marked as assumed.
+    8. **Repeat the key fact** if time allows, because the listener cannot re-read.
+    9. **Sensitive wording**: "killed", "died"; no gory description.
+    10. **Length**: 50 to 70 words for a brief.
+  "steps":
+  - "**Step 1.** Pick the top line: two killed, KSRTC bus hit autorickshaw, Ottapalam."
+  - "**Step 2.** Add time and conditions: around eleven at night, heavy rain."
+  - "**Step 3.** Add who: passengers of the auto, not yet identified."
+  - "**Step 4.** Add attribution and follow-up: what police say, where to contact."
+  - "**Step 5.** Read it aloud: each sentence short, no brackets, no abbreviations, numbers in words."
+  "more":
+  - |
+    **In simple words:** Radio news is written for the ear, not the eye. Say the main thing first in one short sentence, as if telling a neighbour: "Two people died when a bus hit an auto at Ottapalam last night." Then add when, how and what the police say.
+  - |
+    **Hook:** **Ear, not eye: short, spoken, most important first.** Who died, where, when, how; never guess what is not confirmed.
+"2023-112-q10":
+  "a": |
+    **Basic principles of web design**
+
+    1. **Purpose and audience first**: every page should serve a clear goal of the user and the organisation.
+    2. **Simplicity**: clean layout, few colours and fonts, no clutter; "less is more".
+    3. **Visual hierarchy**: size, colour, contrast and position guide the eye to the most important item first; F-pattern and Z-pattern reading.
+    4. **Easy navigation**: clear menus, logical structure, breadcrumbs, search box; the "three-click rule".
+    5. **Consistency**: same header, colours, buttons and style on every page.
+    6. **Responsive, mobile-first design**: pages adapt to phone, tablet and desktop.
+    7. **Fast loading**: optimised images, light code; users leave slow sites.
+    8. **Readability**: legible type, good contrast, short paragraphs, headings and bullet points; content is king.
+    9. **White space** and **grid-based layout**: balance and alignment.
+    10. **Colour and imagery**: fit the brand; use quality images sparingly.
+    11. **Accessibility**: alt text, keyboard navigation, contrast, captions; WCAG and, for government sites, GIGW guidelines; multilingual support.
+    12. **Usability and conventions**: logo top-left linking home, underlined links, clear calls to action.
+    13. **Interactivity and feedback**: forms, buttons and error messages that respond clearly.
+    14. **Search engine optimisation**: proper titles, headings, meta descriptions, clean URLs.
+    15. **Security and privacy**: HTTPS, data protection.
+    16. **Credibility**: contact details, updated content, no broken links.
+    17. **Testing and maintenance**: across browsers and devices; user testing and analytics.
+
+    **Design basics behind these**: balance, contrast, emphasis, unity, rhythm, proportion (C.R.A.P.: contrast, repetition, alignment, proximity).
+
+    **For a utility such as KSEB**: bill payment, outage information and complaint registration should be reachable in one or two taps, in Malayalam and English.
+  "more":
+  - |
+    **In simple words:** A good website is like a well-arranged shop: you know at once what it sells, the signboards are clear, the aisles are not crowded, it opens quickly, and everyone, including a person with poor eyesight or a small phone, can use it.
+  - |
+    **Hook:** **Simple, clear, fast, fits any screen, open to all.** C.R.A.P.: contrast, repetition, alignment, proximity.
+"2023-112-q11":
+  "a": |
+    **ഉത്തരം**
+
+    **ഇൻവെർട്ടഡ് പിരമിഡ് (തലകീഴായ പിരമിഡ്)** വാർത്തയെഴുത്തിലെ ഏറ്റവും പ്രചാരമുള്ള ഘടനയാണ്. **ഏറ്റവും പ്രധാനപ്പെട്ട വിവരം ആദ്യം, പ്രാധാന്യം കുറഞ്ഞവ ക്രമേണ താഴേക്ക്** എന്നതാണ് തത്വം.
+
+    **ഘടന**
+    1. **ലീഡ് / ഇൻട്രോ (ആമുഖം)**: വാർത്തയുടെ സാരം. **5 W, 1 H** (ആര്, എന്ത്, എവിടെ, എപ്പോൾ, എന്തുകൊണ്ട്, എങ്ങനെ) എന്നിവയ്ക്കുള്ള ഉത്തരം ഒന്നോ രണ്ടോ വാക്യത്തിൽ.
+    2. **ബോഡി (ഉടൽ)**: പ്രധാന വിശദാംശങ്ങൾ, ഉദ്ധരണികൾ, തെളിവുകൾ; പ്രാധാന്യക്രമത്തിൽ.
+    3. **ടെയിൽ (വാൽ)**: പശ്ചാത്തലവും ഏറ്റവും പ്രാധാന്യം കുറഞ്ഞ വിവരങ്ങളും.
+
+    **പ്രത്യേകതകൾ**
+    - **ക്ലൈമാക്സ് ആദ്യം**: കഥയെഴുത്തിന്റെ നേർവിപരീതം.
+    - **വായനക്കാരന്റെ സമയലാഭം**: ആദ്യ ഖണ്ഡിക വായിച്ചാൽ തന്നെ വാർത്ത മനസ്സിലാകും.
+    - **എഡിറ്റിങ്ങിന് സൗകര്യം**: സ്ഥലം കുറവാണെങ്കിൽ **താഴെ നിന്ന് വെട്ടിക്കളയാം**; വാർത്തയ്ക്കു കോട്ടം തട്ടില്ല.
+    - **തലക്കെട്ട് എഴുതാൻ എളുപ്പം**: ലീഡിൽ നിന്നു തന്നെ.
+    - **വസ്തുനിഷ്ഠവും സംക്ഷിപ്തവുമായ** ഭാഷ; ഓരോ ഖണ്ഡികയും സ്വതന്ത്രം.
+    - **ഹാർഡ് ന്യൂസിന്** ഏറ്റവും യോജിച്ചത്; ഓൺലൈൻ വാർത്തയ്ക്കും (സ്ക്രോൾ ചെയ്യുന്ന വായനക്കാർ) അനുയോജ്യം.
+
+    **ഉത്ഭവം**: പത്തൊമ്പതാം നൂറ്റാണ്ടിൽ **ടെലഗ്രാഫ്** വഴി വാർത്ത അയച്ചിരുന്ന കാലത്ത് (അമേരിക്കൻ ആഭ്യന്തരയുദ്ധം), ലൈൻ മുറിഞ്ഞാലും പ്രധാന വിവരം എത്തണം എന്ന ആവശ്യത്തിൽ നിന്ന് എന്നു പൊതുവേ കരുതുന്നു.
+
+    **പരിമിതികൾ**: അവസാനം വരെ വായിക്കാൻ പ്രേരണയില്ല; വിരസമാകാം; ഫീച്ചർ, വിശകലനം, മാനുഷിക കഥകൾ എന്നിവയ്ക്കു യോജിക്കില്ല. അതിനാൽ **ഹവർഗ്ലാസ്, നരേറ്റീവ്** ഘടനകളും ഉപയോഗിക്കുന്നു.
+
+    **ഉദാഹരണം**: "ഒറ്റപ്പാലത്ത് കെ.എസ്.ആർ.ടി.സി. ബസ് ഓട്ടോറിക്ഷയിൽ ഇടിച്ച് രണ്ടുപേർ മരിച്ചു" (ലീഡ്); തുടർന്ന് സമയം, കാരണം, പൊലീസ് നടപടി; അവസാനം ആ റോഡിലെ മുൻ അപകടങ്ങൾ.
+
+    **English explanation**
+
+    The inverted pyramid puts the most important facts first (the lead, answering the 5 W's and 1 H), followed by supporting details, and ends with background. Its merits: readers get the gist at once, sub-editors can cut from the bottom, headlines are easy to write, and it suits hard news and online reading. It is usually traced to the telegraph era. Its weakness is that it gives no reason to read to the end and does not suit features.
+  "more":
+  - |
+    **In simple words:** Tell the ending first. If your friend has only ten seconds, you say "India won by five wickets", and only then explain how. A news story built like that can be cut from the bottom without losing the main point.
+  - |
+    **Hook:** **Most important on top, least important at the bottom, cut from the tail.** Lead = 5 W's and 1 H.
+"2023-112-q12":
+  "a": |
+    **ഉത്തരം**
+
+    **ദ്രൗപദി മുർമു: ഗോത്രഗ്രാമത്തിൽ നിന്ന് രാഷ്ട്രപതി ഭവനിലേക്ക്**
+
+    ഇന്ത്യയുടെ **പതിനഞ്ചാമത് രാഷ്ട്രപതിയാണ്** ശ്രീമതി ദ്രൗപദി മുർമു. **ഗോത്രവർഗ്ഗത്തിൽ നിന്നുള്ള ആദ്യ രാഷ്ട്രപതി**, പ്രതിഭാ പാട്ടീലിനു ശേഷം **രണ്ടാമത്തെ വനിതാ രാഷ്ട്രപതി**, സ്വാതന്ത്ര്യാനന്തരം ജനിച്ച ആദ്യ രാഷ്ട്രപതി, ഈ പദവിയിലെത്തിയ ഏറ്റവും പ്രായം കുറഞ്ഞ വ്യക്തി എന്നീ വിശേഷണങ്ങൾ അവർക്കുണ്ട്.
+
+    **ജനനവും വിദ്യാഭ്യാസവും**
+    - **1958 ജൂൺ 20**ന് ഒഡീഷയിലെ **മയൂർഭഞ്ജ് ജില്ലയിലെ ഉപർബേഡ ഗ്രാമത്തിൽ**, **സന്താൾ** ഗോത്രകുടുംബത്തിൽ ജനിച്ചു. പിതാവ് ബിരഞ്ചി നാരായൺ ടുഡു.
+    - ഭുവനേശ്വറിലെ **രമാദേവി വിമൻസ് കോളേജിൽ** നിന്ന് ബി.എ. ബിരുദം.
+
+    **ഔദ്യോഗിക ജീവിതം**
+    - ഒഡീഷ ജലസേചന വകുപ്പിൽ ജൂനിയർ അസിസ്റ്റന്റ് (1979 മുതൽ 1983 വരെ).
+    - റായ്‌രംഗ്പൂരിലെ ശ്രീ അരബിന്ദോ ഇന്റഗ്രൽ എജ്യുക്കേഷൻ സെന്ററിൽ അധ്യാപിക.
+
+    **രാഷ്ട്രീയ ജീവിതം**
+    - **1997**: റായ്‌രംഗ്പൂർ നഗർ പഞ്ചായത്ത് കൗൺസിലർ (ബി.ജെ.പി.).
+    - **2000, 2004**: റായ്‌രംഗ്പൂരിൽ നിന്ന് ഒഡീഷ നിയമസഭാംഗം.
+    - 2000 മുതൽ 2004 വരെ ഒഡീഷ മന്ത്രി: വാണിജ്യം, ഗതാഗതം; പിന്നീട് ഫിഷറീസ്, മൃഗസംരക്ഷണം.
+    - **2007**: മികച്ച നിയമസഭാംഗത്തിനുള്ള **നീലകണ്ഠ പുരസ്കാരം**.
+    - **2015 മുതൽ 2021 വരെ**: **ജാർഖണ്ഡ് ഗവർണർ**; ആ സംസ്ഥാനത്തെ ആദ്യ വനിതാ ഗവർണർ.
+    - **2022**: എൻ.ഡി.എ. സ്ഥാനാർത്ഥിയായി യശ്വന്ത് സിൻഹയെ പരാജയപ്പെടുത്തി; **2022 ജൂലൈ 25**ന് രാഷ്ട്രപതിയായി സത്യപ്രതിജ്ഞ ചെയ്തു.
+
+    **വ്യക്തിജീവിതം**
+    ഭർത്താവ് ശ്യാം ചരൺ മുർമു (ബാങ്ക് ഉദ്യോഗസ്ഥൻ). ഭർത്താവിനെയും രണ്ട് ആൺമക്കളെയും കുറഞ്ഞ വർഷങ്ങൾക്കിടയിൽ നഷ്ടപ്പെട്ട ദുഃഖത്തെ ധ്യാനത്തിലൂടെയും (ബ്രഹ്മകുമാരീസ്) സാമൂഹികസേവനത്തിലൂടെയും അതിജീവിച്ചു. മകൾ ഇതിശ്രീ മുർമു.
+
+    **വ്യക്തിത്വം**
+    ലാളിത്യം, വിനയം, ഗോത്രജനതയുടെയും സ്ത്രീകളുടെയും വിദ്യാഭ്യാസത്തോടുള്ള പ്രതിബദ്ധത. "എന്റെ തിരഞ്ഞെടുപ്പ്, ഇന്ത്യയിലെ പാവപ്പെട്ടവർക്കും സ്വപ്നം കാണാനും അതു സാക്ഷാത്കരിക്കാനും കഴിയും എന്നതിന്റെ തെളിവാണ്" എന്ന് അവർ സത്യപ്രതിജ്ഞാവേളയിൽ പറഞ്ഞു.
+
+    **English explanation**
+
+    A profile should open with what makes the person newsworthy, then move through birth, education, career milestones and personal life, and end with a quote or a telling detail. Key facts: Droupadi Murmu, 15th President of India (sworn in 25 July 2022), first tribal and second woman President; born 20 June 1958 at Uparbeda, Mayurbhanj, Odisha, in a Santhal family; B.A. from Rama Devi Women's College; clerk and teacher; councillor (1997), MLA from Rairangpur (2000, 2004), Odisha minister; Nilakantha Award (2007); Governor of Jharkhand (2015 to 2021). *(Dates are from memory; verify before use.)*
+  "more":
+  - |
+    **In simple words:** A profile is a word-portrait. Start with why the person matters ("first tribal President"), then tell the journey step by step (village girl, clerk, teacher, councillor, MLA, minister, Governor, President), and end with something human.
+  - |
+    **Hook:** **Santhal village → Rairangpur → Raj Bhavan, Ranchi → Rashtrapati Bhavan.** 15th President, 25 July 2022: first tribal, second woman.
+"2023-112-q13":
+  "a": |
+    **Definition of news**
+    - News is a **timely report of an event, fact or opinion that interests or affects a large number of people**.
+    - "News is anything timely that interests a number of readers; the best news is that which has the greatest interest for the greatest number" (Willard Bleyer).
+    - "When a dog bites a man, that is not news; when a man bites a dog, that is news" (attributed to John Bogart / Charles Dana).
+    - Popular (though not historical) expansion: N-E-W-S, from North, East, West, South. The word really comes from "new things".
+
+    **Four news values**
+
+    1. **Timeliness**: news is perishable; the more recent, the more newsworthy. Yesterday's accident is news; last month's is history. Online and broadcast media have made "now" the standard.
+
+    2. **Proximity**: nearness to the audience, in geography or in feeling. A power failure in Thiruvananthapuram matters more to Kerala readers than a blackout abroad; but news of Malayalis in the Gulf has emotional proximity.
+
+    3. **Prominence**: well-known people, places and institutions make news. A minister's cold gets reported; an ordinary citizen's does not. "Names make news."
+
+    4. **Impact (consequence, magnitude)**: the number of people affected and how deeply. A tariff hike that touches every household, a flood, a new law.
+
+    **Others**: conflict, oddity or unusualness, human interest, currency, suspense, progress, sex and crime.
+
+    The more values an event carries, the higher it is placed.
+  "more":
+  - |
+    **In simple words:** News is something new that many people care about. Editors ask four quick questions: Is it fresh? Is it near us? Is someone famous involved? Does it touch many lives? More yeses mean a bigger headline.
+  - |
+    **Hook:** **TPPI: Timeliness, Proximity, Prominence, Impact.** Dog bites man is not news; man bites dog is.
+"2023-112-q14":
+  "a": |
+    **EXPLAINER: Why are humans and wild animals clashing more often in Kerala?**
+
+    **What is happening?**
+    Deaths, injuries and crop loss from wild animals have risen across Kerala, especially in **Wayanad, Idukki, Palakkad, Kannur, Malappuram and Pathanamthitta**. Over the past several years the State has recorded roughly a hundred human deaths a year (the majority from snakebite, followed by elephants and wild boar), along with thousands of crop and property damage cases. In March 2024 Kerala declared human-wildlife conflict a **State-specific disaster**. *(Figures are approximate; check the latest Forest Department data.)*
+
+    **Which animals?**
+    Elephants, wild boar, tigers and leopards, gaur, bonnet macaques, peafowl, and snakes.
+
+    **Why is it increasing?**
+    1. **Geography**: nearly 30 percent of Kerala is forest, and a very dense population lives along a long, broken forest edge.
+    2. **Habitat loss and fragmentation**: settlements, plantations, roads, quarries and resorts cut elephant corridors.
+    3. **Decline in habitat quality**: monoculture plantations (teak, eucalyptus, acacia) and invasive plants such as *Senna spectabilis* and lantana reduce fodder and water inside forests.
+    4. **Changing farms**: food crops such as banana, jackfruit, tapioca and pineapple at the forest edge attract animals; abandoned farms give cover.
+    5. **Rising numbers of some species**, such as wild boar, after decades of protection.
+    6. **Climate change**: droughts and forest fires push animals out in summer.
+    7. **Waste dumping** near forests; more night traffic and tourism.
+
+    **What is being done?**
+    - Solar fences, elephant-proof trenches, hanging fences, rail fences; Rapid Response Teams; early-warning SMS and AI camera alerts.
+    - **Compensation**: ₹10 lakh for death, plus payments for injury and crop loss.
+    - Local bodies empowered to cull wild boar that raid crops; Kerala has asked the Centre to declare wild boar "vermin" and passed a Bill (2025) seeking to amend the Wildlife (Protection) Act for the State.
+    - Capture and translocation of problem animals (the case of the elephant "Arikomban", 2023).
+    - Habitat restoration and removal of invasive plants.
+
+    **What are the hurdles?**
+    The Wildlife (Protection) Act, 1972 limits killing of protected animals; compensation is delayed; fences are poorly maintained; farmers' anger is turning against conservation itself.
+
+    **The way forward**
+    Science-based, landscape-level planning; securing corridors; crop insurance and quick compensation; community participation (Jana Jagratha Samithis); better waste management; coordination with Karnataka and Tamil Nadu; and coexistence, not only control.
+
+    **Why this format?** An explainer answers the reader's questions in order (what, where, why, what next), with sub-heads, numbers and neutral language.
+  "more":
+  - |
+    **In simple words:** Forests are shrinking and breaking into pieces, the food inside them is getting poorer, and tasty banana and jackfruit grow right at the forest's edge. So animals walk out and meet people. The answer is to fix the forest, guard the edge, pay farmers quickly and learn to share space.
+  - |
+    **Hook:** **An explainer is Q and A: What? Where? Why? What now?** Causes: shrinking, broken, poorer forests plus tempting farms at the edge.
+"2023-112-q15":
+  "a": |
+    **Model translation (Malayalam to English)**
+
+    > A Bill to amend the Electricity Act, 2003 was introduced in Parliament in 2014. Its main proposal was to separate content and carriage by dividing the electricity distribution sector into two: distribution and supply. The Electricity (Amendment) Bill, 2014 had proposed several other amendments as well, including changes relating to the appointment of Regulatory Commissions and the tariff policy. Protests arose across the country against many of its provisions. It is against this background that the Bill of 2018, with revised amendment proposals, has now been brought out.
+    >
+    > The revised amendment makes no change in the requirement that content and carriage be separated. However, the States have been empowered to prepare and approve a transfer scheme for dividing the electricity distribution sector, so that they can decide the time frame for it.
+
+    **Key term choices**
+    | Malayalam | English |
+    |---|---|
+    | വൈദ്യുതി നിയമം 2003 | the Electricity Act, 2003 |
+    | നിയമ ഭേദഗതി | amendment Bill |
+    | വിതരണം, സപ്ലൈ | distribution (the wires business), supply (retail sale) |
+    | കണ്ടന്റും കാര്യേജും | content and carriage |
+    | റഗുലേറ്ററി കമ്മീഷൻ | Regulatory Commission |
+    | താരിഫ് നയം | tariff policy |
+    | വ്യവസ്ഥകൾ | provisions |
+    | കൈമാറ്റ പദ്ധതി | transfer scheme |
+    | സമയക്രമം | time frame / schedule |
+
+    **Notes**
+    - The passage says "2014-ൽ … പാർലമെന്റിൽ അവതരിപ്പിച്ചിരുന്നു" (past perfect: *had been / was introduced*). Keep the sequence of tenses.
+    - Split long Malayalam sentences into two English sentences where needed.
+    - Keep official names and years exactly.
+  "steps":
+  - "**Step 1.** Read the whole passage once to get the gist: a 2014 Bill, protests, a revised 2018 Bill."
+  - "**Step 2.** Mark the technical terms and fix their standard English forms."
+  - "**Step 3.** Translate sentence by sentence, moving the verb forward and splitting long sentences."
+  - "**Step 4.** Check tenses: 'had proposed', 'was introduced', 'has been brought out'."
+  - "**Step 5.** Read the English alone: does it sound like something written in English?"
+  "more":
+  - |
+    **In simple words:** Translate meaning, not word order. Malayalam puts the verb at the end and loves long sentences. In English, find the subject and verb first, break long sentences in two, and use the official English names for laws and bodies.
+  - |
+    **Hook:** **Sense for sense, not word for word.** "Content and carriage", "transfer scheme", "Regulatory Commission" are fixed official terms.
+"2023-112-q16":
+  "a": |
+    **മാതൃകാ വിവർത്തനം (ഇംഗ്ലീഷിൽ നിന്ന് മലയാളത്തിലേക്ക്)**
+
+    > ഇന്ത്യയിലെ വൈദ്യുതി ഉൽപ്പാദനം സാരമായ പല വെല്ലുവിളികളും നേരിടുന്നുണ്ട്. വർധിച്ചുവരുന്ന വൈദ്യുതി ആവശ്യം നിറവേറ്റാൻ വേണ്ടത്ര ഉൽപ്പാദനശേഷി ഇല്ല എന്നതാണ് പ്രധാന ആശങ്കകളിലൊന്ന്; ഇത് അടിക്കടിയുള്ള വൈദ്യുതിക്ഷാമത്തിനും വൈദ്യുതി മുടക്കത്തിനും ഇടയാക്കുന്നു. വൈദ്യുതി ഉൽപ്പാദനത്തിന് കൽക്കരി പോലുള്ള പരമ്പരാഗത സ്രോതസ്സുകളെ ആശ്രയിക്കുന്നത് വായുമലിനീകരണം, ഹരിതഗൃഹവാതകങ്ങളുടെ പുറന്തള്ളൽ എന്നിവയുൾപ്പെടെയുള്ള പാരിസ്ഥിതിക പ്രശ്നങ്ങൾക്കു കാരണമായിട്ടുണ്ട്. കാര്യമായ നവീകരണവും അറ്റകുറ്റപ്പണിയും ആവശ്യമുള്ള, പഴക്കം ചെന്ന വൈദ്യുതി അടിസ്ഥാനസൗകര്യങ്ങളും രാജ്യത്തെ അലട്ടുന്നുണ്ട്. ഇതിനു പുറമേ, കാര്യക്ഷമമല്ലാത്ത വിതരണ, പ്രസരണ സംവിധാനങ്ങൾ പ്രസരണവേളയിൽ ഗണ്യമായ വൈദ്യുതിനഷ്ടത്തിന് ഇടയാക്കുന്നു. എണ്ണ, പ്രകൃതിവാതകം തുടങ്ങിയ ഇറക്കുമതി ചെയ്യുന്ന ഇന്ധനസ്രോതസ്സുകളെ ആശ്രയിക്കുന്നത് വൈദ്യുതിമേഖലയുടെ ദുർബലാവസ്ഥ വർധിപ്പിക്കുന്നു. ഈ വെല്ലുവിളികളെ നേരിടുന്നതിനായി ഇന്ത്യ സൗരോർജം, കാറ്റ് തുടങ്ങിയ പുനരുപയോഗ ഊർജസ്രോതസ്സുകളിൽ കൂടുതൽ ശ്രദ്ധ കേന്ദ്രീകരിക്കുകയും, സ്മാർട്ട് ഗ്രിഡ് സാങ്കേതികവിദ്യകളിൽ നിക്ഷേപം നടത്തുകയും ഊർജ കാര്യക്ഷമതാ നടപടികൾ മെച്ചപ്പെടുത്തുകയും ചെയ്യുന്നു.
+
+    **പ്രധാന പദങ്ങൾ**
+    | English | മലയാളം |
+    |---|---|
+    | power generation | വൈദ്യുതി ഉൽപ്പാദനം |
+    | insufficient capacity | അപര്യാപ്തമായ ശേഷി |
+    | power shortages and blackouts | വൈദ്യുതിക്ഷാമവും വൈദ്യുതി മുടക്കവും |
+    | greenhouse gas emissions | ഹരിതഗൃഹവാതകങ്ങളുടെ പുറന്തള്ളൽ |
+    | aging infrastructure | പഴക്കം ചെന്ന അടിസ്ഥാനസൗകര്യങ്ങൾ |
+    | transmission and distribution | പ്രസരണവും വിതരണവും |
+    | vulnerability | ദുർബലാവസ്ഥ |
+    | renewable energy sources | പുനരുപയോഗ ഊർജസ്രോതസ്സുകൾ |
+    | energy efficiency | ഊർജ കാര്യക്ഷമത |
+
+    **English explanation**
+
+    The Malayalam version keeps the order of ideas but reshapes the sentences the Malayalam way, with the verb at the end and the cause before the result. Standard KSEB and government terms are used: *ഉൽപ്പാദനം* (generation), *പ്രസരണം* (transmission), *വിതരണം* (distribution). "Smart grid" is kept as a loanword because that is how it is used in Malayalam official writing.
+  "steps":
+  - "**Step 1.** Read the passage and list the technical words."
+  - "**Step 2.** Fix the standard Malayalam term for each (generation, transmission, distribution, renewable)."
+  - "**Step 3.** Translate each sentence, moving the verb to the end and the reason before the result."
+  - "**Step 4.** Avoid word-for-word English shapes such as passive chains; use natural Malayalam connectors (ഇതിനു പുറമേ, അതിനാൽ)."
+  - "**Step 5.** Read it aloud in Malayalam and smooth any stiff phrase."
+  "more":
+  - |
+    **In simple words:** English says "Power generation faces challenges." Malayalam prefers "വൈദ്യുതി ഉൽപ്പാദനം വെല്ലുവിളികൾ നേരിടുന്നു", with the action at the end. Use the words KSEB itself uses: ഉൽപ്പാദനം, പ്രസരണം, വിതരണം.
+  - |
+    **Hook:** **Three KSEB words to fix: ഉൽപ്പാദനം (generation), പ്രസരണം (transmission), വിതരണം (distribution).** Verb goes last.
+"2023-112-q17":
+  "a": |
+    **What is a PSA?**
+    A **Public Service Advertisement (Announcement)** is a message in the public interest, put out without commercial motive, to raise awareness or change attitudes and behaviour on social issues such as health, safety, environment and energy saving. It is usually issued by governments, NGOs or media houses in free or donated space. Examples: Pulse Polio, anti-tobacco warnings, "Jaago Grahak Jaago".
+
+    **Elements of a print advertisement**: headline, sub-headline, illustration (visual), body copy, slogan or tagline, call to action, logo and signature (issued by), with layout, white space and colour.
+
+    **PSA idea: "Voluntary half-an-hour power cut to save the Earth"**
+
+    | Element | Content |
+    |---|---|
+    | **Headline** | **Switch off for 30. Switch on a future.** |
+    | **Sub-headline** | Half an hour of darkness tonight. A brighter Earth tomorrow. |
+    | **Visual** | The Earth drawn as a glowing bulb held gently in a child's two hands. One half of the bulb is dark, and through the dark half stars and fireflies are visible. A small clock in the corner shows 8:30 to 9:00 pm. |
+    | **Body copy** | Every unit of electricity we save cuts coal burnt and carbon released. If every home in Kerala switches off non-essential lights and appliances for just 30 minutes, we save lakhs of units in a single evening. Tonight, light a lamp, sit with your family, look at the stars. Your half hour is the Earth's breathing time. |
+    | **Call to action** | Join the voluntary power-off: every Saturday, 8:30 pm to 9:00 pm. Take the pledge by giving a missed call or scanning the QR code. |
+    | **Slogan / tagline** | **അര മണിക്കൂർ ഇരുട്ട്, ഭൂമിക്കൊരു വെളിച്ചം.** (Half an hour of dark, a light for the Earth.) |
+    | **Logo and signature** | KSEB logo; "Issued in public interest by Kerala State Electricity Board Limited"; Energy Management Centre logo. |
+    | **Mandatories** | Website, helpline 1912, social media handles, QR code. |
+
+    **Layout note**: visual in the top two-thirds on a dark blue background, headline in white reversed type, body copy short and in the lower third, logos at bottom right. One colour accent (warm yellow) for the bulb and the call to action.
+
+    **Why it works**: one clear ask, a specific time, an emotional picture (child and Earth), a positive tone (what you gain, not what you lose), and an easy way to respond. It echoes the global "Earth Hour".
+  "more":
+  - |
+    **In simple words:** A PSA is an advertisement that sells an idea for everyone's good, not a product. Here the idea is "switch off for thirty minutes". The picture pulls the eye, the headline says it in five words, a few lines give the reason, and the last line tells you exactly what to do and when.
+  - |
+    **Hook:** **PSA = ad for the public good.** Print ad parts: **H-V-B-C-S-L**: Headline, Visual, Body, Call to action, Slogan, Logo.
+"2023-112-q18":
+  "a": |
+    **TV spot idea: Solar rooftop scheme**
+
+    **Title**: "സൂര്യൻ വീട്ടിലുണ്ട്" (*The Sun lives at our house*)
+    **Duration**: 30 seconds  **Language**: Malayalam  **Client**: KSEB (solar rooftop scheme such as *Soura* / PM Surya Ghar)
+    **Target audience**: middle-class home owners, 30 to 60 years, urban and semi-urban Kerala.
+    **Objective**: make families apply for subsidised rooftop solar.
+    **Key message (single-minded proposition)**: your roof can pay your electricity bill.
+    **Appeal**: rational (savings, subsidy) wrapped in warm family humour.
+
+    **Synopsis**
+    A father frowns at a high electricity bill and goes around switching off fans while his family protests. His school-going daughter drags him to the terrace and points at the blazing sun: "അച്ഛാ, ഇത്രേം കറന്റ് വെറുതെ കളയുകയാണോ?" (Dad, are we wasting all this current?). Cut to solar panels being fitted. Next month, the father opens the bill, grins, and turns every fan on. The neighbour peeps over the wall and asks, "എങ്ങനെ?" (How?). The daughter points to the sun.
+
+    **Storyboard / script**
+
+    | Sec | Visual | Audio |
+    |---|---|---|
+    | 0 to 5 | Close-up: bill, father's shocked face. He switches off the fan; the family groans. | SFX: fan slowing. Father: "ബില്ല് കണ്ടോ!" |
+    | 5 to 10 | Daughter pulls him to the terrace; harsh sun on the empty roof. | Daughter: "അച്ഛാ, ഇത്രേം കറന്റ് വെറുതെ കളയുകയാണോ?" |
+    | 10 to 17 | Quick montage: KSEB staff and technicians fix panels; meter runs; super: "സബ്സിഡിയോടെ". | Lively music. VO: "നിങ്ങളുടെ മേൽക്കൂരയിൽ സൗരോർജ നിലയം. സർക്കാർ സബ്സിഡിയോടെ." |
+    | 17 to 24 | Father opens the new bill, smiles, turns all the fans on; family cheers. Neighbour peeps over the wall. | Neighbour: "എങ്ങനെ?" Daughter points up. |
+    | 24 to 30 | Pack shot: house with panels under a smiling sun; logo, website, helpline 1912, QR code. | VO: "സൗര മേൽക്കൂര പദ്ധതി. ഇന്നുതന്നെ അപേക്ഷിക്കൂ." Jingle: "സൂര്യൻ വീട്ടിലുണ്ട്!" |
+
+    **Other elements**
+    - **Tagline**: സൂര്യൻ വീട്ടിലുണ്ട്, ബില്ല് കുറവുണ്ട്.
+    - **Supers**: subsidy available; sell surplus power to the grid (net metering); easy online application.
+    - **Music**: light, folk-flavoured jingle. **Casting**: an ordinary, likeable family; no celebrity needed.
+    - **Mandatories**: KSEB logo, scheme name, website, helpline, "conditions apply".
+    - **Media plan**: prime-time news and serial breaks, plus a 10-second cut-down for social media.
+  "more":
+  - |
+    **In simple words:** A TV spot is a 30-second story with one point. Here: a dad is upset by his bill, his daughter shows him the sun on the roof, panels go up, the next bill makes him smile. The viewer laughs and remembers, "my roof can pay my bill".
+  - |
+    **Hook:** **One spot, one idea: "your roof pays your bill".** Problem (bill) → idea (sun) → solution (panels) → happy end → how to apply.
+"2023-112-q19":
+  "a": |
+    **Crisis management** is the planned process by which an organisation **prepares for, responds to and recovers from** a sudden event that threatens people, operations or reputation. Stages: pre-crisis (prevention and preparation), crisis response, post-crisis (recovery and learning).
+
+    **Crisis communication strategy after a major train accident** (from the railway PRO's desk)
+
+    **A. First hour ("golden hour")**
+    1. **Activate the crisis communication team** and the control room; confirm facts with operations.
+    2. **Issue a holding statement within 30 to 60 minutes**: what happened, where, when; that rescue is on; that more details will follow. Do not guess numbers or causes.
+    3. **Name a single spokesperson**; one voice, one message.
+    4. **Open helplines** and publish the numbers on all channels.
+
+    **B. Core messages**
+    5. **People first**: express sorrow and concern for victims and families before anything else.
+    6. **Accurate facts only**: train names and numbers, location, number rescued; casualty figures only when confirmed.
+    7. **Action being taken**: rescue teams (NDRF, railway, local administration), medical aid, hospitals where the injured are admitted.
+    8. **Passenger information**: lists of injured and dead after families are informed; help desks at major stations; diverted, cancelled and special trains; refunds.
+    9. **Relief**: ex gratia compensation announced; free travel and stay for relatives.
+    10. **Inquiry**: state that a statutory inquiry (Commissioner of Railway Safety) is ordered. **No speculation or blame.**
+
+    **C. Channels**
+    11. **Regular press briefings** at fixed times; a media centre near the site with controlled, safe access.
+    12. **Social media and website**: frequent updates; a dedicated page; reply to queries.
+    13. **Regional languages**; SMS and public-address announcements at stations.
+    14. **Internal communication**: keep staff informed so that they give consistent answers.
+
+    **D. Monitoring**
+    15. **Track rumours and fake news**; correct quickly with facts.
+    16. **Coordinate** with the State government, district administration, police and hospitals for a common line.
+    17. **Respect dignity**: no graphic images; protect privacy of victims.
+
+    **E. After the crisis**
+    18. Updates on restoration of traffic, inquiry findings and safety steps taken.
+    19. Thank rescuers, volunteers and local people.
+    20. Review the communication effort and update the crisis manual.
+
+    **Principles**: be **quick, accurate, consistent, compassionate and transparent**: "tell it all, tell it fast, tell the truth". Never say "no comment".
+  "more":
+  - |
+    **In simple words:** When something terrible happens, silence makes people imagine the worst. So speak quickly, show you care, say only what you are sure of, tell people what you are doing and where to get help, and keep giving updates through one trusted voice.
+  - |
+    **Hook:** **Tell it fast, tell it true, tell it with care.** First hour: team, holding statement, one spokesperson, helpline. Never speculate, never "no comment".
+"2023-112-q20":
+  "a": |
+    **What is a press release?**
+    A press release (news release, handout) is a **written statement issued by an organisation to the media** to announce something newsworthy. It is written like a news story, in the **inverted pyramid** form, so that editors can use it with little change.
+
+    **Parts**: letterhead and "PRESS RELEASE"; release time ("For immediate release" or embargo); headline; dateline; lead (5 W's and 1 H); body with details and a quotation; boilerplate about the organisation; contact details; end mark (### or -30-).
+
+    ---
+
+    **GOVERNMENT OF KERALA**
+    **Finance Department**
+
+    **PRESS RELEASE**
+    **For immediate release**
+
+    **State launches cashless health insurance scheme for all government employees**
+
+    **Thiruvananthapuram, 1 July 2025:** The State Government today launched a comprehensive cashless health insurance scheme covering all State government employees, pensioners and their dependants. The Chief Minister inaugurated the scheme at a function held at the Secretariat Durbar Hall.
+
+    **Beneficiaries.** About 11 lakh employees and pensioners, including staff of aided schools and colleges, local bodies and universities, will be covered along with their dependent family members, taking the total number of beneficiaries to nearly 30 lakh.
+
+    **Premium.** The annual premium is ₹6,000 per employee or pensioner, to be recovered at ₹500 a month from salary or pension.
+
+    **Partner company.** The scheme will be implemented through a public sector general insurance company selected by open tender.
+
+    **Coverage.** Each family will get basic cover of up to ₹3 lakh a year for hospital treatment. An additional corpus will meet the cost of listed catastrophic illnesses and organ transplants, including liver, kidney and heart transplants, bone marrow transplant and cochlear implantation. Pre-existing diseases are covered from the first day, with no age limit for joining.
+
+    **Hospital admission.** Treatment will be **cashless** on production of the scheme's ID card at any empanelled government or private hospital in and outside the State. Room rent, medicines, surgery, implants, and specified pre- and post-hospitalisation expenses are included. In an emergency, treatment taken at a non-empanelled hospital will be reimbursed as per rules.
+
+    "This scheme ensures that no employee or pensioner has to worry about hospital bills. It is among the largest schemes of its kind in the country," the Finance Minister said.
+
+    A list of empanelled hospitals, the scheme handbook and a grievance portal are available on the scheme website. A 24-hour toll-free helpline has also been opened.
+
+    **About the Department.** The Finance Department, Government of Kerala, administers the scheme through a dedicated State Nodal Cell.
+
+    **For more details, contact:**
+    Public Relations Officer, Finance Department, Government Secretariat, Thiruvananthapuram
+    Phone: 0471-XXXXXXX  Email: pro.finance@example.in
+
+    **###**
+
+    ---
+
+    *Note: the names, dates and figures above are illustrative, modelled loosely on Kerala's MEDISEP scheme. In the exam, invent reasonable details and keep them consistent.*
+  "more":
+  - |
+    **In simple words:** A press release is a ready-made news story that an office hands to reporters. Put the main news in the first paragraph (who launched what, when, where), then the details readers will ask about, such as who gets it, what it costs and what it covers, then a quote, and finally whom to call.
+  - |
+    **Hook:** **Headline, dateline, lead, details, quote, contact, ###.** Write it so an editor can print it as it is.

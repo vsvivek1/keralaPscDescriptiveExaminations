@@ -1,0 +1,42 @@
+course: Assistant Professor - Chemistry
+exam_pattern: >-
+  Assistant Professor (Collegiate Education) descriptive paper: about 20
+  questions of 3, 5 and 8 marks on the subject at postgraduate (NET) level,
+  sometimes with research methodology and higher-education pedagogy.
+topics:
+  - name: "Inorganic and spectroscopy"
+    mnemonic: "Crystal field splitting order for the common ligands (the spectrochemical series) - I⁻ < Br⁻ < Cl⁻ < F⁻ < OH⁻ < H₂O < NH₃ < en < NO₂⁻ < CN⁻ < CO: weak field halides give high spin, strong field cyanide and carbonyl give low spin. 'Iodide Barely Cracks Fields, Only Water, Ammonia, Ethylenediamine, Nitrite, Cyanide, Carbonyl Can'."
+    keywords: [tanabe, sugano, spinel, mossbauer, méssbauer, curie, term symbol, character table, symmetry, carbonyl, co bond, electronic spectrum, jahn, zinc]
+    points:
+      - "Tanabe–Sugano diagrams: energy of terms vs Δo/B for dⁿ ions; used to assign d–d bands."
+      - "[Cu(H2O)6]²⁺ broad asymmetric band: Jahn–Teller distortion (d⁹) splits eg and t2g."
+      - "Normal vs inverse spinels decided by CFSE preference of ions for octahedral sites."
+      - "Mössbauer: isomer shift, quadrupole splitting, magnetic hyperfine splitting; loss of hyperfine sextet at Curie point."
+      - "Metal carbonyl CO stretching frequency falls as π-back-donation rises (better σ-donor co-ligands, e.g. phosphines > arsines)."
+      - "Character tables: identify symmetry elements → point group (PH3 is C3v)."
+    mindmap:
+      Coordination: [CFT, Tanabe-Sugano, Jahn-Teller]
+      Solids: [spinels]
+      Spectroscopy: [Mossbauer, IR of carbonyls, group theory]
+  - name: "Organic chemistry and mechanisms"
+    mnemonic: "Which substitution wins: SN1 likes a tertiary carbon, a polar protic solvent and a weak nucleophile and racemises; SN2 likes a primary carbon, a polar aprotic solvent and a strong nucleophile and inverts. 'One is lonely, so it waits for a carbocation; Two is crowded, so it attacks from behind'."
+    keywords: [aromatic, annulene, cram, hammett, nmr, kinetic isotop, hydroboration, regio, fmo, huckel, hmo, butadiene]
+    points:
+      - "Cram's rule: nucleophile attacks carbonyl from the side of the smallest group when the large group is anti to C=O."
+      - "Hammett equation log(k/k0) = ρσ; ρ gives sensitivity to substituent electronic effects."
+      - "Kinetic isotope effect: primary (bond to isotope broken in RDS, kH/kD 2–7) vs secondary (no bond broken)."
+      - "HMO for 1,3-butadiene: E = α ± 1.618β, α ± 0.618β; delocalisation energy 0.472β."
+      - "Hydroboration–oxidation of terminal alkynes gives aldehydes (anti-Markovnikov)."
+    mindmap:
+      Stereo: [Cram's rule]
+      Physical organic: [Hammett, KIE]
+      Theory: [HMO, FMO, aromaticity]
+  - name: "Physical chemistry"
+    mnemonic: "The four laws of thermodynamics in a line - Zeroth gives temperature, First gives energy, Second gives direction, Third gives an absolute zero: 'Thermometer, Energy, Entropy, Zero'. Gibbs decides everything else: ΔG = ΔH − TΔS, and a reaction is spontaneous only when ΔG is negative."
+    keywords: [bet, adsorption, isotherm, 'gibbs-?duhem', boltzmann, mesomorphic, liquid crystal, thermodynam]
+    points:
+      - "BET isotherm: multilayer adsorption; surface area from monolayer volume."
+      - "Gibbs–Duhem: Σ ni dμi = 0 at constant T and P."
+    mindmap:
+      Surfaces: [Langmuir, BET]
+      Thermodynamics: [Gibbs-Duhem, partial molar]

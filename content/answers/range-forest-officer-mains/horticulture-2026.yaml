@@ -1,0 +1,1006 @@
+2026-019-q1:
+  a: |
+    A **system of planting** (orchard layout) is the pattern in which trees are set out so that each gets equal space, light and room for machinery.
+
+    | System | How trees are placed | Key point |
+    |---|---|---|
+    | **Square** | Tree at each corner of a square (row gap = plant gap) | Most common and simplest; intercultivation in two directions; centre space is wasted |
+    | **Rectangular** | Row gap wider than plant gap | Easy for machinery in the wide rows; more plants per row |
+    | **Quincunx (diagonal / filler)** | Square system plus one short-lived **filler** tree in the centre | Nearly double the plant number; filler (papaya, banana, guava) gives early income and is removed later |
+    | **Hexagonal (equilateral triangle)** | Tree at each corner of an equilateral triangle; six trees form a hexagon around a seventh | About **15% more trees** than square; cultivation in three directions; layout is harder |
+    | **Triangular** | Trees of alternate rows placed midway between those of the next row | More open space for each tree, but fewer trees than hexagonal and difficult layout |
+    | **Contour / terrace** | Trees planted along contour lines on slopes | For hilly land; reduces soil erosion and saves water; spacing is not uniform |
+    | **Hedgerow / paired row** | Very close within the row, wide between rows | Used in high-density planting (pineapple, banana, apple) |
+
+    **Number of plants**
+    - Square or rectangular: area ÷ (row gap × plant gap). Example: mango at 10 m × 10 m gives 100 trees per hectare.
+    - Hexagonal: about 1.15 × the square number (115 trees).
+    - Quincunx: square number plus fillers (about 181 for 10 m square).
+
+    **Choice depends on** slope of land, crop and its canopy size, rootstock, soil fertility and the machines to be used.
+  more:
+    - |
+      **In simple words:** a planting system is just the "seating plan" of the orchard. Square is like a chessboard. Rectangular is a stretched chessboard. Quincunx is the "5" face of a dice. Hexagonal is a honeycomb. Contour planting follows the curve of the hill like steps.
+    - |
+      **Memory hook:** "**S**ome **R**ich **Q**ueens **H**ave **T**all **C**rowns" = Square, Rectangular, Quincunx, Hexagonal, Triangular, Contour.
+
+      **Exam tip:** always write the 15% figure for hexagonal and the word "filler" for quincunx. A tiny dot sketch of each layout fetches easy marks.
+
+2026-019-q2:
+  a: |
+    **Plant Growth Regulators (PGRs)** are organic compounds, **other than nutrients**, which in **very small amounts** promote, inhibit or otherwise modify a physiological process in plants. Natural ones made by the plant are called **phytohormones**; PGRs include these and synthetic compounds.
+
+    **Types**
+
+    | Group | Examples | Main uses in horticulture |
+    |---|---|---|
+    | **Auxins** | IAA (natural), IBA, NAA, 2,4-D | Rooting of cuttings, preventing fruit drop, fruit thinning, parthenocarpy, weed control |
+    | **Gibberellins** | GA3, GA4+7 | Stem elongation, breaking dormancy, bigger berries in seedless grapes, male flowers in gynoecious cucumber |
+    | **Cytokinins** | Kinetin, BA (BAP), zeatin, CPPU | Cell division, shoot formation in tissue culture, delays ageing, breaks apical dominance |
+    | **Ethylene** | Ethephon (ethrel) releases ethylene | Fruit ripening, flowering in pineapple, more female flowers in cucurbits, latex flow in rubber |
+    | **Inhibitors** | ABA, maleic hydrazide (MH) | Dormancy, stomatal closure; MH prevents sprouting of stored onion and potato |
+    | **Growth retardants** | CCC (cycocel), paclobutrazol, daminozide (Alar) | Dwarf compact plants, regular flowering in mango (paclobutrazol) |
+    | **Newer groups** | Brassinosteroids, jasmonates, salicylic acid, polyamines, triacontanol | Stress tolerance, yield improvement |
+
+    **Methods of application**
+    1. **Foliar spray:** the commonest; a dilute solution (ppm) with a wetting agent is sprayed in the cool hours.
+    2. **Dipping of cuttings:** *prolonged dip* (20 to 200 ppm for 12 to 24 hours) or *quick dip* (500 to 10,000 ppm for a few seconds).
+    3. **Powder (dust) method:** base of the cutting is touched in hormone mixed with talc (for example IBA powders).
+    4. **Lanolin paste:** hormone mixed in lanolin and smeared on a girdled branch (air layering) or cut end.
+    5. **Soil drench:** for example paclobutrazol poured around the mango trunk.
+    6. **Dipping of fruits, bunches or seeds:** grape bunches in GA3, seeds soaked before sowing.
+    7. **Injection, capsule or vapour (gas) treatment:** trunk injection; ethylene gas in ripening rooms.
+
+    **Precautions:** correct concentration, correct stage and proper weather, because the dose range is narrow.
+  more:
+    - |
+      **In simple words:** PGRs are the plant's "chemical messages". A drop too small to see can tell a cutting to make roots, a bud to wake up, or a fruit to ripen. They are not food; they are instructions.
+    - |
+      **Memory hook for the five classic hormones:** "**A G**ood **C**ook **E**ats **A**pples" = Auxin, Gibberellin, Cytokinin, Ethylene, Abscisic acid. The first three promote growth, the last two mostly slow it down or ripen.
+
+      **ppm reminder:** 1 ppm = 1 mg in 1 litre of water. So 100 ppm NAA = 100 mg per litre.
+
+2026-019-q3:
+  a: |
+    **Seed dormancy** is the failure of a **viable** seed to germinate even when water, oxygen and temperature are favourable.
+
+    **Types of dormancy**
+
+    | Type | Cause | Examples |
+    |---|---|---|
+    | **Physical (seed coat)** | Hard coat impermeable to water or gases | Legumes, okra, guava, ber |
+    | **Mechanical** | Hard stony covering resists embryo expansion | Peach, plum, olive, walnut |
+    | **Chemical** | Inhibitors (ABA, coumarin, phenols) in fruit juice or seed coat | Tomato, citrus, cucurbits in fleshy fruit |
+    | **Morphological** | Embryo rudimentary or immature at harvest | Carrot family, palms, Annona |
+    | **Physiological (internal)** | Embryo needs after-ripening, chilling or light | Apple, pear, cherry (chilling); lettuce (light) |
+    | **Double dormancy** | Hard coat plus dormant embryo together | Tree peony, some lilies, Juniperus |
+    | **Secondary dormancy** | Induced later by unfavourable conditions (high temperature, darkness, low oxygen) | Lettuce in heat (thermo-dormancy) |
+
+    The first three are **exogenous** (outside the embryo); the next two are **endogenous** (inside the embryo).
+
+    **Methods to overcome dormancy**
+    1. **Scarification** (for hard coats)
+       - *Mechanical:* rubbing with sand paper, filing, nicking, cracking the stone.
+       - *Acid:* soaking in concentrated H2SO4 for a few minutes to an hour, then washing well.
+       - *Hot water:* dipping in hot water (about 80 °C) and leaving to cool for 12 to 24 hours.
+    2. **Stratification** (for embryo dormancy)
+       - *Cold moist stratification:* seeds layered in moist sand at 3 to 5 °C for 30 to 120 days (apple, peach, cherry).
+       - *Warm stratification* followed by cold for double dormancy.
+    3. **Leaching:** washing or soaking in running water to remove inhibitors; fermentation of pulp.
+    4. **Chemicals:** GA3 (100 to 500 ppm), potassium nitrate (0.2%), thiourea (0.5 to 3%), cytokinins, ethrel.
+    5. **Light or temperature treatment:** red light for lettuce; alternating temperatures.
+    6. **Dry storage (after-ripening)** for some weeks.
+    7. **Embryo culture** to rescue immature embryos.
+  more:
+    - |
+      **In simple words:** a dormant seed is alive but "asleep with the door locked". Either the door (coat) is too hard, or the baby inside (embryo) is not ready. Scarification breaks the door. Stratification is a pretend winter that tells the embryo "spring has come".
+    - |
+      **Match the cure to the cause:** hard coat → **scar**ification (scar the coat). Sleepy embryo → **strat**ification (layers, *strata*, of cold moist sand). Inhibitor → wash it out. This pairing is the heart of the answer.
+
+      **Why dormancy is useful:** it stops seeds from germinating inside the fruit or just before winter, and spreads germination over time.
+
+2026-019-q4:
+  a: |
+    **Unfruitfulness** is the failure of a plant to set or to carry fruit to maturity, even though it may flower. The causes are grouped as **internal** and **external** (Gardner, Bradford and Hooker).
+
+    **A. Internal causes**
+
+    1. **Evolutionary tendencies**
+       - *Dioecy and monoecy:* male and female flowers apart (papaya, date palm, kiwi, nutmeg).
+       - *Dichogamy:* anthers and stigma mature at different times. Protandry (coconut, walnut), protogyny (custard apple, banana, avocado type A and B).
+       - *Heterostyly:* different style lengths (pomegranate, litchi, almond).
+       - *Abortive or imperfect flowers:* undeveloped pistil or ovules (mango has many staminate flowers; pomegranate).
+       - *Impotent pollen:* for example J.H. Hale peach, Muscadine grapes.
+    2. **Genetic causes**
+       - *Self- and cross-incompatibility:* pollen is good but cannot fertilise the same variety (apple, pear, sweet cherry, almond, mango variety Dashehari, Langra).
+       - *Sterility due to hybridity or polyploidy:* triploid banana and apple varieties.
+    3. **Physiological causes**
+       - Slow pollen tube growth, premature or delayed pollination.
+       - Poor **nutritive condition** of the tree: unfavourable carbon to nitrogen (C:N) balance, too much vegetative growth or exhaustion after a heavy crop (alternate bearing).
+       - Hormone imbalance leading to flower and fruit drop.
+
+    **B. External causes**
+
+    | Factor | Effect |
+    |---|---|
+    | **Temperature** | Frost kills flowers; high heat dries the stigma; lack of chilling in apple |
+    | **Rain and humidity** | Rain at bloom washes pollen and keeps bees away; high humidity favours disease |
+    | **Wind and light** | Hot dry wind desiccates stigma; shade reduces flower bud formation |
+    | **Nutrition and water** | Excess nitrogen gives leaves, not fruit; boron and zinc shortage reduces set; drought or waterlogging |
+    | **Rootstock, age and vigour** | Juvenile or over-vigorous trees do not flower |
+    | **Pruning** | Severe pruning removes fruiting wood |
+    | **Pollinisers and pollinators** | No compatible variety nearby; few bees |
+    | **Pests, diseases and sprays** | Mango hopper and powdery mildew destroy flowers; sprays at full bloom kill pollinators |
+    | **Locality and season** | Variety not suited to the place |
+
+    **Remedies in brief:** plant polliniser varieties and keep bee hives, balance manuring and irrigation, use correct pruning and rootstock, apply growth regulators, control pests at flowering, and choose suitable varieties.
+  more:
+    - |
+      **In simple words:** a tree can fail to give fruit for reasons inside it (its flowers, genes or food reserves are wrong) or reasons around it (bad weather, wrong feeding, no bees, pests). The examiner wants both lists.
+    - |
+      **Memory hook for internal causes:** "**E G P**" = **E**volutionary, **G**enetic, **P**hysiological.
+
+      **Favourite examples to quote:** papaya (dioecy), coconut (protandry), custard apple (protogyny), apple (self-incompatibility), mango (hopper and mildew at flowering, excess male flowers). Naming the crop beside each cause lifts the answer.
+
+2026-019-q5:
+  a: |
+    **Importance of fruit cultivation**
+    - **Nutrition:** fruits are "protective foods", rich in vitamins (A in mango and papaya, C in aonla, guava and citrus), minerals, fibre and antioxidants. Dietary guidelines advise at least about 100 g of fruit per person per day.
+    - **High returns:** yield and income per hectare are several times those of field crops.
+    - **Employment:** labour-intensive orchards, nurseries, packing and processing create jobs through the year.
+    - **Industry and exports:** raw material for juice, pulp, jam, wine, canning and dehydration; mango pulp, grapes, banana and pomegranate earn foreign exchange.
+    - **Use of marginal land:** ber, aonla, cashew and pomegranate grow on dry or waste land.
+    - **Environment:** perennial trees fix carbon, check erosion and suit agroforestry.
+
+    **Scope in India**
+    - India is the **second largest fruit producer** in the world (after China), with production of over 100 million tonnes, and ranks first in banana, mango and papaya.
+    - Varied climates (tropical, subtropical, temperate, arid) allow almost every fruit to be grown.
+    - Still, per-person availability, productivity and processing (only a few per cent) are low and post-harvest losses are high, so there is wide room for growth.
+    - Support comes from the Mission for Integrated Development of Horticulture (MIDH), the National Horticulture Board, cold-chain schemes and APEDA for exports.
+
+    **Special reference to Kerala**
+    - **Climate:** humid tropics with high rainfall, and cool high ranges (Idukki, Wayanad), suit a wide range of fruits.
+    - **Major fruits:** **banana and plantain** (Nendran is the main commercial variety), **pineapple** (Vazhakulam pineapple, variety Mauritius, has a GI tag), **jackfruit** (declared the official State fruit in 2018), **mango** (Muthalamada in Palakkad gives the earliest mangoes of the season in India), papaya and cashew.
+    - **Homestead farming:** small holdings with many fruit trees mixed with coconut are the typical system.
+    - **New opportunities:** exotic fruits such as **rambutan, mangosteen, dragon fruit, avocado, passion fruit and litchi (Wayanad)**; value addition of jackfruit and banana; intercropping pineapple in rubber and coconut; fruit-based agro-tourism.
+    - **Constraints:** fragmented holdings, high labour cost, heavy rain at flowering, poor post-harvest handling.
+    - **Agencies:** Kerala Agricultural University, State Horticulture Mission, VFPCK and Horticorp.
+  more:
+    - |
+      **In simple words:** fruits give health to the eater and money to the grower. India grows a lot but still eats and processes too little. Kerala has little land but perfect weather, so the future is in high-value fruits and in making products from jackfruit, banana and pineapple.
+    - |
+      **Four Kerala facts worth memorising:** (1) Nendran banana, (2) Vazhakulam pineapple with GI tag, (3) jackfruit as State fruit in 2018, (4) Muthalamada "mango city" with the earliest harvest.
+
+      **Structure tip:** write three sub-headings exactly as the question asks: importance, scope in India, Kerala. Production figures change every year, so "over 100 million tonnes, second to China" is the safe way to state it.
+
+2026-019-q6:
+  a: |
+    **High-Density Planting (HDP)** means planting many more trees per unit area than the conventional number, and controlling their size, so as to harvest the maximum light and give high yield per hectare from the early years.
+
+    **Importance**
+    - **Higher yield** per unit area and **early returns** (precocity), so quicker recovery of investment.
+    - **Best use** of land, sunlight, water and nutrients.
+    - Small trees make **spraying, pruning and harvesting** easy and cheaper; suits mechanisation, drip and fertigation.
+    - **Better fruit quality** and uniform size with good canopy management.
+    - Useful where **land is scarce**, as in Kerala.
+
+    **Limitations:** high initial cost, need for skilled pruning, risk of overcrowding and disease after some years.
+
+    **Components (how tree size is controlled)**
+    1. **Dwarf scion varieties:** Amrapali mango, Pusa Nanha papaya, spur-type apples (Red Chief), Dwarf Cavendish banana.
+    2. **Dwarfing rootstocks:** M9, M26, M27 for apple; Quince for pear; Troyer citrange and Flying Dragon for citrus; Vellaikolumban for mango.
+    3. **Training and pruning:** spindle bush, hedge-row, meadow orchard.
+    4. **Growth retardants:** paclobutrazol in mango.
+    5. **Suitable planting system:** hedgerow, paired row, triangular.
+
+    **HDP models**
+
+    | Crop | Variety or stock | Spacing | Plants per hectare |
+    |---|---|---|---|
+    | Mango | Amrapali | 2.5 m × 2.5 m (triangular) | 1,600 |
+    | Mango (ultra high density) | Many varieties with pruning and drip | 3 m × 2 m | about 1,666 |
+    | Banana | Dwarf Cavendish, Robusta | 1.8 m × 1.8 m, or paired rows | about 3,000 to 5,000 |
+    | Pineapple | Kew, Mauritius | Double row, 30 × 60 × 90 cm | about 44,000 (up to 63,000) |
+    | Guava | **Meadow orchard** (CISH, Lucknow) | 2 m × 1 m | 5,000 |
+    | Papaya | Pusa Nanha | 1.25 m × 1.25 m | 6,400 |
+    | Apple | Scion on M9 | about 3 m × 1 m, spindle on wires | about 3,300 |
+    | Citrus (Kinnow) | On Troyer citrange | 1.8 m × 1.8 m | about 3,000 |
+
+    **Categories:** low density (below 250 trees per hectare), medium (250 to 500), high (500 to 1,250), ultra high (above 1,250) and the meadow orchard (20,000 to 100,000 in apple).
+  more:
+    - |
+      **In simple words:** instead of a few giant trees far apart, plant many small trees close together and keep them small. It is like replacing big bungalows with a neat block of flats: more families (fruits) on the same land.
+    - |
+      **The one model everyone quotes:** **Amrapali mango at 2.5 m × 2.5 m = 1,600 plants per hectare**, against only about 100 trees at the usual 10 m × 10 m.
+
+      **Check the arithmetic yourself:** plants = 10,000 m² ÷ (spacing × spacing). For guava meadow, 10,000 ÷ (2 × 1) = 5,000. Knowing this formula lets you rebuild the table in the exam hall.
+
+2026-019-q7:
+  a: |
+    **Role of biotechnological tools in fruit crops**
+
+    | Tool | What it does | Example |
+    |---|---|---|
+    | **Micropropagation** | Rapid cloning of true-to-type, disease-free plants | Banana (commercial tissue culture), strawberry, pineapple, apple rootstocks |
+    | **Meristem culture and micrografting** | Eliminates viruses | Citrus, grapes, banana |
+    | **Embryo rescue** | Saves embryos that would abort | Seedless grapes, early peaches, wide crosses |
+    | **Somatic embryogenesis and anther culture** | Mass multiplication, haploids and homozygous lines | Mango, citrus, papaya |
+    | **Protoplast fusion (somatic hybridisation)** | Combines species that cannot be crossed | Citrus rootstocks |
+    | **Somaclonal variation and in vitro mutation** | New variants | Banana with Fusarium wilt tolerance |
+    | **Genetic engineering** | Adds a specific gene | **Papaya** resistant to ringspot virus (Rainbow, SunUp), non-browning Arctic apple, plum pox resistant plum (HoneySweet) |
+    | **Molecular markers** | Fingerprinting, marker-assisted selection, sex identification | Papaya sex markers, scab resistance (Vf) in apple |
+    | **Genome sequencing and editing (CRISPR)** | Finding and editing genes precisely | Grape, citrus, banana, apple |
+    | **In vitro conservation and cryopreservation** | Germplasm storage | Banana, citrus |
+
+    **Achievements in citrus**
+    - **Shoot-tip grafting (micrografting) in vitro** (Murashige; Navarro) to produce **virus-free** plants of tristeza, greening and exocortis; the basis of clean budwood programmes.
+    - **Nucellar embryo culture** to obtain vigorous virus-free clonal seedlings, and **embryo rescue** to recover zygotic hybrids and **seedless triploids** from diploid × tetraploid crosses.
+    - **Somatic hybrids and cybrids by protoplast fusion** (Grosser and co-workers, Florida) to breed new rootstocks, for example sweet orange with *Poncirus trifoliata*.
+    - **Transgenic citrus** carrying the coat protein gene of citrus tristeza virus, genes for canker and greening tolerance, and early-flowering genes to shorten the juvenile period.
+    - **Genome sequences** of sweet orange and clementine; markers for nucellar versus zygotic seedlings and CRISPR editing for canker resistance.
+
+    **Achievements in grapes**
+    - **Embryo (ovule) rescue** allows **seedless × seedless** crosses, greatly speeding the breeding of seedless table grapes.
+    - **Meristem culture and thermotherapy** give virus-free planting material (fanleaf, leafroll); micropropagation of rootstocks.
+    - **Genome sequenced in 2007** (Pinot Noir), the **first fruit crop** to be sequenced.
+    - **Marker-assisted selection** for powdery mildew and downy mildew resistance genes (*Run1*, *Rpv*), and for seedlessness.
+    - **Transgenic and edited vines** with chitinase or other antifungal genes, fanleaf virus coat protein, and CRISPR knockout of *MLO* genes for powdery mildew resistance.
+    - Somatic embryogenesis systems and DNA fingerprinting to identify varieties and clones.
+  more:
+    - |
+      **In simple words:** fruit trees are slow to breed because they take years to flower and often carry viruses for life. Biotechnology gives shortcuts: grow thousands of clean plants in a bottle, rescue weak embryos, read the DNA to pick good seedlings early, or add a single useful gene.
+    - |
+      **Two star examples to remember:** citrus = **shoot-tip grafting** for virus-free plants and **protoplast fusion** for rootstocks. Grapes = **embryo rescue** for seedless varieties and the **first fruit genome (2007)**.
+
+      **Honest note:** most transgenic citrus and grape lines are still at the research or trial stage; the widely grown transgenic fruit is virus-resistant papaya.
+
+2026-019-q9:
+  a: |
+    **Hi-tech horticulture** means modern, capital-intensive and precise technology that raises yield, quality and input efficiency.
+
+    | Practice | What it involves | Example |
+    |---|---|---|
+    | **High-density and meadow planting** | More, smaller trees per hectare | Amrapali mango, guava meadow orchard, apple on M9 |
+    | **Quality planting material** | Tissue culture, micrografting, virus indexing, improved rootstocks | Tissue-culture banana, clean citrus budwood |
+    | **Micro-irrigation** | Drip and micro-sprinklers save 40 to 60% water | Grapes, banana, pomegranate |
+    | **Fertigation** | Soluble fertiliser through drip in small frequent doses | Banana, grape |
+    | **Canopy management** | Training systems, pruning, centre opening, rejuvenation of old orchards | Grape trellis (bower, Y), mango rejuvenation |
+    | **Mulching** | Plastic or organic mulch to save moisture and stop weeds | Strawberry, pineapple |
+    | **Protected cultivation** | Polyhouse, net house, rain shelter, hail net | Strawberry, grapes under plastic cover |
+    | **Plant growth regulators** | Flowering, fruit set, size and ripening | Ethephon in pineapple, paclobutrazol in mango, GA3 in grapes |
+    | **Crop regulation** | Forcing the crop to a chosen season | Bahar treatment in pomegranate, guava and citrus |
+    | **Precision farming** | Sensors, GPS and GIS, drones, remote sensing, site-specific inputs | Variable-rate fertiliser, drone spraying |
+    | **Integrated nutrient and pest management** | Leaf analysis based feeding, biofertilisers, pheromone traps, biocontrol | Fruit fly traps in mango |
+    | **Fruit bagging** | Covering fruits for blemish-free quality | Mango, banana bunch sleeves, litchi |
+    | **Mechanisation** | Pit diggers, pruners, harvest platforms, graders | Apple and grape units |
+    | **Post-harvest technology** | Pre-cooling, grading, waxing, cold chain, controlled or modified atmosphere storage, ripening chambers | Apple CA stores, banana ripening rooms |
+    | **Biotechnology and ICT** | Markers, improved varieties, decision-support apps, weather-based advisories | Disease forecasting in grapes |
+
+    **Benefits:** two to three times higher yield, better and uniform quality, saving of water and fertiliser, off-season production and export-grade fruit. **Limits:** high cost, skill and steady power and market needs.
+  more:
+    - |
+      **In simple words:** hi-tech fruit growing is "give the tree exactly what it needs, exactly when and where it needs it". Water drop by drop, fertiliser dissolved in that water, a pruned tree that catches full sun, and cold storage so nothing is wasted after harvest.
+    - |
+      **Memory hook:** "**H D F P P P**" = **H**DP, **D**rip, **F**ertigation, **P**rotected cultivation, **P**recision farming, **P**ost-harvest cold chain.
+
+      **Exam tip:** the question says "innovative", so add at least one line on drones, sensors or fruit bagging, not just drip irrigation.
+
+2026-019-q10:
+  a: |
+    **Concept**
+    Organic farming is a production system that **avoids synthetic fertilisers, pesticides, growth regulators and genetically modified material**, and relies on crop residues, animal manures, green manures, biofertilisers, biological pest control and good soil care to keep the soil alive and productive. Its guiding principles (IFOAM) are **health, ecology, fairness and care**.
+
+    **Main components in fruit crops**
+    - **Nutrient supply:** farmyard manure, compost, vermicompost, neem and other oil cakes, green manure and legume cover crops in the basin, biofertilisers (Azospirillum, phosphate solubilisers, mycorrhiza), liquid manures such as jeevamrutham and panchagavya.
+    - **Pest and disease management:** resistant varieties and rootstocks, clean planting material, field sanitation, pheromone and fruit-fly traps, neem products, biocontrol agents (Trichoderma, Pseudomonas, Beauveria), Bordeaux mixture where standards allow.
+    - **Weed and soil care:** mulching, cover crops, mowing, minimum tillage.
+    - **Certification:** National Programme for Organic Production (**NPOP**, through APEDA) with the "India Organic" logo, and the Participatory Guarantee System (**PGS-India**) for local markets. A **conversion period** (about three years for perennial crops) is needed.
+
+    **Benefits**
+
+    | Area | Benefit |
+    |---|---|
+    | **Soil** | More organic matter, better structure, water holding and microbial life |
+    | **Environment** | No chemical residues in soil or water, more biodiversity and pollinators, lower energy use |
+    | **Consumer** | Residue-free fruit; often better flavour, keeping quality and antioxidant content |
+    | **Farmer** | Premium price, export demand, lower cost of purchased inputs, safer working conditions |
+    | **Sustainability** | Stable yields in the long run, suited to perennial fruit trees and homesteads |
+
+    **Limitations:** lower yield in the first years, bulky manures, harder control of some pests, cost and paperwork of certification.
+
+    **Good candidates:** banana, pineapple, mango, jackfruit, papaya and passion fruit in Kerala homesteads, where chemical use is already low.
+  more:
+    - |
+      **In simple words:** organic farming means "feed the soil, and the soil feeds the tree". No factory-made chemicals. Fertility comes from compost and living microbes, and pests are handled by prevention, traps and friendly organisms.
+    - |
+      **Exam hooks:** NPOP and PGS-India for certification; three-year conversion for perennials; Sikkim as India's first fully organic State (2016).
+
+      **Balanced ending:** say that organic gives better soil and premium price but may give lower early yield. A balanced line shows judgement.
+
+2026-019-q11:
+  a: |
+    **Pineapple** (*Ananas comosus*, family Bromeliaceae) is a CAM plant and a major fruit of Kerala (Vazhakulam).
+
+    | Aspect | Practice |
+    |---|---|
+    | **Climate** | Humid tropics; 15.5 to 32 °C is best; rainfall 100 to 150 cm, well spread; up to about 1,100 m altitude; tolerates partial shade, so it suits intercropping in coconut and rubber |
+    | **Soil** | Well-drained sandy loam or laterite, **acidic (pH 5.0 to 6.0)**; does not stand waterlogging |
+    | **Varieties** | **Mauritius** (table fruit, Vazhakulam), **Kew** (canning), Queen, MD-2, Amritha (KAU hybrid) |
+    | **Propagation** | Vegetative: **suckers** (best, 500 to 750 g, fruit in 15 to 18 months), **slips** (about 350 g), **crowns** (slow); tissue culture for new varieties. Material is cured and dipped in fungicide |
+    | **Planting** | Main season May to June (also August to October); **double-row (paired) system** in trenches, about 30 cm plant to plant, 60 cm between rows and 90 cm between pairs, giving about **44,000 plants per hectare** |
+    | **Manuring** | Organic manure about 25 t per hectare; roughly 8 g N, 4 g P2O5 and 8 g K2O per plant, N and K in splits |
+    | **Aftercare** | Weeding (diuron or mulch), earthing up, irrigation in summer, removal of extra suckers and slips |
+    | **Flower induction** | At the **39 to 42 leaf stage**, pour 50 ml per plant of **ethephon 25 ppm + urea 2% + calcium carbonate 0.04%** into the heart; uniform flowering in about 40 days |
+    | **Ratoon** | One or two ratoon crops are taken |
+
+    **Major pests**
+    - **Mealybug** (*Dysmicoccus brevipes*): sucks sap and spreads **mealybug wilt**; ants carry it. Control by clean suckers, sucker dip and ant control.
+    - Scale insects, and rats in some areas.
+
+    **Major diseases**
+    - **Heart rot and root rot** (*Phytophthora*): central leaves rot and pull out easily; give good drainage and fungicide drench.
+    - **Black rot / base rot / soft rot** (*Ceratocystis paradoxa*): rot of fruit and planting material through wounds.
+    - Leaf spot; fruit disorders such as sun scald and multiple crowns.
+
+    **Harvest and post-harvest management**
+    - Ready in **15 to 18 months** (Mauritius about 12 months after planting with induction); harvest when the eyes at the base turn yellow (about one quarter yellow for distant markets). The fruit is **non-climacteric**, so it must mature on the plant.
+    - Yield about 40 to 50 t per hectare.
+    - Cut with a short stalk, avoid bruising, grade by size, trim the stalk, wax or fungicide dip, pack with crown in fibreboard boxes.
+    - Store at about **8 to 12 °C** and 85 to 90% humidity for 2 to 4 weeks; lower temperature causes chilling injury (internal browning).
+    - **Processing:** canned slices, juice, squash, jam; bromelain enzyme and fibre from waste.
+  more:
+    - |
+      **In simple words:** pineapple likes warm wet weather and sour, well-drained soil. It is planted from side shoots (suckers) in double rows. Farmers "switch on" flowering with ethephon so that the whole field fruits together. The big enemy is the mealybug.
+    - |
+      **Numbers to carry into the exam:** pH 5 to 6; 44,000 plants per hectare; 39 to 42 leaves; ethephon 25 ppm; 15 to 18 months.
+
+      **Memory hook for planting material:** "**S**ucker beats **S**lip beats **C**rown" for speed of fruiting. Crown is from the top of the fruit, slip from the fruit stalk, sucker from the leaf axil.
+
+2026-019-q12:
+  a: |
+    **Apple** (*Malus × domestica*, family Rosaceae) is the main temperate fruit of India (Jammu and Kashmir, Himachal Pradesh, Uttarakhand).
+
+    | Aspect | Practice |
+    |---|---|
+    | **Climate** | Temperate; **1,000 to 1,500 hours of chilling below 7 °C** to break bud dormancy; altitude 1,500 to 2,700 m; summer 21 to 24 °C; frost-free spring; rainfall 100 to 125 cm |
+    | **Soil** | Deep, well-drained loam rich in organic matter, **pH 5.5 to 6.5**, no hard pan or waterlogging |
+    | **Cultivars** | Delicious group (Red Delicious, Royal Delicious, Golden Delicious), Ambri (Kashmir), Lal Ambri, Tydeman's Early; spur types (Red Chief, Oregon Spur); new ones (Gala, Fuji, Super Chief); **low-chill** types (Anna, Dorsett Golden, HRMN-99) |
+    | **Rootstocks** | Seedling crab apple; clonal **M9, M27 (dwarf), M26, MM106 (semi-dwarf), MM111 (vigorous)** |
+    | **Propagation** | **Tongue (whip and tongue) grafting** in February to March and **T-budding** in summer; rootstocks by stool or mound layering |
+    | **Planting** | January to February (dormant season); pits 1 m cube; 7.5 m × 7.5 m on seedling stock; plant **polliniser varieties** (Golden Delicious, Red Gold) as 11 to 33% of trees and keep bee hives, because apple is self-incompatible |
+    | **Aftercare** | Training to **modified central leader**; yearly dormant pruning; basin mulching; irrigation at fruit set and development; fruit thinning (NAA); pre-harvest drop control (NAA 10 ppm) |
+    | **Nutrition** | FYM plus N, P and K rising with age (about 700 g N, 350 g P2O5, 700 g K2O for a bearing tree) |
+
+    **Nutrient deficiencies**
+    - **Boron:** internal cork, drought spot, cracking. Boric acid spray.
+    - **Calcium:** **bitter pit** and cork spot in fruit. Calcium chloride sprays.
+    - **Zinc:** **little leaf** and rosette. Zinc sulphate spray.
+    - Manganese and iron: interveinal chlorosis.
+
+    **Major pests:** **woolly apple aphid** (*Eriosoma lanigerum*; MM rootstocks are resistant; parasitoid *Aphelinus mali*), **San Jose scale**, codling moth (Ladakh), root borer, mites.
+
+    **Major diseases:** **apple scab** (*Venturia inaequalis*), powdery mildew (*Podosphaera leucotricha*), collar rot (*Phytophthora cactorum*), canker, premature leaf fall (Marssonina blotch).
+
+    **Innovative practices**
+    - **Biotechnology:** micropropagation of clonal rootstocks, virus indexing, marker-assisted breeding for scab resistance (*Vf* gene), non-browning "Arctic" apple.
+    - **HDP:** spur varieties on M9 at about 3 m × 1 m (3,000 or more trees per hectare), tall spindle on trellis, hail nets; fruiting from the second or third year.
+    - **Fertigation:** drip with soluble N and K in frequent small doses saves water and fertiliser and improves fruit size and colour.
+    - **Organic farming:** compost, biofertilisers, scab-resistant varieties, pheromone traps and biocontrol; premium markets.
+
+    **Harvest:** 130 to 150 days after full bloom, by colour, firmness and TSS; apple is climacteric. Yield 10 to 12 t per hectare traditionally, 40 t or more under HDP. Store at 0 to 2 °C, or in controlled atmosphere for 6 to 8 months.
+  more:
+    - |
+      **In simple words:** apple needs a cold winter to "reset" its buds, a sour well-drained soil, a partner variety for pollination and bees to carry the pollen. Modern orchards use dwarf rootstocks, plant trees very close and feed them through drip pipes.
+    - |
+      **Disorder pairs to memorise:** **B**oron = internal cork, **Ca**lcium = bitter pit, **Zn** = little leaf.
+
+      **Rootstock code:** M = East **M**alling, MM = **M**alling-**M**erton (woolly aphid resistant). M9 and M27 are dwarf; MM106 is semi-dwarf; MM111 is vigorous. One line on this shows depth in a 5-mark answer.
+
+2026-019-q13:
+  a: |
+    Tomato seeds are covered by a **gelatinous (mucilaginous) coat** that contains germination inhibitors, so the seed must be separated from the pulp of **fully ripe** fruits. The fruits are crushed first; then one of these methods is used.
+
+    | Method | Procedure | Merits and demerits |
+    |---|---|---|
+    | **1. Fermentation** | Crushed pulp is kept in a non-metal vessel **without added water** for 24 to 48 hours (up to 72 hours in cool weather) and stirred now and then. The gel breaks down; good seeds sink. Wash with plenty of water and dry | Cheap, needs no chemical, and controls bacterial canker. But slow, weather-dependent, and long fermentation **discolours seed and lowers germination** |
+    | **2. Acid method** | Add about **10 ml commercial hydrochloric acid per kg of pulp**, stir well and leave for 20 to 30 minutes. Wash thoroughly and dry | **Quick** (same day), bright clean seed, higher seed recovery, and helps against seed-borne disease. Needs care, non-metal vessels and exact dose |
+    | **3. Alkali method** | Mix pulp with an equal volume of **washing soda (sodium carbonate) solution, about 10%**, and leave overnight. Seeds settle; wash and dry | Safe and simple for small lots, but seed may become dull, so it is less used commercially |
+    | **4. Mechanical extraction** | Seed extractor machines crush fruit and separate seed and gel from pulp; the pulp can go for processing. Usually followed by a short acid or fermentation treatment | Suits large-scale seed production; needs equipment |
+
+    **After extraction**
+    - Float off light seeds and pulp, wash until clean.
+    - **Dry** in shade and then mild sun or a drier (below 40 °C) to about **8% moisture** (6% for sealed packing).
+    - Treat and store in moisture-proof packets.
+    - Seed recovery is roughly 0.5 to 1% of fruit weight, about 100 to 150 kg per hectare.
+  more:
+    - |
+      **In simple words:** each tomato seed sits in a slippery jelly bag. You must dissolve the jelly. You can let it rot naturally for a day or two (fermentation), dissolve it in minutes with acid, or soak it overnight in washing soda. Then wash and dry the seed.
+    - |
+      **Memory hook:** "**F A A M**" = **F**ermentation, **A**cid, **A**lkali, **M**echanical.
+
+      **Which is best?** The acid method is the usual exam answer for commercial seed: fastest and gives bright seed with good germination. Remember the dose "10 ml HCl per kg pulp for about 30 minutes".
+
+2026-019-q14:
+  a: |
+    Cucurbits show a wide range of **sex forms**, depending on which kinds of flower a plant carries.
+
+    | Sex form | Flowers on one plant | Examples |
+    |---|---|---|
+    | **Monoecious** | Separate **male and female** flowers on the same plant | The commonest form: cucumber, pumpkin, bottle gourd, bitter gourd, ridge gourd, snake gourd, most watermelons |
+    | **Andromonoecious** | **Male and bisexual (hermaphrodite)** flowers | Most **muskmelon** varieties, some watermelons |
+    | **Gynomonoecious** | **Female and bisexual** flowers | Some cucumber and muskmelon lines |
+    | **Trimonoecious** | **Male, female and bisexual** flowers | Some cucumber and muskmelon types |
+    | **Gynoecious** | **Only female** flowers | Special cucumber and muskmelon lines used as female parents for hybrid seed |
+    | **Androecious** | **Only male** flowers | Rare cucumber lines |
+    | **Hermaphrodite** | Only **bisexual** flowers | **Satputia** type of ridge gourd, some muskmelons |
+    | **Dioecious** | Male and female flowers on **different plants** | **Pointed gourd (parwal), ivy gourd (kovai), spine gourd (kakrol)** |
+
+    **Points to add**
+    - In monoecious plants, male flowers appear first and in larger number; the **sex ratio** (male to female) decides yield.
+    - **Environment:** short days, low temperature and high nitrogen favour female flowers; long days and high temperature favour males.
+    - **Chemicals:** **ethrel (100 to 250 ppm)**, NAA, maleic hydrazide and TIBA at the 2 to 4 true-leaf stage increase **female** flowers; **GA3** increases males.
+    - **Gynoecious lines** are maintained by inducing male flowers with **GA3 or silver nitrate / silver thiosulphate**. They give cheap F1 hybrid seed because no hand emasculation is needed.
+    - In dioecious crops, about 10% male plants are kept as pollinisers.
+  more:
+    - |
+      **In simple words:** some cucurbit plants keep boy and girl flowers separately on one vine, some mix them into one "perfect" flower, some vines are all-girl, and in a few crops boys and girls live on separate plants. The names simply describe the mix.
+    - |
+      **Decode the words:** *andro* = male, *gyno* = female, *mono-oecious* = one house, *di-oecious* = two houses. So **andromonoecious** = male plus perfect flowers in one house.
+
+      **Top examples:** monoecious = cucumber; andromonoecious = muskmelon; dioecious = pointed gourd; hermaphrodite = Satputia. Ethrel makes more females, GA makes more males.
+
+2026-019-q15:
+  a: |
+    **Physiological disorders** are abnormalities not caused by any pest or pathogen, but by nutrition, weather or wrong cultural practice. Cauliflower is very sensitive to them.
+
+    | Disorder | Symptoms | Cause | Control |
+    |---|---|---|---|
+    | **Buttoning** | Tiny "button" curds on small plants with few leaves | Any check to growth: over-aged seedlings, nitrogen shortage, drought, root injury, wrong variety for the season | Transplant young healthy seedlings (4 to 5 weeks), enough nitrogen and water, right variety at right time |
+    | **Whiptail** | Leaf blades narrow to a strap, only the midrib remains; growing point deformed, no curd | **Molybdenum deficiency**, in **acid soils** (pH below 5.5) | Lime to raise pH to about 6.5; sodium or ammonium molybdate 1 to 1.5 kg per hectare |
+    | **Browning (brown rot, red rot)** | Water-soaked spots on curd turning rusty brown; bitter taste; **hollow stem** with brown lining | **Boron deficiency** | Borax 10 to 15 kg per hectare to soil, or 0.25 to 0.5% spray |
+    | **Hollow stem** | Hollow stem and curd stalk without browning | Excess nitrogen and very fast growth, wide spacing | Balanced nitrogen, closer spacing |
+    | **Riceyness** | Curd surface looks like grains of rice because flower buds elongate early | High or fluctuating temperature at curding, heavy nitrogen, late harvest | Suitable variety and season, timely harvest |
+    | **Fuzziness** | Velvety curd from elongated flower stalks | Unfavourable temperature, over-maturity | Right season, harvest on time |
+    | **Leafiness (bracting)** | Small green leaves grow through the curd | High temperature at curd formation | Heat-tolerant variety, right planting time |
+    | **Blindness** | No terminal bud, no curd; leaves large, thick and leathery | Low temperature or frost, damage to the growing tip by insects or handling | Careful transplanting, protect the growing tip |
+    | **Pinking or yellowing** | Curd turns pink, purple or yellow | Strong sunlight (anthocyanin formation) | **Blanching:** tie or break the leaves over the curd |
+    | **Chlorosis** | Yellowing between veins of older leaves | Magnesium deficiency in acid soil | Dolomitic lime, magnesium sulphate |
+  more:
+    - |
+      **In simple words:** these are "non-infectious illnesses" of cauliflower. Nothing spreads from plant to plant; the curd is spoiled because the plant was starved of one nutrient, grown in the wrong weather or handled badly.
+    - |
+      **Three pairs that are asked again and again:** **Whiptail = Molybdenum**, **Browning = Boron**, **Buttoning = check in growth**.
+
+      **Hook:** "**Mo**ly whips the tail, **Bo**ron browns the curd, **Bu**tton comes from a stunted start." Blanching (covering the curd with its own leaves) is the cure for sun colouring.
+
+2026-019-q16:
+  a: |
+    **Protected cultivation** is the growing of crops in a structure where the **micro-climate around the plant** (temperature, light, humidity, carbon dioxide, wind, rain) is partly or fully controlled, to protect the crop from adverse weather and pests and to get high yield and quality.
+
+    **Structures used:** greenhouse (glasshouse, polyhouse), shade net house, insect-proof net house, rain shelter, walk-in and low plastic tunnels, plastic mulch.
+
+    **Advantages**
+    - Yield several times that of open field, with better quality and uniformity.
+    - **Off-season and year-round** production; early nursery raising.
+    - Saving of water and fertiliser (drip, fertigation); fewer pests and sprays.
+    - Suits small holdings and high-value crops: tomato, capsicum, cucumber, rose, gerbera, carnation, orchids, strawberry.
+
+    **Greenhouse**
+    A greenhouse is a **framed structure covered with a transparent or translucent material**, large enough for a person to work inside, in which crops are grown under controlled or partly controlled conditions.
+
+    - **Principle (greenhouse effect):** sunlight (short-wave) passes through the cover and warms plants and soil; the heat they give out is long-wave radiation, which cannot easily pass back, so the inside becomes warm. Plants also use the **carbon dioxide** that builds up at night.
+    - **Parts:** frame (GI pipe, wood, bamboo), cladding (glass, UV-stabilised polyethylene film of about 200 micron, polycarbonate or FRP sheets), vents, gutters, benches or beds.
+    - **Climate control:** natural or fan ventilation, **fan-and-pad** evaporative cooling, misting and fogging, shade screens, heaters in cold regions, supplementary lights, carbon dioxide enrichment, drip and fertigation, automation.
+
+    **Types of greenhouse**
+
+    | Basis | Types |
+    |---|---|
+    | Shape | Lean-to, even span, uneven span, ridge and furrow, saw-tooth, quonset (tunnel) |
+    | Cover | Glass, plastic film, rigid panel |
+    | Technology and cost | **Low-tech** (naturally ventilated, local materials), **medium-tech** (fan-and-pad, misting), **hi-tech** (fully automatic) |
+    | Use | Heating type (cold regions), cooling type (hot regions) |
+
+    For Kerala's humid tropics, **naturally ventilated saw-tooth polyhouses and rain shelters** are recommended.
+
+    **Limitations:** high initial cost, skill needed, pest build-up (mites, whitefly, nematodes) if hygiene is poor.
+  more:
+    - |
+      **In simple words:** protected cultivation is farming under a roof. The roof lets in light but keeps out rain, wind and insects, so the farmer, not the weather, decides the growing conditions. A greenhouse is the best-known such "plant house".
+    - |
+      **Everyday picture of the greenhouse effect:** a car parked in the sun with windows closed. Light gets in, heat cannot get out.
+
+      **Kerala angle for extra marks:** heat and humidity are the problem here, so the aim is ventilation and rain protection, not heating. That is why saw-tooth, naturally ventilated designs are chosen.
+
+2026-019-q17:
+  a: |
+    **TPS = True Potato Seed.** It is the **botanical (sexual) seed** formed inside the potato **berry** (fruit), as against the "seed tuber" normally planted. TPS technology is the raising of a commercial potato crop from this true seed. It was developed by the International Potato Center (CIP, Peru) and the Central Potato Research Institute (CPRI, Shimla).
+
+    **Why it is needed**
+    - Seed tubers form **40 to 50% of the cost** of potato cultivation.
+    - Tubers are bulky (2.5 to 3 tonnes per hectare), costly to store and transport, and carry **viruses and other diseases** that cause degeneration.
+    - Healthy seed tubers can be produced only in limited aphid-free areas.
+
+    **Features of TPS**
+    - Only about **100 to 150 g of seed** plants one hectare.
+    - Most viruses are **not transmitted through true seed**.
+    - Hybrid TPS populations from selected parents are used, for example **HPS-I/13, TPS C-3 and 92-PT-27**.
+    - Fresh seed is dormant for about six months; treat with **GA3 (1,500 ppm)** or store before use.
+
+    **Methods of using TPS**
+    1. **Seedling transplant method:** seeds are sown in nursery beds; seedlings 25 to 30 days old (4 to 5 leaves) are transplanted to the field on the side of ridges and earthed up. Gives ware potatoes in one season.
+    2. **Seedling tuber (tuberlet) method:** seeds are sown close in nursery beds and left to make small **seedling tubers**. These are stored and planted as seed in the next season. About 40 g of TPS in 150 m² of beds gives enough tuberlets for one hectare. This is the more popular method.
+
+    **Advantages**
+    - Very low seed cost and easy storage and transport (no cold store).
+    - Disease-free start; whole table tubers are saved for food.
+    - Good tolerance to late blight in the hybrids; suits remote and non-traditional areas such as the north-eastern States.
+
+    **Limitations**
+    - Tubers are **less uniform** in size, shape and colour, since each seedling is genetically different.
+    - Crop takes 15 to 20 days longer; seedlings are delicate and need more labour.
+    - Hybrid seed production by hand pollination needs skill and long days for flowering.
+  more:
+    - |
+      **In simple words:** we usually plant small potatoes to grow potatoes. But the potato plant also makes real seeds inside tiny tomato-like green berries. TPS technology uses these tiny seeds instead. A matchbox of seed replaces three tonnes of tubers.
+    - |
+      **The contrast that scores:** 100 to 150 g of TPS versus 2,500 to 3,000 kg of tubers per hectare.
+
+      **Do not confuse:** "seed potato" = a tuber used for planting; "true potato seed" = botanical seed from the berry. The word "true" is the whole point of the question.
+
+2026-019-q18:
+  a: |
+    Temperature is the most important climatic factor for vegetables. It controls not just growth but **whether, when and how well the edible (economic) part forms**. Vegetables are grouped as **cool-season** (best at about 15 to 20 °C) and **warm-season** (about 20 to 30 °C).
+
+    | Economic part | Crop | Effect of temperature |
+    |---|---|---|
+    | **Curd / head** | Cauliflower | Each maturity group needs a fixed range for curd initiation: early types 20 to 27 °C, mid types 16 to 20 °C, late snowball types 10 to 16 °C. Higher temperature gives leafy, ricey, fuzzy or no curds; lower gives buttoning |
+    | | Cabbage, lettuce | Firm heads at 15 to 20 °C; heat gives loose heads, tip burn and bolting |
+    | **Tuber** | Potato | Tuberisation is best at **night temperature of about 17 to 20 °C**; it is reduced above 25 °C and almost stops near 30 °C because sugars go to shoots |
+    | **Bulb** | Onion, garlic | Bulbing needs suitable day length **plus warm temperature** (about 20 to 25 °C); cool weather delays bulbing; prolonged cold causes bolting |
+    | **Root** | Carrot, radish, beet | Best colour and shape of carrot at 15 to 20 °C; heat gives short, pale, coarse roots; radish becomes pithy and pungent |
+    | **Fruit** | Tomato | Fruit set best at night 15 to 20 °C; poor below 13 °C and above about 32 to 35 °C (pollen sterile, flowers drop). **Lycopene** forms best at 21 to 24 °C and is checked above 27 to 30 °C, giving yellowish fruit |
+    | | Chilli, capsicum | Flower and fruit drop at high day temperature with dry wind; capsicum sets best at night 16 to 21 °C |
+    | | Cucurbits | High temperature (with long days) gives more **male** flowers; cool nights give more female flowers and fruits |
+    | **Pod / seed** | Pea | Sweet tender pods at 10 to 18 °C; heat turns sugar to starch quickly |
+    | **Flower stalk (unwanted)** | Cabbage, carrot, beet, onion, celery | Exposure to **low temperature (vernalisation, about 4 to 10 °C)** causes premature **bolting**, spoiling the economic part; but it is needed for seed production |
+
+    **Other effects:** frost injury in warm-season crops; sun scald on tomato and capsicum fruits; poor pollen germination and pollinator activity at extremes; soil temperature affects germination and tuber quality.
+
+    **Use of this knowledge:** choosing the correct variety and sowing date for each season and altitude, and using mulches, shade nets and protected structures.
+  more:
+    - |
+      **In simple words:** every vegetable has a "comfort zone". Inside it, the plant builds the part we eat: a tight curd, a fat tuber, a red fruit. Outside it, the plant changes its plan and makes leaves, flowers or nothing useful.
+    - |
+      **Three classic examples to quote:** potato tubers need cool nights (about 17 to 20 °C); tomato turns red best at 21 to 24 °C and sets fruit at 15 to 20 °C nights; cauliflower varieties are grouped purely by curding temperature.
+
+      **Kerala link:** this is why cabbage, cauliflower, carrot and potato are grown in the cool high ranges (Kanthalloor, Vattavada) and only heat-tolerant types in the plains in winter.
+
+2026-019-q19:
+  a: |
+    Growth regulators are used in vegetables in very low doses (ppm) to improve germination, flowering, sex expression, fruit set, yield and storage.
+
+    | Purpose | Regulator and dose | Crop |
+    |---|---|---|
+    | **Seed germination and dormancy breaking** | GA3 soaking; **GA3 1 ppm + thiourea 1%** dip for freshly harvested seed tubers; ethylene chlorohydrin | Lettuce, potato |
+    | **Rooting and seedling vigour** | IBA, NAA dips | Tomato and pointed gourd cuttings |
+    | **Sex modification (more female flowers)** | **Ethrel 100 to 250 ppm**, NAA 100 ppm, MH 50 to 100 ppm, TIBA 25 to 50 ppm, sprayed at the **2 and 4 true-leaf stages** | Cucumber, bitter gourd, pumpkin, bottle gourd, melons |
+    | **Male flowers in gynoecious lines** | GA3 1,500 ppm, silver nitrate 250 to 400 ppm | Cucumber hybrid seed production |
+    | **Fruit set under adverse temperature** | **4-CPA (PCPA) 50 ppm**, 2,4-D 2 to 5 ppm | Tomato, brinjal |
+    | **Preventing flower and fruit drop** | **NAA 10 to 20 ppm** (Planofix) | Chilli, capsicum, tomato |
+    | **Parthenocarpy** | Auxins (2,4-D, NAA), GA | Tomato, brinjal, cucumber |
+    | **Yield increase** | Triacontanol, brassinosteroids, GA3 10 to 50 ppm, CCC | Tomato, okra, potato, leafy vegetables |
+    | **Uniform ripening** | **Ethephon 1,000 ppm** before harvest or as a fruit dip | Tomato, chilli (red colour) |
+    | **Sprout inhibition in storage** | **MH 2,500 ppm** sprayed about 15 days before harvest; CIPC on stored tubers | Onion, potato |
+    | **Checking bolting, delaying ageing** | MH, cytokinin (BA) dips | Lettuce, leafy vegetables, cole crops |
+    | **Hybrid seed production** | GA3, MH or ethrel as gametocides | Cucurbits, onion |
+
+    **Precautions:** correct concentration and stage, fine uniform spray in cool hours with a sticker, fresh solution; wrong doses of 2,4-D cause leaf and fruit deformity.
+  more:
+    - |
+      **In simple words:** growth regulators are tiny chemical signals. A spray at the right moment can make a cucumber vine bear more female flowers, help tomato hold its flowers in hot weather, ripen fruits together, or keep stored onions from sprouting.
+    - |
+      **Four doses worth memorising:** ethrel 100 to 250 ppm (femaleness in cucurbits), NAA 10 to 20 ppm (flower drop in chilli), ethephon 1,000 ppm (tomato ripening), MH 2,500 ppm (onion sprouting).
+
+      **Logic check:** ethylene-type chemicals push plants towards female flowers and ripening; gibberellin pushes towards male flowers and elongation. Remember that pair and half the table follows.
+
+2026-019-q20:
+  a: |
+    **Cowpea**, *Vigna unguiculata* (L.) Walp., family Fabaceae, 2n = 22.
+
+    **Cultivated subspecies (cultigroups)**
+
+    | Subspecies | Common name | Features |
+    |---|---|---|
+    | ***V. unguiculata* ssp. *unguiculata*** | Common cowpea, grain cowpea | Pods 10 to 30 cm, pendent; grown for dry seed and green pods |
+    | ***V. unguiculata* ssp. *cylindrica*** (syn. *catjang*) | Catjang bean | Small erect pods (7 to 13 cm), small seeds; grain and fodder |
+    | ***V. unguiculata* ssp. *sesquipedalis*** | **Yard-long bean, asparagus bean, vegetable cowpea ("achinga payar")** | Trailing; long fleshy pods of 30 to 90 cm; the main vegetable type in Kerala |
+
+    The wild progenitor is ssp. *dekindtiana* of Africa; a fibre type, cultigroup *Textilis*, is also recognised.
+
+    **KAU varieties**
+
+    | Type | Varieties |
+    |---|---|
+    | **Bush (vegetable) cowpea** | **Bhagyalakshmy**, and Pusa Komal (an IARI variety recommended by KAU) |
+    | **Semi-trailing** | **Kairali, Varun, Anaswara, Kanakamony** (dual purpose) |
+    | **Trailing (pole, yard-long bean)** | **Sharika, Malika, Lola, Vyjayanthi, Vellayani Jyothika, KMV-1**, Githika, Manjeri Local |
+    | Grain types (for completeness) | Krishnamony, Hridya, Sreya, Pournami, Subhra |
+
+    **Note:** cowpea is the leading vegetable legume of Kerala. Bush types are sown at about 30 cm × 15 cm and need no support; trailing types are grown on pandals or trellises at about 2 m × 2 m and give repeated harvests of long pods.
+  more:
+    - |
+      **In simple words:** one species, three main kinds. Ordinary cowpea is for dry grain, catjang has short upright pods, and the yard-long bean has the very long soft pods sold as "achinga" in Kerala markets. Bush types stand on their own; trailing types climb.
+    - |
+      **Memory hooks:** *sesquipedalis* means "a foot and a half", pointing to the long pod. Trailing varieties sound like girls' names: **Sharika, Malika, Lola, Vyjayanthi, Jyothika**. Bush = **Bhagyalakshmy**.
+
+      **Caution:** variety lists are from the KAU Package of Practices as I recall them; some books place Kanakamony and Anaswara under bush or semi-trailing. Writing them as "bush and semi-trailing" is safe.
+
+2026-019-q21:
+  a: |
+    Garden styles are broadly of three kinds: **formal, informal and free style (wild)**. Well-known national styles fall under these.
+
+    **Basic styles**
+
+    | Style | Salient features |
+    |---|---|
+    | **Formal** | Plan made on paper first and land shaped to fit it; **symmetrical and geometrical**; straight roads and paths at right angles; a central axis with mirror-image halves; clipped hedges, edges and topiary; square or rectangular beds; fountains and statues. Examples: Mughal, Persian, Italian and French gardens |
+    | **Informal** | Follows **nature**; plan fitted to the land; **asymmetrical**; curved paths, irregular lawns, natural-looking water bodies, plants in free groups and their natural shape. Examples: English and Japanese gardens |
+    | **Free style / wild garden** | Combines both; idea of William Robinson: plants naturalised as in a forest, bulbs in grass, creepers on trees, no trimming |
+
+    **Important national styles**
+
+    | Garden | Salient features |
+    |---|---|
+    | **Mughal** (formal) | Walled site with high gate; **char-bagh** (four-fold) plan; **running water** in central canals with fountains and cascades; **terraces** (often 7, 8 or 12); **baradari** (pavilion); tomb or mosque; fruit and shade trees, fragrant flowers. Examples: Shalimar and Nishat (Srinagar), Taj Mahal garden, Pinjore |
+    | **Persian** (formal) | Origin of the Mughal style; idea of paradise; crossed water channels dividing the garden into four; cypress and fruit trees |
+    | **Italian** (formal) | Built on hill slopes with massive **terraces**, flights of steps, **fountains, statues and urns**, evergreen clipped hedges |
+    | **French** (formal) | Le Nôtre style on flat land; grand scale, long central axis and vistas, embroidered **parterres**, canals. Example: Versailles |
+    | **English** (informal) | **Lawn** as the main feature, **herbaceous border**, rockery, shrubbery, winding paths, naturalistic groups of trees |
+    | **Japanese** (informal) | Nature in miniature with deep symbolism; **water, stones, stone lanterns, bridges, islands**, pines and bamboo, evergreens, few flowers. Types: hill garden, flat garden, tea garden, sand (dry rock) garden, stroll garden |
+  more:
+    - |
+      **In simple words:** a formal garden looks as if it was drawn with a ruler and compass, and its left half mirrors its right. An informal garden looks as if nature made it, with curves and surprises. Mughal gardens are the best Indian example of formal; Japanese gardens are the best example of informal.
+    - |
+      **Mughal garden hook: "W-W-T-B"** = **W**all, running **W**ater, **T**erraces, **B**aradari, laid out as a char-bagh.
+
+      **One-word tags:** Italian = terraces and statues; French = parterres (Versailles); English = lawn and herbaceous border; Japanese = stone, water and lantern.
+
+2026-019-q22:
+  a: |
+    **Landscaping** is the art of arranging land, plants and structures to make a useful and beautiful outdoor picture. Its basic principles are:
+
+    | Principle | Brief definition |
+    |---|---|
+    | **Axis** | An imaginary central line that divides the garden; in a formal garden the two sides are balanced about it, and it leads the eye to a focal point |
+    | **Focal point (emphasis)** | The centre of attraction that catches the eye first: a statue, fountain, specimen tree or pergola |
+    | **Unity (harmony)** | All parts of the garden blend with each other and with the house and surroundings to give one whole picture |
+    | **Balance** | Equal visual weight on both sides of the axis; **symmetrical** (formal) or **asymmetrical** (informal) |
+    | **Proportion and scale** | Pleasing relationship of sizes: of one feature to another and to the whole garden, house and human height |
+    | **Rhythm (repetition)** | Repeating the same plant, shape or colour at intervals to carry the eye smoothly, as in an avenue |
+    | **Mass effect** | Planting one kind of plant in large numbers at one place for bold impact, without monotony |
+    | **Space** | Making the garden look larger than it is by keeping open areas such as a wide lawn and planting along the edges |
+    | **Divisional lines** | Lines such as hedges, paths and edges that divide and also link the areas; they should be gentle and artistic |
+    | **Texture** | Surface quality, fine or coarse, of leaves, ground, walls and paving; textures should match or contrast pleasingly |
+    | **Tone and colour** | Shades of green as the background, with flower and foliage colours arranged in harmony or contrast |
+    | **Time and light** | Effects of morning, evening and season, of shadow and of garden lighting, are planned for |
+    | **Mobility (movement)** | Life and change brought by seasons, flowering, falling leaves, moving water, birds and butterflies |
+    | **Simplicity** | Avoiding overcrowding and too many kinds of features |
+    | **Style** | Each garden follows a chosen style suited to the site, budget and owner's taste |
+  more:
+    - |
+      **In simple words:** these are the "grammar rules" of a garden. Have a main line (axis), one star attraction (focal point), keep both sides in balance, repeat things for rhythm, keep sizes sensible, leave open space, and make everything look like it belongs together (unity).
+    - |
+      **Memory hook:** "**A F**ine **U**nited **B**alanced **P**lan **R**epeats **M**asses, **S**pace, **T**exture and **C**olour" = Axis, Focal point, Unity, Balance, Proportion, Rhythm, Mass effect, Space, Texture, Colour.
+
+      **Exam tip:** the question says "list with brief definition", so a two-column table of 10 to 12 principles with one line each is the ideal format.
+
+2026-019-q23:
+  a: |
+    A **lawn** is an area of land covered with closely mown green grass; it is the "heart" of a garden and the base for all other features.
+
+    **Common lawn grasses:** *Cynodon dactylon* (doob, Bermuda grass: the most common), *Zoysia japonica* and *Z. matrella* (Korean and Manila grass), *Stenotaphrum secundatum* (St. Augustine or buffalo grass, for shade), *Axonopus compressus* (carpet grass, suits Kerala shade and rain), *Paspalum vaginatum*, *Poa* and *Festuca* (hills).
+
+    **Site preparation (common to all methods):** dig to 30 to 45 cm, remove stones and perennial weeds, give drainage, add manure and sand, level and roll finely.
+
+    **Methods of establishment**
+
+    | Method | How it is done | Remarks |
+    |---|---|---|
+    | **Seeding** | Fine seed (about 25 to 30 kg per hectare) mixed with sand is broadcast in two directions, raked in lightly, rolled and watered with a rose can | Cheapest; slow (3 to 4 months); needs weed-free soil |
+    | **Dibbling** | Rooted grass pieces are dibbled 7 to 10 cm apart in moist soil | Commonest and cheap; lawn ready in 3 to 6 months |
+    | **Turfing** | Pieces of turf (earth with compact grass) cut from a good lawn are laid closely like tiles, joints filled with soil, beaten and watered | **Quickest**; costly; used for slopes and instant lawns |
+    | **Turf plastering** | Chopped doob grass mixed with soil, cow dung and water into a paste is spread 2 to 3 cm thick and covered lightly | Quick cover of large areas |
+    | **Bricking** | Small turf bricks planted at intervals to spread | Saves planting material |
+    | **Astro turf / hydro-seeding** | Synthetic turf for roofs and sports; seed with mulch and fertiliser sprayed as slurry | Modern methods |
+
+    **Maintenance**
+    - **Mowing:** start when grass is about 5 cm high; cut regularly, weekly in the growing season, keeping about 2.5 to 5 cm height.
+    - **Rolling:** to keep the surface even and firm, after watering; avoid on wet clay.
+    - **Irrigation:** deep watering at intervals is better than daily light sprinkling.
+    - **Weeding:** hand weed regularly, especially nut grass, before seeding.
+    - **Sweeping, raking and scraping:** remove clippings, break the surface crust and remove old matted growth (thatch) before the rains.
+    - **Top dressing:** thin layer of sieved soil, sand and leaf mould (about 1:2:1) after scraping.
+    - **Fertilising:** nitrogen (urea or ammonium sulphate) two or three times a year, followed by watering.
+    - **Aeration:** spiking with a fork to relieve compaction.
+    - **Pest and disease control:** termites, ants, grubs, fungal patches ("fairy rings"); reseed or replant bare patches.
+  more:
+    - |
+      **In simple words:** you can start a lawn by sowing seed, by planting bits of grass one by one, by laying ready-made grass "carpet tiles", or by plastering a grass-and-mud paste on the ground. After that the secret is regular cutting, rolling, watering and weeding.
+    - |
+      **Memory hook for methods: "S-D-T-P"** = **S**eeding, **D**ibbling, **T**urfing, turf **P**lastering. Fastest = turfing; cheapest = seeding; commonest = dibbling.
+
+      **Maintenance hook: "M-R-I-W"** = **M**ow, **R**oll, **I**rrigate, **W**eed, then top-dress and feed.
+
+2026-019-q24:
+  a: |
+    Trees form the **permanent framework** of a landscape. Their primary roles and classical examples are:
+
+    | Role | Use in the landscape | Classical examples |
+    |---|---|---|
+    | **Specimen tree** | Planted singly as a focal point for its outstanding form or bloom | *Araucaria* (Christmas tree), *Amherstia nobilis*, *Ravenala* (traveller's tree), *Brownea* |
+    | **Shade tree** | Wide spreading crown for parks, playgrounds and resting places | Rain tree (*Samanea saman*), neem (*Azadirachta indica*), banyan (*Ficus benghalensis*), pongam (*Pongamia pinnata*), mango |
+    | **Avenue tree** | Planted in rows along roads and drives | Gulmohar (*Delonix regia*), copper pod (*Peltophorum pterocarpum*), mast tree (*Polyalthia longifolia*), royal palm (*Roystonea regia*), mahogany |
+    | **Flowering tree** | Seasonal colour and beauty | Indian laburnum / kanikkonna (*Cassia fistula*), jacaranda, pride of India (*Lagerstroemia speciosa*), African tulip (*Spathodea*), *Bauhinia*, *Tabebuia* |
+    | **Foliage and form** | Beautiful leaves, bark or shape as background and for framing a view | *Putranjiva*, bottle brush (*Callistemon*), silver oak (*Grevillea robusta*), *Thuja*, weeping willow near water |
+    | **Screening and windbreak** | Hiding ugly views, giving privacy, breaking wind | *Casuarina equisetifolia*, *Polyalthia longifolia* var. *pendula*, eucalyptus, bamboo |
+    | **Fragrance** | Scented flowers near houses and temples | Champak (*Michelia champaca*), bakul / elengi (*Mimusops elengi*), temple tree (*Plumeria*), pala indigo, *Nyctanthes* |
+    | **Pollution and noise control** | Trapping dust, absorbing gases and noise; cooling the air | Neem, *Alstonia scholaris*, peepal (*Ficus religiosa*), *Polyalthia* |
+    | **Sacred and cultural** | Around temples and memorials | Peepal, asoka (*Saraca asoca*), bael, kadamba |
+    | **Wildlife and ecological** | Food and shelter for birds and butterflies; soil and water conservation | *Ficus* species, jamun, Indian coral tree |
+
+    **Points while selecting:** final size and shape, evergreen or deciduous habit, root spread near buildings, flowering season, and suitability to the local climate and soil.
+  more:
+    - |
+      **In simple words:** in a garden, trees play many "jobs". One stands alone as the showpiece, some give shade, some line the road, some give colour or scent, and some act as a green wall against wind, dust and noise.
+    - |
+      **Memory hook:** "**S**ome **S**mart **A**rtists **F**ind **S**weet **F**ragrance" = **S**pecimen, **S**hade, **A**venue, **F**lowering, **S**creen, **F**ragrant.
+
+      **One sure example each:** specimen = Araucaria; shade = rain tree; avenue = gulmohar or mast tree; flowering = kanikkonna; screen = casuarina; fragrance = champak.
+
+2026-019-q25:
+  a: |
+    **Jasmine** (*Jasminum* spp., family Oleaceae) is one of the oldest and most important fragrant flower crops of India; Tamil Nadu (Madurai) and Karnataka lead.
+
+    **Significance**
+    - **Loose flowers** for garlands, veni and hair adornment, bouquets, and religious and wedding use, with daily demand.
+    - **Perfumery:** jasmine **concrete** and absolute are among the costliest natural perfume materials; used in perfumes, soaps, cosmetics, incense and flavouring of tea.
+    - Steady daily income and employment, especially for women, on small holdings; export of fresh flowers and concrete.
+    - Uses in traditional medicine; "Madurai Malli" has a GI tag.
+
+    **Commercial species and varieties**
+
+    | Species | Common name | Varieties | Use |
+    |---|---|---|---|
+    | ***J. sambac*** | Arabian jasmine, Gundumalli, kudamulla | Gundumalli, Ramanathapuram Local, Motia, Madanban, Double Mogra | Loose flowers, garlands |
+    | ***J. auriculatum*** | Mullai | CO-1 Mullai, CO-2 Mullai, Parimullai | Flowers and concrete (about 0.28 to 0.36%) |
+    | ***J. grandiflorum*** | Spanish jasmine, Jathimalli, Pitchi | CO-1 Pitchi, CO-2 Pitchi, Arka Surabhi | **Main species for concrete** (about 0.25 to 0.32%) |
+    | *J. multiflorum* | Kakada | Local types | Non-scented, winter flowers |
+
+    **Special horticultural practices**
+    - **Propagation:** semi-hardwood or terminal cuttings (IBA 1,000 to 4,000 ppm quick dip helps) and layering.
+    - **Planting:** June to November in pits of 30 to 45 cm cube; *J. sambac* 1.25 m × 1.25 m, *J. auriculatum* 1.5 m × 1.5 m, *J. grandiflorum* 2.0 m × 1.5 m.
+    - **Pruning (the key practice):** flowers come on new growth, so bushes are cut back to about **45 to 50 cm** once a year, with removal of dead and crowded shoots. Time: ***J. sambac* in the last week of November, *J. grandiflorum* in the last week of December, *J. auriculatum* in the last week of January**. Withhold water before pruning; manure and irrigate after it.
+    - **Manuring:** FYM 10 kg and about 60 g N, 120 g P2O5 and 120 g K2O per plant in two splits (after pruning and in June to July).
+    - **Other practices:** defoliation before pruning; sprays of zinc and magnesium sulphate for yellowing, and ferrous sulphate for iron chlorosis; growth regulators for off-season flowering; control of bud worm, blossom midge and red spider mite.
+    - **Harvest:** **fully developed unopened buds** picked in the **early morning** for the fresh market; **freshly opened flowers** for concrete extraction (solvent extraction with hexane). Yields are roughly 8 to 11 t of flowers per hectare, depending on species.
+  more:
+    - |
+      **In simple words:** jasmine sells every single day, as buds for garlands and as a costly perfume extract. The plant flowers only on new shoots, so the grower cuts it back hard once a year; this yearly "haircut" is the secret of a heavy crop.
+    - |
+      **Pruning calendar hook: "S-G-A in N-D-J"** = **S**ambac in **N**ovember, **G**randiflorum in **D**ecember, **A**uriculatum in **J**anuary.
+
+      **Term:** *concrete* is the waxy fragrant mass left after the solvent is removed; washing it with alcohol gives the *absolute*. *J. grandiflorum* is the perfume species; *J. sambac* is the garland species.
+
+2026-019-q26:
+  a: |
+    **Specialised gardening techniques** are special forms of garden features or ways of growing plants that need particular skill.
+
+    | Technique | Brief definition |
+    |---|---|
+    | **Bonsai** | Japanese art of growing a **dwarfed tree in a shallow container** by pruning roots and shoots, wiring and limited feeding, so that it looks like an aged tree in nature. Examples: *Ficus*, juniper, bougainvillea |
+    | **Topiary** | Training and **clipping** plants into ornamental shapes such as animals, birds, domes and arches. Examples: *Duranta*, *Thuja*, casuarina, *Murraya* |
+    | **Rock garden (rockery)** | Arrangement of rocks and soil imitating a hill slope, planted with cacti, succulents, alpines, ferns and dwarf shrubs |
+    | **Water garden** | Garden built around a pool, pond or stream with aquatic plants such as lotus and water lily, often with a fountain |
+    | **Bog or marsh garden** | Permanently wet area planted with moisture-loving plants such as iris, canna and *Cyperus* |
+    | **Sunken garden** | Formal garden laid below the general ground level, viewed from above, using a natural or made depression |
+    | **Roof (terrace) garden** | Garden on a rooftop with waterproofing, drainage layer and light media, using lawn, pots and shallow-rooted plants |
+    | **Vertical garden (green wall)** | Plants grown on a vertical surface in panels, pockets or modules with drip irrigation, to save space |
+    | **Terrarium (bottle garden)** | Miniature garden of small slow-growing plants inside a clear glass container that keeps humidity |
+    | **Dish and tray garden** | Miniature landscape in a shallow dish with small plants, pebbles and figures |
+    | **Hanging baskets** | Trailing or bushy plants grown in suspended baskets for porches and balconies |
+    | **Carpet bedding** | Dense planting of dwarf foliage plants (*Alternanthera*, *Coleus*) to form designs or letters, like a carpet |
+    | **Hedge and edge** | Hedge: a close line of shrubs clipped as a living fence. Edge: a low border along paths and beds |
+    | **Trophy** | Colourful potted plants arranged around a tree or central object for display |
+    | **Pergola and arch** | Climbers trained over a framework to make a shaded walk or gateway |
+    | **Xeriscaping (dry garden)** | Landscaping with drought-tolerant plants and mulch to minimise water use |
+    | **Indoor gardening and kokedama** | Foliage plants grown inside buildings; kokedama is a plant grown in a moss-covered soil ball |
+    | **Hydroponic and container gardening** | Soil-less culture in nutrient solution; plants grown in pots where there is no ground |
+  more:
+    - |
+      **In simple words:** these are the "special effects" of gardening: a tree kept tiny in a tray (bonsai), a bush cut into the shape of a peacock (topiary), a garden inside a bottle (terrarium), a garden on a wall or roof, or a little hill of rocks and cacti.
+    - |
+      **Do not mix up:** **bonsai** changes the *size* of the plant; **topiary** changes the *shape*. A **terrarium** is closed glass; a **dish garden** is open.
+
+      **Exam tip:** for "enumerate with brief definition", give 10 to 12 techniques, one line each, with one plant example where possible.
+
+2026-019-q27:
+  a: |
+    All three are high-value cut flowers grown under **protected conditions** with special practices beyond normal cultivation.
+
+    **1. Cut rose**
+    - **Structure and planting:** naturally ventilated polyhouse; raised beds; plants **budded** on rootstocks (*Rosa indica* var. *odorata*, Natal Briar); 6 to 8 plants per m²; drip fertigation. Ideal: day 24 to 28 °C, night 15 to 18 °C.
+    - **Mother shoot bending:** the first weak shoots are bent down to act as the "lungs" that feed the plant and force strong **bottom breaks** (basal shoots), which become the flowering framework. Later, blind and thin shoots are also bent.
+    - **Pinching and disbudding:** soft tips pinched to build the plant; **side buds removed** so one large flower forms on each stem (standard types).
+    - **De-shooting, de-suckering and defoliation:** removal of rootstock suckers, unwanted side shoots and old diseased leaves.
+    - **Pruning and cutting level:** flowers cut above the second five-leaflet leaf to keep regrowth strong; bud caps or nets for bud shape.
+    - **Harvest:** at the **tight bud stage** when one or two petals begin to unfurl, in the cool hours; stems put at once in water, pre-cooled, graded by stem length, pulsed with sugar and a germicide, stored at 2 to 4 °C.
+
+    **2. Orchids** (*Dendrobium*, *Phalaenopsis*, *Vanda*, *Arachnis*, *Mokara*, *Cattleya*)
+    - **Shade:** 50 to 75% shade net house; humidity 50 to 80%; free air movement.
+    - **Media:** epiphytes need open, airy, non-soil media: **charcoal, broken brick or tile, coconut husk chips**, tree-fern fibre; grown in perforated pots, on benches, slabs or logs. Terrestrial and monopodial types (*Arachnis*, *Vanda*) on beds with husk and posts for support.
+    - **Feeding:** dilute **foliar feeding** (for example NPK 19:19:19 or 30:10:10 at 2 to 3 g per litre, once or twice a week), since roots absorb from mist; watering by misting.
+    - **Propagation:** keikis, division of pseudobulbs, top cuttings; commercially by **tissue culture (meristem culture)**.
+    - **Other care:** staking of spikes, repotting every 2 to 3 years, control of snails, mites and fungal rots.
+    - **Harvest:** when about 75% of flowers on the spike are open (*Dendrobium*); cut ends held in water tubes.
+
+    **3. Anthurium** (*Anthurium andreanum*)
+    - **Shade:** **75 to 80% shade**, humidity 70 to 80%, 18 to 28 °C; rain shelter is helpful.
+    - **Media:** loose, well-drained and well-aerated: coconut husk pieces, charcoal, brick pieces and cocopeat on raised beds or in pots. Varieties: Tropical, Temptation, Lima White, Acropolis.
+    - **Feeding and water:** frequent weak fertigation or foliar sprays; misting and fogging in summer.
+    - **Leaf pruning:** keep only **3 to 5 leaves** per plant so that light and nutrients go to flowers; remove old leaves.
+    - **De-suckering** and regular topping-up of the medium around the aerial roots (re-mounding).
+    - **Harvest:** when **one-third to three-fourths of the spadix has changed colour** from the base upward; spathe covered with sleeves; packed with stem ends in water vials.
+  more:
+    - |
+      **In simple words:** rose is trained by bending weak shoots and removing side buds so each stem carries one big flower. Orchids are "air plants", so they sit on charcoal and husk and are fed through sprays. Anthurium loves deep shade and gets a regular leaf trim so that energy goes to the flower.
+    - |
+      **One key word for each:** rose = **bending and disbudding**; orchid = **soil-less airy media and foliar feeding**; anthurium = **75% shade and leaf pruning**.
+
+      **Harvest stage trio:** rose at tight bud, *Dendrobium* at 75% flowers open, anthurium when up to three-fourths of the spadix has changed colour.
+
+2026-019-q28:
+  a: |
+    **Flower arrangement** is the art of organising flowers, foliage and other plant material in a container to create a pleasing design.
+
+    **Basic principles**
+
+    | Principle | Brief meaning |
+    |---|---|
+    | **Design** | The planned shape and structure of the arrangement, suited to the occasion and place |
+    | **Balance** | Visual stability; symmetrical (formal) or asymmetrical (informal). Heavy, dark and large flowers low and central; light buds at the edges |
+    | **Scale and proportion** | Sizes of flowers, container and setting must relate well; as a rule the arrangement is about **one and a half to two times** the height or width of the container |
+    | **Rhythm** | Flow that leads the eye through the arrangement, by repetition and gradation of size, shape and colour |
+    | **Emphasis (focal point)** | A centre of interest, usually the largest or brightest flowers placed low at the centre |
+    | **Harmony** | Pleasing combination of colours, textures, shapes, container and surroundings |
+    | **Unity** | All parts blend so the arrangement is seen as one whole |
+
+    Design **elements** used with these are line, form, colour, texture and space.
+
+    **Commonly adopted designs**
+
+    **1. Western (mass) style:** many flowers in a full, geometric outline.
+    - Round or circular, oval
+    - Triangular (symmetrical) and right-angled or asymmetrical triangle
+    - **Crescent** (C-shape)
+    - **Hogarth curve** (S-shape)
+    - L-shape and inverted T
+    - Horizontal (for dining tables), vertical, fan-shaped (radiating)
+    - Bouquets, wreaths and garlands as related forms
+
+    **2. Japanese style (Ikebana, line arrangement):** few materials; importance to line, space and symbolism. Three main stems stand for **heaven (Shin), man (Soe) and earth (Hikae or Tai)**, tallest to shortest.
+    - **Rikka:** the oldest, large temple style showing a landscape
+    - **Shoka (Seika):** simple, classical three-line style
+    - **Nageire:** "thrown in" style in a **tall vase**
+    - **Moribana:** "piled up" style in a **shallow dish** with a pin holder (kenzan)
+    - **Jiyuka / free style and Zen'ei (avant-garde)**
+
+    **3. Modern / free style (line-mass):** combines the line of the East with the mass of the West; abstract, with dry material and accessories.
+  more:
+    - |
+      **In simple words:** a good arrangement does not look as if it will fall over (balance), is the right size for its vase (proportion), has one eye-catching centre (focal point), and lets the eye travel smoothly (rhythm). The West fills the vase with many flowers in a clear shape; Japan uses three meaningful lines and empty space.
+    - |
+      **Ikebana hook:** "**H**eaven, **M**an, **E**arth" in falling height. **Moribana = shallow dish**, **Nageire = tall vase**.
+
+      **Western shapes hook:** letters of the alphabet: **C** (crescent), **S** (Hogarth curve), **L**, inverted **T**, plus circle and triangle.
+
+2026-019-q29:
+  a: |
+    **Rauvolfia** (*Rauvolfia serpentina*, sarpagandha, family Apocynaceae) is grown for its **roots**, which contain reserpine and other alkaloids used for high blood pressure and as a sedative.
+
+    **(a) Propagation techniques**
+
+    | Method | Details |
+    |---|---|
+    | **Seed (the main commercial method)** | Germination is poor and variable (about **10 to 50%**) because many seeds lack embryos and the stony coat is hard. Use **fresh, heavy** seeds that sink in water; soak for 24 hours. Sow about **5 to 6 kg seed** in a nursery in **May to June** to plant one hectare; germination starts in 15 to 20 days and continues to about 40 days. Seedlings 2 months old (4 to 6 leaves, 10 to 12 cm) are transplanted in **July to August** at about 45 cm × 30 cm |
+    | **Root cuttings** | Pieces of root 2.5 to 5 cm long, with rootlets intact, planted horizontally about 5 cm deep at the start of the monsoon; sprout in about 3 weeks; about 50 to 80% success; about 100 kg of root cuttings per hectare |
+    | **Stem cuttings** | Hardwood cuttings 15 to 22 cm long with 3 nodes, planted in the nursery in June with shade and moisture; rooting improves with IAA or IBA (about 30 ppm, 12-hour dip); success about 40 to 65% |
+    | **Root stumps** | About 5 cm of root with a portion of stem above the collar is transplanted; success is 90 to 95%, but each plant gives only one stump |
+    | **Tissue culture** | Shoot-tip and nodal cultures for rapid multiplication of elite, high-alkaloid plants and for conservation, as the plant is endangered in the wild |
+
+    **(b) Effect of propagation method on yield**
+    - **Seed-raised plants give the highest root yield**, because they form a strong, deep **tap root** with many thick secondary roots.
+    - Plants from **stem cuttings** have only a shallow, fibrous adventitious root system and give the **lowest** yield; those from **root cuttings** are intermediate.
+    - Often-quoted trial figures of air-dry roots per hectare: **seed about 1,175 kg; root cuttings about 345 kg; stem cuttings about 175 kg**.
+    - Root stumps establish best but are used only for gap filling, as the multiplication rate is low.
+    - Roots are harvested 2 to 3 years after planting (ideally at about 30 months, in the leafless winter season); most alkaloid is in the **root bark**, so it must not be damaged. So, despite poor germination, **seed propagation is recommended** for commercial crops.
+  more:
+    - |
+      **In simple words:** sarpagandha can be raised from seeds, from bits of root, from stem pieces or from root stumps. Seeds sprout poorly, but the plants they give make a big tap root, and the root is what we sell. So seed wins on yield.
+    - |
+      **Why seed beats cuttings:** the product is the root. A seedling grows a true tap root; a cutting only grows thin side roots. More root, more reserpine.
+
+      **Numbers hook:** "1,175 : 345 : 175" for seed : root cutting : stem cutting. These are figures quoted in standard medicinal-plant texts from early Indian trials; treat them as indicative.
+
+2026-019-q30:
+  a: |
+    **(a) Types of lemongrass and their chemical constituents**
+
+    Lemongrass (*Cymbopogon* spp., family Poaceae) gives lemon-scented oil rich in **citral**.
+
+    | Type | Botanical name | Features | Oil and citral |
+    |---|---|---|---|
+    | **East Indian lemongrass** (Malabar or Cochin grass) | *Cymbopogon flexuosus* | Native to Kerala; the true commercial "Cochin oil"; raised from seed | Citral **75 to 85%**; oil dissolves well in 70% alcohol |
+    | **West Indian lemongrass** (American lemongrass) | *Cymbopogon citratus* | Stemless, rarely flowers; propagated by slips; also a culinary herb | Citral about 70 to 80%; has **myrcene**, so oil is poorly soluble in alcohol and of lower grade |
+    | **Jammu lemongrass** | *Cymbopogon pendulus* | For North Indian plains and foothills; frost tolerant | Citral about 75 to 80% |
+
+    - *C. flexuosus* has two forms: the **red-stemmed** type (var. *flexuosus*, "chumanna pullu"), which gives the true high-citral oil, and the **white-stemmed** type (var. *albescens*, "vella pullu"), which gives more oil of low citral content.
+    - Varieties: **OD-19 (Sugandhi)** from Odakkali (Kerala), Pragati, Praman, Cauvery, Krishna, Nima, RRL-16, CKP-25.
+
+    **Chemical constituents**
+    - **Citral** is the main constituent. It is a mixture of two aldehyde isomers: **geranial (citral a)** and **neral (citral b)**.
+    - Others: geraniol, geranyl acetate, citronellal, linalool, myrcene, limonene, methyl heptenone.
+    - **Uses of citral:** starting material for **ionones** (violet perfume) and for the synthesis of **vitamin A**; soaps, detergents, flavours, insect repellents.
+
+    **(b) Harvesting of periwinkle**
+
+    Periwinkle (*Catharanthus roseus*, family Apocynaceae) gives two products: **leaves** (the anti-cancer alkaloids **vincristine and vinblastine**) and **roots** (**ajmalicine** or raubasine, serpentine, reserpine).
+
+    - **Leaves:** two leaf strippings are taken, the **first about 6 months** and the **second about 9 months** after sowing. A third lot of leaves is collected when the whole plant is harvested. Leaves are dried in shade.
+    - **Roots:** the crop is ready about **12 months after sowing**. Plants are **cut about 7.5 cm above ground**; the field is irrigated lightly and then **ploughed or dug to lift the roots**. Roots are collected, washed and **dried in shade**, then baled.
+    - **Stems and seeds:** stems are dried and stripped of leaves and also sold; mature pods are picked earlier for seed, since they shatter.
+    - **Yield (irrigated):** roughly 1.5 t of dry roots, 3 t of leaves and 1.5 t of stems per hectare; about half under rainfed conditions.
+  more:
+    - |
+      **In simple words:** lemongrass is grown for citral, the lemon-smelling chemical. The Kerala (East Indian) type gives the best oil. Periwinkle is harvested in instalments: pluck leaves twice during the year, then pull out the whole plant at one year for its roots.
+    - |
+      **Hooks:** citral = geranial + neral ("**G**ood **N**ose"). East Indian = *flexuosus* = Kerala = OD-19 Sugandhi from Odakkali.
+
+      **Periwinkle timeline: 6, 9, 12** months = first leaves, second leaves, roots. Leaves fight cancer (vincristine, vinblastine); roots lower blood pressure (ajmalicine).
+
+2026-019-q31:
+  a: |
+    *Dioscorea* (medicinal yams, family Dioscoreaceae) tubers are the classical source of **diosgenin**, the starting material for steroid drugs.
+
+    **(a) Important sapogenin-bearing species**
+
+    | Species | Origin and area | Diosgenin (dry weight) |
+    |---|---|---|
+    | ***Dioscorea deltoidea*** | Native to the north-western Himalayas (1,000 to 3,000 m); temperate | About 2 to 5% (up to 8%) |
+    | ***Dioscorea floribunda*** | Central America; the main species cultivated in South India (varieties FB(C)-1, Arka Upkar) | About 3 to 3.5% |
+    | ***Dioscorea composita*** | Mexico; grown in the plains and North-East | About 2 to 3% (up to 4 to 6%) |
+    | *Dioscorea prazeri* | Eastern Himalayas (Sikkim, Darjeeling) | About 2% |
+    | Others | *D. mexicana*, *D. spiculiflora*, *D. friedrichsthalii*, *D. zingiberensis* | Variable |
+
+    **(b) Important steroids present**
+    - **Diosgenin:** the chief steroidal **sapogenin**; it occurs in the tuber as the saponin (glycoside) **dioscin** and is released by acid hydrolysis.
+    - **Yamogenin** (the 25-beta isomer of diosgenin), **botogenin**, **kryptogenin**, **pennogenin**, tigogenin and related sapogenins occur in smaller amounts.
+    - **Importance:** diosgenin is converted (Marker degradation) to **16-dehydropregnenolone acetate (16-DPA)**, from which **progesterone, oral contraceptives, corticosteroids (cortisone, prednisolone), and sex hormones (testosterone, oestrogens)** are manufactured.
+
+    **(c) How the species are differentiated**
+
+    | Character | *D. deltoidea* | *D. floribunda* | *D. composita* |
+    |---|---|---|---|
+    | **Climate** | Temperate hills | Tropical and subtropical | Tropical and subtropical |
+    | **Underground part** | Horizontal, **rhizome-like** tubers lying **shallow** just below the soil; skin light to dark brown | Tubers **shallow, compact and branched, with yellow flesh** | Tubers **large, growing deep, with white (to pale) flesh** |
+    | **Leaf** | Alternate, **deltoid or cordate** with pointed tip, 7 to 9 nerved | Broadly ovate to cordate, firm, with prominent nerves | Large, heart-shaped, thin, often with paler patches along veins |
+    | **Growth and yield** | Slow growing; harvest after 3 to 5 years | Moderate vigour; harvest at 2 to 3 years | Very vigorous vine; high tuber yield |
+
+    Other diagnostic points used by botanists are the **direction in which the stem twines** (left or right), stem shape and wings, male and female inflorescence type, and the shape and wing of the capsule and seed. All are dioecious climbers.
+  more:
+    - |
+      **In simple words:** these yams store a soapy chemical. When it is broken down it gives diosgenin, a ready-made "steroid skeleton" from which factories build birth-control pills and cortisone. Three species matter: the Himalayan *deltoidea* and the two Mexican and Central American ones, *floribunda* and *composita*.
+    - |
+      **Quick identification hook:** *deltoidea* = **delta-shaped leaf, hill plant, shallow rhizome**; *floribunda* = **yellow flesh, shallow**; *composita* = **white flesh, deep**.
+
+      **Chain to remember:** dioscin (saponin) → diosgenin (sapogenin) → 16-DPA → progesterone, cortisone and sex hormones. Diosgenin percentages vary with source and age of tuber, so quote them as ranges.

@@ -1,0 +1,1021 @@
+2026-012-q1:
+  a: |
+    **Moment of inertia (I)** of a body about an axis is the sum of the products of the mass of each particle and the square of its perpendicular distance from the axis: **I = Σ mᵢ rᵢ²** (unit kg m²).
+    - **Significance:** it plays the same role in rotation that mass plays in linear motion. It measures the body's opposition to a change in its rotational motion (τ = Iα, L = Iω, KE = ½Iω²). It depends on the mass, its distribution and the position of the axis.
+
+    **Radius of gyration (K)** is the distance from the axis at which the whole mass of the body could be concentrated to give the same moment of inertia: **I = MK²**, so K = √(I/M).
+    - **Significance:** it tells how far, on average, the mass is spread from the axis. It depends only on shape and axis, not on the amount of mass, so it lets us compare bodies.
+
+    **Problem: rod of mass M and length L bent into an equilateral triangle**
+    - Each side has mass m = M/3 and length a = L/3.
+    - Moment of inertia of one side about its own centre, perpendicular to it: ma²/12.
+    - Distance of the centroid from the middle of a side: d = a/(2√3), so d² = a²/12.
+    - Parallel axis theorem for one side: ma²/12 + ma²/12 = **ma²/6**.
+    - Three sides: I = 3 × ma²/6 = ma²/2 = (M/3)(L/3)²/2.
+    - **I = ML²/54.**
+  steps:
+    - "**Step 1. Split the rod.** Three equal sides: mass m = M/3, length a = L/3 each."
+    - "**Step 2. One side about its own centre.** I_cm = ma²/12 (thin rod, axis perpendicular)."
+    - "**Step 3. Distance from the centroid to a side.** For an equilateral triangle, d = a/(2√3). So d² = a²/12."
+    - "**Step 4. Parallel axis theorem.** I_side = ma²/12 + m d² = ma²/12 + ma²/12 = ma²/6."
+    - "**Step 5. Add the three sides.** I = 3 × ma²/6 = ma²/2."
+    - "**Step 6. Substitute.** I = ½ × (M/3) × (L/3)² = ½ × (M/3) × (L²/9) = **ML²/54**."
+    - "**Check.** The radius of gyration K = √(I/M) = L/√54 ≈ 0.136 L, a little less than the distance to a corner (a/√3 = 0.19 L) and more than the distance to a side (0.096 L). Sensible."
+  more:
+    - "**In simple words:** mass tells you how hard it is to push something. Moment of inertia tells you how hard it is to *spin* something. The further the mass is from the axis, the harder the spin."
+    - "**See it:** a skater spins faster when the arms are pulled in. The mass is the same, but it is now closer to the axis, so the moment of inertia is smaller. Radius of gyration is the 'average arm length' of the mass."
+2026-012-q2:
+  a: |
+    **Kinetic energy of a rotating body**
+    - Consider a rigid body turning about a fixed axis with angular velocity ω.
+    - A particle of mass mᵢ at distance rᵢ from the axis has speed vᵢ = rᵢω.
+    - Its kinetic energy = ½mᵢvᵢ² = ½mᵢrᵢ²ω².
+    - Adding for all particles (ω is the same for all): KE = ½ω² Σ mᵢrᵢ².
+    - Since Σ mᵢrᵢ² = I, **KE_rot = ½ I ω²**.
+
+    **Rolling solid sphere** (rolling without slipping, v = Rω)
+    - Moment of inertia about a diameter: I = (2/5)MR².
+    - Rotational KE = ½ × (2/5)MR² × (v/R)² = **(1/5)Mv²**.
+    - Translational KE = **½Mv²**.
+    - Total KE = ½Mv² + (1/5)Mv² = **(7/10)Mv²**.
+    - Fraction that is rotational = (1/5) ÷ (7/10) = **2/7** (about 28.6%).
+  steps:
+    - "**Step 1. Rolling condition.** No slipping, so v = Rω, i.e. ω = v/R."
+    - "**Step 2. Rotational energy.** ½Iω² = ½ × (2/5)MR² × v²/R² = (1/5)Mv²."
+    - "**Step 3. Translational energy.** ½Mv²."
+    - "**Step 4. Total.** (1/2 + 1/5)Mv² = (7/10)Mv²."
+    - "**Step 5. Fraction.** (1/5) ÷ (7/10) = (1/5) × (10/7) = **2/7**."
+    - "**Check.** Translational fraction = (1/2) ÷ (7/10) = 5/7. And 2/7 + 5/7 = 1. Correct."
+  more:
+    - "**In simple words:** a rolling ball is doing two things at once: moving forward and spinning. Its energy is shared between the two. For a solid ball, 2 parts out of 7 go into the spin."
+    - "**Shortcut:** rotational fraction = k²/(k² + R²), where I = Mk². Solid sphere 2/7, disc or cylinder 1/3, hollow sphere 2/5, ring 1/2. That is why a ring rolls down a slope slowest."
+2026-012-q3:
+  a: |
+    **Law of conservation of angular momentum:** if the net external torque acting on a system is zero, its total angular momentum remains constant.
+
+    **Proof**
+    - Angular momentum of a particle: **L = r × p**.
+    - Differentiate: dL/dt = (dr/dt) × p + r × (dp/dt).
+    - The first term is v × mv = 0. The second is r × F = **τ**.
+    - So **τ = dL/dt**. For a system, internal torques cancel in pairs, so τ_ext = dL_total/dt.
+    - If τ_ext = 0, then dL/dt = 0, i.e. **L = constant**. For a body turning about a fixed axis, **Iω = constant**, or I₁ω₁ = I₂ω₂.
+    - Examples: a skater pulling in the arms spins faster; a diver tucks to somersault; a planet moves faster near the Sun.
+
+    **Problem** (flywheel treated as a uniform disc)
+    - M = 100 kg, R = 0.1 m, so I = ½MR² = ½ × 100 × 0.01 = **0.5 kg m²**.
+    - ω₀ = 180 rpm = 180 × 2π/60 = **6π rad/s** (18.85 rad/s); final ω = 0; t = 60 s.
+    - Angular retardation α = (0 − 6π)/60 = **−π/10 = −0.314 rad/s²**.
+    - Torque τ = Iα = 0.5 × 0.314 = **0.157 N m** (opposing the rotation).
+
+    If the whole mass is taken at the rim (I = MR² = 1 kg m²), the torque is 0.314 N m.
+  steps:
+    - "**Step 1. Moment of inertia.** Disc: I = ½MR² = ½ × 100 × (0.1)² = 0.5 kg m²."
+    - "**Step 2. Convert the speed.** 180 rpm = 3 rev/s = 3 × 2π = 6π rad/s ≈ 18.85 rad/s."
+    - "**Step 3. Angular acceleration.** α = (ω − ω₀)/t = (0 − 6π)/60 = −π/10 ≈ −0.314 rad/s²."
+    - "**Step 4. Torque.** τ = Iα = 0.5 × 0.314 = **0.157 N m**, acting against the motion."
+    - "**Check with angular momentum.** L = Iω₀ = 0.5 × 18.85 = 9.42 kg m²/s. Torque × time = 0.157 × 60 = 9.42. The torque removes exactly the angular momentum the wheel had."
+  more:
+    - "**In simple words:** a spinning thing keeps its 'amount of spin' unless something twists it from outside. If it shrinks, it must spin faster to keep that amount the same."
+    - "**Linear twin:** *force = rate of change of momentum* becomes *torque = rate of change of angular momentum*. Every rotation formula is the linear one with F → τ, m → I, v → ω, a → α."
+2026-012-q4:
+  a: |
+    **Kepler's laws of planetary motion** (from Tycho Brahe's observations; 1609 and 1619)
+
+    1. **Law of orbits:** every planet moves in an **elliptical orbit** with the Sun at one of the two foci.
+    2. **Law of areas:** the line joining the planet and the Sun sweeps out **equal areas in equal intervals of time**. Areal velocity dA/dt = L/2m = constant. The planet is fastest at perihelion and slowest at aphelion. This is a consequence of conservation of angular momentum under a central force.
+    3. **Law of periods (harmonic law):** the **square of the period of revolution is proportional to the cube of the semi-major axis**: T² ∝ a³. From Newton's law, T² = 4π²a³/(GM).
+
+    **Limitations**
+    - They are **empirical (kinematic)**: they describe how planets move but not why. The cause, gravitation, was supplied by Newton.
+    - They treat the **Sun as fixed** and of infinite mass. In fact both bodies move about their common centre of mass; the exact third law is T² = 4π²a³/[G(M + m)], so the 'constant' differs slightly for massive planets such as Jupiter.
+    - They are **two-body laws**: they ignore the pull of other planets. Real orbits are perturbed (the discovery of Neptune came from such perturbations of Uranus).
+    - They treat bodies as **point masses**: oblateness and tidal effects are left out.
+    - They apply only to **bound (elliptical) orbits**; comets on parabolic or hyperbolic paths are not covered.
+    - They fail in **strong gravity or at high speeds**: the extra 43 seconds of arc per century in the advance of Mercury's perihelion is explained only by general relativity.
+    - Non-gravitational forces (drag on low satellites, radiation pressure) are not included.
+  more:
+    - "**In simple words:** planets go round the Sun in slightly squashed circles, move faster when they are nearer the Sun, and take longer the farther out they are. Kepler found these three facts; Newton later explained them."
+    - "**Memory line: 'Orbits, Areas, Periods'** = ellipse; equal areas in equal times; T² ∝ a³. Quick use: a planet 4 times as far as Earth has T² = 4³ = 64, so T = 8 years."
+2026-012-q5:
+  a: |
+    **Answer: A = √(2/L), so ψₙ(x) = √(2/L) sin(nπx/L).**
+
+    **Given:** ψₙ(x) = A sin(nπx/L) for 0 ≤ x ≤ L, and ψ = 0 outside the box.
+
+    **Normalisation condition:** the particle must be found somewhere in the box, so
+    ∫₀ᴸ |ψₙ(x)|² dx = 1.
+
+    1. A² ∫₀ᴸ sin²(nπx/L) dx = 1.
+    2. Use sin²θ = ½(1 − cos 2θ):
+       A² × ½ ∫₀ᴸ [1 − cos(2nπx/L)] dx = 1.
+    3. ∫₀ᴸ 1 dx = L.
+    4. ∫₀ᴸ cos(2nπx/L) dx = (L/2nπ)[sin(2nπx/L)]₀ᴸ = (L/2nπ)(sin 2nπ − 0) = 0.
+    5. So A² × ½ × L = 1, giving A² = 2/L.
+    6. **A = √(2/L).**
+
+    **Normalised wave function:** **ψₙ(x) = √(2/L) sin(nπx/L)**, n = 1, 2, 3, …, with energies Eₙ = n²h²/(8mL²).
+  steps:
+    - "**Step 1. State the condition.** Total probability = 1: ∫₀ᴸ ψ² dx = 1."
+    - "**Step 2. Substitute.** A² ∫₀ᴸ sin²(nπx/L) dx = 1."
+    - "**Step 3. Use the identity.** sin²θ = (1 − cos 2θ)/2."
+    - "**Step 4. Integrate the constant part.** ½ ∫₀ᴸ dx = L/2."
+    - "**Step 5. Integrate the cosine part.** It covers n complete cycles between 0 and L, so it gives zero."
+    - "**Step 6. Solve.** A² × L/2 = 1, so A = √(2/L)."
+    - "**Check.** ψ² has units of 1/length (2/L), as a probability density in one dimension should. For L = 2 units, A = 1."
+  more:
+    - "**In simple words:** ψ² tells you the chance of finding the particle at each point. The particle is certainly somewhere in the box, so all those chances must add up to 1. Normalising means choosing the height A so that they do."
+    - "**Shortcut worth remembering:** the average value of sin² over whole cycles is ½. So the integral of sin² over the box is simply L/2, and A² × L/2 = 1 at once."
+2026-012-q6:
+  a: |
+    **Answer: Δν ≈ 8 × 10⁶ Hz (about 8 MHz), i.e. ΔE ≈ 5.3 × 10⁻²⁷ J ≈ 3.3 × 10⁻⁸ eV.**
+
+    The finite lifetime of an excited state makes its energy uncertain (**natural line broadening**), by the energy-time uncertainty relation:
+
+    **ΔE × Δt ≥ ħ/2**
+
+    **Given:** Δt = τ = 10⁻⁸ s; ħ = 1.055 × 10⁻³⁴ J s.
+
+    - ΔE = ħ/(2Δt) = 1.055 × 10⁻³⁴ ÷ (2 × 10⁻⁸) = **5.27 × 10⁻²⁷ J**.
+    - In electron volts: 5.27 × 10⁻²⁷ ÷ 1.6 × 10⁻¹⁹ = **3.3 × 10⁻⁸ eV**.
+    - Since E = hν, the frequency width is Δν = ΔE/h = 1/(4πΔt) = 1 ÷ (4 × 3.14 × 10⁻⁸) = **7.96 × 10⁶ Hz ≈ 8 MHz**.
+
+    **Note:** if the relation is taken as ΔE × Δt ≈ ħ (as some textbooks do), the width is Δν = 1/(2πτ) ≈ 1.6 × 10⁷ Hz. Either way the line width is of the order of **10⁷ Hz**, very small compared with an optical frequency of about 5 × 10¹⁴ Hz.
+  steps:
+    - "**Step 1. Choose the relation.** ΔE × Δt ≥ ħ/2, with Δt equal to the lifetime, 10⁻⁸ s."
+    - "**Step 2. Energy width.** ΔE = ħ/(2Δt) = 1.055 × 10⁻³⁴ ÷ (2 × 10⁻⁸) = 5.27 × 10⁻²⁷ J."
+    - "**Step 3. Convert to frequency.** Δν = ΔE/h = 5.27 × 10⁻²⁷ ÷ 6.626 × 10⁻³⁴ = 7.96 × 10⁶ Hz."
+    - "**Step 4. Direct formula as a check.** Δν = 1/(4πΔt) = 1/(12.57 × 10⁻⁸) = 7.96 × 10⁶ Hz. Same."
+    - "**Step 5. Compare.** For light of 5 × 10¹⁴ Hz, Δν/ν ≈ 1.6 × 10⁻⁸: an extremely sharp line."
+  more:
+    - "**In simple words:** an atom that stays excited only for a moment does not have time to 'settle' on an exact energy. The shorter it lives, the more blurred its energy, and so the light it gives out is spread over a small range of colours."
+    - "**Music picture:** a note played for a very short time sounds like a click with no clear pitch; a long note has a sharp pitch. Short life means wide line; long life means sharp line."
+2026-012-q7:
+  a: |
+    **Answer: ω_max = θ₀ √(C/I), where C = πηr⁴/(2L).** With the cylinder's axis along the wire (I = ½MR²): **ω_max = (θ₀ r²/R) √(πη/(ML))**.
+
+    **Torsional constant of the wire** (restoring couple per unit twist): **C = πηr⁴/(2L)**.
+
+    **Energy method**
+    - When the cylinder is turned through θ₀, the wire stores potential energy **U = ½Cθ₀²**.
+    - On release this is converted to rotational kinetic energy; the angular velocity is greatest as the cylinder passes its mean position, where all the energy is kinetic: **½Iω_max² = ½Cθ₀²**.
+    - **ω_max = θ₀ √(C/I)**.
+
+    **Moment of inertia**
+    - The question gives only M and R, which fits the case of the cylinder rotating about its own axis (the wire along the axis): **I = ½MR²**.
+    - Then ω_max = θ₀ √[πηr⁴/(2L) × 2/(MR²)] = θ₀ √[πηr⁴/(LMR²)] = **(θ₀ r²/R) √(πη/(ML))**.
+    - If instead the axis of the cylinder is horizontal and its length is l, the axis of rotation is perpendicular to the cylinder axis through the centre and I = M(R²/4 + l²/12); use this I in ω_max = θ₀ √(C/I).
+
+    **Same result from SHM:** the motion is angular simple harmonic, θ = θ₀ cos ωt with ω = √(C/I) and period T = 2π√(I/C); the maximum angular velocity is the amplitude times ω, i.e. θ₀√(C/I).
+  steps:
+    - "**Step 1. Couple per unit twist.** C = πηr⁴/(2L) for a wire of radius r, length L and rigidity modulus η."
+    - "**Step 2. Energy stored at the extreme.** U = ½Cθ₀²; angular velocity is zero there."
+    - "**Step 3. Energy at the mean position.** All kinetic: ½Iω_max²."
+    - "**Step 4. Conserve energy.** ½Iω_max² = ½Cθ₀², so ω_max = θ₀√(C/I)."
+    - "**Step 5. Put I = ½MR².** C/I = πηr⁴/(2L) × 2/(MR²) = πηr⁴/(LMR²)."
+    - "**Step 6. Take the root.** ω_max = (θ₀ r²/R)√(πη/(ML)). **Check units:** η/(ML) is (N/m²)/(kg m) = 1/(m² s²); its root is 1/(m s); times r²/R (m) gives 1/s. Correct."
+  more:
+    - "**In simple words:** twisting the wire is like winding a spring. Let go and the stored twist energy turns into spin. The spin is fastest in the middle of the swing, just as a pendulum is fastest at the bottom."
+    - "**Why r⁴ matters:** doubling the wire's radius makes it 16 times stiffer in twist. That is why delicate torsion balances (Cavendish, Coulomb) use very thin fibres."
+2026-012-q8:
+  a: |
+    **Answer: P ≈ 1.025 × 10⁵ Pa (102,480 Pa).**
+
+    The pressure inside an air bubble in a liquid has three parts:
+
+    **P_inside = P₀ + hρg + 2T/r**
+
+    - P₀ = atmospheric pressure = 10⁵ Pa.
+    - hρg = pressure of the water column above the bubble.
+    - 2T/r = excess pressure due to surface tension. (A bubble in a liquid has **one** surface, so the factor is 2; a soap bubble in air has two surfaces and the factor is 4.)
+
+    **Given:** r = 0.1 mm = 10⁻⁴ m; h = 10 cm = 0.1 m; T = 0.075 N/m; ρ = 1000 kg/m³; g = 9.8 m/s².
+
+    - hρg = 0.1 × 1000 × 9.8 = **980 Pa**.
+    - 2T/r = 2 × 0.075 ÷ 10⁻⁴ = **1500 Pa**.
+    - P = 100000 + 980 + 1500 = **102,480 Pa ≈ 1.025 × 10⁵ Pa**.
+
+    (With g = 10 m/s², hρg = 1000 Pa and P = 1.025 × 10⁵ Pa.)
+  steps:
+    - "**Step 1. Convert units.** r = 0.1 mm = 1 × 10⁻⁴ m; h = 10 cm = 0.1 m."
+    - "**Step 2. Pressure of the water above.** hρg = 0.1 × 1000 × 9.8 = 980 Pa."
+    - "**Step 3. Pressure just outside the bubble.** P₀ + hρg = 100000 + 980 = 100,980 Pa."
+    - "**Step 4. Excess pressure from surface tension.** 2T/r = 0.15 ÷ 0.0001 = 1500 Pa."
+    - "**Step 5. Add.** 100,980 + 1500 = **102,480 Pa**."
+    - "**Check.** The surface tension term (1500 Pa) is larger than the depth term (980 Pa) because the bubble is so small. That is expected: 2T/r grows as r shrinks."
+  more:
+    - "**In simple words:** the air in the bubble is squeezed by three things: the atmosphere pressing on the water, the weight of water above the bubble, and the stretched 'skin' of the bubble pulling inward."
+    - "**Factor to watch:** *air bubble in water or liquid drop = 2T/r (one surface); soap bubble in air = 4T/r (two surfaces).* Mixing these up is the commonest mistake in this type of sum."
+2026-012-q9:
+  a: |
+    **Answer: W ≈ 2.74 × 10³ J (about 2739 J), done by the gas.**
+
+    For a reversible isothermal expansion of an ideal gas:
+
+    **W = nRT ln(V₂/V₁) = 2.303 nRT log₁₀(V₂/V₁)**
+
+    **Given:** n = 1 mol; T = 27 °C = 300 K; V₂/V₁ = 3; R = 8.3 J K⁻¹ mol⁻¹.
+
+    - The value 1.1 given in the question is the **natural logarithm** of 3 (ln 3 = 1.0986 ≈ 1.1; log₁₀ 3 is 0.477).
+    - W = 1 × 8.3 × 300 × 1.1 = **2739 J ≈ 2.74 kJ**.
+
+    Since the temperature is constant, the internal energy does not change (ΔU = 0), so the gas absorbs an equal amount of heat, Q = W = 2739 J.
+  steps:
+    - "**Step 1. Convert temperature.** T = 27 + 273 = 300 K."
+    - "**Step 2. Write the formula.** W = nRT ln(V₂/V₁)."
+    - "**Step 3. Volume ratio.** Tripled, so V₂/V₁ = 3 and ln 3 ≈ 1.1."
+    - "**Step 4. Multiply.** nRT = 1 × 8.3 × 300 = 2490 J."
+    - "**Step 5. Work.** 2490 × 1.1 = **2739 J**."
+    - "**Check with log₁₀.** 2.303 × 2490 × 0.477 = 2735 J. The same within rounding."
+  more:
+    - "**In simple words:** the gas pushes the piston out, so it does work. Because its temperature is kept steady, it must take in exactly that much heat from outside to pay for the work."
+    - "**Derivation in one line:** W = ∫ P dV with P = nRT/V gives nRT ∫ dV/V = nRT ln(V₂/V₁). On a P-V graph it is the area under the isotherm."
+2026-012-q10:
+  a: |
+    **Answer: the source temperature must be raised by 500 K** (from 500 K to 1000 K), taking 'an additional 30%' to mean that the efficiency goes from 40% to 70%.
+
+    **Carnot efficiency:** η = 1 − T₂/T₁, where T₁ = source temperature and T₂ = sink temperature (in kelvin).
+
+    **First case:** η = 40% = 0.4, T₂ = 27 °C = 300 K.
+    - 0.4 = 1 − 300/T₁, so 300/T₁ = 0.6 and **T₁ = 500 K**.
+
+    **Second case:** η′ = 40% + 30% = 70% = 0.7, sink unchanged.
+    - 0.7 = 1 − 300/T₁′, so 300/T₁′ = 0.3 and **T₁′ = 1000 K**.
+
+    **Rise in source temperature = 1000 − 500 = 500 K (500 °C).**
+
+    **Other reading:** if the efficiency is to rise by 30% *of its present value* (to 0.4 × 1.3 = 0.52), then T₁′ = 300/0.48 = 625 K and the rise is 125 K.
+  steps:
+    - "**Step 1. Convert the sink temperature.** T₂ = 27 + 273 = 300 K."
+    - "**Step 2. Find the present source temperature.** T₂/T₁ = 1 − 0.4 = 0.6, so T₁ = 300/0.6 = 500 K."
+    - "**Step 3. New efficiency.** 0.4 + 0.3 = 0.7."
+    - "**Step 4. New source temperature.** T₂/T₁′ = 1 − 0.7 = 0.3, so T₁′ = 300/0.3 = 1000 K."
+    - "**Step 5. Difference.** 1000 − 500 = **500 K**."
+    - "**Check.** 1 − 300/1000 = 0.7. Correct."
+  more:
+    - "**In simple words:** a heat engine works on the temperature gap between its hot source and its cold sink. To get more work out of the same heat, you must widen the gap, here by making the source hotter."
+    - "**Always in kelvin:** the formula η = 1 − T₂/T₁ works only with absolute temperatures. Putting 27 in place of 300 is the classic mistake. Note too that 100% efficiency would need a sink at 0 K, which is impossible."
+2026-012-q11:
+  a: |
+    **P-V diagram:** draw both curves starting from the same point A (P₁, V₁) and expanding to the right. Both fall as V increases, but the **adiabatic curve falls more steeply** and lies **below** the isothermal curve during expansion. (For compression from the same point, the adiabatic lies above.)
+
+    **Slope of the isothermal**
+    - Equation: PV = constant.
+    - Differentiate: P dV + V dP = 0.
+    - **(dP/dV)_isothermal = −P/V.**
+
+    **Slope of the adiabatic**
+    - Equation: PV^γ = constant, where γ = C_p/C_v.
+    - Differentiate: P γV^(γ−1) dV + V^γ dP = 0.
+    - **(dP/dV)_adiabatic = −γP/V.**
+
+    **Comparison**
+    - (dP/dV)_adiabatic = **γ × (dP/dV)_isothermal**.
+    - Since γ > 1 (1.67 for monatomic, 1.4 for diatomic gases), the **adiabatic is γ times steeper** than the isothermal at the same point.
+
+    **Physical reason:** in an isothermal expansion, heat flows in and keeps the temperature constant, so pressure falls only because the volume rises. In an adiabatic expansion no heat enters; the gas does work at the cost of its internal energy, so it also cools, and the pressure falls faster.
+
+    **Consequences:** work done in isothermal expansion is greater than in adiabatic expansion between the same volumes; adiabatic bulk modulus (γP) is greater than isothermal bulk modulus (P).
+  steps:
+    - "**Step 1. Isothermal law.** PV = constant."
+    - "**Step 2. Differentiate.** P dV + V dP = 0, so dP/dV = −P/V."
+    - "**Step 3. Adiabatic law.** PV^γ = constant."
+    - "**Step 4. Differentiate.** γPV^(γ−1) dV + V^γ dP = 0."
+    - "**Step 5. Divide by V^(γ−1).** γP dV + V dP = 0, so dP/dV = −γP/V."
+    - "**Step 6. Take the ratio.** Adiabatic slope ÷ isothermal slope = γ. For air γ = 1.4, so the adiabatic is 1.4 times as steep."
+  more:
+    - "**In simple words:** let a gas expand slowly in contact with a warm bath and its pressure drops gently. Let it expand suddenly with no heat coming in and it also cools, so its pressure drops faster. That is the steeper curve."
+    - "**Feel it:** air rushing out of a tyre valve feels cold (adiabatic expansion); a bicycle pump gets hot when you pump fast (adiabatic compression)."
+2026-012-q12:
+  a: |
+    **Given:** C = 0.1 μF = 10⁻⁷ F; L = 10 mH = 10⁻² H; R = 200 Ω, in series.
+
+    **Condition for oscillatory discharge**
+    - The charge obeys L d²q/dt² + R dq/dt + q/C = 0.
+    - The circuit is oscillatory (underdamped) when **R² < 4L/C**, i.e. R < 2√(L/C).
+
+    **Check**
+    - 4L/C = 4 × 10⁻² ÷ 10⁻⁷ = **4 × 10⁵ Ω²**.
+    - R² = 200² = **4 × 10⁴ Ω²**.
+    - Since 4 × 10⁴ < 4 × 10⁵, **R² < 4L/C, so the circuit is oscillatory**.
+    - (Critical resistance = 2√(L/C) = 2 × √10⁵ = 632 Ω; the given 200 Ω is below it.)
+
+    **Frequency of oscillation**
+    - Angular frequency: **ω = √(1/LC − R²/4L²)**.
+    - 1/LC = 1 ÷ (10⁻² × 10⁻⁷) = **10⁹ s⁻²**.
+    - R²/4L² = 4 × 10⁴ ÷ (4 × 10⁻⁴) = **10⁸ s⁻²**.
+    - ω = √(10⁹ − 10⁸) = √(9 × 10⁸) = **3 × 10⁴ rad/s**.
+    - **f = ω/2π = (3 × 10⁴)/2π Hz** ≈ 4775 Hz. Hence shown.
+  steps:
+    - "**Step 1. Convert units.** C = 0.1 × 10⁻⁶ = 10⁻⁷ F; L = 10 × 10⁻³ = 10⁻² H."
+    - "**Step 2. Compute 4L/C.** 4 × 10⁻²/10⁻⁷ = 4 × 10⁵."
+    - "**Step 3. Compute R².** 200 × 200 = 4 × 10⁴."
+    - "**Step 4. Compare.** 4 × 10⁴ < 4 × 10⁵, so R² < 4L/C: oscillatory."
+    - "**Step 5. Compute 1/LC.** 1/(10⁻⁹) = 10⁹."
+    - "**Step 6. Compute R²/4L².** 4 × 10⁴ ÷ (4 × 10⁻⁴) = 10⁸."
+    - "**Step 7. Subtract and take the root.** ω = √(10⁹ − 10⁸) = √(9 × 10⁸) = 3 × 10⁴ rad/s."
+    - "**Step 8. Frequency.** f = ω/2π = 3 × 10⁴/2π ≈ 4775 Hz. **Check:** without resistance, ω₀ = √10⁹ = 3.16 × 10⁴ rad/s; damping has lowered it slightly to 3 × 10⁴, as it should."
+  more:
+    - "**In simple words:** the capacitor and coil pass energy back and forth like a swing. The resistor is friction. With little friction the swing goes to and fro (oscillatory); with too much it just creeps back to rest without swinging."
+    - "**Rule:** *R² < 4L/C oscillatory, R² = 4L/C critically damped, R² > 4L/C dead-beat.* The mechanical twin is a mass on a spring in oil: L is mass, 1/C is spring stiffness, R is the drag."
+2026-012-q13:
+  a: |
+    **(a) Why the current is called wattless**
+    - In a pure capacitor the current **leads the voltage by 90°** (π/2).
+    - Average power in an AC circuit = V_rms I_rms cos φ. With φ = 90°, the **power factor cos φ = 0**, so the average power is zero.
+    - The capacitor takes energy from the source while charging in one quarter cycle and returns all of it while discharging in the next quarter. No net energy is consumed.
+    - A current that flows without consuming power (watts) is called **wattless (idle) current**. In general, the component I_rms sin φ of any AC is its wattless component.
+
+    **(b) Proof**
+    - Let the applied voltage be **V = V₀ sin ωt**.
+    - Charge q = CV = CV₀ sin ωt.
+    - Current I = dq/dt = ωCV₀ cos ωt = **I₀ cos ωt = I₀ sin(ωt + π/2)**, where I₀ = V₀/X_C and X_C = 1/ωC.
+    - Instantaneous power: P = VI = V₀I₀ sin ωt cos ωt = **(V₀I₀/2) sin 2ωt**.
+    - Average over one complete cycle (period T = 2π/ω):
+      P_av = (1/T) ∫₀ᵀ (V₀I₀/2) sin 2ωt dt = (V₀I₀/2T) × [−cos 2ωt / 2ω]₀ᵀ.
+    - At t = T, cos 2ωT = cos 4π = 1; at t = 0, cos 0 = 1. The bracket is zero.
+    - **P_av = 0.**
+
+    The power curve has twice the supply frequency and is positive for two quarter cycles and equally negative for the other two.
+  steps:
+    - "**Step 1. Voltage.** V = V₀ sin ωt."
+    - "**Step 2. Charge on the capacitor.** q = CV₀ sin ωt."
+    - "**Step 3. Current.** I = dq/dt = ωCV₀ cos ωt = I₀ cos ωt. It leads V by 90°."
+    - "**Step 4. Instantaneous power.** P = VI = V₀I₀ sin ωt cos ωt = (V₀I₀/2) sin 2ωt."
+    - "**Step 5. Average over a cycle.** The average of sin 2ωt over a full period is zero."
+    - "**Step 6. Conclude.** P_av = 0, in agreement with P_av = V_rms I_rms cos 90° = 0."
+  more:
+    - "**In simple words:** a capacitor is like a spring. You push energy in, and it gives it all back. Over a full cycle the source has lent energy and received it back, so the bill is zero, even though current flowed the whole time."
+    - "**Why power companies care:** wattless current does no useful work but still heats the supply lines. That is why factories are asked to keep the power factor close to 1, often by adding capacitor banks to cancel the lag caused by motors."
+2026-012-q14:
+  a: |
+    **Answer: θ ≈ 9.85° (about 9°51′).**
+
+    **Bragg's law:** 2d sin θ = nλ, where θ is the glancing angle.
+
+    **Given:** a = 0.45 nm; plane (100); λ = 0.154 nm; n = 1.
+
+    - Interplanar spacing for a cubic crystal: d = a/√(h² + k² + l²) = 0.45/√1 = **0.45 nm**.
+    - sin θ = nλ/(2d) = 0.154 ÷ (2 × 0.45) = 0.154 ÷ 0.90 = **0.1711**.
+    - θ = sin⁻¹(0.1711) = **9.85°**.
+  steps:
+    - "**Step 1. Spacing of (100) planes.** d = a/√(1 + 0 + 0) = a = 0.45 nm."
+    - "**Step 2. Bragg's law for first order.** 2d sin θ = λ."
+    - "**Step 3. Solve.** sin θ = 0.154/0.90 = 0.1711."
+    - "**Step 4. Angle.** θ = sin⁻¹(0.1711) ≈ 9.85°."
+    - "**Check.** 2 × 0.45 × sin 9.85° = 0.90 × 0.1711 = 0.154 nm = λ. Correct. The detector angle 2θ is about 19.7°."
+  more:
+    - "**In simple words:** X-rays reflect from layers of atoms. Only when the extra path between neighbouring layers is exactly one wavelength do the reflections add up. That fixes one particular angle."
+    - "**Hint from the numbers:** 0.154 nm is the wavelength of copper Kα X-rays, the commonest line in X-ray diffraction work. For (100) planes of a cube, the spacing is just the cube edge."
+2026-012-q15:
+  a: |
+    **(a) Weiss's postulate and the Curie-Weiss law**
+    - **Weiss postulates (1907):**
+      1. A ferromagnet consists of small regions called **domains**, each spontaneously magnetised.
+      2. Inside a domain, an internal **molecular (exchange) field** acts on each dipole, proportional to the magnetisation: **B_i = λM**, where λ is the Weiss (molecular field) constant.
+    - So each dipole experiences an **effective field B_eff = B + λM**.
+    - Given (paramagnetic, Langevin result): M = Nμ²B/3kT. Replace B by B_eff:
+      M = Nμ²(B + λM)/3kT.
+    - Rearranging: M(1 − Nμ²λ/3kT) = Nμ²B/3kT.
+    - M = Nμ²B / (3kT − Nμ²λ) = **Nμ²B / [3k(T − θ)]**, where **θ = Nμ²λ/3k**.
+    - Susceptibility χ = μ₀M/B = (μ₀Nμ²/3k)/(T − θ):
+      **χ = C/(T − θ)**, the **Curie-Weiss law**, with Curie constant C = μ₀Nμ²/3k.
+
+    **(b) Significance of the Curie temperature θ (T_c)**
+    - It is the temperature that separates two phases:
+      - **T > θ:** thermal agitation overcomes the molecular field; the material is **paramagnetic** and χ falls as 1/(T − θ).
+      - **T = θ:** χ → ∞, meaning magnetisation can exist with **no applied field**.
+      - **T < θ:** the material is **ferromagnetic**, with spontaneous magnetisation in domains.
+    - Since θ = Nμ²λ/3k, it **measures the strength of the molecular (exchange) field**: kθ is of the order of the interaction energy between neighbouring dipoles.
+    - Examples: iron 1043 K, cobalt about 1400 K, nickel 631 K, gadolinium 293 K.
+    - When λ = 0, θ = 0 and the law reduces to **Curie's law, χ = C/T**.
+  steps:
+    - "**Step 1. Start with the given result.** M = Nμ²B/3kT (paramagnet in field B)."
+    - "**Step 2. Add the molecular field.** B_eff = B + λM."
+    - "**Step 3. Substitute.** M = Nμ²(B + λM)/3kT."
+    - "**Step 4. Collect M.** M[1 − Nμ²λ/3kT] = Nμ²B/3kT."
+    - "**Step 5. Multiply through by 3kT.** M[3kT − Nμ²λ] = Nμ²B."
+    - "**Step 6. Define θ = Nμ²λ/3k.** M = Nμ²B/[3k(T − θ)]."
+    - "**Step 7. Susceptibility.** χ = μ₀M/B = C/(T − θ), C = μ₀Nμ²/3k."
+  more:
+    - "**In simple words:** in a ferromagnet each atomic magnet is helped by its neighbours to line up. Weiss treated that help as an extra internal field. Add it to the applied field, and the ordinary paramagnet formula turns into the Curie-Weiss law."
+    - "**See it:** heat an iron nail red hot and it stops being attracted to a magnet; cool it and the attraction returns. The temperature where it switches is the Curie point, 770 °C for iron."
+2026-012-q16:
+  a: |
+    **(a) Two independent properties of type I superconductors**
+    1. **Zero electrical resistance (perfect conductivity)** below the critical temperature T_c: ρ = 0.
+    2. **Perfect diamagnetism (Meissner effect):** magnetic flux is expelled from the interior, **B = 0**, so χ = −1.
+
+    **No steady electric field inside**
+    - Ohm's law: **E = ρJ**. With ρ = 0 and a finite current density J, **E = 0**.
+    - If E were not zero, the superconducting electrons would accelerate without limit (London's first equation: ∂J_s/∂t = (n_s e²/m)E), so a steady state requires E = 0.
+
+    **No steady magnetic field inside**
+    - Faraday's law: ∇ × E = −∂B/∂t. With E = 0, ∂B/∂t = 0: perfect conductivity alone only says the field inside **cannot change**; a field present before cooling would stay trapped.
+    - Experiment (Meissner and Ochsenfeld, 1933) shows that the flux is **expelled** on cooling below T_c, whether the field was applied before or after cooling: **B = 0** inside.
+    - Since B = μ₀(H + M) = 0, M = −H and χ = −1.
+    - London's second equation gives ∇²B = B/λ_L², so the field dies away exponentially within the penetration depth λ_L (tens of nanometres).
+    - Because the final state does not depend on the history, superconductivity is a true **thermodynamic phase**, and the Meissner effect cannot be derived from zero resistance. Hence the two properties are independent.
+    - The state is destroyed above a critical field H_c(T) = H_c(0)[1 − (T/T_c)²].
+
+    **(b) Type II superconductor in a magnetic field**
+    - It has **two critical fields**, H_c1 and H_c2.
+    - **H < H_c1:** complete Meissner state, flux fully expelled.
+    - **H_c1 < H < H_c2:** **mixed (vortex) state**. Flux enters partially as thin filaments (**fluxoids**), each carrying one flux quantum Φ₀ = h/2e = 2.07 × 10⁻¹⁵ Wb, with a normal core surrounded by circulating supercurrents; the vortices form a triangular (Abrikosov) lattice. Resistance is still zero, but diamagnetism is incomplete.
+    - **H > H_c2:** superconductivity is destroyed; the material is normal.
+    - H_c2 can be very high (tens of tesla), so type II materials such as NbTi, Nb₃Sn and YBCO are used for superconducting magnets (MRI, accelerators).
+  more:
+    - "**In simple words:** a superconductor does two separate tricks. It carries current with no loss, and it pushes magnetic field out of itself. A 'perfect wire' would only freeze whatever field it had; a superconductor actually throws the field out."
+    - "**Type I vs type II in one line:** *type I is all-or-nothing (field fully out, then suddenly normal); type II lets the field in gradually through tiny whirlpools and stays superconducting up to much higher fields.* A magnet floating above a cooled superconductor is the Meissner effect in action."
+2026-012-q17:
+  a: |
+    **Output waveforms** (input: sine wave of frequency f and peak voltage V_m)
+    - **Half-wave rectifier:** only the **positive half cycles** appear across the load; during each negative half cycle the output is zero. The output is a train of pulses with gaps, one pulse per input cycle.
+    - **Full-wave rectifier:** **both half cycles** appear across the load in the same direction; the negative halves are flipped up. The output is a continuous train of pulses with no gaps, two pulses per input cycle.
+
+    | Point | Half-wave | Full-wave |
+    |---|---|---|
+    | Diodes | 1 | 2 (centre-tap) or 4 (bridge) |
+    | Conduction | One half cycle | Both half cycles |
+    | Ripple frequency | f (50 Hz) | 2f (100 Hz) |
+    | Average (DC) output voltage | V_m/π = 0.318 V_m | 2V_m/π = 0.636 V_m |
+    | RMS output | V_m/2 | V_m/√2 |
+    | Ripple factor | 1.21 | 0.48 |
+    | Maximum efficiency | 40.6% | 81.2% |
+    | Transformer utilisation factor | 0.287 | 0.693 (centre-tap), 0.812 (bridge) |
+
+    **Advantages of the full-wave rectifier** (any two)
+    1. **Higher efficiency:** 81.2% against 40.6%, since both halves of the input are used.
+    2. **Lower ripple:** ripple factor 0.48 against 1.21, and the ripple frequency is doubled, so filtering is easier and needs smaller capacitors.
+    3. Higher DC output voltage and current for the same input.
+    4. Better transformer utilisation; no DC saturation of the transformer core.
+  more:
+    - "**In simple words:** a half-wave rectifier throws away every other half of the AC wave, like a one-way gate that opens only half the time. A full-wave rectifier turns the wasted half around and uses it too."
+    - "**Numbers to remember:** *half-wave: 40.6% and 1.21. Full-wave: 81.2% and 0.48.* Efficiency doubles and ripple falls to less than half."
+2026-012-q18:
+  a: |
+    A **Zener diode** is a heavily doped p-n junction diode designed to work in the **reverse breakdown region**. Once the reverse voltage reaches the Zener voltage V_Z, the voltage across it stays almost constant even though the current through it changes over a wide range. This property is used for **voltage regulation**.
+
+    **Circuit diagram (to draw)**
+    - The unregulated DC input V_in (from a rectifier and filter) is connected through a **series resistor R_S** to the Zener diode.
+    - The Zener is connected in **reverse bias** (cathode to the positive line), **in parallel with the load R_L**.
+    - The output is taken across the Zener: **V_out = V_Z**.
+    - Currents: I = I_Z + I_L, and I = (V_in − V_Z)/R_S.
+
+    **Working**
+    1. **Input voltage changes, load fixed (line regulation)**
+       - If V_in increases, the total current I increases.
+       - The extra current flows through the Zener (I_Z increases); I_L stays the same.
+       - The extra voltage is dropped across R_S, and V_out remains V_Z.
+       - If V_in decreases, I_Z decreases and the drop across R_S falls; V_out is again V_Z.
+    2. **Load changes, input fixed (load regulation)**
+       - If R_L decreases, I_L increases; I_Z decreases by the same amount, so I and the drop across R_S are unchanged.
+       - If R_L increases, I_L decreases and I_Z increases.
+       - In both cases V_out = V_Z.
+
+    **Conditions**
+    - V_in must be greater than V_Z.
+    - I_Z must stay between the minimum needed to hold breakdown (I_ZK) and the maximum allowed (I_ZM = P_Z/V_Z).
+    - R_S = (V_in − V_Z)/(I_Z + I_L).
+
+    **Limits:** efficiency is low because power is wasted in R_S and the Zener; output changes slightly because of Zener resistance; suitable for small load currents.
+  steps:
+    - "**Step 1. Take sample values.** V_in = 12 V, V_Z = 6 V, R_S = 100 Ω, R_L = 300 Ω."
+    - "**Step 2. Total current.** I = (12 − 6)/100 = 60 mA."
+    - "**Step 3. Load current.** I_L = 6/300 = 20 mA."
+    - "**Step 4. Zener current.** I_Z = 60 − 20 = 40 mA."
+    - "**Step 5. Raise the input to 15 V.** I = (15 − 6)/100 = 90 mA; I_L is still 20 mA; I_Z = 70 mA. Output is still 6 V."
+    - "**Step 6. See what happened.** The Zener absorbed the extra 30 mA, and R_S dropped the extra 3 V. The load noticed nothing."
+  more:
+    - "**In simple words:** the Zener works like an overflow pipe in a tank. Whatever extra water comes in, the overflow carries it away, and the level (voltage) stays the same."
+    - "**Two points examiners look for:** the Zener is in **reverse bias** and in **parallel** with the load, and a **series resistor** takes up the difference between input and output."
+2026-012-q19:
+  a: |
+    An **RC phase shift oscillator** is a sine wave oscillator for audio frequencies that uses an amplifier and a three-section RC feedback network.
+
+    **Circuit diagram (to draw)**
+    - A **common-emitter transistor amplifier** (with biasing resistors R₁, R₂, collector resistor R_C, emitter resistor R_E and bypass capacitor C_E), or an inverting op-amp.
+    - A **feedback network of three identical RC sections** in cascade (series capacitors C, shunt resistors R) connected from the collector (output) back to the base (input).
+
+    **Principle: Barkhausen criterion**
+    - For sustained oscillations, the **loop gain Aβ = 1** and the **total phase shift round the loop = 360° (or 0°)**.
+
+    **Working**
+    1. When the supply is switched on, noise voltages of all frequencies appear at the amplifier input and are amplified.
+    2. The common-emitter amplifier gives a phase shift of **180°** between input and output.
+    3. Each RC section shifts the phase by **60°** at one particular frequency, so the three sections give a further **180°**.
+    4. Total phase shift = 180° + 180° = 360°: the feedback is **positive** at that frequency only.
+    5. Only that frequency builds up into a steady sine wave.
+
+    **Frequency of oscillation:** **f = 1/(2πRC√6)**.
+
+    **Gain condition:** at this frequency the network attenuates by β = **1/29**, so the amplifier gain must be **at least 29** (h_fe of at least about 44.5 for the transistor version).
+
+    **Advantages:** no inductors or transformers; cheap and compact; good sine wave at low (audio) frequencies, from a few hertz to hundreds of kilohertz; good frequency stability.
+
+    **Disadvantages:** output is small because of the heavy attenuation; needs a high-gain amplifier; frequency cannot be varied easily, since three components must be changed together; not suited to high frequencies.
+  steps:
+    - "**Step 1. Take values.** R = 10 kΩ and C = 0.01 μF in each section."
+    - "**Step 2. Compute RC.** 10⁴ × 10⁻⁸ = 10⁻⁴ s."
+    - "**Step 3. Compute 2π√6.** 2 × 3.1416 × 2.449 = 15.39."
+    - "**Step 4. Frequency.** f = 1/(15.39 × 10⁻⁴) ≈ **650 Hz**."
+    - "**Step 5. Gain needed.** At least 29, to make up for the 1/29 loss in the network."
+  more:
+    - "**In simple words:** an oscillator is an amplifier that feeds part of its output back to its own input in step, so it keeps itself going, like a child pushing a swing at just the right moment. The three RC stages delay the signal by half a cycle so that it arrives in step."
+    - "**Three numbers to remember:** *60° per section, f = 1/(2πRC√6), gain ≥ 29.*"
+2026-012-q20:
+  a: |
+    **Answer: (17.25)₁₀ = (10001.01)₂.**
+
+    **Integer part: 17** (divide by 2 repeatedly, read remainders from bottom to top)
+    | Division | Quotient | Remainder |
+    |---|---|---|
+    | 17 ÷ 2 | 8 | 1 |
+    | 8 ÷ 2 | 4 | 0 |
+    | 4 ÷ 2 | 2 | 0 |
+    | 2 ÷ 2 | 1 | 0 |
+    | 1 ÷ 2 | 0 | 1 |
+
+    Reading upward: **10001**.
+
+    **Fractional part: 0.25** (multiply by 2 repeatedly, read the integer parts from top to bottom)
+    | Multiplication | Result | Integer part |
+    |---|---|---|
+    | 0.25 × 2 | 0.50 | 0 |
+    | 0.50 × 2 | 1.00 | 1 |
+
+    Reading downward: **.01**.
+
+    **Result: 10001.01**
+  steps:
+    - "**Step 1. Split the number.** 17 and 0.25."
+    - "**Step 2. Divide 17 by 2 again and again.** Remainders: 1, 0, 0, 0, 1."
+    - "**Step 3. Read the remainders upward.** 10001."
+    - "**Step 4. Multiply 0.25 by 2 again and again.** 0.5 (carry 0), then 1.0 (carry 1). Stop when the fraction is zero."
+    - "**Step 5. Read the carries downward.** .01."
+    - "**Step 6. Join.** 10001.01. **Check:** 1×16 + 0×8 + 0×4 + 0×2 + 1×1 + 0×½ + 1×¼ = 16 + 1 + 0.25 = 17.25. Correct."
+  more:
+    - "**In simple words:** binary uses only 0 and 1, and each place is worth double the one to its right: …16, 8, 4, 2, 1, then ½, ¼ after the point. 17.25 is one 16, one 1 and one quarter."
+    - "**Rule:** *whole part: divide by 2, read remainders upward. Fraction: multiply by 2, read carries downward.* Always check by adding the place values back."
+2026-012-q21:
+  a: |
+    | Memory | Full form | What it is | Type |
+    |---|---|---|---|
+    | **RAM** | Random Access Memory | Read-write working memory of the computer; any location can be reached directly; holds the programs and data in use. Static RAM (flip-flops, fast, used for cache) and dynamic RAM (capacitors, needs refreshing, used for main memory) | **Volatile**: contents are lost when power is switched off |
+    | **ROM** | Read Only Memory | Contents are written at the time of manufacture (mask programmed) and can only be read; stores permanent programs such as the bootstrap loader and BIOS | **Non-volatile** |
+    | **EPROM** | Erasable Programmable ROM | Programmed electrically by the user; erased by exposing the chip to **ultraviolet light** through a quartz window for about 15 to 20 minutes; the whole chip is erased and it must be removed from the circuit | **Non-volatile** |
+    | **EEPROM** | Electrically Erasable Programmable ROM | Programmed and erased **electrically**, in the circuit, one byte at a time; limited number of write cycles; flash memory is a fast block-erasable form | **Non-volatile** |
+
+    **Classification**
+    - **Volatile:** RAM (SRAM and DRAM).
+    - **Non-volatile:** ROM, PROM, EPROM, EEPROM (and flash).
+
+    (PROM is a ROM that the user can program once only, by blowing fuses.)
+  more:
+    - "**In simple words:** RAM is a whiteboard: quick to write on, but wiped clean when the power goes. ROM is a printed book: it stays for ever but you cannot change it. EPROM and EEPROM are books you *can* rewrite, the first with UV light, the second with electricity."
+    - "**Memory line:** *RAM forgets; all the ROMs remember.* EPROM = erased by **light** (look for the little glass window on the chip); EEPROM = erased by **electricity** (your pen drive is its descendant)."
+2026-012-q22:
+  a: |
+    The **accumulator (register A)** is an **8-bit register** that is part of the arithmetic and logic unit (ALU) of the Intel 8085 microprocessor. It is the most important register of the processor.
+
+    **Functions**
+    1. **Holds one operand** for arithmetic and logic operations; the other operand comes from a register, memory or the instruction itself.
+    2. **Stores the result** of arithmetic operations (ADD, SUB, INR, ADC, SBB) and logic operations (ANA, ORA, XRA, CMA) carried out by the ALU.
+    3. **Input and output:** all data transfer with I/O devices passes through it: IN brings data from a port into A; OUT sends the contents of A to a port.
+    4. **Data transfer with memory:** loaded directly from memory (LDA, LDAX) and stored to memory (STA, STAX).
+    5. **Rotate and shift operations** are performed only on the accumulator (RLC, RRC, RAL, RAR).
+    6. **Comparison:** CMP and CPI compare a value with the accumulator and set the flags.
+    7. **Decimal adjust (DAA)** works on the accumulator for BCD arithmetic.
+    8. **Interrupt and serial control:** SIM and RIM use the accumulator to set and read interrupt masks and the serial data bits.
+    9. Together with the flag register it forms the **Program Status Word (PSW)**, which is saved on the stack (PUSH PSW) during subroutine calls and interrupts.
+
+    The flags (S, Z, AC, P, CY) are set according to the result left in the accumulator.
+  more:
+    - "**In simple words:** the accumulator is the processor's main working desk. Whatever is to be added, compared, rotated, sent out or brought in has to be placed on this desk first, and the answer is left there."
+    - "**Example:** `MVI A, 05H` puts 5 in the accumulator; `ADI 03H` adds 3; the result 08H is now in the accumulator; `OUT 01H` sends it to port 1. All three steps go through register A."
+2026-012-q23:
+  a: |
+    **Answer: (+50) − (23) = 0001 1011₂ = (+27)₁₀.**
+
+    Subtraction is done by **adding the 2's complement** of the number to be subtracted. Use 8 bits.
+
+    - (+50)₁₀ = **0011 0010**
+    - (+23)₁₀ = **0001 0111**
+    - 1's complement of 23 (invert every bit) = 1110 1000
+    - 2's complement of 23 (add 1) = **1110 1001**, which represents −23.
+
+    **Add**
+    | | |
+    |---|---|
+    | +50 | 0011 0010 |
+    | −23 | 1110 1001 |
+    | Sum | **1** 0001 1011 |
+
+    - There is an end carry out of the eighth bit. In 2's complement arithmetic the **carry is discarded**.
+    - Result = **0001 1011**.
+    - The sign bit (leftmost) is 0, so the result is **positive** and is already in true form.
+    - 0001 1011 = 16 + 8 + 2 + 1 = **+27**.
+  steps:
+    - "**Step 1. Write +50 in 8 bits.** 32 + 16 + 2 = 50: 0011 0010."
+    - "**Step 2. Write +23 in 8 bits.** 16 + 4 + 2 + 1 = 23: 0001 0111."
+    - "**Step 3. Invert the bits of 23.** 1110 1000 (1's complement)."
+    - "**Step 4. Add 1.** 1110 1001 (2's complement, i.e. −23)."
+    - "**Step 5. Add to +50.** 0011 0010 + 1110 1001 = 1 0001 1011."
+    - "**Step 6. Drop the ninth bit (carry).** 0001 1011."
+    - "**Step 7. Read the answer.** Sign bit 0, so positive: 16 + 8 + 2 + 1 = 27. **Check:** 50 − 23 = 27. Correct."
+  more:
+    - "**In simple words:** computers do not have a separate subtracting circuit. To subtract 23 they add 'minus 23', which is written by flipping every bit of 23 and adding 1. The extra carry that falls off the end is thrown away."
+    - "**Reading the result:** *carry out and sign bit 0: answer is positive, read it directly. No carry and sign bit 1: answer is negative, take the 2's complement again to find its size.*"
+2026-012-q24:
+  a: |
+    The overbars are lost in the printed question. The expression that reduces to the stated result is taken as
+
+    **F = X̄Y + YZ̄ + YZ + XȲZ̄**, and the result to be shown is **F = Y + XZ̄**.
+
+    **Simplification**
+    1. Group the middle terms: YZ̄ + YZ = Y(Z̄ + Z) = Y × 1 = **Y** (complement law: A + Ā = 1).
+    2. F = X̄Y + Y + XȲZ̄.
+    3. X̄Y + Y = Y(X̄ + 1) = **Y** (absorption law: A + AB = A).
+    4. F = Y + XȲZ̄.
+    5. Apply the law A + ĀB = A + B with A = Y and B = XZ̄: Y + ȲXZ̄ = **Y + XZ̄**.
+
+    **F = Y + XZ̄.** Hence shown.
+
+    The minimised circuit needs only one NOT gate, one 2-input AND gate and one 2-input OR gate.
+  steps:
+    - "**Step 1. Write the expression.** F = X̄Y + YZ̄ + YZ + XȲZ̄."
+    - "**Step 2. Combine YZ̄ + YZ.** Y(Z̄ + Z) = Y."
+    - "**Step 3. Now F = X̄Y + Y + XȲZ̄.** Absorb X̄Y into Y: Y(X̄ + 1) = Y."
+    - "**Step 4. Now F = Y + ȲXZ̄.** Use A + ĀB = A + B."
+    - "**Step 5. Result.** F = Y + XZ̄."
+    - "**Check with a truth table.** F is 1 whenever Y = 1 (four rows), and also for X = 1, Y = 0, Z = 0. Original expression: X̄Y covers Y = 1 with X = 0; YZ̄ and YZ cover every Y = 1 row; XȲZ̄ covers the row 1, 0, 0. Same five rows. Correct."
+  more:
+    - "**In simple words:** the long expression says the same thing in a roundabout way. 'Y and not Z, or Y and Z' is simply 'Y'. After tidying, the output is 1 if Y is on, or if X is on while Z is off."
+    - "**Three laws that do nearly all such sums:** *A + Ā = 1; A + AB = A; A + ĀB = A + B.* Fewer terms means fewer gates, lower cost and less delay."
+2026-012-q25:
+  a: |
+    A **multiple-trace (multi-trace) oscilloscope** displays **two or more signals at the same time on one screen**, so that their amplitude, frequency, timing and phase can be compared. The commonest form is the **dual-trace oscilloscope**.
+
+    **How it is done with a single electron beam**
+    - The instrument has a separate input channel with its own attenuator and preamplifier for each signal (channel A and channel B).
+    - An **electronic switch** connects the channels in turn to the single vertical amplifier and deflection plates.
+    - Two switching modes:
+      - **Alternate mode:** the switch changes channel **after each complete sweep**. One sweep draws channel A, the next draws channel B. At high sweep rates persistence of vision makes both traces appear steady. Used for **high-frequency** signals.
+      - **Chopped mode:** the switch changes channel **many times during one sweep** (at about 100 to 500 kHz), so each trace is drawn in small segments that merge to the eye. Used for **low-frequency** signals and slow sweep rates.
+    - Other display modes: A only, B only, **ADD** (A + B), A − B (with invert), and **X-Y** mode.
+    - The sweep may be triggered from either channel, so the time relation between the traces is preserved.
+
+    **Dual-beam oscilloscope (the other method)**
+    - The CRT has **two separate electron beams**, each with its own vertical deflection system, sharing the screen. It can show two fast, non-repetitive events truly simultaneously, but is more costly.
+
+    **Uses**
+    - Comparing the input and output of an amplifier or filter.
+    - Measuring phase difference and time delay.
+    - Checking timing in digital circuits.
+    - Modern digital storage oscilloscopes commonly provide 2 or 4 channels.
+  more:
+    - "**In simple words:** one beam is made to draw two pictures by hopping quickly between two signals. It hops so fast that the eye sees both pictures at once, as it sees a steady image in a film."
+    - "**Which mode when:** *fast signals: ALTERNATE (one whole sweep each). Slow signals: CHOP (tiny slices of each).* Using alternate mode on slow signals makes the two traces flicker in turn."
+2026-012-q26:
+  a: |
+    A **transducer** is a device that **converts one form of energy into another**. In instrumentation it converts a physical quantity (pressure, temperature, displacement, light) into an **electrical signal** that can be measured, transmitted or recorded.
+
+    | Point | Active transducer | Passive transducer |
+    |---|---|---|
+    | Power | **Self-generating**: produces its own voltage or current from the quantity measured; needs **no external supply** | Needs an **external power source**; the measured quantity changes R, L or C |
+    | Output | Usually small; may need amplification | Derived from the external source |
+    | Principle | Energy conversion | Energy control |
+    | Examples | Thermocouple, piezoelectric crystal, photovoltaic cell, tachogenerator, moving-coil microphone | Strain gauge, thermistor, RTD, potentiometer, LVDT, capacitive transducer, LDR |
+
+    **Strain gauge**
+    - A **passive resistive transducer** that converts mechanical strain into a change of electrical resistance.
+    - **Principle:** the resistance of a conductor is R = ρL/A. When it is stretched, its length increases and its area decreases (and its resistivity changes: the piezoresistive effect), so its **resistance increases**; compression reduces it.
+    - **Gauge factor:** **G = (ΔR/R) ÷ (ΔL/L) = (ΔR/R)/ε**. Also G = 1 + 2ν + (Δρ/ρ)/ε. About 2 for metal gauges and 100 or more for semiconductor gauges.
+    - **Construction:** a fine wire or metal foil (constantan, nichrome) laid in a zig-zag grid on a thin insulating backing and **bonded** firmly to the surface under test. Types: unbonded, bonded wire, **bonded foil** (most common), semiconductor.
+    - **Measurement:** the gauge forms one arm of a **Wheatstone bridge**; the strain unbalances the bridge and gives an output voltage proportional to strain. A **dummy gauge** in the adjacent arm gives temperature compensation.
+    - **Uses:** measuring strain, stress, force, load (load cells, weighing machines), pressure and torque; structural testing of bridges and aircraft.
+  steps:
+    - "**Step 1. Take values.** Gauge resistance R = 120 Ω, gauge factor G = 2, strain ε = 500 × 10⁻⁶."
+    - "**Step 2. Use the gauge factor.** ΔR/R = G × ε = 2 × 500 × 10⁻⁶ = 0.001."
+    - "**Step 3. Find the change.** ΔR = 0.001 × 120 = **0.12 Ω**."
+    - "**Step 4. See why a bridge is needed.** A change of 0.12 Ω in 120 Ω is only 0.1%, far too small for an ordinary ohmmeter, but a Wheatstone bridge detects it easily."
+  more:
+    - "**In simple words:** stretch a wire and it gets longer and thinner, so current finds it harder to pass. A strain gauge is a thin zig-zag wire glued to a beam; when the beam bends, the wire stretches, and the change in its resistance tells you how much."
+    - "**Active vs passive in one line:** *active transducers make their own signal (a thermocouple makes a voltage); passive ones need a battery and only change something in the circuit (a strain gauge changes resistance).*"
+2026-012-q27:
+  a: |
+    An **error** is the difference between the measured value and the true value of a quantity.
+
+    **Systematic errors**
+    - Errors that affect every reading **in the same direction** (always too high or always too low) and by a definite amount; they have **assignable causes**.
+    - **Sources:**
+      - **Instrumental:** faulty calibration, zero error, worn parts (e.g. zero error of a screw gauge, a metre scale worn at the end).
+      - **Method or theory:** an imperfect technique or approximate formula (e.g. ignoring buoyancy of air in weighing, heat loss in calorimetry).
+      - **Environmental:** changes in temperature, pressure, humidity, stray magnetic fields.
+      - **Personal (observational):** a fixed habit of the observer, such as parallax from always viewing at an angle.
+    - **They affect accuracy.**
+    - **Not reduced by repeating** the measurement; they are found by calibration against a standard and removed by applying corrections, using better instruments or changing the method.
+
+    **Random errors**
+    - Errors that vary **unpredictably in size and sign** from one reading to the next; their causes are unknown or uncontrollable.
+    - **Sources:** small fluctuations in temperature or voltage, mechanical vibration, electrical noise, limits of the observer's judgement in reading a scale.
+    - Positive and negative errors are **equally likely**; small errors are more frequent than large ones; they follow the **Gaussian (normal) distribution**.
+    - **They affect precision.**
+    - **Reduced by taking many readings and averaging:** the mean is the best estimate, the spread is given by the standard deviation σ, and the standard error of the mean is σ/√n.
+
+    | Point | Systematic | Random |
+    |---|---|---|
+    | Direction | One direction | Both directions |
+    | Cause | Known, assignable | Unknown, chance |
+    | Effect | Accuracy | Precision |
+    | Repeating readings | Does not help | Reduces the error |
+    | Remedy | Calibration and correction | Averaging, statistical treatment |
+
+    **Gross errors** (blunders in reading or recording) are a third class, avoided by care.
+  more:
+    - "**In simple words:** a clock that is always five minutes fast has a systematic error; you can correct it once you know. A person timing a race with a stopwatch presses a little early or late each time; that scatter is random error, and averaging many trials evens it out."
+    - "**Target picture:** *shots tightly grouped but away from the bull's-eye: precise but not accurate (systematic error). Shots scattered all round the bull's-eye: accurate on average but not precise (random error).*"
+2026-012-q28:
+  a: |
+    Before the neutron was discovered (Chadwick, 1932), the nucleus was thought to contain protons and electrons. Three arguments rule this out.
+
+    **1. Uncertainty principle (energy argument)**
+    - An electron confined in a nucleus has Δx ≈ 10⁻¹⁴ m (nuclear diameter).
+    - Δp ≥ ħ/(2Δx) ≈ 1.05 × 10⁻³⁴ ÷ (2 × 10⁻¹⁴) ≈ 5 × 10⁻²¹ kg m/s.
+    - Its momentum must be at least of this order, so its energy E ≈ pc ≈ 5 × 10⁻²¹ × 3 × 10⁸ = 1.5 × 10⁻¹² J ≈ **10 MeV or more** (about 20 MeV with Δp ≈ ħ/Δx).
+    - But electrons emitted in β-decay have energies of only **a few MeV at most**, and no nuclear force is known that could hold such an energetic electron.
+
+    **2. Nuclear spin (angular momentum and statistics)**
+    - Protons and electrons are both spin-½ particles.
+    - Take ¹⁴N: on the proton-electron model it has 14 protons + 7 electrons = **21 particles**, an odd number, so its spin should be **half-integral** and it should obey Fermi-Dirac statistics.
+    - Experiment shows that the spin of ¹⁴N is **1 (integral)** and it obeys Bose-Einstein statistics.
+    - The proton-neutron model (7 protons + 7 neutrons = 14 particles) gives integral spin correctly. The same failure occurs for deuterium.
+
+    **3. Nuclear magnetic moment**
+    - The magnetic moment of an electron is one Bohr magneton, about **1836 times** the nuclear magneton.
+    - If electrons were in the nucleus, nuclear magnetic moments would be of the order of a Bohr magneton.
+    - Observed nuclear moments are only of the order of the **nuclear magneton**, about a thousand times smaller.
+
+    **Also:** the de Broglie wavelength of a few-MeV electron is much larger than the nucleus, so it cannot be contained in it. The β-electron is **created at the moment of decay**: n → p + e⁻ + ν̄.
+  steps:
+    - "**Step 1. Size of the box.** Δx ≈ 10⁻¹⁴ m."
+    - "**Step 2. Momentum spread.** Δp ≈ ħ/(2Δx) = 1.05 × 10⁻³⁴ ÷ 2 × 10⁻¹⁴ ≈ 5.3 × 10⁻²¹ kg m/s."
+    - "**Step 3. Energy (the electron is highly relativistic).** E ≈ pc = 5.3 × 10⁻²¹ × 3 × 10⁸ ≈ 1.6 × 10⁻¹² J."
+    - "**Step 4. Convert.** 1.6 × 10⁻¹² ÷ 1.6 × 10⁻¹³ J/MeV ≈ **10 MeV**."
+    - "**Step 5. Compare.** β-particles carry at most about 2 to 4 MeV. An electron inside would need far more, so it cannot be living there."
+  more:
+    - "**In simple words:** an electron is too light to be locked in something as tiny as a nucleus. Squeezing it that tightly would give it so much energy that it would fly straight out. The spin count and the magnetism of nuclei also come out wrong."
+    - "**Memory line: 'E-S-M'** = Energy (uncertainty principle), Spin (nitrogen-14), Magnetic moment. The electron in beta decay is made on the spot, like a spark, not stored in advance."
+2026-012-q29:
+  a: |
+    **Nuclear fission** is the splitting of a heavy nucleus into two fragments of comparable mass, with the release of neutrons and a large amount of energy (about **200 MeV** per fission): ²³⁵U + n → ²³⁶U* → ¹⁴¹Ba + ⁹²Kr + 3n + energy.
+
+    **Bohr-Wheeler theory (1939): the liquid drop model**
+    - The nucleus is compared to a **charged drop of incompressible liquid**.
+    - Two opposing effects decide its shape:
+      - **Surface tension** (from the short-range nuclear force) tries to keep the drop **spherical**.
+      - **Coulomb repulsion** between protons tries to **distort and break** it.
+
+    **Stages**
+    1. A neutron is captured and forms a **compound nucleus** in an excited state; the excitation energy equals the neutron's binding energy plus its kinetic energy.
+    2. The energy sets the drop into **oscillation**: sphere → ellipsoid.
+    3. If the energy is enough, the distortion grows to a **dumb-bell** shape with a narrow neck.
+    4. At this **critical deformation** the Coulomb repulsion between the two halves exceeds the surface force; the neck breaks (**scission**).
+    5. The two fragments fly apart, and prompt neutrons and γ-rays are emitted.
+
+    **Energy considerations**
+    - On distortion, surface energy **increases** and Coulomb energy **decreases**. The net energy first rises and then falls: there is a **fission barrier**, whose height is the **activation (critical) energy**, about 6 MeV for uranium.
+    - **Fissility parameter Z²/A:** a drop is unstable to any small distortion when Coulomb energy exceeds twice the surface energy, i.e. **Z²/A > about 47 to 50**. For Z²/A below this, energy must be supplied; spontaneous fission occurs only slowly by tunnelling.
+
+    **Why ²³⁵U fissions with slow neutrons but ²³⁸U does not**
+    - ²³⁵U + n gives ²³⁶U, an **even-even** nucleus; the pairing energy makes the excitation energy (about 6.5 MeV) **greater** than the barrier (about 5.8 MeV), so even thermal neutrons cause fission.
+    - ²³⁸U + n gives ²³⁹U (even-odd); the excitation energy (about 4.8 MeV) is **less** than the barrier (about 6 MeV to 6.5 MeV), so only fast neutrons of more than about 1 MeV cause fission.
+
+    The theory thus explains fission, the threshold energy and the role of neutron energy; the asymmetric mass split needs shell effects in addition.
+  more:
+    - "**In simple words:** picture a wobbling drop of water. Hit it and it stretches; stretch it enough and it pinches in the middle and breaks into two. A uranium nucleus does the same when a neutron strikes it, and the electric repulsion between the two halves throws them apart with huge energy."
+    - "**Two forces to name:** *surface tension holds the drop together; Coulomb repulsion pulls it apart.* The heavier the nucleus (bigger Z²/A), the more the repulsion wins. That is why only very heavy nuclei undergo fission."
+2026-012-q30:
+  a: |
+    **(a) Half-life period (T½):** the time in which **half of the atoms** of a radioactive sample disintegrate, i.e. the time in which the number of undecayed nuclei (or the activity) falls to half its initial value.
+
+    **(b) Disintegration (decay) constant (λ):** the **probability of decay of a nucleus per unit time**; the fraction of the atoms present that disintegrate in unit time. From the decay law dN/dt = −λN, λ = −(dN/dt)/N. It is also the reciprocal of the time in which the number of atoms falls to 1/e (36.8%) of the initial value. Unit: s⁻¹ (or per day, per year).
+
+    **Relation**
+    - Decay law: N = N₀e^(−λt).
+    - At t = T½, N = N₀/2: ½ = e^(−λT½), so λT½ = ln 2 = 0.693.
+    - **T½ = 0.693/λ.**
+    - (Mean life τ = 1/λ = 1.443 T½.)
+
+    **Problem**
+    - λ = 0.00693 per day.
+    - T½ = 0.693 ÷ 0.00693 = **100 days**.
+  steps:
+    - "**Step 1. Write the decay law.** N = N₀e^(−λt)."
+    - "**Step 2. Put N = N₀/2 at t = T½.** ½ = e^(−λT½)."
+    - "**Step 3. Take logs.** λT½ = ln 2 = 0.693."
+    - "**Step 4. Formula.** T½ = 0.693/λ."
+    - "**Step 5. Substitute.** T½ = 0.693/0.00693 = **100 days**."
+    - "**Check.** After 100 days half remains, after 200 days a quarter, after 300 days an eighth. The mean life is 1/0.00693 = 144.3 days = 1.443 × 100. Consistent."
+  more:
+    - "**In simple words:** half-life is how long you wait for half the atoms to be gone. The decay constant is the chance that any one atom will decay in the next unit of time. A bigger chance means a shorter wait."
+    - "**Handy rule:** half-life × decay constant is always 0.693. A decay constant of 0.00693 per day means each atom has about a 0.7% chance of decaying on any given day."
+2026-012-q31:
+  a: |
+    The atmosphere is divided into layers according to the way **temperature changes with height**. The boundaries, where the trend reverses, are called **pauses**.
+
+    | Layer | Height | Temperature trend | Reason and features |
+    |---|---|---|---|
+    | **Troposphere** | 0 to about 12 km (8 km at the poles, 16 to 18 km at the equator) | **Falls** at about 6.5 °C per km (normal lapse rate), to about −56 °C | Heated from below by the Earth's surface; contains about 75 to 80% of the air mass and nearly all water vapour; all weather occurs here |
+    | *Tropopause* | | Constant | |
+    | **Stratosphere** | 12 to 50 km | **Rises** to about 0 °C | The **ozone layer** (20 to 30 km) absorbs solar ultraviolet radiation; stable, no convection; jet aircraft fly here |
+    | *Stratopause* | | Constant | |
+    | **Mesosphere** | 50 to 80 km | **Falls** to about −90 °C, the coldest part of the atmosphere | Little ozone to absorb sunlight; CO₂ radiates heat to space; meteors burn up; noctilucent clouds |
+    | *Mesopause* | | Constant | |
+    | **Thermosphere** | 80 to about 500 to 600 km | **Rises** sharply to 1000 °C or more | Atomic oxygen and nitrogen absorb extreme-UV and X-rays; contains the **ionosphere** (D, E, F layers), which reflects radio waves; auroras; satellites orbit here |
+    | **Exosphere** | Above about 600 km | Nearly constant, very high | Extremely thin; hydrogen and helium escape to space |
+
+    **Key idea:** the temperature at any level depends on **where heat is absorbed**. There are three warm regions: the ground (visible light), the ozone layer (ultraviolet) and the thermosphere (extreme ultraviolet and X-rays), with cold minima between them at the tropopause and mesopause.
+
+    The lower 80 km, where the gases are well mixed, is the homosphere; above it is the heterosphere.
+  more:
+    - "**In simple words:** going up, the air first gets colder, then warmer, then colder, then very hot. Each change of direction marks the edge of a layer. The warm bands are where something absorbs sunlight: the ground, the ozone and the thin top air."
+    - "**Memory line: 'The Strong Man Thinks Easily'** = Troposphere, Stratosphere, Mesosphere, Thermosphere, Exosphere. Temperature pattern: *down, up, down, up*."
+2026-012-q32:
+  a: |
+    The ionosphere (about 60 to 1000 km) is a weakly ionised plasma threaded by the Earth's magnetic field. Electric fields arise in it from three main sources.
+
+    **Origin**
+    1. **Ionospheric (wind) dynamo fields**
+       - Solar heating and lunar gravity drive **tidal winds** in the neutral air of the **E region** (90 to 150 km).
+       - The winds drag the conducting plasma across the geomagnetic field **B**; ions and electrons respond differently, giving an induced electromotive field **u × B**.
+       - Currents flow, charges pile up at the boundaries of conducting regions, and **polarisation electric fields** are set up to keep the current continuous. The total current is **J = σ·(E + u × B)**.
+       - This produces the **Sq (solar quiet) current system** and its daily variation of the geomagnetic field.
+       - At the magnetic equator, where **B** is horizontal, a vertical polarisation (Hall) field greatly increases the effective (Cowling) conductivity, giving the intense **equatorial electrojet**.
+       - At night, F-region winds produce the **F-region dynamo**, including the pre-reversal enhancement of the eastward field at sunset.
+    2. **Magnetospheric fields**
+       - The solar wind flowing past the magnetosphere creates a **dawn-to-dusk convection electric field**.
+       - Because magnetic field lines are very good conductors (nearly equipotentials), this field **maps down** to the high-latitude ionosphere, driving the two-cell polar convection and the auroral electrojets.
+       - During storms it may penetrate promptly to low latitudes; a **co-rotation field** arises from the rotation of the Earth with its plasma.
+    3. **Fields from below:** thunderstorms and the global electric circuit make a small contribution.
+
+    **Significance**
+    - **E × B plasma drift:** an eastward field at the equator lifts the plasma, which then diffuses down the field lines: the **equatorial fountain** and **equatorial ionisation anomaly** (Appleton anomaly), with crests near ±15° magnetic latitude.
+    - **Current systems:** Sq currents, equatorial and auroral electrojets, and the magnetic variations they cause at the ground.
+    - **Plasma instabilities:** equatorial **spread-F** and plasma bubbles, which cause scintillation of radio signals.
+    - **Joule heating** of the upper atmosphere at high latitudes, changing winds, composition and satellite drag.
+    - **Coupling** of the solar wind, magnetosphere, ionosphere and thermosphere; a key to space weather.
+    - **Practical effects:** HF radio communication, satellite navigation (GPS errors), geomagnetically induced currents in power lines. The equatorial electrojet over southern India (studied from Thumba and Trivandrum) is a classic example.
+  more:
+    - "**In simple words:** the ionosphere is a thin, electrically conducting gas sitting in the Earth's magnetic field. When winds push this conductor across the magnetic field, it behaves like a dynamo and voltages appear. More voltage is fed in from space by the solar wind."
+    - "**Why it matters to us:** these fields lift and move the plasma that reflects radio waves and that GPS signals must cross. That is why radio and satellite navigation near the magnetic equator, including southern India, behave differently after sunset."
+2026-012-q33:
+  a: |
+    The **helium-neon laser** (Ali Javan, 1961) was the first gas laser and the first continuous-wave laser. It is a **four-level** laser giving a red beam at **632.8 nm**.
+
+    **Construction**
+    - A long narrow quartz discharge tube filled with **helium and neon in about a 10 : 1 ratio** at low pressure (about 1 torr He, 0.1 torr Ne).
+    - Electrodes connected to a high-voltage supply (pumping by **electric discharge**).
+    - An **optical resonator**: a fully reflecting mirror at one end and a partially reflecting mirror at the other; **Brewster windows** on the tube give a plane-polarised output.
+    - **Neon is the active medium; helium helps in pumping.**
+
+    **Population inversion**
+    1. Electrons accelerated in the discharge collide with helium atoms and excite them to the **metastable** levels 2³S (19.81 eV) and 2¹S (20.61 eV). Being metastable, they cannot return by emitting light.
+    2. These levels nearly coincide with the **2s (about 19.83 eV) and 3s (about 20.66 eV)** levels of neon. In collisions, excited helium atoms pass their energy to ground-state neon atoms: **resonant energy transfer** (collisions of the second kind). He* + Ne → He + Ne*.
+    3. Because helium atoms are ten times as numerous, the neon 3s and 2s levels are filled quickly.
+    4. The lower levels (3p and 2p) empty very fast, so **population inversion** is established between 3s and 2p (and 2s and 2p, 3s and 3p).
+
+    **Laser action**
+    - A spontaneously emitted photon travelling along the axis **stimulates** other excited neon atoms to emit identical photons.
+    - The mirrors send the light back and forth, building up an intense coherent beam; part emerges through the partial mirror.
+    - Transitions:
+      - **3s → 2p: 632.8 nm (red, the usual output)**
+      - 2s → 2p: 1.15 μm (infrared)
+      - 3s → 3p: 3.39 μm (infrared)
+    - Neon atoms drop from 2p to the metastable 1s level by spontaneous emission (about 600 nm) and return to the ground state by **collisions with the tube wall**. This is why the tube is made narrow.
+
+    **Features and uses:** continuous output of 0.5 to 50 mW, highly monochromatic, coherent and directional; used in holography, barcode scanners, alignment and surveying, interferometry and laboratory optics.
+  more:
+    - "**In simple words:** helium atoms are easy to excite and good at holding energy. They hand that energy to neon atoms by bumping into them. Soon more neon atoms are 'up' than 'down', and one photon can trigger an avalanche of identical photons, the laser beam."
+    - "**Roles to remember:** *helium = the pump helper, neon = the lasing atom, mirrors = the feedback, narrow tube = the drain that empties the lower level.* Output: 632.8 nm red."
+2026-012-q34:
+  a: |
+    | Point | Step-index fibre | Graded-index fibre |
+    |---|---|---|
+    | **Refractive index profile** | Core index n₁ is **uniform**; it drops **abruptly** (a step) to the cladding index n₂ at the boundary | Core index is **maximum at the axis and falls gradually** (nearly parabolically) to n₂ at the boundary: n(r) = n₁√[1 − 2Δ(r/a)^α], α ≈ 2 |
+    | Light path | **Zig-zag** straight lines by total internal reflection at the core-cladding boundary (meridional rays) | **Curved (sinusoidal or helical)** paths by continuous refraction; rays are bent back towards the axis |
+    | Core diameter | Single-mode 8 to 10 μm; multimode 50 to 200 μm | 50 or 62.5 μm (multimode) |
+    | Numerical aperture | Constant across the core | Greatest at the axis, falls to zero at the boundary |
+    | **Dispersion** | **Multimode step-index: large intermodal dispersion** (about 50 ns/km) because rays on different paths travel different distances at the same speed. Single-mode step-index: no intermodal dispersion, only small chromatic dispersion | **Low intermodal dispersion** (about 1 ns/km or less): rays far from the axis travel a longer path but through a lower index, so faster; all modes arrive almost together (self-focusing) |
+    | Bandwidth | Multimode: low (about 20 to 50 MHz km). Single-mode: very high (many GHz km) | Medium to high (about 200 to 1000 MHz km and above) |
+    | Number of modes (same V) | V²/2 | About V²/4 |
+    | Light source | LED for multimode; laser for single-mode | LED or laser (VCSEL) |
+    | Manufacture and cost | Simple, cheap (multimode) | More complex, costlier |
+    | **Applications** | Multimode: short-distance, low-data-rate links, illumination, sensors, endoscopes. Single-mode: long-distance telecommunication, undersea cables, cable TV, internet backbone | Medium-distance, high-speed links: local area networks, data centres, campus and building networks |
+  more:
+    - "**In simple words:** in a step-index fibre, light bounces off the walls like a ball in a corridor; rays taking different zig-zags arrive at different times and blur the signal. In a graded-index fibre the glass bends the rays gently back to the centre, and the rays that go the long way round travel faster, so they all arrive together."
+    - "**Road picture:** *step-index multimode = cars on different-length routes at the same speed (they arrive spread out). Graded-index = the longer outer routes have higher speed limits (they arrive together). Single-mode = one lane only (no spreading at all).*"
+2026-012-q35:
+  a: |
+    **Answer: optical output power = 8 mW.**
+
+    **Given:** I = 8 mA = 8 × 10⁻³ A; λ = 620 nm; external quantum efficiency η_ext = 50% = 0.5; hc = 1240 eV nm; e = 1.6 × 10⁻¹⁹ C.
+
+    1. **Energy of one photon:** E = hc/λ = 1240 ÷ 620 = **2 eV** = 2 × 1.6 × 10⁻¹⁹ = 3.2 × 10⁻¹⁹ J.
+    2. **Electrons injected per second:** N_e = I/e = 8 × 10⁻³ ÷ 1.6 × 10⁻¹⁹ = **5 × 10¹⁶ per second**.
+    3. **Photons emitted per second:** N_ph = η_ext × N_e = 0.5 × 5 × 10¹⁶ = **2.5 × 10¹⁶ per second**.
+    4. **Optical power:** P = N_ph × E = 2.5 × 10¹⁶ × 3.2 × 10⁻¹⁹ = **8 × 10⁻³ W = 8 mW**.
+
+    **In one line:** P = η_ext × (I/e) × (hc/λ) = 0.5 × 8 mA × 2 V = 8 mW.
+  steps:
+    - "**Step 1. Photon energy.** E = 1240/620 = 2 eV."
+    - "**Step 2. Electrons per second.** I/e = 8 × 10⁻³/1.6 × 10⁻¹⁹ = 5 × 10¹⁶."
+    - "**Step 3. Photons out per second.** Half of them give a photon that escapes: 2.5 × 10¹⁶."
+    - "**Step 4. Convert photon energy to joules.** 2 eV = 3.2 × 10⁻¹⁹ J."
+    - "**Step 5. Power.** 2.5 × 10¹⁶ × 3.2 × 10⁻¹⁹ = 8 × 10⁻³ W = **8 mW**."
+    - "**Check with the shortcut.** Current (mA) × photon energy (eV) × efficiency = 8 × 2 × 0.5 = 8 mW. Same."
+  more:
+    - "**In simple words:** each electron passing through the LED has a chance to make one photon that gets out. Count the electrons per second, take half (50% efficiency), and multiply by the energy of one photon."
+    - "**Shortcut worth keeping:** *power in mW = current in mA × photon energy in eV × efficiency.* It works because 1 mA × 1 V = 1 mW, and an electron-volt per electron is a volt."
+2026-012-q36:
+  a: |
+    A **PIN photodiode** has a wide, lightly doped (nearly **intrinsic, I**) layer between the p and n regions; in an ordinary p-n photodiode the depletion layer is thin.
+
+    **Advantages of the PIN photodiode**
+    1. **Wider depletion region:** more of the incoming light is absorbed where there is an electric field, so more electron-hole pairs are collected. This gives **higher quantum efficiency and responsivity (sensitivity)**.
+    2. **Lower junction capacitance:** C = εA/W, and the depletion width W is large. A smaller RC time constant gives a **faster response and larger bandwidth** (up to tens of gigahertz).
+    3. **Carriers move by drift, not diffusion:** almost all carriers are generated inside the high-field region and are swept out quickly. The slow diffusion 'tail' of the p-n photodiode is avoided.
+    4. **Better response at longer wavelengths (red and near infrared):** these penetrate deeper and are still absorbed in the thick intrinsic layer.
+    5. **Lower dark current and noise**, and a **linear response** over a wide range of light intensity.
+    6. **The depletion width is fixed by the structure**, so performance depends little on the applied voltage; it can work at a low reverse bias.
+    7. Withstands higher reverse voltage; stable and inexpensive.
+
+    **Uses:** optical fibre communication receivers, optical disc pickups, remote controls, light meters, X-ray and particle detectors.
+
+    **Limitation:** it has no internal gain (unlike the avalanche photodiode), and a very thick intrinsic layer increases the transit time.
+  more:
+    - "**In simple words:** a photodiode catches light only in its 'active strip'. A PIN diode has a much wider strip, so it catches more light, and its two plates are farther apart, so it responds faster."
+    - "**Two words to score with:** *sensitivity* (wide absorption region) and *speed* (low capacitance, drift instead of diffusion). The trade-off: too wide a layer and carriers take longer to cross."
+2026-012-q37:
+  a: |
+    When at least one dimension of a material is reduced to **1 to 100 nm**, its properties differ from those of the bulk and depend on size. There are two main reasons.
+
+    **1. Large surface-area-to-volume ratio**
+    - For a sphere, surface/volume = 3/r, so the ratio rises steeply as the size falls.
+    - A large fraction of the atoms lie **on the surface** (about 50% for a 3 nm particle; a negligible fraction in bulk).
+    - Surface atoms have **fewer neighbours and unsatisfied bonds**, so they have higher energy and are more reactive.
+    - Effects: much higher **chemical reactivity and catalytic activity**; **lower melting point** (gold melts at 1064 °C in bulk but at a few hundred degrees for particles of about 2 nm); better adsorption and sintering; changed solubility.
+
+    **2. Quantum confinement (quantum size effect)**
+    - When the particle size becomes comparable with the **de Broglie wavelength of the electron or the exciton Bohr radius**, the electrons are confined, like a particle in a box.
+    - The continuous energy bands of the bulk split into **discrete energy levels**, and the **band gap increases as the size decreases** (E ∝ 1/L²).
+    - Effects: **size-dependent colour** and light emission (CdSe quantum dots emit blue when small and red when large); changes in electrical conductivity; a metal may become a semiconductor or insulator.
+    - Confinement in one, two or three dimensions gives quantum wells, quantum wires and quantum dots.
+
+    **Other effects**
+    - **Optical:** surface plasmon resonance makes gold nanoparticles look red or purple instead of yellow.
+    - **Magnetic:** particles smaller than a single domain show **superparamagnetism**; non-magnetic bulk metals may become magnetic.
+    - **Mechanical:** fewer dislocations and many grain boundaries give greater strength and hardness (Hall-Petch effect); carbon nanotubes are far stronger than steel.
+    - **Forces:** gravity becomes unimportant; surface forces, van der Waals forces and Brownian motion dominate.
+  steps:
+    - "**Step 1. Surface-to-volume ratio of a sphere.** Surface 4πr², volume (4/3)πr³; ratio = 3/r."
+    - "**Step 2. For r = 1 cm.** 3/0.01 m = 300 per metre."
+    - "**Step 3. For r = 10 nm.** 3/10⁻⁸ m = 3 × 10⁸ per metre."
+    - "**Step 4. Compare.** The ratio is a million times larger for the nanoparticle."
+    - "**Step 5. Meaning.** For the same mass of material, a million times more surface is available for reaction. That is why a nano catalyst is so much more active."
+  more:
+    - "**In simple words:** cut a cube of sugar into finer and finer powder and it dissolves faster, because more of it is on the outside. At the nanoscale nearly everything is 'outside'. On top of that, electrons are squeezed into such a small space that their allowed energies change, and so do colour and conduction."
+    - "**Proof you can quote:** gold is yellow and inert in a ring, but red and catalytically active as nanoparticles. The red of old stained glass windows comes from gold nanoparticles."
+2026-012-q38:
+  a: |
+    **Nanolithography** is the technique of **writing or printing patterns with features smaller than about 100 nm** on a surface. It is the main **top-down** method of nanofabrication, used to make integrated circuits and nano devices.
+
+    **Principle**
+    - A substrate is coated with a radiation-sensitive film called a **resist**.
+    - Selected areas of the resist are **exposed** to radiation (light, electrons, ions or X-rays), which changes their solubility.
+    - **Development** removes either the exposed part (**positive resist**) or the unexposed part (**negative resist**), leaving a patterned resist.
+    - The pattern is then **transferred** to the substrate by etching or by depositing material.
+    - The smallest feature is limited by diffraction: **resolution ≈ k λ/NA**, so shorter wavelengths give finer patterns.
+
+    **General method (photolithography)**
+    1. **Clean** the silicon wafer and grow or deposit the layer to be patterned (e.g. SiO₂).
+    2. **Spin-coat** a thin, uniform layer of photoresist; soft-bake it.
+    3. **Align a mask** carrying the pattern and **expose** to ultraviolet light.
+    4. **Develop** to dissolve the unwanted resist; hard-bake.
+    5. **Etch** the uncovered layer (wet chemical or dry plasma etching), or deposit metal and lift off.
+    6. **Strip** the remaining resist. Repeat for each layer.
+
+    **Types**
+    - **Optical (photo) lithography:** deep UV (193 nm) with immersion; **extreme UV (13.5 nm)** for the latest chips.
+    - **Electron-beam lithography:** a focused electron beam writes directly on the resist (PMMA) without a mask; resolution below 10 nm, but slow (serial writing); used for masks and research.
+    - **X-ray lithography:** very short wavelength (about 1 nm); high resolution, but masks are difficult.
+    - **Focused ion-beam lithography:** ions write or mill directly.
+    - **Nanoimprint lithography:** a hard mould is pressed into a soft resist; cheap and fast.
+    - **Soft lithography:** a patterned elastomer (PDMS) stamp prints molecules (microcontact printing).
+    - **Scanning probe lithography:** an AFM or STM tip writes patterns; **dip-pen nanolithography** uses the tip as a pen with molecular ink.
+
+    **Applications:** microprocessors and memory chips, MEMS and NEMS, sensors, photonic crystals, quantum dot arrays and biochips.
+
+    **Limits:** diffraction, high equipment cost, and low speed for the highest-resolution methods.
+  more:
+    - "**In simple words:** it is stencil printing at a scale a thousand times finer than a hair. Spread a light-sensitive coat, shine light through a stencil, wash away the exposed part, and etch the pattern into the surface beneath."
+    - "**Memory line: 'Coat, Expose, Develop, Etch, Strip'**. To draw finer lines you need a finer 'pen': that is why the industry moved from visible light to ultraviolet, to extreme ultraviolet, and to electron beams."

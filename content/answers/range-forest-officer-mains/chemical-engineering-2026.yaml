@@ -1,0 +1,1477 @@
+2026-018-q1:
+  a: |
+    **Definitions**
+
+    | Stream | Definition | Purpose |
+    |---|---|---|
+    | **Recycle** | A stream that takes part of the material **leaving** a process unit (usually after a separator) and **returns it to the inlet** of that unit or an earlier one | To reuse unconverted reactants (higher **overall conversion**), recover catalyst or solvent, control reactor temperature by dilution, improve selectivity |
+    | **Bypass** | A stream that **skips** one or more process units: a fraction of the feed is diverted **around** the unit and mixed with its outlet | To control the composition or temperature of the final stream precisely (for example blending treated and untreated water) |
+    | **Purge** | A small stream **bled off from the recycle loop** and discarded | To prevent **build-up of inerts or impurities** that would otherwise accumulate endlessly in the loop (for example argon and methane in the ammonia synthesis loop) |
+
+    **Two conversions in a recycle system**
+    - **Single-pass conversion** = (reactant entering reactor − reactant leaving reactor) / reactant entering reactor.
+    - **Overall conversion** = (reactant in fresh feed − reactant leaving the whole process) / reactant in fresh feed.
+    - Recycle allows a **high overall conversion even when single-pass conversion is low** (equilibrium-limited or selectivity-limited reactions).
+
+    **Effect of recycle on reactor size**
+    1. **Recycle of unconverted reactant after separation (the usual plant case):** the flow through the reactor becomes (fresh feed + recycle), which is larger, but the reactor is asked for only a **low conversion per pass**, where the concentration of reactant and hence the **rate is high**. For a given production, a smaller reactor volume is needed than for achieving the same overall conversion in a single pass (where the last part of the conversion happens at very low rate or is impossible because of equilibrium). The price is larger separation and pumping or compression costs.
+    2. **Recycle of the product stream without separation (recycle reactor):** defined by the recycle ratio R = volume returned / volume leaving. Performance equation of a recycle plug flow reactor:
+
+       V / F_A0 = (R + 1) ∫ from X_Ai to X_Af of dX_A / (−r_A), where X_Ai = R X_Af / (R + 1)
+
+       - R = 0 gives **plug flow**; R → ∞ gives **mixed flow** (backmixing).
+       - For ordinary **nth-order reactions (n > 0)**, recycle dilutes the feed with product, lowers the rate and **increases the reactor volume** required.
+       - For **autocatalytic reactions**, some recycle supplies the product needed to start the reaction, and there is an **optimum recycle ratio** that gives the **minimum reactor volume**.
+
+    **In short:** recycle with separation reduces the reactor size per unit of product and raises overall conversion; simple product recycle makes a plug flow reactor behave more like a mixed reactor, which enlarges it for normal kinetics but can shrink it for autocatalytic kinetics.
+  more:
+    - |
+      **In simple words:** **recycle** is "send the leftovers back for another go". **Bypass** is "let some of the feed take a short cut around the machine". **Purge** is "open a small drain so that rubbish does not pile up in the loop".
+    - |
+      **Kitchen picture:** frying a batch of chips. Under-cooked chips are returned to the fryer (recycle). Some potatoes go straight to the plate as salad without frying (bypass). Burnt crumbs are scooped out of the oil now and then so they do not build up (purge).
+
+      **Exam hook:** recycle → raises overall conversion; purge → removes inerts; bypass → controls final composition.
+
+2026-018-q2:
+  a: |
+    **Reaction:** A → B (1 mol A gives 1 mol B). **Basis:** 1 hour, fresh feed = 100 kmol of pure A. Single-pass conversion = 30%.
+
+    - A reacted = 0.30 × 100 = **30 kmol/h**
+    - **A leaving the reactor** = 100 − 30 = **70 kmol/h**
+    - **B formed** = 30 × (1/1) = **30 kmol/h**
+    - **Total outlet flow** = 70 + 30 = **100 kmol/h** (mole fractions: A 0.70, B 0.30)
+  steps:
+    - |
+      **Step 1. Basis.**
+
+      100 kmol/h of pure A enters. No recycle is mentioned, so the reactor feed equals the fresh feed.
+    - |
+      **Step 2. A reacted.**
+
+      Conversion = moles reacted / moles fed. Moles reacted = 0.30 × 100 = 30 kmol/h.
+    - |
+      **Step 3. A leaving.**
+
+      100 − 30 = 70 kmol/h.
+    - |
+      **Step 4. B formed.**
+
+      Stoichiometry 1 : 1, so B formed = 30 kmol/h.
+    - |
+      **Step 5. Total outlet and check.**
+
+      70 + 30 = 100 kmol/h. Since one mole of A gives one mole of B, total moles are unchanged: 100 in, 100 out. Correct.
+  more:
+    - |
+      **In simple words:** out of every 100 molecules of A that go in, 30 change into B and 70 come out unchanged. Because each A makes exactly one B, the total count stays 100.
+    - |
+      **If the stoichiometry were different,** say A → 2B, then B formed = 60 and the total outlet = 130 kmol/h. Always multiply the moles reacted by the stoichiometric ratio.
+
+2026-018-q3:
+  a: |
+    An **equation of state (EOS)** relates pressure, molar volume and temperature: f(P, V, T) = 0. To be physically acceptable, any EOS must satisfy the following **limiting conditions**.
+
+    **1. Ideal gas limit**
+
+    As **P → 0** (or V → ∞) at constant T, every gas behaves ideally:
+
+    **lim (P → 0) PV/RT = 1**, that is Z → 1 and PV → RT.
+
+    **2. Critical point conditions**
+
+    The critical isotherm has a **horizontal point of inflection** at the critical point:
+
+    **(∂P/∂V) at T_c = 0** and **(∂²P/∂V²) at T_c = 0**
+
+    (and the third derivative is negative). These two conditions are used to evaluate the constants of cubic equations (van der Waals: a = 27R²T_c²/64P_c, b = RT_c/8P_c).
+
+    **3. High-pressure (incompressibility) limit**
+
+    As **P → ∞**, the volume must approach a **finite, non-zero limiting value** (the co-volume b, the volume of the molecules themselves): V → b, not zero.
+
+    **4. Mechanical stability**
+
+    For any stable single phase, **(∂P/∂V) at constant T < 0**: pressure must fall as volume increases. (Cubic equations violate this in the two-phase region, where Maxwell's equal-area rule replaces the loop by a horizontal line.)
+
+    **5. Other requirements**
+    - At high temperature and low density the equation should reduce to the **virial form**, and the second virial coefficient predicted should be reasonable; the Boyle temperature should exist.
+    - Isotherms above T_c should be smooth with a single real volume root; below T_c the equation should give three real roots (liquid, unstable, vapour) in the two-phase region.
+    - It should predict a reasonable **critical compressibility factor Z_c** (experimental values about 0.23 to 0.29; van der Waals gives 0.375, Redlich-Kwong 0.333, Peng-Robinson 0.307).
+    - Derived properties (Joule-Thomson coefficient, heat capacities, fugacity) should be thermodynamically consistent, and P, V and T must stay positive.
+  more:
+    - |
+      **In simple words:** any formula claiming to describe real gases must pass a few common-sense tests. At very low pressure it must turn into the ideal gas law. At the critical point its curve must flatten in a special way. When squeezed without limit, the gas cannot shrink to nothing because molecules have size. And squeezing must always raise the pressure.
+    - |
+      **The two most quoted conditions:** (1) PV = RT as P → 0; (2) (∂P/∂V)_Tc = (∂²P/∂V²)_Tc = 0 at the critical point.
+
+      **Test on van der Waals:** as V → ∞ the terms a/V² and b vanish, leaving PV = RT. Passes.
+
+2026-018-q4:
+  a: |
+    **Definition**
+
+    For a solution with total extensive property **M^t = nM** (volume, enthalpy, entropy, Gibbs energy, and so on), the **partial molar property of component i** is
+
+    **M̄ᵢ = [∂(nM)/∂nᵢ] at constant T, P and all other mole numbers nⱼ (j ≠ i)**
+
+    It is the **change in the total property of the solution when one mole of component i is added to a very large quantity of the solution** (so that the composition does not change) at constant temperature and pressure. It is an **intensive** property and depends on T, P and composition.
+
+    **Key relations**
+    - **Summability:** nM = Σ nᵢ M̄ᵢ, or M = Σ xᵢ M̄ᵢ. The solution property is the mole-fraction-weighted sum of partial molar properties, not of pure-component properties.
+    - **Gibbs-Duhem equation:** at constant T and P, Σ xᵢ dM̄ᵢ = 0. Partial properties are not independent; if one rises another must fall.
+    - **Chemical potential:** the partial molar Gibbs energy, μᵢ = Ḡᵢ.
+    - For a binary: M̄₁ = M + x₂ (dM/dx₁); M̄₂ = M − x₁ (dM/dx₁) (method of tangent intercepts).
+
+    **Physical significance**
+    1. A molecule in a mixture is surrounded by unlike neighbours, so its **contribution to the mixture's property differs from its property as a pure substance**. The partial molar property is the **effective molar property of the component as it exists in the solution**.
+    2. It shows how the total property is **shared among the components**.
+    3. **Non-ideality:** for an ideal solution, V̄ᵢ = Vᵢ and H̄ᵢ = Hᵢ (pure values). Differences M̄ᵢ − Mᵢ measure molecular interactions and give the property change of mixing: ΔM = Σ xᵢ (M̄ᵢ − Mᵢ).
+    4. **Classic example:** mixing 50 mL of ethanol with 50 mL of water gives about 96 to 97 mL, not 100 mL. In a dilute solution the partial molar volume of ethanol is about 54 cm³/mol against 58 cm³/mol for pure ethanol.
+    5. **Chemical potential** governs **phase equilibrium** (μᵢ equal in all phases) and **chemical reaction equilibrium**, so partial molar properties are central to distillation, absorption and reaction calculations.
+    6. A partial molar property can even be **negative** (for example the partial molar volume of MgSO₄ in very dilute aqueous solution), which shows it is a property of the mixture, not literally "the volume of the solute".
+  more:
+    - |
+      **In simple words:** when you add a spoon of salt to a bucket of brine, by how much does the bucket's volume (or energy) change, per mole added? That number is the partial molar volume (or enthalpy). It tells what each ingredient really contributes inside the mixture, which is not the same as what it had when it was alone.
+    - |
+      **Crowded-room picture:** a person joining a crowd may take up less space than when standing alone, because people squeeze together. The "space actually added" by that person is their partial molar volume.
+
+      **Three things to write:** the derivative definition at constant T, P, nⱼ; the summability rule; Gibbs-Duhem.
+
+2026-018-q5:
+  a: |
+    A **Newtonian fluid** obeys τ = μ (du/dy) with constant viscosity. **Non-Newtonian fluids** do not: their apparent viscosity changes with shear rate or with time.
+
+    **Power-law (Ostwald-de Waele) model:** τ = K (du/dy)ⁿ; apparent viscosity μ_app = K (du/dy)ⁿ⁻¹.
+
+    | Type | Rheological behaviour | Model | Examples |
+    |---|---|---|---|
+    | **1. Bingham plastic** | Behaves as a solid until a **yield stress τ₀** is exceeded; then flows with a linear (Newtonian-like) relation | τ = τ₀ + μ_p (du/dy) | Toothpaste, drilling mud, sewage sludge, tomato ketchup, paints |
+    | **2. Pseudoplastic (shear-thinning)** | Apparent viscosity **decreases** as shear rate increases; no yield stress; the commonest type | τ = K (du/dy)ⁿ, **n < 1** | Polymer solutions and melts, blood, paper pulp, rubber latex, mayonnaise |
+    | **3. Dilatant (shear-thickening)** | Apparent viscosity **increases** as shear rate increases | τ = K (du/dy)ⁿ, **n > 1** | Concentrated starch (corn flour) suspension, wet beach sand, quicksand, some PVC pastes |
+    | **4. Thixotropic** (time-dependent) | Apparent viscosity **decreases with time** under constant shear and recovers on rest | Hysteresis loop on the flow curve | Paints, printing inks, yoghurt, bentonite drilling fluids, some greases |
+    | **5. Rheopectic** (time-dependent) | Apparent viscosity **increases with time** under constant shear | Hysteresis loop (reverse direction) | Gypsum paste, some bentonite sols, printer inks, synovial-type lubricants |
+    | 6. Viscoelastic | Shows both viscous flow and **elastic recovery** (die swell, rod climbing) | Maxwell, Kelvin-Voigt models | Polymer melts, bread dough, egg white, bitumen |
+    | 7. Herschel-Bulkley (yield pseudoplastic) | Has a yield stress, then shear-thins | τ = τ₀ + K (du/dy)ⁿ | Clay slurries, fruit purées |
+
+    **Flow curve (shear stress against shear rate):** Newtonian is a straight line through the origin; Bingham is a straight line with an intercept τ₀; pseudoplastic is a curve concave downward through the origin; dilatant is concave upward through the origin.
+
+    **Engineering relevance:** pumping power, pipe sizing, mixing and coating operations all need the apparent viscosity at the actual shear rate; the generalised (Metzner-Reed) Reynolds number is used for power-law fluids.
+  more:
+    - |
+      **In simple words:** water flows the same way however fast you stir it. Many everyday fluids do not. Ketchup refuses to move until you shake it hard (Bingham). Paint thins when brushed (shear-thinning). Wet corn flour turns almost solid when hit (shear-thickening). Yoghurt gets runnier the longer you stir (thixotropic).
+    - |
+      **Memory hook:** **P**seudoplastic = **P**aint thins; **D**ilatant = **D**ough of corn starch thickens; **B**ingham = **B**rush your teeth (toothpaste needs a squeeze); **T**hixotropic = **T**hins with **T**ime; **R**heopectic = **R**ises with time.
+
+      **n in one line:** n < 1 thinning, n = 1 Newtonian, n > 1 thickening.
+
+2026-018-q6:
+  a: |
+    **Basic Bernoulli equation** (ideal, incompressible, steady flow along a streamline, no friction, no shaft work):
+
+    P/ρg + V²/2g + z = constant
+
+    Each term is energy per unit weight (a **head**, in metres): pressure head, velocity head, elevation head.
+
+    **Extended (engineering) Bernoulli equation** between section 1 (upstream) and section 2 (downstream) of a real flow system:
+
+    **P₁/ρg + α₁V₁²/2g + z₁ + h_p = P₂/ρg + α₂V₂²/2g + z₂ + h_f (+ h_t)**
+
+    or, per unit mass:
+
+    P₁/ρ + α₁V₁²/2 + gz₁ + η W_p = P₂/ρ + α₂V₂²/2 + gz₂ + h_f′
+
+    **Added terms**
+
+    **1. Pump work (h_p)**
+    - A pump **adds mechanical energy** to the fluid, so the term appears on the **inlet side**.
+    - h_p = head developed by the pump = η W_p / g, where W_p is the shaft work per unit mass and η the pump efficiency (the lost part becomes heat through friction inside the pump).
+    - **Power delivered to the fluid** = ρ g Q h_p; **shaft (brake) power** = ρ g Q h_p / η.
+    - A turbine removes energy, so its head h_t appears on the outlet side.
+
+    **2. Head loss (h_f)**
+    - Real fluids are viscous; **mechanical energy is irreversibly converted into heat** by fluid friction. This loss appears on the **outlet side**, and is always positive.
+    - **Major (skin friction) loss** in straight pipe, by the Darcy-Weisbach equation: h_f = f (L/D) V²/2g (Darcy friction factor f; with the Fanning factor, 4f(L/D)V²/2g). For laminar flow f = 64/Re; for turbulent flow f comes from the Moody chart or Colebrook equation.
+    - **Minor (form friction) losses** in fittings, valves, bends, sudden expansions and contractions: h = K V²/2g (or through equivalent lengths). Sudden expansion: (V₁ − V₂)²/2g; entrance about 0.5 V²/2g; exit V²/2g.
+    - Total h_f = Σ major + Σ minor.
+
+    **3. Kinetic energy correction factor (α)**
+    - Accounts for the non-uniform velocity profile: α = 2 for laminar flow, about 1.05 for turbulent flow (usually taken as 1).
+
+    **Uses:** finding the pump head and power required for a piping system, the flow rate obtained from a given head, the pressure at any point, and the system curve for matching with the pump curve.
+
+    **Example:** to lift water 20 m through a pipe with 5 m of friction loss between two open tanks (pressures and velocities equal): h_p = 20 + 5 = 25 m.
+  more:
+    - |
+      **In simple words:** Bernoulli's equation is an energy account for flowing liquid. The ideal version says energy only changes form (pressure, speed, height). The extended version adds two real-life entries: a **deposit** from the pump, and a **withdrawal** taken by friction in pipes and fittings.
+    - |
+      **Bank picture:** energy at point 1 + pump deposit = energy at point 2 + friction charges.
+
+      **Sign rule:** pump head on the left (adds), losses and turbine head on the right (remove). Everything in metres of fluid.
+
+2026-018-q7:
+  a: |
+    **Subsieve particles** are finer than the smallest practical sieve opening (about **38 to 45 μm**; 400 mesh). Sieving fails for them because of blinding and agglomeration, so other methods are used.
+
+    **Method 1: Sedimentation (gravity settling) methods, for example the Andreasen pipette**
+
+    - **Principle:** in a dilute suspension, particles settle at their **terminal velocity given by Stokes' law**:
+
+      u_t = d² (ρ_p − ρ) g / (18 μ)
+
+      so larger particles settle faster. A particle of diameter d falls a height h in time t = h/u_t.
+    - **Procedure:** a dilute (about 1% by volume), well-dispersed suspension is placed in a graduated cylinder at constant temperature. Using a **pipette fixed at a known depth h**, small samples (10 mL) are withdrawn at increasing times. Each sample is dried and weighed.
+    - **Interpretation:** at time t, all particles larger than d = √[18 μ h / ((ρ_p − ρ) g t)] have already fallen below the pipette tip. So the concentration in the sample relative to the initial concentration gives the **cumulative mass fraction finer than d**.
+    - **Range:** about 1 to 60 μm. Variants: sedimentation balance, hydrometer method, photo- and X-ray sedimentation, and **centrifugal sedimentation** for particles below 1 μm.
+    - **Limitations:** slow; requires laminar settling (Re < about 0.3), dispersed non-flocculated particles, known density; gives the Stokes (equivalent spherical) diameter.
+
+    **Method 2: Elutriation**
+
+    - **Principle:** particles are classified by an **upward-flowing fluid** (air or water). Particles whose terminal settling velocity is **less than the upward fluid velocity are carried over**; larger ones settle.
+    - **Procedure:** the sample is placed in a series of vertical tubes of **increasing diameter** (so decreasing velocity), or the fluid velocity in one tube is increased in steps. The fraction collected at each velocity is weighed; each velocity corresponds, through Stokes' law, to a cut size.
+    - **Range:** about 5 to 100 μm (air elutriators such as the Roller analyser; water elutriators).
+    - **Limitations:** the velocity profile across the tube is not uniform, so the cut is not sharp; time-consuming.
+
+    **Other methods (brief)**
+    - **Microscopy** (optical 1 to 150 μm; electron microscopy down to nanometres): direct counting and measurement, gives a number distribution and shape.
+    - **Coulter counter (electrical sensing zone):** particles in an electrolyte pass through a small orifice and change its electrical resistance; pulse height is proportional to particle volume.
+    - **Laser diffraction:** small particles scatter light at larger angles; fast and now the industrial standard (0.1 to 3000 μm).
+    - **Permeability (Blaine, Fisher sub-sieve sizer) and gas adsorption (BET):** give specific surface and mean size, not the full distribution.
+  more:
+    - |
+      **In simple words:** for very fine powders, sieves clog, so we let nature sort the grains. Stir the powder in water and wait: big grains sink fast, tiny ones stay up for a long time. Sampling at a fixed depth at different times tells how much of the powder is finer than each size (sedimentation). Or blow or pump fluid upward: only grains light enough are carried out at each speed (elutriation).
+    - |
+      **Both methods rest on Stokes' law:** settling speed ∝ d². A 10 μm particle settles 100 times slower than a 100 μm particle.
+
+      **Contrast in one line:** sedimentation = still fluid, moving particles; elutriation = moving fluid, particles sorted by whether they can resist it.
+
+2026-018-q8:
+  a: |
+    | Aspect | **Free settling** | **Hindered settling** |
+    |---|---|---|
+    | **Definition** | Settling of a particle in a fluid when it is **far enough from other particles and from the container walls** that its fall is not affected by them | Settling in which the motion of a particle is **impeded by neighbouring particles** (and walls) |
+    | **Concentration of solids** | Dilute suspensions: below about **0.1 to 1% by volume**; particle-to-wall distance at least 10 to 20 diameters | Concentrated suspensions and slurries: above about 1% by volume |
+    | **Particle interaction** | None; each particle settles independently | Particles collide and interfere; fluid displaced by settling particles must flow **upward through the gaps**, opposing the others |
+    | **Settling velocity** | Equals the **terminal velocity** of a single particle. Stokes' law (Re < 1): u_t = d²(ρ_p − ρ)g / 18μ; Newton's law at high Re | **Lower** than the free terminal velocity; decreases as concentration rises. Richardson-Zaki: **u = u_t εⁿ** (ε = voidage; n ≈ 4.65 in the Stokes range, 2.4 in the Newton range) |
+    | **Effective fluid properties** | Density and viscosity of the **pure fluid** | Effective **density and viscosity of the suspension** (both higher), which increase buoyancy and drag |
+    | **Velocity gradients** | Only around the single particle | Steeper gradients around each particle because of close neighbours, giving more drag |
+    | **Behaviour of different sizes** | Each size settles at its own rate: good **classification** by size and density | Particles tend to settle **together as a mass** with a sharp interface (zone settling); small particles are dragged down by large ones; classification is poor but separation of different **densities** is sharper |
+    | **Examples / equipment** | Gravity settling chambers, classifiers working on dilute pulps, elutriation, sedimentation analysis | **Thickeners**, clarifiers handling sludge, hindered-settling classifiers, jigs, batch sedimentation tests (Kynch theory) |
+  more:
+    - |
+      **In simple words:** free settling is one skydiver falling alone through open sky. Hindered settling is a dense crowd trying to go down a staircase at once: everyone gets in everyone else's way, and the air (fluid) being pushed up between them slows them further.
+    - |
+      **Number feel with Richardson-Zaki:** at 30% solids by volume (ε = 0.7), u = u_t × 0.7^4.65 ≈ 0.19 u_t. The particles fall at only about one-fifth of their free speed.
+
+      **Three reasons for slowing:** upward return flow of displaced liquid, higher apparent viscosity, higher apparent density.
+
+2026-018-q9:
+  a: |
+    **Assumptions**
+    1. The two plates are **infinite, parallel** and opaque, so all radiation leaving one reaches the other (view factor = 1).
+    2. Surfaces are **grey and diffuse**; steady state.
+    3. The shield is **very thin** and of high conductivity, so both of its faces are at the same temperature T₃ (no conduction resistance).
+    4. **All surfaces, including both faces of the shield, have the same emissivity ε** (for black surfaces ε = 1).
+    5. No convection or conduction in the gap (evacuated or non-participating medium).
+
+    **Without a shield**
+
+    Net heat flux between plate 1 (T₁) and plate 2 (T₂):
+
+    **q₀ = σ (T₁⁴ − T₂⁴) / (1/ε + 1/ε − 1) = σ (T₁⁴ − T₂⁴) / (2/ε − 1)**
+
+    **With one shield** at temperature T₃
+
+    - Plate 1 to shield: q₁₃ = σ (T₁⁴ − T₃⁴) / (2/ε − 1)
+    - Shield to plate 2: q₃₂ = σ (T₃⁴ − T₂⁴) / (2/ε − 1)
+
+    At steady state the shield neither stores nor generates heat, so q₁₃ = q₃₂ = q:
+
+    T₁⁴ − T₃⁴ = T₃⁴ − T₂⁴, hence **T₃⁴ = (T₁⁴ + T₂⁴)/2**
+
+    Substituting:
+
+    q = σ [T₁⁴ − (T₁⁴ + T₂⁴)/2] / (2/ε − 1) = **½ σ (T₁⁴ − T₂⁴) / (2/ε − 1)**
+
+    **q = q₀ / 2.** Proved.
+
+    **Resistance view:** without the shield there are 3 resistances (two surface, one space) totalling (2/ε − 1). The shield adds an identical set, doubling the total resistance, so the heat flow halves.
+
+    **Generalisation:** with **N shields** of the same emissivity, **q = q₀ / (N + 1)**. If the shield has a lower emissivity than the plates, the reduction is much greater.
+  steps:
+    - |
+      **Step 1. Heat flux without the shield.**
+
+      For infinite parallel grey plates of emissivity ε: q₀ = σ(T₁⁴ − T₂⁴)/(2/ε − 1).
+    - |
+      **Step 2. Insert the shield.**
+
+      The shield at T₃ sees plate 1 on one side and plate 2 on the other. Each gap is again a pair of parallel plates with the same emissivities.
+    - |
+      **Step 3. Write the two fluxes.**
+
+      q₁₃ = σ(T₁⁴ − T₃⁴)/(2/ε − 1); q₃₂ = σ(T₃⁴ − T₂⁴)/(2/ε − 1).
+    - |
+      **Step 4. Steady state.**
+
+      q₁₃ = q₃₂ gives T₃⁴ = (T₁⁴ + T₂⁴)/2.
+    - |
+      **Step 5. Substitute back.**
+
+      q = σ(T₁⁴ − T₂⁴)/[2(2/ε − 1)] = q₀/2.
+    - |
+      **Step 6. Check with numbers.**
+
+      Black plates at 800 K and 400 K: T₃⁴ = (4096 + 256) × 10⁸/2, so T₃ = 683 K, between the two as expected. q₀ = 5.67 × (8⁴ − 4⁴) = 21,773 W/m²; with the shield q = 5.67 × (8⁴ − 6.83⁴) ≈ 10,886 W/m², exactly half.
+  more:
+    - |
+      **In simple words:** hold a thin sheet of foil between a fire and your face. The foil heats up and re-radiates, but it sends heat **both ways**, back to the fire as well as on to you. So only half of the original heat flow gets through. Two sheets would pass a third, three sheets a quarter.
+    - |
+      **Why real shields are shiny:** a polished shield (low emissivity) is far better than the proof suggests. With plates at ε = 0.8 and a shield at ε = 0.05, the flow drops to about 1/27 of the original. This is the principle of multilayer insulation in cryogenic tanks, spacecraft and thermos flasks.
+
+2026-018-q10:
+  a: |
+    **Composite wall in series** (area A = 25 m²):
+
+    | Layer | Thickness L (m) | k (W/m·K) | Resistance R = L/(kA) (K/W) |
+    |---|---|---|---|
+    | Refractory lining (hot side) | 0.05 | 2.0 | 0.05/(2 × 25) = **0.001** |
+    | Brick | 0.25 | 0.5 | 0.25/(0.5 × 25) = **0.020** |
+    | **Total** | | | **0.021** |
+
+    **Heat loss rate**
+
+    Q = (T_hot − T_cold) / ΣR = (700 − 100) / 0.021 = **28,571 W ≈ 28.6 kW**
+
+    **Heat lost per day**
+
+    28,571 W × 86,400 s = **2.47 × 10⁹ J ≈ 2469 MJ per day** (about 686 kWh)
+
+    **Interface temperature**
+
+    T_i = 700 − Q × R_refractory = 700 − 28,571 × 0.001 = **671.4 °C**
+
+    (Check from the brick side: 100 + 28,571 × 0.020 = 671.4 °C.)
+  steps:
+    - |
+      **Step 1. Resistance of the refractory lining.**
+
+      R₁ = L/(kA) = 0.05/(2 × 25) = 0.001 K/W.
+    - |
+      **Step 2. Resistance of the brick.**
+
+      R₂ = 0.25/(0.5 × 25) = 0.020 K/W.
+    - |
+      **Step 3. Heat flow rate.**
+
+      Q = ΔT/(R₁ + R₂) = 600/0.021 = 28,571 W.
+    - |
+      **Step 4. Heat lost in one day.**
+
+      One day = 24 × 3600 = 86,400 s. Energy = 28,571 × 86,400 = 2.469 × 10⁹ J = 2469 MJ.
+    - |
+      **Step 5. Interface temperature.**
+
+      Drop across the lining = Q R₁ = 28.6 °C. T_i = 700 − 28.6 = 671.4 °C.
+    - |
+      **Step 6. Check.**
+
+      Drop across the brick = Q R₂ = 571.4 °C; 671.4 − 571.4 = 100 °C. Correct. The brick takes 95% of the temperature drop because it has 95% of the resistance.
+  more:
+    - |
+      **In simple words:** heat flowing through layered walls is like current through resistors in series. Add the resistances, divide the temperature difference by the total to get the heat flow, and then each layer's temperature drop is "heat flow × its own resistance".
+    - |
+      **Insight:** the thin refractory lining here conducts well (k = 2), so it hardly insulates; its job is to **withstand** the high temperature. The brick, a poorer conductor, does the insulating.
+
+      **Unit reminder:** a temperature **difference** is the same in °C and K, so no conversion is needed.
+
+2026-018-q11:
+  a: |
+    **Why LMTD and not the arithmetic mean**
+
+    - In a heat exchanger the temperature difference between the hot and cold fluids **changes continuously along the length**: ΔT₁ at one end, ΔT₂ at the other.
+    - The local heat flux is dq = U ΔT dA. Because heat transfer itself changes the fluid temperatures, ΔT falls **exponentially**, not linearly, along the exchanger (d(ΔT)/ΔT is proportional to dA).
+    - Integrating over the whole area gives exactly
+
+      **Q = U A ΔT_lm, with ΔT_lm = (ΔT₁ − ΔT₂) / ln(ΔT₁/ΔT₂)**
+
+      So the **log mean** is the **true average driving force** that arises from the energy balance; it is not an arbitrary choice.
+    - The **arithmetic mean** (ΔT₁ + ΔT₂)/2 assumes a linear variation and is **always larger** than the LMTD. Using it **over-estimates** the driving force and so **under-sizes** the exchanger. The error is small (under about 4%) only if ΔT₁/ΔT₂ < 2; for a ratio of 10 it is about 40%.
+
+    **Example:** ΔT₁ = 100 °C, ΔT₂ = 10 °C. AMTD = 55 °C; LMTD = 90/ln 10 = 39.1 °C.
+
+    **Conditions under which the LMTD method is applicable**
+    1. **Steady state** operation.
+    2. **Constant overall heat transfer coefficient U** along the exchanger.
+    3. **Constant specific heats and flow rates** of both fluids.
+    4. **No phase change in part of the exchanger only**: either pure sensible heating/cooling throughout, or isothermal phase change throughout (no change from sensible to latent midway).
+    5. **Negligible heat loss** to the surroundings and negligible axial conduction.
+    6. **True parallel or counter flow.** For multipass and cross-flow exchangers a **correction factor F** is applied: Q = U A F ΔT_lm (counter-flow basis).
+    7. Uniform temperature of each fluid over any cross-section.
+
+    **Limitation (any one)**
+    - It needs **all four terminal temperatures**. For a **rating problem** (given exchanger, unknown outlet temperatures) it requires **trial-and-error iteration**; the effectiveness-NTU method is then preferred.
+    - Others: not valid when U or the specific heats vary strongly (the exchanger must then be divided into zones); becomes indeterminate when ΔT₁ = ΔT₂ (then ΔT_lm = ΔT₁); the correction factor F becomes unreliable when it falls below about 0.75.
+  more:
+    - |
+      **In simple words:** along a heat exchanger the two fluids start far apart in temperature and end up close. Most heat moves where the gap is big, little where it is small. A simple average of the two end gaps pretends the gap shrinks in a straight line; in reality it shrinks quickly at first and then slowly. The log mean is the honest average for that kind of curve.
+    - |
+      **Remember:** LMTD ≤ AMTD always, with equality only when the two end differences are equal.
+
+      **Why counter-flow is better:** for the same terminal temperatures its LMTD is larger than for parallel flow, so less area is needed.
+
+2026-018-q12:
+  a: |
+    **Thermal boundary layer**
+
+    When a fluid at free-stream temperature T∞ flows over a plate at a different temperature T_s, the fluid touching the plate takes the plate's temperature (no temperature jump). The temperature then changes from T_s at the wall to T∞ some distance away. The thin region near the surface in which this **temperature gradient exists** is the **thermal boundary layer**. Its thickness δ_t is defined as the distance from the wall where
+
+    (T_s − T) / (T_s − T∞) = 0.99
+
+    **Physical significance**
+    1. **Almost the entire resistance to heat transfer lies within this layer.** Outside it the fluid is at uniform temperature.
+    2. At the wall the fluid is at rest (no slip), so heat leaves the surface by **pure conduction** through the fluid: q = −k_f (∂T/∂y) at y = 0. Equating with Newton's law of cooling gives
+
+       **h = −k_f (∂T/∂y) at wall / (T_s − T∞) ≈ k_f / δ_t**
+
+       So a **thin thermal boundary layer means a steep gradient and a high heat transfer coefficient**.
+    3. δ_t **grows along the plate**, so the local h **decreases** with distance from the leading edge in laminar flow (h_x ∝ x^(−½)). When the flow becomes turbulent, mixing thins the effective conduction layer and h rises sharply.
+    4. It is the thermal counterpart of the **hydrodynamic (velocity) boundary layer** of thickness δ, in which velocity rises from 0 to 0.99 u∞ and which governs **friction**.
+
+    **Role of the Prandtl number**
+
+    **Pr = ν/α = μ c_p / k = (momentum diffusivity) / (thermal diffusivity)**
+
+    It compares how fast momentum and heat diffuse through the fluid, and therefore fixes the **relative thickness** of the two layers. For laminar flow over a flat plate:
+
+    **δ / δ_t ≈ Pr^(1/3)**
+
+    | Prandtl number | Fluids | Relative thickness |
+    |---|---|---|
+    | **Pr ≪ 1** (0.004 to 0.03) | Liquid metals (mercury, sodium) | Heat diffuses much faster than momentum: **δ_t ≫ δ** |
+    | **Pr ≈ 1** (0.7 to 1) | Gases (air 0.71) | **δ_t ≈ δ**; velocity and temperature profiles are similar (Reynolds analogy) |
+    | **Pr ≫ 1** (7 for water; 100 to 40,000 for oils) | Water, oils, glycerine | Momentum diffuses faster: **δ_t ≪ δ** |
+
+    **Effect on the heat transfer coefficient**
+    - Laminar flat plate: **Nu_x = h_x x / k = 0.332 Re_x^(1/2) Pr^(1/3)**; turbulent: Nu_x = 0.0296 Re_x^(4/5) Pr^(1/3).
+    - For a given Reynolds number, the **Nusselt number increases with Pr** (as Pr^(1/3)): a high-Pr fluid has a thin thermal layer relative to the velocity layer and hence a steep wall temperature gradient.
+    - The actual value of **h = Nu k/x also depends on the fluid's conductivity k**. Liquid metals have low Pr and low Nu but very high k, so their h is very large; oils have high Nu but low k and high viscosity (low Re).
+  more:
+    - |
+      **In simple words:** next to a hot plate there is a thin "blanket" of fluid in which the temperature changes from the plate's value to the stream's value. All the difficulty of getting heat into the fluid is in crossing that blanket. A thin blanket means fast heat transfer. The Prandtl number tells whether the heat blanket is thicker or thinner than the similar blanket for speed.
+    - |
+      **Three anchors:** liquid metals Pr ≈ 0.01 (thermal layer much thicker), air Pr ≈ 0.7 (about equal), oils Pr ≈ 1000 (thermal layer much thinner).
+
+      **Formula to quote:** δ/δ_t = Pr^(1/3) and Nu_x = 0.332 Re_x^(1/2) Pr^(1/3).
+
+2026-018-q13:
+  a: |
+    **Film theory (Whitman, 1923)**
+    - Assumes a **stagnant fluid film** of fixed thickness δ next to the interface; all the resistance lies in it.
+    - Transfer through the film is by **steady-state molecular diffusion**; the concentration profile is a straight line.
+    - **k_c = D / δ**, so k ∝ **D¹**.
+
+    **Penetration theory (Higbie, 1935)**
+    - Assumes turbulent **eddies bring fresh elements of bulk fluid to the interface**, where each stays for a short, equal **exposure (contact) time t_c**, and is then replaced.
+    - During the exposure, solute **penetrates** the element by **unsteady-state diffusion** (as into a semi-infinite medium); the element never reaches a steady linear profile.
+    - Instantaneous flux N(t) = (c_i − c_b) √(D / πt); averaged over the contact time:
+
+      **k_c = 2 √(D / (π t_c))**, so k ∝ **D^0.5**.
+
+    **Why penetration theory predicts higher coefficients: physical reasoning**
+
+    1. **Steeper concentration gradient at the interface.** When a fresh element of bulk concentration first touches the interface, the concentration changes from c_i to c_b over an extremely thin layer. The gradient, and hence the flux, is **very large at short times** (theoretically infinite at t = 0) and decays as 1/√t. The film model has only the gentler, fixed gradient (c_i − c_b)/δ at all times.
+    2. **Transient versus steady state.** A transient diffusion process always starts faster than the steady state it would eventually reach. Since the exposure time is short, the element is replaced **before** the gradient relaxes to the steady film value. The time-averaged flux is therefore higher.
+    3. **Accumulation.** In unsteady diffusion, solute entering at the interface is also **stored** in the element (raising its concentration), not just passed through. The interface must supply both, so the interfacial flux exceeds the steady through-flux.
+    4. **Surface renewal by convection.** Penetration theory includes the effect of **bulk motion (eddies) sweeping away the saturated fluid** and replacing it with fresh fluid, which the stagnant-film picture ignores. The effective "diffusion depth" √(πD t_c)/2 is smaller than a stagnant film would be.
+    5. **Comparison:** putting the two expressions together, k_pen/k_film = 2δ/√(πD t_c). The film gives the same coefficient only if the exposure time is as long as t_c = 4δ²/(πD), the time for the profile to develop fully. In real turbulent contactors t_c is much shorter than this, so k_pen > k_film.
+
+    **Experimental support:** measured coefficients vary as **D^0.5 to D^0.67**, closer to penetration theory (and to Danckwerts' surface-renewal theory, k = √(D s)) than to the D¹ of the film theory. The film theory remains useful for its simplicity and for mass transfer with chemical reaction.
+  more:
+    - |
+      **In simple words:** film theory imagines a fixed, still layer that the solute must slowly cross, like walking through a waiting room. Penetration theory imagines fresh packets of liquid constantly arriving at the surface, grabbing solute greedily while they are still "empty", and being swept away before they fill up. Fresh packets absorb fastest, so the average rate is higher.
+    - |
+      **Sponge picture:** a dry sponge soaks up water fastest in the first instant. If you keep replacing it with a new dry sponge every second, you collect far more water than with one sponge left lying there. Penetration theory is the "keep replacing the sponge" model.
+
+      **Hook:** film → k ∝ D; penetration → k ∝ √D.
+
+2026-018-q14:
+  a: |
+    **Reflux ratio R = L/D** = (liquid returned to the column from the condenser) / (distillate withdrawn).
+
+    The rectifying operating line is y = [R/(R + 1)] x + x_D/(R + 1). Its slope R/(R + 1) increases with R, moving the line **away from the equilibrium curve** and towards the diagonal.
+
+    **Two limits**
+    - **Minimum reflux R_min:** the operating line touches the equilibrium curve (a **pinch**); the driving force is zero there and an **infinite number of stages** is needed.
+    - **Total reflux (R = ∞):** no product is withdrawn; operating lines coincide with the diagonal; the **minimum number of stages N_min** is needed (Fenske equation).
+
+    **(a) Effect on the number of theoretical stages**
+    - A higher R gives each stage a **larger driving force** (bigger steps between the operating line and the equilibrium curve on the McCabe-Thiele diagram), so **fewer stages** are needed for the same separation.
+    - The number of stages falls **steeply just above R_min** and then levels off towards N_min. Lower R means more stages and a **taller column**.
+    - (Gilliland's correlation relates (N − N_min)/(N + 1) to (R − R_min)/(R + 1).)
+
+    **(b) Effect on energy requirement**
+    - Vapour flow in the column V = (R + 1) D. All of this vapour must be **generated in the reboiler** and **condensed in the condenser**.
+    - So **reboiler heat duty (steam) and condenser duty (cooling water) increase almost in proportion to (R + 1)**. Higher reflux means higher **operating cost**.
+    - Larger vapour and liquid loads also need a **larger column diameter** and bigger condenser and reboiler.
+
+    **(c) Effect on product purity**
+    - For a **column with a fixed number of trays**, raising the reflux ratio enriches the vapour more at each stage, so the distillate becomes **purer** (higher x_D) and the bottoms leaner: better separation, at the cost of more energy and less product per unit of energy.
+    - Lowering the reflux in an existing column **reduces purity**.
+    - Purity gains show diminishing returns as R becomes large, approaching the limit set by total reflux.
+
+    **Trade-off: optimum reflux ratio**
+    - Low R: many trays (high fixed cost), low energy cost. High R: few trays but high energy cost and larger diameter.
+    - Total annual cost passes through a minimum at the **optimum reflux ratio**, usually **1.1 to 1.5 times R_min**.
+  more:
+    - |
+      **In simple words:** reflux is the condensed liquid poured back down the column to wash the rising vapour again. More reflux means better washing on every tray: you need fewer trays, or get purer product from the trays you have. But every extra drop sent back must be boiled again, so the fuel bill rises.
+    - |
+      **Summary line for the exam:** as R ↑ → stages ↓, purity ↑ (fixed column), energy ↑, diameter ↑.
+
+      **Two anchors:** R_min ↔ infinite stages, minimum energy; total reflux ↔ minimum stages, no product.
+
+2026-018-q15:
+  a: |
+    **Two-film (two-resistance) theory**
+
+    When a solute A transfers from a gas to a liquid, it crosses a gas film and a liquid film in series, with equilibrium at the interface (y_i = m x_i, or p_i = H c_i).
+
+    Flux: **N_A = k_y (y − y_i) = k_x (x_i − x) = K_y (y − y\*) = K_x (x\* − x)**
+
+    Adding the resistances:
+
+    **1/K_y = 1/k_y + m/k_x** and **1/K_x = 1/(m k_y) + 1/k_x**
+
+    (in pressure-concentration units: 1/K_G = 1/k_G + H/k_L and 1/K_L = 1/(H k_G) + 1/k_L)
+
+    Here m (or H) is the slope of the equilibrium line: **small m means a very soluble gas; large m means a sparingly soluble gas**.
+
+    | Aspect | **Gas-phase (gas-film) controlled** | **Liquid-phase (liquid-film) controlled** |
+    |---|---|---|
+    | **Solubility of the gas** | **Highly soluble** gas: m (or H) is **small** | **Sparingly soluble** gas: m (or H) is **large** |
+    | **Dominant resistance** | m/k_x ≪ 1/k_y, so the liquid-film resistance is negligible | 1/(m k_y) ≪ 1/k_x, so the gas-film resistance is negligible |
+    | **Equation** | **1/K_y ≈ 1/k_y, that is K_y ≈ k_y** (K_G ≈ k_G) | **1/K_x ≈ 1/k_x, that is K_x ≈ k_x** (K_L ≈ k_L) |
+    | **Interface condition** | Interface liquid composition is nearly the bulk liquid: x_i ≈ x, so y_i ≈ y\*. Most of the concentration drop is in the **gas** film | Interface gas composition is nearly the bulk gas: y_i ≈ y, so x_i ≈ x\*. Most of the drop is in the **liquid** film |
+    | **Fraction of resistance in gas phase** | (1/k_y)/(1/K_y) close to 1 | Close to 0 |
+    | **How to increase the rate** | Increase **gas-side** turbulence and velocity; disperse the **liquid** as drops in the gas | Increase **liquid-side** turbulence; disperse the **gas** as bubbles in the liquid; add a chemical reaction in the liquid |
+    | **Suitable equipment** | **Spray towers, packed towers**, venturi scrubbers | **Bubble columns, tray towers, agitated vessels** |
+    | **Examples** | Absorption of **NH₃ or HCl in water**, SO₃ in sulphuric acid, evaporation of water into air | Absorption of **O₂, CO₂, H₂ or Cl₂ in water**, desorption of oxygen from water |
+
+    **Intermediate case:** for gases of moderate solubility (SO₂ in water), **both resistances matter** and the full equation must be used.
+  more:
+    - |
+      **In simple words:** a gas molecule entering a liquid must pass two gates in a row: one on the gas side, one on the liquid side. If the liquid eagerly swallows the gas (very soluble), the queue forms at the **gas gate**. If the liquid can hold very little (poorly soluble), the queue forms at the **liquid gate**. The slower gate "controls" the rate.
+    - |
+      **Hook:** **A**mmonia in water = g**A**s-film controlled; **O**xygen in water = liquid-film c**O**ntrolled.
+
+      **Design rule:** always stir or disperse the phase that holds the main resistance.
+
+2026-018-q16:
+  a: |
+    Both operations remove a liquid (usually water) from a material by supplying heat, but they differ in important ways.
+
+    | No. | Aspect | **Evaporation** | **Drying** |
+    |---|---|---|---|
+    | 1 | **Feed and product** | Feed is a **dilute solution** (liquid); product is a **concentrated solution** or thick liquor (still liquid) | Feed is a **wet solid**, paste, slurry or cake; product is a **dry solid** |
+    | 2 | **Amount of liquid removed** | **Large** quantities of water removed | **Relatively small** amount; removal of **residual** moisture down to a low final value |
+    | 3 | **Temperature of removal** | Liquid is removed as vapour **at its boiling point** | Liquid is usually removed **below its boiling point**, by vaporisation into a carrier gas |
+    | 4 | **Carrier and form of vapour** | **No carrier gas**; the vapour leaves as nearly **pure vapour** (often reused, as in multiple-effect evaporators) | Vapour is carried away by a stream of **hot air or gas** as a vapour-gas mixture (except in vacuum or freeze drying) |
+    | 5 | **Controlling mechanism** | **Heat transfer** to the boiling liquid controls the rate | **Simultaneous heat and mass transfer**; in the falling-rate period, **diffusion of moisture inside the solid** controls |
+    | 6 | **Driving force** | Temperature difference between heating medium (steam) and boiling liquid | Difference in vapour pressure (humidity) between the wet surface and the air, plus temperature difference |
+    | 7 | **Equipment** | Evaporators: short-tube and long-tube vertical, falling film, forced circulation, **multiple effect** | Dryers: tray, rotary, drum, spray, fluidised bed, tunnel, freeze dryers |
+    | 8 | **Energy economy** | High steam economy possible through multiple effects and vapour recompression | Thermal efficiency generally lower; more energy per kg of water removed |
+    | 9 | **Position in the process** | An intermediate concentration step (often before crystallisation or drying) | Usually the **final** step before packaging |
+    | 10 | **Examples** | Concentrating sugar cane juice, milk, caustic soda, black liquor, fruit juice | Drying of salt, sugar crystals, timber, paper, food grains, pharmaceuticals, detergent powder |
+
+    (Any five rows answer the question.)
+  more:
+    - |
+      **In simple words:** evaporation is **boiling down** a watery solution to make it stronger, like making syrup from juice: you start with a liquid and end with a thicker liquid. Drying is **taking the last dampness out of a solid**, like drying clothes or grain with warm air: you end with a dry solid.
+    - |
+      **Quick test:** is the product still pourable? Then it was evaporation. Is hot air carrying the moisture away from a solid? Then it is drying.
+
+      **Typical sequence in a plant:** evaporate → crystallise → centrifuge → dry.
+
+2026-018-q17:
+  a: |
+    **Autocatalytic reaction A + R → R + R:** rate −r_A = k C_A C_R, with C_A + C_R = C₀ (constant total). So −r_A = k C_A (C₀ − C_A).
+
+    **(a) Rate against concentration**
+
+    The curve is a **parabola (hump)**: the rate is low at high C_A (little product R to catalyse), rises to a **maximum at C_A = C_R = C₀/2**, and falls to zero as C_A → 0. Consequently the plot of **1/(−r_A) against C_A (or X_A) is U-shaped**, with a minimum at the point of maximum rate.
+
+    On the 1/(−r_A) plot, the reactor volume (V/F_A0) is the **rectangle** up to the outlet point for a mixed flow reactor (MFR) and the **area under the curve** for a plug flow reactor (PFR).
+
+    **(b) Low conversion (40%)**
+
+    The operating range lies on the **falling part of the 1/(−r_A) curve** (before the rate maximum, assuming little R in the feed). The rectangle for an **MFR** (drawn at the low outlet value of 1/(−r_A)) is **smaller than the area under the curve**. So a **mixed flow reactor alone** gives the lowest volume: it operates everywhere at the high outlet rate, with plenty of product present.
+
+    **(c) High conversion (90%)**
+
+    The range now covers both sides of the minimum. The best arrangement is a **mixed flow reactor operating at the point of maximum rate (minimum of 1/(−r_A)), followed by a plug flow reactor** to take the conversion to 90%. The MFR jumps directly to the fastest rate without passing through the slow initial region; the PFR then gives the smallest area on the rising part of the curve. (Equivalent alternatives: a PFR with optimum recycle, or an MFR followed by separation and recycle of unconverted A.)
+  more:
+    - |
+      **In simple words:** an autocatalytic reaction needs its own product to get going, like lighting a fire: slow at first, fastest when half burnt, slow again when fuel runs out. A stirred tank is good at the start because the product already inside helps the fresh feed react. A plug flow reactor is better for finishing off. So: low conversion → stirred tank; high conversion → stirred tank first, then plug flow.
+    - |
+      **Rule from Levenspiel:** on the 1/(−r_A) versus X plot, use mixed flow wherever the curve is **falling** and plug flow wherever it is **rising**.
+
+      Examples of autocatalytic systems: fermentation (cells make more cells), combustion.
+
+2026-018-q18:
+  a: |
+    **(a) Plug flow reactor (zero dispersion, τ₁) and mixed flow reactor (infinite dispersion, τ₂) in series**
+
+    - A PFR only **delays** everything by τ₁; an MFR has an exponential RTD.
+    - The combined RTD is a **shifted exponential**, and it is the **same whichever reactor comes first**:
+
+      **E(t) = 0 for t < τ₁**
+
+      **E(t) = (1/τ₂) exp[−(t − τ₁)/τ₂] for t ≥ τ₁**
+
+    - **Sketch:** zero up to t = τ₁, then a sudden jump to the height 1/τ₂, followed by exponential decay. Mean residence time = τ₁ + τ₂; area under the curve = 1.
+
+    **(b) Fitting the measured RTD (the data figure is not available, so the method is given)**
+
+    Given V = 1 m³ and v = 1 m³/min, the nominal space time is **τ = V/v = 1 min**.
+
+    1. From the tracer curve find the **time delay t_d** before any tracer appears: this is the plug flow part. **V_p = v × t_d**.
+    2. After the delay, the curve decays exponentially; plot ln C against t. The slope is −1/τ_m, giving the mixed-flow time constant. **V_M = v × τ_m**.
+    3. Check with the mean: t̄ = ∫tC dt / ∫C dt = t_d + τ_m = (V_p + V_M)/v, the **active volume**.
+    4. **Dead space: V_D = V − (V_p + V_M)**. If t̄ is less than τ = 1 min, the difference is dead (stagnant) volume.
+
+    *Illustration:* if tracer first appears at 0.2 min and then decays with a time constant of 0.5 min, then V_p = 0.2 m³, V_M = 0.5 m³ and V_D = 1 − 0.7 = 0.3 m³.
+  more:
+    - |
+      **In simple words:** a plug flow pipe is a conveyor belt: everything takes exactly the same time. A stirred tank is a mixing bowl: some fluid leaves at once, some lingers. Put them in series and nothing can come out before the pipe's travel time; after that, the outflow tails off like a stirred tank.
+    - |
+      **Reading a tracer curve:** early peak and mean time shorter than V/v → dead zones (or bypassing). Delay → plug flow section. Exponential tail → mixed section.
+
+2026-018-q19:
+  a: |
+    **(a) Thiele modulus**
+
+    For a first-order reaction in a catalyst pore of length L (or a pellet of characteristic length L = volume/external surface):
+
+    **φ = L √(k / D_e)**
+
+    (k = first-order rate constant based on pore or pellet volume; D_e = effective diffusivity.) For an nth-order reaction, φ = L √(k C_As^(n−1) / D_e).
+
+    **Significance**
+    - φ² = (intrinsic **reaction rate** at surface conditions) / (**diffusion rate** into the pore). It compares how fast the reactant is consumed with how fast it can diffuse in.
+    - **Small φ (below about 0.4):** diffusion is fast; concentration is nearly uniform through the pellet; the whole internal surface is used; **reaction controls**; effectiveness factor η ≈ 1.
+    - **Large φ (above about 4):** reaction is fast compared with diffusion; reactant is used up near the pore mouth; the interior is starved; **strong pore diffusion resistance**; η ≈ 1/φ.
+    - It guides catalyst design: smaller pellets, larger pores or lower temperature reduce φ. In the strong-diffusion regime the observed activation energy is about half the true value, and the apparent order becomes (n + 1)/2.
+
+    **(b) Effectiveness factor for a first-order reaction in a long cylindrical pore**
+
+    Effectiveness factor **η = (actual rate in the pore) / (rate if the whole pore were at the surface concentration)**.
+
+    Solving D_e d²C/dx² = kC with C = C_s at the mouth and dC/dx = 0 at the closed end gives C/C_s = cosh[φ(1 − x/L)]/cosh φ and
+
+    **η = tanh φ / φ**
+
+    For an **infinitely long pore, φ → ∞, tanh φ → 1, so η = 1/φ**: the effectiveness factor is inversely proportional to the Thiele modulus.
+  more:
+    - |
+      **In simple words:** a catalyst pellet is like a sponge full of tiny tunnels, and reaction happens on the tunnel walls. If the reaction is slow, reactant spreads everywhere and the whole sponge works. If the reaction is fast, reactant is eaten at the tunnel entrance and the deep interior sits idle. The Thiele modulus tells which case you are in; the effectiveness factor tells what fraction of the catalyst is really working.
+    - |
+      **Two limits to memorise:** φ small → η = 1; φ large → η = 1/φ. Formula in between: η = tanh φ/φ.
+
+2026-018-q20:
+  a: |
+    **(a) Michaelis-Menten mechanism and rate expression**
+
+    Mechanism:
+
+    **E + S ⇌ ES** (fast, reversible; rate constants k₁ forward, k₂ reverse)
+
+    **ES → E + P** (slow, rate constant k₃)
+
+    The enzyme binds the substrate to form an enzyme-substrate complex, which then breaks down to product and frees the enzyme. Total enzyme is conserved: [E₀] = [E] + [ES]. Applying the steady-state approximation to ES:
+
+    **−r_S = r_P = V_max [S] / (K_M + [S])**
+
+    where **V_max = k₃ [E₀]** (maximum rate, when all enzyme is saturated) and **K_M = (k₂ + k₃)/k₁** (Michaelis constant).
+
+    - Low [S] (≪ K_M): rate ≈ (V_max/K_M)[S], **first order** in substrate.
+    - High [S] (≫ K_M): rate ≈ V_max, **zero order** (enzyme saturated).
+
+    **(b) Evaluating V_max and K_M from the rate versus [S] graph**
+
+    - The plot of −r_S against [S] is a **rectangular hyperbola** rising to a plateau.
+    - **V_max** = the **asymptotic (plateau) value** of the rate at high [S].
+    - **K_M** = the **substrate concentration at which the rate is half of V_max** (read [S] at −r_S = V_max/2).
+    - Because the plateau is hard to judge accurately, the data are usually linearised. **Lineweaver-Burk plot:** 1/(−r_S) = (K_M/V_max)(1/[S]) + 1/V_max; a plot of 1/rate against 1/[S] is a straight line with **slope K_M/V_max**, **y-intercept 1/V_max** and x-intercept −1/K_M. (Eadie-Hofstee and Hanes-Woolf plots are alternatives.)
+  more:
+    - |
+      **In simple words:** enzymes are like a fixed number of cashiers. With few customers (substrate), doubling the customers doubles the sales. With a long queue, every cashier is busy and sales cannot go faster: that ceiling is V_max. K_M is the "crowd size" at which the cashiers are working at half their top speed.
+    - |
+      **Meaning of K_M:** a small K_M means the enzyme grabs its substrate tightly and reaches top speed at low concentrations.
+
+      **Hook:** half the maximum rate ↔ [S] = K_M.
+
+2026-018-q21:
+  a: |
+    **Mass balance on the tank** (density ρ and area A constant):
+
+    ρ A dh/dt = w_i − w = w_i − R h^1.5
+
+    This is **non-linear**, so linearise about the steady state (h̄, w̄_i), where w̄_i = R h̄^1.5:
+
+    h^1.5 ≈ h̄^1.5 + 1.5 h̄^0.5 (h − h̄)
+
+    In deviation variables h′ = h − h̄ and w_i′ = w_i − w̄_i:
+
+    ρ A dh′/dt = w_i′ − 1.5 R h̄^0.5 h′
+
+    Taking Laplace transforms and rearranging:
+
+    **H′(s) / W_i′(s) = K / (τ s + 1)**
+
+    - **Gain K = 1 / (1.5 R h̄^0.5)**
+    - **Time constant τ = ρ A / (1.5 R h̄^0.5)**
+
+    It is a **first-order system**. (Using R h̄^1.5 = w̄_i, these can also be written K = h̄/(1.5 w̄_i) and τ = ρ A h̄/(1.5 w̄_i) = (mass holdup)/(1.5 × mass flow).)
+
+    **Units check** (SI)
+    - R: w = R h^1.5, so R has units (kg/s)/m^1.5.
+    - K = 1/(R h̄^0.5): 1 / [(kg/s·m^1.5)(m^0.5)] = **m/(kg/s)**: metres of level per unit mass flow. Correct for (height)/(flow).
+    - τ = ρA/(R h̄^0.5): (kg/m³)(m²) / (kg/s·m) = (kg/m)/(kg/s·m) = **s**. Correct.
+  steps:
+    - |
+      **Step 1. Unsteady mass balance.**
+
+      Accumulation = in − out: d(ρAh)/dt = w_i − R h^1.5.
+    - |
+      **Step 2. Steady state.**
+
+      0 = w̄_i − R h̄^1.5.
+    - |
+      **Step 3. Linearise the outflow term (Taylor series).**
+
+      R h^1.5 ≈ R h̄^1.5 + 1.5 R h̄^0.5 (h − h̄).
+    - |
+      **Step 4. Subtract the steady state; use deviation variables.**
+
+      ρA dh′/dt = w_i′ − 1.5 R h̄^0.5 h′.
+    - |
+      **Step 5. Laplace transform.**
+
+      ρA s H′ = W_i′ − 1.5 R h̄^0.5 H′, so H′/W_i′ = 1/(ρA s + 1.5 R h̄^0.5). Divide by 1.5 R h̄^0.5 to get K/(τs + 1).
+    - |
+      **Step 6. Identify and verify.**
+
+      K = 1/(1.5 R h̄^0.5) in m/(kg/s); τ = ρA/(1.5 R h̄^0.5) in seconds. Check the final value: for a unit step in w_i′, h′ → K, and at the new steady state the extra outflow 1.5 R h̄^0.5 × K = 1 = extra inflow. Consistent.
+  more:
+    - |
+      **In simple words:** the level in the tank rises when more flows in than out. Because the outflow depends on the level in a curved way (power 1.5), the maths is awkward. Near the normal operating level we replace the curve by its tangent line. Then the tank behaves like the simplest dynamic system: after a change in inflow, the level moves to a new value gradually, with a characteristic time τ.
+    - |
+      **Meaning of K and τ:** K tells **how far** the level finally moves per unit change of inflow; τ tells **how fast** (63.2% of the way in one τ).
+
+      **Note:** both depend on the operating level h̄, a reminder that the linear model is valid only near that level.
+
+2026-018-q22:
+  a: |
+    **Note:** the block diagram is not available in the question text, so the general method for each part is given.
+
+    **(a) Order of G(s) = Y(s)/X(s):** reduce the block diagram (series blocks multiply, parallel blocks add, feedback loops give G/(1 + GH)) to a single ratio of polynomials. The **order is the highest power of s in the denominator**.
+
+    **(b) Gain, poles and zeros**
+    - **Steady-state gain** = G(0), the value of G(s) at s = 0.
+    - **Poles** = roots of the denominator polynomial; **zeros** = roots of the numerator.
+    - Plot poles (×) and zeros (o) on the complex s-plane. Real negative poles give decaying exponentials; complex poles give oscillation; poles in the right half-plane give instability.
+
+    **(c) Right-half-plane zeros:** these arise when the numerator has a root with positive real part, typically when **two parallel paths have gains of opposite sign** (competing effects), for example K₁/(τ₁s + 1) + K₂/(τ₂s + 1) has its zero at s = −(K₁ + K₂)/(K₁τ₂ + K₂τ₁), which is positive when the gains have opposite signs with −K₂/K₁ between τ₂/τ₁ and 1 in the appropriate sense. The result is **inverse response**.
+
+    **(d) Bounded output:** the output is bounded for every bounded input (BIBO stable) **only if all poles lie in the left half of the s-plane** (negative real parts). A pole at the origin (integrator) or in the right half-plane makes the output unbounded for some bounded input (for example a step). Zeros do not affect stability.
+  more:
+    - |
+      **In simple words:** poles say **how the system's natural response behaves** (dies away, oscillates or blows up); zeros shape the response; the gain says where it finally settles. Stable means every pole sits on the left side of the s-plane.
+    - |
+      **Quick checks:** order = number of poles; gain = put s = 0; a zero on the right side = the output first goes the wrong way.
+
+2026-018-q23:
+  a: |
+    **Loop elements:** G_c = K_c, G_v = 1/(6s + 1), G_p = 1/(12s + 1), G_m = 1/(s + 1).
+
+    **Characteristic equation:** 1 + G_c G_v G_p G_m = 0
+
+    (12s + 1)(6s + 1)(s + 1) + K_c = 0
+
+    **72 s³ + 90 s² + 19 s + (1 + K_c) = 0**
+
+    **Routh array**
+
+    | Row | Column 1 | Column 2 |
+    |---|---|---|
+    | s³ | 72 | 19 |
+    | s² | 90 | 1 + K_c |
+    | s¹ | [90 × 19 − 72 (1 + K_c)] / 90 = (1638 − 72 K_c)/90 | 0 |
+    | s⁰ | 1 + K_c | |
+
+    **Stability condition:** all first-column elements must be positive.
+
+    - 1638 − 72 K_c > 0 gives **K_c < 22.75**
+    - 1 + K_c > 0 gives K_c > −1
+
+    **The closed-loop system is stable for −1 < K_c < 22.75** (for a normal positive controller gain, 0 < K_c < 22.75).
+
+    - **Ultimate gain K_cu = 22.75.** At this gain the s¹ row vanishes and the system oscillates continuously.
+    - From the auxiliary equation 90 s² + (1 + 22.75) = 0: ω_u = √(23.75/90) = **0.514 rad per unit time**; ultimate period P_u = 2π/ω_u ≈ 12.2 time units.
+    - For K_c > 22.75 the first column has two sign changes: two roots in the right half-plane, so the system is **unstable**.
+  steps:
+    - |
+      **Step 1. Open-loop transfer function.**
+
+      G_OL = K_c / [(12s + 1)(6s + 1)(s + 1)].
+    - |
+      **Step 2. Expand the denominator.**
+
+      (12s + 1)(6s + 1) = 72s² + 18s + 1. Multiply by (s + 1): 72s³ + 72s² + 18s² + 18s + s + 1 = 72s³ + 90s² + 19s + 1.
+    - |
+      **Step 3. Characteristic equation.**
+
+      72s³ + 90s² + 19s + 1 + K_c = 0.
+    - |
+      **Step 4. Build the Routh array.**
+
+      s³: 72, 19. s²: 90, (1 + K_c). s¹: (90 × 19 − 72(1 + K_c))/90 = (1710 − 72 − 72K_c)/90. s⁰: 1 + K_c.
+    - |
+      **Step 5. Apply the criterion.**
+
+      First column positive: 1638 − 72K_c > 0 → K_c < 22.75; and 1 + K_c > 0.
+    - |
+      **Step 6. Check by direct substitution.**
+
+      Put s = jω at K_c = 22.75. Imaginary part: −72ω³ + 19ω = 0 → ω² = 19/72 = 0.264. Real part: −90ω² + 23.75 = −23.75 + 23.75 = 0. Both vanish at ω = 0.514, confirming the stability limit.
+  more:
+    - |
+      **In simple words:** a feedback controller with too much gain over-corrects, and the loop starts to swing more and more wildly. The Routh test tells, without solving the cubic, how large the gain can be before that happens. Here the limit is 22.75.
+    - |
+      **Routh rule:** the number of sign changes in the first column equals the number of roots in the right half-plane. No sign change means stable.
+
+      **Use of K_cu and P_u:** Ziegler-Nichols tuning, for example a proportional controller at K_c = 0.5 K_cu ≈ 11.4.
+
+2026-018-q24:
+  a: |
+    **Reading of the garbled expression:** G_p = 1 / [(s + 1)(2s + 1)], with a proportional controller K_c = 2.0 and unity gains for the valve and measuring element.
+
+    **(a) Closed-loop (servo) transfer function**
+
+    Y(s)/Y_sp(s) = K_c G_p / (1 + K_c G_p) = 2 / [(s + 1)(2s + 1) + 2]
+
+    **Y/Y_sp = 2 / (2s² + 3s + 3)**
+
+    (Standard form: gain 2/3, τ² = 2/3 so τ = 0.816, 2ζτ = 1 so ζ = 0.61: an underdamped second-order response.)
+
+    **(b) Offset**
+
+    For a step change of magnitude M = 2 in set point, the final value of the output (final value theorem) is
+
+    y(∞) = lim (s → 0) s × [2/(2s² + 3s + 3)] × (2/s) = 2 × 2/3 = 1.333
+
+    **Offset = new set point − final value = 2 − 1.333 = 0.667**
+
+    (General formula for proportional control: offset = M / (1 + K_c K_p) = 2/(1 + 2 × 1) = 0.667.)
+  steps:
+    - |
+      **Step 1. Open-loop transfer function.**
+
+      K_c G_p = 2/[(s + 1)(2s + 1)].
+    - |
+      **Step 2. Closed loop.**
+
+      Y/Y_sp = K_c G_p/(1 + K_c G_p) = 2/[(s + 1)(2s + 1) + 2].
+    - |
+      **Step 3. Expand.**
+
+      (s + 1)(2s + 1) = 2s² + 3s + 1; add 2: 2s² + 3s + 3.
+    - |
+      **Step 4. Final value for a step of 2.**
+
+      Steady-state gain = 2/3 (put s = 0). y(∞) = (2/3) × 2 = 1.333.
+    - |
+      **Step 5. Offset and check.**
+
+      Offset = 2 − 1.333 = 0.667. Check: error e = 0.667 gives controller output 2 × 0.667 = 1.333, and the process (gain 1) turns that into 1.333. Consistent.
+  more:
+    - |
+      **In simple words:** a proportional-only controller acts only while there is an error. To hold the output at a new level it must keep producing a signal, which needs some error to remain. That leftover error is the offset. A higher gain shrinks it but never removes it; integral action does.
+    - |
+      **Formula to keep:** offset = M/(1 + K), where K is the total loop gain. Here K = 2, so one-third of the step (0.667 of 2) is never corrected.
+
+2026-018-q25:
+  a: |
+    **Capital investment** = fixed capital (equipment, installation, buildings, engineering) + working capital. Estimates range from rough to detailed.
+
+    | Method | Explanation | Accuracy |
+    |---|---|---|
+    | **1. Turnover ratio method** | Fixed capital = annual sales value / turnover ratio (turnover ratio = gross annual sales / fixed capital, about 1 for many chemical plants). Very quick, order-of-magnitude | ±30% or worse |
+    | **2. Investment cost per unit of capacity** | Fixed capital = (published investment per annual tonne of product) × plant capacity, corrected by cost indices | ±30% |
+    | **3. Power factor (six-tenths rule) applied to plant capacity** | Cost of new plant = cost of similar existing plant × (capacity ratio)^x, with x ≈ **0.6** (0.6 to 0.7), and updated by a **cost index** (CEPCI, Marshall and Swift): C₂ = C₁ (Q₂/Q₁)^0.6 (I₂/I₁) | ±20 to 30% |
+    | **4. Lang factor method** | Fixed capital = **Lang factor × total delivered equipment cost**. Factors: about **3.9 (3.1) for solid processing, 4.1 (3.6) for solid-fluid, 4.8 (4.7) for fluid processing** plants (total capital values slightly higher) | ±20 to 30% |
+    | **5. Percentage of delivered equipment cost** | Each item of direct and indirect cost (installation, piping, instrumentation, electrical, buildings, engineering, contingency) is estimated as a **percentage of delivered equipment cost**, the percentages coming from similar plants | ±20 to 30% |
+    | **6. Unit cost (unit-rate) estimate** | Equipment from quotations; installation labour, piping, concrete, steel, instrumentation and so on are costed from **unit rates** (cost per metre, per tonne, per man-hour) and material take-offs | ±10 to 20% |
+    | **7. Detailed item (firm) estimate** | Complete drawings, specifications, site surveys and **firm vendor quotations** for every item | ±5 to 10% |
+
+    (Any five answer the question. Related refinements: Hand factors and Guthrie's module method, which use separate factors for each equipment type.)
+
+    **AACE classes of estimate:** order-of-magnitude (ratio), study (factored), preliminary (budget authorisation), definitive (project control) and detailed (contractor's) estimates, with accuracy improving as project definition increases.
+  more:
+    - |
+      **In simple words:** you can guess the cost of a new plant in many ways. Roughest: "plants like this cost so much per tonne of product". Better: "it is twice as big as the old one, so it costs about 2^0.6 = 1.5 times as much". Better still: add up the equipment and multiply by a standard factor for installation. Best: get quotations for everything. The more effort, the more accurate.
+    - |
+      **Six-tenths rule in one line:** doubling the capacity raises the cost by only about 52% (2^0.6 = 1.52). That is the economy of scale.
+
+      **Lang factor hook:** "roughly 4 to 5 times the equipment cost".
+
+2026-018-q26:
+  a: |
+    **Discounted Cash Flow (DCF)** values a project or business by converting all its **future cash flows to their present value**, recognising the time value of money.
+
+    **Basic formula**
+
+    **PV = Σ (from t = 1 to n) CF_t / (1 + r)^t**
+
+    - CF_t = net cash flow in year t; r = discount rate (cost of capital or required rate of return); n = life.
+    - **Net present value: NPV = Σ CF_t/(1 + r)^t − I₀** (I₀ = initial investment). Accept the project if NPV > 0.
+    - **Discounted cash flow rate of return (DCFRR, internal rate of return)** is the rate i at which **NPV = 0**: Σ CF_t/(1 + i)^t = I₀.
+    - For a going business, a terminal value is added: PV = Σ CF_t/(1 + r)^t + TV/(1 + r)^n, with TV = CF_(n+1)/(r − g).
+    - Discount factor for year t: 1/(1 + r)^t.
+
+    **Two major advantages**
+    1. **Accounts for the time value of money and the timing of cash flows.** A rupee received early is worth more than one received late; simple measures such as payback period or return on investment ignore this.
+    2. **Considers all cash flows over the whole project life** (investment, working capital, taxes, salvage value) and is based on **cash**, not accounting profit. It gives an objective, intrinsic measure (NPV in rupees, or a rate of return comparable with the cost of capital), allows fair **comparison and ranking of alternatives**, and lends itself to sensitivity and scenario analysis.
+
+    **Two critical limitations**
+    1. **Highly sensitive to assumptions.** Small changes in the **discount rate**, growth rate or terminal value change the result greatly; choosing the right discount rate is itself subjective.
+    2. **Depends on forecasts of distant cash flows**, which are uncertain (prices, demand, costs, technology). The apparent precision can be misleading: "garbage in, garbage out".
+
+    Other limitations: it is complex and time-consuming; the DCFRR method assumes that cash flows are reinvested at the same rate and can give multiple solutions when cash flows change sign more than once; and it ignores managerial flexibility (real options) and non-financial factors such as safety and environment.
+  more:
+    - |
+      **In simple words:** Rs. 100 today is worth more than Rs. 100 five years from now, because today's money can earn interest. DCF "shrinks" each future rupee according to how far away it is, adds them all up, and compares the total with what you must invest now. If the total is bigger, the project is worth doing.
+    - |
+      **Tiny example:** invest Rs. 1000 now, receive Rs. 600 at the end of each of two years, r = 10%. PV = 600/1.1 + 600/1.21 = 545.5 + 495.9 = 1041.3. NPV = +41.3, so accept.
+
+      **Weak spot:** change r to 15% and NPV becomes 600/1.15 + 600/1.3225 − 1000 = −24.6. The decision flips: that is the sensitivity problem.
+
+2026-018-q27:
+  a: |
+    **Concept**
+
+    A given separation can be achieved with any reflux ratio between two limits:
+    - **Minimum reflux ratio (R_min):** infinite number of trays (infinite fixed cost) but minimum vapour load and energy.
+    - **Total reflux:** minimum number of trays, but infinite energy per unit of product (no product withdrawn).
+
+    The **optimum (economic) reflux ratio** is the one at which the **total annual cost** of the column is a **minimum**:
+
+    **Total annual cost = annual fixed charges** (depreciation and interest on column, trays, condenser and reboiler) **+ annual operating cost** (steam to the reboiler and cooling water to the condenser).
+
+    **Shape of the cost curves (plotted against R)**
+    - **Operating cost** rises **almost linearly** with R, since the vapour rate V = (R + 1)D sets the reboiler and condenser duties.
+    - **Fixed cost** is infinite at R_min, **falls steeply** as R increases (fewer trays), passes through a **minimum**, and then **rises slowly** (larger diameter and bigger heat exchangers).
+    - Their **sum has a minimum** at the optimum reflux ratio, normally **1.1 to 1.5 × R_min** (commonly 1.2 to 1.3). Higher energy prices push the optimum closer to R_min; costly alloy columns push it higher.
+
+    **Influence of reflux ratio on the equipment**
+
+    | Item | Effect of increasing reflux ratio |
+    |---|---|
+    | **Column height** | Operating lines move away from the equilibrium curve, so **fewer theoretical trays** are needed: the **column becomes shorter**. The reduction is large near R_min and small at high R, where the number of trays approaches N_min |
+    | **Column diameter** | Vapour and liquid flow rates increase in proportion to (R + 1). To keep vapour velocity below flooding, the **cross-sectional area and hence diameter must increase** (diameter ∝ √V) |
+    | **Condenser and reboiler** | Heat duties increase with (R + 1), so **larger heat-transfer areas** are needed, with more steam and cooling water |
+    | **Overall equipment cost** | Starting from R_min, cost first **drops sharply** (far fewer trays outweigh the larger diameter), reaches a **minimum**, and then **rises** as the growing diameter, condenser and reboiler dominate |
+    | **Operating cost** | Rises steadily |
+
+    **Result:** very low reflux gives a tall, slender, expensive column with low energy use; very high reflux gives a short, fat column with large exchangers and high energy cost. The optimum lies between, slightly above the minimum reflux ratio.
+  more:
+    - |
+      **In simple words:** you can separate a mixture with a very tall tower and little boiling, or a short tower and a lot of boiling. Tall towers cost money to build; boiling costs money every day. The optimum reflux ratio is the sweet spot where the yearly total of both is lowest.
+    - |
+      **Sketch for the exam:** x-axis reflux ratio starting at R_min; one curve dropping steeply from infinity then rising gently (fixed cost); one straight rising line (operating cost); their sum is a U-shaped curve whose lowest point marks R_opt ≈ 1.2 R_min.
+
+      **Height and diameter move in opposite directions:** higher R → shorter but fatter column.
+
+2026-018-q28:
+  a: |
+    **Method:** when the book value falls by the **same amount every year**, the method is **straight-line depreciation**.
+
+    **Mathematical formulation**
+
+    - Annual depreciation: **d = (V − V_s) / n**
+    - Book value after a years: **V_a = V − a d = V − a (V − V_s)/n**
+    - Depreciation rate (fraction of depreciable value per year) = 1/n
+
+    where V = original (installed) cost, V_s = salvage (scrap) value at the end of service life, n = service life in years.
+
+    A plot of book value against time is a **straight line** falling from V at time zero to V_s at year n.
+
+    **Example:** reactor cost Rs. 10,00,000, salvage Rs. 1,00,000, life 10 years. d = Rs. 90,000 per year; book value after 4 years = 10,00,000 − 3,60,000 = Rs. 6,40,000.
+
+    **Primary advantages**
+    1. **Simple** to understand, calculate and apply; needs only cost, salvage value and life.
+    2. **Uniform annual charge**, so costs are spread evenly, product cost is steady, and budgeting and comparison between years are easy.
+    3. Widely **accepted by accounting standards and tax authorities**; suitable for assets whose usefulness declines evenly with time.
+    4. The asset is written down exactly to its salvage value at the end of its life.
+
+    **Disadvantages**
+    1. **Ignores the time value of money** (no interest on the invested capital); the sinking-fund method accounts for this.
+    2. **Does not reflect the real pattern of loss in value:** most equipment loses value fastest in the early years and has higher maintenance in later years, so the total burden (depreciation + maintenance) becomes uneven.
+    3. **No accelerated write-off:** smaller tax savings in the early years compared with declining-balance or sum-of-years-digits methods, so cash flow early in the project is less favourable.
+    4. Does not account for the **actual use** of the asset (hours run or units produced) or for sudden **obsolescence**.
+  more:
+    - |
+      **In simple words:** if a reactor costs Rs. 10 lakh and will be worth Rs. 1 lakh after 10 years, you simply say it loses Rs. 90,000 every year. Easy, tidy and the same every year: that is straight-line depreciation. Its weakness is that real machines lose value quickly at first, and money has a time value that this method ignores.
+    - |
+      **Compare the methods:** straight line = equal amount each year; declining balance = equal **percentage** of the remaining value (big at first); sum-of-years-digits = also front-loaded; sinking fund = small at first, includes interest.
+
+      **Graph clue:** "decreases uniformly" = straight line on a book value versus time plot.
+
+2026-018-q29:
+  a: |
+    **Contact process (single contact, single absorption): sulphuric acid from sulphur**
+
+    **Reactions**
+    - S + O₂ → SO₂ (ΔH ≈ −297 kJ/mol)
+    - SO₂ + ½O₂ ⇌ SO₃ (ΔH ≈ −98 kJ/mol; V₂O₅ catalyst, 420 to 600 °C)
+    - SO₃ + H₂O → H₂SO₄ (absorbed in 98% acid; ΔH ≈ −130 kJ/mol)
+
+    **Engineering flow sheet (draw the following blocks in sequence, with the streams shown)**
+
+    ```
+    Air --> [Air filter] --> [Drying tower, 98% H2SO4] --> [Blower]
+                                                              |
+    Solid sulphur --> [Melter + filter] --> molten S --> [SULPHUR BURNER ~1000 C]
+                                                              |  (gas: 9-11% SO2)
+                                             [Waste heat boiler] --> HP steam
+                                                              |  (~430 C)
+                                                  [Hot gas filter]
+                                                              |
+          [CONVERTER: 4 beds V2O5 catalyst]
+            Bed 1: in 430 C, out ~600 C (~60-65% conv.) --> cooler / boiler
+            Bed 2: in 440 C, out ~500 C (~85%)           --> heat exchanger
+            Bed 3: in 430 C, out ~450 C (~94%)           --> heat exchanger
+            Bed 4: in 420 C, out ~430 C (~97.5-98%)
+                                                              |
+                                  [Economiser / SO3 cooler] (to ~180 C)
+                                                              |
+        (optional) [Oleum tower] --> oleum product
+                                                              |
+                  [ABSORPTION TOWER, packed, 98-98.5% H2SO4 circulating]
+                       |                                  |
+       acid --> [Acid cooler] --> [Pump tank] --> dilution water added
+                       |                                  |
+              Product 98% H2SO4 to storage      Tail gas --> [Mist eliminator] --> Stack
+    ```
+
+    **Notes on each section**
+
+    | Section | Key engineering points |
+    |---|---|
+    | **Air drying** | Air is dried with 93 to 98% acid to prevent corrosion and acid mist; the same acid circuit is cross-linked with the absorber circuit |
+    | **Sulphur burner** | Molten sulphur (135 to 150 °C) is sprayed and burnt with excess dry air; gas leaves at about 1000 °C with 9 to 11% SO₂ |
+    | **Waste heat boiler** | Cools the gas to converter inlet temperature (about 430 °C) and raises steam; the plant is a net exporter of energy |
+    | **Converter** | Multi-bed adiabatic reactor with **V₂O₅ (promoted with K₂SO₄) on silica**. The reaction is exothermic and reversible: high temperature gives rate, low temperature gives equilibrium conversion. Hence **several beds with inter-bed cooling**; overall conversion about **97.5 to 98%** in a single-absorption plant |
+    | **Absorption** | SO₃ is absorbed in **98 to 98.5% H₂SO₄**, not water, because water forms a stable acid mist. The acid strength is kept constant by adding dilution water; circulating acid is cooled |
+    | **Tail gas** | Contains unconverted SO₂ (about 2000 ppm or more). This is the weakness of single absorption; a **double contact double absorption (DCDA)** plant, with intermediate absorption after bed 3, reaches about 99.7% conversion |
+    | **Materials** | Carbon steel for dry gas and strong acid at moderate temperature; brick-lined towers; stainless or anodically protected coolers |
+  more:
+    - |
+      **In simple words:** burn sulphur to get sulphur dioxide; pass it over a vanadium catalyst with air to turn it into sulphur trioxide; dissolve that in strong acid and add water to make more acid. The flow sheet is: dry air → burner → boiler → converter (four catalyst beds with cooling between) → absorber → product acid and stack.
+    - |
+      **Two "why" questions examiners love:** (1) Why several catalyst beds with cooling? Because the reaction gives out heat and high temperature pushes the equilibrium back; cooling between beds lets conversion climb in steps. (2) Why absorb SO₃ in 98% acid and not water? Water gives a fine acid fog that will not settle.
+
+      **Number to quote:** single absorption about 98% conversion; double absorption about 99.7%.
+
+2026-018-q30:
+  a: |
+    **Coking** is a severe **thermal cracking** process that converts heavy residues (vacuum residue, tar) into lighter products (gas, naphtha, gas oils) and solid **petroleum coke**. Cracking is endothermic; coke forms by condensation and polymerisation of aromatic radicals.
+
+    **(a) Influence of process variables**
+
+    **Temperature**
+    - Typical coke drum temperature 415 to 465 °C (furnace outlet 485 to 505 °C).
+    - **Higher temperature** increases the rate of cracking and vaporisation: **more gas and liquid distillates, less coke**, and the coke is **harder and lower in volatile matter**.
+    - If the temperature is **too high**, coke becomes very hard and difficult to cut from the drum, and coke deposits in the **furnace tubes and transfer line** (short heater run length).
+    - If the temperature is **too low**, cracking is incomplete: coke yield rises and the coke is **soft, pitch-like, with high volatile matter**.
+    - The furnace is therefore designed for high velocity and short residence time (steam injection) so that coking is **delayed** until the drum.
+
+    **Pressure**
+    - Typical drum pressure 1 to 6 bar gauge (commonly about 1 to 2 bar in modern units).
+    - **Higher pressure** keeps heavy hydrocarbons in the liquid phase longer, so they crack further and polymerise: **more coke and gas, less liquid (gas oil) yield**; the gas oil produced is lighter and cleaner.
+    - **Lower pressure** lets heavy gas oil vaporise and leave before it cokes: **higher liquid yield and lower coke yield**, but a heavier gas oil with more metals and carbon residue, and larger vapour-handling equipment.
+    - Needle coke production uses higher pressure (about 10 bar) and high recycle to improve coke quality.
+
+    (A third variable, **recycle ratio**, acts like pressure: more recycle gives more coke and gas and less liquid.)
+
+    **(b) Three types of coking units**
+
+    | Unit | Description |
+    |---|---|
+    | **1. Delayed coking** | The commonest. Feed is heated rapidly in a furnace and sent to one of a pair of large insulated **coke drums**, where it soaks and cracks; vapours go to a fractionator. It is **semi-continuous**: when a drum is full (about 16 to 24 hours), flow is switched to the other, and the full drum is steamed, cooled and the coke cut out with **high-pressure water jets**. Products: gas, naphtha, gas oils and sponge, shot or needle coke |
+    | **2. Fluid coking** | **Continuous** process (Exxon). Hot residue is sprayed into a **fluidised bed of hot coke particles** in a reactor at about 510 to 540 °C; cracking deposits a new coke layer on the particles. Coke circulates to a **burner (heater)** where part of it is burnt with air to supply the heat. Shorter residence time gives **higher liquid yield and less coke** than delayed coking |
+    | **3. Flexicoking** | Fluid coking with an added **gasifier** (Exxon). Most of the coke is gasified with steam and air at about 950 °C to a **low-heating-value fuel gas**, leaving only about 2% of the feed as purge coke. Used where there is little market for coke |
+
+    (The now largely obsolete **contact coking** and visbreaking, a mild non-coking thermal process, may be mentioned for contrast.)
+  more:
+    - |
+      **In simple words:** coking is "cooking" the heaviest, tar-like bottom of the oil barrel so hard that it breaks into gas and liquid fuels, leaving solid carbon (coke) behind, much like making charcoal. Hotter cooking gives more liquid and a harder coke; higher pressure holds the heavy oil in longer and makes more coke.
+    - |
+      **Hook for the variables:** **T**emperature up → coke yield down; **P**ressure up → coke yield up.
+
+      **Why "delayed":** the oil is heated so fast in the furnace that it has no time to coke there; the coking is delayed until the oil reaches the drum.
+
+2026-018-q31:
+  a: |
+    **Product:** **high-density polyethylene (HDPE)**, a linear polymer of density 0.94 to 0.97 g/cm³ with few branches and high crystallinity. The low-pressure route was discovered by **Karl Ziegler (1953)**.
+
+    **Catalyst**
+    - **Ziegler catalyst:** a **transition-metal halide, titanium tetrachloride (TiCl₄ or TiCl₃)**, with an **aluminium alkyl co-catalyst (triethylaluminium, Al(C₂H₅)₃, or diethylaluminium chloride)**. Modern catalysts are supported on **MgCl₂** for very high activity.
+    - **Mechanism: coordination (insertion) polymerisation.** The aluminium alkyl alkylates and reduces titanium to create an active site with a vacant coordination position. Ethylene coordinates to the titanium and **inserts into the Ti-carbon bond**; repetition grows a **linear chain** without the branching that occurs in high-pressure free-radical polymerisation.
+
+    **Operating conditions**
+    - **Pressure: low, about 1 to 10 atm (up to about 20 to 30 bar in modern plants)**, compared with 1000 to 3000 atm in the high-pressure (LDPE) process.
+    - **Temperature: 50 to 100 °C** (typically 60 to 90 °C).
+    - **Diluent:** an inert hydrocarbon (hexane, heptane) in which the polymer is insoluble: a **slurry (suspension) process**.
+    - **Hydrogen** is added as a chain-transfer agent to control molecular weight; small amounts of **1-butene or 1-hexene** comonomer adjust density.
+
+    **Process description (flow sheet steps)**
+    1. **Feed purification:** ethylene and solvent are freed of **water, oxygen, CO, CO₂, sulphur and acetylene**, which poison the catalyst.
+    2. **Catalyst preparation:** TiCl₄ and the aluminium alkyl are mixed in dry solvent under nitrogen (the alkyl is pyrophoric).
+    3. **Polymerisation:** purified ethylene, catalyst slurry, diluent and hydrogen are fed continuously to a stirred or loop **reactor** at 70 to 90 °C and a few atmospheres. Polymer precipitates as fine particles, forming a slurry. The strong heat of polymerisation (about 3350 kJ/kg) is removed by jacket cooling, external coolers or evaporation of solvent.
+    4. **Flash separation:** the slurry is let down in pressure; unreacted ethylene is flashed off, compressed and **recycled**.
+    5. **Catalyst deactivation and removal (de-ashing):** in the original process, alcohol (methanol or isopropanol) and water or dilute acid are added to decompose and wash out catalyst residues. High-activity supported catalysts leave so little residue that this step is omitted.
+    6. **Polymer separation:** the polymer is separated by **centrifuge or filter**; solvent is recovered by distillation and recycled.
+    7. **Drying** of the powder in a fluidised-bed or flash dryer with nitrogen.
+    8. **Finishing:** stabilisers and additives are blended in; the powder is **extruded and pelletised**.
+
+    **Properties and uses of the product:** stiff, strong, higher softening point (about 130 °C) and better chemical resistance than LDPE. Used for pipes, bottles and containers, crates, films, ropes and moulded articles.
+
+    **Advantages over the high-pressure process:** mild conditions, so lower compression cost and safer equipment; linear, high-density, more crystalline polymer; control of molecular weight with hydrogen. **Drawbacks:** catalyst is sensitive to poisons and moisture; solvent handling and recovery are required.
+  more:
+    - |
+      **In simple words:** ethylene gas is bubbled into a hydrocarbon liquid containing a special titanium-aluminium catalyst at ordinary pressures and gentle warmth. On the catalyst, ethylene molecules join one by one into long straight chains that fall out as white powder. The powder is separated, dried and made into pellets: this is HDPE.
+    - |
+      **LDPE versus HDPE in a line:** LDPE = very high pressure, free radicals, branched chains, soft. HDPE = low pressure, Ziegler catalyst, straight chains, stiff.
+
+      **Names to quote:** Ziegler and Natta shared the 1963 Nobel Prize in Chemistry; catalyst TiCl₄ + Al(C₂H₅)₃.
+
+2026-018-q32:
+  a: |
+    **Urea process chemistry**
+    - 2NH₃ + CO₂ ⇌ NH₂COONH₄ (ammonium carbamate): fast, strongly **exothermic**, favoured by high pressure.
+    - NH₂COONH₄ ⇌ NH₂CONH₂ + H₂O (urea): slow, **endothermic**, equilibrium-limited (50 to 70% conversion per pass).
+    - Conditions: about 180 to 200 °C and 140 to 250 atm.
+
+    **Major engineering problems**
+
+    | No. | Problem | Explanation and remedy |
+    |---|---|---|
+    | 1 | **Carbamate decomposition and recycle** | Conversion per pass is incomplete, so unconverted carbamate must be decomposed back to NH₃ and CO₂ and returned. Recompressing the gases is costly and they recombine to **solid carbamate that plugs compressors and lines**; recycling as an aqueous carbamate solution returns water, which lowers conversion. This is the central design problem, and the various processes (once-through, partial recycle, total recycle, and **CO₂ or NH₃ stripping** at synthesis pressure, as in Stamicarbon and Snamprogetti) differ in how they solve it |
+    | 2 | **Corrosion** | Hot ammonium carbamate solution is **extremely corrosive**, especially at high temperature. Remedies: special materials (316L urea-grade stainless steel, titanium, zirconium, duplex steels), **passivation by injecting a small amount of air or oxygen** with the CO₂, and limiting temperature |
+    | 3 | **Biuret formation** | At high temperature and long residence time, especially in concentration and prilling: 2NH₂CONH₂ → NH₂CONHCONH₂ + NH₃. **Biuret is toxic to plants** (limit about 1% in fertiliser grade, lower for foliar use). Remedies: low temperature, **short residence time**, vacuum evaporation, excess ammonia |
+    | 4 | **Heat removal and recovery (energy balance)** | Carbamate formation releases a large amount of heat, while decomposition and evaporation need heat. Efficient heat integration (raising low-pressure steam in the carbamate condenser, using it in the decomposers and evaporators) decides the economics |
+    | 5 | **Optimum operating conditions** | Higher temperature speeds urea formation but increases corrosion, the required pressure and biuret; higher pressure favours carbamate formation but raises equipment and compression cost; **excess ammonia** (NH₃:CO₂ of 3 to 4.5) improves conversion and reduces corrosion and biuret but increases recycle load; **water** lowers conversion. A compromise must be chosen |
+    | 6 | **High-pressure equipment and compression** | Thick-walled lined reactors, CO₂ compressors and high-pressure ammonia and carbamate pumps are expensive and need careful sealing and safety design |
+    | 7 | **Finishing: concentration, prilling or granulation** | The urea solution (about 70 to 80%) must be concentrated to a 99.7% melt without forming biuret, then **prilled** in a tall tower or granulated. Problems: **caking and hygroscopicity** of the product, prill strength, and **urea dust and ammonia emissions** from the prill tower |
+    | 8 | **Hydrolysis and effluent** | Urea hydrolyses back to NH₃ and CO₂ in the decomposers if residence time is long; process condensate containing ammonia and urea must be treated |
+
+    (Any five rows answer the question.)
+  more:
+    - |
+      **In simple words:** ammonia and carbon dioxide first combine into a salt called carbamate, which then slowly loses water to become urea. Trouble comes from five directions: the reaction never finishes, so leftovers must be recycled; the hot carbamate eats steel; overheating urea makes a plant-poison called biuret; huge amounts of heat must be shuffled around; and the product must be turned into free-flowing beads without caking.
+    - |
+      **Memory hook: "R C B H P"** = **R**ecycle of carbamate, **C**orrosion, **B**iuret, **H**eat recovery, **P**rilling.
+
+      **Clever trick worth quoting:** stripping with CO₂ at reactor pressure decomposes carbamate without letting the pressure down, so the gases can be recondensed and returned by gravity, saving pumping energy.
+
+2026-018-q33:
+  a: |
+    **Lapse rate** is the **rate at which air temperature decreases with increase in altitude** in the lower atmosphere: Γ = −dT/dz.
+
+    - **Environmental (ambient, prevailing) lapse rate (ELR):** the actual temperature change with height at a given place and time; on average about **6.5 °C per km**.
+    - **Dry adiabatic lapse rate (DALR):** the rate at which a parcel of dry air cools as it rises and expands without exchanging heat: Γ_d = g/c_p = **9.8 °C per km (about 1 °C per 100 m)**. The saturated (wet) adiabatic rate is about 6 °C per km.
+
+    **Atmospheric stability** is decided by comparing the ELR with the DALR.
+
+    | Condition | Lapse rate | Stability | Vertical mixing |
+    |---|---|---|---|
+    | **Super-adiabatic** | ELR **>** DALR (temperature falls faster than 9.8 °C/km) | **Unstable**: a rising parcel stays warmer and lighter than its surroundings and keeps rising | Strong turbulence and mixing; good dispersion |
+    | **Neutral** | ELR **=** DALR | Neutral | Moderate mixing |
+    | **Sub-adiabatic** | ELR **<** DALR | **Stable**: a displaced parcel returns to its level | Weak mixing |
+    | **Isothermal** | Temperature constant with height | Very stable | Very little mixing |
+    | **Inversion (negative lapse rate)** | Temperature **increases** with height | **Extremely stable** | Vertical mixing almost absent; pollutants trapped |
+
+    **Effect on dispersion of stack gases: plume behaviour**
+
+    | Plume type | Atmospheric condition | Behaviour and effect |
+    |---|---|---|
+    | **Looping** | Super-adiabatic (unstable); sunny day, light wind | Plume moves up and down in large loops; rapid dispersion overall but **momentary high ground-level concentrations** near the stack |
+    | **Coning** | Neutral or slightly stable; cloudy, windy | Cone-shaped plume spreading equally in all directions; moderate dispersion; touches ground further away |
+    | **Fanning** | **Inversion** (stable); clear night, light wind | Plume spreads horizontally as a thin flat sheet with almost no vertical spread; travels far; little reaches the ground if the stack is tall |
+    | **Lofting** | Inversion **below** the stack top, unstable above (early evening) | Plume disperses upward only; **most favourable** case: minimum ground-level pollution |
+    | **Fumigation** | Inversion **above** the plume, unstable below (morning break-up of a night inversion) | Pollutants are mixed rapidly **downward** to the ground: **worst case**, high ground-level concentrations |
+    | **Trapping** | Plume between two inversion layers, or below an elevated inversion (lid) | Limited mixing depth; pollutants accumulate; smog episodes |
+
+    **Conclusion:** dispersion is best under unstable (super-adiabatic) conditions and worst under inversions. Hence the **mixing height** and stability class (Pasquill A to F) are basic inputs to stack height design and Gaussian plume modelling; stacks are built tall enough to release above the usual inversion layer.
+  more:
+    - |
+      **In simple words:** normally air gets cooler as you go up. If it cools quickly with height, warm smoke keeps rising and gets stirred away: clean air at ground level. If instead a layer of **warm air sits on top of cold air** (an inversion), it acts like a lid on a pot: smoke cannot rise and builds up near the ground, as in winter smog.
+    - |
+      **Number to remember:** 9.8 °C per km (about 1 °C per 100 m) is the dividing line. Faster cooling than that = unstable = good dispersion. Slower, or warming with height = stable = poor dispersion.
+
+      **Best and worst plume:** **lofting** is best, **fumigation** is worst.
+
+2026-018-q34:
+  a: |
+    **Given:** Ca²⁺ = 100 mg/L (equivalent weight 20); Mg²⁺ = 24 mg/L (equivalent weight 12). Equivalent weight of CaCO₃ = 50.
+
+    **Hardness in milliequivalents per litre**
+
+    - Ca²⁺: 100 / 20 = **5 meq/L**
+    - Mg²⁺: 24 / 12 = **2 meq/L**
+    - **Total hardness = 7 meq/L**
+
+    **Hardness as CaCO₃** (multiply meq/L by 50)
+
+    - Calcium hardness = 5 × 50 = **250 mg/L as CaCO₃**
+    - Magnesium hardness = 2 × 50 = **100 mg/L as CaCO₃**
+    - **Total hardness = 7 × 50 = 350 mg/L as CaCO₃**
+
+    This is a **very hard** water (above 300 mg/L as CaCO₃).
+  steps:
+    - |
+      **Step 1. Formula.**
+
+      meq/L = (mg/L) / (equivalent weight). mg/L as CaCO₃ = meq/L × 50.
+    - |
+      **Step 2. Calcium.**
+
+      100/20 = 5 meq/L → 5 × 50 = 250 mg/L as CaCO₃.
+    - |
+      **Step 3. Magnesium.**
+
+      24/12 = 2 meq/L → 2 × 50 = 100 mg/L as CaCO₃.
+    - |
+      **Step 4. Total.**
+
+      5 + 2 = 7 meq/L = 350 mg/L as CaCO₃.
+    - |
+      **Step 5. Check with the direct ratio.**
+
+      Ca: 100 × (50/20) = 250. Mg: 24 × (50/12) = 100. Total 350. Agrees.
+  more:
+    - |
+      **In simple words:** calcium and magnesium both make water hard, but an Mg ion is lighter than a Ca ion, so equal weights do not give equal hardness. We convert each to a common "currency": the amount of calcium carbonate that would have the same hardening power. Then they can be added.
+    - |
+      **Scale of hardness (as CaCO₃):** below 75 soft; 75 to 150 moderately hard; 150 to 300 hard; above 300 very hard.
+
+      **Conversion factors to memorise:** Ca × 2.5, Mg × 4.17 (about 4.1) give mg/L as CaCO₃.
+
+2026-018-q35:
+  a: |
+    When municipal solid waste is placed in a landfill, its organic fraction is decomposed by micro-organisms in **five successive stages**, each with a characteristic gas and leachate quality.
+
+    | Stage | Name | What happens | Gas | Leachate |
+    |---|---|---|---|---|
+    | **I** | **Initial adjustment (aerobic) phase** | Biodegradable matter is decomposed by **aerobic** bacteria using the oxygen trapped in the waste; lasts days to weeks until oxygen is used up | N₂ and O₂ falling; CO₂ beginning | Little; near neutral |
+    | **II** | **Transition phase** | Oxygen is depleted; **anaerobic** conditions develop. Nitrate and sulphate act as electron acceptors and are reduced to N₂ and H₂S. Hydrolysis of complex organics begins | CO₂ rising; some H₂ | pH starts to fall as organic acids appear |
+    | **III** | **Acid phase** (hydrolysis, acidogenesis and acetogenesis) | Polymers (cellulose, proteins, fats) are **hydrolysed** to sugars, amino acids and fatty acids; **acid-forming bacteria** convert them to **volatile fatty acids** (acetic, propionic, butyric), alcohols, CO₂ and H₂ | Mainly **CO₂** (up to 70 to 80%) with **H₂**; little methane | **pH drops to 5 or lower**; **BOD, COD and conductivity are highest**; heavy metals dissolve. The most polluting leachate |
+    | **IV** | **Methane fermentation (methanogenic) phase** | **Methanogenic archaea** convert acetic acid and H₂ + CO₂ into **CH₄ and CO₂**. Acids are consumed, so pH rises to **6.8 to 8** | Steady **landfill gas: about 55 to 60% CH₄ and 40 to 45% CO₂**, with traces of H₂S and others. This is the longest phase (years to decades) and the period for gas recovery | BOD and COD fall; metals precipitate; lower strength leachate with high ammonia |
+    | **V** | **Maturation phase** | Readily degradable matter is exhausted; only slowly degradable material remains. Gas production falls sharply; air may diffuse back in | Low gas rate; N₂ and O₂ may reappear | Low BOD; contains **humic and fulvic acids** (refractory organics), so the BOD/COD ratio is low |
+
+    **Factors affecting the rate:** moisture content (the most important; 50 to 60% is optimum), temperature, pH, nutrient balance, particle size, degree of compaction, and the composition of the waste.
+
+    **Overall anaerobic reaction:** organic matter + H₂O → biodegraded organic matter + CH₄ + CO₂ + other gases (NH₃, H₂S).
+
+    **Engineering significance:** the stages determine the design of **gas collection and flaring or energy recovery systems** (methane is flammable at 5 to 15% in air and is a strong greenhouse gas), **leachate collection and treatment** (strong acidic leachate early, weaker ammonia-rich leachate later), liners, final cover, and long-term settlement and monitoring after closure.
+  more:
+    - |
+      **In simple words:** buried rubbish rots in a fixed order. First, bacteria that need air use up the trapped oxygen. Then, with no air left, other bacteria turn the rubbish into sour acids. Then methane-making microbes eat the acids and give off "landfill gas", about half methane. Finally, when the food runs out, everything slows down.
+    - |
+      **Hook: "A T A M M"** = **A**erobic, **T**ransition, **A**cid, **M**ethane, **M**aturation.
+
+      **Two signs to remember:** leachate is worst (lowest pH, highest BOD) in the **acid** phase; gas is richest in methane in the **methane fermentation** phase.
+
+2026-018-q36:
+  a: |
+    **Background:** particles causing turbidity and colour (clay, organic matter, bacteria) are **colloids** of 0.001 to 1 μm. They carry a **negative surface charge**, surrounded by an electrical double layer, so they **repel each other** and remain in stable suspension. **Coagulation** is the **destabilisation** of these colloids by adding chemicals (alum Al₂(SO₄)₃·14H₂O, ferric chloride, ferric sulphate) with rapid mixing; gentle mixing (flocculation) then builds settleable flocs.
+
+    **Four mechanisms of coagulation**
+
+    **1. Compression of the electrical double layer (ionic layer compression)**
+    - Adding electrolyte raises the concentration of counter-ions around the particle; the diffuse layer shrinks, the repulsive energy barrier falls, and **van der Waals attraction** can then bring particles together.
+    - Effectiveness rises steeply with ion charge (**Schulze-Hardy rule**): trivalent ions (Al³⁺, Fe³⁺) are far more effective than divalent or monovalent ions. No restabilisation on overdosing. This is the mechanism when a river meets the sea, but it is of minor importance in treatment plants.
+
+    **2. Adsorption and charge neutralisation**
+    - In water, the metal salts hydrolyse to **positively charged hydroxo-metal complexes** (Al(OH)²⁺, Al₁₃(OH)₃₂⁷⁺, Fe(OH)₂⁺) that **adsorb on the negative colloids and neutralise their charge**, so the particles no longer repel and can stick together.
+    - It occurs at **low coagulant doses** and slightly acidic pH. **Overdosing reverses the charge** to positive and **restabilises** the suspension; dose is roughly proportional to particle concentration. Jar tests and zeta potential measurements find the optimum.
+
+    **3. Enmeshment in a precipitate ("sweep floc" coagulation)**
+    - At higher doses and near-neutral pH (alum 6 to 8), the coagulant precipitates as bulky, gelatinous **metal hydroxide: Al(OH)₃ or Fe(OH)₃**. As this precipitate forms and settles it **entraps and sweeps down** the colloidal particles.
+    - It is the **dominant mechanism in most water treatment plants**, works even for low-turbidity water, and does not depend on charge neutralisation; it produces more sludge and consumes alkalinity:
+      Al₂(SO₄)₃·14H₂O + 6HCO₃⁻ → 2Al(OH)₃↓ + 3SO₄²⁻ + 6CO₂ + 14H₂O.
+
+    **4. Adsorption and interparticle bridging**
+    - Long-chain **polymers** (hydrolysed metal polymers, or synthetic and natural polyelectrolytes used as coagulant aids) adsorb on a particle at one or more sites, while the rest of the chain extends into the water and **attaches to other particles**, forming a **bridge** and a strong, large floc.
+    - Too much polymer covers all the sites and restabilises the particles; too much mixing breaks the bridges.
+
+    **Factors affecting coagulation:** pH and alkalinity, coagulant dose, turbidity and nature of the particles, temperature, and intensity and time of mixing.
+  more:
+    - |
+      **In simple words:** tiny dirt particles in water all carry the same electric charge, so they push each other away and never settle. Coagulants deal with this in four ways: **squeeze** the charged cloud around each particle, **cancel** the charge, **trap** the particles in a fluffy snow-like precipitate that falls and sweeps them down, or **tie** them together with long sticky molecules.
+    - |
+      **Hook: "C N S B"** = **C**ompression of double layer, **N**eutralisation of charge, **S**weep floc, **B**ridging.
+
+      **Why trivalent salts:** by the Schulze-Hardy rule a 3+ ion is hundreds of times more effective than a 1+ ion, which is why alum and ferric salts are used rather than common salt.
+
+2026-018-q37:
+  a: |
+    **Theory of fire extinguishing**
+
+    A fire needs three things together, the **fire triangle**: **fuel, oxygen (air) and heat (ignition temperature)**. Flaming combustion also needs a self-sustaining **chemical chain reaction** of free radicals, which gives the **fire tetrahedron**. A fire is extinguished by removing one or more of these elements.
+
+    | Method | Principle | How it is done |
+    |---|---|---|
+    | **Cooling** | Remove **heat** so the fuel falls below its ignition temperature | Water spray or jet (high specific heat and latent heat) |
+    | **Smothering (blanketing)** | Cut off or dilute **oxygen** below the level needed (about 15%) | Foam, CO₂, inert gases, sand, fire blanket, steam |
+    | **Starvation** | Remove or isolate the **fuel** | Shutting the fuel valve, removing combustible material, fire breaks |
+    | **Chain-breaking (inhibition)** | Interrupt the **chain reaction** by capturing free radicals | Dry chemical powders, halons and clean-agent replacements |
+
+    **Classes of fire and suitable media**
+
+    | Class | Fuel | Suitable extinguishing medium |
+    |---|---|---|
+    | A | Ordinary solids (wood, paper, cloth) | Water, foam, ABC powder |
+    | B | Flammable liquids | Foam, dry powder, CO₂ |
+    | C | Flammable gases | Dry powder, CO₂ (and isolate the supply) |
+    | D | Metals (Mg, Na, Al) | Special dry powders (never water) |
+    | Electrical | Live electrical equipment | CO₂, clean agents, dry powder |
+
+    **Room with sensitive measuring and control equipment**
+
+    **Recommended extinguisher: a carbon dioxide (CO₂) extinguisher, or a gaseous clean-agent extinguisher or flooding system (FM-200/HFC-227ea, Novec 1230, or inert gas mixtures such as Inergen or Argonite).**
+
+    **Justification**
+    1. **Non-conductive:** safe to use on live electrical and electronic equipment; no risk of electric shock or short circuit.
+    2. **Leaves no residue:** the gas simply disperses, so delicate instruments, circuit boards and contacts are **not contaminated, corroded or wetted**. No cleaning is needed and equipment can return to service quickly.
+    3. **Effective action:** CO₂ extinguishes by **smothering** (displacing oxygen) with some cooling; clean agents act by heat absorption and chain-breaking. A gas penetrates inside cabinets and enclosures where the fire may be.
+    4. **Why not the others:** **water and foam** conduct electricity and ruin electronics; **dry chemical powder** puts the fire out but leaves a fine, **corrosive and abrasive residue** that damages sensitive instruments and is hard to remove.
+
+    **Precautions:** CO₂ is an asphyxiant in closed rooms and the horn becomes very cold, so evacuate and ventilate after use; it has little cooling effect, so watch for re-ignition; switch off power where possible. Halons (1211, 1301), once the standard choice for such rooms, are phased out because they deplete ozone.
+  more:
+    - |
+      **In simple words:** fire is a three-legged stool: fuel, air and heat. Knock out any leg and it falls. Water takes away heat, a blanket of foam or gas takes away air, and closing a valve takes away fuel. For a room full of delicate electronics you want something that puts out the fire **without leaving a mess or carrying electricity**: a gas such as CO₂ or a clean agent.
+    - |
+      **How to spot a CO₂ extinguisher:** black band or label and a wide black horn, no pressure gauge.
+
+      **One-line justification for the exam:** "CO₂ or clean agent, because it is electrically non-conductive and leaves no residue."
+
+2026-018-q38:
+  a: |
+    A **runaway reaction** occurs when the **heat generated by an exothermic reaction exceeds the heat that can be removed**. The temperature rises, the reaction rate increases **exponentially** with temperature (Arrhenius) while cooling capacity increases only **linearly**, so the process accelerates out of control. Results: boiling, gas generation, secondary decomposition reactions, over-pressure, vessel rupture, fire, explosion and toxic release (for example Seveso 1976, Bhopal 1984).
+
+    **Causes**
+
+    | Group | Causes |
+    |---|---|
+    | **Poor understanding of chemistry and thermochemistry** | Unknown heat of reaction or adiabatic temperature rise; unrecognised **secondary or decomposition reactions**; autocatalytic behaviour; thermal instability of reactants, products or residues |
+    | **Loss of cooling** | Failure of cooling water, refrigerant or pump; fouled jackets or coils; cooling system under-designed |
+    | **Agitation failure** | Stirrer stops: poor heat transfer, hot spots, and layering of unmixed reactants that later react suddenly when the agitator restarts |
+    | **Charging errors** | Wrong reactant, wrong quantity or wrong order of addition; **feed added too fast or at too low a temperature**, so that unreacted material **accumulates** and then reacts all at once; catalyst overdosed |
+    | **Contamination** | Water, rust, air, acids, bases or residues that catalyse the reaction or a decomposition |
+    | **Temperature control faults** | Sensor or controller failure, wrong set point, excessive heating (steam left on) |
+    | **Scale-up effects** | Heat generation increases with volume (cube of size) but heat removal with surface area (square), so a reaction safe in the laboratory can run away in the plant |
+    | **Operational and human factors** | Too long a holding time at high temperature, inadequate procedures and training, unauthorised changes, maintenance errors, power failure |
+
+    **Essential requirements to prevent runaway reactions**
+
+    1. **Know the hazards (process safety information):** measure heat of reaction, onset temperatures and gas evolution by **reaction calorimetry, DSC and adiabatic calorimetry (ARC)**; calculate the adiabatic temperature rise and the maximum temperature of the synthesis reaction; identify incompatible materials.
+    2. **Inherently safer design:** prefer **semi-batch (feed-controlled) or continuous** operation to all-in batch so the reactant inventory is small; use dilution, lower concentrations, milder conditions and safer chemistry; make the reaction rate, not accumulation, follow the feed rate.
+    3. **Adequate heat removal:** cooling system designed with margin for the worst case; backup cooling water and emergency power; reflux condensers.
+    4. **Reliable control and instrumentation:** redundant temperature and pressure measurement; **high-temperature alarms and interlocks** that automatically stop the feed and heating and apply full cooling; **agitator-failure detection interlocked with feed**; controlled addition rates.
+    5. **Emergency measures:** properly sized **pressure relief (rupture discs and relief valves, designed by DIERS methods for two-phase flow)** discharging to catch tanks or scrubbers; **quenching or dumping** systems; injection of a **reaction inhibitor** (short-stop); containment.
+    6. **Good operating practice and management:** written procedures, correct sequence and quantity checks, trained operators, **HAZOP** and risk assessment, **management of change**, careful scale-up, maintenance of critical equipment, cleanliness to avoid contamination, and emergency planning.
+  more:
+    - |
+      **In simple words:** an exothermic reaction is like a pan of milk on the stove. If heat is taken away as fast as it is made, all is well. If cooling fails or the reaction speeds up, it gets hotter, which makes it go faster, which makes it hotter still, and it boils over violently. Prevention means knowing how much heat the reaction can give out, always being able to remove it, and having a safe way to stop or vent if things go wrong.
+    - |
+      **Key picture (Semenov diagram):** heat generation rises as a steep exponential curve with temperature; heat removal is a straight line. Beyond the point where the curve stays above the line, there is no return.
+
+      **Hook for causes: "4 C's + A"** = **C**ooling failure, **C**harging error, **C**ontamination, lack of **C**hemistry knowledge, plus **A**gitator failure.
+
+2026-018-q39:
+  a: |
+    A **hazardous area (zone)** is a location where a **flammable or explosive atmosphere** (gas, vapour, mist or combustible dust mixed with air) is, or may be expected to be, present in quantities that require **special precautions for electrical equipment** and other ignition sources. Areas are classified according to the **likelihood and duration** of the explosive atmosphere, so that suitably protected equipment can be chosen.
+
+    **1. Zone system (IEC 60079 / IS 5572, used in India and Europe)**
+
+    **For gases, vapours and mists**
+
+    | Zone | Definition | Typical examples |
+    |---|---|---|
+    | **Zone 0** | Explosive gas atmosphere is present **continuously or for long periods** (more than about 1000 hours a year) | Vapour space inside storage tanks, vessels and pipes containing flammable liquid |
+    | **Zone 1** | Explosive atmosphere is **likely to occur in normal operation** occasionally (about 10 to 1000 hours a year) | Around vents, filling and sampling points, pump and compressor seals, relief valve outlets |
+    | **Zone 2** | Explosive atmosphere is **not likely in normal operation**, and if it occurs it will exist only for a **short time** (under about 10 hours a year), under abnormal conditions | Area around Zone 1; near flanges, valves and fittings that leak only on failure; well-ventilated process areas |
+
+    **For combustible dusts:** **Zone 20** (dust cloud present continuously, as inside silos and hoppers), **Zone 21** (likely occasionally in normal operation) and **Zone 22** (unlikely, and only briefly).
+
+    Areas outside these are **non-hazardous (safe) areas**.
+
+    **2. Class and Division system (North America, NEC)**
+    - **Class I:** flammable gases and vapours; **Class II:** combustible dusts; **Class III:** ignitable fibres and flyings.
+    - **Division 1:** hazard present under normal operating conditions (covers Zones 0 and 1); **Division 2:** hazard present only under abnormal conditions (Zone 2).
+
+    **3. Further classification of the material and equipment**
+    - **Gas groups** by ease of ignition: **I** (mines, methane); **IIA** (propane), **IIB** (ethylene), **IIC** (hydrogen, acetylene: the most easily ignited).
+    - **Temperature classes** by maximum surface temperature of equipment: **T1 (450 °C), T2 (300), T3 (200), T4 (135), T5 (100), T6 (85 °C)**; it must be below the auto-ignition temperature of the gas.
+    - **Types of protection for equipment:** flameproof (Ex d), intrinsically safe (Ex ia for Zone 0, ib for Zone 1), increased safety (Ex e), pressurised (Ex p), non-sparking (Ex n, for Zone 2), oil-immersed, encapsulated.
+
+    **How the classification is done:** identify **sources of release** and their **grade** (continuous, primary, secondary), consider the **properties of the material** (flash point, density, explosive limits) and the **ventilation**; then fix the zone type and its extent on an area classification drawing.
+
+    **Purpose:** to select correct electrical apparatus, control ignition sources (hot work, static electricity), and satisfy statutory requirements (Petroleum Rules, PESO, Factories Act).
+  more:
+    - |
+      **In simple words:** in a chemical plant some places always have flammable vapour, some have it now and then, and some only if something breaks. These are labelled Zone 0, Zone 1 and Zone 2. The lower the zone number, the more dangerous the place, and the more strictly protected any electrical device there must be.
+    - |
+      **Petrol station example:** inside the underground tank = Zone 0; right around the fill nozzle and vent = Zone 1; the wider forecourt = Zone 2; the shop = safe area.
+
+      **Hook:** Zone **0** = hazard for **0** breaks in time (always); Zone **1** = likely in normal work; Zone **2** = only when things go wrong.
+
+2026-018-q40:
+  a: |
+    Both are logic-diagram techniques of **quantitative risk assessment**, but they look in opposite directions.
+
+    | Aspect | **Event Tree Analysis (ETA)** | **Fault Tree Analysis (FTA)** |
+    |---|---|---|
+    | **Logic** | **Inductive, forward-looking**: from cause to consequences | **Deductive, backward-looking**: from effect to causes |
+    | **Starting point** | An **initiating event** (for example loss of cooling water, a pipe leak) | An undesired **top event** (for example reactor explosion, tank overflow) |
+    | **Question asked** | "**What can happen** after this event, depending on whether each safety system works or fails?" | "**How can** this event happen? What combinations of failures cause it?" |
+    | **Direction and layout** | Drawn **left to right**, branching at each safety function into success and failure | Drawn **top down**, from the top event through intermediate events to basic events |
+    | **Symbols** | Branches (success up, failure down) | **Logic gates (AND, OR)**, rectangles for events, circles for basic events |
+    | **Result** | A set of **accident sequences (scenarios) and outcomes**, with the **frequency of each** = initiating frequency × branch probabilities | **Minimal cut sets** (smallest combinations of failures causing the top event) and the **probability or frequency of the top event** |
+    | **Main use** | Analysing **consequences** and the effectiveness of **protective layers** after an initiating event | Finding **root causes** and weak points; reliability of safety systems |
+    | **Relationship** | Fault trees often supply the branch probabilities of an event tree; together they form a **bow-tie** diagram |
+
+    **Advantages of fault tree analysis**
+    1. **Systematic and logical:** forces a thorough, structured examination of how a specific accident can occur.
+    2. Identifies **combinations of failures** (equipment, human error, external events), including **common-cause failures**, that simpler methods miss.
+    3. **Minimal cut sets** reveal the critical components and single-point failures, showing where improvement is most effective.
+    4. **Quantitative:** gives the probability or frequency of the top event from basic failure data, allowing comparison of design alternatives and demonstration of reliability targets.
+    5. **Graphical:** easy to communicate and review; good documentation.
+    6. Applicable at the design stage and to existing plants; computer software is widely available.
+
+    **Disadvantages of fault tree analysis**
+    1. **Time-consuming and costly** for complex systems; trees can become enormous, with thousands of gates.
+    2. Needs **skilled analysts** with detailed knowledge of the system; different analysts may produce different trees, and there is no guarantee that all failure modes have been included.
+    3. Each tree examines **only one top event**; a separate tree is needed for every undesired event.
+    4. Assumes **binary states** (component works or has failed); partial failures and degraded performance are hard to represent.
+    5. **Reliable failure-rate data** are often lacking, so the numerical result can be very uncertain; human error is difficult to quantify.
+    6. A static picture: **time sequence and dependencies** between events are not easily handled, and failures are usually assumed independent.
+  more:
+    - |
+      **In simple words:** an **event tree** starts with "something has gone wrong" and follows the story **forwards**: did the alarm work? did the operator respond? did the sprinkler work? Each yes or no leads to a different ending. A **fault tree** starts with the disaster and works **backwards** like a detective: for the tank to explode, what must have failed, and what caused each of those failures?
+    - |
+      **Gate reminder:** **OR gate** = any one input causes the output (probabilities add, roughly). **AND gate** = all inputs needed (probabilities multiply), which is why redundancy (two independent safety devices) makes accidents much rarer.
+
+      **Hook:** **E**vent tree = **E**ffects (consequences); **F**ault tree = **F**inding causes.

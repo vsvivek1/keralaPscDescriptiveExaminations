@@ -1,0 +1,19 @@
+course: DIET Lecturer - Physical Education
+exam_pattern: >-
+  DIET Lecturer paper (about 20 questions, 3-8 marks): questions 1-10 on
+  education (psychology, ICT, research, society, teaching, assessment) common
+  to all DIET subjects, then subject content and its pedagogy.
+include: [_shared/teacher-education.yaml]
+topics:
+  - name: "Physical education and sports science"
+    keywords: [exercise, physiolog, injur, transfer of learning, blood pressure, vital capacity, sports management, posture, talent, psycholog, sport]
+    points:
+      - "Exercise effects: heart – larger stroke volume, lower resting HR, more capillaries; muscles – hypertrophy, more mitochondria and myoglobin."
+      - "Sports injuries: sprain, strain, contusion, fracture, dislocation; PRICE – Protection, Rest, Ice, Compression, Elevation."
+      - "Postural deformities: kyphosis, lordosis, scoliosis, flat foot, knock knees, bow legs – corrective exercises."
+      - "Talent identification: anthropometric, physiological, motor fitness and psychological tests; age-appropriate, long-term."
+    mnemonic: "PRICE = Protect, Rest, Ice, Compress, Elevate."
+    mindmap:
+      Physiology: [heart, muscles, tests]
+      Injuries: [types, PRICE]
+      Performance: [talent ID, psychology, management]

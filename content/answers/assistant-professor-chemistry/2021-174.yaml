@@ -1,0 +1,747 @@
+"2021-174-q1":
+  "a": |
+    **Zinc in respiration: the enzyme carbonic anhydrase**
+
+    - Our cells make CO₂. Blood cannot carry much CO₂ as a dissolved gas, so it is carried mostly as bicarbonate, HCO₃⁻.
+    - The reaction CO₂ + H₂O ⇌ HCO₃⁻ + H⁺ is slow on its own. The zinc enzyme **carbonic anhydrase** in red blood cells speeds it up about a million times (close to 10⁶ turnovers per second).
+
+    **Active site**
+    - Zn²⁺ sits in a near tetrahedral site, held by **three histidine nitrogens**, with **one water molecule** as the fourth ligand.
+    - Zn²⁺ is a strong Lewis acid. It pulls electron density from the bound water and lowers its pKa from about 15.7 to about 7. So at body pH the water loses a proton and becomes **Zn–OH⁻**.
+
+    **Mechanism**
+    1. Zn–OH₂ loses H⁺ (passed out through a histidine shuttle) to give Zn–OH⁻.
+    2. The Zn–OH⁻ attacks the carbon of CO₂ held in a nearby hydrophobic pocket, giving Zn–OCO₂H (bound bicarbonate).
+    3. Water displaces bicarbonate. The enzyme is back to Zn–OH₂.
+
+    **Role in the body**
+    - In tissues: CO₂ → HCO₃⁻, which travels in the plasma.
+    - In the lungs: the same enzyme runs the reaction backwards, HCO₃⁻ → CO₂, which is breathed out.
+    - The H⁺ released also helps haemoglobin give up O₂ in the tissues (Bohr effect) and keeps blood pH buffered.
+
+    **Why zinc suits the job:** d¹⁰, so no redox chemistry and no ligand field preference, fast ligand exchange, flexible geometry, strong Lewis acidity.
+  "more":
+  - |
+    **In simple words:** **In simple words:** CO₂ is like a passenger that cannot board the blood train as it is. Zinc acts as the ticket clerk who quickly converts it to bicarbonate so it can ride to the lungs, then converts it back so it can get off.
+  - |
+    **Hook:** **Hook:** "3 His + 1 water = 1 million per second." Zinc makes water acidic enough to become OH⁻, and OH⁻ grabs CO₂.
+"2021-174-q2":
+  "a": |
+    **Both are 10 π electron systems (4n + 2, n = 2), so both are aromatic. Naphthalene is the more aromatic of the two.**
+
+    | Point | Naphthalene | 1,6-Methano[10]annulene |
+    |---|---|---|
+    | Skeleton | Two fused benzene rings, with a central C–C bond | A 10-carbon ring with a CH₂ bridge joining C1 and C6. No central π bond |
+    | Planarity | Fully planar | Nearly planar ring, slightly bent by the bridge |
+    | π electrons | 10 | 10, on the periphery |
+    | Ring proton shift | δ 7.3 to 7.8 | δ 6.9 to 7.3 |
+    | Special NMR proof | none | Bridge CH₂ at about δ −0.5, strongly shielded because it sits above the ring current |
+    | C–C bond lengths | Unequal: 1.36 and 1.42 Å | Nearly equal, 1.37 to 1.42 Å |
+    | Resonance energy | About 255 kJ/mol | Lower |
+    | Chemistry | Electrophilic substitution | Electrophilic substitution too (bromination, nitration, acylation) |
+
+    **Why the bridge matters**
+    - Plain [10]annulene should be aromatic by the Hückel count but it is not. If it were flat, the two inside hydrogens would bump into each other, so it twists and loses conjugation.
+    - Vogel replaced those two inner hydrogens by one CH₂ bridge. The clash disappears and the ring becomes nearly flat. Aromaticity returns.
+
+    **Why it is less aromatic than naphthalene**
+    - The bridge bends the ring a little, so neighbouring p orbitals do not overlap perfectly.
+    - Result: smaller resonance energy and somewhat more reactive than naphthalene.
+  "more":
+  - |
+    **In simple words:** **In simple words:** Naphthalene is a flat table where all ten electrons can run round freely. The bridged annulene is a table held nearly flat by a strap on top. It still works, but not as well.
+  - |
+    **Hook:** **Hook:** "Bridge protons at minus 0.5." A CH₂ hanging over the ring that shows a negative shift is the best single proof of a ring current.
+"2021-174-q3":
+  "a": |
+    **Rule:** CO bond order depends on how much electron density the metal pushes back into the CO π* orbitals (back bonding).
+    - A ligand L that is a **good π acceptor** competes with CO for the metal's electrons. Less back bonding to CO, so a **stronger C–O bond** and higher ν(CO).
+    - A ligand that is only a **σ donor** makes the metal electron rich. More back bonding to CO, so a **weaker C–O bond** and lower ν(CO).
+
+    **π acceptor strength:** amines (py, dien) < AsPh₃ ≈ PPh₃ < PhPCl₂ < PCl₃. Each electronegative Cl on phosphorus lowers the P–Cl σ* acceptor orbital and makes the ligand a better acceptor.
+
+    **Order of increasing CO bond order**
+
+    (py)₃Mo(CO)₃ ≈ (dien)Mo(CO)₃ < (Ph₃As)₃Mo(CO)₃ < (Ph₃P)₃Mo(CO)₃ < (PhPCl₂)₃Mo(CO)₃ < (PCl₃)₃Mo(CO)₃
+
+    **Supporting IR data (ν(CO), cm⁻¹, fac isomers)**
+
+    | L | ν(CO) |
+    |---|---|
+    | pyridine | about 1888, 1746 |
+    | dien | about 1898, 1758 |
+    | PPh₃ | about 1934, 1835 |
+    | PhPCl₂ | about 2016, 1943 |
+    | PCl₃ | about 2040, 1991 |
+
+    *Notes: py and dien are almost equal. The measured values put pyridine slightly lowest, although many textbooks list dien first. "diene" in the question is taken as dien (diethylenetriamine), the pure σ donor amine used in this classic series. AsPh₃ is taken as just below PPh₃. The frequencies are from memory of the standard table and may be a few units off.*
+  "more":
+  - |
+    **In simple words:** **In simple words:** The metal has a fixed pot of electrons to give away. If the other ligands are greedy (PCl₃), CO gets less and its own bond stays strong. If the other ligands only donate (pyridine), CO gets more and its bond weakens.
+  - |
+    **Hook:** **Hook:** "Greedy neighbour, strong CO." More chlorines on phosphorus means higher ν(CO).
+"2021-174-q4":
+  "a": |
+    **Mesomorphic change** means a solid does not melt straight to a clear liquid. It first becomes a turbid, flowing **liquid crystal (mesophase)** and then, at a higher temperature, a clear isotropic liquid.
+
+    **The graph (vapour pressure on y axis, temperature on x axis)**
+
+    Draw three rising curves that meet end to end:
+
+    | Curve | Phase | Slope |
+    |---|---|---|
+    | AB | Solid | Steepest |
+    | BC | Mesophase (liquid crystal) | Medium |
+    | CD | Isotropic liquid | Gentlest |
+
+    - Point **B** = transition point (T₁): solid and mesophase have the same vapour pressure. The solid turns into a turbid liquid.
+    - Point **C** = clearing point (T₂): mesophase and isotropic liquid have the same vapour pressure. The turbid liquid turns clear.
+    - Dotted extensions of each curve beyond B and C show metastable states (supercooled liquid, superheated mesophase).
+
+    **Why the slopes differ**
+    - Clausius–Clapeyron: d ln p / dT = ΔH / RT².
+    - Heat needed to vaporise: solid > mesophase > liquid. So each new curve is less steep and a kink appears at B and at C.
+    - At any temperature the stable phase is the one with the **lowest vapour pressure**.
+
+    **Explanation of the phases**
+    - Below T₁: full positional and orientational order.
+    - Between T₁ and T₂: positional order is lost but the rod-like molecules still point roughly the same way. The substance flows yet is optically anisotropic (double refracting).
+    - Above T₂: all order is lost.
+
+    **Examples**
+    - p-Azoxyanisole: 116 °C and 135 °C.
+    - Cholesteryl benzoate: 145 °C and 178 °C.
+
+    The change is reversible (enantiotropic) when both transitions are seen on heating and cooling.
+  "more":
+  - |
+    **In simple words:** **In simple words:** Think of a parade. Solid: soldiers stand in rows and face one way. Liquid crystal: rows break and they walk about, but still all face one way. Liquid: everyone faces anywhere. There are two "melting points", one for each loss of order.
+  - |
+    **Hook:** **Hook:** "Two kinks, three curves." Solid, cloudy liquid, clear liquid, each with a gentler slope.
+"2021-174-q5":
+  "a": |
+    **Answer: Q = 0.50, which is less than Q critical (0.51). So 23.3 cannot be rejected. It must be retained.**
+
+    Use the steps below to see the working.
+
+    **After the test**
+    - Report the mean using all 7 values: (18.9 + 19.0 + 19.4 + 19.8 + 20.2 + 21.1 + 23.3) / 7 = 141.7 / 7 = **20.2 g/L**.
+    - Since the value is so close to the limit, a careful analyst would also report the median (19.8 g/L) or repeat the titration.
+  "steps":
+  - "**Step 1.** Arrange in increasing order: 18.9, 19.0, 19.4, 19.8, 20.2, 21.1, **23.3**."
+  - "**Step 2.** Gap = suspect value minus nearest neighbour = 23.3 − 21.1 = **2.2**."
+  - "**Step 3.** Range = highest minus lowest = 23.3 − 18.9 = **4.4**."
+  - "**Step 4.** Q calculated = gap / range = 2.2 / 4.4 = **0.50**."
+  - "**Step 5.** Compare: Q calculated (0.50) < Q critical (0.51 for n = 7 at 90 %). The difference is not significant, so **retain 23.3**."
+  "more":
+  - |
+    **In simple words:** **In simple words:** The Q test asks: how far is the odd value from its nearest neighbour, compared with the whole spread? Here the gap is exactly half the spread. The rule book needs more than 0.51 to throw a value out, so it stays.
+  - |
+    **Hook:** **Hook:** "Q = gap / range." Sort first, then divide. Reject only if Q calculated is bigger than Q table.
+"2021-174-q6":
+  "a": |
+    **Tanabe–Sugano diagram for d⁶ octahedral**
+
+    **How to draw it**
+    - x axis: Δₒ / B. y axis: E / B. The ground state is always the x axis (energy zero).
+    - Left side (weak field, high spin): ground term **⁵T₂g** (from the free ion ⁵D). The only other quintet is **⁵Eg**, rising as a straight line.
+    - Free ion terms on the y axis in order: ⁵D (lowest), then triplets (³H, ³P, ³F, ³G), then singlets (¹I and others).
+    - The **¹A₁g** term (from ¹I) falls steeply as Δₒ rises. At about **Δₒ / B = 20** it crosses ⁵T₂g. Draw a **vertical line** here.
+    - Right of the line (strong field, low spin): ground term **¹A₁g**. All other lines show a kink at the vertical line because the reference state changed. The singlets ¹T₁g and ¹T₂g rise above it, and ⁵T₂g now rises as an excited state.
+
+    **Spin allowed bands**
+
+    | Case | Transitions | Example |
+    |---|---|---|
+    | High spin (t₂g⁴eg²) | One: ⁵T₂g → ⁵Eg | [Fe(H₂O)₆]²⁺ near 10,400 cm⁻¹ (split by Jahn–Teller effect in the excited state), [CoF₆]³⁻ near 13,000 cm⁻¹ |
+    | Low spin (t₂g⁶) | Two: ¹A₁g → ¹T₁g and ¹A₁g → ¹T₂g | [Co(NH₃)₆]³⁺ near 21,000 and 29,500 cm⁻¹ |
+
+    **Uses of the diagram**
+    1. Works for both weak and strong fields (Orgel diagrams cover only high spin).
+    2. Tells how many spin allowed bands to expect and helps assign each band.
+    3. Gives Δₒ and B from the spectrum: take the ratio of two band energies, find the Δₒ/B where the diagram gives the same ratio, then read E/B to get B.
+    4. From B, the nephelauxetic ratio β = B(complex)/B(free ion) measures covalency.
+    5. Shows the spin crossover point, explaining why Fe(II) complexes with Δₒ near the pairing energy can switch spin with temperature.
+    6. Includes spin forbidden states, so weak bands can also be explained.
+  "more":
+  - |
+    **In simple words:** **In simple words:** The diagram is a map of all the energy levels of a d⁶ ion as the ligands get stronger. Up to a certain ligand strength the ion keeps four unpaired electrons. Past the vertical line all six pair up, and the map changes its "ground floor".
+  - |
+    **Hook:** **Hook:** "d⁶: one band if high spin, two bands if low spin, wall at 20." Blue [CoF₆]³⁻ versus orange [Co(NH₃)₆]³⁺.
+"2021-174-q7":
+  "a": |
+    *This entry also answers Question 8 of the paper (classification of nanomaterials by dimensions), which is missing from the question list.*
+
+    ## Q7. Curie point of iron by Mössbauer spectroscopy
+
+    - The Mössbauer nucleus ⁵⁷Fe has a ground state with I = 1/2 and a 14.4 keV excited state with I = 3/2.
+    - In **ferromagnetic iron** (below the Curie point) the aligned electron spins create a large **internal magnetic field at the nucleus**, about 33 T (330 kOe) at room temperature.
+    - This field splits the ground state into 2 levels and the excited state into 4 levels (nuclear Zeeman effect). The selection rule Δm = 0, ±1 allows 6 transitions. So the spectrum is a **six-line pattern** with intensities 3:2:1:1:2:3.
+    - The spacing between the outermost lines is proportional to the internal field, and the internal field is proportional to the spontaneous magnetisation.
+
+    **Finding the Curie point**
+    1. Record the spectrum of an iron foil at a series of rising temperatures.
+    2. As temperature rises, thermal motion disorders the spins. The internal field falls, so the six lines move closer together.
+    3. Plot the internal field (or outer line spacing) against temperature. The curve follows the magnetisation curve and drops steeply near the end.
+    4. The temperature where the field becomes zero and the six lines **collapse into a single line** is the Curie point: about **1043 K (770 °C)** for iron.
+
+    - Above this point iron is paramagnetic. The spins flip so fast that the nucleus sees zero average field, giving one line.
+    - A quick way: set the drive at zero velocity and watch the count rate as the sample is heated. The absorption changes sharply at the Curie point (thermal scan method).
+
+    ## Q8. Classification of nanomaterials by dimensions
+
+    Count how many dimensions are **outside** the nanoscale (above about 100 nm).
+
+    | Class | Meaning | Examples |
+    |---|---|---|
+    | 0D | All three dimensions in the nanoscale. Electrons confined in every direction | Quantum dots (CdSe), gold and silver nanoparticles, fullerene C₆₀, nanoclusters |
+    | 1D | Two dimensions in the nanoscale, one long | Carbon nanotubes, nanowires (Si, ZnO), nanorods, nanofibres |
+    | 2D | One dimension in the nanoscale, two large | Graphene, MoS₂ sheets, thin films, nanoplates, nanocoatings |
+    | 3D | No dimension confined, but built from nano units | Nanocomposites, nanocrystalline solids, aerogels and foams, bundles of nanotubes, dendrimer networks |
+
+    They can also be classified by composition (carbon based, metal, ceramic, polymer, composite), but dimension is the usual basis.
+  "more":
+  - |
+    **In simple words:** **In simple words:** Q7: a magnet's nucleus feels its own magnetic field, which splits one line into six. Heat the iron and the six lines squeeze together like a closing fan. The temperature where the fan shuts is the Curie point. Q8: dot, wire, sheet, block. That is 0D, 1D, 2D, 3D.
+  - |
+    **Hook:** **Hook:** "Six lines to one at 770 °C." And for nano: "dot, rod, sheet, block" for 0, 1, 2, 3.
+"2021-174-q9":
+  "a": |
+    **Answer: the ground state of B₂ is ³Σg⁻.**
+
+    Follow the steps to derive it.
+
+    **Check with experiment:** B₂ is paramagnetic with two unpaired electrons, which agrees with a triplet ground state. This is also the proof that in B₂ the π(2p) orbitals lie below σ(2p) (s–p mixing).
+  "steps":
+  - "**Step 1.** Count electrons: B has 5, so B₂ has **10**."
+  - "**Step 2.** Fill the MOs (for B₂, π2p is below σ2p): (σg1s)² (σu1s)² (σg2s)² (σu2s)² **(πu2p)²**."
+  - "**Step 3.** Closed shells contribute nothing (they are ¹Σg⁺). Only the two electrons in the degenerate πu pair matter. Each π electron has λ = +1 or −1."
+  - "**Step 4.** Find Λ = sum of λ. Both in the same orbital: Λ = +2 or −2, which is a **Δ** state, and the spins must be paired (singlet). One in each orbital: Λ = 0, a **Σ** state, which can be singlet or triplet."
+  - "**Step 5.** So the configuration π² gives three terms: **¹Δg, ¹Σg⁺, ³Σg⁻**."
+  - "**Step 6.** Parity: both electrons are in u orbitals. u × u = **g**."
+  - "**Step 7.** Reflection symmetry: the triplet has a symmetric spin part, so its space part must be antisymmetric, (π₊π₋ − π₋π₊). This changes sign on reflection in a plane containing the bond, so it is Σ⁻."
+  - "**Step 8.** Hund's rule: the highest multiplicity lies lowest. Ground term = **³Σg⁻** (S = 1, 2S + 1 = 3, Λ = 0)."
+  "more":
+  - |
+    **In simple words:** **In simple words:** B₂ ends with two electrons to place in two equal-energy π orbitals. Like people choosing seats on an empty bench, they sit apart with the same spin. One goes clockwise and the other anticlockwise, so the total "spin round the axis" is zero (Σ), and two parallel spins make a triplet.
+  - |
+    **Hook:** **Hook:** "B₂ copies O₂." Both have two electrons in a degenerate π pair, and both are ³Σg⁻.
+"2021-174-q10":
+  "a": |
+    **BET (Brunauer, Emmett, Teller) isotherm: multilayer physical adsorption**
+
+    **Assumptions**
+    - Adsorption does not stop at one layer. Molecules stack in many layers.
+    - Langmuir's idea applies to each layer.
+    - Heat of adsorption of the first layer is E₁. For all higher layers it equals the heat of liquefaction E_L.
+
+    **Equation**
+
+    p / [V (p₀ − p)] = 1 / (Vₘ C) + [(C − 1) / (Vₘ C)] × (p / p₀)
+
+    - V = volume adsorbed at pressure p
+    - p₀ = saturation vapour pressure
+    - Vₘ = volume needed for a complete monolayer
+    - C = exp[(E₁ − E_L) / RT]
+
+    **Graph**
+    - Plot p / [V(p₀ − p)] against p/p₀. It is a **straight line** in the range p/p₀ = 0.05 to 0.35.
+    - Slope = (C − 1)/(Vₘ C), intercept = 1/(Vₘ C).
+    - Vₘ = 1 / (slope + intercept), and C = 1 + slope/intercept.
+    - Surface area = (Vₘ / 22,414) × N_A × area of one molecule (0.162 nm² for N₂ at 77 K).
+
+    **Five types of isotherms (V against p/p₀)**
+
+    | Type | Shape | Meaning in BET terms | Example |
+    |---|---|---|---|
+    | I | Rises fast, then flat | Only one layer can form (n = 1, BET reduces to Langmuir). Microporous solids | N₂ on charcoal at 77 K |
+    | II | S shaped, with a knee (point B) | C much greater than 1 (E₁ > E_L). Monolayer completes at the knee, then multilayers | N₂ on silica gel or iron catalyst at 77 K |
+    | III | Curves upward from the start, no knee | C less than 1 (E₁ < E_L). Molecules prefer each other to the surface | Br₂ or I₂ on silica gel, water on graphite |
+    | IV | Like II at first, then levels off below p₀, with a hysteresis loop | Multilayer plus capillary condensation in mesopores | Benzene on ferric oxide gel |
+    | V | Like III at first, then levels off | Weak surface interaction plus pore filling | Water vapour on charcoal |
+
+    When p is much smaller than p₀ and C is large, the BET equation reduces to the Langmuir equation.
+  "more":
+  - |
+    **In simple words:** **In simple words:** Langmuir said molecules cover a surface like one layer of tiles. BET said they pile up like snow. The first layer sticks to the ground, and the rest stick to the snow below with the ordinary heat of condensation. The equation lets you find how much is needed for exactly one layer, and that gives the surface area.
+  - |
+    **Hook:** **Hook:** "Knee = monolayer." Type II's knee marks the full first layer. C > 1 gives type II, C < 1 gives type III.
+"2021-174-q11":
+  "a": |
+    **Result:** q = Σ gᵢ e^(−εᵢ/kT), and nᵢ / N = gᵢ e^(−εᵢ/kT) / q.
+
+    The steps give the derivation.
+
+    **Physical significance of q**
+    1. **Number of thermally accessible states.** Each term is the chance weight of a level, so q counts how many states the molecule can effectively reach at temperature T.
+    2. **Limits.** As T → 0, q → g₀ (only the ground level is used). As T → ∞, q → the total number of states.
+    3. **Normalising factor.** It turns Boltzmann factors into real probabilities: pᵢ = gᵢ e^(−εᵢ/kT) / q.
+    4. **Bridge to thermodynamics.** Every property follows from q. For example U − U₀ = N k T² (∂ ln q / ∂T) at constant V, and for N distinguishable particles A − A₀ = −N k T ln q.
+    5. **It factorises.** Since ε = ε(trans) + ε(rot) + ε(vib) + ε(elec), q = q(trans) × q(rot) × q(vib) × q(elec). Typical sizes at room temperature: translation about 10³⁰, rotation 10 to 100, vibration close to 1, electronic usually g₀.
+    6. **Equilibrium constants** can be calculated from the q values of reactants and products.
+  "steps":
+  - "**Step 1.** Take N molecules with nᵢ in level i (energy εᵢ, degeneracy gᵢ). Number of ways: W = N! Π (gᵢ^nᵢ / nᵢ!)."
+  - "**Step 2.** Use Stirling's formula (ln x! = x ln x − x): ln W = N ln N + Σ nᵢ ln gᵢ − Σ nᵢ ln nᵢ."
+  - "**Step 3.** The most probable distribution has maximum ln W, subject to two conditions: Σ nᵢ = N (fixed number) and Σ nᵢ εᵢ = E (fixed energy)."
+  - "**Step 4.** Use Lagrange multipliers α and β: for every level, ln (gᵢ / nᵢ) − α − β εᵢ = 0."
+  - "**Step 5.** Solve: nᵢ = gᵢ e^(−α) e^(−β εᵢ)."
+  - "**Step 6.** Sum over all levels: N = e^(−α) Σ gᵢ e^(−β εᵢ). So e^(−α) = N / Σ gᵢ e^(−β εᵢ)."
+  - "**Step 7.** Define the sum as the **molecular partition function**: q = Σ gᵢ e^(−β εᵢ). Then nᵢ / N = gᵢ e^(−β εᵢ) / q. This is the Boltzmann distribution."
+  - "**Step 8.** Comparing with thermodynamics (dS = dq/T with S = k ln W) gives β = 1/kT. Final form: **q = Σ gᵢ e^(−εᵢ/kT)**."
+  "more":
+  - |
+    **In simple words:** **In simple words:** Imagine a staircase of energy levels. At low temperature everyone sits on the bottom step. As it warms, people spread upward. The partition function is simply a count of how many steps are actually in use at that temperature.
+  - |
+    **Hook:** **Hook:** "q = sum over states." German name: Zustandssumme, which literally means sum over states.
+"2021-174-q12":
+  "a": |
+    *This entry also answers Question 13 of the paper (hydroboration of 1-octyne and coupling), which is missing from the question list.*
+
+    ## Q12. Ketene + olefin: regioselectivity by FMO theory
+
+    **Reaction:** a ketene (R₂C=C=O) adds to an alkene on simple heating to give a **cyclobutanone**. A normal thermal [2+2] is forbidden, but this one works.
+
+    **Why it is allowed**
+    - It is a [π2s + π2a] cycloaddition. The alkene reacts on one face (suprafacial). The ketene, which is linear at the central carbon and has little steric bulk there, reacts in a crossed (antarafacial) manner.
+    - The two molecules approach at right angles.
+
+    **FMO picture**
+    - Main interaction: **HOMO of the alkene** with **LUMO of the ketene**. The ketene LUMO is the C=O π* orbital, lying in the plane of the substituents, with its **largest coefficient on the central (carbonyl) carbon**. That carbon is strongly electrophilic.
+    - Second interaction: the ketene HOMO (the C=C π orbital, large on the terminal carbon, perpendicular to the first) with the alkene LUMO. This closes the second bond.
+
+    **Regioselectivity rule**
+    - Large lobe joins large lobe. The **central carbon of the ketene bonds to the alkene carbon with the largest HOMO coefficient**, which is the more nucleophilic end (the carbon away from a donor substituent).
+    - The other alkene carbon, which can best carry positive charge, bonds to the terminal ketene carbon.
+
+    **Examples**
+    - Diphenylketene + ethyl vinyl ether (CH₂=CH–OEt) → **3-ethoxy-2,2-diphenylcyclobutanone**. The CH₂ end (big HOMO lobe) joins the C=O carbon.
+    - Dichloroketene + cyclopentadiene → 7,7-dichlorobicyclo[3.2.0]hept-2-en-6-one. The carbonyl carbon joins the diene terminus. Only [2+2] occurs, not Diels–Alder.
+
+    **Stereochemistry bonus:** alkene geometry is retained (cis alkene gives cis product), and the bulkier ketene substituent ends up on the more crowded face, as expected for the crossed approach.
+
+    ## Q13. Hydroboration of 1-octyne, hydrolysis, then coupling with a Z-vinyl bromide (Suzuki–Miyaura coupling)
+
+    **Stage 1: hydroboration.** 1-Octyne + catecholborane (or a dialkylborane) adds H and B to the **same side** of the triple bond (syn addition), with boron on the terminal carbon (anti-Markovnikov).
+    - Product: **(E)-1-octenylborane**, C₆H₁₃–CH=CH–B, with H and B cis to each other, so the hexyl group and boron are trans.
+
+    **Stage 2: hydrolysis** gives **(E)-1-octenylboronic acid**, C₆H₁₃–CH=CH–B(OH)₂. The geometry is unchanged.
+
+    **Stage 3: coupling** with a (Z)-1-bromoalkene, R–CH=CH–Br, using Pd(PPh₃)₄ and KOH in toluene.
+
+    **Product: a conjugated (E,Z)-diene, C₆H₁₃–CH=CH–CH=CH–R, with the E geometry from the boron partner and the Z geometry from the bromide partner. Both double bonds keep their configuration (over 97 % retention).**
+
+    **Mechanism (catalytic cycle)**
+    1. **Oxidative addition:** Pd(0) inserts into the C–Br bond of the vinyl bromide to give a vinyl–Pd(II)–Br species. Retention of Z geometry.
+    2. **Base step:** KOH converts the boronic acid to the boronate, R–B(OH)₃⁻ (or replaces Br on Pd by OH). Boron compounds are too weakly nucleophilic to transfer their group without base.
+    3. **Transmetallation:** the E-octenyl group moves from boron to palladium with retention, giving a divinyl–Pd(II) species.
+    4. **Reductive elimination:** the two vinyl groups (cis on Pd) join. The diene leaves and Pd(0) is regenerated. Retention again.
+
+    This is the standard route to stereodefined dienes such as insect pheromones (for example bombykol).
+  "steps":
+  - "**Step 1.** Q13, hydroboration: H–B adds syn and anti-Markovnikov to 1-octyne. Result: (E)-C₆H₁₃CH=CH–B(OR)₂."
+  - "**Step 2.** Hydrolysis: B(OR)₂ becomes B(OH)₂. Geometry stays E."
+  - "**Step 3.** Oxidative addition: Pd(0) + (Z)-RCH=CHBr gives (Z)-RCH=CH–Pd–Br. Geometry stays Z."
+  - "**Step 4.** Base activation: KOH makes the boronate anion, which can now hand over its carbon group."
+  - "**Step 5.** Transmetallation: the E-octenyl group moves from B to Pd. Geometry stays E."
+  - "**Step 6.** Reductive elimination: the two vinyl groups couple. Product is the (E,Z)-conjugated diene, and Pd(0) returns to the cycle."
+  "more":
+  - |
+    **In simple words:** **In simple words:** Q12: the ketene's middle carbon is very electron hungry, and it grabs the electron-rich end of the alkene. That single preference decides which way round the four-membered ring forms. Q13: boron sets one double bond as E, the bromide already holds the other as Z, and palladium stitches them together without disturbing either.
+  - |
+    **Hook:** **Hook:** Q12: "Carbonyl carbon catches the fat lobe." Q13: "Syn in, retention all the way." Suzuki cycle = OA, base, TM, RE.
+"2021-174-q14":
+  "a": |
+    **Product: 3-hydroxybutanal (aldol), CH₃–CH(OH)–CH₂–CHO, from the self-condensation of acetaldehyde. On warming it loses water to give crotonaldehyde, CH₃–CH=CH–CHO. Benzophenone is recovered unchanged.**
+
+    **Justification**
+
+    1. **Who can form the enolate?** Only acetaldehyde has α-hydrogens. Benzophenone (Ph₂C=O) has none. So the nucleophile is always the acetaldehyde enolate, ⁻CH₂–CHO.
+
+    2. **Who is the better electrophile?** The enolate can choose between two carbonyl groups.
+
+    | | Acetaldehyde C=O | Benzophenone C=O |
+    |---|---|---|
+    | Steric crowding | Small (H and CH₃) | Two bulky phenyl rings |
+    | Electrophilicity | High | Low: both rings donate by conjugation and spread out the positive charge |
+    | Product stability | Good | Crowded tertiary alkoxide that would also lose conjugation |
+
+       The enolate attacks acetaldehyde far faster.
+
+    3. **Equilibrium.** Aldol addition is reversible. Addition to a ketone, and a hindered diaryl ketone in particular, has an unfavourable equilibrium. Even if a little crossed adduct (3-hydroxy-3,3-diphenylpropanal) forms, it reverts by retro-aldol. The aldehyde–aldehyde adduct is favoured.
+
+    4. **Small amount of base.** With only a trace of NaOH the enolate concentration is tiny, while plenty of free acetaldehyde remains to be attacked. These are the classic conditions for self-aldol.
+
+    **Mechanism**
+    - HO⁻ removes an α-H from CH₃CHO to give the enolate.
+    - The enolate carbon attacks the C=O of a second CH₃CHO to give the alkoxide.
+    - The alkoxide takes H⁺ from water to give 3-hydroxybutanal and regenerates HO⁻.
+
+    **Note:** benzophenone would react only under forcing conditions, for example with a preformed lithium enolate.
+  "more":
+  - |
+    **In simple words:** **In simple words:** Benzophenone is like a goal blocked by two big defenders (the phenyl rings). Acetaldehyde is an open goal. The enolate shoots at the open goal, so acetaldehyde simply reacts with itself.
+  - |
+    **Hook:** **Hook:** "No α-H, no enolate. Too crowded, no attack." Benzophenone fails on both counts and just watches.
+"2021-174-q15":
+  "a": |
+    **Reason: Jahn–Teller distortion. The single expected band is really three overlapping bands.**
+
+    **Expected for a perfect octahedron**
+    - Cu²⁺ is d⁹ (t₂g⁶ eg³). There is one hole, so only one transition, ²Eg → ²T₂g, should appear as one symmetric band.
+
+    **What actually happens**
+    - eg³ is unevenly filled: (dz²)² (dx²−y²)¹. The Jahn–Teller theorem says a non-linear molecule in a degenerate electronic state must distort to remove the degeneracy.
+    - [Cu(H₂O)₆]²⁺ stretches along z (tetragonal elongation): four short Cu–O bonds (about 1.96 Å) and two long ones (about 2.3 Å). Symmetry drops from O_h to D₄h.
+
+    **Splitting of levels (highest to lowest)**
+
+    | O_h level | D₄h levels |
+    |---|---|
+    | eg | dx²−y² (b₁g) above dz² (a₁g) |
+    | t₂g | dxy (b₂g) above dxz, dyz (eg) |
+
+    - The hole is in dx²−y², so the ground term is ²B₁g.
+    - Three transitions are now possible: ²B₁g → ²A₁g, ²B₁g → ²B₂g, ²B₁g → ²Eg.
+    - Their energies are close, so they are not resolved. They merge into one **broad, unsymmetrical band** with its maximum near 12,500 cm⁻¹ and a shoulder on the low energy side near 9,500 cm⁻¹.
+
+    **Extra points**
+    - The band is in the red and near infrared, so the ion looks pale blue.
+    - The band is weak (ε about 10) because d–d transitions are Laporte forbidden.
+    - The distortion is dynamic in solution, and that broadens the band further.
+  "more":
+  - |
+    **In simple words:** **In simple words:** The copper ion is not happy in a perfect octahedron. It pushes two water molecules further away. This splits each energy level in two, so instead of one clean jump there are three slightly different jumps. On paper they smear together into one lopsided hump.
+  - |
+    **Hook:** **Hook:** "d⁹ = Jahn–Teller = lopsided band." Same story as the shoulder in [Ti(H₂O)₆]³⁺.
+"2021-174-q16":
+  "a": |
+    **Normal and inverse spinels**
+
+    - Formula AB₂O₄. Oxide ions form a cubic close-packed array with 1/8 of the tetrahedral holes and 1/2 of the octahedral holes filled.
+    - **Normal:** A²⁺ in tetrahedral holes, both B³⁺ in octahedral holes: (A)[B₂]O₄. Example: MgAl₂O₄.
+    - **Inverse:** half of the B³⁺ in tetrahedral holes. A²⁺ and the other B³⁺ share octahedral holes: (B)[AB]O₄. Example: Fe₃O₄.
+
+    **Why inversion happens: crystal field stabilisation energy (CFSE)**
+    - Oxide is a weak field ligand, so ions are high spin.
+    - Octahedral splitting is larger than tetrahedral (Δt ≈ 4/9 Δo). So a transition metal ion usually gains more CFSE in an octahedral hole.
+    - **Octahedral site preference energy (OSPE)** = CFSE(octahedral) − CFSE(tetrahedral).
+    - The ion with the larger OSPE takes the octahedral holes. If that ion is A²⁺, the spinel is inverse.
+
+    | Ion | dⁿ | OSPE (kJ/mol, approx.) |
+    |---|---|---|
+    | Mn²⁺, Fe³⁺, Zn²⁺ | d⁵, d⁵, d¹⁰ | 0 |
+    | Fe²⁺ | d⁶ | 17 |
+    | Co²⁺ | d⁷ | 31 |
+    | Cu²⁺ | d⁹ | 64 |
+    | Ni²⁺ | d⁸ | 86 |
+    | Mn³⁺ | d⁴ | 95 |
+    | Cr³⁺ | d³ | 158 |
+
+    **Worked examples**
+    - **Fe₃O₄ = Fe²⁺Fe³⁺₂O₄.** Fe³⁺ (d⁵ high spin) has zero CFSE anywhere. Fe²⁺ (d⁶) gains by being octahedral. So Fe²⁺ goes octahedral and one Fe³⁺ is pushed to tetrahedral: **inverse**, (Fe³⁺)[Fe²⁺Fe³⁺]O₄.
+    - **NiFe₂O₄.** Ni²⁺ (d⁸) has a large OSPE and Fe³⁺ has none: **inverse**.
+    - **Mn₃O₄ = Mn²⁺Mn³⁺₂O₄.** Mn²⁺ (d⁵) has no preference. Mn³⁺ (d⁴) strongly prefers octahedral: **normal**.
+    - **Co₃O₄.** Co³⁺ is low spin d⁶ in octahedral holes with a very large CFSE: **normal**.
+    - **Chromites (MCr₂O₄).** Cr³⁺ has the largest OSPE, so these are always **normal**.
+
+    **Other factors**
+    - Lattice (Madelung) energy slightly favours the normal arrangement for 2–3 spinels. That is why spinels with no CFSE at all, such as MgAl₂O₄, are normal.
+    - Ion size and covalency also matter. Zn²⁺ likes tetrahedral holes because of sp³ covalent bonding, so ZnFe₂O₄ is normal.
+
+    **Consequence:** in inverse Fe₃O₄, Fe²⁺ and Fe³⁺ sit side by side in octahedral holes, so electrons hop easily. This explains its high electrical conductivity and ferrimagnetism.
+  "more":
+  - |
+    **In simple words:** **In simple words:** Octahedral holes are the comfortable seats for transition metal ions. Whoever gains the most from a comfortable seat gets it. If the 2+ ion gains more than the 3+ ion, they swap places, and that swapped arrangement is the inverse spinel.
+  - |
+    **Hook:** **Hook:** "d⁵ and d¹⁰ do not care." Fe³⁺ has no preference, so in Fe₃O₄ and NiFe₂O₄ it gives up its seat: inverse.
+"2021-174-q17":
+  "a": |
+    *The question prints "2-phenylpropanol". It must mean **2-phenylpropanal**, Ph–CH(CH₃)–CHO, the aldehyde Cram himself used. An alcohol would only give an alkoxide with a Grignard reagent.*
+
+    **Cram's rule**
+    - It predicts the major product when a nucleophile adds to a C=O next to a stereocentre (1,2-asymmetric induction).
+    - Label the three groups on the α-carbon as **L** (large), **M** (medium), **S** (small).
+    - In the reacting conformation the carbonyl oxygen lies **anti to L**, so it sits between M and S.
+    - The nucleophile attacks the carbonyl carbon from the **less hindered side, the side of S**.
+
+    **Applying it**
+    - Substrate: Ph–CH(CH₃)–CHO. L = Ph, M = CH₃, S = H.
+    - Reagent: CH₃MgBr, then H₃O⁺.
+    - Product: 3-phenylbutan-2-ol, CH₃–CH(OH)–CH(Ph)–CH₃. A new stereocentre forms, so two diastereomers are possible.
+
+    | Product | How formed | Amount |
+    |---|---|---|
+    | **erythro** (Cram product), the (2R,3R)/(2S,3S) pair | CH₃⁻ attacks from the H side | Major, about 2 parts |
+    | threo (anti-Cram product), the (2R,3S)/(2S,3R) pair | CH₃⁻ attacks from the CH₃ side | Minor, about 1 part |
+
+    - Starting from one enantiomer of the aldehyde, the major product is a single erythro enantiomer.
+
+    **Drawing it in the exam**
+    1. Draw a Newman projection looking from the carbonyl carbon to the α-carbon.
+    2. Put Ph on the back carbon pointing down, with O of the C=O pointing up (anti to Ph).
+    3. H and CH₃ are on the two sides at the back. Show the arrow of CH₃⁻ coming from the H side.
+    4. Convert to a Fischer projection: OH and Ph end up on the same side, which is erythro.
+
+    **Useful extras**
+    - The reverse pairing gives the opposite result: 3-phenylbutan-2-one + LiAlH₄ gives mainly the threo alcohol.
+    - Selectivity is modest (2:1 to 4:1) and rises with bulkier nucleophiles.
+    - The modern **Felkin–Anh model** predicts the same product: L is placed perpendicular to C=O and the nucleophile comes in at about 107° past S.
+    - If the α-carbon carries OH, OR or NR₂, the metal chelates and Cram's chelate (cyclic) model is used instead.
+
+    *The 2:1 ratio is the commonly quoted figure, given from memory.*
+  "more":
+  - |
+    **In simple words:** **In simple words:** The big phenyl group stands as far from the oxygen as it can. That leaves two doors for the incoming methyl: one beside a tiny hydrogen, one beside a methyl group. It mostly walks in through the roomier door.
+  - |
+    **Hook:** **Hook:** "O anti to Large, attack past Small." Aldehyde + MeMgBr gives erythro. Ketone + LiAlH₄ gives threo.
+"2021-174-q18":
+  "a": |
+    **Hammett equation:** log (k / k₀) = ρ σ
+
+    - k = rate constant for the substituted compound, k₀ = for the unsubstituted one (H).
+    - **σ** (substituent constant) = how much a meta or para group withdraws or donates electrons. Defined from benzoic acid ionisation. Positive σ withdraws, negative σ donates.
+    - **ρ** (reaction constant) = slope of the plot = **sensitivity of the reaction to electronic effects**.
+
+    **Making the plot for ester hydrolysis**
+    1. Take a series of ethyl benzoates, X–C₆H₄–COOEt, with X = p-OCH₃, p-CH₃, H, p-Cl, m-NO₂, p-NO₂.
+    2. Measure the rate constant of hydrolysis for each under the same conditions.
+    3. Plot log (k/k₀) on the y axis against σ on the x axis.
+    4. A straight line through the origin results. Its slope is ρ.
+
+    | X | σ |
+    |---|---|
+    | p-OCH₃ | −0.27 |
+    | p-CH₃ | −0.17 |
+    | H | 0 |
+    | p-Cl | +0.23 |
+    | m-NO₂ | +0.71 |
+    | p-NO₂ | +0.78 |
+
+    **Case 1: alkaline hydrolysis (saponification), ρ ≈ +2.5**
+    - The sign is positive: electron withdrawing groups speed it up. So **negative charge builds up** near the ring in the transition state.
+    - This fits the mechanism: slow attack of HO⁻ on C=O to give the anionic tetrahedral intermediate.
+    - The size (2.5) is large: the reaction is 2.5 times more sensitive to substituents than benzoic acid ionisation.
+    - Example: for p-NO₂, log (k/k₀) = 2.5 × 0.78 = 1.95. So it hydrolyses about 90 times faster than ethyl benzoate. For p-OCH₃, log (k/k₀) = 2.5 × (−0.27) = −0.68, about 5 times slower.
+
+    **Case 2: acid catalysed hydrolysis, ρ ≈ 0 (about +0.1)**
+    - Almost a flat line. The reaction is nearly insensitive to substituents.
+    - Reason: two steps with opposite needs. Protonation of the C=O is helped by donors (negative ρ). Attack of water on the protonated ester is helped by withdrawers (positive ρ). The two effects cancel.
+
+    **What a Hammett plot can tell you in general**
+    - Sign of ρ: type of charge developed in the rate-determining step.
+    - Size of ρ: how much charge, and how close to the ring.
+    - A bend in the line: change of mechanism or of rate-determining step.
+    - Need for σ⁻ or σ⁺ instead of σ: direct conjugation with the reaction centre.
+  "more":
+  - |
+    **In simple words:** **In simple words:** Line up esters from "electron pushing" to "electron pulling" groups and time how fast each one breaks down. If the line climbs steeply, the reaction loves electron-pulling groups, which means negative charge is building up. If the line is flat, the reaction does not care.
+  - |
+    **Hook:** **Hook:** "Slope tells the story." Base hydrolysis ρ = +2.5 (steep, negative charge). Acid hydrolysis ρ ≈ 0 (flat, effects cancel).
+"2021-174-q19":
+  "a": |
+    **Answer: 4-ethoxyphenylacetic acid, CH₃CH₂–O–C₆H₄–CH₂–COOH (para substituted).**
+
+    Use the steps to see how each signal fits.
+
+    **Assignment summary**
+
+    | ¹³C (ppm) | DEPT | Carbon |
+    |---|---|---|
+    | 15 | CH₃ | CH₃ of ethoxy |
+    | 40 | CH₂ | Ar–CH₂–COOH |
+    | 63 | CH₂ | O–CH₂ |
+    | 115 | CH | Ring CH ortho to O (2 carbons) |
+    | 125 | C | Ring carbon bearing CH₂ |
+    | 130 | CH | Ring CH meta to O (2 carbons) |
+    | 158 | C | Ring carbon bearing O |
+    | 179 | C | COOH |
+
+    | ¹H (δ) | Pattern | Protons |
+    |---|---|---|
+    | 1.4 | triplet, 3H | CH₃ next to CH₂ |
+    | 3.5 | singlet, 2H | Ar–CH₂–CO, no neighbours |
+    | 4.0 | quartet, 2H | O–CH₂ next to CH₃ |
+    | 6.8 | doublet, 2H | Ring H ortho to O |
+    | 7.2 | doublet, 2H | Ring H ortho to CH₂ |
+    | 12.5 | broad, 1H | COOH |
+
+    **Why not the isomer ethyl 4-hydroxyphenylacetate?** An ester C=O would appear near 172 ppm, not 179. A phenol OH appears at δ 5 to 9, not 12.5. The ring carbon bearing OH would be near 155 and the ester OCH₂ near 61.
+  "steps":
+  - "**Step 1.** Degrees of unsaturation for C₁₀H₁₂O₃ = (2 × 10 + 2 − 12) / 2 = **5**. A benzene ring uses 4 and a C=O uses 1."
+  - "**Step 2.** δ 12.5 broad (1H) with ¹³C at 179 (no H attached) means a **carboxylic acid**, –COOH."
+  - "**Step 3.** δ 1.4 triplet (3H) with δ 4.0 quartet (2H): an **ethyl group on oxygen**, –O–CH₂–CH₃. The carbons agree: 15 (CH₃, positive) and 63 (CH₂, negative, attached to O)."
+  - "**Step 4.** δ 3.5 singlet (2H) with ¹³C at 40 (CH₂, negative): an isolated **CH₂ between the ring and COOH**."
+  - "**Step 5.** δ 6.8 and 7.2, two doublets of 2H each: a **para-disubstituted benzene**. Carbons: 115 and 130 are CH (they show in DEPT-90), while 125 and 158 are quaternary (absent in DEPT)."
+  - "**Step 6.** 158 ppm is a ring carbon bonded to oxygen, so the ethoxy group is on the ring. The upfield ring protons (6.8) and carbons (115) are ortho to this oxygen."
+  - "**Step 7.** Join the pieces: EtO–C₆H₄–CH₂–COOH. Check the formula: C = 2 + 6 + 1 + 1 = 10, H = 5 + 4 + 2 + 1 = 12, O = 3. It matches. **4-Ethoxyphenylacetic acid.**"
+  "more":
+  - |
+    **In simple words:** **In simple words:** The formula tells you how many rings and double bonds exist. The proton spectrum shows the pieces (an ethyl on oxygen, a lone CH₂, a para ring, an acid). The DEPT table tells which carbons carry 3, 2, 1 or 0 hydrogens. Then you join the pieces in the only way that fits.
+  - |
+    **Hook:** **Hook:** "DEPT-135: CH and CH₃ up, CH₂ down, C missing. DEPT-90: only CH." And "two doublets = para".
+"2021-174-q20":
+  "a": |
+    **Gibbs–Duhem equation:** Σ nᵢ dμᵢ = 0 at constant temperature and pressure.
+
+    For two components: n₁ dμ₁ + n₂ dμ₂ = 0, or x₁ dμ₁ + x₂ dμ₂ = 0.
+
+    The steps give the derivation.
+
+    **Meaning**
+    - The chemical potentials of the components of a mixture **cannot change independently**. If one rises, the other must fall: dμ₂ = −(n₁ / n₂) dμ₁.
+    - The same form holds for any partial molar quantity, for example volumes: n₁ dV̄₁ + n₂ dV̄₂ = 0.
+
+    **Uses**
+    1. If the activity (or partial molar volume) of one component is measured over a range of composition, that of the other can be calculated by integration.
+    2. It proves that if the solvent obeys Raoult's law, the solute must obey Henry's law.
+    3. It leads to the Duhem–Margules equation for vapour pressures of binary liquid mixtures.
+    4. It is used to test vapour–liquid equilibrium data for thermodynamic consistency.
+    5. It gives the phase rule its count of independent intensive variables.
+  "steps":
+  - "**Step 1.** For a mixture, G depends on T, P and the amounts: G = f(T, P, n₁, n₂, ...)."
+  - "**Step 2.** Total differential: dG = −S dT + V dP + Σ μᵢ dnᵢ, where μᵢ = (∂G/∂nᵢ) at constant T, P and other amounts. Call this equation (1)."
+  - "**Step 3.** At constant T and P, G is an extensive property. If all amounts are doubled, G doubles while every μᵢ stays the same. So (Euler's theorem) **G = Σ nᵢ μᵢ**."
+  - "**Step 4.** Differentiate this fully: dG = Σ nᵢ dμᵢ + Σ μᵢ dnᵢ. Call this equation (2)."
+  - "**Step 5.** Equate (1) and (2). The Σ μᵢ dnᵢ terms cancel, leaving **Σ nᵢ dμᵢ = −S dT + V dP**. This is the general Gibbs–Duhem equation."
+  - "**Step 6.** At constant T and P, dT = 0 and dP = 0. So **Σ nᵢ dμᵢ = 0**."
+  - "**Step 7.** For a binary mixture: n₁ dμ₁ + n₂ dμ₂ = 0. Divide by (n₁ + n₂): x₁ dμ₁ + x₂ dμ₂ = 0."
+  "more":
+  - |
+    **In simple words:** **In simple words:** Two children on a see-saw. If one goes up, the other must come down, and the heavier child moves less. In a mixture the chemical potentials are tied together in the same way, with the amounts acting as the weights.
+  - |
+    **Hook:** **Hook:** "Sum of n dμ is zero." One equation written two ways for dG, subtract, and it drops out.
+"2021-174-q21":
+  "a": |
+    **Kinetic isotope effect (KIE)** = change in rate when an atom is replaced by its isotope, usually H by D. It is written kH/kD.
+
+    **Origin**
+    - A C–D bond has a lower zero point energy than a C–H bond because D is heavier (C–H stretch about 2900 cm⁻¹, C–D about 2100 cm⁻¹).
+    - So a C–D bond sits deeper in its energy well and needs more energy to break.
+
+    **Primary KIE**
+    - The bond to the isotope is **broken or formed in the rate-determining step**.
+    - Size: kH/kD = 2 to 7 at 25 °C. The theoretical maximum is about 7, reached when H is half transferred in a symmetric, linear transition state. Values above this suggest tunnelling.
+
+    **Secondary KIE**
+    - The bond to the isotope is **not broken**. The isotope sits at or near the reacting carbon.
+    - Size: small, kH/kD = 0.8 to 1.4.
+    - **α-secondary** (isotope on the reacting carbon): depends on hybridisation change.
+      - sp³ → sp² (bending becomes easier): normal, kH/kD about 1.1 to 1.25.
+      - sp² → sp³: inverse, kH/kD about 0.8 to 0.9.
+    - **β-secondary** (isotope on the neighbouring carbon): normal, about 1.1 to 1.3 per CD₃, caused by hyperconjugation with a developing positive charge. C–H hyperconjugates better than C–D.
+
+    **Use in mechanistic studies**
+
+    | Reaction | Observed kH/kD | Conclusion |
+    |---|---|---|
+    | E2 elimination of PhCH₂CH₂Br with EtO⁻ | about 7 | The β C–H bond breaks in the rate-determining step. Supports a concerted E2 |
+    | E1 elimination | about 1 | C–H breaks after the slow ionisation step |
+    | Nitration of benzene vs C₆D₆ | 1 | Loss of H⁺ is fast. Attack of NO₂⁺ is the slow step |
+    | Sulfonation, iodination of arenes | 2 to 4 | Proton loss is partly rate determining |
+    | Bromination of acetone vs acetone-d₆ | about 7 | Enolisation (C–H breaking) is the slow step, not attack by Br₂ |
+    | Chromic acid oxidation of (CH₃)₂CHOH vs (CH₃)₂CDOH | about 7 | The carbinol C–H is broken in the slow step |
+    | Solvolysis, α-D | about 1.15 | SN1 (sp³ → sp² at the transition state) |
+    | Substitution, α-D | about 1.0 | SN2 |
+
+    **Summary of the logic**
+    - Large kH/kD: that C–H bond breaks in the slow step.
+    - kH/kD near 1: it does not.
+    - Small secondary values: tell about hybridisation change and carbocation character.
+  "more":
+  - |
+    **In simple words:** **In simple words:** Deuterium is hydrogen wearing a heavy backpack. If the slow step of a reaction needs to pull that atom off, the reaction slows down a lot. If the atom is only standing nearby, the reaction slows only a little. By swapping H for D and timing the reaction, you find out which bond breaks in the slow step.
+  - |
+    **Hook:** **Hook:** "Seven means broken, one means bystander." E2 gives 7, nitration gives 1.
+"2021-174-q22":
+  "a": |
+    **Answer: delocalisation energy of 1,3-butadiene = 0.472 β (about −35 kJ/mol if β ≈ −75 kJ/mol).**
+
+    The steps set up the secular equation and solve it.
+
+    **HMO energy level diagram**
+
+    | MO | Energy | Nodes | Electrons |
+    |---|---|---|---|
+    | ψ₄ | α − 1.618 β | 3 | 0 |
+    | ψ₃ | α − 0.618 β | 2 | 0 (LUMO) |
+    | — | α (non-bonding level) | | |
+    | ψ₂ | α + 0.618 β | 1 | 2 (HOMO) |
+    | ψ₁ | α + 1.618 β | 0 | 2 |
+
+    (β is negative, so α + 1.618 β is the lowest level.)
+
+    **Meaning:** the four π electrons of butadiene are 0.472 β more stable than in two isolated double bonds. This explains the partial double bond character of the central C2–C3 bond (π bond order 0.447) and the extra stability of conjugated dienes.
+  "steps":
+  - "**Step 1.** Write the π MO as ψ = c₁φ₁ + c₂φ₂ + c₃φ₃ + c₄φ₄, one p orbital per carbon."
+  - "**Step 2.** Hückel approximations: H(ii) = α, H(ij) = β for neighbouring atoms and 0 otherwise, S(ij) = 0 for different atoms."
+  - "**Step 3.** Secular equations, with x = (α − E)/β: x c₁ + c₂ = 0; c₁ + x c₂ + c₃ = 0; c₂ + x c₃ + c₄ = 0; c₃ + x c₄ = 0."
+  - "**Step 4.** Secular determinant: rows (x 1 0 0), (1 x 1 0), (0 1 x 1), (0 0 1 x), set equal to zero."
+  - "**Step 5.** Expand: x⁴ − 3x² + 1 = 0. Put y = x²: y² − 3y + 1 = 0, so y = (3 ± √5)/2 = 2.618 or 0.382."
+  - "**Step 6.** x = ±1.618 and ±0.618. Since E = α − xβ, the energies are α + 1.618β, α + 0.618β, α − 0.618β, α − 1.618β."
+  - "**Step 7.** Fill four π electrons into the two lowest levels: E(π) = 2(α + 1.618β) + 2(α + 0.618β) = **4α + 4.472β**."
+  - "**Step 8.** Two isolated ethylene bonds: each has 2 electrons at α + β, so the total is 2 × 2(α + β) = **4α + 4β**."
+  - "**Step 9.** Delocalisation energy = (4α + 4.472β) − (4α + 4β) = **0.472 β**."
+  "more":
+  - |
+    **In simple words:** **In simple words:** Let four p orbitals in a row share their electrons. Solving the maths gives four energy levels, two below and two above the starting level. The electrons fill the lower two. Compare the total with two separate ethylenes and you find a small bonus of energy. That bonus is the delocalisation energy.
+  - |
+    **Hook:** **Hook:** "Golden ratio molecule." The roots are ±1.618 and ±0.618, and the bonus is 0.472 β.
+"2021-174-q24":
+  "a": |
+    *This entry also answers Question 23 of the paper (calixarenes as molecular receptors), which is missing from the question list.*
+
+    ## Q24. Character table for PH₃
+
+    **Answer: PH₃ is pyramidal and belongs to the point group C₃v.**
+
+    | C₃v | E | 2C₃ | 3σv | Basis functions |
+    |---|---|---|---|---|
+    | A₁ | 1 | 1 | 1 | z, x² + y², z² |
+    | A₂ | 1 | 1 | −1 | Rz |
+    | E | 2 | −1 | 0 | (x, y), (Rx, Ry), (x² − y², xy), (xz, yz) |
+
+    The steps build it from the rules of the great orthogonality theorem.
+
+    ## Q23. Calixarenes as molecular receptors
+
+    **What they are**
+    - Cyclic oligomers made by condensing p-tert-butylphenol with formaldehyde in base. The phenol units are linked by CH₂ bridges at the ortho positions.
+    - Named calix[n]arene, where n = number of phenol units (4, 6 and 8 are common). "Calix" means vase or cup.
+
+    **Features that make them good hosts**
+    - **Upper (wide) rim:** the para groups (tert-butyl). Hydrophobic.
+    - **Lower (narrow) rim:** the phenolic OH groups, held in a ring of hydrogen bonds. A hard oxygen donor site.
+    - **Cavity:** lined with electron-rich aromatic rings, suited to cation–π and CH–π binding.
+    - **Tunable shape:** calix[4]arene has four conformers: cone, partial cone, 1,2-alternate, 1,3-alternate. Bulky groups on the lower rim lock one of them.
+    - Both rims are easy to modify, so the host can be designed for a chosen guest.
+
+    **As receptors**
+
+    | Guest type | Receptor | Notes |
+    |---|---|---|
+    | Metal cations | Lower rim esters, amides, ketones of calix[4]arene | Tetraester in cone form is selective for Na⁺. Used in sodium-selective electrodes for blood analysis |
+    | Cs⁺ | Calix[4]arene-crown-6 in the 1,3-alternate form | Very high Cs⁺/Na⁺ selectivity. Used to remove radioactive ¹³⁷Cs from nuclear waste |
+    | UO₂²⁺ | Calix[6]arene with carboxylate or sulfonate groups ("uranophiles") | Extraction of uranium |
+    | Neutral molecules | Parent p-tert-butylcalix[4]arene | Holds toluene, chloroform, etc. in the cavity by CH–π interactions |
+    | Fullerenes | p-tert-Butylcalix[8]arene | Binds C₆₀ selectively from soot extract. Used to purify C₆₀ |
+    | Organic cations | Water-soluble p-sulfonatocalixarenes | Bind ammonium ions such as acetylcholine, amino acids and drugs by cation–π and ion pairing |
+    | Anions | Calixarenes carrying urea, amide or metal centres | Bind halides, phosphate, carboxylates by hydrogen bonds |
+
+    **Applications:** ion-selective electrodes and optical sensors, phase transfer agents, solvent extraction, enzyme mimics, drug solubilisation and delivery, chromatographic stationary phases.
+
+    *Calixarenes are often called the third generation of host molecules, after crown ethers and cyclodextrins.*
+  "steps":
+  - "**Step 1.** Shape and point group: PH₃ is a trigonal pyramid. It has a C₃ axis through P and three vertical mirror planes, each containing one P–H bond. Point group = **C₃v**."
+  - "**Step 2.** List the operations and classes: E; C₃ and C₃² (one class, 2C₃); three σv (one class). Order h = 1 + 2 + 3 = **6**."
+  - "**Step 3.** Number of irreducible representations = number of classes = **3**."
+  - "**Step 4.** Dimensions: l₁² + l₂² + l₃² = 6. The only solution is 1, 1, 2. So two one-dimensional representations and one two-dimensional (E). Their characters under E are 1, 1, 2."
+  - "**Step 5.** The totally symmetric representation always exists: A₁ = (1, 1, 1)."
+  - "**Step 6.** Second one-dimensional representation: characters must be ±1 and it must be orthogonal to A₁: 1(1)(1) + 2(1)(a) + 3(1)(b) = 0. With a, b = ±1 the only solution is a = 1, b = −1. So A₂ = (1, 1, −1)."
+  - "**Step 7.** Two-dimensional representation E = (2, a, b). Orthogonal to A₁: 2 + 2a + 3b = 0. Orthogonal to A₂: 2 + 2a − 3b = 0. Solving: b = 0, a = −1. So E = (2, −1, 0)."
+  - "**Step 8.** Check normalisation for E: 1(2²) + 2(−1)² + 3(0)² = 4 + 2 + 0 = 6 = h. Correct."
+  - "**Step 9.** Assign basis functions: z is unchanged by every operation, so A₁. Rotation about z (Rz) changes sign on reflection, so A₂. x and y mix under C₃, so (x, y) form E."
+  "more":
+  - |
+    **In simple words:** **In simple words:** Q24: a character table is a short report card of how things attached to a molecule behave when you rotate or reflect it. PH₃ has only three kinds of behaviour, so the table is 3 by 3. Q23: a calixarene is a molecular cup. The mouth is oily, the base has OH "fingers", and the bowl is made of benzene rings. Change the rim groups and the cup holds a different guest.
+  - |
+    **Hook:** **Hook:** Q24: "1, 1, 2 and h = 6." Same table as NH₃. Q23: "Cup with two rims." Calix[4] catches Na⁺, calix-crown catches Cs⁺, calix[8] catches C₆₀.

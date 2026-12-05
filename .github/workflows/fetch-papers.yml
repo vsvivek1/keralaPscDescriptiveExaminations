@@ -1,0 +1,34 @@
+name: Fetch and extract past papers
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["scripts/fetch_papers.py", "scripts/only_courses.txt", ".github/workflows/fetch-papers.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install OCR tools
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q poppler-utils tesseract-ocr tesseract-ocr-mal tesseract-ocr-tam \
+            tesseract-ocr-kan tesseract-ocr-hin tesseract-ocr-urd tesseract-ocr-ara tesseract-ocr-san
+      - name: Fetch and extract
+        run: |
+          ONLY=""
+          [ -f scripts/only_courses.txt ] && ONLY="$(grep -v '^#' scripts/only_courses.txt | paste -sd';' -)"
+          python3 scripts/fetch_papers.py --only "$ONLY" --pdf-dir /tmp/pdfs
+      - name: Upload PDFs
+        uses: actions/upload-artifact@v4
+        with: { name: pdfs, path: /tmp/pdfs, retention-days: 30 }
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add courses data/extraction_log.json
+          git commit -m "Extract past paper text per course [skip ci]" || exit 0
+          git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}"

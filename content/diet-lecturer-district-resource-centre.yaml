@@ -1,0 +1,20 @@
+course: DIET Lecturer - District Resource Centre
+exam_pattern: >-
+  DIET Lecturer paper (about 20 questions, 3-8 marks): questions 1-10 on
+  education (psychology, ICT, research, society, teaching, assessment) common
+  to all DIET subjects, then subject content and its pedagogy.
+include: [_shared/teacher-education.yaml]
+topics:
+  - name: "DRC: research, evaluation and special education"
+    mnemonic: "Inclusive education's three ideas - access, participation and achievement, with Universal Design for Learning giving multiple means of representation, engagement and expression: 'Many ways in, Many ways to work, Many ways to show'. The Indian framework is the RPwD Act 2016 with its 21 disabilities and the right to reasonable accommodation."
+    keywords: [sampling, probability, qualitative, cipp, open book, open universit, special education, exceptional, ict integrated, e-content, krishnamurti, 'co-?operative', collaborative]
+    points:
+      - "Probability sampling (random, stratified, cluster, systematic) vs non-probability (convenience, purposive, quota, snowball)."
+      - "Qualitative approaches: ethnography, phenomenology, grounded theory, case study, narrative."
+      - "Open-book assessment: tests application, analysis and problem solving rather than recall."
+      - "Open universities: flexibility, access for working adults, low cost (IGNOU, Sreenarayanaguru Open University)."
+      - "J. Krishnamurti: freedom from fear and conditioning, choiceless awareness, no comparison/competition, teacher as co-learner (Rishi Valley)."
+    mindmap:
+      Research: [sampling, qualitative approaches]
+      Evaluation: [CIPP, open book]
+      Access: [open universities, special education]

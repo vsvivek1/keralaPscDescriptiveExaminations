@@ -1,0 +1,1635 @@
+2026-014-q1:
+  a: |
+    A **Free Body Diagram (FBD)** is a sketch of a body (or part of a system) **isolated from its surroundings**, showing **all external forces and moments** acting on it: applied loads, weight, and the reactions that replace every removed support or contact.
+
+    **Importance**
+    1. **First step of every mechanics problem:** the equilibrium equations (ΣF = 0, ΣM = 0) or Newton's second law (ΣF = ma) can be written correctly only from an FBD.
+    2. **Makes unknowns visible:** support reactions, internal forces in members (by cutting a section), friction and contact forces.
+    3. **Shows whether a problem is solvable:** comparing the number of unknowns with the number of equations reveals statically determinate or indeterminate cases.
+    4. **Simplifies complex systems:** a machine or frame is split into separate bodies, linked by equal and opposite forces (Newton's third law).
+    5. **Basis for further analysis:** shear force and bending moment diagrams, stress analysis, dynamics and vibration models all start from it.
+    6. **Communication and checking:** a clear record of assumptions that others can verify.
+
+    **Steps to draw:** isolate the body; show its outline; add weight at the centre of gravity; add applied loads; replace each support with its reaction (roller: one normal force; pin: two components; fixed end: two forces and a moment; cable: tension along it; smooth surface: normal force); choose axes and mark dimensions and angles.
+
+    **Common errors and their consequences**
+
+    | Error | Consequence |
+    |---|---|
+    | **Omitting a force** (weight, friction, a reaction or a moment at a fixed support) | Equilibrium equations are incomplete; wrong reactions; unsafe design |
+    | **Including internal forces** of the system, or forces the body exerts **on other bodies** | Extra unknowns or double counting; equations do not balance |
+    | **Wrong type of reaction** for a support (for example a moment at a pin, or only one force at a hinge) | Wrong number of unknowns; a determinate problem appears indeterminate or vice versa |
+    | **Wrong direction or line of action** (friction not opposing motion, tension shown as push in a rope, normal force not perpendicular to the surface) | Sign errors and wrong magnitudes; impossible results such as negative tension |
+    | **Violating Newton's third law** between connected bodies (forces not equal and opposite on the two FBDs) | Inconsistent equations for the parts of a frame or machine |
+    | **Not isolating the body** (leaving supports drawn in) | Reactions forgotten |
+    | **Missing dimensions, angles or axes; distributed load not replaced correctly** by its resultant at the centroid | Wrong moment arms and moments |
+    | **Adding "ma" as a force carelessly** | Confusion between static and dynamic equilibrium |
+
+    The overall consequence of a wrong FBD is that **every later calculation is wrong, however careful the mathematics**, which can lead to under-designed and unsafe components or wasteful over-design.
+  more:
+    - |
+      **In simple words:** an FBD is a "portrait of one object alone", cut free from everything it touches, with an arrow for every push or pull acting on it. If an arrow is missing or pointing the wrong way, the sums that follow cannot be right.
+    - |
+      **Everyday picture:** a ladder leaning on a wall. Its FBD has the weight (down, at the middle), the floor's push (up), floor friction (towards the wall) and the wall's push (horizontal). Forget the friction arrow and the equations say the ladder must slide: a wrong conclusion from one missing arrow.
+
+      **Golden rule:** "forces **on** the body, not **by** the body".
+
+2026-014-q2:
+  a: |
+    **Virtual displacement:** an imaginary, infinitesimally small displacement given to a system, **consistent with its constraints**, at a fixed instant (time is "frozen"). **Virtual work** is the work done by the real forces during this imaginary displacement.
+
+    **Principle of virtual work**
+
+    *A system of rigid bodies with ideal (frictionless) constraints is in **equilibrium** if and only if the **total virtual work done by all the external (active) forces** is **zero** for every virtual displacement consistent with the constraints.*
+
+    **δW = Σ Fᵢ · δrᵢ + Σ Mⱼ δθⱼ = 0**
+
+    - For a particle: if ΣF = 0, then δW = ΣF · δr = 0.
+    - For **deformable bodies**: external virtual work = internal virtual work (strain energy): δW_ext = δW_int.
+    - For **dynamics** (d'Alembert's principle): Σ(Fᵢ − mᵢaᵢ) · δrᵢ = 0.
+
+    **Why it works:** forces of ideal constraints (smooth pins, rollers, inextensible strings, internal forces of a rigid body) do **no work** in virtual displacements, so they drop out automatically.
+
+    **Significance**
+    1. It is an **alternative statement of equilibrium**, using scalar work instead of vector force equations.
+    2. **Unknown reactions and internal forces are eliminated**, so a mechanism with many members can be solved with **one equation** for the unknown of interest, without dismembering it.
+    3. It handles systems with several degrees of freedom: one equation per independent virtual displacement.
+    4. It leads to the idea of **potential energy**: equilibrium when δV = 0; **stable** if V is a minimum, unstable if a maximum.
+    5. It is the **foundation of analytical mechanics** (Lagrange's equations) and of modern computational methods.
+
+    **Applications**
+    - Finding the force needed to hold **linkages and mechanisms** in equilibrium (toggle presses, scissor lifts, lazy tongs, differential pulleys).
+    - Finding a **support reaction or member force** in beams and trusses by releasing the corresponding constraint.
+    - **Unit load (dummy load) method** for deflections of beams, trusses and frames.
+    - Drawing **influence lines** (Müller-Breslau principle).
+    - **Plastic (limit) analysis** of frames by mechanisms.
+    - Basis of the **finite element method** and energy methods (Castigliano, Rayleigh-Ritz).
+    - Stability analysis of equilibrium positions.
+
+    **Example:** a lever with loads P and W at arms a and b. Give a small rotation δθ: P moves down aδθ, W moves up bδθ. Virtual work: P a δθ − W b δθ = 0, so **P a = W b**, obtained without the pivot reaction ever appearing.
+  more:
+    - |
+      **In simple words:** imagine nudging a balanced system by a tiny amount. If it is truly balanced, the forces helping the nudge do exactly as much work as the forces resisting it, so the total is zero. The beauty is that hinges and smooth supports do no work, so you never have to calculate their forces.
+    - |
+      **When to prefer it:** many connected links, one unknown force wanted. Newton's method needs an FBD for every link; virtual work needs one line.
+
+      **Limitation:** friction does work, so frictional forces must be included as active forces.
+
+2026-014-q3:
+  a: |
+    **Structure of solids**
+
+    A solid is held together by **atomic bonds**: ionic, covalent, metallic (primary) and van der Waals or hydrogen (secondary). Its properties depend on how the atoms are **arranged**.
+
+    - **Crystalline solids** have atoms arranged in a regular, repeating three-dimensional pattern, the **space lattice**. The smallest repeating block is the **unit cell**. There are 7 crystal systems and 14 Bravais lattices. Common metallic structures:
+
+    | Structure | Atoms per unit cell | Coordination number | Packing factor | Examples |
+    |---|---|---|---|---|
+    | Simple cubic | 1 | 6 | 0.52 | Polonium |
+    | **BCC** | 2 | 8 | 0.68 | α-iron, chromium, tungsten |
+    | **FCC** | 4 | 12 | 0.74 | Copper, aluminium, γ-iron, nickel |
+    | **HCP** | 6 | 12 | 0.74 | Zinc, magnesium, titanium |
+
+    - Most engineering metals are **polycrystalline**: many small crystals (**grains**) of different orientation meeting at **grain boundaries**. A **single crystal** has one orientation throughout.
+    - **Amorphous (non-crystalline) solids** have no long-range order, only short-range order, like a "frozen liquid".
+
+    **Crystalline versus amorphous solids**
+
+    | Aspect | **Crystalline** | **Amorphous** |
+    |---|---|---|
+    | Atomic arrangement | Regular, periodic; **long-range order** | Random; only **short-range order** |
+    | Melting | **Sharp melting point** | Soften gradually over a range; have a **glass transition temperature** |
+    | Properties with direction | **Anisotropic** (single crystals); polycrystals nearly isotropic on average | **Isotropic** |
+    | Cleavage / fracture | Break along definite planes with flat faces | Irregular, conchoidal (shell-like) fracture |
+    | Cooling curve | Shows an arrest (latent heat) at freezing | Smooth, no arrest |
+    | X-ray diffraction | Sharp peaks | Broad halo |
+    | Density | Usually higher (efficient packing) | Usually lower |
+    | Examples | Metals, alloys, diamond, quartz, common salt, most ceramics | Glass, rubber, many plastics, pitch, metallic glasses |
+
+    **Engineering relevance**
+    - **Metals** owe their **ductility and formability** to crystalline slip planes and dislocations; FCC metals (many slip systems) are ductile, HCP less so. Strength is controlled through **grain size** (Hall-Petch), alloying and heat treatment.
+    - **Single-crystal** turbine blades avoid grain-boundary creep; single-crystal silicon is the basis of electronics.
+    - **Anisotropy** is exploited in grain-oriented silicon steel for transformer cores and in rolled sheets.
+    - **Amorphous** materials: **glass** is transparent and isotropic and can be blown or moulded because it softens gradually; **amorphous polymers** (polystyrene, PMMA) are clear and easily moulded, while **semi-crystalline polymers** (nylon, polyethylene) are stronger and more chemically resistant; **metallic glasses** have very high strength, corrosion resistance and low magnetic losses.
+    - Processing choices (cooling rate, annealing) decide which structure is obtained: rapid cooling suppresses crystallisation.
+  more:
+    - |
+      **In simple words:** in a crystalline solid the atoms are stacked like oranges in a neat fruit display, row after row. In an amorphous solid they are like oranges tipped into a sack: touching their neighbours but with no pattern. That difference in tidiness changes how the solid melts, breaks and bends.
+    - |
+      **Simple test:** heat it. Ice (crystalline) stays solid and then turns to water at exactly 0 °C. Glass (amorphous) just gets softer and softer, which is why a glass-blower can shape it.
+
+      **Numbers to remember:** BCC 2 atoms and 0.68; FCC 4 atoms and 0.74; HCP 0.74.
+
+2026-014-q4:
+  a: |
+    A perfect crystal does not exist. **Crystal defects (imperfections)** are irregularities in the regular arrangement of atoms. They are classified by their **dimension**.
+
+    **1. Point defects (zero-dimensional)**
+
+    | Defect | Description |
+    |---|---|
+    | **Vacancy** | An atom missing from its lattice site; number rises exponentially with temperature |
+    | **Interstitial** | An extra atom squeezed into the space between lattice sites (self-interstitial or a small impurity such as carbon in iron) |
+    | **Substitutional impurity** | A foreign atom replacing a host atom (zinc in copper) |
+    | **Frenkel defect** | An ion leaves its site and moves to an interstitial position (vacancy + interstitial pair) |
+    | **Schottky defect** | A pair of cation and anion vacancies in an ionic crystal |
+
+    **2. Line defects (one-dimensional): dislocations**
+    - **Edge dislocation:** an extra half-plane of atoms inserted in the crystal; Burgers vector **perpendicular** to the dislocation line.
+    - **Screw dislocation:** atomic planes form a spiral ramp; Burgers vector **parallel** to the line.
+    - **Mixed dislocations** are combinations.
+
+    **3. Surface (planar, two-dimensional) defects**
+    - **Grain boundaries** between crystals of different orientation.
+    - **Twin boundaries** (mirror-image regions), **stacking faults**, tilt and twist boundaries, phase boundaries and free surfaces.
+
+    **4. Volume (bulk, three-dimensional) defects**
+    - Voids and pores, cracks, inclusions and precipitates of a second phase.
+
+    **Influence on material properties**
+
+    | Property | Effect of defects |
+    |---|---|
+    | **Strength and ductility** | **Dislocations make plastic deformation possible** at stresses far below the theoretical strength: metals are ductile because dislocations glide. Anything that **obstructs dislocation motion strengthens** the metal: solute atoms (**solid-solution strengthening**), more dislocations (**work hardening**), grain boundaries (**grain refinement**, Hall-Petch: σ_y = σ₀ + k d^(−½)), and fine precipitates (**precipitation hardening**) |
+    | **Diffusion** | Vacancies allow atoms to move; this controls heat treatment, carburising, sintering and creep |
+    | **Creep and high-temperature behaviour** | Grain boundaries slide and vacancies migrate at high temperature, so coarse grains or single crystals are preferred for creep resistance |
+    | **Electrical properties** | All defects scatter electrons and **raise resistivity** of metals; controlled impurities (**doping**) give semiconductors their useful conductivity |
+    | **Fracture and fatigue** | Cracks, voids and inclusions concentrate stress and start brittle fracture and fatigue cracks |
+    | **Corrosion** | Grain boundaries and dislocations are high-energy sites that corrode preferentially (intergranular corrosion) |
+    | **Optical and magnetic** | Point defects give colour to crystals (colour centres); defects pin magnetic domain walls, increasing hysteresis loss |
+    | **Density** | Vacancies and voids reduce it slightly |
+
+    Defects are therefore not always harmful: **materials engineering is largely the control of defects** to get the desired properties.
+  more:
+    - |
+      **In simple words:** a real crystal is like a huge parade of soldiers with a few mistakes: an empty place (vacancy), a stranger in the ranks (impurity), a row that stops half-way (dislocation), and places where two differently facing groups meet (grain boundary). These "mistakes" decide how strong, bendable and conductive the material is.
+    - |
+      **Carpet analogy for dislocations:** dragging a big carpet across the floor is hard, but pushing a small wrinkle along it is easy. A dislocation is that wrinkle: it lets planes of atoms slip a little at a time. Block the wrinkle and the metal becomes stronger.
+
+      **Hook for the four classes: 0-1-2-3** = point, line, surface, volume.
+
+2026-014-q5:
+  a: |
+    **Plastics (polymers)**
+    Organic materials made of long-chain molecules (macromolecules) built from repeating units (monomers).
+    - **Thermoplastics** soften on heating and can be remoulded: polyethylene, PVC, polypropylene, nylon, PET, acrylic.
+    - **Thermosets** harden permanently by cross-linking: bakelite (phenolics), epoxy, melamine, polyester resins.
+    - **Elastomers:** rubbers.
+
+    **Ceramics**
+    Inorganic, non-metallic compounds of metals and non-metals (oxides, carbides, nitrides) with ionic and covalent bonds, usually processed at high temperature.
+    - Traditional: clay products, bricks, cement, glass, refractories.
+    - Engineering: alumina (Al₂O₃), silicon carbide (SiC), silicon nitride (Si₃N₄), zirconia, tungsten carbide.
+
+    **Composites**
+    Materials made by combining **two or more distinct materials** (a **matrix** and a **reinforcement**) to obtain properties better than either alone.
+    - By matrix: polymer-matrix (GFRP, CFRP), metal-matrix (Al-SiC), ceramic-matrix.
+    - By reinforcement: fibre-reinforced, particulate (concrete, cermets), laminated and sandwich (plywood, honeycomb panels).
+
+    **Comparison**
+
+    | | **Plastics** | **Ceramics** | **Composites** |
+    |---|---|---|---|
+    | **Advantages** | Light (low density); easy and cheap to mould into complex shapes; corrosion and chemical resistant; good electrical and thermal insulators; can be transparent or coloured; low friction | Very **hard and wear resistant**; high compressive strength; withstand **very high temperatures**; chemically inert; good electrical and thermal insulators; stiff | Very high **strength-to-weight and stiffness-to-weight** ratios; properties can be **tailored** by fibre direction; good fatigue and corrosion resistance; large one-piece mouldings possible |
+    | **Limitations** | Low strength and stiffness; low service temperature (soften, creep, burn); degrade in sunlight (UV); high thermal expansion; environmental disposal problems | **Brittle**: low toughness and tensile strength, sensitive to flaws and thermal shock; hard to machine and join; results scatter | **Costly** materials and processing; **anisotropic** (weak across fibres); delamination and impact damage hard to detect; difficult to repair and recycle; matrix limits temperature |
+    | **Typical uses** | Packaging, pipes, gears, housings, insulation, automotive trim | Cutting tools, abrasives, furnace linings, spark plugs, bearings, bio-implants, electronics substrates | Aircraft structures, wind turbine blades, sports goods, boat hulls, pressure vessels, automotive panels |
+
+    **In one line:** plastics are light and easily shaped but weak and heat-sensitive; ceramics are hard and heat-resistant but brittle; composites combine materials to get light, strong, tailored parts, at higher cost.
+  more:
+    - |
+      **In simple words:** a plastic bucket is light and cheap but melts near a flame. A ceramic cup survives the oven and never rusts but shatters if dropped. A composite, like a fibreglass helmet, puts strong fibres inside plastic so the fibres carry the load and the plastic holds them in place: stronger than plastic, tougher than ceramic.
+    - |
+      **Old composite, new composite:** mud bricks with straw and reinforced concrete are composites; so is the carbon-fibre body of a modern aircraft. The idea is the same: one material carries the load, the other binds and protects.
+
+      **Hook:** Plastics = **P**liable, Ceramics = **C**rack-prone but heat-proof, Composites = **C**ombined best.
+
+2026-014-q6:
+  a: |
+    **Definition**
+
+    When a bar is pulled along its axis it gets **longer** and at the same time **thinner**. Within the elastic limit, the ratio of the **lateral strain** to the **longitudinal (axial) strain** is a constant for the material, called **Poisson's ratio (ν or μ)**.
+
+    **ν = − (lateral strain) / (longitudinal strain)**
+
+    The minus sign makes ν positive, because the two strains have opposite signs (extension along the load, contraction across it). It is dimensionless.
+
+    **Physical meaning**
+    - It measures how much a material **contracts sideways when stretched** (or bulges when compressed): the "Poisson effect".
+    - It indicates how the material **changes its volume** under load. Volumetric strain for uniaxial stress σ: e_v = (σ/E)(1 − 2ν).
+      - ν = 0.5: **no volume change** (incompressible), as in rubber or metals during plastic flow.
+      - ν = 0: no lateral change at all (cork is close to this, which is why it is easy to push into a bottle).
+    - It **links the elastic constants**: E = 2G(1 + ν) = 3K(1 − 2ν). So only two elastic constants of an isotropic material are independent.
+    - It couples stresses in different directions in the **generalised Hooke's law**: ε_x = [σ_x − ν(σ_y + σ_z)]/E.
+
+    **Limits**
+    - Strain energy must be positive, so E, G and K must all be positive.
+      - From G = E / [2(1 + ν)] > 0: **ν > −1**
+      - From K = E / [3(1 − 2ν)] > 0: **ν < 0.5**
+    - **Theoretical range: −1 < ν < 0.5.**
+    - For most engineering materials: **0 ≤ ν ≤ 0.5**.
+
+    | Material | ν |
+    |---|---|
+    | Cork | about 0 |
+    | Concrete | 0.1 to 0.2 |
+    | Glass | 0.2 to 0.27 |
+    | Cast iron | 0.23 to 0.27 |
+    | Steel | 0.27 to 0.30 |
+    | Aluminium, copper | 0.33 to 0.35 |
+    | Rubber | about 0.5 |
+
+    - Materials with **negative** Poisson's ratio (**auxetic** foams and structures) get **fatter** when stretched; they are used for impact protection.
+
+    **Engineering importance:** needed for stresses in thin and thick pressure vessels, plates and shells, contact stresses, lateral restraint effects, and metal forming calculations.
+  more:
+    - |
+      **In simple words:** stretch a rubber band and it becomes thinner. Poisson's ratio says how much thinner for a given stretch. A value of 0.3 means: if the length grows by 1%, the width shrinks by 0.3%.
+    - |
+      **Why it cannot exceed 0.5:** at 0.5 the sideways shrinkage exactly cancels the lengthening, so volume stays the same. Above 0.5 the material would lose volume when pulled and gain volume when squeezed from all sides, which would violate energy principles.
+
+      **Example:** steel bar, axial strain 0.001, ν = 0.3 → lateral strain = −0.0003; a 20 mm diameter shrinks by 0.006 mm.
+
+2026-014-q7:
+  a: |
+    When a beam carries transverse loads, internal forces develop at every cross-section to keep each part in equilibrium.
+
+    - **Shear force (V or F)** at a section: the **algebraic sum of all transverse forces** on one side (left or right) of the section. It tends to slide one part of the beam past the other.
+    - **Bending moment (M)** at a section: the **algebraic sum of the moments of all forces** on one side of the section about that section. It tends to bend the beam.
+    - A **shear force diagram (SFD)** and a **bending moment diagram (BMD)** are graphs showing how V and M vary **along the length** of the beam.
+
+    **Sign convention (common):** shear is positive when the left part tends to move up relative to the right; bending moment is positive when it causes **sagging** (concave upward, tension at the bottom) and negative for **hogging**.
+
+    **Relations between load, shear and moment**
+
+    dV/dx = −w (load intensity); **dM/dx = V**
+
+    | Loading on a segment | SFD | BMD |
+    |---|---|---|
+    | No load | Horizontal line | Inclined straight line |
+    | Point load | Sudden **jump** equal to the load | Change of slope (kink) |
+    | Uniformly distributed load | Inclined straight line | **Parabola** |
+    | Uniformly varying load | Parabola | Cubic curve |
+    | Applied couple | No change | Sudden **jump** equal to the couple |
+
+    - The bending moment is **maximum (or minimum) where the shear force is zero** or changes sign.
+    - **Point of contraflexure:** where the bending moment changes sign (zero).
+    - Area under the SFD between two points = change in bending moment.
+
+    **Standard results**
+
+    | Beam and load | Maximum shear | Maximum moment |
+    |---|---|---|
+    | Simply supported, central point load W | W/2 | WL/4 |
+    | Simply supported, UDL w | wL/2 | wL²/8 |
+    | Cantilever, end load W | W | WL (at the fixed end) |
+    | Cantilever, UDL w | wL | wL²/2 |
+
+    **Why they are important**
+    1. They locate the **critical sections** where shear and bending are greatest, on which the design is based.
+    2. **Stresses** follow directly: bending stress σ = M y / I and shear stress τ = V Q / (I b). So they are needed to **choose the size and shape** of the beam.
+    3. **Deflection** is found by integrating the bending moment: EI d²y/dx² = M.
+    4. They allow **economical design**: section or reinforcement can be varied along the length (curtailment of bars, tapered or built-up girders, shear stirrups where shear is high).
+    5. They show the **sign of bending**, telling which face is in tension (where to place steel in reinforced concrete) and the points of contraflexure (suitable places for joints).
+    6. They are essential in the design of shafts, axles, machine frames, bridges and buildings.
+  more:
+    - |
+      **In simple words:** a loaded beam is trying both to **snap across** (shear) and to **bend** (moment). The two diagrams are like maps showing how strong each tendency is at every point along the beam, so the designer knows where the beam is working hardest.
+    - |
+      **Quick drawing rule:** walk along the beam from the left. At each point load the shear diagram **steps**; under a uniform load it **slopes**; the moment diagram is the running **area** under the shear diagram. Where shear crosses zero, moment peaks.
+
+2026-014-q8:
+  a: |
+    **Deflection** of a beam is the **displacement of a point on its neutral axis** perpendicular to the original axis, caused by loading. The curve taken by the neutral axis is the **elastic curve**; the angle its tangent makes with the original axis is the **slope**.
+
+    **Governing equation** (Euler-Bernoulli beam, small deflections):
+
+    **EI d²y/dx² = M**
+
+    - EI = **flexural rigidity**: E depends on material, I on the shape and size of the section.
+    - Integrating once gives the slope, twice gives the deflection; constants come from boundary conditions.
+
+    **Methods of finding deflection:** double integration, Macaulay's method, moment-area method, conjugate beam method, strain energy (Castigliano's theorem), unit load method, superposition.
+
+    **Standard results (maximum deflection)**
+
+    | Beam and load | Maximum deflection |
+    |---|---|
+    | Cantilever, point load W at free end | WL³ / 3EI |
+    | Cantilever, UDL w | wL⁴ / 8EI |
+    | Simply supported, central point load W | WL³ / 48EI |
+    | Simply supported, UDL w | 5wL⁴ / 384EI |
+    | Fixed beam, central point load W | WL³ / 192EI |
+
+    **Deflection depends on:** load and its position, **span (very strongly, L³ or L⁴)**, support conditions, E and I.
+
+    **Why deflection must be controlled**
+
+    A beam can be **strong enough** (stresses within limits) and still be unacceptable because it is **not stiff enough**. This is the **serviceability / stiffness criterion** of design.
+
+    1. **Appearance and user comfort:** visible sagging looks unsafe and causes alarm; floors feel springy.
+    2. **Damage to attached elements:** cracking of plaster, ceilings, partitions, glass and floor finishes; ponding of water on roofs; doors and windows jam.
+    3. **Function of machines:** shafts that deflect cause **misalignment of gears and bearings**, uneven wear, noise and loss of accuracy; machine-tool beds and spindles must be rigid to hold tolerances.
+    4. **Vibration:** flexible members have low natural frequencies and vibrate excessively; in shafts, deflection is linked to **critical (whirling) speed**.
+    5. **Secondary stresses and stability:** large deflections change the geometry and induce extra moments (P-Δ effect).
+    6. **Clearances:** deflecting parts may foul other components (crane girders, turbine blades).
+
+    **Typical limits:** span/250 for total deflection and span/350 (or 20 mm) after finishes for building beams (IS 456); span/325 for steel beams carrying brittle finishes; about 0.001 to 0.003 of span for machine shafts between bearings; slope at bearings is also limited.
+
+    **How to reduce deflection:** shorten the span or add supports, increase I (deeper section), use a material with higher E, fix the ends, or provide camber (pre-set upward curvature).
+  more:
+    - |
+      **In simple words:** deflection is how much a beam sags under load. A diving board bends a lot yet does not break. For a floor or a machine shaft, bending "a lot" is unacceptable even if nothing breaks: plaster cracks, gears go out of line, people feel unsafe. So designers check stiffness as well as strength.
+    - |
+      **The power of span:** for a uniform load, deflection grows with L⁴. Doubling the span makes the sag **16 times** larger. Depth is the cheap cure: for a rectangular section I = bd³/12, so doubling the depth cuts deflection to one-eighth.
+
+      **Using a stronger steel does not help:** all steels have nearly the same E (about 200 GPa), so stiffness is unchanged.
+
+2026-014-q9:
+  a: |
+    **Slider-crank mechanism:** crank OA = r rotating at uniform angular velocity ω, connecting rod AB = l, slider (piston) B moving along the line of stroke through O. Let θ = crank angle from the inner dead centre, φ = inclination of the rod to the line of stroke, n = l/r.
+
+    Geometry: r sin θ = l sin φ, so **sin φ = sin θ / n**.
+
+    **Velocity (relative velocity method)**
+
+    v_B = v_A + v_BA (vector equation)
+
+    - v_A = ωr, perpendicular to the crank OA.
+    - v_BA is perpendicular to the rod AB.
+    - v_B is along the line of stroke.
+
+    Solving the velocity triangle by the sine rule:
+
+    **v_B = ωr sin(θ + φ) / cos φ**, and v_BA = ωr cos θ / cos φ, so ω_rod = ω cos θ / (n cos φ).
+
+    Expanding and using sin φ = sin θ/n with cos φ ≈ 1 (n is large):
+
+    **v_B ≈ ωr [ sin θ + sin 2θ / (2n) ]**
+
+    **Acceleration**
+
+    a_B = a_A + aⁿ_BA + aᵗ_BA
+
+    - a_A = ω²r, directed from A towards O (crank speed uniform).
+    - aⁿ_BA = v²_BA / l, directed from B towards A.
+    - aᵗ_BA is perpendicular to AB (unknown magnitude).
+    - a_B is along the line of stroke (unknown magnitude).
+
+    Resolving along the rod direction (to eliminate aᵗ_BA):
+
+    **a_B = ω²r [ cos(θ + φ)/cos φ + cos²θ / (n cos³φ) ]**
+
+    which, for large n, reduces to
+
+    **a_B ≈ ω²r [ cos θ + cos 2θ / n ]**
+
+    **Effect of connecting rod obliquity**
+
+    With an infinitely long rod (no obliquity) the piston would have simple harmonic motion: a = ω²r cos θ. The finite rod adds the **second term**:
+
+    1. **Unequal accelerations at the dead centres:** at θ = 0 (inner dead centre) a = ω²r (1 + 1/n); at θ = 180° a = −ω²r (1 − 1/n). The piston accelerates harder near the cylinder-head end.
+    2. **Maximum velocity occurs before mid-stroke** (θ a little less than 90°), and the piston covers more than half the stroke in the first 90° of crank rotation.
+    3. **Inertia force** of the reciprocating mass m: F = m ω²r (cos θ + cos 2θ/n). It has a **primary force** (m ω²r cos θ, crank frequency) and a **secondary force** (m ω²r cos 2θ / n, **twice** crank frequency).
+    4. The secondary force cannot be balanced by a simple rotating counterweight; it causes **vibration** in single and four-cylinder in-line engines and needs special balancing (balancer shafts) or suitable cylinder arrangements.
+    5. Obliquity also produces a **side thrust** of the piston on the cylinder wall (F tan φ) and makes the turning moment non-uniform.
+    6. A **smaller n (shorter rod)** increases all these effects; a longer rod gives smoother running but a taller engine.
+  steps:
+    - |
+      **Step 1. Set up the geometry.**
+
+      Crank r at angle θ, rod l at angle φ to the line of stroke. Height of A above the line: r sin θ = l sin φ, so sin φ = sin θ/n.
+    - |
+      **Step 2. Velocity vector equation.**
+
+      v_B = v_A + v_BA. Known: v_A = ωr ⟂ OA. Directions known: v_BA ⟂ AB, v_B along the stroke.
+    - |
+      **Step 3. Solve the velocity triangle.**
+
+      Angle between v_A and v_BA = θ + φ; angle opposite v_A = 90° − φ. Sine rule: v_B / sin(θ + φ) = ωr / sin(90° − φ), so v_B = ωr sin(θ + φ)/cos φ.
+    - |
+      **Step 4. Approximate form of velocity.**
+
+      sin(θ + φ)/cos φ = sin θ + cos θ tan φ ≈ sin θ + cos θ (sin θ/n) = sin θ + sin 2θ/(2n).
+    - |
+      **Step 5. Acceleration.**
+
+      Differentiate v_B with respect to time (dθ/dt = ω): a_B = ω²r [cos θ + cos 2θ/n]. The graphical relative-acceleration polygon (a_A, aⁿ_BA = v²_BA/l, aᵗ_BA) gives the same result.
+    - |
+      **Step 6. Check at the dead centres.**
+
+      θ = 0: v = 0, a = ω²r(1 + 1/n). θ = 90°: v ≈ ωr, a = −ω²r/n. θ = 180°: v = 0, a = −ω²r(1 − 1/n). The piston stops at both ends, as it must.
+  more:
+    - |
+      **In simple words:** the crank end of the rod goes round in a circle at steady speed, and the rod drags the piston back and forth. Because the rod tilts as it goes round, the piston's motion is not a perfectly smooth "swing": it is jerkier near the top than near the bottom. That extra jerk shakes the engine twice per revolution.
+    - |
+      **Remember the pair:** v = ωr (sin θ + sin 2θ / 2n), a = ω²r (cos θ + cos 2θ / n).
+
+      **Number feel:** with n = 4, the acceleration at the top is 1.25 ω²r and at the bottom only 0.75 ω²r: a 67% difference caused purely by rod obliquity.
+
+2026-014-q10:
+  a: |
+    **Law of gearing (condition for constant velocity ratio)**
+
+    *For two gears to transmit motion with a **constant angular velocity ratio**, the **common normal at the point of contact** of the two tooth profiles must always pass through a **fixed point on the line of centres**, called the **pitch point**.*
+
+    **Explanation**
+    - Let gears 1 and 2 rotate about O₁ and O₂ with ω₁ and ω₂, touching at Q. For the teeth to stay in contact without separating or digging in, the **velocity components along the common normal must be equal**.
+    - If the common normal cuts the line of centres at P, it follows that
+
+      **ω₁ / ω₂ = O₂P / O₁P**
+
+    - So the velocity ratio is constant only if **P is fixed**. P divides the centre distance in the inverse ratio of the angular velocities; circles through P about O₁ and O₂ are the **pitch circles**, which roll on each other without slipping.
+    - Profiles that satisfy the law are called **conjugate profiles**: **involute** and **cycloidal** teeth.
+    - The teeth slide on each other along the common tangent; the velocity of sliding = (ω₁ + ω₂) × PQ, zero at the pitch point.
+
+    **Interference in involute gears**
+
+    - An involute exists only **outside the base circle**. The line of action is tangent to both base circles at the **interference points**.
+    - If the **tip (addendum) of one gear's tooth is long enough to contact the other gear's tooth below its base circle**, the contact is with a **non-involute (radial) part of the flank**. The profiles are then not conjugate and the law of gearing is violated.
+    - This is **interference**. The tip of the wheel tooth digs into the root of the pinion tooth. If the gears are cut by a generating process the cutter removes this material: **undercutting**, which weakens the tooth and shortens the path of contact.
+    - It occurs when a **pinion has too few teeth**, the pressure angle is small or the addendum is large.
+    - Minimum teeth on a pinion meshing with a rack for no interference (full-depth teeth): **T_min = 2 / sin²φ**, that is 32 for 14.5°, **18 (17) for 20°** and 12 for 25°.
+
+    **Methods to avoid interference** (any two)
+    1. **Use a larger number of teeth** on the pinion (at least the minimum number).
+    2. **Increase the pressure angle** (20° or 25° instead of 14.5°), which gives a smaller base circle.
+    3. **Use stub teeth** (reduce the addendum of the wheel).
+    4. **Profile shift / addendum modification** (corrected gears): long addendum on the pinion, short on the wheel.
+    5. **Undercut** the pinion flank or relieve the tip of the wheel tooth (weakens the tooth, so less preferred).
+    6. Increase the centre distance slightly.
+  more:
+    - |
+      **In simple words:** for one gear to drive another smoothly, without speeding up and slowing down as each tooth passes, the "push" between the teeth must always point through the same spot between the two centres. Involute-shaped teeth do this automatically. Interference is what happens when a tooth tip reaches too deep into its partner, touching a part of the tooth that does not have the proper involute shape; it jams or gouges.
+    - |
+      **Why involute is popular:** the line of action is a fixed straight line (constant pressure angle), and the velocity ratio stays constant even if the centre distance changes a little.
+
+      **Number to remember:** with 20° full-depth teeth, a pinion needs at least **17 or 18 teeth** to mesh with a rack without interference.
+
+2026-014-q11:
+  a: |
+    **System:** mass m, spring stiffness k, viscous damper c, harmonic force F₀ sin ωt.
+
+    **Equation of motion:** m ẍ + c ẋ + k x = F₀ sin ωt
+
+    **Steady-state solution:** x = X sin(ωt − φ)
+
+    Substituting and balancing the force vectors (spring force kX, damping force cωX at 90°, inertia force mω²X opposite to the spring force):
+
+    F₀² = (kX − mω²X)² + (cωX)²
+
+    **X = F₀ / √[(k − mω²)² + (cω)²]**
+
+    Divide numerator and denominator by k, and use ω_n = √(k/m), r = ω/ω_n (frequency ratio), ζ = c/c_c = c/(2mω_n) (damping ratio), X_st = F₀/k (static deflection):
+
+    **Magnification factor: MF = X / X_st = 1 / √[(1 − r²)² + (2ζr)²]**
+
+    Phase lag: **tan φ = 2ζr / (1 − r²)**
+
+    **Features of the response**
+    - r → 0: MF → 1 (the mass follows the force statically).
+    - r ≫ 1: MF → 0 (the mass hardly moves).
+    - At **resonance, r = 1: MF = 1/(2ζ)** and φ = 90°.
+    - The peak occurs at r = √(1 − 2ζ²), slightly below 1, with MF_max = 1 / [2ζ√(1 − ζ²)].
+    - For ζ ≥ 0.707 there is no peak at all.
+
+    **Significance of damping near resonance**
+    1. With **no damping (ζ = 0)** the amplitude at r = 1 is **infinite**: in practice, failure.
+    2. Near resonance the spring and inertia forces cancel each other, so the **damping force alone balances the applied force**. Hence the amplitude there is controlled **entirely by damping**: X_res = F₀/(cω_n).
+    3. A small increase in damping gives a **large reduction** in resonant amplitude: ζ = 0.05 gives MF = 10; ζ = 0.2 gives MF = 2.5.
+    4. Away from resonance (r below about 0.5 or above about 1.5) damping has **little effect**; stiffness controls the low-frequency region and mass the high-frequency region.
+    5. Damping lets machines **pass through resonance** safely during start-up and shut-down, reduces dynamic stresses and fatigue, and broadens and flattens the resonance peak (the sharpness is measured by the quality factor Q = 1/2ζ).
+    6. Too much damping is not always good: in **vibration isolation** (r > √2), damping increases the transmitted force. So the designer chooses a compromise.
+  steps:
+    - |
+      **Step 1. Equation of motion.**
+
+      m ẍ + c ẋ + k x = F₀ sin ωt. The complete solution = decaying transient + steady state; we need the steady state.
+    - |
+      **Step 2. Assume the steady-state response.**
+
+      x = X sin(ωt − φ): same frequency as the force, lagging by φ.
+    - |
+      **Step 3. Force polygon.**
+
+      Spring force kX opposes displacement; damping force cωX leads it by 90°; inertia force mω²X is in phase with displacement. Their vector sum balances F₀:
+
+      F₀² = (kX − mω²X)² + (cωX)².
+    - |
+      **Step 4. Amplitude.**
+
+      X = F₀ / √[(k − mω²)² + (cω)²].
+    - |
+      **Step 5. Make it dimensionless.**
+
+      Divide by k: mω²/k = r², cω/k = 2ζr. So X/(F₀/k) = 1/√[(1 − r²)² + (2ζr)²].
+    - |
+      **Step 6. Check special cases.**
+
+      r = 0 gives MF = 1. r = 1 gives MF = 1/(2ζ). ζ = 0 and r = 1 gives infinity. All as expected.
+  more:
+    - |
+      **In simple words:** push a child on a swing in time with its natural rhythm and small pushes build up a huge swing: that is resonance. The magnification factor says how many times bigger the vibration is than the movement the same force would cause if applied slowly. Friction (damping) is what stops the swing from growing without limit.
+    - |
+      **One formula to hold on to:** at resonance, **MF = 1/(2ζ)**. With 1% damping the vibration is 50 times the static deflection; with 10% damping only 5 times.
+
+      **Three regions:** below resonance stiffness rules, at resonance damping rules, above resonance mass rules.
+
+2026-014-q12:
+  a: |
+    **Gyroscopic couple**
+
+    When a body **spinning** about an axis is made to **turn (precess)** about another axis perpendicular to the spin axis, a couple must be applied about the third perpendicular axis. This is the **active gyroscopic couple**; the equal and opposite couple that the body exerts on its supports is the **reactive gyroscopic couple**.
+
+    **Derivation**
+
+    Consider a disc of mass moment of inertia **I** spinning at angular velocity **ω** about axis OX. Its angular momentum is **H = Iω**, a vector along OX (right-hand rule).
+
+    Let the spin axis turn in the horizontal plane about the vertical axis OY through a small angle δθ in time δt, with ω constant.
+
+    - The angular momentum vector keeps its magnitude Iω but changes direction from **oa** to **ob**.
+    - Change of angular momentum = **ab** = oa × δθ = Iω δθ, directed perpendicular to oa (along OZ).
+    - Rate of change = Iω δθ/δt.
+
+    By Newton's second law for rotation, couple = rate of change of angular momentum. In the limit:
+
+    **C = I ω (dθ/dt) = I ω ω_p**
+
+    where **ω_p** = angular velocity of **precession**. The couple vector lies along ab, perpendicular to both the spin and precession axes.
+
+    - Axis of spin, axis of precession and axis of the gyroscopic couple are **mutually perpendicular**.
+    - Units: I in kg·m², ω and ω_p in rad/s, C in N·m.
+
+    **Gyroscopic effect on a ship during pitching**
+
+    The ship's turbine rotor (or propeller shaft) spins about the **longitudinal (fore-aft) axis**.
+
+    - **Pitching** is the up-and-down oscillation of the **bow and stern** about the **transverse axis**. It is taken as **simple harmonic**: θ = φ sin ω₀t, where φ = amplitude (rad) and ω₀ = 2π/T_p.
+    - Angular velocity of precession: dθ/dt = φ ω₀ cos ω₀t; its **maximum** is **ω_p,max = φ ω₀ = 2πφ / T_p**.
+    - **Maximum gyroscopic couple: C_max = I ω ω_p,max.**
+    - Since spin is about the longitudinal axis and precession about the transverse axis, the couple acts about the **vertical axis**: it tends to **turn (yaw) the ship in the horizontal plane**, towards **starboard or port**.
+
+    For a rotor turning **clockwise when viewed from the stern**:
+    - **Bow rising (pitching up):** the reactive couple turns the ship's bow towards **starboard**.
+    - **Bow falling (pitching down):** the reactive couple turns the bow towards **port**.
+
+    For an anticlockwise rotor the directions are reversed. The effect alternates with the pitching motion and loads the bearings and hull horizontally.
+
+    **Compare:** during **steering** (turning left or right) the couple raises or lowers the bow and stern; during **rolling** there is **no gyroscopic effect**, because the axis of rolling is parallel to the axis of spin.
+  more:
+    - |
+      **In simple words:** a spinning wheel "wants" to keep its axle pointing the same way. If you force the axle to tilt one way, the wheel pushes back sideways, at right angles to your push. On a ship the turbine is the spinning wheel; when waves tip the bow up and down, the turbine's reaction tries to swing the ship left or right.
+    - |
+      **Try it:** hold a spinning bicycle wheel by its axle and try to turn it left: one hand is pushed up and the other down. That surprising sideways twist is the gyroscopic couple, C = I ω ω_p.
+
+      **Three ship motions hook:** **S**teering → bow goes **up/down**; **P**itching → ship turns **sideways**; **R**olling → **no** effect.
+
+2026-014-q13:
+  a: |
+    A component under **fluctuating stress** has a **mean stress σ_m** = (σ_max + σ_min)/2 and an **alternating stress (amplitude) σ_a** = (σ_max − σ_min)/2. Tensile mean stress reduces the alternating stress a material can endure. Failure criteria are drawn on a diagram of **σ_a (vertical axis) against σ_m (horizontal axis)**.
+
+    Notation: S_e = endurance limit (corrected), S_yt = yield strength, S_ut = ultimate tensile strength, n = factor of safety.
+
+    **Soderberg criterion**
+
+    A straight line joining **S_e** on the σ_a axis to **S_yt** on the σ_m axis.
+
+    **σ_a / S_e + σ_m / S_yt = 1/n**
+
+    - Guards against **both fatigue failure and yielding** in one equation, since the line lies entirely inside the yield line.
+
+    **Goodman (modified Goodman) criterion**
+
+    A straight line joining **S_e** on the σ_a axis to **S_ut** on the σ_m axis.
+
+    **σ_a / S_e + σ_m / S_ut = 1/n**
+
+    - Because S_ut > S_yt, the Goodman line lies above the Soderberg line. It does not by itself prevent yielding in the first cycle, so it is used together with the **yield (Langer) line** σ_a + σ_m = S_yt/n. The combination is the **modified Goodman diagram**.
+
+    (For comparison, the **Gerber** criterion is a parabola through S_e and S_ut: n σ_a/S_e + (n σ_m/S_ut)² = 1.)
+
+    **Relative conservatism**
+
+    | Criterion | Safe region | Remark |
+    |---|---|---|
+    | **Soderberg** | Smallest | **Most conservative**; gives larger, heavier parts; rarely used in practice except where yielding must be strictly avoided |
+    | **Goodman** | Intermediate | Moderately conservative; simple straight line; fits test data for brittle materials and is safe for ductile ones; **most widely used** in design |
+    | **Gerber** | Largest | Least conservative; best fit to experimental data for **ductile** materials |
+
+    - For a given mean stress, Soderberg allows the **lowest** alternating stress, Goodman a higher one, Gerber the highest.
+    - Experimental failure points for ductile steels fall between the Goodman line and the Gerber parabola, so Goodman is **safe but not wasteful**, while Soderberg is **over-safe**.
+
+    **Example:** S_e = 200 MPa, S_yt = 400 MPa, S_ut = 600 MPa, σ_m = 100 MPa, n = 1. Allowable σ_a: Soderberg 200(1 − 100/400) = **150 MPa**; Goodman 200(1 − 100/600) = **167 MPa**; Gerber 200(1 − (100/600)²) = **194 MPa**.
+  more:
+    - |
+      **In simple words:** a part that is both steadily pulled and repeatedly wiggled fails sooner than one that is only wiggled. These criteria are rules for "how much wiggle is allowed for a given steady pull". Soderberg draws the safest (lowest) line, ending at the yield strength. Goodman draws a slightly more generous line, ending at the ultimate strength.
+    - |
+      **Hook:** **S**oderberg ends at **S**_y(ield) and is the **S**afest. **G**oodman ends at ultimate and is **G**ood enough for most design. Gerber is a curve and the most **G**enerous.
+
+      **Both lines start at the same point** (S_e on the vertical axis): with zero mean stress, all criteria agree.
+
+2026-014-q14:
+  a: |
+    **S-N curve (Wöhler curve)**
+
+    It is a graph of the **stress amplitude S** (vertical axis) against the **number of cycles to failure N** (horizontal axis, logarithmic scale), obtained by testing a set of identical polished specimens under **completely reversed stress** (for example in the R.R. Moore rotating-beam machine), each at a different stress level.
+
+    **Features**
+    - The higher the stress, the fewer cycles to failure.
+    - **Low-cycle fatigue:** N below about 10³ cycles (stress near yield, plastic strain).
+    - **High-cycle fatigue:** N above 10³; finite-life region up to about 10⁶ cycles.
+    - For **steels and titanium** the curve becomes **horizontal at about 10⁶ to 10⁷ cycles**: the "knee". Below this stress the specimen does not fail however many cycles are applied.
+    - **Non-ferrous metals** (aluminium, copper, magnesium) show **no knee**; the curve keeps falling, so a **fatigue strength at a stated life** (for example 5 × 10⁸ cycles) is quoted instead.
+
+    **Endurance limit (S′_e)**
+
+    The **maximum amplitude of completely reversed stress that a standard polished specimen can withstand for an infinite number of cycles** (taken as 10⁶ cycles for steel) without fatigue failure.
+
+    - For steels, approximately **S′_e ≈ 0.5 S_ut** (up to about S_ut = 1400 MPa); cast iron about 0.4 S_ut.
+    - **Fatigue (endurance) strength** is the stress amplitude for a specified finite life.
+
+    **Factors affecting endurance strength** (the actual component's limit is S_e = K_a K_b K_c K_d … S′_e)
+
+    | Factor | Effect |
+    |---|---|
+    | **1. Surface finish (K_a)** | Fatigue cracks start at the surface. Scratches and machining marks act as tiny notches, so a rough surface lowers the endurance limit; a polished or ground surface raises it. The effect is stronger for high-strength steels |
+    | **2. Size (K_b)** | Larger parts have a greater volume of highly stressed material and a higher chance of containing a flaw, and a flatter stress gradient; endurance strength falls as size increases (about 0.85 for 7.5 to 50 mm diameter) |
+    | **3. Stress concentration (K_f)** | Notches, keyways, holes, fillets and threads raise local stress; endurance strength is reduced by the fatigue stress concentration factor K_f = 1 + q(K_t − 1), where q is the notch sensitivity |
+    | 4. Type of loading (K_c) | Axial loading gives about 0.85 and torsion about 0.58 of the bending value |
+    | 5. Temperature (K_d) | High temperature lowers it; very low temperature may cause brittleness |
+    | 6. Reliability | A higher required reliability means a lower design value |
+    | 7. Surface treatment and residual stress | **Shot peening, cold rolling, nitriding, carburising and induction hardening** introduce compressive surface stress and raise it; plating, decarburisation and tensile residual stress lower it |
+    | 8. Environment | Corrosion (corrosion fatigue) and fretting sharply lower it and can remove the endurance limit altogether |
+    | 9. Mean stress | Tensile mean stress reduces the allowable alternating stress (Goodman, Soderberg) |
+  more:
+    - |
+      **In simple words:** bend a paper clip back and forth and it breaks, although one bend does no harm. That is fatigue. The S-N curve tells how many bends a material survives at each stress level. For steel there is a "safe" stress, the endurance limit, below which it can be bent for ever.
+    - |
+      **Why surface matters so much:** almost every fatigue crack begins at the surface, where stress is highest and tiny scratches act as starting points. That is why crankshafts are polished at fillets and springs are shot-peened.
+
+      **Rule of thumb:** endurance limit of steel ≈ half its ultimate tensile strength, before correction factors.
+
+2026-014-q15:
+  a: |
+    A **transmission shaft** carries pulleys, gears or sprockets and is subjected to **torsion** (from the power transmitted) and **bending** (from belt tensions, gear tooth forces and weights). Shafts are usually of **ductile steel**, so the **maximum shear stress theory (Guest-Tresca)** is appropriate; this is also the basis of the **ASME code**.
+
+    **Design procedure**
+
+    1. **Torque:** from power P and speed N: **T = 60 P / (2π N)**.
+    2. **Forces on the shaft:** from the torque find belt tensions (T₁ − T₂)R = T with T₁/T₂ = e^(μθ), or gear forces F_t = T/R and F_r = F_t tan φ. Add weights of pulleys and gears.
+    3. **Free body diagram and reactions:** resolve all loads into **vertical and horizontal planes**; find bearing reactions in each plane.
+    4. **Bending moment diagrams** in each plane; at every critical section the **resultant bending moment** is **M = √(M_V² + M_H²)**. Also draw the torque diagram.
+    5. **Critical section:** where the combination of M and T is greatest (also check sections with stress raisers).
+    6. **Select material and permissible stress.** ASME code: **τ_allow = 0.30 S_yt or 0.18 S_ut, whichever is smaller**, reduced by **25% if a keyway** is present.
+    7. **Apply the failure theory.** For a solid shaft of diameter d, bending stress σ_b = 32M/(πd³) and torsional shear stress τ = 16T/(πd³). The maximum shear stress is
+
+       τ_max = √[(σ_b/2)² + τ²] = (16/πd³) √(M² + T²)
+
+       With shock and fatigue factors K_b (bending) and K_t (torsion):
+
+       **d³ = (16 / π τ_allow) √[(K_b M)² + (K_t T)²]**
+
+       - √(M² + T²) is the **equivalent twisting moment T_e**.
+       - Typical factors: gradual load K_b = 1.5, K_t = 1.0; minor shock K_b = 1.5 to 2.0, K_t = 1.0 to 1.5; heavy shock K_b = 2 to 3, K_t = 1.5 to 3.
+    8. **Check by the maximum normal stress theory** if required (for brittle materials): equivalent bending moment **M_e = ½ [M + √(M² + T²)]**, with σ_allow = 32 M_e/(πd³). Adopt the larger diameter. (The distortion energy theory may also be used: σ_eq = √(σ_b² + 3τ²).)
+    9. **Hollow shaft:** replace d³ by d_o³ (1 − k⁴), where k = d_i/d_o. Include axial load, if any, with a column factor.
+    10. **Standardise** the diameter to the next preferred size (for example 25, 30, 35, 40, 45, 50, 55, 60 mm).
+    11. **Check rigidity:** angle of twist θ = TL/(GJ) (commonly limited to about 0.25° to 3° per metre depending on duty) and **lateral deflection and slope at bearings and gears**; revise the diameter if stiffness governs.
+    12. **Check critical speed** and design the details: fillets, keyways, shoulders, and fatigue life at stress concentrations.
+  more:
+    - |
+      **In simple words:** a shaft is being twisted (to pass on power) and bent (by the pulls of belts and gears) at the same time. The designer finds the worst twist and the worst bend, combines them into a single "equivalent twist", and picks a diameter thick enough that the steel's allowable shear stress is not exceeded, with extra margin for shocks.
+    - |
+      **Formula to memorise:** d³ = (16/πτ) √[(K_b M)² + (K_t T)²].
+
+      **Why shear theory for steel:** ductile metals fail by sliding (shear) rather than by pulling apart, and experiments agree well with the maximum shear stress theory, on the safe side.
+
+2026-014-q16:
+  a: |
+    **Polytropic process PVⁿ = C with n = 2.**
+
+    Boundary work: **W = (P₁V₁ − P₂V₂) / (n − 1)**
+
+    - P₂ = P₁ (V₁/V₂)ⁿ = 100 × (0.01/0.1)² = 100 × 0.01 = **1 kPa**
+    - W = (100 × 0.01 − 1 × 0.1) / (2 − 1) = (1.0 − 0.1) / 1 = **0.9 kJ**
+
+    **Work done by the gas = 0.9 kJ (900 J)**, positive because the gas expands.
+  steps:
+    - |
+      **Step 1. Formula for work.**
+
+      W = ∫P dV with P = C/Vⁿ gives W = (P₁V₁ − P₂V₂)/(n − 1) for n ≠ 1.
+    - |
+      **Step 2. Final pressure.**
+
+      P₁V₁² = P₂V₂², so P₂ = 100 kPa × (0.01/0.1)² = 100 × (0.1)² = 1 kPa.
+    - |
+      **Step 3. Products PV.**
+
+      P₁V₁ = 100 kPa × 0.01 m³ = 1.0 kJ. P₂V₂ = 1 kPa × 0.1 m³ = 0.1 kJ.
+    - |
+      **Step 4. Work.**
+
+      W = (1.0 − 0.1)/(2 − 1) = 0.9 kJ.
+    - |
+      **Step 5. Check by direct integration.**
+
+      C = P₁V₁² = 100 × 0.0001 = 0.01 kPa·m⁶. W = C (1/V₁ − 1/V₂) = 0.01 × (100 − 10) = 0.9 kJ. Agrees.
+  more:
+    - |
+      **In simple words:** as the gas pushes the piston out, its pressure drops. The work is the area under the pressure-volume curve. Because pressure falls very fast here (as 1/V²), most of the work is done at the start of the expansion.
+    - |
+      **Unit shortcut:** kPa × m³ = kJ. No conversion needed.
+
+      **Compare:** if the expansion were isothermal (n = 1), W = P₁V₁ ln(V₂/V₁) = 1 × ln 10 = 2.3 kJ, much more, because the pressure stays higher.
+
+2026-014-q17:
+  a: |
+    **Idea:** the fewest cycles per minute are needed when each cycle produces the **maximum possible work**, that is, when the engine is a **Carnot (reversible) engine**.
+
+    - Maximum efficiency: η_max = 1 − T_L/T_H = 1 − 300/1200 = **0.75**
+    - Maximum work per cycle = η_max × Q_in = 0.75 × 10 kJ = **7.5 kJ**
+    - Required power = 12.5 kW = 12.5 kJ/s = **750 kJ per minute**
+    - Minimum cycles per minute = 750 / 7.5 = **100 cycles per minute**
+  steps:
+    - |
+      **Step 1. Carnot limit.**
+
+      No engine between 1200 K and 300 K can exceed η = 1 − 300/1200 = 0.75.
+    - |
+      **Step 2. Best work per cycle.**
+
+      W_max = 0.75 × 10 kJ = 7.5 kJ per cycle.
+    - |
+      **Step 3. Work needed per minute.**
+
+      12.5 kW × 60 s = 750 kJ per minute.
+    - |
+      **Step 4. Number of cycles.**
+
+      N = 750 / 7.5 = 100 cycles per minute.
+    - |
+      **Step 5. Check.**
+
+      100 cycles × 10 kJ = 1000 kJ/min heat input = 16.67 kW. Output 12.5 kW. Efficiency = 12.5/16.67 = 0.75. Consistent. Any real (irreversible) engine would need more than 100 cycles per minute.
+  more:
+    - |
+      **In simple words:** each cycle takes in 10 kJ of heat, but the second law says at most 75% of it can become work here; the rest must be thrown away to the cold sink. So each cycle gives at best 7.5 kJ. To deliver 750 kJ every minute you need at least 100 such cycles.
+    - |
+      **Why "minimum":** a real engine is less efficient than Carnot, gets less work from each cycle, and so must run faster. The Carnot engine sets the lower bound.
+
+      **Always use kelvin** in the Carnot formula.
+
+2026-014-q18:
+  a: |
+    **Cold air standard Otto cycle:** air as an ideal gas with constant specific heats at room temperature (γ = 1.4); processes: isentropic compression, constant-volume heat addition, isentropic expansion, constant-volume heat rejection.
+
+    **Thermal efficiency**
+
+    **η = 1 − 1 / r^(γ − 1)**, where r = compression ratio = V_max / V_min.
+
+    **Effects of increasing the compression ratio**
+
+    1. **Thermal efficiency increases**, and depends only on r (and γ), not on the heat added.
+
+       | r | 4 | 6 | 8 | 10 | 12 |
+       |---|---|---|---|---|---|
+       | η (γ = 1.4) | 42.6% | 51.2% | 56.5% | 60.2% | 63.0% |
+
+    2. **The gain diminishes at high r:** the efficiency curve is steep at low compression ratios and flattens beyond about 8 to 10. Raising r from 4 to 8 adds about 14 percentage points; from 8 to 12 only about 6.5.
+    3. **Temperature and pressure at the end of compression rise** (T₂ = T₁ r^(γ−1), P₂ = P₁ r^γ), so heat is added at a **higher average temperature** and rejected at a lower average temperature: the reason for the higher efficiency.
+    4. **Peak pressure and temperature of the cycle increase**, so the engine must be stronger and heavier; NOx formation rises in real engines.
+    5. **Net work output and mean effective pressure increase** for the same heat input (W_net = η Q_in), so the engine gives more power from the same displacement and fuel.
+    6. **Exhaust temperature and heat rejected decrease** (the gas expands more).
+    7. **Practical limit: knock (detonation).** In a real spark-ignition engine the high end-of-compression temperature causes **auto-ignition** of the fuel-air mixture ahead of the flame, giving knock, loss of power and damage. Hence petrol engines are limited to r of about 8 to 12, raised by using high-octane fuels, direct injection and better combustion chamber design.
+
+    **Conclusion:** a higher compression ratio improves the efficiency and specific output of the Otto cycle, with diminishing returns, and is limited in practice by knock and mechanical stresses.
+  more:
+    - |
+      **In simple words:** the more you squeeze the air before burning the fuel, the more work each drop of fuel gives, because the hot gas can then expand further and cool more while pushing the piston. But squeezing too hard makes the petrol mixture explode on its own (knock), so there is a practical ceiling.
+    - |
+      **Worked value:** r = 8, γ = 1.4: η = 1 − 1/8^0.4 = 1 − 1/2.297 = 0.565 = 56.5%.
+
+      **Why diesels beat petrol engines on efficiency:** they compress only air, so no knock, and can use r = 16 to 22.
+
+2026-014-q19:
+  a: |
+    **Regeneration** in a steam power plant means **heating the feedwater with steam bled (extracted) from the turbine** before the water enters the boiler. In an **open (direct-contact) feedwater heater**, the extracted steam is **mixed directly** with the feedwater in a chamber, and the mixture ideally leaves as **saturated liquid at the heater pressure**.
+
+    **Advantages**
+
+    1. **Higher thermal efficiency:** feedwater enters the boiler hot, so heat is added at a **higher average temperature** (the low-temperature, highly irreversible part of heat addition is removed). The cycle moves closer to the Carnot ideal. Efficiency improves by several percentage points, more with more heaters.
+    2. **Less fuel for the same power**, hence lower running cost and emissions.
+    3. **Deaeration:** an open heater works as a **deaerator**. At the saturation temperature, dissolved gases (**oxygen and carbon dioxide**) that entered through the condenser are driven out and vented, which **prevents corrosion** of the boiler and piping.
+    4. **Reduced thermal stress in the boiler:** the temperature difference between feedwater and boiler metal is smaller; economiser and boiler irreversibility (thermal shock) are reduced.
+    5. **Smaller condenser and low-pressure turbine:** part of the steam is extracted before the low-pressure stages, so the **volume flow at the exhaust end and the heat rejected in the condenser are reduced**; blade heights and condenser size (and cooling water) are smaller.
+    6. **Less moisture-related loss** in the last turbine stages, because less steam passes through them.
+    7. **Advantages specific to the open type** compared with a closed heater:
+       - **Simple and inexpensive** construction.
+       - **Excellent heat transfer** because of direct contact: the feedwater can be brought right up to the saturation temperature of the extracted steam.
+       - Acts as a **storage tank** for feedwater, giving a positive suction head to the boiler feed pump.
+
+    **Limitations (for a balanced answer)**
+    - Each open heater needs its **own pump**, since all streams must be at the same pressure.
+    - Work output **per kilogram of steam entering the turbine** falls (extracted steam does not expand fully), so a slightly larger steam flow is needed for the same power; plant complexity and capital cost rise.
+    - In practice plants use **one open heater (the deaerator) and several closed heaters**.
+  more:
+    - |
+      **In simple words:** instead of sending cold water to the boiler, borrow a little steam from the turbine and use it to pre-warm the water. That steam's heat would otherwise mostly be thrown away in the condenser. The boiler then needs less fuel. In an open heater the steam is simply mixed with the water, which also boils out the dissolved air that would rust the boiler.
+    - |
+      **Key phrase:** "raises the mean temperature of heat addition".
+
+      **Open versus closed heater:** open = mixing, same pressure, needs a pump for each, good for deaeration. Closed = shell-and-tube, streams at different pressures, no extra pump, but costlier and slightly less effective.
+
+2026-014-q20:
+  a: |
+    **Modification:** single-stage compression is replaced by **multi-stage compression with intercooling** (air cooled between stages, ideally back to the inlet temperature) between the same pressure limits, **without regeneration**.
+
+    **Effects on the cycle**
+
+    1. **Compressor work input decreases.** Steady-flow compression work is ∫v dP; cooling the air between stages reduces its specific volume, so less work is needed. With many stages the process approaches isothermal compression (minimum work). For two stages, work is minimum when the pressure ratios are equal: P_i = √(P₁P₂).
+    2. **Net work output increases and the back work ratio decreases.** Turbine work is unchanged, so W_net = W_turbine − W_compressor rises; the plant gives more power for the same air flow (higher specific output, smaller machine).
+    3. **Thermal efficiency decreases** (without regeneration). The air leaves the compressor at a **lower temperature**, so **more heat must be supplied** in the combustion chamber to reach the same turbine inlet temperature. Equivalently, the average temperature of heat addition falls and the cycle includes a low-pressure-ratio sub-cycle of lower efficiency. The extra heat input outweighs the gain in net work.
+    4. **Heat rejection increases** (heat is also rejected in the intercooler).
+    5. The lower compressor exit temperature increases the **potential for regeneration**: if a regenerator is added, the exhaust can supply much of the extra heat and efficiency then **rises**. Hence **intercooling is always used together with regeneration** in practice.
+
+    **Answer in two lines:** (i) compressor work falls, so net work output rises and back work ratio falls; (ii) heat input rises more, so thermal efficiency falls unless regeneration is added.
+  more:
+    - |
+      **In simple words:** hot air is "springy" and hard to compress; cool air is easier. Cooling the air half-way through compression saves compressor work, so the engine has more useful power. But the air then reaches the combustor cooler and needs more fuel to heat up, so without a heat recovery device the fuel efficiency actually drops.
+    - |
+      **Common trap:** assuming "less compressor work means higher efficiency". True for net work, false for efficiency, unless a regenerator is fitted.
+
+      **Hook:** intercooling alone → **W_net up, η down**; intercooling + regeneration → both up.
+
+2026-014-q21:
+  a: |
+    **The buoyant forces are different: the 5-kg cube experiences the larger buoyant force.**
+
+    **Explanation (Archimedes' principle)**
+
+    - The buoyant force on a submerged body equals the **weight of the fluid it displaces**:
+
+      **F_B = ρ_fluid × g × V_body**
+
+    - It depends only on the **density of the fluid** and the **volume of the body**. It does **not** depend on the body's shape, material or weight as such, nor on depth.
+    - Both bodies are of **copper**, so they have the same density ρ_cu. Volume = mass/density:
+      - Cube: V = 5/ρ_cu
+      - Ball: V = 4/ρ_cu
+    - The cube therefore has **1.25 times the volume** of the ball and displaces 1.25 times as much liquid:
+
+      **F_B(cube) / F_B(ball) = 5/4 = 1.25**
+
+    - With copper density about 8900 kg/m³ and water as the liquid: V_cube = 5.62 × 10⁻⁴ m³, F_B = 1000 × 9.81 × 5.62 × 10⁻⁴ = **5.5 N**; V_ball = 4.49 × 10⁻⁴ m³, F_B = **4.4 N**.
+
+    **Note:** the difference arises from the **different volumes (masses)**, not from the different shapes. A copper cube and a copper ball of the **same mass** would have equal buoyant forces. Both bodies sink, since copper is denser than the liquid.
+  more:
+    - |
+      **In simple words:** a submerged object is pushed up by exactly the weight of liquid it shoves aside. A bigger object shoves aside more liquid. The 5-kg piece of copper is bigger than the 4-kg piece, so it gets the bigger push. Whether it is a cube or a ball makes no difference.
+    - |
+      **Useful contrasts:** a 5-kg copper cube and a 5-kg aluminium cube: the aluminium one is larger in volume, so it has the **greater** buoyant force. Two bodies of the same volume, whatever they are made of, have the **same** buoyant force.
+
+2026-014-q22:
+  a: |
+    **Variables:** F = f(V, D, ρ, μ). Number of variables n = 5. Fundamental dimensions (M, L, T) m = 3. By **Buckingham's π theorem**, number of dimensionless groups = n − m = **2**.
+
+    | Variable | F | V | D | ρ | μ |
+    |---|---|---|---|---|---|
+    | Dimensions | M L T⁻² | L T⁻¹ | L | M L⁻³ | M L⁻¹ T⁻¹ |
+
+    **Repeating variables:** ρ, V, D (they contain M, L and T and do not form a dimensionless group among themselves).
+
+    **Π₁ = F ρᵃ Vᵇ Dᶜ** gives a = −1, b = −2, c = −2:
+
+    **Π₁ = F / (ρ V² D²)** (a drag coefficient)
+
+    **Π₂ = μ ρᵃ Vᵇ Dᶜ** gives a = −1, b = −1, c = −1:
+
+    **Π₂ = μ / (ρ V D)**, or its reciprocal **ρ V D / μ = Reynolds number (Re)**
+
+    **Result:**
+
+    **F / (ρ V² D²) = φ (ρ V D / μ)**, that is, **C_D = f(Re)**
+
+    So all experimental data for smooth spheres of any size, in any fluid, at any speed, fall on a **single curve** of drag coefficient against Reynolds number.
+  steps:
+    - |
+      **Step 1. Count variables and dimensions.**
+
+      Five variables (F, V, D, ρ, μ); three dimensions (M, L, T). Number of π groups = 5 − 3 = 2.
+    - |
+      **Step 2. Choose repeating variables.**
+
+      ρ (has mass), V (has time), D (length only). Together they contain M, L, T.
+    - |
+      **Step 3. First group with F.**
+
+      Π₁ = F ρᵃ Vᵇ Dᶜ → M L T⁻² (M L⁻³)ᵃ (L T⁻¹)ᵇ Lᶜ.
+
+      M: 1 + a = 0 → a = −1. T: −2 − b = 0 → b = −2. L: 1 − 3a + b + c = 0 → 1 + 3 − 2 + c = 0 → c = −2.
+
+      Π₁ = F/(ρV²D²).
+    - |
+      **Step 4. Second group with μ.**
+
+      Π₂ = μ ρᵃ Vᵇ Dᶜ → M L⁻¹ T⁻¹ (M L⁻³)ᵃ (L T⁻¹)ᵇ Lᶜ.
+
+      M: 1 + a = 0 → a = −1. T: −1 − b = 0 → b = −1. L: −1 + 3 − 1 + c = 0 → c = −1.
+
+      Π₂ = μ/(ρVD) = 1/Re.
+    - |
+      **Step 5. Functional relation.**
+
+      Π₁ = φ(Π₂): F/(ρV²D²) = φ(ρVD/μ).
+    - |
+      **Step 6. Check.**
+
+      ρV²D² has dimensions (M L⁻³)(L² T⁻²)(L²) = M L T⁻², a force, so Π₁ is dimensionless. ρVD/μ = (M L⁻³)(L T⁻¹)(L)/(M L⁻¹ T⁻¹) = 1. Correct.
+  more:
+    - |
+      **In simple words:** the drag on a ball depends on four things, which would need thousands of experiments to map out. Dimensional analysis shows that only **one combination** really matters: the Reynolds number. Plot drag coefficient against Reynolds number once, and that single graph works for a marble in honey, a cricket ball in air or a weather balloon.
+    - |
+      **Practical form:** engineers write F = C_D × ½ρV² × (πD²/4); it is the same Π₁ with a few constants.
+
+      **Low-speed check:** Stokes' law F = 3πμVD gives F/(ρV²D²) = 3π/Re, exactly of the predicted form.
+
+2026-014-q23:
+  a: |
+    For steady, one-dimensional **isentropic** flow (adiabatic and frictionless) the area-velocity relation is
+
+    **dA/A = (M² − 1) dV/V**, and dP = −ρV dV
+
+    For **supersonic flow (M > 1)**, (M² − 1) is positive, so a **decrease in area (dA < 0) causes a decrease in velocity (dV < 0)**. A converging duct therefore acts as a **supersonic diffuser**.
+
+    | Property | Change in the converging duct | Reason |
+    |---|---|---|
+    | **(a) Velocity** | **Decreases** (Mach number falls towards 1) | Area-velocity relation with M > 1 |
+    | **(b) Temperature** | **Increases** | Energy equation: h + V²/2 = constant (stagnation temperature fixed). Kinetic energy lost reappears as enthalpy |
+    | **(c) Pressure** | **Increases** | Momentum: dP = −ρV dV; as V falls, P rises |
+    | **(d) Density** | **Increases** | Isentropic compression: ρ rises with P; dρ/ρ = −M² dV/V, so density rises faster than velocity falls, which is why a smaller area is needed |
+
+    **Additional points**
+    - Stagnation temperature and stagnation pressure remain constant (isentropic flow); the Mach number decreases and can at most reach **1 at the exit (throat)**; it cannot become subsonic inside a purely converging duct.
+    - In a real duct, **shock waves** may form, across which the flow becomes subsonic with a loss of stagnation pressure.
+    - This is the **opposite** of subsonic behaviour, where a converging duct is a **nozzle** (velocity rises; pressure, temperature and density fall).
+    - Application: inlet diffusers of supersonic aircraft engines.
+  more:
+    - |
+      **In simple words:** at ordinary (subsonic) speeds, squeezing a pipe makes the flow go faster, like a thumb over a hose. At supersonic speeds it is the other way round: the gas is so compressible that when the passage narrows it "bunches up", getting denser, hotter and higher in pressure, and **slows down**.
+    - |
+      **Table to memorise**
+
+      | | Converging | Diverging |
+      |---|---|---|
+      | Subsonic | nozzle (V up) | diffuser (V down) |
+      | Supersonic | diffuser (V down) | nozzle (V up) |
+
+      That is why rocket nozzles first converge and then diverge.
+
+2026-014-q24:
+  a: |
+    **Ideal (hydraulic) power** = rate at which the water gives up potential energy:
+
+    **P = ρ g Q H**
+
+    - ρ = 1000 kg/m³, g = 10.0 m/s², Q = 2.0 m³/s, H = 500 m
+
+    P = 1000 × 10.0 × 2.0 × 500 = 10,000,000 W = **10 MW per turbine**
+
+    (Actual electrical output would be lower, about 85 to 90% of this, because of pipe friction, turbine and generator losses.)
+
+    **Examples**
+    - **Impulse turbine:** **Pelton wheel** (also Turgo, Banki cross-flow). All the available head is converted to kinetic energy in a nozzle; the jet strikes buckets at atmospheric pressure. Suited to **high head, low flow**.
+    - **Reaction turbine:** **Francis turbine** (medium head) or **Kaplan / propeller turbine** (low head, high flow). Pressure drops across the runner, which runs full of water.
+
+    For this site (head 500 m, modest flow), a **Pelton wheel** would be the natural choice.
+  steps:
+    - |
+      **Step 1. Mass flow rate.**
+
+      ṁ = ρ Q = 1000 × 2.0 = 2000 kg/s.
+    - |
+      **Step 2. Energy per kilogram.**
+
+      g H = 10.0 × 500 = 5000 J/kg.
+    - |
+      **Step 3. Power.**
+
+      P = ṁ g H = 2000 × 5000 = 10,000,000 W.
+    - |
+      **Step 4. Convert.**
+
+      10,000,000 W = 10,000 kW = **10 MW**.
+    - |
+      **Step 5. Check units.**
+
+      (kg/m³)(m/s²)(m³/s)(m) = kg·m²/s³ = W. Correct.
+  more:
+    - |
+      **In simple words:** every second, 2000 kg of water drops 500 m. The energy it loses in falling is what the turbine can at best capture: 2000 × 10 × 500 joules each second, which is 10 million watts.
+    - |
+      **Impulse versus reaction in a line:** an impulse turbine is hit by a **jet** (like a water wheel struck by a hose); a reaction turbine is turned by **pressure** as water flows through it (like a lawn sprinkler).
+
+      **Head guide:** Pelton above about 300 m; Francis 30 to 300 m; Kaplan below 30 m.
+
+2026-014-q25:
+  a: |
+    **Rectangular fin:** length L (from the base), width W, thickness t; thermal conductivity k; convection coefficient h to surroundings at T∞.
+
+    - Cross-sectional area **A = W t**; perimeter **P = 2(W + t)**
+    - Excess temperature **θ = T − T∞**; at the base θ_b = T_b − T∞
+    - **m = √(hP / kA)**
+
+    **Governing equation** (steady, one-dimensional, no heat generation):
+
+    d²θ/dx² − m²θ = 0
+
+    **General solution:** θ = C₁ cosh mx + C₂ sinh mx
+
+    **Boundary conditions:** (i) x = 0: θ = θ_b; (ii) x = L: dθ/dx = 0 (insulated tip).
+
+    **Temperature distribution**
+
+    **θ/θ_b = (T − T∞)/(T_b − T∞) = cosh m(L − x) / cosh mL**
+
+    **Heat transfer rate from the fin** (heat conducted into the fin at the base)
+
+    **Q = −kA (dθ/dx) at x = 0 = √(hPkA) × θ_b × tanh mL**
+
+    Tip temperature: θ_L = θ_b / cosh mL. Fin efficiency: η_f = tanh mL / mL.
+  steps:
+    - |
+      **Step 1. Energy balance on an element dx.**
+
+      Heat conducted in at x − heat conducted out at x + dx = heat convected from the surface:
+
+      −kA dT/dx − [−kA dT/dx − kA (d²T/dx²) dx] = h (P dx)(T − T∞)
+
+      So kA d²T/dx² = hP (T − T∞).
+    - |
+      **Step 2. Simplify.**
+
+      With θ = T − T∞ and m² = hP/kA: d²θ/dx² − m²θ = 0.
+    - |
+      **Step 3. General solution.**
+
+      θ = C₁ cosh mx + C₂ sinh mx.
+    - |
+      **Step 4. Apply the boundary conditions.**
+
+      At x = 0, θ = θ_b: C₁ = θ_b.
+
+      At x = L, dθ/dx = 0: m(C₁ sinh mL + C₂ cosh mL) = 0, so C₂ = −θ_b tanh mL.
+    - |
+      **Step 5. Temperature distribution.**
+
+      θ = θ_b [cosh mx − tanh mL sinh mx] = θ_b [cosh mL cosh mx − sinh mL sinh mx]/cosh mL = θ_b cosh m(L − x)/cosh mL.
+    - |
+      **Step 6. Heat transfer and check.**
+
+      dθ/dx = −θ_b m sinh m(L − x)/cosh mL. At x = 0: −θ_b m tanh mL.
+
+      Q = −kA × (−θ_b m tanh mL) = kA m θ_b tanh mL = √(hPkA) θ_b tanh mL.
+
+      Check: at x = 0 the distribution gives θ = θ_b; at x = L the slope is zero. For a very long fin (mL large), tanh mL → 1 and Q → √(hPkA) θ_b, the infinite-fin result.
+  more:
+    - |
+      **In simple words:** a fin is a metal strip stuck on a hot surface to give it more area to lose heat. Heat flows along the strip and leaks to the air all the way. So the strip is hottest at the root and cooler towards the tip. The formula tells exactly how the temperature falls and how much heat the fin removes in total.
+    - |
+      **Meaning of m:** large m (high h, thin fin, poor conductor) means the temperature drops quickly and the far end of the fin is wasted. That is why fins are made thin, of high-conductivity metal (aluminium, copper), and used where h is low (air side).
+
+      **Practical tip:** a fin with convection at the tip can be treated as insulated-tip by using a corrected length L_c = L + t/2.
+
+2026-014-q26:
+  a: |
+    **Lumped system analysis is more likely to be applicable to the solid cooling naturally in air.**
+
+    **Reason**
+
+    - Lumped analysis assumes the temperature **inside the body is uniform** at any instant (it varies with time only). This is valid when the **internal conduction resistance is small compared with the external convection resistance**.
+    - The criterion is the **Biot number**:
+
+      **Bi = h L_c / k ≤ 0.1**, where L_c = V/A_s (characteristic length) and k is the conductivity of the solid.
+
+      Bi = (conduction resistance inside the body) / (convection resistance at the surface) = (L_c/k) / (1/h).
+
+    - The two bodies are identical, so **L_c and k are the same**. The only difference is the convection coefficient **h**:
+      - Natural convection in **air**: h is small, about 5 to 25 W/m²K.
+      - In **water**: h is much larger, about 100 to 1000 W/m²K or more (and far higher if boiling occurs on the hot surface).
+    - Hence **Bi is much smaller for the body in air**. Heat leaves its surface slowly, so conduction inside has ample time to even out the temperature: the body stays nearly uniform.
+    - In water, heat is removed from the surface so quickly that the outside cools much faster than the core; **significant temperature gradients** develop inside and the lumped assumption fails.
+
+    **Illustration:** a steel ball (k = 40 W/mK, L_c = 0.01 m). In air with h = 10: Bi = 0.0025 (lumped valid). In water with h = 800: Bi = 0.2 (lumped not valid).
+
+    **Lumped solution, for reference:** (T − T∞)/(T_i − T∞) = exp(−h A_s t / ρ V c).
+  more:
+    - |
+      **In simple words:** take two hot potatoes. One sits in still air and cools gently: its inside and outside stay at almost the same temperature, so you may treat it as "one lump at one temperature". The other is dropped into water and its skin is chilled quickly while the middle is still hot: one temperature can no longer describe it.
+    - |
+      **Biot number in a phrase:** "how hard it is for heat to travel **inside** the body compared with how hard it is to **leave** the surface". Small Bi = easy inside, hard outside = uniform temperature.
+
+      **Rule:** Bi ≤ 0.1 gives an error under about 5%.
+
+2026-014-q27:
+  a: |
+    **Two methods of heat exchanger analysis**
+    - **LMTD method:** Q = U A F ΔT_lm, where ΔT_lm is the log mean temperature difference.
+    - **Effectiveness-NTU method:** ε = Q / Q_max, with Q_max = C_min (T_h,in − T_c,in); NTU = UA / C_min; ε = f(NTU, C_min/C_max, flow arrangement).
+
+    **When the ε-NTU method is preferred**
+
+    1. **Rating (performance) problems:** the exchanger **type and size (area A, U) are known** and the **outlet temperatures and heat transfer rate are to be found** for given inlet temperatures and flow rates.
+       - The LMTD cannot be computed because the outlet temperatures are unknown; the LMTD method would need **tedious trial-and-error iteration**.
+       - The ε-NTU method gives the answer **directly**: compute NTU and the capacity ratio, read ε, then Q = ε Q_max and the outlet temperatures.
+    2. When checking an **existing exchanger at off-design conditions** (changed flow rate or inlet temperature).
+    3. For **comparing different types** of exchangers and in **compact heat exchanger** work, where effectiveness charts are standard.
+    4. In computer simulation of thermal systems, where a non-iterative formula is convenient.
+
+    (The **LMTD method** is convenient for **sizing/design problems**, where all four terminal temperatures are known or easily found and the area is required.)
+
+    **Is a heat exchanger with a very large NTU (say 10) necessarily a good buy?**
+
+    **No, not necessarily.**
+
+    - NTU = UA/C_min, so a large NTU means a **large heat transfer area**, hence a **large, heavy and expensive** exchanger.
+    - Effectiveness rises rapidly with NTU only up to about **NTU = 1.5 to 3**; beyond that the curve **flattens**. For a counter-flow exchanger with C_min/C_max = 1, ε = NTU/(1 + NTU): NTU = 3 gives 0.75, NTU = 5 gives 0.83, NTU = 10 gives 0.91. Doubling the size from 5 to 10 buys only 8 points of effectiveness. For a balanced **parallel-flow** exchanger ε can never exceed 0.5, however large the NTU.
+    - The extra area brings **higher capital cost, more space and weight, and larger pressure drop and pumping power**; it is justified only if the **value of the extra heat recovered exceeds these costs**.
+    - So a high-NTU exchanger is **thermally very effective but may be economically poor**. The choice must come from an **economic optimisation** (life-cycle cost), not from NTU alone. Very high NTU is worth paying for only where energy is very valuable (cryogenics, gas-turbine recuperators, regenerators).
+  more:
+    - |
+      **In simple words:** use the LMTD method when you know the temperatures you want and need to find **how big** the exchanger must be. Use the ε-NTU method when you already **have** an exchanger and want to know **what it will do**. And a very large NTU means a very big exchanger: it squeezes out nearly all the possible heat, but the last few per cent cost a great deal of metal and money.
+    - |
+      **Law of diminishing returns:** it is like wringing a wet towel. The first twist gets most of the water out; ten more twists get only a few drops.
+
+      **Definitions hook:** effectiveness = "what you got ÷ the most you could ever get". NTU = "thermal size" of the exchanger.
+
+2026-014-q28:
+  a: |
+    **Given:** ṁ_a = 3 kg/s (dry air); inlet h₁ = 85 kJ/kg, ω₁ = 20 g/kg = 0.020; outlet h₂ = 45 kJ/kg, ω₂ = 10 g/kg = 0.010; condensate enthalpy h_w = 70 kJ/kg.
+
+    **Mass balance for water:** condensate rate
+
+    ṁ_w = ṁ_a (ω₁ − ω₂) = 3 × (0.020 − 0.010) = **0.03 kg/s**
+
+    **Energy balance on the coil:**
+
+    ṁ_a h₁ = ṁ_a h₂ + ṁ_w h_w + Q_c
+
+    Q_c = ṁ_a (h₁ − h₂) − ṁ_w h_w = 3 × (85 − 45) − 0.03 × 70 = 120 − 2.1 = **117.9 kW**
+
+    **Cooling capacity ≈ 117.9 kW** (about 33.5 tons of refrigeration, taking 1 TR = 3.517 kW).
+  steps:
+    - |
+      **Step 1. Convert humidity ratios.**
+
+      20 g/kg = 0.020 kg/kg; 10 g/kg = 0.010 kg/kg of dry air.
+    - |
+      **Step 2. Water condensed.**
+
+      ṁ_w = 3 × (0.020 − 0.010) = 0.03 kg/s.
+    - |
+      **Step 3. Enthalpy drop of the air stream.**
+
+      ṁ_a (h₁ − h₂) = 3 × (85 − 45) = 120 kW.
+    - |
+      **Step 4. Energy carried away by the condensate.**
+
+      ṁ_w h_w = 0.03 × 70 = 2.1 kW.
+    - |
+      **Step 5. Coil load.**
+
+      Q_c = 120 − 2.1 = **117.9 kW**.
+    - |
+      **Step 6. Check.**
+
+      Energy in = 3 × 85 = 255 kW. Energy out = 3 × 45 + 2.1 + 117.9 = 255 kW. Balanced.
+  more:
+    - |
+      **In simple words:** the coil cools the air and also wrings water out of it. The air loses 120 kW of energy, but a little of that (2.1 kW) leaves with the dripping water instead of going into the coil. So the coil itself must remove 117.9 kW.
+    - |
+      **Common slip:** forgetting the condensate term, or forgetting to change grams to kilograms. The condensate term is small (under 2% here), so in quick estimates Q ≈ ṁ_a (h₁ − h₂).
+
+      **Sensible versus latent:** part of the 120 kW lowers the air temperature (sensible) and part condenses moisture (latent, about 0.03 × 2500 ≈ 75 kW here).
+
+2026-014-q29:
+  a: |
+    **Chvorinov's rule:** solidification time
+
+    **t_s = B (V / A)ⁿ**, with n ≈ 2
+
+    where V = volume, A = surface area through which heat is lost, B = mould constant (depends on mould material, metal and pouring temperature). V/A is the **casting modulus**.
+
+    **Given:** same metal (aluminium), same mould material, so **B is the same**; **volumes are equal**. Therefore the casting with the **larger surface area** (smaller modulus) **solidifies faster**.
+
+    **Compare the surface areas for a volume V**
+
+    - **Cube** of side a: V = a³, A = 6a² = **6 V^(2/3)**
+    - **Cylinder** with height = diameter (h = d, the usual assumption and the most compact cylinder): V = πd³/4, A = πd²/2 + πd² = 1.5πd²
+
+      d = (4V/π)^(1/3), so A = 1.5π (4/π)^(2/3) V^(2/3) = **5.54 V^(2/3)**
+
+    The **cube has the larger surface area** (6 against 5.54).
+
+    **Conclusion: the cubical casting solidifies faster**; the cylinder takes longer.
+
+    t_cylinder / t_cube = (A_cube / A_cylinder)² = (6/5.54)² ≈ **1.17**
+
+    So the cylinder (h = d) takes about **17% longer** to solidify than the cube.
+
+    **Note:** the result holds for a compact cylinder. A very long thin rod or a very flat disc of the same volume would have more area than the cube and would freeze faster; if the question gives h/d, use it.
+  steps:
+    - |
+      **Step 1. State the rule.**
+
+      t = B (V/A)². Same B and same V, so t ∝ 1/A².
+    - |
+      **Step 2. Take a convenient volume, V = 1 unit.**
+
+      Cube: a = 1, A = 6 × 1² = 6.00.
+    - |
+      **Step 3. Cylinder with h = d.**
+
+      V = πd³/4 = 1 → d³ = 4/π = 1.2732 → d = 1.0839.
+
+      A = 1.5 π d² = 1.5 × 3.1416 × 1.1747 = 5.536.
+    - |
+      **Step 4. Moduli.**
+
+      Cube: V/A = 1/6 = 0.1667. Cylinder: V/A = 1/5.536 = 0.1806.
+    - |
+      **Step 5. Compare times.**
+
+      t_cube ∝ 0.1667² = 0.0278; t_cyl ∝ 0.1806² = 0.0326. Ratio = 1.17. The cube freezes first.
+    - |
+      **Step 6. Sense check.**
+
+      For a given volume, the sphere has the least area, then the compact cylinder, then the cube. Less area means slower cooling. So sphere slowest, cube fastest of the three. Consistent.
+  more:
+    - |
+      **In simple words:** a casting loses its heat through its skin. For the same amount of metal, the shape with **more skin** cools faster. A cube has more surface than a "square" cylinder of the same volume (its corners and edges add area), so it freezes sooner.
+    - |
+      **Why foundry workers care:** the **riser** (feeder) must stay liquid longer than the casting so it can feed shrinkage. So risers are made as compact cylinders, shapes with a high V/A, exactly the opposite of what you want for fast cooling.
+
+      **Kitchen example:** crushed ice melts faster than one block of the same mass: more surface.
+
+2026-014-q30:
+  a: |
+    **Stress state (plane stress):** σ_x = 40 MPa, σ_y = 40 MPa, τ_xy = 30 MPa, σ_z = 0.
+
+    **(a) Principal stresses**
+
+    σ₁,₂ = (σ_x + σ_y)/2 ± √[((σ_x − σ_y)/2)² + τ_xy²] = 40 ± √(0 + 30²) = 40 ± 30
+
+    - **σ₁ = 70 MPa**
+    - **σ₂ = 10 MPa**
+    - **σ₃ = 0** (the out-of-plane principal stress)
+
+    **(b) Tresca (maximum shear stress) criterion**
+
+    Yielding begins when τ_max = σ_y,yield / 2, that is when **σ_max − σ_min = yield stress**.
+
+    - τ_max = (σ₁ − σ₃)/2 = (70 − 0)/2 = **35 MPa**
+    - Minimum uniaxial yield stress required = σ₁ − σ₃ = **70 MPa**
+
+    The material must have a yield strength of **at least 70 MPa** to avoid yielding.
+
+    (For comparison, von Mises: σ_eq = √(σ₁² − σ₁σ₂ + σ₂²) = √(4900 − 700 + 100) = 65.6 MPa, a little less demanding.)
+  steps:
+    - |
+      **Step 1. Read the stress tensor.**
+
+      σ_x = 40, σ_y = 40, τ_xy = 30 MPa; all z-components are zero.
+    - |
+      **Step 2. Centre and radius of Mohr's circle.**
+
+      Centre = (40 + 40)/2 = 40 MPa. Radius = √[((40 − 40)/2)² + 30²] = 30 MPa.
+    - |
+      **Step 3. In-plane principal stresses.**
+
+      σ₁ = 40 + 30 = 70 MPa; σ₂ = 40 − 30 = 10 MPa.
+    - |
+      **Step 4. Include the third principal stress.**
+
+      σ₃ = 0. Ordered: 70 > 10 > 0.
+    - |
+      **Step 5. Maximum shear stress.**
+
+      τ_max = (70 − 0)/2 = 35 MPa. (The in-plane value (70 − 10)/2 = 30 MPa is smaller, so the out-of-plane one governs.)
+    - |
+      **Step 6. Tresca requirement and check.**
+
+      Yield stress ≥ 2 τ_max = 70 MPa. Check invariants: σ₁ + σ₂ = 80 = σ_x + σ_y; σ₁σ₂ = 700 = 40 × 40 − 30². Correct.
+  more:
+    - |
+      **In simple words:** any loaded point can be "turned" to a special orientation where only pure pulls or pushes act, with no shear: those are the principal stresses. Tresca says a ductile metal yields when the largest shear stress, which is half the gap between the biggest and smallest principal stresses, reaches the value it has at yield in a simple tension test.
+    - |
+      **The classic trap:** using only the two in-plane principal stresses (70 and 10) and getting 60 MPa. In plane stress, when both in-plane principal stresses have the **same sign**, the zero stress in the third direction is the smallest, and the answer is σ₁ − 0 = 70 MPa.
+
+2026-014-q31:
+  a: |
+    **Taylor's tool life equation:** V Tⁿ = C
+
+    **Finding n**
+
+    When the speed is halved (V₂ = V₁/2), tool life **increases by 300%**, that is T₂ = T₁ + 3T₁ = **4T₁**.
+
+    V₁ T₁ⁿ = (V₁/2)(4T₁)ⁿ → 1 = 4ⁿ / 2 → 4ⁿ = 2 → **n = 0.5**
+
+    **Finding C**
+
+    At V = 20 m/min, T = 256 min:
+
+    C = V Tⁿ = 20 × 256^0.5 = 20 × 16 = **320**
+
+    **Tool life equation: V T^0.5 = 320** (V in m/min, T in minutes).
+
+    Meaning of C: the cutting speed that gives a tool life of 1 minute (320 m/min).
+  steps:
+    - |
+      **Step 1. Interpret "increases by 300%".**
+
+      Increase = 3 × original, so new life = original + 3 × original = 4 × original.
+    - |
+      **Step 2. Write Taylor's equation for both conditions.**
+
+      V₁T₁ⁿ = V₂T₂ⁿ with V₂ = V₁/2 and T₂ = 4T₁.
+    - |
+      **Step 3. Solve for n.**
+
+      V₁/V₂ = (T₂/T₁)ⁿ → 2 = 4ⁿ → n = log 2 / log 4 = 0.5.
+    - |
+      **Step 4. Solve for C.**
+
+      C = 20 × 256^0.5 = 20 × 16 = 320.
+    - |
+      **Step 5. Check.**
+
+      At V = 10 m/min: T = (320/10)² = 1024 min = 4 × 256. Life has indeed increased by 300%. Correct.
+  more:
+    - |
+      **In simple words:** the faster you cut, the sooner the tool wears out. Taylor's equation puts a number on that trade-off. Here halving the speed makes the tool last four times as long, and that fact alone fixes the exponent n at one-half.
+    - |
+      **Trap in the wording:** "increases **by** 300%" means four times, not three times. (If it had become three times, n would be log 2/log 3 = 0.63.)
+
+      **Typical n values:** HSS about 0.1 to 0.15, carbides 0.2 to 0.3, ceramics 0.4 to 0.6. So n = 0.5 here suggests a ceramic-type tool.
+
+2026-014-q32:
+  a: |
+    **Comparison**
+
+    | Aspect | **High Speed Steel (HSS)** | **Cemented carbides** | **Ceramics** |
+    |---|---|---|---|
+    | Composition | Alloy steel with W, Mo, Cr, V, Co (for example 18-4-1) | WC (with TiC, TaC) particles bonded with **cobalt**; often coated (TiN, TiC, Al₂O₃) | Sintered **Al₂O₃** or Si₃N₄, with or without TiC or SiC whiskers |
+    | **(a) Operating temperature (hot hardness)** | Keeps hardness only up to about **550 to 600 °C** | Up to about **900 to 1000 °C** (more with coatings) | Up to about **1200 to 1400 °C**; excellent hot hardness and chemical stability |
+    | **(b) Cutting speed suitability** | **Low**: about 30 to 50 m/min on steel | **Medium to high**: about 100 to 300 m/min (higher when coated) | **Very high**: about 300 to 900 m/min; ideal for high-speed finishing of hard materials |
+    | **(c) Brittleness and toughness** | **Toughest**, least brittle; withstands shock, vibration and interrupted cuts; can be made into complex shapes | **Moderately tough**; much better than ceramics, lower than HSS; grade can be chosen (more cobalt gives more toughness) | **Very brittle**, low toughness and poor thermal and mechanical shock resistance; needs rigid, vibration-free machines, negative rake and chamfered edges; chips or fractures under vibration |
+    | Wear resistance | Lowest | High | Highest |
+    | Cost | Low | Moderate | Higher per insert, and needs a rigid machine |
+
+    **Requirements of the job**
+    - Hardened alloy steel, **high production rate**, **high cutting speed** and **high interface temperature** → rules out **HSS**, which softens above about 600 °C and would wear out very quickly.
+    - **Intermittent vibration** from machine tool limitations → rules out plain **ceramics**, which are too brittle and would chip or break, even though they suit the speed and temperature. The cutting is continuous, but the vibration imposes fluctuating loads on the edge.
+
+    **Selection: cemented carbide, preferably a coated carbide insert** (a tough substrate with TiC/TiN/Al₂O₃ coating).
+
+    **Justification**
+    - Retains hardness at the high temperatures generated, so it can run at high speeds suitable for mass production.
+    - Has **enough toughness** (cobalt binder) to tolerate vibration without chipping: the best **balance of hot hardness and toughness** of the three.
+    - Coatings add wear resistance and act as a thermal barrier, giving near-ceramic performance at the cutting edge with a tough core.
+    - Indexable inserts reduce tool-change time at high production rates.
+
+    (If the machine were rigid and vibration-free, ceramic or CBN tools would be the better choice for hard turning.)
+  more:
+    - |
+      **In simple words:** a cutting tool must stay hard when red-hot and yet not snap when shaken. HSS is tough like a hammer but goes soft with heat. Ceramic stays hard at any heat but is as fragile as a tea cup. Carbide sits in between: hard enough when hot, tough enough for a shaky machine. So carbide wins this job.
+    - |
+      **The basic trade-off:** as hot hardness goes **up** (HSS → carbide → ceramic), toughness goes **down**. Tool selection is always about finding the hardest material that the machine's rigidity will allow.
+
+      **Hook:** HSS = **H**ardy but heat-shy; Carbide = **C**ompromise; Ceramic = **C**hips easily.
+
+2026-014-q33:
+  a: |
+    **NC (Numerical Control)** machines are controlled by coded instructions (numbers, letters, symbols) read from punched tape by a **hard-wired** machine control unit (MCU). **CNC (Computer Numerical Control)** machines use a **dedicated microcomputer** in the MCU, with software to perform the control functions.
+
+    | Aspect | **NC machine** | **CNC machine** |
+    |---|---|---|
+    | **(a) Program storage and editing** | Program is on **punched paper tape (or magnetic tape)**; the controller has **no memory**. The tape is read block by block **every time** a part is made, so the tape wears and reader errors occur. **Editing on the machine is not possible**: any change needs a new tape to be punched | Program is **stored in computer memory** (and on external media or a network via DNC). It is loaded once and can be run repeatedly. Programs can be **entered, edited, optimised and simulated at the machine** through the keyboard and display; many programs are stored; subroutines, canned cycles, macros and parametric programming are available |
+    | **(b) Feedback and control system** | **Hard-wired logic** circuits; control functions are fixed by the electronics. Earlier NC systems were often **open loop** (stepper motors, no feedback) or had limited feedback; no on-board diagnostics | **Soft-wired** (software) control. Normally **closed loop** with **servo motors and feedback devices** (encoders, resolvers, linear scales) for position and velocity. Offers tool-length and cutter-radius **compensation**, error (backlash, pitch) compensation, adaptive control, **self-diagnostics**, graphic display and communication with other computers |
+    | **(c) Flexibility in batch production** | **Low flexibility**: change of design or of job means preparing and loading a new tape; setup takes longer; suited to fewer part types in medium batches | **High flexibility**: change-over only needs calling or editing another program; quick set-up with stored tool offsets and automatic tool changers; ideal for **small and medium batches with frequent design changes** and for integration into FMS, CAD/CAM and CIM |
+    | Other points | Lower accuracy and reliability; higher maintenance of tape reader; now obsolete | Higher accuracy, repeatability and productivity; higher initial cost; needs skilled programmers |
+  more:
+    - |
+      **In simple words:** an NC machine is like an old music box that plays only what is punched on its roll; to change one note you must punch a whole new roll. A CNC machine is like a digital music player: tunes are kept in memory, can be edited on screen and switched at the press of a button. The computer also keeps checking where the tool really is and corrects it.
+    - |
+      **Key words to drop in:** NC = **punched tape, hard-wired, no memory**. CNC = **computer memory, soft-wired, on-machine editing, closed-loop feedback, diagnostics**.
+
+      **Next step up:** in DNC (direct or distributed numerical control) a central computer sends programs to many CNC machines.
+
+2026-014-q34:
+  a: |
+    **Given:** smallest main scale division (MSD) = 0.5 mm; 20 vernier scale divisions (VSD) = 19 main scale divisions.
+
+    **(a) Type of vernier**
+
+    1 VSD = 19/20 MSD = 0.95 MSD = 0.475 mm, which is **shorter** than one main scale division. The vernier divisions are numbered in the same direction as the main scale. Therefore it is a **forward (direct) vernier**.
+
+    (In a backward or retrograde vernier, N vernier divisions equal N + 1 main divisions, for example 20 VSD = 21 MSD, and the vernier divisions are longer.)
+
+    **(b) Least count**
+
+    LC = 1 MSD − 1 VSD = 0.5 − 0.475 = **0.025 mm**
+
+    (or LC = value of 1 MSD / number of vernier divisions = 0.5/20 = 0.025 mm)
+
+    **(c) Reading**
+
+    Reading = main scale reading + (coinciding vernier division × LC) = 25 + 12 × 0.025 = 25 + 0.30 = **25.30 mm**
+  steps:
+    - |
+      **Step 1. Value of one vernier division.**
+
+      20 VSD = 19 MSD = 19 × 0.5 = 9.5 mm. So 1 VSD = 9.5/20 = 0.475 mm.
+    - |
+      **Step 2. Forward or backward.**
+
+      1 VSD (0.475 mm) < 1 MSD (0.5 mm): N vernier divisions = (N − 1) main divisions. This is a forward (direct) vernier.
+    - |
+      **Step 3. Least count.**
+
+      LC = 1 MSD − 1 VSD = 0.5 − 0.475 = 0.025 mm.
+    - |
+      **Step 4. Vernier contribution.**
+
+      12th division coincides: 12 × 0.025 = 0.30 mm.
+    - |
+      **Step 5. Total reading.**
+
+      25 + 0.30 = **25.30 mm**.
+    - |
+      **Step 6. Check.**
+
+      The vernier part (0.30 mm) is less than one main scale division (0.5 mm), as it must be. Maximum possible vernier part = 20 × 0.025 = 0.5 mm.
+  more:
+    - |
+      **In simple words:** the vernier is a second, slightly "squeezed" scale that slides beside the main scale. Because each vernier mark is a tiny bit shorter than a main mark, only one of them lines up exactly, and its number tells you how many extra tiny steps to add. Each tiny step is the least count.
+    - |
+      **Shortcut:** least count = smallest main scale division ÷ number of vernier divisions = 0.5/20 = 0.025 mm.
+
+      **Common slip:** taking the main scale division as 1 mm because the scale is "in millimetres"; the question says the smallest division is 0.5 mm.
+
+2026-014-q35:
+  a: |
+    A **comparator** does not measure a dimension directly; it **compares** the workpiece with a master (slip gauges) and **magnifies the small difference**.
+
+    **Fundamental difference in principle**
+
+    | | **Mechanical comparator** | **Electronic comparator** |
+    |---|---|---|
+    | **Principle** | The plunger movement is magnified by **purely mechanical means**: levers, gear trains (dial indicator), twisted strip (Johansson Mikrokator), reeds (reed type) or a knife-edge and cross-strip hinge (Sigma comparator). The magnified movement drives a **pointer over a scale** | The plunger movement is converted into an **electrical signal by a transducer**, most commonly an **LVDT** (linear variable differential transformer) or an inductive/capacitive pick-up. The signal is **amplified electronically**, demodulated and shown on a meter or **digital display** |
+    | Power | None needed | Needs an AC supply or battery and electronics |
+    | Moving parts | Many (pivots, gears, levers) with friction, backlash, wear and **inertia** | Almost none; the LVDT core moves without contact |
+
+    **(a) Sensitivity and resolution**
+    - **Mechanical:** magnification is fixed by the linkage, typically 250 to 1000 (up to about 5000 in the Mikrokator); resolution about **1 μm** (0.1 μm at best). Limited by friction, backlash and the practical length of pointer and scale; range is small at high magnification.
+    - **Electronic:** magnification is set by amplifier gain and is **very high and selectable** (up to 100,000 or more), with several ranges on one instrument; resolution of **0.1 μm down to 0.01 μm** is routine; good linearity and repeatability; zero can be set electrically.
+
+    **(b) Response to high-frequency vibration in production conditions**
+    - **Mechanical:** the moving linkage has **mass and inertia**; vibration makes the pointer flutter, pivots and knife-edges wear, and readings become unsteady. It cannot follow rapid changes and is easily disturbed by shop-floor vibration (though it is immune to electrical disturbances).
+    - **Electronic:** the low-mass, frictionless sensing element has **fast response** and can follow rapid dimensional changes; the signal can be **filtered or damped electronically** to give a steady reading despite vibration. It can therefore gauge parts in motion (in-process gauging). It may need shielding against electrical noise and temperature drift.
+
+    **(c) Integration with automated inspection systems**
+    - **Mechanical:** gives only a **visual reading for an operator**; there is no output signal, so it cannot easily feed data to other equipment. Suitable for manual bench inspection.
+    - **Electronic:** the **electrical output** can be sent to computers, PLCs, data loggers and **statistical process control (SPC)** software; it can operate **limit signals, sorting gates and alarms**, provide **feedback to CNC machines** for automatic size compensation, combine several probes (sum, difference: taper, ovality) and allow remote reading. It is therefore the natural choice for **automatic gauging, 100% inspection and Industry 4.0** systems.
+
+    **Summary:** mechanical comparators are simple, cheap, robust and need no power, but are limited in magnification and unsuited to automation; electronic comparators offer far higher sensitivity, fast and stable response and easy integration, at higher cost and with dependence on power and electronics.
+  more:
+    - |
+      **In simple words:** both instruments are "magnifying glasses for tiny size differences". The mechanical one magnifies with levers and gears, like a see-saw where a small push at one end makes a big swing at the other. The electronic one turns the tiny movement into an electrical signal and lets an amplifier do the magnifying, which can be much stronger, steadier and can be sent to a computer.
+    - |
+      **Analogy:** a mechanical comparator is a bathroom scale with a needle: you must look at it yourself. An electronic comparator is a digital scale that also sends your weight to your phone and can sound an alarm if it is out of range.
+
+      **Name to remember:** LVDT, the heart of most electronic comparators.
+
+2026-014-q36:
+  a: |
+    **Demand:** D₁ = 110, D₂ = 120, D₃ = 110, D₄ = 120, D₅ = 110, D₆ = 120.
+
+    **A. Four-period simple moving average (SMA)**
+
+    | Period | Calculation | Forecast |
+    |---|---|---|
+    | 5 | (110 + 120 + 110 + 120)/4 | **115** |
+    | 6 | (120 + 110 + 120 + 110)/4 | **115** |
+    | 7 | (110 + 120 + 110 + 120)/4 | **115** |
+
+    **Errors (actual − forecast)**
+
+    | Period | Actual | Forecast | (a) Deviation | (b) Absolute deviation |
+    |---|---|---|---|---|
+    | 5 | 110 | 115 | −5 | 5 |
+    | 6 | 120 | 115 | +5 | 5 |
+    | **Mean** | | | **0** (mean deviation / bias) | **5** (mean absolute deviation, MAD) |
+
+    **B. Four-period weighted moving average (WMA)** with weights 0.4 (most recent), 0.3, 0.2, 0.1
+
+    | Period | Calculation | Forecast |
+    |---|---|---|
+    | 5 | 0.4(120) + 0.3(110) + 0.2(120) + 0.1(110) = 48 + 33 + 24 + 11 | **116** |
+    | 6 | 0.4(110) + 0.3(120) + 0.2(110) + 0.1(120) = 44 + 36 + 22 + 12 | **114** |
+    | 7 | 0.4(120) + 0.3(110) + 0.2(120) + 0.1(110) = 48 + 33 + 24 + 11 | **116** |
+
+    | Period | Actual | Forecast | Deviation | Absolute deviation |
+    |---|---|---|---|---|
+    | 5 | 110 | 116 | −6 | 6 |
+    | 6 | 120 | 114 | +6 | 6 |
+    | **Mean** | | | **0** | **6** |
+
+    **Comment:** both methods are unbiased here (mean deviation zero), but the **simple moving average has the smaller MAD (5 against 6)**. Because the demand merely alternates between 110 and 120 about a steady mean of 115, giving more weight to the latest value makes the forecast chase the last swing and move the wrong way.
+  steps:
+    - |
+      **Step 1. SMA forecast for period 5.**
+
+      Average of periods 1 to 4: (110 + 120 + 110 + 120)/4 = 460/4 = 115.
+    - |
+      **Step 2. SMA forecasts for periods 6 and 7.**
+
+      Period 6: periods 2 to 5: (120 + 110 + 120 + 110)/4 = 115. Period 7: periods 3 to 6: (110 + 120 + 110 + 120)/4 = 115.
+    - |
+      **Step 3. SMA errors.**
+
+      Period 5: 110 − 115 = −5. Period 6: 120 − 115 = +5. Mean deviation = 0; mean absolute deviation = 5.
+    - |
+      **Step 4. WMA forecasts.**
+
+      Period 5 (latest is D₄ = 120): 0.4 × 120 + 0.3 × 110 + 0.2 × 120 + 0.1 × 110 = 116.
+
+      Period 6 (latest is D₅ = 110): 0.4 × 110 + 0.3 × 120 + 0.2 × 110 + 0.1 × 120 = 114.
+
+      Period 7 (latest is D₆ = 120): 116.
+    - |
+      **Step 5. WMA errors.**
+
+      Period 5: 110 − 116 = −6. Period 6: 120 − 114 = +6. Mean deviation = 0; MAD = 6.
+    - |
+      **Step 6. Check.**
+
+      Weights add to 0.4 + 0.3 + 0.2 + 0.1 = 1.0. All forecasts lie between 110 and 120. Period 7 has no actual value, so no error can be computed for it.
+  more:
+    - |
+      **In simple words:** a moving average forecasts the next period as the average of the last few. The simple version treats the last four periods equally; the weighted version trusts the newest period most. Here the demand just flips up and down, so trusting the newest value most is a mistake: after a high month comes a low month.
+    - |
+      **Two error measures:** the **mean deviation (bias)** shows whether forecasts are consistently too high or too low (zero is ideal). The **MAD** shows the typical size of the miss regardless of sign. A method can have zero bias and still be inaccurate, as here.
+
+      **When weighting helps:** when demand has a **trend**, recent data really are more informative.
+
+2026-014-q37:
+  a: |
+    **Given:** expected (critical path) duration μ = 136 days; variance σ² = 16, so **σ = 4 days**; quoted duration = 140 days.
+
+    **Probability of completing within 140 days**
+
+    z = (140 − 136)/4 = **+1**
+
+    Using the given approximation, 68% of the area lies within ±1σ, so the area between the mean and +1σ is 34%.
+
+    **P(T ≤ 140) = 0.50 + 0.34 = 0.84 (84%)**
+
+    **Expected income**
+
+    - Probability of **delay** beyond the quoted duration = 1 − 0.84 = **0.16**.
+    - Given: a delay probability of 0.10 corresponds to an excess cost of 1% of the quoted amount. Taking the excess cost as proportional to the probability of delay:
+
+      Expected excess cost = (0.16 / 0.10) × 1% = **1.6%** of the quoted amount.
+
+    - **Expected income = 100% − 1.6% = 98.4% of the quoted amount.**
+  steps:
+    - |
+      **Step 1. Standard deviation.**
+
+      σ = √16 = 4 days.
+    - |
+      **Step 2. Standard normal variate.**
+
+      z = (quoted − mean)/σ = (140 − 136)/4 = 1.
+    - |
+      **Step 3. Probability of finishing in time.**
+
+      Area below the mean = 50%. Area from the mean to +1σ = 68%/2 = 34%. Total = 84%.
+    - |
+      **Step 4. Probability of delay.**
+
+      1 − 0.84 = 0.16.
+    - |
+      **Step 5. Expected excess cost.**
+
+      Every 0.10 of delay probability costs 1%: 0.16 → 1.6% of the quoted amount.
+    - |
+      **Step 6. Expected income and check.**
+
+      100 − 1.6 = 98.4%. Check with exact tables: P(z ≤ 1) = 0.8413, delay 0.1587, cost 1.59%, income 98.41%. The approximation is good.
+  more:
+    - |
+      **In simple words:** the project is expected to take 136 days, give or take about 4 days. The firm promised 140 days, which is one "give or take" above the average. In a bell curve, 84% of outcomes fall below that point, so there is a 16% chance of running late. Late running costs money in proportion, 1.6% of the bid, so on average the firm keeps 98.4%.
+    - |
+      **Rule to remember (68-95-99.7):** probability of finishing by the mean = 50%; by mean + 1σ = 84%; by mean + 2σ = 97.5%; by mean + 3σ = 99.85%.
+
+      **Assumption stated:** the excess cost is taken to scale linearly with the probability of delay, which is the natural reading of the question.
